@@ -1,0 +1,25 @@
+lnglat: [24.106, 56.949]
+name: "Capture of Riga"
+date: "22 May 1919"
+result: "The Red Army loses the city"
+source: https://en.wikipedia.org/wiki/Battle_of_Riga_(1919)
+images: [riga-landeswehr-may-1919]
+default_language: en
+families:
+  landeswehr: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  latvia: { color: "#8c2f39", color_dark: "#d9707c" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Germans and Latvians"
+    color: landeswehr
+    commanders: ["Rüdiger von der Goltz"]
+    forces:
+      - name: "Landeswehr and German volunteers"
+        color: landeswehr
+        commanders: ["Alfred Fletcher"]
+      - name: "Latvian brigade"
+        color: latvia
+        commanders: ["Jānis Balodis"]
+  - name: "Red Army of Soviet Latvia"
+    color: soviet
+    commanders: []

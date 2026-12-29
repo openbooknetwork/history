@@ -1,0 +1,73 @@
+- id: kiev-1920
+  page: kiev
+  phases: false
+  name: "Kiev offensive"
+  date: "25 April – 16 June 1920"
+  site: Kiev
+  sides:
+    - name: "Poland and its ally"
+      family: poland
+      commanders: []
+      forces:
+        - name: Poland
+          family: poland
+          commanders: ["Józef Piłsudski", "Edward Rydz-Śmigły"]
+          strength: "120,000 men, 60,000 of them in the fighting line (Kruszyński)"
+          strength_claims: ["050.27"]
+        - name: "Ukrainian People's Republic"
+          family: ukraine
+          commanders: ["Symon Petliura"]
+          strength: "About 20,000 men (Institute of National Remembrance)"
+          strength_claims: ["050.29"]
+    - name: "Red Army"
+      family: soviet
+      commanders: ["Alexander Yegorov", "Semyon Budyonny"]
+      strength: "16,000 foot and 4,000 horse in the 12th and 14th Armies, and 15,712 horse in the 1st Cavalry Army
+        (Kruszyński)"
+      strength_claims: ["050.26", "050.28"]
+  outcome: "Soviet victory"
+- id: iraq-1920
+  page: the-iraqi-revolt
+  phases: false
+  name: "Iraqi revolt"
+  date: "30 June – October 1920"
+  site: "the Rustumiyya canal"
+  sides:
+    - name: Britain
+      family: britain
+      commanders: ["Aylmer Haldane"]
+      strength: "Fewer than 60,000 British and Indian soldiers in July (Kappelmann)"
+      strength_claims: ["050.57"]
+      casualties: "876 killed or missing (Kappelmann)"
+      casualties_claims: ["050.62"]
+    - name: "Tribes of the Euphrates"
+      family: iraq-rebels
+      commanders: []
+      strength: "131,020 armed men in all, not all of them in the field (Haldane)"
+      strength_claims: ["050.56"]
+      casualties: "About 8,450 killed and wounded (Haldane)"
+      casualties_claims: ["050.63"]
+  outcome: "British victory"
+- id: maysalun-1920
+  page: maysalun
+  phases: false
+  name: "Battle of Maysalun"
+  date: "24 July 1920"
+  site: Maysalun
+  sides:
+    - name: France
+      family: france
+      commanders: ["Henri Gouraud", "Mariano Goybet"]
+      casualties: "42 killed (Kościelniak)"
+      casualties_claims: ["050.76"]
+    - name: Syria
+      family: syria
+      commanders: ["Yusuf al-Azma"]
+      strength: "About 600 regulars and 2,000 volunteers (Lawson)"
+      strength_claims: ["050.74"]
+      casualties: "About 400 killed (Kościelniak), or about 150 (Wikipedia)"
+      casualties_claims: ["050.77"]
+  outcome: "French victory"
+- id: warsaw-1920
+  page: warsaw
+  phases: true

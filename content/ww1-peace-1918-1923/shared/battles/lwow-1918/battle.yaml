@@ -1,0 +1,19 @@
+lnglat: [24.03, 49.84]
+name: "Battle of Lwów"
+date: "1 – 22 November 1918"
+result: "Polish victory: the Ukrainian troops leave the city"
+source: https://en.wikipedia.org/wiki/Battle_of_Lemberg_(1918)
+default_language: en
+families:
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+  ukraine: { color: "#2f7fd6", color_dark: "#5aa0ff" }
+images: [lwow-defenders-1918]
+sides:
+  - name: "Poles"
+    color: poland
+    commanders: ["Czesław Mączyński", "Michał Karaszewicz-Tokarzewski"]
+    strength: "Before the last fight: 3,024 foot and 65 horse, or over 6,000*"
+  - name: "Ukrainians"
+    color: ukraine
+    commanders: ["Dmytro Vitovsky", "Hnat Stefaniv"]
+    strength: "Before the last fight: 3,300, or 161 officers and 4,517 men*"

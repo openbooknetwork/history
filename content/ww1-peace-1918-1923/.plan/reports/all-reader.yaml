@@ -1,0 +1,21 @@
+task: read-story
+round: 4
+fixed: []
+sent_back: []
+read_again_in_round_3: [saint-germain, the-iraqi-revolt, maysalun, chanak]
+read_again_in_round_4: [the-romanians-reach-the-tisza, landeswehr-takes-riga, smyrna-burns]
+put_right_since_round_1:
+  - {producer: "texts 010", count: 1, pages: [the-armistice-terms]}
+  - {producer: "texts 030", count: 1, pages: [colonies-shared-out, treaty-of-versailles]}
+  - {producer: "images 030", count: 1, pages: [colonies-shared-out]}
+  - {producer: "images 070", count: 1, pages: [dumlupinar]}
+fixed_in_round_1:
+  - {producer: "texts 070", count: 2, pages: [chanak, the-sakarya]}
+plan_faults:
+  - "010 to 020: the-rising-in-poznan runs to 16 February 1919 and speaks of the conference in Paris; the next page opens that conference on 18 January. The plan's account of the-armistice-terms also asks for the date 18 January 1919, a spoiler that the text no longer has. Proposed: take the date out of the plan's account."
+  - "050: the-iraqi-revolt runs to October 1920; the next page, maysalun, goes back to July 1920. Proposed: leave, the places differ."
+  - "070: the-ruhr runs to 26 September 1923 and then goes back to January 1923 for Memel; the next page, lausanne, opens in November 1922. Proposed: leave, each step names its date."
+unclear:
+  - "Some images did not load in the local build, so the captures show their captions alone. In round 2 the new Peking image was judged from its file."
+  - "The task file asks for a later date or spoiler to be cut, but the tool types such a cut as story-fact, and a new caption wording as fact: in round 1 four one-line fixes had to go back to their producers."
+files_changed: []

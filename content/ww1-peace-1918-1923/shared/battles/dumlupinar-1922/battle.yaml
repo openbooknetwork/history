@@ -1,0 +1,19 @@
+lnglat: [30.05, 38.93]
+name: "Battle of Dumlupınar"
+date: "26 – 30 August 1922"
+result: "Turkish victory: the Greek front is broken, and the Greek army retreats to the coast"
+source: https://en.wikipedia.org/wiki/Battle_of_Dumlup%C4%B1nar
+images: [dumlupinar-1922-greek-prisoners]
+default_language: en
+families:
+  greece: { color: "#1f35a3", color_dark: "#6076e1" }
+  turkey: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Ankara government"
+    color: turkey
+    commanders: ["Mustafa Kemal", "Fevzi Pasha", "İsmet Pasha"]
+    strength: "186,000 or 199,283 men in the army of the west*"
+  - name: "Greece"
+    color: greece
+    commanders: ["Nikolaos Trikoupis", "Athanasios Frangou"]
+    strength: "218,432 men in the whole army in Anatolia*"

@@ -1,0 +1,21 @@
+lnglat: [44.38, 32.29]
+name: "Iraqi revolt"
+date: "30 June – October 1920"
+result: "British victory"
+source: https://en.wikipedia.org/wiki/Iraqi_Revolt
+images: [manchester-column-camp]
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  iraq-rebels: { color: "#8e24aa", color_dark: "#ce7be0" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["Aylmer Haldane"]
+    strength: "Fewer than 60,000 British and Indian soldiers in July*"
+    casualties: "876 killed or missing*"
+  - name: "Tribes of the Euphrates"
+    color: iraq-rebels
+    commanders: []
+    strength: "131,020 armed men in all, not all of them in the field*"
+    casualties: "About 8,450 killed and wounded*"

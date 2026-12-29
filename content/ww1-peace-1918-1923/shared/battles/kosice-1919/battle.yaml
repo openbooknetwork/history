@@ -1,0 +1,19 @@
+lnglat: [21.258, 48.72]
+name: "Hungarian Campaign in the North"
+date: "20 May – 24 June 1919"
+result: "The Hungarians take Košice, and leave it again on the order of the peace conference"
+source: https://en.wikipedia.org/wiki/Hungarian%E2%80%93Czechoslovak_War
+images: [hungarian-red-army-1919]
+default_language: en
+families:
+  hungary: { color: "#3d7a2a", color_dark: "#7cc160" }
+  czechoslovakia: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Hungarian Red Army"
+    color: hungary
+    commanders: ["Vilmos Böhm", "Aurél Stromfeld"]
+    strength: "110,000 in the whole army, or more than 120,000 at the front*"
+  - name: "Czechoslovakia"
+    color: czechoslovakia
+    commanders: ["Maurice Pellé"]
+    strength: "100,000 in Slovakia*"

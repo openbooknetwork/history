@@ -1,0 +1,305 @@
+the-sakarya:
+  bbox: [30.3, 38.9, 33.1, 40.2]
+  zones: [greece-occupied-1921-08, turkey-1921-08]
+  routes:
+    - id: greek-army-1921-gok
+      family: greece
+      stations: ["Eskişehir", "the Sakarya", "the Gök", "Mount Çal"]
+      passage: "Sayen, 'The operational solution chosen by the FAAM' and 'The course of the battle'; Toynbee, p. 238"
+      basis: reconstruction
+      why: "Sayen has the corps cross the upper Sakarya, go east through the desert south of the river and turn north over the Gök, and Toynbee has the detour through the desert. The station of the Sakarya is its upper course, south-west of the Gök. The line between the stations is inferred."
+    - id: greek-7th-division-1921-beylik
+      family: greece
+      stations: ["Eskişehir", "Beylik", "Dua Hill"]
+      passage: "Sayen, 'The operational solution chosen by the FAAM' and 'The course of the battle'"
+      basis: reconstruction
+      why: "Sayen has the 7th Division west of the river on 22 August, over it at the railway bridge at Beylik on 24 August, and on Dua Hill by early September. That it came along the railway from Eskişehir is inferred."
+  markers:
+    eskisehir-1921:
+      name: "Eskişehir"
+      what: "the Greek base, taken in July 1921, with the railway to Ankara"
+      note: "Greek since July 1921, the base of the march"
+      basis: sourced
+    sakarya-river:
+      name: "the Sakarya"
+      what: "the middle course of the river, which runs north, between the mouth of the Gök and Beylik"
+      note: "The western side of the Turkish line"
+      basis: sourced
+    gok-river:
+      name: "the Gök"
+      what: "the tributary that runs west into the Sakarya, about halfway along its line of 55 kilometres"
+      note: "The southern side of the Turkish line"
+      basis: sourced
+    mount-cal:
+      name: "Mount Çal"
+      what: "the height by Haymana, about 65 kilometres from Ankara"
+      note: "Taken by the Greeks on 2 September 1921"
+      basis: sourced
+      rank: 1
+    polatli:
+      name: "Polatlı"
+      what: "the town on the railway east of the river, with Dua Hill beside it"
+      note: "Turks take Dua Hill, close by, on 10 September 1921"
+      basis: sourced
+    ankara-1921:
+      name: "Ankara"
+      what: "the seat of the government that the march was to reach"
+      note: "The aim of the march, never reached"
+      basis: sourced
+  unmarked:
+    "Kütahya": "taken before the battle, west of the frame"
+    "Athens": "far to the west, named as the seat of the Greek government"
+    "Haymana": "the text gives it as the town by Mount Çal, and the page has seven icons"
+    "Beylik": "a station of the route of the 7th Division"
+    "Dua Hill": "the note of Polatlı names it"
+    "Afyonkarahisar": "the text only passes through it, as an end of the line after the battle"
+    "the Sea of Marmara": "north-west of the frame, the north end of the line after the battle"
+
+dumlupinar:
+  bbox: [26.8, 38.2, 31.1, 40.5]
+  zones: [greece-occupied-1921-09, turkey-1921-10, greece-1920-08, allies-occupied-1921-05, bulgaria-1919-11, italy-1920-11]
+  routes:
+    - id: turkish-army-1922-dumlupinar
+      family: turkey
+      stations: ["Kocatepe", "Afyonkarahisar", "Çalköy"]
+      passage: "Öksüz and Köse, '2. Büyük Taarruz'; Wikipedia, 'Battle of Dumlupınar', from 'Turkish attack and breakthrough' to 'The battle of Alıören'"
+      basis: reconstruction
+      why: "The attack starts south-west of Afyonkarahisar with the headquarters on Kocatepe, the town falls on 27 August, and the last fight is west of Çalköy on 30 August. The line stands for the whole army, and its course between the stations is inferred."
+    - id: greek-trikoupis-1922
+      family: greece
+      stations: ["Afyonkarahisar", "Çalköy", "Uşak"]
+      passage: "Öksüz and Köse, '2. Büyük Taarruz'; Wikipedia, 'Battle of Dumlupınar', from 'Greek retreat towards Dumlupınar and Alıören' to 'The battle of Alıören'"
+      basis: reconstruction
+      why: "The group stands around Afyonkarahisar, reaches Çalköy on the morning of 30 August, and its general is taken at Uşak on 2 September. The line between is inferred."
+    - id: greek-frangou-1922
+      family: greece
+      stations: ["Afyonkarahisar", "Dumlupınar", "Uşak", "Smyrna"]
+      passage: "Macar, 'Battles'; Wikipedia, 'Battle of Dumlupınar', from 'Greek retreat towards Dumlupınar and Alıören'"
+      basis: reconstruction
+      why: "Macar has the group go west along the railway to Dumlupınar and then towards Smyrna. Uşak is taken from the railway and from the American reports in Öksüz and Köse, who have the corps fall back on it."
+    - id: greek-iii-corps-1922-bandirma
+      family: greece
+      stations: ["Eskişehir", "Bandırma"]
+      passage: "Psomiades, 'The Road to Mudanya'; Macar, 'Battles'"
+      basis: reconstruction
+      why: "The corps stood at Eskişehir and left from Bandırma, and some of it from Mudanya. No source read gives the road between."
+  markers:
+    kocatepe:
+      name: "Kocatepe"
+      what: "the hill about 15 kilometres south of Afyonkarahisar with the Turkish headquarters"
+      note: "Turkish headquarters for the attack of 26 August 1922"
+      basis: sourced
+    afyonkarahisar-1922:
+      name: "Afyonkarahisar"
+      what: "the town where the Greek front broke"
+      note: "Given up by the Greeks on 27 August 1922"
+      basis: sourced
+      rank: 1
+    dumlupinar-town:
+      name: "Dumlupınar"
+      what: "the prepared Greek line on the railway west of Afyonkarahisar"
+      note: "Greek line to fall back on, given up on 30 August 1922"
+      basis: sourced
+    eskisehir-1922:
+      name: "Eskişehir"
+      what: "the Greek III Corps in the north"
+      note: "The Greek III Corps stands here, far from the attack"
+      basis: sourced
+    usak-1922:
+      name: "Uşak"
+      what: "where General Trikoupis was taken prisoner"
+      note: "General Trikoupis taken prisoner, 2 September 1922"
+      basis: sourced
+    smyrna-1922:
+      name: "Smyrna"
+      what: "the Greek base on the coast, at the end of the railway"
+      note: "The Greek base, at the end of the railway"
+      basis: sourced
+  unmarked:
+    "Kütahya": "the text only passes through it, as a point of the Greek line"
+    "Anatolia": "the whole land of the frame, named in passing"
+    "Çalköy": "the battle card stands there"
+    "the Sea of Marmara": "a sea, which the route to Bandırma reaches"
+    "Bandırma": "the end of the route of the III Corps, and the page has seven icons"
+    "Mudanya": "the text only names it as a port the Greeks left from; the page of Chanak marks it"
+    "Alaşehir": "the text only names it among the burned towns"
+    "Magnesia": "the text only names it among the burned towns"
+    "Gazlıgöl": "a camp behind the front, named in passing"
+
+smyrna-burns:
+  bbox: [27.06, 38.385, 27.21, 38.465]
+  zones: [turkey-1922-09]
+  routes: []
+  markers:
+    smyrna-september-1922:
+      name: "Smyrna"
+      what: "the city, entered by the Turkish army; its point is by the government building, in the south of the quay"
+      note: "The Turkish army enters on 9 September 1922"
+      basis: sourced
+      rank: 1
+    armenian-quarter:
+      name: "Armenian quarter"
+      what: "the quarter inland from the quay where the fire began, in the Basmane district of today"
+      note: "The fire begins here on 13 or 14 September 1922"
+      basis: sourced
+    greek-quarter:
+      name: "Greek quarter"
+      what: "the Christian quarter between the Armenian one and the quay in the north of the city"
+      note: "Destroyed by the fire"
+      basis: reconstruction
+      why: "No file read gives its edges. The fire went from the Armenian quarter through the Christian quarters to the quay, so it is put between the two."
+    smyrna-quay:
+      name: "Quay of Smyrna"
+      what: "the waterfront from the customs house north to the point"
+      note: "Refugees crowd here and wait for ships"
+      basis: sourced
+  unmarked:
+    "Sèvres": "the name of the treaty"
+    "Anatolia": "the land behind the city, named in passing"
+
+chanak:
+  bbox: [25.6, 39.7, 30.3, 41.9]
+  zones: [allies-occupied-1921-05, turkey-1922-09, greece-1920-08, bulgaria-1919-11, romania-1920-06, italy-1920-11]
+  routes:
+    - id: turkish-cavalry-1922-chanak
+      family: turkey
+      stations: ["Smyrna", "Erenköy", "Chanak"]
+      passage: "Psomiades, 'The Road to Mudanya'; Harington, chapter XII"
+      basis: reconstruction
+      why: "Psomiades has the army turn north from Smyrna to the Straits and the cavalry enter the zone at Erenköy. Harington has the direct road from Smyrna to Chanak watched against it. The line comes into the frame from the south, and it ends before the town at the British wire."
+  markers:
+    chanak-town:
+      name: "Chanak"
+      what: "the town on the Asian shore of the Dardanelles held by the British"
+      note: "British troops stand alone here from 21 September 1922"
+      basis: sourced
+      rank: 1
+    erenkoy:
+      name: "Erenköy"
+      what: "the village south-west of Chanak where Turkish cavalry entered the neutral zone"
+      note: "Turkish cavalry enters the zone, 23 September 1922"
+      basis: sourced
+    izmit-1922:
+      name: "İzmit"
+      what: "the eastern end of the neutral zone, on the side of Constantinople"
+      note: "The eastern line of the neutral zone"
+      basis: sourced
+    constantinople-1922:
+      name: "Constantinople"
+      what: "the city held by Allied troops, with the headquarters of General Harington"
+      note: "Held by Allied troops until a peace is made"
+      basis: sourced
+    mudanya:
+      name: "Mudanya"
+      what: "the port on the Sea of Marmara where the armistice was signed"
+      note: "The armistice is signed on 11 October 1922"
+      basis: sourced
+    eastern-thrace-1922:
+      name: "Eastern Thrace"
+      what: "the land between the Maritsa and Chatalja"
+      note: "The Greeks have 15 days to leave"
+      basis: sourced
+    maritsa-river-1922:
+      name: "the Maritsa"
+      what: "the lower course of the river, south of Adrianople"
+      note: "The Greek army goes back behind the river"
+      basis: sourced
+  unmarked:
+    "Smyrna": "south of the frame, where the route starts; the page before marks it"
+    "London": "named as the seat of the British government"
+    "the İzmit peninsula": "İzmit marks it, and the neutral zone shows it"
+    "the Straits": "the neutral zone shows them, with Chanak and Constantinople marked"
+    "the Dardanelles": "Chanak marks them"
+    "Chatalja": "the western end of the neutral zone, which the zone shows"
+    "the Black Sea": "the northern edge of the neutral zone, named in passing"
+    "Thrace": "marked as Eastern Thrace"
+
+the-ruhr:
+  bbox: [5.9, 50.6, 8.3, 51.95]
+  zones: [germany-1921-10, allies-occupied-1923-01, belgium-1919-06, other-states-1918]
+  routes:
+    - id: french-army-1923-dortmund
+      family: france
+      stations: ["Duisburg", "Dortmund"]
+      passage: "Fischer, 'A Problematic Peace Settlement' and 'French Strategy and Objectives'; Wikipedia, 'Occupation of the Ruhr', 'Occupation'"
+      basis: reconstruction
+      why: "The troops held Duisburg and Düsseldorf on the western edge since March 1921, and stood as far east as Dortmund by 16 January 1923. No source read gives the roads. The one line, in the French colour, stands for the French and the Belgian troops."
+  markers:
+    ruhr-1923:
+      name: "the Ruhr"
+      what: "the coal and steel district, between Duisburg and Dortmund"
+      note: "French and Belgian troops enter on 11 January 1923"
+      basis: sourced
+      rank: 1
+    dortmund-1923:
+      name: "Dortmund"
+      what: "the eastern end of the land occupied"
+      note: "The eastern end of the occupation, by 16 January 1923"
+      basis: sourced
+    dusseldorf-1923:
+      name: "Düsseldorf"
+      what: "held by the Allies before the march"
+      note: "Occupied since March 1921"
+      basis: sourced
+    duisburg-1923:
+      name: "Duisburg"
+      what: "held by the Allies before the march, with Ruhrort beside it"
+      note: "Occupied since March 1921, with Ruhrort"
+      basis: sourced
+  unmarked:
+    "Memel": "far to the north-east on the Baltic, told in a line; a frame with it would press the towns of the Ruhr into one icon"
+    "Versailles": "the name of the treaty"
+    "the Rhineland": "the zone of the Allied troops shows it"
+    "Ruhrort": "a part of Duisburg, in the note of that marker"
+    "the Rhine": "a river the text names in passing"
+
+lausanne:
+  bbox: [4, 33, 46, 56]
+  zones: [turkey-1923-07, greece-1922-10, allies-occupied-1923-07, britain-mandates-1920-04, france-occupied-1921-10, britain-1918, france-1918-11, italy-1920-11, bulgaria-1919-11, yugoslavia-1920-11, romania-1920-06, hungary-1921-12, austria-1921-12, czechoslovakia-1920-07, germany-1921-10, undecided-1923-02, poland-1922-03, lithuania-1923-02, latvia-1920-03, estonia-1919-02, finland-1918, denmark-1920-07, belgium-1919-06, soviet-1921-03, other-states-1918]
+  routes: []
+  markers:
+    lausanne-town:
+      name: "Lausanne"
+      what: "the Swiss town of the conference"
+      note: "The treaty is signed on 24 July 1923"
+      basis: sourced
+    ankara-1923:
+      name: "Ankara"
+      what: "the seat of the government that signed for Turkey"
+      note: "The seat of the government that signs for Turkey"
+      basis: sourced
+    constantinople-1923:
+      name: "Constantinople"
+      what: "Turkish by the treaty, with Allied troops still in it for some weeks"
+      note: "Turkish, and its Greeks may stay"
+      basis: sourced
+      rank: 1
+    smyrna-1923:
+      name: "Smyrna"
+      what: "the city and its land, Greek under Sèvres and Turkish by the new treaty"
+      note: "Turkish again, with its land"
+      basis: sourced
+    eastern-thrace-1923:
+      name: "Eastern Thrace"
+      what: "the land east of the Maritsa, with Adrianople"
+      note: "Turkish as far as the Maritsa"
+      basis: sourced
+    mosul-1923:
+      name: "Mosul"
+      what: "the town both Turkey and Britain claimed"
+      note: "Claimed by Turkey and Britain, and left open"
+      basis: sourced
+  unmarked:
+    "the Maritsa": "the border the zones show; at this frame its icon would stand on Eastern Thrace"
+    "Europe": "the frame itself"
+    "Syria": "the French zone shows it"
+    "Anatolia": "the zone of Turkey shows it"
+    "Karagach": "a suburb, too small for the frame"
+    "Adrianople": "named in passing with Eastern Thrace"
+    "the Straits": "Constantinople stands on them"
+    "Western Thrace": "the zone of Greece shows it"
+    "Sèvres": "the name of the old treaty"
+    "Imbros": "a small island named in passing"
+    "Tenedos": "a small island named in passing"
+    "Rhodes": "a small island named in passing"
+    "the Dodecanese": "small islands named in passing"

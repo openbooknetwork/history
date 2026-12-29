@@ -1,0 +1,331 @@
+# The frame, zones, routes and markers of each page of the section 050, by page id.
+san-remo:
+  bbox: [32.5, 29.4, 47.5, 37.8]
+  zones: [france-occupied-1920-02, britain-mandates-1920-04, syria-1920-03, turkey-1920-02, britain-1918,
+    soviet-1920-03, other-states-1918]
+  routes: []
+  markers:
+    beirut-1920:
+      name: Beirut
+      what: "the port of Lebanon, in French hands, about 33.89 N 35.50 E"
+      basis: sourced
+    damascus-1920:
+      name: Damascus
+      what: "the seat of Faisal's government, about 33.51 N 36.29 E"
+      rank: 2
+      basis: sourced
+    jerusalem-1920:
+      name: Jerusalem
+      what: "the chief town of Palestine, given to Britain, about 31.78 N 35.22 E"
+      note: "Palestine goes to Britain, April 1920"
+      basis: sourced
+    baghdad-1920:
+      name: Baghdad
+      what: "the chief town of Mesopotamia, given to Britain, about 33.32 N 44.37 E"
+      basis: sourced
+    mosul-1920:
+      name: Mosul
+      what: "the north of the British mandate, first meant for the French sphere, about 36.34 N 43.13 E"
+      note: "In the British mandate, once meant for France"
+      basis: sourced
+  unmarked:
+    Syria: "The land of Faisal and that of the French show it."
+    Lebanon: "The land round Beirut, which the zone shows."
+    Palestine: "The marker of Jerusalem stands for it."
+    Mesopotamia: "The markers of Baghdad and Mosul stand for it."
+    San Remo: "The town lies in Italy, far outside a frame that shows the lands shared out there."
+kiev:
+  bbox: [20.0, 47.6, 33.2, 53.6]
+  zones: [poland-1920-01, poland-occupied-1920-05, soviet-1920-05, germany-1919-06, undecided-1919-09,
+    hungary-1920-03, czechoslovakia-1919-09, romania-1919-11, yugoslavia-1919-11, bulgaria-1919-11, turkey-1920-02,
+    estonia-1919-02, latvia-1920-03, lithuania-1919-01, other-states-1918]
+  routes:
+    - id: polish-3rd-army-1920-kiev
+      family: poland
+      stations: [Volhynia, Kiev]
+      passage: "Kruszyński, section 3, the Kiev operation; Kiev offensive (1920) in Wikipedia, Polish advance"
+      basis: reconstruction
+      why: "The files give the 3rd Army as the northernmost of the three, the start in the west of Ukraine and the
+        entry into Kiev on 7 May. The road between is inferred, and is drawn as one plain line from the start line in
+        the west of Volhynia, inside the land of poland-1920-01, to Kiev."
+  markers:
+    warsaw-spring-1920:
+      name: Warsaw
+      what: "where Poland and Petliura's republic signed their alliance, about 52.23 N 21.01 E"
+      note: "Alliance with Petliura, 21 April 1920"
+      basis: sourced
+    kiev:
+      name: Kiev
+      what: "the city the Poles entered, under the card of the battle, about 50.45 N 30.52 E"
+      note: "The Poles enter, 7 May 1920, and leave about 10 June"
+      basis: sourced
+    dnieper:
+      name: the Dnieper
+      what: "the river behind which the two Soviet armies went back, marked below Kiev, about 49.75 N 31.45 E"
+      note: "The Soviet armies go back behind the river, May 1920"
+      basis: sourced
+  unmarked:
+    Galicia: "A land Petliura gave up in the alliance, and no place of the campaign."
+    eastern Galicia: "A land Petliura gave up in the alliance, and no place of the campaign."
+    Belarus: "The Soviet attack of 14 May is a clause, and has no place on this map."
+    Volhynia: "The start of the route shows it."
+trianon:
+  bbox: [14.4, 44.2, 28.6, 50.2]
+  zones: [hungary-1920-06, austria-1920-06, czechoslovakia-1920-06, romania-1920-06, yugoslavia-1920-06,
+    germany-1919-06, allies-occupied-1920-03, undecided-1919-09, italy-1919-09, italy-occupied-1919-09,
+    bulgaria-1919-11, greece-1918-10, greece-occupied-1919-06, turkey-1920-02, poland-1920-01,
+    poland-occupied-1920-05, soviet-1920-05, latvia-1920-03, lithuania-1919-01, other-states-1918]
+  routes: []
+  markers:
+    budapest-1920:
+      name: Budapest
+      what: "the capital of what is left of Hungary, about 47.50 N 19.05 E"
+      note: "Capital of a Hungary of about 93,000 sq km"
+      basis: sourced
+    transylvania-1920:
+      name: Transylvania
+      what: "the land that goes to Romania, marked in its middle, about 46.50 N 24.30 E"
+      note: "To Romania, with the land beside it"
+      basis: sourced
+    slovakia-1920:
+      name: Slovakia
+      what: "the north of the old kingdom, marked in its middle, about 48.70 N 19.50 E"
+      note: "To Czechoslovakia"
+      basis: sourced
+    croatia-1920:
+      name: Croatia
+      what: "the land in the south-west, marked in its middle, about 45.60 N 16.60 E"
+      note: "To Yugoslavia, with land in the south"
+      basis: sourced
+    burgenland-1920:
+      name: Burgenland
+      what: "the strip in the west, about 47.50 N 16.40 E"
+      note: "To Austria on paper, June 1920"
+      basis: sourced
+  unmarked:
+    the Grand Trianon: "The palace stands at Versailles, far outside a frame that shows the new border."
+    Versailles: "Far outside the frame, as the palace is."
+    Ruthenia: "Named beside Slovakia, whose marker speaks for the north."
+    Sopron: "It lies in the strip that the marker of Burgenland shows."
+the-iraqi-revolt:
+  bbox: [42.6, 31.0, 46.6, 33.7]
+  zones: [britain-mandates-1920-04, iraq-rebels-1920-07, other-states-1918]
+  routes:
+    - id: coningham-1920-rumaitha
+      family: britain
+      stations: [Baghdad, Hillah, Rumaitha]
+      passage: "Haldane, chapter IX; Kappelmann, The Great Iraqi Revolution"
+      basis: sourced
+    - id: manchester-column-1920-kifl
+      family: britain
+      stations: [Hillah, the Rustumiyya canal]
+      passage: "Haldane, chapter X"
+      basis: sourced
+    - id: british-column-1920-kufa
+      family: britain
+      stations: [Hillah, Kifl, Kufa]
+      passage: "Haldane, chapter XVI"
+      basis: sourced
+  markers:
+    baghdad-1920:
+      name: Baghdad
+      what: "the seat of the British command, about 33.32 N 44.37 E"
+      basis: sourced
+    rumaitha:
+      name: Rumaitha
+      what: "where the revolt broke out, about 31.53 N 45.20 E"
+      note: "Garrison shut in, relieved on 20 July 1920"
+      basis: sourced
+    hillah:
+      name: Hillah
+      what: "the British base on the Euphrates, about 32.48 N 44.43 E"
+      note: "Held by the British throughout"
+      rank: 2
+      basis: sourced
+    kifl:
+      name: Kifl
+      what: "the town the Manchester column was sent towards, about 32.22 N 44.37 E"
+      note: "Taken back by the British, 14 October 1920"
+      basis: sourced
+    kufa:
+      name: Kufa
+      what: "the second garrison shut in, about 32.03 N 44.40 E"
+      note: "Garrison relieved, 17 October 1920"
+      rank: 1
+      basis: sourced
+    najaf:
+      name: Najaf
+      what: "the centre of the revolt, about 32.00 N 44.34 E"
+      note: "The centre of the revolt"
+      basis: sourced
+  unmarked:
+    San Remo: "In Italy, named for the mandate given there."
+    the Rustumiyya canal: "The card of the battle stands on it, and it is a station of the route."
+    the Euphrates: "The land of the insurgents lies along it."
+    Karbala: "The north end of the insurgents' land. The page has its seven icons."
+    Samawa: "The south end of the insurgents' land. The page has its seven icons."
+maysalun:
+  bbox: [34.6, 32.9, 38.4, 36.7]
+  zones: [france-occupied-1920-02, syria-1920-03, britain-mandates-1920-04, turkey-1920-07, britain-1918]
+  routes:
+    - id: goybet-1920-damascus
+      family: france
+      stations: [the Beqaa Valley, Maysalun, Damascus]
+      passage: "Lawson, Maysalun: from Shtura and Zahiya to Khan Maysalun, then Damascus"
+      basis: reconstruction
+      why: "Lawson gives the start at Shtura and Zahiya, the camp at Khan Maysalun and the entry into Damascus, and does
+        not name the valley. The French stood in the Beqaa Valley, between Beirut and Damascus, by claim 050.81. That
+        the march began there is inferred."
+  markers:
+    beirut-1920:
+      name: Beirut
+      what: "the seat of the French command, about 33.89 N 35.50 E"
+      basis: sourced
+    maysalun:
+      name: Maysalun
+      what: "the pass west of Damascus, under the card of the battle, about 33.59 N 36.06 E"
+      note: "The French beat the Syrian force, 24 July 1920"
+      basis: sourced
+    damascus-july-1920:
+      name: Damascus
+      what: "Faisal's capital, about 33.51 N 36.29 E"
+      note: "The French enter, 25 July 1920"
+      rank: 1
+      basis: sourced
+    aleppo-1920:
+      name: Aleppo
+      what: "the town in the north that a second French force took, about 36.20 N 37.16 E"
+      note: "Taken by a French force from the north, July 1920"
+      basis: sourced
+  unmarked:
+    Syria: "The land of Faisal shows it."
+    Cilicia: "Named for the war that ended there, at the north edge of the frame."
+    the Beqaa Valley: "The start of the route shows it."
+    Lebanon: "The land round Beirut, which the zone shows."
+    San Remo: "In Italy, named for the mandate given there."
+sevres:
+  bbox: [24.6, 34.0, 46.0, 42.6]
+  zones: [turkey-1920-08, greece-1920-08, greece-occupied-1920-07, allies-occupied-1920-08, armenia-1920-08,
+    kurdistan-1920-08, france-occupied-1920-07, italy-occupied-1920-08, britain-mandates-1920-04, bulgaria-1919-11,
+    britain-1918, italy-1919-09, czechoslovakia-1920-07, romania-1920-06, yugoslavia-1920-06, poland-1920-08,
+    soviet-1920-08, other-states-1918]
+  routes: []
+  markers:
+    constantinople-1920:
+      name: Constantinople
+      what: "the capital, which stays Turkish, about 41.01 N 28.98 E"
+      note: "Stays Turkish by the treaty"
+      rank: 2
+      basis: sourced
+    straits-zone:
+      name: the Straits
+      what: "the zone under international control, marked at the Dardanelles, about 40.20 N 26.40 E"
+      note: "Open to all ships, under international control"
+      basis: sourced
+    eastern-thrace-1920:
+      name: Eastern Thrace
+      what: "the land given to Greece up to Chatalja, about 41.40 N 27.10 E"
+      note: "To Greece, up to the lines of Chatalja"
+      rank: 1
+      basis: sourced
+    smyrna-1920:
+      name: Smyrna
+      what: "the town under Greek administration, about 38.42 N 27.14 E"
+      note: "Under Greek administration for five years"
+      basis: sourced
+    armenia-sevres:
+      name: Armenia
+      what: "the land promised to Armenia, marked at Erzurum, about 39.90 N 41.27 E"
+      note: "Independent, with a border still to be drawn"
+      basis: reconstruction
+      why: "The treaty names the four provinces and leaves the line to the American president. The marker stands at
+        Erzurum, the chief town of one of them."
+    kurdistan-sevres:
+      name: the Kurds
+      what: "the land that was to have its own government, about 37.80 N 41.30 E"
+      note: "Own government, independence perhaps later"
+      basis: reconstruction
+      why: "The treaty gives a land south of Armenia and north of Syria and Mesopotamia, and no centre of it. The
+        marker stands inside the zone of the map design."
+    ankara-1920:
+      name: Ankara
+      what: "the seat of the government that rejected the treaty, about 39.93 N 32.86 E"
+      note: "The Ankara government rejects the treaty"
+      basis: sourced
+  unmarked:
+    San Remo: "In Italy, named for the terms settled there."
+    Sèvres: "The town lies by Paris, far outside a frame that shows the lands of the treaty."
+    Chatalja: "The edge of Eastern Thrace shows the line."
+    Erzurum: "One of the four provinces promised to Armenia, under its marker."
+    Trabzon: "One of the four provinces promised to Armenia."
+    Van: "One of the four provinces promised to Armenia."
+    Bitlis: "One of the four provinces promised to Armenia."
+    Cilicia: "The land of the French shows it."
+    Anatolia: "The whole land in the frame."
+    the Hejaz: "South of the frame."
+    Syria: "The land of the French shows it."
+    Palestine: "The British mandate shows it."
+    Mesopotamia: "The British mandate shows it."
+warsaw:
+  bbox: [18.8, 50.9, 29.2, 55.5]
+  zones: [poland-1920-08, soviet-1920-08, germany-1920-07, lithuania-1919-01, undecided-1920-07, hungary-1920-06,
+    czechoslovakia-1920-07, romania-1920-06, estonia-1919-02, latvia-1920-03]
+  routes:
+    - id: soviet-north-1920-wkra
+      family: soviet
+      stations: [the Avuta, Vilna, Grodno, the Wkra]
+      passage: "Kruszyński, section 5; Battle of Warsaw (1920) in Wikipedia, First phase"
+      basis: reconstruction
+      why: "The files give the start on the Avuta, the days of Vilna and Grodno, and the 4th Army with the cavalry
+        corps over the Wkra before the battle. That one wing went by all four, and the road between, is inferred."
+    - id: soviet-16th-army-1920-warsaw
+      family: soviet
+      stations: [the Berezina, Minsk, Brest-Litovsk, Warsaw]
+      passage: "Kruszyński, section 5; Battle of Warsaw (1920) in Wikipedia, First phase"
+      basis: reconstruction
+      why: "The 16th Army took Brest-Litovsk and stood before Warsaw on 12 August. That it came through Minsk from the
+        Berezina is inferred from its place in the line. The route ends at the front east of the bridgehead, on the
+        edge of soviet-1920-08, and does not enter the city."
+  markers:
+    warsaw-august-1920:
+      name: Warsaw
+      what: "the city, with the Polish 1st Army in the bridgehead east of it, about 52.23 N 21.01 E"
+      note: "The Polish 1st Army holds the bridgehead east of the city"
+      rank: 2
+      basis: sourced
+    modlin:
+      name: Modlin
+      what: "the fortress of the Polish 5th Army, about 52.43 N 20.68 E"
+      note: "The Polish 5th Army stands here, 12 August 1920"
+      basis: sourced
+    wieprz:
+      name: the Wieprz
+      what: "the river behind which the striking force gathers, marked near Dęblin, about 51.55 N 22.05 E"
+      note: "Piłsudski gathers his striking force behind the river"
+      basis: sourced
+    minsk-1920:
+      name: Minsk
+      what: "taken by the Red Army, about 53.90 N 27.56 E"
+      note: "Taken by the Red Army, 11 July 1920"
+      basis: sourced
+    vilna-july-1920:
+      name: Vilna
+      what: "taken by the Red Army, about 54.69 N 25.28 E"
+      note: "Taken by the Red Army, 14 July 1920"
+      basis: sourced
+    brest-litovsk-1920:
+      name: Brest-Litovsk
+      what: "taken by the Red Army, about 52.10 N 23.69 E"
+      note: "Taken by the Red Army, about 1 August 1920"
+      basis: sourced
+  unmarked:
+    Grodno: "A station of the northern route. The page has its seven icons."
+    the Berezina: "The start of a route shows it."
+    the Avuta: "The start of a route shows it."
+    the Vistula: "The river runs through Warsaw and Modlin, and needs no icon."
+    the Wkra: "The end of the northern route shows it."
+    Dęblin: "The marker of the Wieprz stands near it."
+    Lublin: "Named as the place the 3rd Army covers."
+    Lwów: "South of the frame, where another Soviet army fights."
+    Płock: "The aim of the Soviet 4th Army, not reached by the evening of the page."
+    Puławy: "The headquarters south of the Wieprz, close to its marker."

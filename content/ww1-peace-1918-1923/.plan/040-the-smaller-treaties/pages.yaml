@@ -1,0 +1,56 @@
+- id: over-the-tisza
+  title: "Over the Tisza"
+  date: "20 July – 4 August 1919"
+  when: "1919-07-20"
+  until: "1919-08-04"
+  tells: "The Hungarian Red Army crosses the Tisza at Tokaj, Szolnok and Szentes and is thrown back within a week. The Romanians cross in their turn, Béla Kun's republic falls, and on 4 August the Romanian army marches into Budapest."
+  rests_on: ["040.1", "040.2", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.19", "040.20", "040.21", "040.22"]
+  markers: [tokaj-july-1919, szolnok-july-1919, szentes-july-1919, tisza-river-1919, budapest-august-1919]
+  battles:
+    - { id: tisza-july-1919, phases: false }
+- id: saint-germain
+  title: "The Treaty of Saint-Germain"
+  date: "10 September 1919"
+  when: "1919-09-10"
+  tells: "Austria signs its peace. Bohemia and Moravia go to Czechoslovakia, western Galicia to Poland, Bukovina to Romania, South Tyrol and Trieste to Italy, Lower Styria to the Kingdom of Serbs, Croats and Slovenes. What is left is a small state that may not join Germany. It is promised the west of Hungary, and a vote is to settle the land around Klagenfurt."
+  rests_on: ["040.24", "040.25", "040.26", "040.27", "040.28", "040.29", "040.30", "040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39"]
+  markers: [vienna-september-1919, prague-september-1919, brenner-pass-1919, trieste-1919, klagenfurt-1919, sopron-1919, maribor-1919]
+  battles: []
+- id: bermondt-at-riga
+  title: "Bermondt at the Gates of Riga"
+  date: "8 October – 11 November 1919"
+  when: "1919-10-08"
+  until: "1919-11-11"
+  tells: "Bermondt's army of Germans and Russians attacks Riga from Jelgava and takes the west bank of the Daugava. The Latvians hold the river with the help of British ships and Estonian armoured trains, and beat him on 11 November. A line tells how Yudenich's march on Petrograd fails in the same weeks."
+  rests_on: ["040.40", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46", "040.47", "040.48", "040.49", "040.50", "040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58", "040.59"]
+  markers: [riga-october-1919, jelgava-october-1919, daugava-1919, daugavgriva-1919]
+  battles:
+    - { id: riga-november-1919, phases: false }
+- id: neuilly
+  title: "The Treaty of Neuilly"
+  date: "27 November 1919"
+  when: "1919-11-27"
+  tells: "Bulgaria signs its peace. It gives up Western Thrace, and with it its coast on the Aegean, and hands Strumica, Tsaribrod and other strips of its western border to the Kingdom of Serbs, Croats and Slovenes. Southern Dobruja goes back to Romania."
+  rests_on: ["040.60", "040.61", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.71", "040.72", "040.73"]
+  markers: [sofia-1919, dedeagach-1919, strumica-1919, tsaribrod-1919, bosilegrad-1919]
+  battles: []
+- id: daugavpils
+  title: "Daugavpils"
+  date: "3 – 5 January 1920"
+  when: "1920-01-03"
+  until: "1920-02-02"
+  tells: "Poles and Latvians take Daugavpils from the Red Army in deep frost, and the town goes to Latvia. A line tells of the treaty of Tartu of 2 February, in which Soviet Russia recognises Estonia."
+  rests_on: ["040.74", "040.75", "040.76", "040.77", "040.78", "040.79", "040.80", "040.81", "040.82", "040.83", "040.84", "040.85", "040.86", "040.87", "040.88", "040.89", "040.116", "040.117"]
+  markers: [daugavpils-january-1920, daugava-1920, riga-january-1920, tartu-february-1920]
+  battles:
+    - { id: daugavpils-1920, phases: false }
+- id: marash
+  title: "The French Driven from Marash"
+  date: "21 January – 10 February 1920"
+  when: "1920-01-21"
+  until: "1920-02-10"
+  tells: "Turkish nationalists rise against the French garrison of Marash and besiege it in the town. A relief column breaks through, and then the French march out by night and leave the town. Thousands of Armenians are killed in the town and on the retreat. A line tells of the siege of Aintab, which follows."
+  rests_on: ["040.90", "040.91", "040.92", "040.93", "040.94", "040.95", "040.96", "040.97", "040.98", "040.99", "040.100", "040.101", "040.102", "040.103", "040.104", "040.105", "040.106", "040.107", "040.108", "040.109", "040.110", "040.111", "040.112", "040.113", "040.114"]
+  markers: [marash-january-1920, aintab-1920, adana-1920, islahiye-1920]
+  battles:
+    - { id: marash-1920, phases: false }

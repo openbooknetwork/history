@@ -1,0 +1,72 @@
+- id: prague-october-1918
+  title: "An Empire Comes Apart"
+  date: "28 – 31 October 1918"
+  when: "1918-10-28"
+  until: "1918-10-31"
+  tells: >-
+    On 28 October the National Council in Prague takes over the administration, and the Czechoslovak Republic is
+    proclaimed. In the next three days the rest of Austria-Hungary follows: on 29 October the parliament in Zagreb
+    breaks with the Habsburg state, and on 29 or 30 October the Slovaks declare for one state with the Czechs; by 31
+    October a National Council has taken power in Budapest, and revolution has reached Vienna. The map shows the empire
+    and the states that now claim its land, with no border agreed between them.
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.70"]
+  markers: [prague-1918, vienna-1918, budapest-1918, zagreb-1918, turciansky-svaty-martin-1918]
+  battles: []
+- id: lwow-november-1918
+  title: "The Fight for Lwów"
+  date: "1 – 22 November 1918"
+  when: "1918-11-01"
+  until: "1918-11-23"
+  tells: >-
+    On 1 November Ukrainian soldiers take the main buildings of Lwów and make it the capital of a West Ukrainian
+    state. Poles in the west of the city take up arms, and the two sides fight street by street until a truce on 18
+    November. Polish reinforcements from Przemyśl arrive by rail on 20 November and attack the next day, and in the
+    night of 21 to 22 November the Ukrainian troops leave the city. The country around it stays in Ukrainian hands.
+    After the Polish entry Jews of the city are robbed and killed, told in a line, with the range of the counts and
+    who counted.
+  rests_on: ["010.10", "010.12", "010.13", "010.14", "010.15", "010.16", "010.17", "010.18", "010.19", "010.20",
+    "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29", "010.30", "010.69"]
+  markers: [lwow-city-1918, przemysl-1918]
+  battles: [{ id: lwow-1918, phases: false }]
+- id: the-armistice-terms
+  title: "What the Armistice Demands"
+  date: "11 November – December 1918"
+  when: "1918-11-11"
+  until: "1918-12"
+  tells: >-
+    The armistice of 11 November makes Germany leave the land west of the Rhine, and hand over guns, locomotives and
+    submarines, while the blockade goes on. The German fleet sails to the Firth of Forth, where it is met on 21
+    November, and from there to Scapa Flow, where it is held. From 1 December Allied armies occupy the land up to the
+    Rhine, with bridgeheads across it at Cologne, Koblenz and Mainz. It is a truce and no peace: the borders are left
+    to a conference.
+  rests_on: ["010.31", "010.32", "010.33", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40",
+    "010.41", "010.42", "010.43"]
+  markers: [wilhelmshaven-1918, firth-of-forth-1918, scapa-flow-1918, cologne-1918, koblenz-1918, mainz-1918]
+  battles: []
+- id: belgrade-and-alba-iulia
+  title: "Two Unions in One Day"
+  date: "1 December 1918"
+  when: "1918-12-01"
+  tells: >-
+    On 1 December the South Slavs of the fallen empire join Serbia, and the Kingdom of Serbs, Croats and Slovenes is
+    proclaimed in Belgrade under Prince Regent Alexander. On the same day an assembly of Romanians at Alba Iulia votes
+    to join Transylvania, and the lands beside it, to Romania. The map shows the land each of the two holds or
+    claims, before any treaty has given it, and the coast that Italy has occupied.
+  rests_on: ["010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50", "010.51", "010.52", "010.53",
+    "010.71", "010.72", "010.73", "010.75", "010.76", "010.77", "010.78", "010.79"]
+  markers: [belgrade-1918, alba-iulia-1918, bucharest-1918, trieste-1918]
+  battles: []
+- id: the-rising-in-poznan
+  title: "Greater Poland Rises"
+  date: "27 December 1918 – 16 February 1919"
+  when: "1918-12-27"
+  until: "1919-02-16"
+  tells: >-
+    On 27 December, the day after the pianist Paderewski reaches Poznań and stirs the city, its Poles rise against
+    German rule. The rising spreads to the towns around, and the Poles take most of the province. The renewal of the
+    armistice on 16 February 1919 makes the Germans stop their attacks and sets a line that their troops may not
+    cross.
+  rests_on: ["010.54", "010.55", "010.56", "010.57", "010.58", "010.59", "010.60", "010.61", "010.62", "010.63",
+    "010.64", "010.65", "010.66", "010.67"]
+  markers: [poznan-1918, inowroclaw-1919, szubin-1919]
+  battles: [{ id: greater-poland-1918, phases: false }]

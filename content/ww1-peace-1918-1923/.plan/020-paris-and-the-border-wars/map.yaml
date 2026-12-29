@@ -1,0 +1,238 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id. The point of a marker is the
+# "about N E" of its `what`. A page of several days shows the land as its last day leaves it.
+the-peace-conference-opens:
+  bbox: [-5.0, 43.0, 32.0, 59.0]
+  zones: [france-1918-11, britain-1918, germany-1919-01, italy-1918-10, italy-occupied-1918-11, austria-1918-11,
+    hungary-1918-12, czechoslovakia-1918-10, poland-1919-01, romania-1918-12, yugoslavia-1918-12, bulgaria-1918-10,
+    greece-1918-10, turkey-1918-10, ukraine-1918-11-22, soviet-1919-01, estonia-1919-01, lithuania-1919-01,
+    finland-1918, denmark-1918, belgium-1918, other-states-1918]
+  markers:
+    paris-1919:
+      name: Paris
+      what: "the seat of the conference; about 48.86 N 2.35 E"
+      note: "The peace conference opens, 18 January 1919"
+      basis: sourced
+    berlin-1919:
+      name: Berlin
+      what: "where the Spartacist rising was put down; about 52.52 N 13.40 E"
+      note: "The Spartacist rising is put down, January 1919"
+      basis: sourced
+  unmarked:
+    Versailles: "where the German Empire was proclaimed in 1871, a name in the text; it stands beside Paris"
+    Europe: "the whole frame"
+the-coal-of-cieszyn:
+  bbox: [18.1, 49.5, 19.05, 50.0]
+  zones: [czechoslovakia-1919-01, poland-1919-01-27, germany-1919-01]
+  routes:
+    - id: czechoslovaks-1919-bohumin
+      family: czechoslovakia
+      stations: [Moravská Ostrava, Bohumín, Fryštát]
+      passage: "Kołakowski 2012, pp. 200 to 201: the troops gathered by Moravská Ostrava, the station of Bohumín, and Fryštát in the night of 23 to 24 January"
+      basis: sourced
+      why: "The northern group. The line between the towns follows the railway where the cartographer can."
+    - id: czechoslovaks-1919-cieszyn
+      family: czechoslovakia
+      stations: [Frýdek, Cieszyn, Skoczów]
+      passage: "Kołakowski 2012, pp. 202 to 207: the troops moved to Dobrá by Frýdek, the entry into Cieszyn on 27 January, and the attack towards Skoczów from 28 to 30 January"
+      basis: reconstruction
+      why: "Kołakowski has the attack on Cieszyn come from three sides, one of them from Dobrá by Frýdek. The one line stands for it, since the troops who entered the town first came from the west. It ends just west of Skoczów, which was never taken."
+  markers:
+    cieszyn-january-1919:
+      name: Cieszyn
+      what: "the chief town of the duchy, which waits under the battle card; about 49.75 N 18.63 E"
+      note: "The Czechoslovaks enter without a fight, 27 January 1919"
+      basis: sourced
+      rank: 1
+    bohumin:
+      name: Bohumín
+      what: "the railway junction taken on the first day; about 49.90 N 18.36 E"
+      note: "Taken after a fight at the station, 23 January 1919"
+      basis: sourced
+    karvina:
+      name: Karviná
+      what: "the centre of the coalfield; about 49.85 N 18.54 E"
+      note: "The Poles leave the coalfield by 24 January 1919"
+      basis: sourced
+    skoczow:
+      name: Skoczów
+      what: "the town on the upper Vistula the Poles held; about 49.80 N 18.79 E"
+      note: "The Poles hold the town, 28 to 30 January 1919"
+      basis: sourced
+  unmarked:
+    Slovakia: "the land the railway leads to; the zone shows it"
+    the Vistula: "the river line of the Poles; the map shows it at Skoczów"
+    the Jablunkov Pass: "the way of the railway to Slovakia, a name in the text"
+    Jablunkov: "the south end of the railway, a name in the text"
+    the Olza: "the river of the later border, a name in the text"
+    Paris: "where the conference sits, outside the frame"
+    Prague: "the seat of the Czechoslovak government, outside the frame"
+    Warsaw: "the seat of the Polish parliament, outside the frame"
+    the duchy of Cieszyn: "the land of the whole page, which the edge of the two zones divides"
+the-railway-at-valga:
+  bbox: [23.3, 56.7, 28.7, 59.6]
+  zones: [estonia-1919-02, soviet-1919-02, lithuania-1919-01, finland-1918, germany-1919-01]
+  routes:
+    - id: estonians-1919-valga
+      family: estonia
+      stations: [Tartu, Paju, Valga]
+      passage: "Maide 1933, part IV, \"Valga vallutamine 1. veebruaril\": the order to go down the railway from Tartu to Valga, Paju on 31 January, and Valga on 1 February"
+      basis: sourced
+      why: "The Finnish volunteers went the same way in the same group, so the one route stands for both. It follows the railway where the cartographer can."
+  markers:
+    paju:
+      name: Paju
+      what: "the manor on the railway from Tartu, just before Valga, which waits under the battle card; about 57.82 N 26.10 E"
+      note: "Estonians and Finns storm the manor, 31 January 1919"
+      basis: reconstruction
+      why: "Maide calls the manor the last position before Valga, on the attack down the railway from Tartu. No file read gives its coordinates, so the point is the village of the name."
+      rank: 2
+    valga:
+      name: Valga
+      what: "the railway junction; about 57.78 N 26.05 E"
+      note: "The Estonians enter without a fight, 1 February 1919"
+      basis: sourced
+      rank: 1
+    narva:
+      name: Narva
+      what: "about 59.38 N 28.19 E"
+      note: "Won back from the Red Army, 18 January 1919"
+      basis: sourced
+    tartu:
+      name: Tartu
+      what: "where the attack on Valga set out; about 58.38 N 26.72 E"
+      note: "Won back from the Red Army, 14 January 1919"
+      basis: sourced
+    riga-january-1919:
+      name: Riga
+      what: "about 56.95 N 24.11 E"
+      note: "Taken by the Red Army, 3 January 1919"
+      basis: sourced
+  unmarked:
+    the Baltic: "the sea the lands are named for; the map shows it"
+    Võru: "the other town of the order of 28 January, a name in the text"
+the-vyx-note:
+  bbox: [18.3, 45.7, 23.7, 48.4]
+  zones: [hungary-1919-03, romania-1919-03, yugoslavia-1918-12, czechoslovakia-1919-02, poland-1919-02,
+    ukraine-1918-11-22, bulgaria-1918-10, germany-1919-01]
+  markers:
+    budapest-march-1919:
+      name: Budapest
+      what: "where the note was handed over and the government fell; about 47.50 N 19.04 E"
+      note: "Béla Kun's soviet republic takes over, 21 March 1919"
+      basis: sourced
+    arad:
+      name: Arad
+      what: "a town of the new Romanian line; about 46.18 N 21.32 E"
+      note: "To be under Romanian occupation, by the Vyx Note"
+      basis: sourced
+    oradea:
+      name: Oradea
+      what: "a town of the new Romanian line; about 47.06 N 21.93 E"
+      note: "To be under Romanian occupation, by the Vyx Note"
+      basis: sourced
+    satu-mare:
+      name: Satu Mare
+      what: "a town of the new Romanian line; about 47.79 N 22.88 E"
+      note: "To be under Romanian occupation, by the Vyx Note"
+      basis: sourced
+    debrecen-march-1919:
+      name: Debrecen
+      what: "a town of the neutral zone; about 47.53 N 21.63 E"
+      note: "To lie in the neutral zone, by the Vyx Note"
+      basis: sourced
+    szeged-march-1919:
+      name: Szeged
+      what: "a town of the neutral zone; about 46.25 N 20.15 E"
+      note: "To lie in the neutral zone, by the Vyx Note"
+      basis: sourced
+  unmarked:
+    Paris: "where the line was decided, outside the frame"
+    the Tisza: "the river the Hungarian troops were to go back to, almost; the map shows it"
+    Carei: "a fourth town of the line, between Oradea and Satu Mare; it has its marker on the next page"
+    Vásárosnamény: "the north end of the neutral zone, a name in the text"
+the-romanians-reach-the-tisza:
+  bbox: [19.4, 45.9, 23.4, 48.3]
+  zones: [romania-1919-05, romania-occupied-1919-05, hungary-1919-05-21, yugoslavia-1918-12,
+    czechoslovakia-1919-02, poland-1919-04-21, ukraine-1918-11-22]
+  routes:
+    - id: romanians-1919-debrecen
+      family: romania
+      stations: [Carei, Debrecen, Tiszafüred]
+      passage: "Suba 2009, pp. 106 to 108: Carei by 20 April and Debrecen on 23 April; Gulyás 2021, pp. 37 to 38: the bridgehead of Tiszafüred on 1 May"
+      basis: reconstruction
+      why: "The sources give the towns and their days, not which troops went from one to the next. The line joins the towns in the order they fell."
+    - id: romanians-1919-szolnok
+      family: romania
+      stations: [Csucsa, Oradea, Szolnok]
+      passage: "Suba 2009, pp. 106 to 108, and Noane 2024, part V: down the valley from Csucsa to Oradea, 20 April; Gulyás 2021, pp. 37 to 38: the bridgehead of Szolnok on 1 May"
+      basis: reconstruction
+      why: "The way to Oradea is sourced. From there to Szolnok the sources give the days and not the troops, so the line joins the towns."
+  markers:
+    carei:
+      name: Carei
+      what: "a town of the line of the Vyx Note; about 47.68 N 22.47 E"
+      note: "In Romanian hands by 20 April 1919"
+      basis: sourced
+    oradea-april-1919:
+      name: Oradea
+      what: "a town of the line of the Vyx Note; about 47.06 N 21.93 E"
+      note: "The Romanians enter, 20 April 1919"
+      basis: sourced
+    debrecen:
+      name: Debrecen
+      what: "beyond the line of the note; about 47.53 N 21.63 E"
+      note: "The Romanians enter, 23 April 1919"
+      basis: sourced
+    bekescsaba:
+      name: Békéscsaba
+      what: "in the south of the plain; about 46.68 N 21.10 E"
+      note: "The Romanians enter, 26 April 1919"
+      basis: sourced
+    szolnok-april-1919:
+      name: Szolnok
+      what: "the bridgehead on the Tisza; about 47.17 N 20.20 E"
+      note: "The bridgehead falls to the Romanians, 1 May 1919"
+      basis: sourced
+  unmarked:
+    the Tisza: "the river where the advance ends; the map and the edge of the zones show it"
+    Transylvania: "the land the attack came from; the Romanian zone shows it"
+    Satu Mare: "north of Carei on the same line; it has its marker on the page before"
+    Tiszafüred: "a bridgehead on the Tisza, at the end of a route"
+    Csucsa: "the south end of the Hungarian line, at the start of a route"
+    Szeged: "where the Romanian line on the river ended in the south, a name in the text"
+    Budapest: "named for Smuts and as the goal the conference did not allow, a name in the text"
+    the Maros: "the line Kun asked for, a name in the text"
+pilsudski-takes-vilna:
+  bbox: [23.0, 52.8, 27.6, 55.6]
+  zones: [poland-1919-04-21, soviet-1919-04-21, lithuania-1919-01, landeswehr-1919-04, germany-1919-01]
+  routes:
+    - id: belina-1919-vilna
+      family: poland
+      stations: [the front near Lida, Vilna]
+      passage: "Wróbel 2024: the cavalry sets out on 16 April, with the infantry behind it, and reaches Vilna before dawn on 19 April"
+      basis: reconstruction
+      why: "Wróbel has the cavalry start from the village of Myto, about 100 kilometres from Vilna, and the article on the offensive puts the front near Lida. The line passes west of the town, which was still in Soviet hands on 16 April."
+  markers:
+    vilna-april-1919:
+      name: Vilna
+      what: "the city, which waits under the battle card; about 54.69 N 25.28 E"
+      note: "The Poles enter on 19 April and hold it on 21 April 1919"
+      basis: sourced
+      rank: 1
+    lida:
+      name: Lida
+      what: "the railway junction on the way to Vilna; about 53.89 N 25.30 E"
+      note: "Taken by the Poles, 17 April 1919"
+      basis: sourced
+    navahrudak:
+      name: Navahrudak
+      what: "about 53.60 N 25.83 E"
+      note: "Taken by the Poles, 18 April 1919"
+      basis: sourced
+    baranovichi:
+      name: Baranovichi
+      what: "about 53.13 N 26.02 E"
+      note: "Taken by the Poles, 19 April 1919"
+      basis: sourced
+  unmarked:
+    Paris: "where the commission sat, outside the frame"

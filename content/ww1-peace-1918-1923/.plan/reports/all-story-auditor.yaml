@@ -1,0 +1,64 @@
+task: audit-story
+round: 3
+read_in_round_3:
+  - {page: the-romanians-reach-the-tisza, verdict: "Miskolc is Hungarian on 1 May 1919 and the hole round it is gone (claim 030.33). Passes."}
+  - {page: landeswehr-takes-riga, verdict: "The land east and north-east of Riga is Soviet again. Passes."}
+  - {page: "kiev, sevres", verdict: "The Crimea is in no zone until the Whites leave it (claim 050.141). Passes."}
+  - {page: smyrna-burns, verdict: "The marker says 13 or 14 September 1922 (claim 070.48). Passes."}
+  - "Zones compared by shape with those of round 2: beside the new soviet-1919-05-22, eight Soviet zones of 1920 lost the Crimea, and the seven older Soviet zones lost a sliver by the Strait of Kerch. No other zone moved by more than a trace."
+  - "Fifteen pages captured in the dark theme and five in the light one. The other pages were not captured again."
+  - "Round 3 fixed nothing and sent nothing back. The lists of fixes below are of round 1."
+fixed:
+  - producer: "texts 050"
+    count: 2
+    pages: [the-iraqi-revolt, maysalun]
+    what: "Three disputed dates (claims 050.45, 050.59, 050.65) were told as settled. Each now has a note with the other date."
+sent_back: []
+plan_faults_open: []
+plan_faults_of_round_1:   # four are put right; the frame of colonies-shared-out stays, by the ruling in decisions.md
+  - file: .plan/030-versailles/map.yaml
+    page: colonies-shared-out
+    fault: "The bbox [-177, -47, 179, 58] leaves only three of the seven markers in view at 390x780: New Guinea, the Pacific, Samoa and Shandong fall outside, and the text turns on them."
+    against: "The page's own text, and the capture at 390x780."
+    proposed: "bbox [8, -45, 190, 50]. Fitted on the live map, it shows all seven. Not tested: whether harita check accepts a longitude over 180."
+  - file: .plan/070-from-sevres-to-lausanne/map.yaml
+    page: smyrna-burns
+    fault: "Line 143, marker armenian-quarter, says the fire begins on 13 September 1922. This settles claim 070.48, which the text leaves at 13 or 14 September."
+    against: "Claim 070.48"
+    proposed: "The fire begins here, 13 or 14 September 1922"
+  - file: .plan/map-design.yaml
+    page: the-romanians-reach-the-tisza
+    fault: "hungary-1919-05 starts on 1 May 1919 without Miskolc, but czechoslovakia-1919-05, which holds it, starts on 2 May. The map shows a blank hole round the town."
+    against: "Claim 030.33: the Czechoslovaks enter Miskolc on 2 May."
+    proposed: "Keep Miskolc in the Hungarian zone until 2 May."
+  - file: .plan/map-design.yaml
+    page: landeswehr-takes-riga
+    fault: "soviet-1919-05, from 22 May 1919, leaves the land east and north-east of Riga, with Cesis and Valmiera, blank. The Soviet zone before it holds that land."
+    against: "The page's own text, which has the Red Army there."
+    proposed: "Split the zone by date: it runs to 7 August, after the land changed hands."
+  - file: ".plan/map-design.yaml and .plan/rough-zones.yaml (part coast-ukraine)"
+    page: [kiev, sevres]
+    fault: "The Soviet zones of 1920 (soviet-1920-03, -08, -08-26) include the Crimea, which Wrangel held from the spring to the autumn."
+    against: "Croll, text line 1027 (April 1920); Harington, text lines 4690 to 4709 (he leaves in the autumn)."
+    proposed: "Take the Crimea out of the Soviet zones until the autumn of 1920."
+unresolved:
+  - {page: the-rising-in-poznan, question: "Who fired first."}
+  - {page: landing-at-smyrna, question: "Who fired first on 15 May 1919."}
+  - {page: marash, question: "Who fired first."}
+  - {page: smyrna-burns, question: "Who lit the fire, and whether it began on 13 or 14 September 1922."}
+  - {page: warsaw, question: "Who made the plan of the counter-attack."}
+  - {page: the-iraqi-revolt, question: "Arrest on 30 June or 1 July; Kufa relieved on 17 or 18 October."}
+  - {page: maysalun, question: "Ultimatum on 14 or 9 July; the count of the Syrian dead."}
+  - {page: cesis, question: "Who held the land south-east of Riga, south of the Daugava, in June 1919. It is blank on the map, and Soviet in May. The edge is inferred in the plan (soviet-1919-05)."}
+  - build: "harita build --strict fails only on images the store lacks (HTTP 404), as the story is not uploaded. harita build --strict --no-store passes."
+not_done:
+  - "names.md was not read."
+  - "Captures show alt text in place of images. The images were judged from small copies of their files beside their captions, not on the pages."
+  - "Light theme looked at on seven pages, one a section."
+notes:
+  - "The card of the battle of Warsaw has no image."
+  - "In the build's own folder dist/, which git ignores, the strict build left its output."
+unclear: []
+files_changed:
+  - content/ww1-peace-1918-1923/pages/050-warsaw/040-the-iraqi-revolt/text/en.md
+  - content/ww1-peace-1918-1923/pages/050-warsaw/050-maysalun/text/en.md

@@ -1,0 +1,21 @@
+lnglat: [36.93, 37.58]
+name: "Battle of Marash"
+date: "21 January – 10 February 1920"
+result: "Turkish victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Marash
+images: [marash-ruins-1920]
+default_language: en
+families:
+  turkey: { color: "#6f153f", color_dark: "#d72d7c" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Turkish nationalists"
+    color: turkey
+    commanders: ["Arslan Bey", "Kılıç Ali"]
+    strength: "About 500 on the roads and 1,500 to 2,000 in the town*"
+    casualties: "200 killed and 500 wounded, or 4,500 killed*"
+  - name: "France"
+    color: france
+    commanders: ["General Quérette", "Robert Normand"]
+    strength: "About 3,000 or 4,500 to 5,000 in the garrison*"
+    casualties: "About 800 or 1,200*"

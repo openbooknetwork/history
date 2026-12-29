@@ -1,0 +1,19 @@
+lnglat: [20.95, 47.1]
+name: "Romanian Advance to the Tisza"
+date: "16 April – 1 May 1919"
+result: "Romanian victory"
+source: https://en.wikipedia.org/wiki/Hungarian–Romanian_War
+images: [romanian-troops-hungary-1919]
+default_language: en
+families:
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  hungary: { color: "#3d7a2a", color_dark: "#7cc160" }
+sides:
+  - name: "Romania"
+    color: romania
+    commanders: ["Gheorghe Mărdărescu", "Traian Moșoiu"]
+    strength: "64 infantry battalions, 28 cavalry squadrons and 48 batteries*"
+  - name: "Hungarian soviet republic"
+    color: hungary
+    commanders: ["Vilmos Böhm", "Aurél Stromfeld"]
+    strength: "34 battalions and 16 batteries*"

@@ -1,0 +1,30 @@
+lnglat: [25.275, 57.313]
+name: "Battle of Cēsis"
+date: "19–23 June 1919"
+result: "Estonian and Latvian victory"
+source: https://en.wikipedia.org/wiki/Battle_of_C%C4%93sis_(1919)
+images: [estonian-armoured-train-1919]
+default_language: en
+families:
+  estonia: { color: "#0f6f80", color_dark: "#55b9c9" }
+  latvia: { color: "#8c2f39", color_dark: "#d9707c" }
+  landeswehr: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Estonians and Latvians"
+    color: estonia
+    commanders: []
+    strength: "7,000 with 32 guns and three armoured trains*"
+    forces:
+      - name: "Estonia"
+        color: estonia
+        commanders: ["Johan Laidoner"]
+        casualties: "110 killed, 405 wounded or missing*"
+      - name: "Latvia"
+        color: latvia
+        commanders: []
+        casualties: "13 killed, 43 wounded*"
+  - name: "Landeswehr and Iron Division"
+    color: landeswehr
+    commanders: ["Rüdiger von der Goltz"]
+    strength: "About 9,000 with 66 guns*"
+    casualties: "65 killed and 15 missing in the Landeswehr; those of the Iron Division are not known*"

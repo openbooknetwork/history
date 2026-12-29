@@ -1,0 +1,20 @@
+lnglat: [36.06, 33.59]
+name: "Battle of Maysalun"
+date: "24 July 1920"
+result: "French victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Maysalun
+images: [yusuf-al-azma]
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  syria: { color: "#3f8f4f", color_dark: "#82cf90" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Henri Gouraud", "Mariano Goybet"]
+    casualties: "42 killed*"
+  - name: "Syria"
+    color: syria
+    commanders: ["Yusuf al-Azma"]
+    strength: "About 600 regulars and 2,000 volunteers*"
+    casualties: "About 400 killed, or about 150*"

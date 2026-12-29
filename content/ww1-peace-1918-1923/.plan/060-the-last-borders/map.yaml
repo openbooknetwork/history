@@ -1,0 +1,377 @@
+# map.yaml of section 060: the cartographer and the map auditor read it. By page id. A number such as 060.10 is a
+# claim of .plan/research/060.yaml. The colour named in `what` is the family of the state that holds the place.
+the-niemen:
+  bbox: [22.3, 51.8, 27.6, 55.0]
+  zones: [poland-1920-08-26, soviet-1920-08-26, lithuania-1920-08, latvia-1920-03, germany-1920-07, undecided-1920-07]
+  routes:
+    - id: polish-north-1920-lida
+      family: poland
+      stations: ["Suwałki", "Druskininkai", "Lida"]
+      passage: "Balkelis, the battle of the Niemen (lines 815 to 833); Wikipedia, \"Battle of the Niemen River\",\
+        \ the section Battle"
+      basis: reconstruction
+      why: "Both name Druskininkai and Lida. The start in the Suwałki region is taken at the town. Balkelis turns\
+        \ the main force from Druskininkai on Grodno: the line shows the way round behind it."
+  markers:
+    grodno:
+      name: "Grodno"
+      what: "the town on the Niemen that the Poles attack from the front; its marker waits under the card. In the\
+        \ poland colour"
+      note: "The Poles take it on 26 or 27 September 1920"
+      basis: sourced
+      why: "060.4 gives the attack, 060.6 the two days of its fall."
+    suwalki-september-1920:
+      name: "Suwałki"
+      what: "the region where the northern force breaks through the Lithuanians. In the lithuania colour"
+      note: "The northern force starts here, 22 September 1920"
+      basis: reconstruction
+      why: "060.3 and 060.5 name the Suwałki region and not the town as the start; the marker stands on the town."
+    druskininkai:
+      name: "Druskininkai"
+      what: "the town the northern force takes from the Lithuanians on its way round. In the poland colour"
+      note: "Taken from the Lithuanians, 22 or 23 September 1920"
+      basis: sourced
+      why: "060.5; the two sources differ by a day."
+    lida-september-1920:
+      name: "Lida"
+      what: "the town behind the Soviet armies that the northern force reaches. In the poland colour"
+      note: "The Poles stand behind the Soviet line, 28 September 1920"
+      basis: sourced
+      why: "060.7."
+    pinsk:
+      name: "Pinsk"
+      what: "the town in the south that the Poles take in the last days of the month. In the poland colour"
+      note: "The Poles take it at the end of September 1920"
+      basis: sourced
+      why: "060.8."
+    niemen-river:
+      name: "the Niemen"
+      what: "the river of the new Soviet line, by Grodno; a point on the river upstream of the town. In the soviet\
+        \ colour"
+      note: "The Soviet line after the retreat from Warsaw"
+      basis: reconstruction
+      why: "060.2 names the river as the line; the point on it is chosen for the label."
+  unmarked:
+    Warsaw: "where the armies come from; the pages before show it"
+    Polesia: "the marshes at the southern end of the line, a name in the text"
+    the Szczara: "the southern half of the Soviet line, carried by the edge of the zones"
+    Riga: "the armistice of 12 October is signed outside the frame; a later page marks the town"
+    Minsk: "entered for a few days in the middle of October; a later page marks it"
+kars-and-alexandropol:
+  bbox: [41.3, 39.3, 45.2, 41.4]
+  zones: [turkey-1920-09, armenia-1920-09, soviet-1920-08-26, other-states-1918]
+  routes:
+    - id: turkish-east-1920-alexandropol
+      family: turkey
+      stations: ["Sarikamish", "Kars", "Alexandropol"]
+      passage: "Somakian, the attack of the autumn of 1920 (lines 10229 and 10285 to 10294); Kılıç gives 29 September\
+        \ and 30 October (line 737)"
+      basis: sourced
+      why: "The three towns are given with their days in 060.19, 060.21 and 060.25. No source leads to the roads between\
+        \ them, so the line is drawn from town to town."
+  markers:
+    kars-town:
+      name: "Kars"
+      what: "the main fortress of Armenia; its marker waits under the card. In the turkey colour"
+      note: "Given up to the Turkish army, 30 October 1920"
+      basis: sourced
+      why: "060.21 and 060.22."
+    sarikamis:
+      name: "Sarikamish"
+      what: "the first town the attack reaches, left by the Armenians. In the turkey colour"
+      note: "Turkish troops enter it, 29 September 1920"
+      basis: sourced
+      why: "060.19."
+    alexandropol:
+      name: "Alexandropol"
+      what: "the town occupied under the armistice, where the peace is signed. In the turkey colour"
+      note: "The peace is signed, night of 2 to 3 December 1920"
+      basis: sourced
+      why: "060.25 and 060.27."
+    yerevan:
+      name: "Yerevan"
+      what: "the capital of Armenia, where the government gives up power. In the soviet colour"
+      note: "Power passes to a Soviet government, 2 December 1920"
+      basis: sourced
+      why: "060.28."
+    igdir:
+      name: "Iğdır"
+      what: "the town in the south that the Armenians lose. In the turkey colour"
+      note: "The Armenians lose it in October 1920"
+      basis: sourced
+      why: "060.20; the day is in dispute, so the note gives the month."
+    ardahan:
+      name: "Ardahan"
+      what: "the town and district given up by the treaty. In the turkey colour"
+      note: "Given up by the treaty of December 1920"
+      basis: sourced
+      why: "060.26."
+  unmarked:
+    Anatolia: "the land the zone of Turkey shows"
+    Ankara: "the seat of the government, far to the west of the frame"
+    Sèvres: "the treaty, not the town"
+    Erzurum: "where the captives were driven; west of the frame"
+    Mount Ararat: "given up with Surmalu; the marker of Iğdır stands beside it"
+    Surmalu: "the district of Iğdır, which has the marker"
+zeligowski-takes-vilna:
+  bbox: [22.4, 53.6, 26.4, 55.6]
+  zones: [poland-1920-09, lithuania-1920-10, central-lithuania-1920-10, soviet-1920-09, latvia-1920-03, germany-1920-07,
+    undecided-1920-07]
+  routes:
+    - id: zeligowski-1920-vilna
+      family: poland
+      stations: ["Lida", "Vilna"]
+      passage: "Balkelis, \"Żeligowski's Mutiny\" (from line 989); Fabisz, the march of 8 October (from line 678)"
+      basis: reconstruction
+      why: "Balkelis has the force move along the railway from Lida to Vilna. Fabisz has it start 50 kilometres from\
+        \ the city, in several columns 20 kilometres wide: one line along the railway stands for them all."
+  markers:
+    vilna-october-1920:
+      name: "Vilna"
+      what: "the city Żeligowski takes; its marker waits under the card. In the central-lithuania colour"
+      note: "Żeligowski enters it on the afternoon of 9 October 1920"
+      basis: sourced
+      why: "060.38."
+    suwalki:
+      name: "Suwałki"
+      what: "where Poland and Lithuania sign the agreement on a line. In the poland colour"
+      note: "A line is agreed here, 7 October 1920"
+      basis: sourced
+      why: "060.35."
+    kaunas:
+      name: "Kaunas"
+      what: "the seat of the Lithuanian government, where the truce is signed. In the lithuania colour"
+      note: "The truce is signed here, 29 November 1920"
+      basis: sourced
+      why: "060.44."
+    giedraiciai:
+      name: "Giedraičiai"
+      what: "the town near which the Lithuanians stop the advance. In the lithuania colour"
+      note: "The Lithuanians stop the advance, 19 – 21 November 1920"
+      basis: sourced
+      why: "060.43 has Giedraičiai and Širvintos; the marker stands on the first."
+  unmarked:
+    Warsaw: "outside the frame"
+    Bastuny: "the end of the agreed line; a name in the text"
+    Širvintos: "named with Giedraičiai, about 20 kilometres away, which has the marker"
+    Lida: "the route starts there; the page of the Niemen marks it"
+carinthia-votes:
+  bbox: [12.9, 46.2, 15.7, 47.2]
+  zones: [austria-1920-06, yugoslavia-1920-06, italy-1919-09, undecided-1920-07, italy-occupied-1920-09, germany-1920-07,
+    czechoslovakia-1920-07]
+  markers:
+    klagenfurt-1920:
+      name: "Klagenfurt"
+      what: "the town in zone B, where no vote is held as zone A chose Austria. In the austria colour"
+      note: "No vote is held here, as the south chose Austria"
+      basis: sourced
+      why: "060.48."
+    southern-carinthia:
+      name: "Carinthia"
+      what: "zone A, the southern zone of the vote; a point in the middle of it, south-east of Klagenfurt. In the\
+        \ austria colour"
+      note: "The southern zone votes for Austria, 10 October 1920"
+      basis: reconstruction
+      why: "060.46 gives the zone and not a place in it: the marker stands in the middle of the southern zone."
+  unmarked:
+    Schleswig: "one line in the text, far outside the frame"
+    Allenstein: "one line in the text, far outside the frame"
+    East Prussia: "one line in the text, with Allenstein"
+    Belgrade: "outside the frame"
+    Paris: "outside the frame"
+rapallo-and-fiume:
+  bbox: [8.8, 42.3, 18.0, 46.6]
+  zones: [italy-1920-11, yugoslavia-1920-11, undecided-1920-11, austria-1920-11, hungary-1920-06, germany-1920-07,
+    czechoslovakia-1920-07, poland-1920-09, france-1918-11, allies-occupied-1920-08, other-states-1918]
+  markers:
+    rapallo:
+      name: "Rapallo"
+      what: "the town on the Italian coast where the treaty is signed. In the italy colour"
+      note: "Italy and Yugoslavia sign here, 12 November 1920"
+      basis: sourced
+      why: "060.57."
+    fiume:
+      name: "Fiume"
+      what: "the town D'Annunzio holds and the treaty makes a free state. In the undecided colour"
+      note: "The Italian army attacks it, 24 December 1920"
+      basis: sourced
+      why: "060.60 and 060.64."
+      rank: 2
+    istria:
+      name: "Istria"
+      what: "the peninsula the treaty gives to Italy; a point in its middle. In the italy colour"
+      note: "Italy gets it by the treaty"
+      basis: sourced
+      why: "060.58."
+    gorizia:
+      name: "Gorizia"
+      what: "the town the treaty gives to Italy. In the italy colour"
+      note: "Italy gets it by the treaty"
+      basis: sourced
+      why: "060.58."
+    zara:
+      name: "Zara"
+      what: "the one town of the Dalmatian coast that Italy gets. In the italy colour"
+      note: "Italy gets the town alone, not the coast"
+      basis: sourced
+      why: "060.58 and 060.59."
+    dalmatia:
+      name: "Dalmatia"
+      what: "the coast that stays with Yugoslavia; a point on the middle of the coast. In the yugoslavia colour"
+      note: "Yugoslavia keeps all of it but Zara and a few islands"
+      basis: sourced
+      why: "060.59."
+  unmarked:
+    the Adriatic: "the sea of the whole page, a name in the text"
+    Trieste: "Italian already since the treaty with Austria, beside Istria and Gorizia"
+    Cherso: "one of the islands, named in the text alone"
+    Lussino: "as Cherso"
+    Lagosta: "as Cherso"
+    Pelagosa: "as Cherso"
+the-peace-of-riga:
+  bbox: [18.5, 48.0, 31.5, 57.2]
+  zones: [poland-1921-03, soviet-1921-03, central-lithuania-1920-10, lithuania-1920-10, latvia-1920-03, germany-1920-07,
+    undecided-1920-11, czechoslovakia-1920-07, romania-1920-06, austria-1920-11, hungary-1920-06, yugoslavia-1920-11,
+    italy-1920-11, bulgaria-1919-11, greece-1920-08, turkey-1921-02, estonia-1919-02, finland-1918, other-states-1918]
+  markers:
+    riga-march-1921:
+      name: "Riga"
+      what: "the capital of Latvia, where the peace is signed. In the latvia colour"
+      note: "Poland and the Soviet side sign here, 18 March 1921"
+      basis: sourced
+      why: "060.67."
+    minsk-march-1921:
+      name: "Minsk"
+      what: "the city Poland leaves to the Soviets. In the soviet colour"
+      note: "Left to the Soviets, near the new border"
+      basis: sourced
+      why: "060.71."
+    western-belarus:
+      name: "Belarus"
+      what: "the western half of Belarus, which goes to Poland; a point between Grodno and Minsk, west of the border.\
+        \ In the poland colour"
+      note: "The western half goes to Poland"
+      basis: reconstruction
+      why: "060.70 gives the division and no place: the marker stands in the middle of the Polish half."
+    volhynia:
+      name: "Volhynia"
+      what: "the land most of which goes to Poland; a point in its west. In the poland colour"
+      note: "Most of it goes to Poland"
+      basis: sourced
+      why: "060.72."
+    eastern-galicia:
+      name: "eastern Galicia"
+      what: "the land the Soviet side gives up its claim to; a point east of Lwów. In the poland colour"
+      note: "The Soviet side leaves it to Poland"
+      basis: sourced
+      why: "060.72."
+  unmarked:
+    Vilna: "the zone of Central Lithuania shows it, and an earlier page has its event"
+    Kiev: "the campaign of 1920, told in an earlier page"
+    the Curzon Line: "a line on paper; no claim gives its course, so the text gives the distance alone"
+the-second-inonu:
+  bbox: [28.7, 38.4, 31.1, 40.5]
+  zones: [turkey-1921-02, greece-occupied-1920-08, greece-1920-08, allies-occupied-1921-03]
+  routes:
+    - id: greek-north-1921-inonu
+      family: greece
+      stations: ["Bursa", "Bozüyük", "Metristepe"]
+      passage: "Toynbee, \"The Military Stalemate\" (from line 11166); the chapter of Sofuoğlu and Bilgin for Metristepe\
+        \ (from line 887)"
+      basis: reconstruction
+      why: "Toynbee has the northern force start from Bursa, and marches back to it through Bozüyük; the way out is\
+        \ taken to be the same road."
+    - id: greek-south-1921-afyonkarahisar
+      family: greece
+      stations: ["Uşak", "Afyonkarahisar"]
+      passage: "Toynbee, \"The Military Stalemate\" (from line 11166)"
+      basis: sourced
+      why: "Toynbee gives the start and the town taken; the road between is not named, so the line runs from town\
+        \ to town."
+  markers:
+    inonu-town:
+      name: "İnönü"
+      what: "the town the battle is named after; its marker waits under the card. In the turkey colour"
+      note: "İsmet holds the heights here, March 1921"
+      basis: sourced
+      why: "060.79 and 060.83."
+    metristepe:
+      name: "Metristepe"
+      what: "the height near İnönü that changes hands. In the turkey colour"
+      note: "The Greeks take it for a time; İsmet attacks on 31 March"
+      basis: sourced
+      why: "060.78 and 060.79; the day the Greeks took it is in dispute."
+      rank: 1
+    bozuyuk:
+      name: "Bozüyük"
+      what: "the town that burns as the Greeks go back. In the greece colour"
+      note: "The town burns as the Greeks go back, 1 April 1921"
+      basis: sourced
+      why: "060.87; the note names no one, and the text gives the dispute."
+    bursa:
+      name: "Bursa"
+      what: "the start of the northern force, Greek since 8 July 1920. In the greece colour"
+      note: "The northern Greek force starts here, 23 March 1921"
+      basis: sourced
+      why: "060.76 and 060.106."
+    usak:
+      name: "Uşak"
+      what: "the start of the southern force, Greek since August 1920. In the greece colour"
+      note: "The southern Greek force starts here, 23 March 1921"
+      basis: sourced
+      why: "060.76 and 060.107."
+    afyonkarahisar-march-1921:
+      name: "Afyonkarahisar"
+      what: "the town the southern force takes and leaves again. In the turkey colour"
+      note: "The Greeks take it in March 1921, then leave it"
+      basis: sourced
+      why: "060.77."
+  unmarked:
+    Ankara: "the seat of the government; outside the frame"
+    Sèvres: "the treaty, not the town"
+    Bilecik: "named with Bozüyük among the burned towns"
+    Söğüt: "as Bilecik"
+    London: "outside the frame"
+    Athens: "outside the frame"
+the-annaberg:
+  bbox: [17.2, 49.9, 19.5, 51.0]
+  zones: [undecided-1920-11, poland-occupied-1921-05, germany-1920-07, poland-1921-03, czechoslovakia-1920-07]
+  routes:
+    - id: german-1921-annaberg
+      family: germany
+      stations: ["Krappitz", "the Annaberg"]
+      passage: "Kaczmarek, the attack of 21 May (from line 474); Wikipedia, \"Battle of Annaberg\", the section Battle"
+      basis: reconstruction
+      why: "Kaczmarek has the Germans cross the Oder and come up to the hill; Wikipedia alone brings the battalions\
+        \ of Oberland to Krappitz. The line joins the two."
+  markers:
+    annaberg-hill:
+      name: "the Annaberg"
+      what: "the hill above the Oder; its marker waits under the card. In the germany colour"
+      note: "German troops storm the hill, 21 May 1921"
+      basis: sourced
+      why: "060.92."
+    oder-river:
+      name: "the Oder"
+      what: "the river the insurgents reached and the Germans crossed; a point on it south of Krappitz. In the germany\
+        \ colour"
+      note: "The insurgents stand on its east bank in May 1921"
+      basis: reconstruction
+      why: "060.91 and 060.92 name the river; the point on it is chosen for the label."
+    krappitz:
+      name: "Krappitz"
+      what: "the town on the Oder where the battalions of Oberland gather. In the germany colour"
+      note: "Oberland gathers here, 19 – 20 May 1921"
+      basis: sourced
+      why: "060.93, from Wikipedia alone."
+    kattowitz:
+      name: "Kattowitz"
+      what: "the town of the industrial district, given to Poland in October. In the poland colour"
+      note: "Goes to Poland by the decision of 20 October 1921"
+      basis: sourced
+      why: "060.100 and 060.101."
+  unmarked:
+    Paris: "outside the frame"
+    Upper Silesia: "the zone under vote carries it"
+    Silesia: "as Upper Silesia"
+    Versailles: "the treaty, not the town"

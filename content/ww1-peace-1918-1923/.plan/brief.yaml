@@ -1,0 +1,78 @@
+form: 2
+max_pages: 50
+sections:
+  - number: "010"
+    id: the-empires-fall
+    years: "October – December 1918"
+    first: "1918-10-28"
+    last: "1918-12"
+    pages: 5
+    battles:
+      - {id: lwow-1918, name: "Lwów", phases: false}
+      - {id: greater-poland-1918, name: "the Greater Poland uprising", phases: false}
+  - number: "020"
+    id: paris-and-the-border-wars
+    years: "January – April 1919"
+    first: "1919-01-18"
+    last: "1919-04-19"
+    pages: 6
+    battles:
+      - {id: cieszyn-1919, name: "Cieszyn", phases: false}
+      - {id: paju-1919, name: "Paju", phases: false}
+      - {id: tisza-april-1919, name: "the Romanian advance to the Tisza", phases: false}
+      - {id: vilna-1919, name: "the Vilna offensive", phases: false}
+  - number: "030"
+    id: versailles
+    years: "May – June 1919"
+    first: "1919-05-07"
+    last: "1919-06-28"
+    pages: 8
+    battles:
+      - {id: smyrna-1919, name: "the landing at Smyrna", phases: false}
+      - {id: kosice-1919, name: "the Hungarian campaign in the north", phases: false}
+      - {id: riga-may-1919, name: "Riga, May 1919", phases: false}
+      - {id: chortkiv-1919, name: "the Chortkiv offensive", phases: false}
+      - {id: cesis-1919, name: "Cēsis", phases: false}
+  - number: "040"
+    id: the-smaller-treaties
+    years: "July 1919 – January 1920"
+    first: "1919-07-20"
+    last: "1920-01-21"
+    pages: 6
+    battles:
+      - {id: tisza-july-1919, name: "the Hungarian attack on the Tisza", phases: false}
+      - {id: riga-november-1919, name: "Riga, autumn 1919", phases: false}
+      - {id: daugavpils-1920, name: "Daugavpils", phases: false}
+      - {id: marash-1920, name: "Marash", phases: false}
+  - number: "050"
+    id: warsaw
+    years: "April – August 1920"
+    first: "1920-04-19"
+    last: "1920-08-12"
+    pages: 10
+    battles:
+      - {id: kiev-1920, name: "the Kiev offensive", phases: false}
+      - {id: iraq-1920, name: "the Iraqi revolt", phases: false}
+      - {id: maysalun-1920, name: "Maysalun", phases: false}
+      - {id: warsaw-1920, name: "Warsaw", phases: true, phase_pages: 3}
+  - number: "060"
+    id: the-last-borders
+    years: "September 1920 – May 1921"
+    first: "1920-09-20"
+    last: "1921-05-21"
+    pages: 8
+    battles:
+      - {id: niemen-1920, name: "the Niemen", phases: false}
+      - {id: kars-1920, name: "Kars", phases: false}
+      - {id: vilna-1920, name: "Vilna, October 1920", phases: false}
+      - {id: inonu-1921, name: "the Second Battle of İnönü", phases: false}
+      - {id: annaberg-1921, name: "Annaberg", phases: false}
+  - number: "070"
+    id: from-sevres-to-lausanne
+    years: "August 1921 – July 1923"
+    first: "1921-08-23"
+    last: "1923-07-24"
+    pages: 6
+    battles:
+      - {id: sakarya-1921, name: "the Sakarya", phases: false}
+      - {id: dumlupinar-1922, name: "Dumlupınar", phases: false}

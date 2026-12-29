@@ -1,0 +1,19 @@
+lnglat: [18.63, 49.75]
+name: "Seven-Day War"
+date: "23 – 30 January 1919"
+result: "Czechoslovak advance stopped before Skoczów; armistice in February 1919"
+source: https://en.wikipedia.org/wiki/Polish–Czechoslovak_War
+images: [czechoslovak-troops-cieszyn-1919]
+default_language: en
+families:
+  czechoslovakia: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+sides:
+  - name: "Czechoslovakia"
+    color: czechoslovakia
+    commanders: ["Josef Šnejdárek"]
+    strength: "About 14,000 to 16,000 men planned*"
+  - name: "Poland"
+    color: poland
+    commanders: ["Franciszek Latinik"]
+    strength: "1,285 infantry and four guns on 23 January, about 4,800 men by the night of 30 January*"

@@ -1,0 +1,105 @@
+- id: tisza-july-1919
+  page: over-the-tisza
+  phases: false
+  name: "Battle of the Tisza"
+  date: "20 – 30 July 1919"
+  site: "the land east of the Tisza, near Karcag"
+  sides:
+    - name: "Hungary"
+      family: hungary
+      commanders: ["Jenő Landler"]
+      strength: "About 36,000 rifles (Hungarian history)"
+      strength_claims: ["040.5"]
+    - name: "Romania"
+      family: romania
+      commanders: ["Gheorghe Mărdărescu"]
+      strength: "About 75,000 on the Tisza, with about 20,000 in reserve (Hungarian history)"
+      strength_claims: ["040.6"]
+  outcome: "Romanian victory"
+- id: riga-november-1919
+  page: bermondt-at-riga
+  phases: false
+  name: "Bermondt's Attack on Riga"
+  date: "8 October – 11 November 1919"
+  site: "Riga"
+  sides:
+    - name: "Latvia and its helpers"
+      family: latvia
+      commanders: []
+      forces:
+        - name: "Latvian army"
+          family: latvia
+          commanders: ["Dāvids Sīmansons", "Jānis Balodis"]
+          casualties: "About 600 (Gade)"
+          casualties_claims: ["040.53"]
+        - name: "British warships"
+          family: britain
+          commanders: []
+        - name: "Estonian armoured trains"
+          family: estonia
+          commanders: []
+          strength: "Two trains (Jēkabsons)"
+          strength_claims: ["040.49"]
+    - name: "West Russian Volunteer Army"
+      family: landeswehr
+      commanders: ["Pavel Bermondt-Avalov"]
+      strength: "Probably under 50,000 (Rettig)"
+      strength_claims: ["040.43"]
+      casualties: "About 2,000 (Gade)"
+      casualties_claims: ["040.53"]
+  outcome: "Latvian victory"
+- id: daugavpils-1920
+  page: daugavpils
+  phases: false
+  name: "Battle of Daugavpils"
+  date: "3 – 5 January 1920"
+  site: "Daugavpils"
+  sides:
+    - name: "Poland and Latvia"
+      family: poland
+      commanders: ["Edward Rydz-Śmigły"]
+      forces:
+        - name: "Polish army"
+          family: poland
+          commanders: []
+          strength: "31,260 foot in two divisions (Jēkabsons)"
+          strength_claims: ["040.81"]
+          casualties: "53 killed and 186 wounded in two regiments (Jēkabsons)"
+          casualties_claims: ["040.83"]
+        - name: "Latvian army"
+          family: latvia
+          commanders: ["Jānis Puriņš"]
+          strength: "5,800 (Jēkabsons)"
+          strength_claims: ["040.81"]
+          casualties: "1 killed and 25 wounded on 3 January (Jēkabsons)"
+          casualties_claims: ["040.83"]
+    - name: "Soviet Russia"
+      family: soviet
+      commanders: ["August Kork"]
+      strength: "7,700 foot against the Poles in Latgale (Jēkabsons)"
+      strength_claims: ["040.82"]
+      casualties: "About 800 killed, wounded and taken on 3 January (Jēkabsons)"
+      casualties_claims: ["040.84"]
+  outcome: "Polish and Latvian victory"
+- id: marash-1920
+  page: marash
+  phases: false
+  name: "Battle of Marash"
+  date: "21 January – 10 February 1920"
+  site: "Marash"
+  sides:
+    - name: "Turkish nationalists"
+      family: turkey
+      commanders: ["Arslan Bey", "Kılıç Ali"]
+      strength: "About 500 on the roads and 1,500 to 2,000 in the town (Turkish official history)"
+      strength_claims: ["040.96"]
+      casualties: "200 killed and 500 wounded (Turkish official history), or 4,500 killed (Kerr)"
+      casualties_claims: ["040.111"]
+    - name: "France"
+      family: france
+      commanders: ["General Quérette", "Robert Normand"]
+      strength: "About 3,000 (Chambers) or 4,500 to 5,000 (Turkish official history) in the garrison"
+      strength_claims: ["040.95"]
+      casualties: "About 800 (Chambers) or 1,200 (Kerr)"
+      casualties_claims: ["040.110"]
+  outcome: "Turkish victory"

@@ -512,6 +512,13 @@ def test_an_initial_is_no_shared_name(tmp_path, monkeypatch):
     assert initials(tmp_path, monkeypatch, {"010-j": "Santa Anna reads the plan J. Wallace rides.\n"}) == []
 
 
+def test_a_month_is_no_shared_name(tmp_path, monkeypatch):
+    """A commander called August must not have every date in August reported as his bare first name."""
+    table = INITIALS_NAMES + "| August Kork; Kork | commander of the 15th Army | 010 | |\n"
+    monkeypatch.setitem(globals(), "INITIALS_NAMES", table)
+    assert initials(tmp_path, monkeypatch, {"010-date": "Santa Anna waits until 14 August.\n"}) == []
+
+
 def test_a_shared_name_beside_initials_still_reports(tmp_path, monkeypatch):
     """ "Thomas" alone is still asked for the words that tell who it is, and a sentence still ends at an initial
     that no name of names.md runs over: "Green" opens the second one and tells nothing of the first. """

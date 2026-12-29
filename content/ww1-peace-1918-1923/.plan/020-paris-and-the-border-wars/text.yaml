@@ -1,0 +1,259 @@
+# text.yaml of section 020: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "January – April 1919"
+  opens: >-
+    The empires of Germany and Austria-Hungary have fallen, and the armistice of 11 November 1918 holds in the west.
+    Czechoslovakia, Poland, Greater Romania and the Kingdom of Serbs, Croats and Slovenes stand on land that no treaty
+    has given them. The Poles hold Lwów and most of the province of Poznań. In the east the Red Army is moving west
+    behind the leaving Germans. The reader has been told all of this in section 010, and has not yet met the peace
+    conference, the duchy of Cieszyn, the Baltic states or the soviet republic in Hungary.
+  introduces: ["Raymond Poincaré", "Gustav Noske", "Rosa Luxemburg", "Karl Liebknecht", "Robert Lansing", "the duchy of Cieszyn",
+    "Bohumín", "Karviná", "Skoczów", "Josef Šnejdárek", "Franciszek Latinik", "Estonia", "Finland", "Latvia", "Narva", "Tartu",
+    "Riga", "Valga", "Paju", "Julius Kuperjanov", "Hans Kalm", "Colonel Vyx", "Béla Kun", "Sándor Garbai",
+    "the Hungarian soviet republic", "Satu Mare", "Carei", "Oradea", "Arad", "Debrecen", "Szeged", "Jan Smuts", "Gheorghe Mărdărescu",
+    "Traian Moșoiu", "Vilmos Böhm", "Aurél Stromfeld", "Békéscsaba", "Szolnok", "the Tisza", "Lithuania", "Vilna", "Lida", "Navahrudak",
+    "Baranovichi", "Józef Piłsudski", "Władysław Belina-Prażmowski", "Edward Rydz-Śmigły"]
+  hands_on: >-
+    The conference is at work in Paris, and Germany has not yet seen its terms. In Cieszyn a temporary line gives
+    Czechoslovakia the coal and Poland the town, and the duchy waits for a final ruling. Estonia is clear of the Red
+    Army as far as Valga, and Riga is still in Soviet hands. The Romanians stand on the Tisza, and the soviet republic
+    of Béla Kun holds Budapest with a broken army. The Poles hold Vilna, which Lithuania claims. None of these lines is
+    settled by a treaty.
+  left_out:
+    - event: "The numbers of men at the manor of Paju itself (020.40)"
+      why: "The claim is ruled drop: Wikipedia alone gives them. The page has the strength of the whole group before Valga."
+    - event: "The wish of Piłsudski to hold Vilna before the diplomats in Paris could rule on it (020.74)"
+      why: "The claim is ruled drop: Wikipedia alone gives the motive. The border of the commission of 10 April shows what was at stake."
+pages:
+  the-peace-conference-opens:
+    account: >-
+      On Saturday 18 January 1919 the French president, Raymond Poincaré, opens the peace conference in Paris (020.1).
+      It is the day on which the German Empire was proclaimed at Versailles in 1871; one historian says that the day was
+      not chosen for that, since the Italian delegates had come late, and the page may leave this out. About thirty
+      countries take part (020.2). The five great powers, the United States, Britain, France, Italy and Japan, keep the
+      main questions in their own hands (020.3). Two great states have no seat. Germany is not heard, and its delegation is
+      asked to Paris only at the end of April (020.5). Russia has no seat either, and of the peoples of its old
+      empire only Poland has one (020.4). The conference meets while Germany is in unrest: in Berlin the Spartacist
+      rising, a rising of the far left, has just been put down by Freikorps under the Social Democrat Gustav Noske
+      (020.6, 020.7), and the communist leaders Rosa Luxemburg and Karl Liebknecht have been murdered (020.8). The page
+      explains "Freikorps" once, as units of volunteers, many of them former soldiers. The change of the map is
+      still to come: the new states stand on land that no treaty has given them, and they fight over it. The Allied
+      statesmen warn the peoples of central and eastern Europe not to take by force what they claim (020.10), and the
+      American secretary of state, Robert Lansing, writes on 22 January that the great war seems to have split up into
+      many little wars (020.9). The page ends on that thought, and the next five pages tell four of these wars and a
+      change of government.
+    files:
+      - { file: ".references/web.archive.org-clopedia.1914-1918-online.net-article-the-paris-peace-conference-and-its-consequences.txt", read: "from the start to the great powers and the lesser delegations, about lines 30 to 60" }
+      - { file: ".references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-versailles-treaty-of.txt", read: "the opening of the conference and the German delegation, from line 25" }
+      - { file: ".references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-freikorps.txt", read: "Operation" }
+      - { file: ".wikipedia/Spartacist_uprising.wiki", read: "Uprising; Murders of Rosa Luxemburg and Karl Liebknecht" }
+    disputes:
+      - { claim: "020.2", how: "the body says about thirty countries, and a note gives 32 in Sharp and 29 in Suppan" }
+      - { claim: "020.7", how: "the body says that the rising has just been put down and gives no days, which Wikipedia alone has" }
+      - { claim: "020.10", how: "the body gives the warning to January and no day" }
+    sources:
+      - "Alan Sharp, \"The Paris Peace Conference and its Consequences\", 1914-1918-online"
+      - "Susanne Brandt, \"Versailles, Treaty of\", 1914-1918-online"
+      - "Mattheis Bucholtz, \"Freikorps\", 1914-1918-online"
+      - "Arnold Suppan, \"Saint-Germain and Trianon, 1919-1920\", West Bohemian Historical Review 2020/1"
+      - "H. W. V. Temperley (ed.), A History of the Peace Conference of Paris, vol. 1 (1920)"
+      - "Kirsteen Davina Croll, Soviet-Polish relations, 1919-1921, doctoral thesis, Glasgow (2008)"
+      - "Thomazena Dixon, The Teschen Question at the Paris Peace Conference, 1919-1920, MSc thesis, North Texas State University (1971)"
+      - "Wikipedia, \"Spartacist uprising\""
+    images:
+      - { name: peace-conference-opening-1919, shows: "a session of the peace conference in Paris in January 1919" }
+      - { name: spartacist-rising-berlin-1919, shows: "armed men in the streets of Berlin during the Spartacist rising, January 1919", "on": marker berlin-1919 }
+  the-coal-of-cieszyn:
+    account: >-
+      The duchy of Cieszyn is a small land with two things both neighbours want: the coal round Karviná, and the
+      railway from Bohumín over the Jablunkov Pass to Slovakia (020.11). In November 1918 the local councils split it by
+      nationality, and Prague only tolerates the line (020.12). When the Poles call elections to the parliament in Warsaw
+      in their part for 26 January 1919, the Czechoslovak government decides to attack (020.13, 020.14). On 23 January
+      officers in the uniforms of the Allies, or who gave themselves out for such, tell the Polish commander, Franciszek
+      Latinik, to clear the land within two hours (020.15). The
+      Czechoslovak troops under Josef Šnejdárek attack the same day. They take Bohumín after a fight at the station
+      (020.16), and by the next morning the Poles have left the coalfield (020.17). Latinik gives up Cieszyn on the evening
+      of 26 January, and the Czechoslovaks enter on 27 January without a fight (020.18). He goes back to the upper Vistula.
+      From 28 to 30 January the Poles, now stronger, hold Skoczów and throw back those who cross the river (020.19).
+      The firing ends on an order from Prague, with the western powers pressing (020.20). Both sides are told
+      plainly for the prisoners who were killed or died (020.29). The change of the map: the
+      Czechoslovaks hold the land to the Vistula, an armistice follows in the first days of February (020.21, 020.22), and
+      the conference sends a mission (020.23). Its temporary line leaves the coal and the railway north of Cieszyn to
+      Czechoslovakia, and the railway south of the town to Poland (020.24). One closing sentence looks ahead: on
+      28 July 1920 the duchy is divided along the Olza, the old town to Poland, the coal and the whole
+      railway to Czechoslovakia (020.92). The map draws the land as it stood after 27 January.
+    files:
+      - { file: ".references/bazhum.muzhp.pl-supskie-studia-historyczne-2012-tom-18-slupskie-studia-historyczne-r2012-t18-s195-209.txt", read: "pp. 197 to 209, the attack by the day, in Polish" }
+      - { file: ".references/archive.org-download-historyofpeaceco04temp-historyofpeaceco04temp-djvu.txt.txt", read: "The Teschen Question, about lines 19180 to 19620" }
+      - { file: ".references/doi.org-10.15452-historica.2020.11.0006.txt", read: "the officers and the ultimatum of 23 January" }
+      - { file: ".references/history.state.gov-historicaldocuments-frus1919Parisv12-d114.txt", read: "the terms of 3 February 1919, whole" }
+    disputes:
+      - { claim: "020.10", how: "the body gives the warning of the Allies no day, if it names it" }
+      - { claim: "020.15", how: "the body says that officers came in the name of the Allies, and a note gives the four of Temperley, the five of Beach, and the Czech officers of Kołakowski" }
+      - { claim: "020.20", how: "the body says that the attack failed before Skoczów and that the western powers pressed for an end, and does not say which of the two decided it" }
+      - { claim: "020.21", how: "the body says the first days of February, and a note gives 3 February in the printed terms and 5 February in Temperley" }
+      - { claim: "020.28", how: "the body gives about 150 dead in all in Kołakowski's count, and a note names the rumour of up to 300 Polish dead in the American reports; the card has no losses" }
+      - { claim: "020.29", how: "the body tells the killing of prisoners and the 39 deaths in the Polish camp by one account, and the figure as what Prague said" }
+    sources:
+      - "Piotr Kołakowski, \"Polsko-czechosłowackie walki o Śląsk Cieszyński w styczniu 1919 roku\", Słupskie Studia Historyczne 18 (2012)"
+      - "H. W. V. Temperley (ed.), A History of the Peace Conference of Paris, vol. 4 (1921)"
+      - "Jim Beach, \"British Military Officers in Teschen 1919\", Historica (2020)"
+      - "Thomazena Dixon, The Teschen Question at the Paris Peace Conference, 1919-1920, MSc thesis, North Texas State University (1971)"
+      - "Foreign Relations of the United States, Paris Peace Conference 1919, vol. 12"
+      - "Wikipedia, \"Polish–Czechoslovak War\""
+    images:
+      - { name: czechoslovak-troops-cieszyn-1919, shows: "Czechoslovak troops in the duchy of Cieszyn, January 1919", "on": card cieszyn-1919 }
+      - { name: karvina-coal-mine, shows: "a coal mine at Karviná in the early twentieth century" }
+  the-railway-at-valga:
+    account: >-
+      The page first looks back. As the Germans leave the Baltic lands, the Red Army follows them. It attacks Narva on
+      28 November 1918 (020.30), takes Valga and Tartu in December (020.32), and enters Riga on 3 January 1919 with its
+      Latvian rifle regiments (020.31). Then the Estonians strike back: they win Tartu on 14 January and Narva on
+      18 January (020.33). Next comes Valga, where the railways meet. On 28 January General Wetzer, a Finn, orders the
+      attack for 30 January on a directive of Johan Laidoner, the Estonian commander-in-chief (020.34). Colonel Hans Kalm
+      leads it, with his own Finnish volunteers and the Tartu partisans of Lieutenant Julius Kuperjanov (020.35). The two
+      sides before Valga are about equal in men, and the Red Army has more guns (020.39). The manor of Paju is the last
+      strong position before the town. The partisans take it on 30 January and lose it in the night (020.36). On
+      31 January they attack again and again over open ground and fail. The broken railway keeps their armoured trains away.
+      In the afternoon a Finnish battalion comes up, and at five the manor is taken in close fighting (020.37) from
+      Latvians and Russians who have guns, armoured trains and an armoured car (020.38). Kuperjanov is wounded and dies on
+      2 February (020.42). The losses are on the card (020.41). On 1 February the Estonians enter Valga without a fight
+      (020.43). The change of the map: the Red Army loses the junction on its line to Riga, and the Estonians have the
+      railway from Tartu to Valga again (020.44). Riga stays Soviet.
+    files:
+      - { file: ".references/ksk.edu.ee-wp-content-uploads-2015-01-4.Pealetungioperatsioonid-1919.txt", read: "Valga vallutamine 1. veebruaril, about lines 1168 to 1400, in Estonian" }
+      - { file: ".references/e-journals.ku.lt-journal-AHUK-article-3018-file-pdf.txt", read: "the advance of the Red Army to Riga, about lines 110 to 150" }
+      - { file: ".wikipedia/Battle_of_Paju.wiki", read: "Background; Battle; Aftermath" }
+      - { file: ".wikipedia/Estonian_War_of_Independence.wiki", read: "Soviet westward offensive; Liberation of Estonian territory" }
+    disputes:
+      - { claim: "020.30", how: "the body gives 28 November as the day of the attack and does not say on which day the town fell" }
+      - { claim: "020.32", how: "the body says December and gives no days, which Wikipedia alone has" }
+      - { claim: "020.33", how: "the body gives 18 January for Narva, and a note gives 19 January in Ericson Wolke" }
+      - { claim: "020.41", how: "the body or a note says that the Red loss is an Estonian count" }
+      - { claim: "020.44", how: "the body says that the line to Riga was lost, and not that it was the only one still working, which Wikipedia alone has" }
+    sources:
+      - "Jaan Maide, Ülevaade Eesti Vabadussõjast 1918-1920, part IV (1933)"
+      - "Valdis Kuzmins, \"The Anti-Soviet Offensive by the German 6th Reserve Corps in the Baltic (March 1919)\", Acta Historica Universitatis Klaipedensis (2024)"
+      - "Jānis Šiliņš, \"A Divided Army: The First Six Months of Building the Latvian Armed Forces\", Acta Historica Universitatis Klaipedensis (2024)"
+      - "Lars Ericson Wolke, \"Idealists or Adventurers? The Swedish volunteers in Estonia in 1919\", Estonian Yearbook of Military History (2021)"
+      - "Wikipedia, \"Battle of Paju\""
+      - "Wikipedia, \"Estonian War of Independence\""
+    images:
+      - { name: battle-of-paju-1919, shows: "the painting of the battle of Paju by Maximilian Maksolly", "on": card paju-1919 }
+      - { name: julius-kuperjanov-1919, shows: "a portrait of Julius Kuperjanov" }
+  the-vyx-note:
+    account: >-
+      On 26 February 1919 the conference decides to move the line between Hungarians and Romanians west and to lay a
+      neutral zone beyond it (020.45). On 19 March Colonel Vyx, head of the French military mission in Budapest, hands the
+      note to Mihály Károlyi, who leads Hungary (020.46). The Romanians may come forward to a line with Satu
+      Mare, Carei, Oradea and Arad (020.47). The neutral zone west of it is to take in Vásárosnamény, Debrecen and
+      Szeged, and the Hungarian troops are to go back almost to the Tisza (020.48). The page explains "demarcation line"
+      once: a line between armies and no frontier. Vyx says just that, but Károlyi tells the public that Hungary cannot
+      accept such frontiers (020.49). His cabinet rejects the note and resigns (020.50). The Social Democrats join with
+      the communists, whose leaders come out of prison on 21 March, and hope for help from Soviet Russia against the
+      Allies (020.52). The same day a soviet government takes over in Budapest, with Sándor Garbai as its head in name and
+      Béla Kun as its leader (020.51). The change of the map stays on paper: the Romanians have not yet come forward to the
+      four towns, and the Hungarian troops have not gone back. So the next move is with the armies. The map draws the front as it stood, and no source gives
+      the exact edge of the neutral zone, so the map marks its towns alone.
+    files:
+      - { file: ".references/archive.org-rty-20of-20Hungary-20in-20the-20revolutions-20of-201918-1919-20-20Rudolf-20Tokes-djvu.txt.txt", read: "The Rise of the Hungarian Soviet Republic, about lines 7150 to 7260" }
+      - { file: ".references/archive.org-download-historyofpeaceco01tempuoft-historyofpeaceco01tempuoft-djvu.txt.txt", read: "sections 14 and 15 on Hungary, about lines 18900 to 18980" }
+      - { file: ".references/mek.oszk.hu-03400-03407-html-439.txt", read: "the last paragraphs, on the decision of 26 February and the note" }
+      - { file: ".references/wbhr.cz-images-issues-WBHR-2020-1.txt", read: "the passage of Suppan on the note and the change of government in Budapest" }
+    disputes:
+      - { claim: "020.46", how: "the body gives 19 March, as the story's rules settle it, and a note gives 20 March in Szász and Suppan and 21 March in Temperley's fourth volume" }
+      - { claim: "020.47", how: "the body says that the districts of the towns come under Romanian occupation, and leaves out that the army was not to enter the towns, which Wikipedia alone has" }
+    sources:
+      - "Rudolf L. Tőkés, Béla Kun and the Hungarian Soviet Republic (1967)"
+      - "H. W. V. Temperley (ed.), A History of the Peace Conference of Paris, vol. 1 (1920)"
+      - "H. W. V. Temperley (ed.), A History of the Peace Conference of Paris, vol. 4 (1921)"
+      - "Zoltán Szász, \"The End of Hungarian Rule in Transylvania\", in History of Transylvania, vol. 3 (2002)"
+      - "Arnold Suppan, \"Saint-Germain and Trianon, 1919-1920\", West Bohemian Historical Review 2020/1"
+      - "\"A Vörös Hadsereg (1919)\", in Magyarország a XX. században, National Széchényi Library"
+    images:
+      - { name: bela-kun-1919, shows: "Béla Kun in 1919" }
+      - { name: soviet-republic-budapest-1919, shows: "a crowd in Budapest at the start of the soviet republic, March 1919", "on": marker budapest-march-1919 }
+  the-romanians-reach-the-tisza:
+    account: >-
+      In April the conference sends General Jan Smuts to Budapest with a line kinder to Hungary. Béla Kun asks instead that
+      the Romanians go back to the Maros, and Smuts leaves without an agreement (020.53). On 16 April the Romanian
+      army attacks out of Transylvania (020.54). General Gheorghe Mărdărescu commands it, and General Traian Moșoiu leads the
+      march on Oradea (020.69). It has 64 battalions of infantry against 34, and about twice the strength of the Hungarians
+      on this front (020.56, 020.57). The weight falls on the Székely Division, 12,000 men on a line of 130 kilometres,
+      the only Hungarian unit ready for battle (020.58). By 20 April the Romanians hold Carei and enter Oradea without a
+      fight in the city (020.91, 020.60). That is about the line of the Vyx Note, and they go on (020.64). They take Debrecen on
+      23 April (020.59) and Békéscsaba on 26 April (020.62). Vilmos Böhm gets the command on the Hungarian side only after the
+      attack has begun, with Aurél Stromfeld as his chief adviser (020.70), and the front goes back in disorder. On 26 April the
+      Székely Division, which has broken with Budapest, lays down its arms (020.61). In the last days of the month
+      Czechoslovak troops come in from the north as well (020.67). On 1 May the bridgeheads of Tiszafüred and Szolnok
+      are stormed, and the Romanians stand on the river (020.62, 020.63, 020.65). Of 73 new Hungarian battalions on all fronts, 28
+      are destroyed or break up (020.66). The change of the map: Romania holds the east bank of the Tisza north of Szeged,
+      far beyond the line it was allowed. The conference stops it there and allows no march on Budapest (020.68). The Red
+      Army of Hungary takes Szolnok back on 3 May, which the page may say in its last line.
+    files:
+      - { file: ".references/mek.oszk.hu-03400-03407-html-440.txt", read: "from the mission of Smuts to the line on the Tisza, lines 12 to 15" }
+      - { file: ".references/mek.oszk.hu-02100-02185-html-56.txt", read: "the attack of 16 April and the forces of both sides, about lines 36 to 45, in Hungarian" }
+      - { file: ".references/mnl.gov.hu-download-file-fid-607787.txt", read: "Gulyás, section 3.2, pp. 37 to 38, about lines 1320 to 1400; the columns of its table are mixed up in the text file, so the days are read in the PDF" }
+      - { file: ".references/real.mtak.hu-207510-1-RTF-XVIevf-19sz-105-113.txt", read: "pp. 106 to 108, the advance by the day, in Hungarian" }
+      - { file: ".references/crisia.mtariicrisurilor.ro-wp-content-uploads-2024-12-Dumitru-Noane.txt", read: "part V, the march on Oradea from the Romanian side, about lines 415 to 480, in Romanian" }
+    disputes:
+      - { claim: "020.54", how: "the body gives 16 April, and a note gives 15 April in Szász" }
+      - { claim: "020.55", how: "the body says that the Romanian attack opens the fighting, and a note says that Noane, on the Romanian side, has Hungarian troops strike first in the night of 16 to 17 April" }
+      - { claim: "020.63", how: "the body says by 1 May, and a note gives 2 May in Révész and the end of April in Temperley" }
+      - { claim: "020.66", how: "the body says that the count is of all the Hungarian fronts together, and the card leaves it out" }
+      - { claim: "020.91", how: "the body says by 20 April, and gives no day for the entry into Carei" }
+    sources:
+      - "Zoltán Szász, \"The Socialist Alternative: A Soviet Republic\", in History of Transylvania, vol. 3 (2002)"
+      - "\"A Vörös Hadsereg (1919)\", in Magyarország a XX. században, National Széchényi Library"
+      - "Tamás Révész, \"A National Army Under the Red Banner? The Mobilisation of the Hungarian Red Army in 1919\", Contemporary European History 31 (2022)"
+      - "László Gulyás, Marcell Tóth and Ferenc Zeman (eds.), Lokális Trianon 1 (2021)"
+      - "János Suba, \"Magyarország területi integritásnak helyreállítása 1919–1920\", Rendvédelem-történeti Füzetek 16/19 (2009)"
+      - "Dumitru Noane, \"Oradea (octombrie 1918 - mai 1919)\", Crisia 54 (2024)"
+      - "Olivér Perczel, \"Bihar megye román megszállása, 1919–1920\", Új Nézőpont 6/4 (2019)"
+      - "H. W. V. Temperley (ed.), A History of the Peace Conference of Paris, vol. 1 (1920)"
+      - "Wikipedia, \"Hungarian–Romanian War\""
+    images:
+      - { name: romanian-troops-hungary-1919, shows: "Romanian troops in eastern Hungary, April or May 1919", "on": card tisza-april-1919 }
+      - { name: traian-mosoiu, shows: "a portrait of General Traian Moșoiu" }
+  pilsudski-takes-vilna:
+    account: >-
+      The Red Army took Vilna on 5 January 1919, after the Germans had left it (020.71). Lithuania claims the city as its historic
+      capital (020.72), and on 10 April the conference's commission on Poland agrees on a border that leaves it outside
+      Poland, on the side of Lithuania (020.73). Six days later the Poles attack, and Józef Piłsudski directs it himself
+      (020.75). Attacks on Lida, Navahrudak and Baranovichi draw the Red Army away, and Lida, taken on 17 April, is the
+      junction the Poles need for their trains (020.76, 020.77). Colonel Władysław Belina-Prażmowski rides ahead with about
+      800 cavalry, and General Edward Rydz-Śmigły follows with the infantry (020.78, 020.84). Before dawn on 19 April the
+      cavalry attacks the city and takes the station. By day it takes the castle hill and Cathedral Square, and in the
+      afternoon the Red Army strikes back (020.80). A captured train fetches the first infantry, which arrives at about eight
+      in the evening (020.81). The main infantry comes in the night of 20 to 21 April, and on 21 April the Red Army leaves
+      (020.83). The Poles lose 33 killed (020.90) and take from about 1,000 to about 1,800 prisoners (020.85). The killing of Jews is told
+      plainly: some 65 in the count of the American mission under Henry Morgenthau, which found that none of them had served with the
+      Bolsheviks; another count has over a hundred; the Polish army said that they had fought against it (020.88).
+      Piłsudski comes on 21 April, and his proclamation, dated the next day, promises the people of the old Grand Duchy of
+      Lithuania that they may settle their own affairs (020.86). The Lithuanians call it an occupation and refuse a
+      federation with Poland (020.87). At the end of April the Red Army tries to come back and is driven off (020.89). The change of the map:
+      Vilna is Polish by force, against the line the commission had just drawn, and the quarrel with Lithuania stays open.
+    files:
+      - { file: ".references/przystanekhistoria.pl-pa2-teksty-104898-Kampania-wilenska-1919-r.txt", read: "from \"Kolizja czolowa\" to the end, in Polish" }
+      - { file: ".references/ora.ox.ac.uk-bjects-uuid-343e3674-c7bc-440b-95e3-bb2834685f5c-files-m526388cffd23b3cb897f8b71128af8d7.txt", read: "1.2.4 The greatest enemy, about lines 2255 to 2330" }
+      - { file: ".references/history.state.gov-historicaldocuments-frus1919v02-d767.txt", read: "(4) Lida and (5) Wilno, about lines 236 to 275" }
+      - { file: ".wikipedia/Vilna_offensive.wiki", read: "Offensive; Jewish deaths; Soviet counteroffensive" }
+    disputes:
+      - { claim: "020.78", how: "the body says about 800 cavalry, and a note gives about 4,000 infantry in Wróbel and 2,500 in Wikipedia" }
+      - { claim: "020.79", how: "the card gives about 4,000 with those who came up during the fighting, and a note gives the 2,000 of the garrison in Wikipedia" }
+      - { claim: "020.82", how: "the body leaves out the men in the dress of the Red Army, or gives them in a note as one account" }
+      - { claim: "020.84", how: "the body names Belina-Prażmowski and Rydz-Śmigły, and a note says that one study has the army of General Szeptycki take the city" }
+      - { claim: "020.85", how: "the body gives the range, from about 1,000 to about 1,800 prisoners, and a note names Wróbel for 1,800 and a British report for about 1,000" }
+      - { claim: "020.88", how: "the body gives both counts and says who counted in a note, and tells what each side said" }
+    sources:
+      - "Jacek Wróbel, \"Kampania wileńska 1919 r.\", Institute of National Remembrance (2024)"
+      - "Donatas Kupčiūnas, The Devil's Paradise: The Vilnius conflict in European diplomacy, 1919-1923, doctoral thesis, Oxford (2016)"
+      - "Henry Morgenthau, report on the mission to Poland, 3 October 1919, Foreign Relations of the United States, 1919, vol. 2"
+      - "Tomas Balkelis, \"A Dirty War: The Armed Polish-Lithuanian Conflict\", Acta Poloniae Historica 121 (2020)"
+      - "Larysa, Anatoliy and Mariana Shvab, \"Żeligowski's Mutiny as a Polish Way to Solve the Vilnius Problem\", Codrul Cosminului 27 (2021)"
+      - "H. W. V. Temperley (ed.), A History of the Peace Conference of Paris, vol. 6 (1924)"
+      - "Wikipedia, \"Vilna offensive\""
+      - "Wikipedia, \"Polish–Soviet War\""
+    images:
+      - { name: polish-troops-vilna-1919, shows: "Polish troops in Vilna, April 1919", "on": card vilna-1919 }
+      - { name: pilsudski-proclamation-vilna-1919, shows: "Piłsudski's proclamation to the people of the former Grand Duchy of Lithuania, in Polish and Lithuanian, 22 April 1919" }

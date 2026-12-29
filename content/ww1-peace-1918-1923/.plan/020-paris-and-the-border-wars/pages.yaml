@@ -1,0 +1,53 @@
+- id: the-peace-conference-opens
+  title: "The Peace Conference Opens"
+  date: "18 January 1919"
+  when: "1919-01-18"
+  tells: "About thirty countries meet in Paris to settle the peace, but five great powers lead, and neither Germany nor Soviet Russia has a seat. In Berlin a rising of the far left, the Spartacist rising, has just been put down, and small wars go on over the borders the conference is to draw."
+  markers: [paris-1919, berlin-1919]
+  battles: []
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10"]
+- id: the-coal-of-cieszyn
+  title: "The Coal of Cieszyn"
+  date: "23 – 31 January 1919"
+  when: "1919-01-23"
+  until: "1919-01-31"
+  tells: "Czechoslovak troops attack the Poles in the duchy of Cieszyn, for its coal mines and the railway to Slovakia. They take Bohumín, Karviná and Cieszyn. Before Skoczów the Poles hold them, the firing ends as the Allies press for it, and the conference sends a mission to settle the quarrel."
+  markers: [cieszyn-january-1919, bohumin, karvina, skoczow]
+  battles: [{ id: cieszyn-1919, phases: false }]
+  rests_on: ["020.10", "020.11", "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.29", "020.92"]
+- id: the-railway-at-valga
+  title: "The Railway at Valga"
+  date: "31 January 1919"
+  when: "1919-01-31"
+  until: "1919-02-01"
+  tells: "The Red Army has followed the leaving Germans west and taken Narva and Riga. The Estonians strike back, and with Finnish volunteers they storm the manor of Paju. The next day they enter Valga without a fight, and the Red Army loses the railway junction on the line to Riga."
+  markers: [paju, valga, narva, tartu, riga-january-1919]
+  battles: [{ id: paju-1919, phases: false }]
+  rests_on: ["020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.39", "020.41", "020.42", "020.43", "020.44"]
+- id: the-vyx-note
+  title: "The Vyx Note"
+  date: "19 – 21 March 1919"
+  when: "1919-03-19"
+  until: "1919-03-21"
+  tells: "Colonel Vyx hands Hungary the Allies' new demarcation line: its troops are to go back, the Romanians may come forward to Arad, Oradea and Satu Mare, and a neutral zone with Debrecen and Szeged is to lie between. Károlyi's government rejects the note and resigns, and Béla Kun's soviet republic takes over in Budapest."
+  markers: [budapest-march-1919, arad, oradea, satu-mare, debrecen-march-1919, szeged-march-1919]
+  battles: []
+  rests_on: ["020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52"]
+- id: the-romanians-reach-the-tisza
+  title: "The Romanians Reach the Tisza"
+  date: "16 April – 1 May 1919"
+  when: "1919-04-16"
+  until: "1919-05-01"
+  tells: "The Romanian army attacks out of Transylvania and breaks the Hungarian front. It goes past the line of the Vyx Note, takes Debrecen, and by 1 May holds the east bank of the Tisza north of Szeged."
+  markers: [carei, oradea-april-1919, debrecen, bekescsaba, szolnok-april-1919]
+  battles: [{ id: tisza-april-1919, phases: false }]
+  rests_on: ["020.53", "020.54", "020.55", "020.56", "020.57", "020.58", "020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.65", "020.66", "020.67", "020.68", "020.69", "020.70", "020.91"]
+- id: pilsudski-takes-vilna
+  title: "Piłsudski Takes Vilna"
+  date: "19 – 21 April 1919"
+  when: "1919-04-19"
+  until: "1919-04-21"
+  tells: "Polish cavalry rides ahead of its infantry into Vilna and takes the station, and a captured train brings up the first foot soldiers. After three days the Red Army is driven out of a city that Lithuania claims as its capital, and that the conference's commission has just left outside Poland."
+  markers: [vilna-april-1919, lida, navahrudak, baranovichi]
+  battles: [{ id: vilna-1919, phases: false }]
+  rests_on: ["020.71", "020.72", "020.73", "020.75", "020.76", "020.77", "020.78", "020.79", "020.80", "020.81", "020.82", "020.83", "020.84", "020.85", "020.86", "020.87", "020.88", "020.89", "020.90"]

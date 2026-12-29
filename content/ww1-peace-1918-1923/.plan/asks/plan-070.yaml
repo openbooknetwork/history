@@ -1,0 +1,25 @@
+asks:
+  - line: "N3 Armenian quarter"
+    to: names
+    file: names.yaml
+    entry: "`places`, which has no Armenian quarter of Smyrna"
+    says: "Claim 070.49 has the fire of September 1922 start in the Armenian quarter of Smyrna, and 070.50 has it destroyed. The page smyrna-burns marks it, as its agreed list does. Please add `Armenian quarter` as a place, today the Basmane district of İzmir."
+    answer:
+      ruling: changed
+      reason: "`places` now has `Armenian quarter`, the quarter of Smyrna that is the Basmane district of İzmir today, from claim 070.49. The marker keeps its name."
+  - line: "N3 Greek quarter"
+    to: names
+    file: names.yaml
+    entry: "`places`, which has no Greek quarter of Smyrna"
+    says: "Claim 070.50 has the Christian quarters of Smyrna, Greek and Armenian, destroyed by the fire. The page smyrna-burns marks the Greek one, as its agreed list does. Please add `Greek quarter` as a place in İzmir."
+    answer:
+      ruling: changed
+      reason: "`places` now has `Greek quarter`, the quarter of Smyrna, from claim 070.50. Its entry says that no source read gives its edges. The marker keeps its name."
+  - line: "N3 Quay of Smyrna"
+    to: names
+    file: names.yaml
+    entry: "`places`, which has no quay of Smyrna"
+    says: "Claim 070.53 has the refugees crowd the quay of Smyrna and wait for ships. The page smyrna-burns marks it, as its agreed list does. Please add `Quay of Smyrna` as a place, with `the quay of Smyrna` under `also`, today the waterfront of İzmir."
+    answer:
+      ruling: changed
+      reason: "`places` now has `Quay of Smyrna`, with `the quay of Smyrna` under `also` for running text. Its claim is 030.18, the first that names the quay. The marker keeps its name."

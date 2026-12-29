@@ -1,0 +1,27 @@
+lnglat: [30.52, 50.45]
+name: "Kiev offensive"
+date: "25 April – 16 June 1920"
+result: "Soviet victory"
+source: https://en.wikipedia.org/wiki/Kiev_offensive_(1920)
+images: [poles-in-kiev-1920]
+default_language: en
+families:
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+  ukraine: { color: "#2f7fd6", color_dark: "#5aa0ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Poland and its ally"
+    color: poland
+    forces:
+      - name: "Poland"
+        color: poland
+        commanders: ["Józef Piłsudski", "Edward Rydz-Śmigły"]
+        strength: "120,000 men, 60,000 of them in the fighting line*"
+      - name: "Ukrainian People's Republic"
+        color: ukraine
+        commanders: ["Symon Petliura"]
+        strength: "About 20,000 men*"
+  - name: "Red Army"
+    color: soviet
+    commanders: ["Alexander Yegorov", "Semyon Budyonny"]
+    strength: "16,000 foot and 4,000 horse in the 12th and 14th Armies, and 15,712 horse in the 1st Cavalry Army*"

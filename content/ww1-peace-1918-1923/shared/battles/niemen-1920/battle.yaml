@@ -1,0 +1,18 @@
+lnglat: [23.83, 53.68]
+name: "Battle of the Niemen"
+date: "20 – 26 September 1920"
+result: "Polish victory"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Niemen_River
+images: [niemen-trenches-1920]
+default_language: en
+families:
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Poland"
+    color: poland
+    commanders: ["Józef Piłsudski", "Edward Rydz-Śmigły", "Leonard Skierski"]
+    strength: "The 2nd Army alone: seven infantry divisions and two cavalry brigades*"
+  - name: "Soviet Russia"
+    color: soviet
+    commanders: ["Mikhail Tukhachevsky"]

@@ -1,0 +1,79 @@
+# battles.yaml of section 060: the battle agents and the fact checker read it. Every battle has a card alone.
+- id: niemen-1920
+  page: the-niemen
+  phases: false
+  name: "Battle of the Niemen"
+  date: "20 – 26 September 1920"
+  site: "the Niemen at Grodno"
+  sides:
+    - name: "Poland"
+      family: poland
+      commanders: ["Józef Piłsudski", "Edward Rydz-Śmigły", "Leonard Skierski"]
+      strength: "The 2nd Army alone: seven infantry divisions and two cavalry brigades (Balkelis)"
+      strength_claims: ["060.10"]
+    - name: "Soviet Russia"
+      family: soviet
+      commanders: ["Mikhail Tukhachevsky"]
+  outcome: "Polish victory"
+- id: kars-1920
+  page: kars-and-alexandropol
+  phases: false
+  name: "Battle of Kars"
+  date: "28 September – 30 October 1920"
+  site: "Kars"
+  sides:
+    - name: "Ankara government"
+      family: turkey
+      commanders: ["Kazım Karabekir"]
+    - name: "Armenia"
+      family: armenia
+      commanders: ["General Bek-Pirumian", "General Hovsepian"]
+  outcome: "Victory of the Ankara government's army, which takes Kars"
+- id: vilna-1920
+  page: zeligowski-takes-vilna
+  phases: false
+  name: "Żeligowski's march on Vilna"
+  date: "8 – 9 October 1920"
+  site: "Vilna"
+  sides:
+    - name: "Żeligowski's troops"
+      family: poland
+      commanders: ["Lucjan Żeligowski"]
+      strength: "About 14,000 (Balkelis, Fabisz), or 14,000 to 17,000 (Shvab)"
+      strength_claims: ["060.40"]
+    - name: "Lithuania"
+      family: lithuania
+      commanders: ["Silvestras Žukauskas", "Stasys Nastopka"]
+      strength: "About 19,000 by one count (Shvab)"
+      strength_claims: ["060.41"]
+  outcome: "Vilna taken by Żeligowski's troops"
+- id: inonu-1921
+  page: the-second-inonu
+  phases: false
+  name: "Second Battle of İnönü"
+  date: "23 March – 1 April 1921"
+  site: "İnönü"
+  sides:
+    - name: "Greece"
+      family: greece
+      commanders: ["Anastasios Papoulas"]
+      strength: "About 25,000 in the III Corps by one count (Sofuoğlu and Bilgin)"
+      strength_claims: ["060.85"]
+    - name: "Ankara government"
+      family: turkey
+      commanders: ["İsmet Pasha"]
+  outcome: "Victory of the Ankara government's army"
+- id: annaberg-1921
+  page: the-annaberg
+  phases: false
+  name: "Battle of the Annaberg"
+  date: "21 – 26 May 1921"
+  site: "the Annaberg"
+  sides:
+    - name: "German Selbstschutz and Freikorps"
+      family: germany
+      commanders: ["Karl Hoefer", "Bernhard von Hülsen"]
+    - name: "Polish insurgents"
+      family: poland
+      commanders: ["Wojciech Korfanty", "Maciej Mielżyński"]
+  outcome: "The Germans take and hold the hill, but do not reach the industrial district"

@@ -1,4 +1,4 @@
-Süleyman Askeri Bey, who commands the Ottoman forces in Mesopotamia, wants to take [Basra](@basra-april-1915) back from the British. He was once head of a paramilitary group, the Special Organization, and he relies on large numbers of tribesmen. Between [Nasiriya](@nasiriya-april-1915) and [Nukhaila](@nukhaila-april-1915) he gathers up to 12,000 regulars and 11,000 to 18,000 Arab tribesmen, with some Kurdish irregulars.\*\*
+Süleyman Askeri Bey, who commands the Ottoman forces in Mesopotamia, wants to take [Basra](@basra-april-1915) back from the British. He was once head of a paramilitary group, the [Special Organization](#special-organization), and he relies on large numbers of tribesmen. Between [Nasiriya](@nasiriya-april-1915) and [Nukhaila](@nukhaila-april-1915) he gathers up to 12,000 regulars and 11,000 to 18,000 Arab tribesmen, with some Kurdish irregulars.\*\*
 
 In his way stands the British and Indian camp at [Shaiba](@shaiba-april-1915), 13 to 16 km west of Basra. The floods have cut it off from the town, so men and supplies cross in small boats.
 

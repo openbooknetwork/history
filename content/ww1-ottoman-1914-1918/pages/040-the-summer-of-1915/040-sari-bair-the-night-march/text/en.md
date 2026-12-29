@@ -4,7 +4,7 @@ After dark the two columns move out along the shore. The troops ahead of them dr
 
 On the left [Herbert Cox](@sari-bair-the-night-march-cox) takes a short cut through a gap 550 metres long, and it costs three hours. At dawn his men are far from Hill 971 and too tired to go on.
 
-The New Zealanders should by now be on the ridge. To help them, the 3rd Australian Light Horse Brigade charges on foot at the Nek, line after line, into the fire of the Ottoman 19th Division. It gains nothing. This and the other attacks of that dawn cost nearly 650 of 1,250 men.
+The New Zealanders should by now be on the ridge. To help them, the 3rd Australian [Light Horse](#light-horse) Brigade charges on foot at the Nek, line after line, into the fire of the Ottoman 19th Division. It gains nothing. This and the other attacks of that dawn cost nearly 650 of 1,250 men.
 
 Now the Ottomans see the danger behind them. [Mustafa Kemal](@sari-bair-the-night-march-mustafa-kemal), who commands the 19th Division, sends his only reserve to the ridge, a thin line. Then the two regiments of the 9th Division come up. They were first called to Lone Pine, so the feint has only drawn them closer.
 

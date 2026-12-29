@@ -1,4 +1,4 @@
-In October 1914 the Ottoman Empire is still neutral. Enver Pasha, the war minister, is sure that Germany will win, and he wants to join the war on its side. Said Halim Pasha, the grand vizier, is against it, and the cabinet has taken no decision to fight. In the last days of the month Enver has the fleet sent into the Black Sea all the same, to strike the Russians without a declaration of war.
+In October 1914 the Ottoman Empire is still neutral. Enver Pasha, the war minister, is sure that Germany will win, and he wants to join the war on its side. Said Halim Pasha, the [grand vizier](#grand-vizier), is against it, and the cabinet has taken no decision to fight. In the last days of the month Enver has the fleet sent into the Black Sea all the same, to strike the Russians without a declaration of war.
 
 @image enver-pasha
 

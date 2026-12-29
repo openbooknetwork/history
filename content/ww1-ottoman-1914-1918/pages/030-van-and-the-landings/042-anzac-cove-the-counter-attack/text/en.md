@@ -9,7 +9,7 @@ not expect you to attack. I am ordering you to die," he is said to tell its men.
 the hill on the open left of the corps. Australians and New Zealanders fight for it for hours, and the line crosses the
 summit five times. After about 4 p.m. the hill is lost.
 
-At dusk Kemal sends in the 77th Regiment between the other two, but it breaks and scatters in the dark. A last attack,
+At dusk [Kemal](#mustafa-kemal-ataturk) sends in the 77th Regiment between the other two, but it breaks and scatters in the dark. A last attack,
 on Bolton's Ridge, is driven off.
 
 The corps now holds a thin line from Bolton's Ridge along Second Ridge to Walker's Ridge and the beach, with gaps round

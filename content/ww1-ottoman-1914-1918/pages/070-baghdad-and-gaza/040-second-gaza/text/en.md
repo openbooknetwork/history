@@ -13,7 +13,7 @@ take the ridges of Mansura and [Sheikh Abbas](@sheikh-abbas) by 7 a.m., with few
 
 The main attack comes on 19 April, after a bombardment from 5.30 a.m., joined by one French and two British warships.
 The British 53rd Division advances along the coast, the 52nd towards the height of Ali Muntar and the 54th east of it.
-They have seven tanks, and gas shell is used for the first time on this front, but neither has much effect. The 52nd
+They have seven tanks, and [gas shell](#gas-shell) is used for the first time on this front, but neither has much effect. The 52nd
 holds Outpost Hill, below Ali Muntar, for part of the day and leaves it in the evening. Samson Ridge, near the coast, is
 almost the only ground won that day.
 

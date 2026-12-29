@@ -6,4 +6,4 @@ Greece is still neutral. King Constantine and his generals know that a Bulgarian
 
 @image fort-rupel
 
-The Allies answer at once. From now on Greek Macedonia is theirs to run, under martial law and censorship. General Maurice Sarrail, the French commander of the Allied army at Salonika, has been eager to put the city under a state of siege, but the French high command has held him back. When the news of Rupel comes, the French government gives him a free hand to do whatever the safety of the Allied troops requires.
+The Allies answer at once. From now on Greek Macedonia is theirs to run, under martial law and censorship. General Maurice Sarrail, the French commander of the Allied army at Salonika, has been eager to put the city under a [state of siege](#state-of-siege), but the French high command has held him back. When the news of Rupel comes, the French government gives him a free hand to do whatever the safety of the Allied troops requires.

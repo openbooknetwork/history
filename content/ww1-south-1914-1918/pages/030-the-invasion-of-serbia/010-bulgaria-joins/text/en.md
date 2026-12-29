@@ -1,5 +1,5 @@
-On 6 September 1915 Bulgaria joins the Central Powers. Three documents seal it: a treaty of friendship with
-Germany, signed at [Sofia](@sofia); a secret agreement with Germany on Serbian land; and a military convention,
+On 6 September 1915 Bulgaria joins the [Central Powers](#central-powers). Three documents seal it: a treaty of friendship with
+Germany, signed at [Sofia](@sofia); a secret agreement with Germany on Serbian land; and a [military convention](#military-convention),
 signed at Pless, to which Austria-Hungary is also a party. The attack on Serbia is to start within 30 days. Bulgaria
 calls up its army in September: by one account the government announces it on 15 September, by another Tsar
 Ferdinand of Bulgaria orders it on 22 September.

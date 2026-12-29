@@ -1,6 +1,6 @@
 In August 1916 Luigi Cadorna, the chief of the Italian army, strikes again on the Isonzo, at the hills that guard Gorizia. They are held by the Austro-Hungarian Fifth Army of Svetozar Boroević, weakened by the troops it has sent to the Tyrol for the spring attack. Against its 9 divisions the Italians bring 22 by one count, and by another they are nearly two to one: the Third Army under the Duke of Aosta, and the VI Corps of the Second Army under Luigi Capello, whose task is the hills in front of the town.
 
-After a heavy bombardment, much of it from trench mortars, the attack opens on 6 August. Capello's men take the whole of [Monte Sabotino](@sabotino-summit) on the afternoon of the first day.
+After a heavy bombardment, much of it from [trench mortars](#trench-mortar), the attack opens on 6 August. Capello's men take the whole of [Monte Sabotino](@sabotino-summit) on the afternoon of the first day.
 
 @image monte-sabotino
 

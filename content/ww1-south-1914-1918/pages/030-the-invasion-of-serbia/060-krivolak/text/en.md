@@ -1,4 +1,4 @@
-On 12 October 1915 General Maurice Sarrail lands at Salonika to command the French troops in the Orient. He sends
+On 12 October 1915 General [Maurice Sarrail](#maurice-sarrail) lands at Salonika to command the French troops in the Orient. He sends
 them north up the Vardar railway towards the Serbs. The Bulgarians learn of this advance only on 21
 October, when a regiment of theirs, the 14th, comes down from [Strumica](@strumica) to blow up a railway bridge near the
 station of Strumica, runs into the French and is beaten back.
@@ -7,7 +7,7 @@ station of Strumica, runs into the French and is beaten back.
 
 The French go on up the line to [Krivolak](@krivolak). By one account they reach it on 20 October; by another the
 leading brigade of the 57th Division goes up only after the clash of the 21st. By 27 October the whole division is
-there. Early in November French and British engineers throw two flying bridges across
+there. Early in November French and British engineers throw two [flying bridges](#flying-bridge) across
 the Vardar, and the French dig in on the east bank, on the heights of [Karahojali](@karahojali). On 3 November the
 troops there cut down a Bulgarian attack that comes at them over open ground. At [Vozarci](@vozarci) the French find
 the bridge over the Crna, a tributary of the Vardar, undamaged and hold a second crossing there.

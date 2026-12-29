@@ -7,7 +7,7 @@ The Austro-Hungarian 9th Division and some German troops are to stop the Serbian
 them running. On 7 October a rear guard at Leskovac is pushed out too, as French and Serbian cavalry close in from
 both sides.
 
-The Central Powers now bring up the German Alpine Corps, the German 217th and 219th Divisions and four
+The Central Powers now bring up the German [Alpine Corps](#alpine-corps), the German 217th and 219th Divisions and four
 Austro-Hungarian divisions, one of them cavalry. Counted by formations, the force is as large as the six Serbian
 divisions and one cavalry division that drive it. The battle for [Niš](@nis-1918) begins on 10 October, and the
 Serbians are in the town by midday, or on 12 October by another account. With Niš gone, the main railway between

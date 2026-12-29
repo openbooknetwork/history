@@ -167,3 +167,6 @@
 - 2026-12-22 still open: `harita upload --story ww1-south-1914-1918`. It needs the store's credentials.
 - zh-CN: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.
 - ru: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-29, reviewed by an agent and stamped.
+step glossary: done 2026-12-30, 17 terms and 5 people
+away ruling: the term list is agreed — the owner is away and asked for the run
+session glossary-20261229T201207-59f4fbe4: ended

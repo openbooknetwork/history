@@ -26,10 +26,10 @@ The context gives the folder of the section's plan under `plan`, and the folder 
   cat content/joan-of-arc/.plans/pages040.mjs
   ```
 - These sections of the guides: page ids, battle cards and plans, generators, zone families, zones and markers from
-  page to page, the basis of a drawing, and image placeholders.
+  page to page, flags and lakes, the basis of a drawing, and image placeholders.
 
   ```
-  awk '/^## /{p=/Page ids|Battle cards|Battle plans|Generators|Zone families|Zones and markers/} p' agents/pages.md
+  awk '/^## /{p=/Page ids|Battle|Generators|Zone families|Zones and markers|Flags/} p' agents/pages.md
   awk '/^## /{p=/basis of a drawing/} p' agents/evidence.md
   cat agents/placeholders.md
   ```
@@ -42,7 +42,7 @@ In the folder under `pages`:
 - `group.yaml`, with the section's `title`.
 - A folder `<nnn>-<page id>/` for each page of `pages.yaml` that is no phase page, with its `page.yaml`: the title,
   `date`, `when`, `bbox`, the ids of its zones, routes and markers, its `battle`, its `tally` where the story has
-  one, and its `sources`.
+  one, `lakes: false` where its emblem draws a state's flag, and its `sources`.
 - The page's `routes/` and its markers in `markers.yaml`. A route that two pages of your section show is one file,
   in `content/<story>/shared/routes/`: a route in two pages' folders is defined twice, and the build stops. A
   generator you take as your model writes each route into its page's folder: write such a route once, there.

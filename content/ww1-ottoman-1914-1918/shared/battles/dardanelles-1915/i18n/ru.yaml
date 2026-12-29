@@ -1,0 +1,50 @@
+# ru strings for the battle "dardanelles-1915".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Allies
+battle.sides.0.name: "Антанта"
+
+# 16 ships on 18 March, 15 battleships and a battle cruiser*
+battle.sides.0.strength: "16 кораблей 18 марта: 15 линкоров и линейный крейсер*"
+
+# Britain
+battle.sides.0.forces.0.name: "Великобритания"
+
+# 2 battleships sunk on 18 March*
+battle.sides.0.forces.0.casualties: "18 марта потоплены 2 линкора*"
+
+# France
+battle.sides.0.forces.1.name: "Франция"
+
+# The Bouvet sunk, 48 of her crew saved*
+battle.sides.0.forces.1.casualties: "Потоплен «Буве», из экипажа спасены 48 человек*"
+
+# Ottoman Empire
+battle.sides.1.name: "Османская империя"
+
+# Under 200 men on 18 March, or 79*
+battle.sides.1.casualties: "Менее 200 человек 18 марта, или 79*"
+
+# Naval attack on the Dardanelles
+battle.name: "Атака флота на Дарданеллы"
+
+# 19 February – 18 March 1915
+battle.date: "19 февраля — 18 марта 1915 года"
+
+# The fleet is driven back, and the straits stay closed
+battle.result: "Флот отброшен, проливы остаются закрытыми"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Sackville Carden
+battle.sides.0.forces.0.commanders.0: "Сэквилл Карден"
+
+# John de Robeck
+battle.sides.0.forces.0.commanders.1: "Джон де Робек"
+
+# Émile Guépratte
+battle.sides.0.forces.1.commanders.0: "Эмиль Гепрат"
+
+# Cevat Pasha
+battle.sides.1.commanders.0: "Джевад-паша"

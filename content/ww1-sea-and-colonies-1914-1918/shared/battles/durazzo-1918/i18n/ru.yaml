@@ -1,0 +1,56 @@
+# ru strings for the battle "durazzo-1918".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Allies
+battle.sides.0.name: "Антанта"
+
+# Italy
+battle.sides.0.forces.0.name: "Италия"
+
+# 3 cruisers to shell the port, and a battleship in the covering force*
+battle.sides.0.forces.0.strength: "3 крейсера для обстрела порта и линкор в составе прикрытия*"
+
+# Britain
+battle.sides.0.forces.1.name: "Великобритания"
+
+# 3 light cruisers to shell the port*
+battle.sides.0.forces.1.strength: "3 лёгких крейсера для обстрела порта*"
+
+# 1 light cruiser torpedoed*
+battle.sides.0.forces.1.casualties: "Торпедирован 1 лёгкий крейсер*"
+
+# United States
+battle.sides.0.forces.2.name: "Соединённые Штаты Америки"
+
+# About 12 submarine chasers*
+battle.sides.0.forces.2.strength: "Около 12 охотников за подводными лодками*"
+
+# Austria-Hungary
+battle.sides.1.name: "Австро-Венгрия"
+
+# 2 destroyers, a torpedo boat and 2 submarines*
+battle.sides.1.strength: "2 эсминца, миноносец и 2 подводные лодки*"
+
+# Not known
+battle.sides.1.casualties: "Неизвестны"
+
+# Bombardment of Durazzo
+battle.name: "Обстрел Дураццо"
+
+# 2 October 1918
+battle.date: "2 октября 1918 года"
+
+# The port is shelled; what the shelling did to it is disputed
+battle.result: "Порт обстрелян; какой ущерб нанёс ему обстрел, остаётся предметом спора"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Osvaldo Paladini
+battle.sides.0.forces.0.commanders.0: "Освальдо Паладини"
+
+# Howard Kelly
+battle.sides.0.forces.1.commanders.0: "Говард Келли"
+
+# Charles P. Nelson
+battle.sides.0.forces.2.commanders.0: "Чарльз П. Нельсон"

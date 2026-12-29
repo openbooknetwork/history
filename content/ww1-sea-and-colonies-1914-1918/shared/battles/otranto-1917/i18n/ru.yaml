@@ -1,0 +1,68 @@
+# ru strings for the battle "otranto-1917".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Austria-Hungary and Germany
+battle.sides.0.name: "Австро-Венгрия и Германия"
+
+# Austria-Hungary
+battle.sides.0.forces.0.name: "Австро-Венгрия"
+
+# 3 light cruisers and 2 destroyers in the raid; a heavy cruiser sent to help*
+battle.sides.0.forces.0.strength: "3 лёгких крейсера и 2 эсминца в набеге; на помощь послан тяжёлый крейсер*"
+
+# No ship lost; the Novara crippled*
+battle.sides.0.forces.0.casualties: "Ни один корабль не потерян; «Новара» лишена хода*"
+
+# Germany
+battle.sides.0.forces.1.name: "Германия"
+
+# The submarine UC-25*
+battle.sides.0.forces.1.strength: "Подводная лодка UC‑25*"
+
+# Allies
+battle.sides.1.name: "Антанта"
+
+# Italy
+battle.sides.1.forces.0.name: "Италия"
+
+# The Mirabello, the Aquila and destroyers*
+battle.sides.1.forces.0.strength: "«Мирабелло», «Аквила» и эсминцы*"
+
+# The destroyer Borea and a munitions steamer sunk*
+battle.sides.1.forces.0.casualties: "Потоплены эсминец «Бореа» и пароход с боеприпасами*"
+
+# Britain
+battle.sides.1.forces.1.name: "Великобритания"
+
+# The light cruisers Dartmouth and Bristol, and 47 drifters*
+battle.sides.1.forces.1.strength: "Лёгкие крейсеры «Дартмут» и «Бристоль» и 47 дрифтеров*"
+
+# 14 drifters sunk; the Dartmouth torpedoed*
+battle.sides.1.forces.1.casualties: "Потоплено 14 дрифтеров; торпедирован «Дартмут»*"
+
+# France
+battle.sides.1.forces.2.name: "Франция"
+
+# Destroyers with the Mirabello, and the Boutefeu*
+battle.sides.1.forces.2.strength: "Эсминцы вместе с «Мирабелло», а также «Бутефё»*"
+
+# The destroyer Boutefeu sunk by a mine*
+battle.sides.1.forces.2.casualties: "Эсминец «Бутефё» погиб на мине*"
+
+# Battle of the Strait of Otranto
+battle.name: "Бой в проливе Отранто"
+
+# 15 May 1917
+battle.date: "15 мая 1917 года"
+
+# Austro-Hungarian success in tactics; nothing larger decided
+battle.result: "Тактический успех Австро-Венгрии; ничего более важного бой не решил"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Miklós Horthy
+battle.sides.0.forces.0.commanders.0: "Миклош Хорти"
+
+# Alfredo Acton
+battle.sides.1.forces.0.commanders.0: "Альфредо Актон"

@@ -1,0 +1,44 @@
+# ru strings for the battle "jutland-1916".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Britain
+battle.sides.0.name: "Великобритания"
+
+# 151 ships, with 28 modern battleships and 9 battlecruisers*
+battle.sides.0.strength: "151 корабль, в том числе 28 современных линкоров и 9 линейных крейсеров*"
+
+# 14 ships sunk; about 6,100 dead*
+battle.sides.0.casualties: "Потоплено 14 кораблей; около 6100 погибших*"
+
+# Germany
+battle.sides.1.name: "Германия"
+
+# 91, 99 or 101 ships, with 16 modern and 6 older battleships and 5 battlecruisers*
+battle.sides.1.strength: "91, 99 или 101 корабль, в том числе 16 современных и 6 старых линкоров и 5 линейных крейсеров*"
+
+# 11 ships sunk; 2,551 dead, or about 2,400*
+battle.sides.1.casualties: "Потоплено 11 кораблей; 2551 погибший или около 2400*"
+
+# Battle of Jutland
+battle.name: "Ютландское сражение"
+
+# 31 May – 1 June 1916
+battle.date: "31 мая — 1 июня 1916 года"
+
+# Disputed: the Germans sank more ships, and the British blockade stood
+battle.result: "Исход спорный: немцы потопили больше кораблей, но британская блокада сохранилась"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# John Jellicoe
+battle.sides.0.commanders.0: "Джон Джеллико"
+
+# David Beatty
+battle.sides.0.commanders.1: "Дейвид Битти"
+
+# Reinhard Scheer
+battle.sides.1.commanders.0: "Рейнхард Шеер"
+
+# Franz von Hipper
+battle.sides.1.commanders.1: "Франц фон Хиппер"

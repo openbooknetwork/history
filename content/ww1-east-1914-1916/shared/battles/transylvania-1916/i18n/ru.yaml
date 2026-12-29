@@ -1,0 +1,38 @@
+# ru strings for the battle "transylvania-1916".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Romania
+battle.sides.0.name: "Румыния"
+
+# 370,000 at the start, or 369,000*
+battle.sides.0.strength: "370 000 в начале или 369 000*"
+
+# Central Powers
+battle.sides.1.name: "Центральные державы"
+
+# German Ninth Army
+battle.sides.1.forces.0.name: "Немецкая 9‑я армия"
+
+# Austro-Hungarian First Army
+battle.sides.1.forces.1.name: "Австро-венгерская 1‑я армия"
+
+# 34,000 at the start*
+battle.sides.1.forces.1.strength: "34 000 в начале*"
+
+# Battle of Transylvania
+battle.name: "Битва за Трансильванию"
+
+# 27 August – 16 October 1916
+battle.date: "27 августа — 16 октября 1916 года"
+
+# Central Powers victory: the Romanians driven back to the passes, their armies not destroyed
+battle.result: "Победа Центральных держав: румыны отброшены к перевалам, но их армии не уничтожены"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Erich von Falkenhayn
+battle.sides.1.forces.0.commanders.0: "Эрих фон Фалькенхайн"
+
+# Arthur Arz von Straussenburg
+battle.sides.1.forces.1.commanders.0: "Артур Арц фон Штрауссенбург"

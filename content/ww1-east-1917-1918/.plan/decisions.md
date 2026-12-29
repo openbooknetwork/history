@@ -67,3 +67,4 @@
   ok; the strict build ends with one error alone, that the store holds no upload of this story, and
   `--strict --no-store` ends well with no warning. The upload is the user's. The run's cost: $234.08, $8.67 a page.
 - zh-CN: 27 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
+- ru: 27 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-29, reviewed by an agent and stamped.

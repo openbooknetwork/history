@@ -1,4 +1,4 @@
-Admiral Maximilian von Spee is taking Germany's East Asia Squadron across the Pacific to South America. On 22 September 1914 his armoured cruisers Scharnhorst and Gneisenau shell [Papeete](@papeete) in French Tahiti and sink the gunboat Zélée. The town burns, the French set fire to the coal he has come for, and Spee leaves without it. By 14 October he has five cruisers together at [Easter Island](@easter-island).\*\* He sails on by [Más Afuera](@mas-afuera), and on 30 October he is off [Valparaíso](@valparaiso) in Chile.
+Admiral [Maximilian von Spee](#maximilian-von-spee) is taking Germany's East Asia Squadron across the Pacific to South America. On 22 September 1914 his armoured cruisers Scharnhorst and Gneisenau shell [Papeete](@papeete) in French Tahiti and sink the gunboat Zélée. The town burns, the French set fire to the coal he has come for, and Spee leaves without it. By 14 October he has five cruisers together at [Easter Island](@easter-island).\*\* He sails on by [Más Afuera](@mas-afuera), and on 30 October he is off [Valparaíso](@valparaiso) in Chile.
 
 @image spee-portrait-1914
 

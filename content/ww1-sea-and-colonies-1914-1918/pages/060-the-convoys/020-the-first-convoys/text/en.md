@@ -1,6 +1,6 @@
 A convoy is a group of merchant ships that sail together with warships to guard them. The Admiralty, which runs the British navy, has long refused the idea. It says that ships would lose time waiting and then crowd the ports, that merchant captains could not keep their places in line, and that there are too few escorts.
 
-In April 1917 German submarines, the U-boats, sink about 860,000 tons of shipping, and the Admiralty changes its mind. On 26 April the British admiral Alexander Duff proposes convoys, and Admiral John Jellicoe, now First Sea Lord, approves the plan the next day. The United States is now in the war, and its destroyers can help with the escorts. Its admiral in Europe, William Sims, presses for convoys too.
+In April 1917 German submarines, the U-boats, sink about 860,000 tons of shipping, and the Admiralty changes its mind. On 26 April the British admiral Alexander Duff proposes convoys, and Admiral John Jellicoe, now [First Sea Lord](#first-sea-lord), approves the plan the next day. The United States is now in the war, and its destroyers can help with the escorts. Its admiral in Europe, William Sims, presses for convoys too.
 
 @image admiral-sims-1917
 

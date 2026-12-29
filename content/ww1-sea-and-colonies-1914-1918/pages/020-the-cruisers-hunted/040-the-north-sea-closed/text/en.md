@@ -6,7 +6,7 @@ Britain and France have blockaded Germany since August, but from far off, becaus
 
 @image blockade-boarding-party
 
-Many ships are let through without a close search. The others go to [Kirkwall](@kirkwall) in the Orkney Islands, where customs officers ask what is on board and who it is for. A committee in London lets the cargo go, has part of it unloaded or sends it to a prize court as enemy goods. Arms are always seized. Food and fuel may pass unless they are meant for the army: the British government says it does not want to starve civilians.\*\*
+Many ships are let through without a close search. The others go to [Kirkwall](@kirkwall) in the Orkney Islands, where customs officers ask what is on board and who it is for. A committee in London lets the cargo go, has part of it unloaded or sends it to a [prize court](#prize-court) as enemy goods. Arms are always seized. Food and fuel may pass unless they are meant for the army: the British government says it does not want to starve civilians.\*\*
 
 Goods still reach Germany through its neutral neighbours. In the first year of the war New York sends Denmark, Norway and Sweden goods for 104 million dollars, against 20 million the year before.
 

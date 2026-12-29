@@ -100,3 +100,7 @@
 - 2026-12-25 session build-20261225T044655-93a6845c: ended. Agents' cost of the run: $337.52.
 - zh-CN: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.
 - ru: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-29, reviewed by an agent and stamped.
+ruling of the overseer, glossary: the word of the term minister is "minister", not "German minister"; terms.yaml and the link on the-zimmermann-telegram are changed, and the reviewer reads the entries again
+step glossary: done 2026-12-30, 12 terms and 5 people
+away ruling: the term list is agreed — the owner is away and asked for the run
+session glossary-20261229T224004-82d826a0: ended

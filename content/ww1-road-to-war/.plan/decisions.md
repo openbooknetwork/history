@@ -86,3 +86,6 @@
 - user's ruling, 2026-12-17: one battle a page — a page opens one battle card, so two battles need two pages. The page `kumanovo-and-lule-burgas` of 040 is split into `kumanovo` (23 October 1912, Macedonia) and `lule-burgas` (28 October 1912, Thrace), each with its own card, and the story goes from 39 pages to 40. Kirk Kilisse and the siege of Edirne are Thrace's and go to `lule-burgas`, with no card; the fall of Skopje goes to `kumanovo`. The claims 040.59 to 040.66 are new and rest on files the story already had.
 - zh-CN: 40 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
 - ru: 40 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-28, reviewed by an agent and stamped.
+step glossary: done 2026-12-29, 11 terms and 5 people
+away ruling: the term list of 11 is agreed — the owner is away and asked for the run
+session glossary-20261229T173013-4257ba9c: ended

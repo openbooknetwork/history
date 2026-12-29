@@ -1,4 +1,4 @@
-In the summer of 1908 the Young Turks rise in revolution in the Ottoman Empire and call a parliament for the whole empire. Vienna takes alarm. Austria-Hungary has occupied Bosnia and Herzegovina since 1878, but the provinces are still the sultan's in name. The new parliament might ask for Bosnian members, or even challenge the occupation. Alois von Aehrenthal, the Austro-Hungarian foreign minister, wants the provinces to be his empire's beyond any doubt.
+In the summer of 1908 the [Young Turks](#young-turks) rise in revolution in the Ottoman Empire and call a parliament for the whole empire. Vienna takes alarm. Austria-Hungary has occupied Bosnia and Herzegovina since 1878, but the provinces are still the sultan's in name. The new parliament might ask for Bosnian members, or even challenge the occupation. Alois von Aehrenthal, the Austro-Hungarian foreign minister, wants the provinces to be his empire's beyond any doubt.
 
 @image aehrenthal-portrait
 

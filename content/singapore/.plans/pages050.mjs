@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as yaml from 'js-yaml';
+import { yearOf } from './tally-years.mjs';
 
 const STORY = 'content/singapore';
 const SEC = `${STORY}/pages/050-the-model-and-its-critics`;
@@ -152,6 +153,7 @@ for (const page of pages) {
     `routes: [${Object.keys(routes).join(', ')}]`,
     `markers: [${page.show.join(', ')}]`,
     `tally: ${tallyOf(maps[page.id].tally)}`,
+    yearOf(page.id),
     'sources:', ...sources.map(s => `  - ${q(s)}`), ''].join('\n'));
   fs.writeFileSync(path.join(dir, 'markers.yaml'),
     HEAD + Object.entries(page.markers).map(([id, m]) => markerBlock(id, m)).join('\n') + '\n');

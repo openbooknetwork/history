@@ -8,6 +8,7 @@
 // script leaves them alone.
 import fs from 'node:fs';
 import * as yaml from 'js-yaml';
+import { yearOf } from './tally-years.mjs';
 
 const STORY = 'content/singapore';
 const PLAN = `${STORY}/.plan/030-war-and-self-rule`;
@@ -131,7 +132,7 @@ for (const [id, page] of Object.entries(pages)) {
   fs.writeFileSync(file, HEAD
     + `title: ${q(plan.title)}\ndate: ${q(plan.date)}\nwhen: { from: ${plan.when}, to: ${plan.until} }\n`
     + `bbox: ${list(map.bbox)}\nzones: ${list(zonesOf(id))}\nroutes: ${list(map.routes.map(r => r.id))}\n`
-    + `markers: ${list(plan.markers)}\n` + (battles[id] ? `battle: ${battles[id]}\n` : '') + `tally: ${tallyOf(map.tally)}\n`
+    + `markers: ${list(plan.markers)}\n` + (battles[id] ? `battle: ${battles[id]}\n` : '') + `tally: ${tallyOf(map.tally)}\n${yearOf(id)}\n`
     + (kept || 'sources:\n' + texts[id].sources.map(s => `  - ${q(s)}\n`).join(''))
     + (page.credit ? 'map_sources:\n' + OSM(page.credit).map(s => `  - text: ${q(s.text)}\n    url: ${s.url}\n`).join('') : ''));
 

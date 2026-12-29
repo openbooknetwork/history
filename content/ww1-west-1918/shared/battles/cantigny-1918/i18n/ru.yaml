@@ -1,0 +1,41 @@
+# ru strings for the battle "cantigny-1918".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Allies
+battle.sides.0.name: "Антанта"
+
+# American 1st Division
+battle.sides.0.forces.0.name: "Американская 1‑я дивизия"
+
+# About 3,600 men of the 28th Infantry with support*
+battle.sides.0.forces.0.strength: "Около 3600 человек 28‑го пехотного полка с частями поддержки*"
+
+# French army
+battle.sides.0.forces.1.name: "Французская армия"
+
+# Heavy guns, aircraft and tanks, lent to the Americans
+battle.sides.0.forces.1.strength: "Тяжёлые орудия, самолёты и танки, приданные американцам"
+
+# Germany
+battle.sides.1.name: "Германия"
+
+# About 250 taken prisoner*
+battle.sides.1.casualties: "Около 250 пленных*"
+
+# Battle of Cantigny
+battle.name: "Битва при Кантиньи"
+
+# 28 May 1918
+battle.date: "28 мая 1918 года"
+
+# American victory: Cantigny taken and held
+battle.result: "Победа американцев: Кантиньи взят и удержан"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Robert Bullard
+battle.sides.0.forces.0.commanders.0: "Роберт Буллард"
+
+# Oskar von Hutier
+battle.sides.1.commanders.0: "Оскар фон Гутьер"

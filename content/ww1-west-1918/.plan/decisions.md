@@ -84,3 +84,4 @@ away ruling: section-writer-060 leaves the montfaucon marker note (pages060.mjs)
 - the same day: over-the-meuse shows germany-1918 too, since its east edge left a strip of Germany bare.
 - zh-CN: 12 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
 - zh-CN: 32 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.
+- ru: 44 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-28, reviewed by an agent and stamped.

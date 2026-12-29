@@ -1,0 +1,41 @@
+# ru strings for the battle "monte-grappa-1917".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Austria-Hungary and Germany
+battle.sides.0.name: "Австро-Венгрия и Германия"
+
+# Austro-Hungarian army
+battle.sides.0.forces.0.name: "Австро-венгерская армия"
+
+# Four divisions, very weak, against Monte Grappa on 13 November*
+battle.sides.0.forces.0.strength: "Четыре очень слабые дивизии против Монте-Граппы 13 ноября*"
+
+# German troops
+battle.sides.0.forces.1.name: "Немецкие войска"
+
+# 33 officers and 1,173 men of the Jäger Division on Monte Grappa, 17 to 27 November*
+battle.sides.0.forces.1.casualties: "33 офицера и 1173 солдата Егерской дивизии на Монте-Граппе, 17–27 ноября*"
+
+# Italy
+battle.sides.1.name: "Италия"
+
+# One division of the IX Corps and two of the XVIII Corps in the Grappa sector*
+battle.sides.1.strength: "Одна дивизия IX корпуса и две дивизии XVIII корпуса на участке Монте-Граппы*"
+
+# First Battle of Monte Grappa
+battle.name: "Первая битва при Монте-Граппе"
+
+# 11 November – 23 December 1917
+battle.date: "11 ноября — 23 декабря 1917 года"
+
+# The Italian line on Monte Grappa and the Piave holds; Monte Tomba, the Melette and Monte Asolone are lost
+battle.result: "Итальянская линия на Монте-Граппе и Пьяве держится; Монте-Томба, Монте-Мелетта и Монте-Азолоне потеряны"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Alfred Krauss
+battle.sides.0.forces.0.commanders.0: "Альфред Краус"
+
+# Armando Diaz
+battle.sides.1.commanders.0: "Армандо Диас"

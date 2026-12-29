@@ -1,0 +1,59 @@
+# ru strings for the battle "vittorio-veneto-1918".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# Allies
+battle.sides.0.name: "Антанта"
+
+# 57 divisions and 8,900 guns; 56 divisions, 4 cavalry divisions and 7,700 guns*
+battle.sides.0.strength: "57 дивизий и 8900 орудий; 56 дивизий, 4 кавалерийские дивизии и 7700 орудий*"
+
+# Italy
+battle.sides.0.forces.0.name: "Италия"
+
+# 28,000 on Monte Grappa in the first six days*
+battle.sides.0.forces.0.casualties: "28 000 на Монте-Граппе за первые шесть дней*"
+
+# Britain
+battle.sides.0.forces.1.name: "Великобритания"
+
+# France
+battle.sides.0.forces.2.name: "Франция"
+
+# Austria-Hungary
+battle.sides.1.name: "Австро-Венгрия"
+
+# 58 divisions and 7,000 guns; 55 divisions, 6 cavalry divisions and 6,030 guns*
+battle.sides.1.strength: "58 дивизий и 7000 орудий; 55 дивизий, 6 кавалерийских дивизий и 6030 орудий*"
+
+# 360,000 taken prisoner, 436,675 by the official Italian count*
+battle.sides.1.casualties: "360 000 пленных; 436 675 по официальному итальянскому подсчёту*"
+
+# Battle of Vittorio Veneto
+battle.name: "Битва при Витторио-Венето"
+
+# 24 October – 4 November 1918
+battle.date: "24 октября — 4 ноября 1918 года"
+
+# Allied victory; the Austro-Hungarian front collapses
+battle.result: "Победа Антанты; австро-венгерский фронт рушится"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Armando Diaz
+battle.sides.0.commanders.0: "Армандо Диас"
+
+# Gaetano Giardino
+battle.sides.0.forces.0.commanders.0: "Гаэтано Джардино"
+
+# Enrico Caviglia
+battle.sides.0.forces.0.commanders.1: "Энрико Кавилья"
+
+# the Earl of Cavan
+battle.sides.0.forces.1.commanders.0: "Граф Кейвен"
+
+# Svetozar Boroević
+battle.sides.1.commanders.0: "Светозар Бороевич"
+
+# Archduke Joseph
+battle.sides.1.commanders.1: "Эрцгерцог Иосиф"

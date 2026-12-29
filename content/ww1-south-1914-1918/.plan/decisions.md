@@ -166,3 +166,4 @@
   anything wrong, and a wider extent draws every zone of the story again.
 - 2026-12-22 still open: `harita upload --story ww1-south-1914-1918`. It needs the store's credentials.
 - zh-CN: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.
+- ru: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-29, reviewed by an agent and stamped.

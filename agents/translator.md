@@ -80,6 +80,15 @@ A label does not end in a participle set off by a comma, as in «Колонна 
 participle before its noun, or make it a verb: «Разгромленная колонна Лузиньяна». Ruled on 7 December 2026, after a
 review found the form about a dozen times in one story.
 
+A date that stands alone takes no «год», «года» or «гг.». This is the modern style, and the owner ruled it on
+29 December 2026 for every Russian text.
+
+- It holds for the titles of a story, a group and a page, for the date line of a page and of a battle, and for a date
+  set off at the end of a label or a caption: «Верден и Сомма, 1916», «Западный фронт, 1918: последние наступления и
+  перемирие», «Август 1914 — март 1915», «Город берут немцы, 25 июля 1917».
+- The word stays where the date is part of a phrase, after a preposition or a noun: «в 1917 году», «с мая 1915 года»,
+  «в ночь на 25 августа 1914 года», «начало октября 1914 года», «Армии 1914 года». So the text of a page keeps it.
+
 ## French
 
 A range of dates or hours takes both its words: «du 27 octobre au 2 décembre», «d’avril à août», «de 6 h à 10 h»,

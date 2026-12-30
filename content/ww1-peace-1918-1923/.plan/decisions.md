@@ -139,3 +139,5 @@
 - 2026-12-29 session build-20261229T021254-eaf6bb38: ended. Agents' cost of the whole run: $395.17.
 
 - away ruling: the 19 terms of the glossary are agreed by the overseer — the owner said to add what is picked, and each term is a word a reader may not know and is told as a concept.
+- ru: 73 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-30, reviewed by an agent and stamped.
+- zh-CN: 72 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-30, reviewed by an agent and stamped.

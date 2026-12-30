@@ -19,7 +19,7 @@ is no annexation to settle their future without the Russians. The Russians threa
 
 @image hoffmann-czernin-kuhlmann
 
-In January Leon Trotsky, the commissar for foreign affairs, comes from [Petrograd](@petrograd-talks) to lead the
+In January [Leon Trotsky](#leon-trotsky), the [commissar](#peoples-commissar) for foreign affairs, comes from [Petrograd](@petrograd-talks) to lead the
 Russian side. He draws the talks out, hoping for revolution elsewhere or for the Allies to join.
 
 @image trotsky-brest-litovsk

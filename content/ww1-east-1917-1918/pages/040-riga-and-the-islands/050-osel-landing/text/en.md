@@ -2,7 +2,7 @@ Three islands close the Gulf of Riga: [Ösel](@osel-1917) (now Saaremaa), [Moon]
 
 At dawn on 12 October the Germans surprise the Russians in [Tagga Bay](@tagga-bay). The shore guns are soon silent. Two German battleships strike mines but fight on.
 
-How many Russians hold Ösel is not known for certain: probably one division.\*\* Many of the men no longer want to fight. Their only way out by land is the causeway to Moon, near [Orissar](@orissar). German cyclists under Captain von Winterfeld land apart from the others, ride east along the coast and reach the causeway that same evening.
+How many Russians hold Ösel is not known for certain: probably one division.\*\* Many of the men no longer want to fight. Their only way out by land is the causeway to Moon, near [Orissar](@orissar). German [cyclists](#cyclist-troops) under Captain von Winterfeld land apart from the others, ride east along the coast and reach the causeway that same evening.
 
 @image albion-cyclists
 

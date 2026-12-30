@@ -1,9 +1,9 @@
 In July 1917 the Russian offensive in Galicia has its greatest success in the south, where the plan asks for little. On
-6 July Lavr Kornilov's Russian Eighth Army attacks the Austro-Hungarian Third Army of Karl Tersztyánszky. The Russians
+6 July [Lavr Kornilov](#lavr-kornilov)'s Russian Eighth Army attacks the Austro-Hungarian Third Army of Karl Tersztyánszky. The Russians
 come from [Stanislau](@stanislau), a town they already hold.
 
 Two days later the line breaks. West of the town, at 10:30 in the morning on 8 July, the XII Corps of Vladimir
-Cheremisov goes forward. By noon the Austro-Hungarian 15th Division is streaming back in pieces. It had 7,700 rifles in
+Cheremisov goes forward. By noon the Austro-Hungarian 15th Division is streaming back in pieces. It had 7,700 [rifles](#rifle-strength) in
 the line, and by the next morning only 800 men have been gathered again.\*\* On 10 July the Russians take
 [Halicz](@halicz) on the Dniester. The same day Tersztyánszky loses his command, and Karl Křitek is named in his place.
 

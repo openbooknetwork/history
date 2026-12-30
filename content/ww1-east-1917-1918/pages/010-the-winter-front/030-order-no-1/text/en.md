@@ -10,7 +10,7 @@ The order is meant for the garrison of Petrograd alone, but it soon spreads alon
 electing officers, yet many soldiers believe that they may now choose their own.
 
 Tsar Nicholas II is at [Pskov](@pskov-abdication), the headquarters of the Northern Front. From [Mogilev](@mogilev) his
-chief of staff, General Mikhail Alekseyev, advises him to give up the throne, and the commanders of the Fronts, the
+[chief of staff](#general-staff), General Mikhail Alekseyev, advises him to give up the throne, and the commanders of the Fronts, the
 Russian army groups, agree. On 15 March Nicholas abdicates for himself and for his son. His brother Mikhail refuses the
 crown, and the monarchy is over. A Provisional Government takes power, and Alekseyev becomes supreme commander.
 

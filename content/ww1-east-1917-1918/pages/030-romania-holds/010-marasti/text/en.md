@@ -2,7 +2,7 @@ In July 1917 the Romanian army goes back to the attack. The Central Powers have 
 Bucharest, since the winter. The army, rebuilt with French help, stands in Moldavia, in the north-east, beside Russian
 armies.
 
-General Alexandru Averescu leads the Romanian Second Army. Across from it, in wooded hills, stands the group of the
+General [Alexandru Averescu](#alexandru-averescu) leads the Romanian Second Army. Across from it, in wooded hills, stands the group of the
 German general Friedrich von Gerok: Germans and Austro-Hungarians, with half as many battalions.\* On 22 July the
 Romanian and Russian guns open up, and fire for two days.
 

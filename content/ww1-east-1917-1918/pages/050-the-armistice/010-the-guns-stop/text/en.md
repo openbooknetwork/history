@@ -9,13 +9,13 @@ him and gives his post to Nikolai Krylenko, a Bolshevik and a reserve ensign.
 
 @image krylenko-portrait
 
-On 26 November Krylenko asks the Germans by radio for an armistice, and they agree. In the same days three Russian
+On 26 November Krylenko asks the Germans by [radio](#wireless-telegraphy) for an armistice, and they agree. In the same days three Russian
 envoys cross the German lines near [Dvinsk](@dvinsk-envoys).\* Many troops do not wait for them. Single divisions,
 corps and armies agree on ceasefires of their own: the Russian Special Army at [Kovel](@kovel-ceasefire) on 1 December
 and, by one account, the Russian Western Front at [Soly](@soly-ceasefire) on 4 December.
 
 On 2 December a Russian delegation under Adolf Joffe and Lev Kamenev crosses the lines at Dvinsk. It travels on to
-[Brest-Litovsk](@brest-litovsk-ceasefire), the seat of Ober Ost, the German command in the East. General Max Hoffmann,
+[Brest-Litovsk](@brest-litovsk-ceasefire), the seat of Ober Ost, the German command in the East. General [Max Hoffmann](#max-hoffmann),
 the chief of staff there, leads the talks.
 
 @image brest-litovsk-delegation-arrival

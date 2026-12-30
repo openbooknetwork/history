@@ -5,7 +5,7 @@ valley, behind General Alexandru Averescu's Romanian Second Army.
 
 The Romanians have taken over part of the front here from the Russians only days before, and the trenches are shallow.
 In three days the first line is lost. On 11 August the Württemberg Mountain Battalion, with the young officer Erwin
-Rommel, leads the Germans onto the height of [Coșna](@cosna). The Honvéd, Hungary's home army, take
+Rommel, leads the Germans onto the height of [Coșna](@cosna). The [Honvéd](#honved), Hungary's home army, take
 [Cireșoaia](@ciresoaia) and enter [Grozești](@grozesti). Ocna lies in sight.
 
 @image erwin-rommel-1917

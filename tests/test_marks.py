@@ -26,6 +26,7 @@ def said(text):
     "The plague, October – December 1348, and 8th – 11th centuries.", 'He writes: "we go — at once … or never".',
     "About 1,400\u00a0m wide, at −24\u00a0°C.", "| a | b |\n|---|---|\n| c   | d |", "One.\n\n---\n\nTwo.  \nThree.",
     "@image the-king--a", "See [the note](https://a.org/it’s--x) and `a--b`.", "A note.\\*\\*\\* It ends.",
+    "1330 – today, May – June, Spring – summer 1347, Mid – late July.", "[a](http://x.org/a_(b)--c)", "1.  one\n-  two", "About 5\u00a0€.",
     "<!-- a — note -->", "Prince İsmâil, ʿAlī and Žižka."])
 def test_a_right_text_has_no_fault(text):
     assert said(text) == []
@@ -34,6 +35,7 @@ def test_a_right_text_has_no_fault(text):
 @pytest.mark.parametrize("text, says", [
     ("Athens’s", "`'`"), ("the ‘Bull’", "`'`"), ("“lost”", '`"`'), ("He goes — at last.", "no em dash"),
     ("The king – an old man – rides.", "never as a break"), ("The king– rides.", "never as a break"),
+    ("He came in 1914 – and left.", "never as a break"), ("The 5th Army – tired – fell back.", "never as a break"),
     ("He waits… and goes.", "no ellipsis"), ("He waits...", "`…`"), ("a -- b", "double hyphen"),
     ("two  spaces", "one space"), ("soft\u00adhyphen", "invisible"), ("zero\u200bwidth", "invisible"),
     ("the\u00a0king", "no-break space"), ("a − b", "minus")])
@@ -67,7 +69,6 @@ def test_the_fields_a_reader_sees_are_read_and_no_other():
     assert len(lines(entry, "title: A’s\nrole: B’s\nalso: [C’s]\nsources: [D’s]\nnative: {text: E’s, lang: fr}")) == 2
     card = "name: A’s\nsides: [{name: B’s, commanders: [C’s], forces: [{name: D’s, strength: 5}]}]"
     assert len(lines("content/a-story/shared/battles/x/battle.yaml", card)) == 4
-    assert lines("content/a-story/.plan/010/battles/battle.yaml", card) == []
     assert lines("content/a-story/.plan/010/text.yaml", "title: A’s") == []
     one = json.dumps({"type": "Feature", "properties": {"name": "A’s"}})
     many = json.dumps({"type": "FeatureCollection", "features": [json.loads(one), {"properties": None}]})
@@ -171,3 +172,31 @@ def test_a_reviewers_own_slip_is_said_before_it_hands_its_round_in(tmp_path, mon
         fingerprint.main(["a-story", "entries", "--since", "a", "--round", str(tmp_path / "review-entries-1" / "review-1")])
     out = capsys.readouterr().out
     assert stop.value.code == 1 and out.startswith(f"marks: {entry}: line 1") and "after" not in out
+
+
+def test_a_file_of_an_odd_shape_is_no_error():
+    # an error puts the task in ERROR, and the launcher starts nobody for it
+    for name, text in {f"{PAGE}/page.yaml": "date: 1942-02-30", "content/shared/glossary/x/entry.yaml": "died: 1431-02-30",
+                       f"{PAGE}/routes/a.geojson": '{"properties": ["a"]}', f"{PAGE}/routes/b.geojson": '{"features": 5}',
+                       "content/a-story/.plan/images/010.yaml": "5", "part": "[]"}.items():
+        assert marks.work_faults({name: text}, "a-story") == []
+
+
+def test_the_zones_of_a_story_with_stages_by_rule_are_read_from_the_part():
+    part = {"zones.yaml": {"rome": {"name": "Rome’s land"}}}
+    assert len(marks.work_faults({"part": json.dumps(part)}, "a-story")) == 1
+
+
+def test_a_reviewer_is_not_asked_for_a_file_it_did_not_change_nor_for_a_picture_taken_over():
+    picture, text = "content/shared/images/x-1/image.yaml", f"{PAGE}/text/en.md"
+    work = {"content/a-story/.plan/glossary/images.yaml": "- {placeholder: a, image: x-1, moved: true}",
+            picture: "caption: A’s", text: "It’s."}
+    assert marks.work_faults(work, "a-story", only={picture}) == []
+    assert len(marks.work_faults(work, "a-story", only={text})) == 1
+
+
+def test_a_build_that_reuses_a_picture_of_the_book_leaves_its_caption():
+    own, book = "content/a-story/shared/images/x-1/image.yaml", "content/shared/images/y-2/image.yaml"
+    work = {"content/a-story/.plan/images/010.yaml": "- {placeholder: a, image: x-1}\n- {placeholder: b, image: y-2}",
+            own: "caption: A’s", book: "caption: B’s"}
+    assert [line.split(":")[0] for line in marks.work_faults(work, "a-story")] == [own]

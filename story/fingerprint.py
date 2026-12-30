@@ -121,8 +121,7 @@ def checked(before, now, round_path, story_id, kind, section=None, battle=None):
             return [*found, NOT_CHECKED], False
     # the marks of every kind, the glossary's too: a slip that passes here goes to the producer, and what the producer
     # mends asks every reviewer again
-    changed = changes.load(now) or {} if differing is None else {name: new for name, (_, new) in differing.items()}
-    found = marks.work_faults(changed, story_id)
+    found = marks.work_faults(changes.load(now) or {}, story_id, only=differing)
     if found:
         return [*(f"marks: {line}" for line in found), NOT_CHECKED], False
     lines = ["changed sentences, old then new:"]

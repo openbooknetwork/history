@@ -12,7 +12,7 @@ from . import changes
 
 # The stories whose texts held other marks when the rule came, by folder name. Mending one mark opens every review of
 # its text again and puts its translations out of date, so their own files are left alone. A story that is mended
-# goes off the list.
+# goes off the list. The four stories inside `ottoman` have no plan, so no task of a build reads them.
 BEFORE_MARKS = (
     "alexander-the-great", "american-revolutionary-war", "ataturk-turkish-republic", "black-death",
     "expedition-of-the-thousand", "genpei-war", "hussite-wars", "joan-of-arc", "maya-civilization",
@@ -22,9 +22,10 @@ BEFORE_MARKS = (
     "ww1-west-1918",
 )
 
-# The keys whose words a reader sees, by the name of their file.
+# The keys whose words a reader sees, by the name of their file. `story.yaml` is not here: no task that holds the rule
+# writes it whole.
 KEYS = {
-    "page.yaml": {"title", "date", "name"},
+    "page.yaml": {"title", "date", "name", "text"},
     "group.yaml": {"title"},
     "markers.yaml": {"label", "note"},
     "zones.yaml": {"name"},
@@ -33,16 +34,17 @@ KEYS = {
     "entry.yaml": {"title", "role", "born", "died"},
     "people-names.yaml": {"title"},
 }
-# The part of the maps' snapshot: each page's page.yaml, and the shared markers its pages name.
-MAPS = KEYS["page.yaml"] | KEYS["markers.yaml"]
+# The parts of a snapshot that hold text, by a key each has: what a producer owns in a file it shares with others.
+PARTS = {"shared markers": KEYS["page.yaml"] | KEYS["markers.yaml"], "zones.yaml": KEYS["zones.yaml"]}
+BOOK = "content/shared/images/"
 # A key whose values are other people's words, as they wrote them.
 QUOTED = {"sources", "native", "also", "credit"}
 
 STRAIGHT = str.maketrans("‘’‚‛“”„‟", "''''\"\"\"\"")
 CURLY = re.compile("[‘’‚‛“”„‟]")
 QUOTATION = re.compile(r'"[^"]*"')
-FILLED = re.compile(r"^[ \t]*@image[^\n]*|`[^`\n]*`|(?<=\]\()[^)\n]*(?=\))|https?://\S+|<!--[\s\S]*?-->"
-                    r"|^[ \t|:-]+$", re.M)
+FILLED = re.compile(r"^[ \t]*@image[^\n]*|`[^`\n]*`|(?<=\]\()(?:[^()\n]|\([^()\n]*\))*(?=\))|https?://\S+"
+                    r"|<!--[\s\S]*?-->|^[ \t|:-]+$", re.M)
 # Each mark but the curly ones, with what to write instead. `outside`: a quotation keeps it, as its source has it.
 OUTSIDE = (
     (re.compile("—"), "no em dash outside a quotation: a comma, a colon or a new sentence"),
@@ -52,13 +54,15 @@ ANYWHERE = (
     (re.compile(r"\.\.\."), "`…`, and only inside a quotation"),
     (re.compile(r"--+"), "no double hyphen"),
     (re.compile("[\u00ad\u200b-\u200f\u2060\ufeff\ufffd]"), "no invisible or broken character"),
-    (re.compile("[\u00a0\u202f](?![^\\W\\d_]|[°%])|(?<![0-9])[\u00a0\u202f]"),
+    (re.compile("[\u00a0\u202f](?![^\\W\\d_]|[°%€£$])|(?<![0-9])[\u00a0\u202f]"),
      "a no-break space only between a figure and its unit"),
     (re.compile(r"−(?![0-9])"), "a minus sign only before a figure"),
-    (re.compile(r"(?<=[^\s|])[ ]{2,}(?=[^\s|])"), "one space"),
+    (re.compile(r"(?m)(?<=[^\s|])(?<!^[-*])(?<!^\d\.)[ ]{2,}(?=[^\s|])"), "one space"),
 )
 DASH = re.compile(r"(\s?)–(\s?)")
-NEAR = 4  # the words on each side of a spaced dash among which a span has a figure
+NEAR = 4  # the words on each side of a spaced dash among which a span of dates has its date
+DATE = re.compile(r"[0-9]|\b(?:January|February|March|April|May|June|July|August|September|October|November|December"
+                  r"|today|[Ss]pring|[Ss]ummer|[Aa]utumn|[Ww]inter|[Mm]id)\b")
 
 
 def _filled(text):
@@ -68,11 +72,9 @@ def _filled(text):
 
 def _dashes(text):
     for found in DASH.finditer(text):
-        before, after = text[:found.start()], text[found.end():]
-        spaced = found[1] and found[2]
-        if spaced:
-            near = " ".join(before.split()[-NEAR:] + after.split()[:NEAR])
-            if re.search(r"[0-9]", near):
+        before, after = text[max(0, found.start() - 80):found.start()], text[found.end():found.end() + 80]
+        if found[1] and found[2]:
+            if DATE.search(" ".join(before.split()[-NEAR:])) and DATE.search(" ".join(after.split()[:NEAR])):
                 continue
         elif not found[1] and not found[2] and before.strip() and after.strip():
             continue
@@ -104,11 +106,15 @@ def exempt(name, story):
     return story in BEFORE_MARKS and (name == "part" or f"content/{story}/" in name) and "/.plan/glossary/" not in name
 
 
-def _moved(snapshot):
-    """The image folders a list of the snapshot took over from a story as they were: nobody may change their caption."""
-    rows = [row for name, text in snapshot.items() if name.endswith("images.yaml") and "/.plan/" in name
-            for row in changes.parse(name, text or "") or [] if isinstance(row, dict)]
-    return {str(row.get("image")) for row in rows if row.get("moved") is True}
+def _others(snapshot):
+    """The folders of the pictures in a finder's work that are another story's, whose captions it may not change: for
+    the glossary the ones its list took over as they were, for a build each picture of the book."""
+    if any("/.plan/images/" in name for name in snapshot):
+        return {str(PurePosixPath(name).parent) for name in snapshot if name.startswith(BOOK)}
+    lists = [changes.parse(name, text or "") for name, text in snapshot.items()
+             if name.endswith("images.yaml") and "/.plan/glossary/" in name]
+    return {f"{BOOK}{row.get('image')}" for rows in lists if isinstance(rows, list) for row in rows
+            if isinstance(row, dict) and row.get("moved") is True}
 
 
 def _fields(name, text):
@@ -120,16 +126,14 @@ def _fields(name, text):
         # read as JSON, since a map's file is long and a YAML reader takes seconds for it
         try:
             shape = json.loads(text) if "/.plan" not in name else {}
-            shapes = shape.get("features") or [shape]
-        except (ValueError, AttributeError):
-            shapes = []
-        names = [(shape.get("properties") or {}).get("name") for shape in shapes if isinstance(shape, dict)]
+            names = [(each.get("properties") or {}).get("name") for each in shape.get("features") or [shape]]
+        except (ValueError, AttributeError, TypeError):
+            names = []
         return [("name", said) for said in names if isinstance(said, str)]
     data = changes.parse(name, text)
     if name == "part":
-        keys = MAPS if isinstance(data, dict) and "shared markers" in data else set()
-    elif path.name == "battle.yaml" and path.parent.parent.name != "battles":
-        keys = set()  # a battle's plan, and not its card
+        # the maps' pages and shared markers, or the zones' entries; any other part holds no text
+        keys = next((keys for key, keys in PARTS.items() if isinstance(data, dict) and key in data), set())
     else:
         keys = KEYS.get(path.name, set())
     found = []
@@ -140,15 +144,16 @@ def _fields(name, text):
     return found
 
 
-def work_faults(snapshot, story):
+def work_faults(snapshot, story, only=None):
     """Each mark that breaks the rule in a producer's work, a line each, from the work's snapshot. `story` is the
-    story's folder name."""
-    moved, lines = _moved(snapshot), []
+    story's folder name, and `only` the files to read: the whole snapshot says whose a picture is."""
+    others, lines = _others(snapshot), []
     for name, text in sorted(snapshot.items()):
-        if text is None or exempt(name, story) or PurePosixPath(name).parent.name in moved:
+        if text is None or exempt(name, story) or str(PurePosixPath(name).parent) in others \
+                or (only is not None and name not in only):
             continue
         for place, words in _fields(name, text):
             for line, near, says in faults(words):
-                where = f"{'the maps' if name == 'part' else name}: {place or f'line {line}'}"
+                where = f"{'the maps or the zones' if name == 'part' else name}: {place or f'line {line}'}"
                 lines.append(f'{where}: "{near}": {says}')
     return lines

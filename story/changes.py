@@ -182,7 +182,7 @@ def _field(path, old, new):
 def parse(name, text):
     try:
         return parsed("changes-safe", text, yaml.safe_load)
-    except yaml.YAMLError:
+    except (yaml.YAMLError, ValueError):  # a ValueError is a date that does not exist, 1431-02-30
         return None
 
 

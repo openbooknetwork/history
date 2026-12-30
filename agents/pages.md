@@ -119,6 +119,16 @@ These hold for a story whose pages each list their zones.
   rest, and "Only the story" in `agents/text.md` holds for a note as for a text. A fact that matters and has no room
   in the note belongs in the page's text, and never makes the note longer.
 
+## Flags and lakes
+
+The map cuts each large natural lake out of the land and the zones, so it shows as water. On a page that draws a
+state's flag over its land, with an emblem such as `crescent-star` in `plugins/emblems/`, the lakes read as holes in
+the flag. Such a page has `lakes: false` in its `page.yaml`.
+
+Every other page leaves the field out, and no page takes it to tidy a map. A battle plan is no flag, and neither is a
+marker's `flag` icon. This rule asks for no flag: add none that you were not asked for. A lake that a border crosses
+stays water with the field too, and that is no fault: "Lakes" in `node_modules/@openbooknetwork/harita/docs/map.md`.
+
 ## Shared zones
 
 A state's lands in a year that several stories show, such as the Ottoman lands of 1402 in the stories of Bayezid I

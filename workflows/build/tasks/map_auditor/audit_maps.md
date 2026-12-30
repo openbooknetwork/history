@@ -18,11 +18,11 @@ The context gives the folder of the pages under `pages` and the folder of the se
 - The claims each page's `rests_on` names, in `content/<story>/.plan/research/<number>.yaml`, and the files they
   quote, at what they say of borders, marches and places.
 - `content/<story>/.plan/rules.md`.
-- These sections of the guides: battle cards and plans, zone families, zones and markers from page to page, shared
-  zones, the basis of a drawing, image placeholders, and how a review is written.
+- These sections of the guides: battle cards and plans, zone families, zones and markers from page to page, flags
+  and lakes, shared zones, the basis of a drawing, image placeholders, and how a review is written.
 
   ```
-  awk '/^## /{p=/Battle cards|Battle plans|Zone families|Zones and markers|Shared zones/} p' agents/pages.md
+  awk '/^## /{p=/Battle cards|Battle plans|Zone families|Zones and markers|Flags|Shared zones/} p' agents/pages.md
   awk '/^## /{p=/basis of a drawing/} p' agents/evidence.md
   cat agents/placeholders.md agents/reviews.md agents/build-fixes.md
   ```
@@ -117,6 +117,7 @@ changes: [geometry]
 - **Families.** Each state has the family the map design gives it, and a page shows each family in one zone.
 - **A battle with phases.** The page that holds its card shows nothing of how the battle ends: a retreat, a flight or
   a zone the battle wins on it is a fault.
+- **Flags.** A page whose emblem draws a state's flag over its land has `lakes: false`, and no other page has it.
 - **From page to page.** A border that differs between two pages changed in an event the later page tells. The
   section's first page goes on from the last page of the section before it.
 - **Shared zones.** A state's lands that `harita zones --like` finds in another story are that shared zone.

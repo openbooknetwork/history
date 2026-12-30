@@ -54,7 +54,7 @@ function page(dir, title, date, from, to) {
   fs.writeFileSync(file, [
     '# Written by content/singapore/.plans/singapore-1942.mjs. Change it there and run it again.',
     `title: ${q(title)}`, `date: ${q(date)}`, `when: { from: ${from}, to: ${to} }`,
-    'zones: []', 'routes: []', 'tally: { population: 767700 }', 'sources:',
+    'zones: []', 'routes: []', 'tally: { population: 767700 }', 'tally_year: 1939', 'sources:',
     '  - "S. Woodburn Kirby, The War Against Japan, vol. 1: The Loss of Singapore, HMSO, 1957"',
     `  - ${q('A. E. Percival, "Operations of Malaya Command, from 8th December 1941 to 15th February 1942", Supplement to the London Gazette, 26 February 1948')}`,
     'map_sources:', '  - text: "Rivers and reservoirs: © OpenStreetMap contributors, ODbL"',

@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as yaml from 'js-yaml';
+import { yearOf } from './tally-years.mjs';
 
 const STORY = 'content/singapore';
 const PLAN = `${STORY}/.plan/020-the-free-port`;
@@ -125,7 +126,7 @@ planned.forEach((page, n) => {
   let y = HEAD + `title: ${q(page.title)}\ndate: ${q(page.date)}\nwhen: { from: ${page.when}, to: ${page.until} }\n`
     + `bbox: [${map.bbox.join(', ')}]\nzones: [${shown.join(', ')}]\n`
     + `routes: [${(map.routes ?? []).map(r => r.id).join(', ')}]\nmarkers: [${page.markers.join(', ')}]\n`
-    + `tally: ${tallyOf(map.tally)}\n`;
+    + `tally: ${tallyOf(map.tally)}\n${yearOf(page.id)}\n`;
   // the writer may change the sources in page.yaml: a rerun keeps the lines already there
   const file = path.join(dir, 'page.yaml');
   const kept = (fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '').match(/^sources:\n(?:  - .*\n)+/m);

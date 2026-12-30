@@ -76,7 +76,7 @@ function page(dir, title, date) {
   fs.mkdirSync(`${STORY}/${SECTION}/${dir}`, { recursive: true });
   fs.writeFileSync(`${STORY}/${SECTION}/${dir}/page.yaml`, [
     '# Written by content/singapore/.plans/slim-river-1942.mjs. Change it there and run it again.',
-    `title: ${q(title)}`, `date: ${q(date)}`, 'when: 1942-01-07', 'zones: []', 'routes: []', 'tally: { population: 767700 }',
+    `title: ${q(title)}`, `date: ${q(date)}`, 'when: 1942-01-07', 'zones: []', 'routes: []', 'tally: { population: 767700 }', 'tally_year: 1939',
     'sources:',
     '  - "S. Woodburn Kirby, The War Against Japan, vol. 1: The Loss of Singapore, HMSO, 1957"',
     `  - ${q('A. E. Percival, "Operations of Malaya Command, from 8th December 1941 to 15th February 1942", '

@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import * as yaml from 'js-yaml';
+import { yearOf } from './tally-years.mjs';
 
 const STORY = 'content/singapore';
 const PLAN = `${STORY}/.plan/040-building-a-state`;
@@ -73,7 +74,7 @@ pages.forEach((p, i) => {
   const map = maps[p.id];
   let y = HEAD + `title: ${q(p.title)}\ndate: ${q(p.date)}\nwhen: { from: ${q(p.when)}, to: ${q(p.until)} }\n` +
     `bbox: [${map.bbox.join(', ')}]\nzones: [${zonesOf(p.id).join(', ')}]\nroutes: []\n` +
-    `markers: [${p.markers.join(', ')}]\ntally: ${tallyOf(map.tally)}\n`;
+    `markers: [${p.markers.join(', ')}]\ntally: ${tallyOf(map.tally)}\n${yearOf(p.id)}\n`;
   // The section's writer may fill the sources in page.yaml: a rerun keeps the lines already there.
   const file = path.join(dir, 'page.yaml');
   const sources = read(file)?.sources ?? text[p.id].sources;

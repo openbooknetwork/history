@@ -8,7 +8,7 @@ On 23 November 1914 the Germans take about 700 m of trench east of [Festubert](@
 
 On 14 December British and French troops attack [Wijtschate](@wijtschate-december) (then Wytschaete). Their guns have not cut the German wire, and the attack fails. The 1st Gordon Highlanders lose 7 of their 9 officers and about 250 of their 550 men.
 
-On 20 December the Germans blow up ten small mines under the trenches before [Givenchy](@givenchy) and attack. The Indian Corps, without proper winter clothing, loses much of its line. Most of the British 1st Division comes up through Béthune. By 22 December Givenchy and most of the lost ground are British again, at a cost to the division of 1,682 men.
+On 20 December the Germans blow up ten small [mines](#tunnel-mine) under the trenches before [Givenchy](@givenchy) and attack. The Indian Corps, without proper winter clothing, loses much of its line. Most of the British 1st Division comes up through Béthune. By 22 December Givenchy and most of the lost ground are British again, at a cost to the division of 1,682 men.
 
 @image indian-corps-trench-1914
 

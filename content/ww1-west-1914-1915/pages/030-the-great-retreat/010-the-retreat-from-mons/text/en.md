@@ -2,11 +2,11 @@ On 24 August Joseph Joffre, the French commander-in-chief, accepts that his offe
 
 At [Élouges](@elouges) a small British flank guard holds off a whole German corps so that the 5th Division can get away. It pays heavily. One battalion, the 1st Cheshire, has nearly 1,000 men in the morning, and about 200 answer the roll call that evening.
 
-For the night the BEF stops on a line through [Bavay](@bavay). Sir John orders it on to Le Cateau, some fifteen miles further, but the Forest of Mormal is in the way. So he splits his army. I Corps, under Sir Douglas Haig, goes east of the forest, and II Corps, under Sir Horace Smith-Dorrien, goes west of it.
+For the night the BEF stops on a line through [Bavay](@bavay). Sir John orders it on to Le Cateau, some fifteen miles further, but the Forest of Mormal is in the way. So he splits his army. I Corps, under [Sir Douglas Haig](#douglas-haig), goes east of the forest, and II Corps, under Sir Horace Smith-Dorrien, goes west of it.
 
 @image retreat-bef-on-the-march
 
-The retreat lasts thirteen days, and the men march at least 200 miles in that time. On the 25th they walk about 20 miles in great heat, with little sleep. That evening German troops run into Haig’s corps at [Landrecies](@landrecies). They answer the sentry in French, come close in the dark and charge. The Guards hold them off just outside the town until past midnight.
+The retreat lasts thirteen days, and the men march at least 200 miles in that time. On the 25th they walk about 20 miles in great heat, with little sleep. That evening German troops run into Haig’s corps at [Landrecies](@landrecies). They answer the sentry in French, come close in the dark and charge. The [Guards](#guards) hold them off just outside the town until past midnight.
 
 @image retreat-joffre
 

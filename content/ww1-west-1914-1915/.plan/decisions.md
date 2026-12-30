@@ -71,3 +71,6 @@
   cards, aubers-ridge and festubert, in place of aubers-ridge-and-festubert. The story has 52 pages.
 - zh-CN: 52 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
 - ru: 52 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-28, reviewed by an agent and stamped.
+step glossary: done 2026-12-30, 17 terms and 5 people
+away ruling: the term list is agreed — the owner is away and asked for the run
+session glossary-20261229T234318-9b9dbc43: ended

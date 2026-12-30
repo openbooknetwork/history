@@ -11,6 +11,8 @@
 - The fetched articles in `content/<story>/.wikipedia/`: their footnotes lead to the sources.
 - Which sources count, and when two are independent:
   `awk '/^## /{p=/Which sources count|Independent sources/} p' agents/evidence.md`
+- `.plan/run/brief-sources.md` of the story, where it is there: the brief came from a collection. It lists the
+  addresses the brief rests on and the words that prove each day. Take its other addresses into the list.
 
 ## Writes
 

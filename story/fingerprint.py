@@ -16,6 +16,10 @@
     uv run python -m story.fingerprint <story> plan <section>
     uv run python -m story.fingerprint <story> battle-plan <section> <battle>
     uv run python -m story.fingerprint <story> map-design
+    uv run python -m story.fingerprint --collection <collection> events <part>
+    uv run python -m story.fingerprint --collection <collection> stories
+    uv run python -m story.fingerprint --collection <collection> draft <story>
+    uv run python -m story.fingerprint --collection <collection> lists
 
 A reviewer of the build or the glossary that changed the work adds `--since <fingerprint> --round <path>`: the
 fingerprint its context gave for the producer's file, and the path its context gives under `write`. The command
@@ -34,7 +38,7 @@ The zones, and the work of a glossary (its entries and their images, and its peo
 entries and their images), have no section, so of their change the marks alone are checked. `--since` without
 `--round` prints this text.
 
-The last five kinds are the work of `pre-plan` and `plan`, whose producers declare no type of change. Their reviewer
+The kinds from `page-list` on are the work of `pre-plan`, `plan` and a collection, whose producers declare no type. Their reviewer
 writes what the plain form prints as `after`, with no `changes` (agents/reviews.md). They take no `--since`: the
 command says so and ends with status 1.
 """
@@ -42,7 +46,7 @@ command says so and ends with status 1.
 import sys
 from pathlib import Path
 
-from . import changes, marks, selfcheck
+from . import changes, collection, marks, selfcheck
 from .battleplan import BattlePlan
 from .battles import BattlePages
 from .claims import Claims
@@ -53,7 +57,7 @@ from .imagelist import SectionImages
 from .mapdesign import MapDesign
 from .maps import SectionMaps
 from .pagelists import PageLists
-from .reviews import producer_key
+from .reviews import digest, producer_key
 from .texts import SectionTexts
 from .zones import Zones
 
@@ -89,6 +93,22 @@ PRODUCERS = {"texts": "write-texts", "maps": "draw-maps", "images": "find-images
              "zones": "draw-zones", "entries": "write-entries", "entry-images": "find-entry-images",
              "people": "pick-people", "people-names": "name-people", "person-entries": "write-people",
              "person-images": "find-person-images"}
+
+
+def of_collection(args):
+    """The fingerprint of a collection's work, as its producer in `collection` or `briefs` gives it."""
+    name, kind, *rest = args if len(args) > 1 else (None, None)
+    if kind not in ("events", "stories", "draft", "lists") or len(rest) != (kind in ("events", "draft")):
+        sys.exit(__doc__)
+    plan = collection.Collection(collection.PLANS / name)
+    known = {"events": plan.parts, "draft": plan.members}.get(kind)
+    if not plan.folder.is_dir() or known is not None and rest[0] not in known:
+        sys.exit(f"the collection {name} has no {kind} {' '.join(rest)}".rstrip())
+    return digest(paths={"events": lambda: [plan.events_file(*rest)], "stories": lambda: [plan.stories_file],
+                         "draft": lambda: [plan.draft_file(*rest), plan.cut_file(*rest)],
+                         "lists": plan.lists}[kind]())
+
+
 UNKNOWN = "  not known: a snapshot is missing"
 NOT_CHECKED = "not checked: put these right and run again"
 
@@ -155,6 +175,9 @@ def option(args, name):
 
 
 def main(args):
+    if args[:1] == ["--collection"]:
+        print(of_collection(args[1:]))
+        return
     before, args = option(args, "--since")
     round_path, args = option(args, "--round")
     if before == "" or round_path == "" or (before is None) != (round_path is None):

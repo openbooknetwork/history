@@ -13,6 +13,9 @@ Two files of `content/<story>/.plan/` that agree say what each fetched source is
 - Which sources count, when two are independent, and the claims a story turns on:
   `awk '/^## /{p=/Which sources count|Independent sources|Claims a story turns on/} p' agents/evidence.md`
 - How you answer `lacks`, and how a text goes into YAML, in quotes: points 1 and 2 of `agents/making.md`.
+- `.plan/run/brief-sources.md` of the story, where it is there: the brief came from a collection. It lists the
+  addresses the brief rests on and the words that prove each day. Give each day that it proves
+  the same source under `dates`, and any source that gives another day beside it.
 
 ## Writes
 

@@ -4,6 +4,7 @@ The notes are split by job. Read the file of each job you were given.
 
 | Job | Read |
 |---|---|
+| Plan a collection of stories, to a brief for each | the command `/plan-collection` |
 | Plan and build a story, from its brief to the finished pages | `agents/overseer.md` |
 | Build a story in a cloud session, unattended: the overseer alone | `agents/overseer.md`, then `agents/cloud.md` |
 | Size a story: its pages and their count | `agents/outline.md` |
@@ -29,6 +30,11 @@ The roles of `.claude/agents/`. Each role's file names its task files in `workfl
 
 | Agent | Work |
 |---|---|
+| `surveyor` | lists what happened in one part of a collection's subject, with the proof of each day |
+| `collection-planner` | divides the events among the stories, and answers the writers' corrections |
+| `collection-historian` | reviews the proofs of each part, the events of all parts together, then the stories |
+| `brief-writer`, `brief-reviewer` | the brief of one story of a collection |
+| `collection-reader` | reads every brief of a collection as one work |
 | `research-coordinator` | finds a story's sources, has them fetched, and writes what covers each chapter |
 | `source-reviewer` | says for each listed article whether it is about what its line's note says |
 | `researcher` | researches one chapter and writes its claims |

@@ -20,6 +20,11 @@ class RuleDeclinedTask(StoryTask):
     class Meta:
         abstract = True
 
+    @property
+    def ruled(self):
+        """How the ruling tool names the story."""
+        return self.story.name
+
     @transient_property
     def found(self):
         # the gate and the check of one execution read the review files once
@@ -84,5 +89,5 @@ class RuleDeclinedTask(StoryTask):
             held = [one for one in found if one.waiting or one.again or one.clashing]
             self.block("; ".join(holds), context=self.fitted(lambda room: {
                 "declined": listed(held, room), "errors": first([one.error() for one in faulty], room),
-                "rule": f"uv run python -m story.tools.rule_declined {self.story.name} <file> --again"}))
+                "rule": f"uv run python -m story.tools.rule_declined {self.ruled} <file> --again"}))
         return True

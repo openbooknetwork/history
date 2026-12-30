@@ -27,6 +27,7 @@ import unicodedata
 from pathlib import Path
 
 from story.disk import read_json_yaml
+from story.quotes import letters, stand
 from story.validators.common import CONTENT, say, story_dir
 from story.yamlread import load, read
 
@@ -52,7 +53,7 @@ def squash(text):
     that is no text."""
     if not isinstance(text, str):
         raise TypeError(f"{text!r} is no text")
-    text = unicodedata.normalize("NFC", text)
+    text = letters(unicodedata.normalize("NFC", text))
     for pattern, to in MARKUP:
         text = pattern.sub(to, text)
     return text.strip().lower()
@@ -60,15 +61,7 @@ def squash(text):
 
 def holds(body, quote):
     """True when a squashed text holds the quote: its parts in order, each after the one before."""
-    at = 0
-    for part in (p.strip() for p in re.split(r"…|\.\.\.", squash(quote))):
-        if not part:
-            continue
-        found = body.find(part, at)
-        if found < 0:
-            return False
-        at = found + len(part)
-    return True
+    return stand(body, [part for part in (p.strip() for p in re.split(r"…|\.\.\.", squash(quote))) if part])
 
 
 def file_named(story, name, rest):

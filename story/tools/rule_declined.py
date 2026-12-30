@@ -11,6 +11,8 @@ time, and a line for each into the story's `decisions.md`. Run from the repo roo
       reason: "The plan names no stage for the page."
     EOF
 
+For a collection, `--collection <collection> <file>` stands in the place of `<story> <file>`.
+
 <file> is the reviewer's last file for the producer, as the task `rule-declined` gives it under `file`. `index` is
 the place of a failure in the file's `failures` as it stands, from 0. One call rules on the whole file: it needs an
 entry for every failure that has no ruling yet, because a drop moves the failures after it, and an index read before
@@ -47,6 +49,7 @@ from winslow.exceptions import ReviewCycleError
 from winslow.review import ReviewFile, ReviewFolder
 from winslow.review.files import ROUND_NAME, ReviewLoader
 
+from story import collection as plans
 from story import disk
 from story.declined import RULED, WAITS, clashes, ruled
 from story.tools import sessions
@@ -64,7 +67,7 @@ class Refused(Exception):
     """A call the tool does not carry out. Its text says why."""
 
 
-def place(story, file):
+def place(story, file, collection=False):
     """The path of a review file with its reviewer, its producer and its round, read from the path alone. It
     refuses a path that is not a reviewer's last file for a producer, in a workflow of this story: Winslow reads
     the last file alone, and a ruling in any other would change nothing."""
@@ -73,7 +76,8 @@ def place(story, file):
     number = ROUND_NAME.fullmatch(parts[2]) if len(parts) == 4 else None
     if not (number and path.suffix == ".yaml" and path.is_file()):
         raise Refused(f"{file} is no file of a producer in a round of a reviewer under {reviews}")
-    if sessions.story_of(parts[0]) != story:
+    of_collection = parts[0].startswith(("collection-", "briefs-"))
+    if sessions.story_of(parts[0]) != story or of_collection != collection:
         raise Refused(f"{file} is a review of {sessions.story_of(parts[0])}, not of {story}")
     last = ReviewFolder(path.parents[1]).last_round
     if int(number[1]) != last:
@@ -195,14 +199,20 @@ def state(data):
     return "passed, or review where the reviewer's own change is still to be read"
 
 
-def rule(story, file, rulings, again=False, today=None):
+def rule(story, file, rulings, again=False, today=None, collection=False):
     """Applies the rulings, a YAML text, to the review file, and returns the lines to print. It raises Refused
     before anything is written."""
-    folder = story_dir(story, disk.CONTENT)
-    if folder is None or not (folder / ".plan").is_dir():
-        raise Refused(f"no story {story} with a plan folder in content/")
-    decisions = folder / ".plan" / "decisions.md"
-    path, reviewer, producer, number = place(story, file)
+    if collection:
+        plan = plans.PLANS / story
+        if not plan.is_dir():
+            raise Refused(f"no collection {story} in collections/.plan/")
+    else:
+        folder = story_dir(story, disk.CONTENT)
+        if folder is None or not (folder / ".plan").is_dir():
+            raise Refused(f"no story {story} with a plan folder in content/")
+        plan = folder / ".plan"
+    decisions = plan / "decisions.md"
+    path, reviewer, producer, number = place(story, file, collection)
     data = read(path, number)
     if data.get("actioned") is not True:
         raise Refused(f"{file} does not hold `actioned: true`: its producer declined nothing")
@@ -230,11 +240,12 @@ def rule(story, file, rulings, again=False, today=None):
 
 def main(args):
     again = "--again" in args
-    rest = [arg for arg in args if arg != "--again"]
+    collection = "--collection" in args
+    rest = [arg for arg in args if arg not in ("--again", "--collection")]
     if len(rest) != 2 or rest[0].startswith("-"):
         sys.exit(__doc__)
     try:
-        print("\n".join(rule(*rest, sys.stdin.read(), again)))
+        print("\n".join(rule(*rest, sys.stdin.read(), again, collection=collection)))
     except Refused as error:
         sys.exit(f"refused, and nothing is written:\n{error}")
 

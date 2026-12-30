@@ -70,10 +70,10 @@ def point(content):
             module.CONTENT = content
 
 
-def load(name, story, monkeypatch, content=None):
+def load(name, story, monkeypatch, content=None, option="--story"):
     """The workflow of that name for the story, with its tasks, as `winslow show --initialize` builds it. `content`
     is the folder the story is in, where it is not `content/` of the repository."""
-    monkeypatch.setattr(sys, "argv", ["winslow", "show", "--workflow", name, "--initialize", "--story", story])
+    monkeypatch.setattr(sys, "argv", ["winslow", "show", "--workflow", name, "--initialize", option, story])
     base, unknown = Orchestrator.parse_args()
     orchestrator = Orchestrator(base, unknown_args=unknown)
     orchestrator.workflow_registry.collect_classes(orchestrator.directory)
@@ -106,7 +106,8 @@ def batch(workflow, mode="check"):
         runner.set_status = original
     out = {}
     for task in workflow.tasks:
-        params = [str(getattr(task, key)) for key in ("section", "battle") if getattr(task, key, None)]
+        names = ("section", "battle", "part", "member")
+        params = [str(getattr(task, key)) for key in names if getattr(task, key, None)]
         message, context = said.get(task.identity_key, (None, None))
         label = " ".join([task.get_name(), *params])
         out[label] = Outcome(
@@ -260,12 +261,12 @@ class Live:
     name and what the launcher sent. Each round's answer is in `rounds`, each start in `started`, and the last
     outcomes in `last`."""
 
-    def __init__(self, workflow, monkeypatch, agents=None, **options):
+    def __init__(self, workflow, monkeypatch, agents=None, story=STORY, **options):
         import launcher
 
         self.workflow, self.agents = workflow, agents or {}
         self.last, self.started, self.rounds = {}, [], []
-        self.launcher = launcher.Launcher(self.call, workflow.get_name(), STORY, "s-1", False, None, **options)
+        self.launcher = launcher.Launcher(self.call, workflow.get_name(), story, "s-1", False, None, **options)
         monkeypatch.setattr(self.launcher, "start", self.start)
         monkeypatch.setattr(self.launcher, "running", list)
 
@@ -297,6 +298,7 @@ class Live:
                     "key": task.identity_key,
                     "agent_name": task.get_agent_name() if getattr(task, "agent_name", None) else None,
                     "groups": [task.groups] if isinstance(task.groups, str) else list(task.groups or []),
+                    "dependencies": [{"key": dep.identity_key} for dep in task.dependent_tasks],
                 }
                 for task in self.workflow.tasks
             ]

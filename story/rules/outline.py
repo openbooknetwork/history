@@ -13,7 +13,7 @@ from story.forms.brief import Brief
 from story.forms.files import UNDATED, articles_reviewed, ends_judged, lines
 from story.forms.rulings import Rulings
 from story.forms.sources import NONE, SourceMap
-from story.quotes import WORDS, holds, parts, squash
+from story.quotes import WORDS, holds, length, squash
 from story.rules import validation
 
 KINDS = ", ".join(prose.KINDS)
@@ -118,24 +118,28 @@ validation(
 # the two lists of addresses
 
 
+def address_faults(name, text, wikipedia=False):
+    """O14, and O15 for a list of articles alone: one address a line with what it is after `#`, none twice."""
+    seen = set()
+    for number, address, note, line in prose.url_lines(text or ""):
+        where = f"for the line {number}"
+        if address is None:
+            yield Fault(f"{name}: one address that starts `http`, with what it is after `#`, {where}", "O14")
+            continue
+        if not note:
+            yield Fault(f"{name}: what the address is, after `#`, {where}", "O14")
+        if address in seen:
+            yield Fault(f"{name}: an address once, and it has {address} twice, {where}", "O14")
+        seen.add(address)
+        if wikipedia and not prose.WIKIPEDIA.fullmatch(address):
+            yield Fault(
+                f"{name}: an article of Wikipedia, `https://<language>.wikipedia.org/wiki/<title>`, {where}", "O15"
+            )
+
+
 def addresses(name, wikipedia):
     def rule(files):
-        """O14, and O15 for `wikipedia.urls`: one address a line with what it is after `#`, none twice."""
-        seen = set()
-        for number, address, note, line in prose.url_lines(files.text(files.story / name) or ""):
-            where = f"for the line {number}"
-            if address is None:
-                yield Fault(f"{name}: one address that starts `http`, with what it is after `#`, {where}", "O14")
-                continue
-            if not note:
-                yield Fault(f"{name}: what the address is, after `#`, {where}", "O14")
-            if address in seen:
-                yield Fault(f"{name}: an address once, and it has {address} twice, {where}", "O14")
-            seen.add(address)
-            if wikipedia and not prose.WIKIPEDIA.fullmatch(address):
-                yield Fault(
-                    f"{name}: an article of Wikipedia, `https://<language>.wikipedia.org/wiki/<title>`, {where}", "O15"
-                )
+        return address_faults(name, files.text(files.story / name), wikipedia)
 
     rule.__name__ = "addresses"
     return rule
@@ -326,7 +330,7 @@ def dates_are_read(files):
                         f"{where}",
                         "O28",
                     )
-                elif len(" ".join(parts(source.quote)).split()) < WORDS:
+                elif length(source.quote) < WORDS:
                     yield Fault(f"sources.yaml: a quote of {WORDS} words or more of `{name}`, {where}", "O28")
                 else:
                     if name not in texts:

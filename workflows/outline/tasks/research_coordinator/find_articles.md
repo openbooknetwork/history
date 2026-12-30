@@ -10,6 +10,9 @@ each campaign, each battle, and each ruler and commander the brief names.
 - `content/<story>/.plan/brief.md`: the subject, its years and its sections.
 - Which sources count, and what an article is good for:
   `awk '/^## /{p=/Which sources count/} p' agents/evidence.md`
+- `.plan/run/brief-sources.md` of the story, where it is there: the brief came from a collection. It lists the
+  addresses the brief rests on and the words that prove each day. Take its articles of Wikipedia into the
+  list.
 
 ## Writes
 

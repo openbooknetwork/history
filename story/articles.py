@@ -8,7 +8,7 @@ are some hundred times longer.
 
 The tool that writes the reviewer's file, the fingerprint of the producer and the validation of the answers all read
 through `Articles`, so the three cannot disagree on what the list holds. The name of an article's file is made here
-too, and the fetch of `workflows/outline/sources.py` asks this module for it.
+too, and the fetch of `story/sources.py` asks this module for it.
 """
 
 import html

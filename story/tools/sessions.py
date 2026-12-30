@@ -149,7 +149,7 @@ def options(args, doc, names):
 
 def story_of(workflow):
     """The story of a workflow's folder: `genpei-war` of `build-genpei-war-ff5b6496`."""
-    return re.sub(r"^(build|plan|pre-plan|outline)-", "", workflow).rsplit("-", 1)[0]
+    return re.sub(r"^(build|plan|pre-plan|outline|collection|briefs)-", "", workflow).rsplit("-", 1)[0]
 
 
 def task(key):

@@ -153,11 +153,27 @@ def digest(data):
     return None if data is None else hashlib.blake2b(data, digest_size=16).digest()
 
 
+_STAMPS = {}  # by path, what the disk said of a file as its digest was taken, and the digest
+
+
+def digest_now(path):
+    """The digest of a file as it is. The file is read again only where the disk says it was written since: a source
+    is long, and one check of a workflow asks for it many times."""
+    try:
+        said = path.stat()
+    except OSError:
+        return digest(content(path))
+    stamp = (said.st_ino, said.st_size, said.st_mtime_ns, said.st_ctime_ns)
+    kept = _STAMPS.get(path)
+    if kept is None or kept[0] != stamp:
+        # the stamp is older than the read, so a write between the two is seen the next time
+        kept = _STAMPS[path] = (stamp, digest(content(path)))
+    return kept[1]
+
+
 def unchanged(seen):
     """True where each file and folder a `Files` read gives now what it gave then."""
-    return all(
-        (listing(path) if kind == "names" else digest(content(path))) == was for (kind, path), was in seen.items()
-    )
+    return all((listing(path) if kind == "names" else digest_now(path)) == was for (kind, path), was in seen.items())
 
 
 class Files:

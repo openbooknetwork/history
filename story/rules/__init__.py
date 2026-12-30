@@ -87,10 +87,18 @@ class Found:
 
 
 VALIDATIONS = {}
+# The validations of a collection's plan (story/rules/collection.py). They stand apart: every name of VALIDATIONS is
+# a file of a story.
+COLLECTION = {}
 
 
-def validation(name, model, path, form, rules=(), **more):
-    VALIDATIONS[name] = Validation(name, model, path, form, tuple(rules), **more)
+def validation(name, model, path, form, rules=(), of=VALIDATIONS, **more):
+    of[name] = Validation(name, model, path, form, tuple(rules), **more)
+
+
+def named(name):
+    """The validation of a name, of a story or of a collection."""
+    return VALIDATIONS[name] if name in VALIDATIONS else COLLECTION[name]
 
 
 def safely(name, rule, files, params):
@@ -103,16 +111,27 @@ def safely(name, rule, files, params):
 
 MOST = 2048  # the most answers kept: a story has some tens of them
 _kept, _lock = collections.OrderedDict(), threading.Lock()
+# One thread judges a validation of a story, and the others wait for its answer: a changed file would else be judged by
+# every thread of every batch at once.
+_judging = collections.defaultdict(threading.RLock)
 
 
 def run(name, story, even_old=False, **params):
     """What the validation `name` finds for a story: `run("page-list", story, section="020")`. Nothing for a story
     of the old form, but with `even_old`. The asks of the validation are read with it (story/asks.py). The answer
     is the one kept from the last call where no file it read has changed since: it is not to be changed."""
-    chosen, story = VALIDATIONS[name], Path(story)
+    chosen, story = named(name), Path(story)
     if old_form(story) and not even_old:
         return Found(name=name, params=params, says=chosen.says.format(**params), unit=chosen.unit)
     key = (name, str(story), tuple(sorted(params.items())))
+    with _lock:
+        judging = _judging[key]
+    with judging:
+        return _answer(chosen, story, params, key)
+
+
+def _answer(chosen, story, params, key):
+    """The answer kept for a key while its files stand, else a new one."""
     with _lock:
         kept = _kept.get(key)
     if kept and os.environ.get("HISTORY_RULES_MEMO", "1") != "0" and unchanged(kept[0]):
@@ -157,7 +176,14 @@ def judged(chosen, files, params):
 def each(name, story, section=None, even_old=False):
     """What a validation finds for one section, or for each section of the story where none is named; for a
     validation of the whole story, that one answer. A battle's validation runs for each battle with phases."""
-    chosen, story = VALIDATIONS[name], Path(story)
+    chosen, story = named(name), Path(story)
+    for key in ("part", "member"):
+        if key in chosen.per:
+            from story.collection import Collection
+
+            plan = Collection(story)
+            ids = plan.parts if key == "part" else plan.members
+            return [run(name, story, even_old=even_old, **{key: one}) for one in ids]
     if "section" not in chosen.per:
         return [run(name, story, even_old=even_old)]
     files, out = Files(story), []
@@ -166,7 +192,7 @@ def each(name, story, section=None, even_old=False):
             out.append(run(name, story, even_old=even_old, section=number))
             continue
         data, _ = files.data(files.plan_file(number, "pages"))
-        named = (
+        battles = (
             [
                 one
                 for page in data
@@ -176,10 +202,10 @@ def each(name, story, section=None, even_old=False):
             if isinstance(data, list)
             else []
         )
-        for battle in named:
+        for battle in battles:
             if isinstance(battle, dict) and battle.get("phases") is True and isinstance(battle.get("id"), str):
                 out.append(run(name, story, even_old=even_old, section=number, battle=battle["id"]))
     return out
 
 
-from story.rules import outline, plan, pre_plan  # noqa: F401  each module adds its validations
+from story.rules import collection, outline, plan, pre_plan  # noqa: F401  each module adds its validations

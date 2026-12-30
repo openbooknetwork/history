@@ -31,7 +31,7 @@ from story.rules.plan import wikipedia_alone
 from story.shapes import Shapes
 from tests.new_form_story import BATTLE as FOUGHT
 from tests.new_form_story import NO_PHASES, build, card_alone, dump, island, marked, unplanned, zone
-from workflows.outline.sources import bot_wall
+from story.sources import bot_wall
 
 BOOK = Path(__file__).resolve().parent.parent / "content"
 BRIEF, MD, SOURCES, SOURCES_MD, RULINGS = (

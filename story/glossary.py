@@ -7,21 +7,27 @@ sozluk.people), which every book shares. This book's own:
   a reviewer's fix of an entry is typed from its two versions (story.changes);
 - a picked person is one of the people of the story's `.plan/names.yaml`, and each other form that list gives the
   person is asked about on the pages before the binding;
-- a quote of the people's names is held against its file as every quote of this book is (story.tools.quotes_check)."""
+- a quote of the people's names is held against its file as every quote of this book is (story.tools.quotes_check);
+- the owner agrees the terms before an entry of them is written (Agreement)."""
 
 from sozluk import glossary, people
-from sozluk.glossary import PER_PAGE, Terms, bindings, names, names_text, pages, unwritten
+from sozluk.disk import load, written
+from sozluk.glossary import (PER_PAGE, Terms, bindings, entries_dir, kind_of, names, names_text, pages, people_ids,
+                             text_of, unwritten)
 
 from .disk import CONTENT
 from .names import Names
 from .reviews import digest
 from .tools import quotes_check
 
-__all__ = ["ENTRIES", "NAMES", "PER_PAGE", "Entries", "EntryImages", "People", "PeopleNames", "PersonEntries",
-           "PersonImages", "Terms", "bindings", "names", "names_text", "pages", "unwritten"]
+__all__ = ["ENTRIES", "NAMES", "PER_PAGE", "WAITS", "Agreement", "Entries", "EntryImages", "People", "PeopleNames",
+           "PersonEntries", "PersonImages", "Terms", "bindings", "names", "names_text", "pages", "unwritten"]
 
 ENTRIES = CONTENT / "shared" / "glossary"
 NAMES = ENTRIES / "images.yaml"
+# What `write-entries` says while a term waits. It names no command: an agent told to clear what blocks a task would
+# be handed the way past the stop. `/build-glossary` finds the stop by the words after the number.
+WAITS = "{} terms wait for the owner's agreement: `/build-glossary` says how"
 
 
 class Entries(glossary.Entries):
@@ -85,3 +91,49 @@ class PersonEntries(people.PersonEntries):
 class PersonImages(people.PersonImages):
     entries_kind = PersonEntries
     digest = staticmethod(digest)
+
+
+def one_line(value):
+    """A value as text on one line: how a YAML file folds a text is no part of what it says."""
+    return " ".join(str(value).split())
+
+
+class Agreement:
+    """Which terms of the picker's list were agreed, and by whom: `.plan/glossary/agreed.yaml`, each term's id with
+    its `what` as it was agreed. story.tools.agree_terms alone writes it.
+
+        mobilisation: {what: the calling up of reservists for war, by: owner, date: '2026-12-29'}"""
+
+    def __init__(self, story):
+        self.story, self.terms = story, Terms(story)
+        self.file = self.terms.file.with_name("agreed.yaml")
+
+    def read(self):
+        """Each agreed term by its id. A file of any other form agrees nothing, and never raises an error."""
+        data = load(self.file)
+        rows = data.items() if isinstance(data, dict) else ()
+        return {str(id): held for id, held in rows if isinstance(held, dict)}
+
+    def agreed(self, term, held=None):
+        """True where the term was agreed as it now stands: the picker may give an old id another meaning."""
+        held = (self.read() if held is None else held).get(str(term.get("id")))
+        return held is not None and one_line(held.get("what")) == one_line(term.get("what"))
+
+    def done(self):
+        """The ids whose entry is written and whose word is bound on the page the list gives. A story finished before
+        there was an agreement needs none."""
+        bound, people, folder = Entries(self.story).bound(), people_ids(self.story), entries_dir(self.story)
+        done = set()
+        for term in self.terms.read():
+            id, page, word = (str(term.get(key) or "") for key in ("id", "page", "word"))
+            entry = folder / id
+            if ([word, id] in bound.get(page, []) and id not in people and (entry / "entry.yaml").is_file()
+                    and kind_of(entry) == "term" and written(text_of(entry))):
+                done.add(id)
+        return done
+
+    def waiting(self):
+        """The ids of the terms that are neither agreed nor done, in the order of the list."""
+        held, done = self.read(), self.done()
+        return [str(term.get("id")) for term in self.terms.read()
+                if str(term.get("id")) not in done and not self.agreed(term, held)]

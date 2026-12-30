@@ -461,8 +461,10 @@ folder of its instructions). This book's own are `agents/glossary.md` and the fi
 1. **`glossary`.** Run the launcher for the workflow `glossary`, as for any workflow, with `--kinds`: `terms`,
    `people`, or both. The option has no default, and a run makes the chains that are typed and no other.
    - **The terms.** The agents are the `glossary-picker`, the `glossary-writer`, the `glossary-image-finder` and
-     the `glossary-reviewer`. The picker's list, `content/<story>/.plan/glossary/terms.yaml`, is worth the
-     user's eye before the writer starts.
+     the `glossary-reviewer`. The picker's list, `content/<story>/.plan/glossary/terms.yaml`, waits for
+     the owner's agreement: until then `write-entries` is BLOCKED and says so, and no agent is started for it.
+     The agreement is the owner's, and yours only where the owner said to be away. "One stop, for the terms" in
+     `.claude/commands/build-glossary.md` says how it is given.
    - **The people.** The agents are the `people-picker`, the `people-reviewer`, the `people-namer`, the
      `people-name-reviewer`, the `people-writer` and the `people-image-finder`. The rules are `agents/people.md`.
      The run does not stop for the user: the list has its review before a name is looked up, and the names

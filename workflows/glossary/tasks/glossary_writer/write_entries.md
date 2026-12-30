@@ -55,6 +55,7 @@ From the repo root:
 - The story's texts are finished and reviewed: in a text you add the link of a binding and change nothing else.
 - You change no entry the list marks `existing`, and not the list: a fault of either goes into your report. Here
   this file comes before sozluk's, which has you fix the list.
+- `agreed.yaml` beside the list, and the tool that writes it, are the owner's and the overseer's, and not yours.
 
 ## Done
 

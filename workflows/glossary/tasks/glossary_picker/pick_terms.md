@@ -30,7 +30,8 @@ From the repo root:
 
 ## Limits
 
-The story is finished: you change no text and write no entry.
+The story is finished: you change no text and write no entry. `agreed.yaml` beside the list, and the tool that writes
+it, are the owner's and the overseer's, and not yours.
 
 ## Done
 

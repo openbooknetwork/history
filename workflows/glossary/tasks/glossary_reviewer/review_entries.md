@@ -79,6 +79,8 @@ From the repo root:
 - **Facts.** Where the story has claims, set each fact of an entry beside its claim.
 - **Images.** Open each image. It shows what the entry's text says around its `@image` line. Each year and each name of
   its caption stands on its Commons page, and its credit names the author, the licence and the Commons file.
+- **Terms the owner agreed.** A term that `content/<story>/.plan/glossary/agreed.yaml` gives `by: owner` is earned. A
+  doubt about it goes into your report and is no failure: the writer may not change the list.
 
 ## Limits
 

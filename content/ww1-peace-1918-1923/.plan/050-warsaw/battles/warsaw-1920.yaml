@@ -1,0 +1,171 @@
+# The battle of Warsaw, in three phases. The claims of section 050 carry each place and movement. Where a move is a
+# reconstruction, its "why" gives what it rests on. Claims 050.124 and 050.137 are ruled out: nothing here uses them.
+id: warsaw-1920
+name: "Battle of Warsaw"
+date: "13 – 25 August 1920"
+prelude: "On the evening of 12 August the armies stand face to face before the city, and Piłsudski leaves Warsaw for the
+  force behind the Wieprz. No fighting of the battle is told for that day."
+sources:
+  - file: ".wikipedia/Battle_of_Radzymin_(1920).wiki"
+    gives: "the Polish line in the bridgehead, and the fight for Radzymin from 13 to 16 August, division by division"
+    claims: ["050.116", "050.117", "050.118", "050.119"]
+  - file: ".references/archive.org-download-eighteenthdecisivebattlewarsaw1920-EighteenthDecisiveBattleWarsaw1920-djvu.txt.txt"
+    gives: "D'Abernon, with the narratives of Piłsudski and Tukhachevsky: the armies on 12 August, the fight north of the
+      city, the blow from the Wieprz, and the lines of 17, 20 and 22 August"
+    claims: ["050.107", "050.108", "050.109", "050.110", "050.111", "050.117", "050.119", "050.122", "050.123",
+      "050.126", "050.127", "050.128", "050.129", "050.130", "050.131", "050.134", "050.136"]
+  - file: ".wikipedia/Battle_of_Warsaw_(1920).wiki"
+    gives: "the commanders, the Soviet armies before Modlin and Warsaw, the attack over the Wkra and the fight for
+      Nasielsk"
+    claims: ["050.103", "050.107", "050.109", "050.120", "050.121", "050.123", "050.134", "050.136"]
+  - file: ".references/archive.org-download-DTIC-ADA284723-DTIC-ADA284723-djvu.txt.txt"
+    gives: "Worrell: the Polish order of 6 August, the attack of 16 August, the Soviet order to retreat, the line of 25
+      August and the prisoners"
+    claims: ["050.103", "050.108", "050.110", "050.121", "050.126", "050.129", "050.132", "050.133", "050.135"]
+  - file: ".references/eng.ipn.gov.pl-en-digital-resources-articles-4397-2CBattle-of-Warsaw-1920.txt"
+    gives: "Institute of National Remembrance: Ossów, the weak Soviet flank, the first day of the counter-attack and the
+      Soviet losses"
+    claims: ["050.109", "050.118", "050.119", "050.120", "050.127", "050.133", "050.134", "050.135", "050.136"]
+  - file: ".wikipedia/Polish–Soviet_War.wiki"
+    gives: "the Soviet 4th Army driven back from the lower Vistula on 19 August"
+    claims: ["050.125"]
+ground:
+  field: >-
+    The country on both sides of the middle Vistula. The Vistula comes from the south past Dęblin to Warsaw and turns
+    north-west past Modlin, Wyszogród, Płock and Włocławek. The Polish 2nd Army rests on it from Warsaw down to Dęblin,
+    and the 4th Army on the Wieprz, which joins it at Dęblin. The Bug and the Narew join north of Radzymin and run west
+    to the Vistula at Modlin; the northern end of the bridgehead's line rests on the Bug (050.116). The Wkra comes from
+    the north and meets the Narew near Modlin; the 5th Army attacks over it (050.121). Radzymin lies north-east of
+    Warsaw, on the road from Białystok.
+    The rivers' shapes are in warsaw-1920-ground.geojson, from OpenStreetMap: the Vistula, the Narew, the Bug, the Wkra
+    and the Wieprz, in their courses of today. They are lines without a width. No source read gives the trenches of the
+    bridgehead as a line on a map: their course between the named places is an estimate.
+    The frames: the first phase is the country from Warsaw to the Bug beyond Radzymin. The second runs from Włocławek to
+    Nasielsk. The third is far wider, from the Wieprz to the border of East Prussia and from the Vistula to
+    Brest-Litovsk.
+  facing: >-
+    In the bridgehead the Poles face east and north-east, and the Soviets before them west and south-west. On the Wkra
+    the Polish 5th Army faces north and east, and the Soviet 15th and 3rd Armies face it. The Soviet 4th Army is on the
+    march to the west, with its back to that fight. Behind the Wieprz the Poles face north, against the open side of the
+    Soviet front.
+  front: >-
+    Unknown for the battle as a whole. Radzymin is about 25 km from Warsaw by the Institute of National Remembrance, and
+    23 km by Wikipedia (050.120).
+  water: true
+  basis: sourced
+sides:
+  - name: Poland
+    family: poland
+    units:          # from the left flank, in the north, to the right flank, in the south
+      - { id: polish-5th-army, type: infantry, commander: "Władysław Sikorski", strength: unknown, claim: "050.103" }
+      - { id: polish-10th-division, type: infantry, strength: unknown, claim: "050.119" }     # comes up for 15 August
+      - { id: polish-11th-division, type: infantry, strength: unknown, claim: "050.116" }
+      - { id: lithuanian-belarusian-division, type: infantry, strength: unknown, claim: "050.116" }   # behind the line
+      - { id: polish-8th-division, type: infantry, strength: unknown, claim: "050.116" }
+      - { id: polish-15th-division, type: infantry, strength: unknown, claim: "050.116" }
+      # the 1st Army as one body, in the third phase: the 11th, 8th, 15th and Lithuanian-Belarusian Divisions
+      - { id: polish-1st-army, type: infantry, commander: "Franciszek Latinik", strength: "40,000 rifles and sabres, in four divisions of infantry, a brigade of cavalry and many volunteers (Tukhachevsky, in D'Abernon)", claim: "050.108" }
+      - { id: polish-2nd-army, type: infantry, strength: "16,000 rifles (Tukhachevsky, in D'Abernon)", claim: "050.108" }
+      - { id: polish-4th-army, type: infantry, commander: "Leonard Skierski, under Józef Piłsudski", strength: "22,000 rifles with the 3rd Army (Tukhachevsky, in D'Abernon)", claim: "050.111" }
+      - { id: polish-3rd-army, type: infantry, commander: "Zygmunt Zieliński, under Józef Piłsudski", strength: "22,000 rifles with the 4th Army (Tukhachevsky, in D'Abernon)", claim: "050.111" }
+  - name: "Red Army"
+    family: soviet
+    units:          # from the right flank, in the north-west, to the left flank, in the south; all under Tukhachevsky
+      - { id: soviet-cavalry-corps, type: cavalry, strength: unknown, claim: "050.107" }
+      - { id: soviet-4th-army, type: infantry, strength: unknown, claim: "050.107" }
+      - { id: soviet-15th-army, type: infantry, strength: unknown, claim: "050.107" }
+      - { id: soviet-3rd-army, type: infantry, strength: unknown, claim: "050.107" }
+      - { id: soviet-21st-division, type: infantry, strength: unknown, claim: "050.117" }
+      - { id: soviet-27th-division, type: infantry, strength: unknown, claim: "050.117" }
+      - { id: soviet-16th-army, type: infantry, strength: unknown, claim: "050.107" }
+      - { id: mozyr-group, type: infantry, strength: "the 57th Infantry Division, 8,000 men (Wikipedia), and other detachments; their men unknown", claim: "050.109" }
+phases:
+  - page: warsaw-radzymin
+    title: "Radzymin Lost and Retaken"
+    opens: >-
+      The afternoon of 13 August. In the bridgehead the Polish line faces east: polish-11th-division in the north, from
+      the Bug, then polish-8th-division, then polish-15th-division down to the Vistula, with
+      lithuanian-belarusian-division behind them (050.116). Radzymin lies in the part of the 11th Division (050.117).
+      soviet-21st-division and soviet-27th-division stand north-east of the town (050.117), and soviet-16th-army before
+      Warsaw to the south of them (050.107). polish-10th-division comes in only on 15 August.
+    moves:
+      - { unit: soviet-21st-division, does: "attacks from the north-east at about five in the afternoon of 13 August, and Radzymin is lost by seven", basis: sourced, claim: "050.117" }
+      - { unit: soviet-27th-division, does: "attacks beside the 21st Rifle Division", basis: sourced, claim: "050.117" }
+      - { unit: polish-11th-division, does: "falls back south-west to the old trenches", basis: sourced, claim: "050.117" }
+      - { unit: lithuanian-belarusian-division, does: "takes Radzymin back by noon on 14 August", basis: sourced, claim: "050.118" }
+      - { unit: soviet-27th-division, does: "turns round, takes the town again on 14 August and breaks the second line", basis: sourced, claim: "050.118" }
+      - { unit: soviet-16th-army, does: "attacks at Ossów on 14 August", basis: reconstruction, why: "Claim 050.118 has the hard fighting at Ossów and names no Soviet unit. Claim 050.107 has the 16th Army before Warsaw, in that part of the front." }
+      - { unit: polish-8th-division, does: "holds at Ossów; no arrow, its block alone", basis: reconstruction, why: "Claim 050.116 puts it in the line south of the 11th Division, and claim 050.118 has the fighting at Ossów. No claim names the Poles who fought there." }
+      - { unit: polish-10th-division, does: "goes round Radzymin on the north, along the Bug, on 15 August", basis: sourced, claim: "050.119" }
+      - { unit: lithuanian-belarusian-division, does: "comes at the town from the south on 15 August", basis: sourced, claim: "050.119" }
+      - { unit: soviet-27th-division, does: "leaves the town and goes back east on 15 August", basis: reconstruction, why: "Claim 050.119 has the Soviets leave the town for the east and names no division. The 27th had taken the town again on 14 August (050.118), and its commander led the attack of 16 August in the article on Radzymin." }
+      - { unit: soviet-21st-division, does: "goes back east with it", basis: reconstruction, why: "Claim 050.119 has the Soviets leave the town and names no division. The 21st had attacked beside the 27th (050.117)." }
+    decides: >-
+      The bridgehead holds, and Warsaw with it. An attack to take Radzymin back fails on 16 August (050.119). The course
+      from day to day is the account of one article. D'Abernon puts the first day's fighting, with the town lost,
+      retaken and lost again, on 14 August (050.117), and the sources give three days for the start of the attack on
+      Warsaw (050.115).
+  - page: warsaw-the-wkra
+    title: "Over the Wkra"
+    opens: >-
+      14 August, while the fight for Radzymin goes on. polish-5th-army stands at Modlin (050.108). soviet-15th-army and
+      soviet-3rd-army are before it, near Modlin and over the Wkra from it (050.107, 050.121). soviet-4th-army and
+      soviet-cavalry-corps have gone past to the west, towards the lower Vistula (050.107), so that the open wing of the
+      5th Army lies before the 4th (050.122).
+    moves:
+      - { unit: polish-5th-army, does: "attacks out of Modlin over the Wkra", basis: sourced, claim: "050.121" }
+      - { unit: polish-5th-army, does: "fights for Nasielsk until 15 August", basis: sourced, claim: "050.123" }
+      - { unit: soviet-4th-army, does: "is scattered between Włocławek and Płock, and does not strike at the open Polish wing", basis: sourced, claim: "050.122" }
+      - { unit: soviet-cavalry-corps, does: "goes on towards the lower Vistula with the 4th Army", basis: sourced, claim: "050.107" }
+      - { unit: soviet-15th-army, does: "is stopped and pushed slowly back to the Narew and the Wkra", basis: sourced, claim: "050.123" }
+      - { unit: soviet-3rd-army, does: "is stopped and pushed slowly back beside the 15th Army", basis: sourced, claim: "050.123" }
+    decides: >-
+      The Soviet way round Warsaw on the north is stopped, and time is won for the blow from the south. The attack
+      begins on 14 August in two sources and on 15 August in a third (050.121). No claim gives a day for the end of the
+      Soviet retreat to the Narew and the Wkra; D'Abernon speaks of the fighting there as of 12 to 18 August.
+  - page: warsaw-the-wieprz
+    title: "The Blow from the Wieprz"
+    opens: >-
+      Dawn on 16 August. polish-4th-army is behind the Wieprz near Dęblin, with polish-3rd-army on its right towards
+      Lublin (050.108): together they are the striking force, led by Piłsudski in person (050.103, 050.111). North of
+      the river mozyr-group alone covers the Soviet flank (050.109). polish-2nd-army is on the Vistula and
+      polish-1st-army in the bridgehead (050.108), with soviet-16th-army before it (050.107). In the north
+      polish-5th-army faces soviet-15th-army and soviet-3rd-army (050.121), and soviet-4th-army with
+      soviet-cavalry-corps is far to the west, between Włocławek and Płock (050.122, 050.107).
+    moves:
+      - { unit: polish-4th-army, does: "attacks north from the Wieprz at dawn on 16 August, a day before the first plan", basis: sourced, claim: "050.126" }
+      - { unit: mozyr-group, does: "is beaten easily", basis: sourced, claim: "050.126" }
+      - { unit: polish-4th-army, does: "stands with the 3rd Army on the line Kołbiel, Radzyń, Włodawa on 17 August", basis: sourced, claim: "050.128" }
+      - { unit: polish-3rd-army, does: "goes north on the right of the 4th, to the Włodawa end of that line", basis: reconstruction, why: "Claim 050.128 gives the line of the whole striking force. The 3rd Army is its right, by its place towards Lublin (050.108)." }
+      - { unit: soviet-16th-army, does: "breaks and flees", basis: sourced, claim: "050.129" }
+      - { unit: soviet-4th-army, does: "is driven back from Płock and Włocławek on 19 August, by one account", basis: sourced, claim: "050.125" }
+      - { unit: polish-4th-army, does: "goes on north to the line Ostrów, Bielsk by 20 August", basis: reconstruction, why: "Claim 050.130 gives the line of all the Poles, from Przasnysz to Brest. The middle of it falls to the 4th Army by its place in the line of 17 August." }
+      - { unit: polish-3rd-army, does: "goes to Brest, the right end of the line of 20 August", basis: reconstruction, why: "Claim 050.130 gives the line and names no army. The 3rd was the right of the striking force (050.108)." }
+      - { unit: polish-5th-army, does: "goes north to Przasnysz and Maków, the left end of the line of 20 August", basis: reconstruction, why: "Claim 050.130 gives the line and names no army. The 5th is the only Polish army of the plan in the north (050.121)." }
+      - { unit: soviet-15th-army, does: "goes back east by the order of the night of 18 August", basis: sourced, claim: "050.129" }
+      - { unit: soviet-3rd-army, does: "goes back east by the same order", basis: sourced, claim: "050.129" }
+      - { unit: soviet-4th-army, does: "is cut off, crosses into East Prussia and is interned", basis: sourced, claim: "050.131" }
+    decides: >-
+      The battle, a Polish victory (050.133). The Soviet front is turned from the south and goes back as a whole. The
+      Poles take Łomża on 22 August (050.130), and by 25 August the Red Army is back beyond the Bug (050.132). The first
+      day's advance is 30 km or more in Piłsudski's account and 45 km in a Polish one of today (050.127). The losses are told as "about", with who counted in a note: 25,000 Soviet dead, or 10,000 to 15,000,
+      with no reliable estimate for D'Abernon (050.134), about 65,000 prisoners (050.135), and 25,000 to almost 50,000
+      men interned in East Prussia (050.136). For the Poles no figure of this battle stands.
+card:
+  site: Warsaw
+  sides:
+    - name: Poland
+      family: poland
+      commanders: ["Józef Piłsudski", "Józef Haller", "Władysław Sikorski", "Franciszek Latinik", "Leonard Skierski",
+        "Zygmunt Zieliński"]
+      strength: "D'Abernon: some 30,000 men more than the Red Army, between 13 and 20 August"
+      strength_claims: ["050.110"]
+    - name: "Red Army"
+      family: soviet
+      commanders: ["Mikhail Tukhachevsky"]
+      strength: "Worrell: over 200,000 men; Tukhachevsky: at most 40,000 rifles"
+      strength_claims: ["050.110"]
+      casualties: "Institute of National Remembrance: about 25,000 killed; Wikipedia: about 10,000 or 15,000 killed;
+        Worrell: about 65,000 taken prisoner"
+      casualties_claims: ["050.134", "050.135"]
+  outcome: "Polish victory"

@@ -1,0 +1,17 @@
+lnglat: [18.167, 50.457]
+name: "Battle of the Annaberg"
+date: "21 – 26 May 1921"
+result: "The Germans take and hold the hill, but do not reach the industrial district"
+source: https://en.wikipedia.org/wiki/Battle_of_Annaberg
+images: [annaberg-1921-hill]
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+sides:
+  - name: "German Selbstschutz and Freikorps"
+    color: germany
+    commanders: ["Karl Hoefer", "Bernhard von Hülsen"]
+  - name: "Polish insurgents"
+    color: poland
+    commanders: ["Wojciech Korfanty", "Maciej Mielżyński"]

@@ -1,0 +1,104 @@
+- id: smyrna-1919
+  page: landing-at-smyrna
+  phases: false
+  name: "Greek Landing at Smyrna"
+  date: "15 May 1919"
+  site: "Smyrna"
+  sides:
+    - name: "Greece"
+      family: greece
+      commanders: ["Nikolaos Zafeiriou"]
+      strength: "Three regiments (the Allied commission)"
+      strength_claims: ["030.15"]
+      casualties: "2 soldiers killed and 6 wounded; 40 civilians killed or drowned and 60 wounded (the Allied commission)"
+      casualties_claims: ["030.24"]
+    - name: "Ottoman Empire"
+      family: turkey
+      commanders: []
+      casualties: "300 to 400 Turks killed or wounded (the Allied commission)"
+      casualties_claims: ["030.23"]
+  outcome: "The Greek army holds Smyrna"
+- id: kosice-1919
+  page: hungary-strikes-north
+  phases: false
+  name: "Hungarian Campaign in the North"
+  date: "20 May – 24 June 1919"
+  site: "Košice"
+  sides:
+    - name: "Hungarian Red Army"
+      family: hungary
+      commanders: ["Vilmos Böhm", "Aurél Stromfeld"]
+      strength: "110,000 in the whole army (Piahanau), or more than 120,000 at the front (Révész)"
+      strength_claims: ["030.36"]
+    - name: "Czechoslovakia"
+      family: czechoslovakia
+      commanders: ["Maurice Pellé"]
+      strength: "100,000 in Slovakia (Piahanau)"
+      strength_claims: ["030.37"]
+  outcome: "The Hungarians take Košice, and leave it again on the order of the peace conference"
+- id: riga-may-1919
+  page: landeswehr-takes-riga
+  phases: false
+  name: "Capture of Riga"
+  date: "22 May 1919"
+  site: "Riga"
+  sides:
+    - name: "Germans and Latvians"
+      family: landeswehr
+      commanders: ["Rüdiger von der Goltz"]
+      forces:
+        - { name: "Landeswehr and German volunteers", family: landeswehr, commanders: ["Alfred Fletcher"] }
+        - { name: "Latvian brigade", family: latvia, commanders: ["Jānis Balodis"] }
+    - name: "Red Army of Soviet Latvia"
+      family: soviet
+      commanders: []
+  outcome: "The Red Army loses the city"
+- id: chortkiv-1919
+  page: chortkiv-offensive
+  phases: false
+  name: "Chortkiv Offensive"
+  date: "7 June – 18 July 1919"
+  site: "Chortkiv"
+  sides:
+    - name: "Ukrainian Galician Army"
+      family: ukraine
+      commanders: ["Oleksander Hrekov"]
+      strength: "On 7 June 19,000 (Encyclopedia of Ukraine), or fewer than 25,000 (Kondratiuk)"
+      strength_claims: ["030.66"]
+    - name: "Poland"
+      family: poland
+      commanders: ["Józef Piłsudski"]
+      strength: "On 28 June 38,600 infantry (Encyclopedia of Ukraine), or 41,000 men (Kondratiuk)"
+      strength_claims: ["030.75"]
+  outcome: "Polish victory"
+- id: cesis-1919
+  page: cesis
+  phases: false
+  name: "Battle of Cēsis"
+  date: "19–23 June 1919"
+  site: "Cēsis"
+  sides:
+    - name: "Estonians and Latvians"
+      family: estonia
+      commanders: []
+      strength: "7,000 with 32 guns and three armoured trains (Jēkabsons)"
+      strength_claims: ["030.87"]
+      forces:
+        - name: "Estonia"
+          family: estonia
+          commanders: ["Johan Laidoner"]
+          casualties: "110 killed, 405 wounded or missing (Jēkabsons)"
+          casualties_claims: ["030.88"]
+        - name: "Latvia"
+          family: latvia
+          commanders: []
+          casualties: "13 killed, 43 wounded (Jēkabsons)"
+          casualties_claims: ["030.88"]
+    - name: "Landeswehr and Iron Division"
+      family: landeswehr
+      commanders: ["Rüdiger von der Goltz"]
+      strength: "About 9,000 with 66 guns (Jēkabsons)"
+      strength_claims: ["030.87"]
+      casualties: "65 killed and 15 missing in the Landeswehr; those of the Iron Division are not known (Jēkabsons)"
+      casualties_claims: ["030.88"]
+  outcome: "Estonian and Latvian victory"

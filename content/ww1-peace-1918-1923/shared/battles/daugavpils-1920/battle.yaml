@@ -1,0 +1,31 @@
+lnglat: [26.53, 55.875]
+name: "Battle of Daugavpils"
+date: "3 – 5 January 1920"
+result: "Polish and Latvian victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Daugavpils
+images: [daugavpils-soldiers-1920]
+default_language: en
+families:
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+  latvia: { color: "#8c2f39", color_dark: "#d9707c" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Poland and Latvia"
+    color: poland
+    commanders: ["Edward Rydz-Śmigły"]
+    forces:
+      - name: "Polish army"
+        color: poland
+        commanders: []
+        strength: "31,260 foot in two divisions*"
+        casualties: "53 killed and 186 wounded in two regiments*"
+      - name: "Latvian army"
+        color: latvia
+        commanders: ["Jānis Puriņš"]
+        strength: "5,800*"
+        casualties: "1 killed and 25 wounded on 3 January*"
+  - name: "Soviet Russia"
+    color: soviet
+    commanders: ["August Kork"]
+    strength: "7,700 foot against the Poles in Latgale*"
+    casualties: "About 800 killed, wounded and taken on 3 January*"

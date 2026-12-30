@@ -1,0 +1,33 @@
+lnglat: [24.1, 56.945]
+name: "Bermondt's Attack on Riga"
+date: "8 October – 11 November 1919"
+result: "Latvian victory"
+source: https://en.wikipedia.org/wiki/West_Russian_Volunteer_Army
+images: [riga-defenders-1919]
+default_language: en
+families:
+  latvia: { color: "#8c2f39", color_dark: "#d9707c" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  estonia: { color: "#0f6f80", color_dark: "#55b9c9" }
+  landeswehr: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Latvia and its helpers"
+    color: latvia
+    commanders: []
+    forces:
+      - name: "Latvian army"
+        color: latvia
+        commanders: ["Dāvids Sīmansons", "Jānis Balodis"]
+        casualties: "About 600*"
+      - name: "British warships"
+        color: britain
+        commanders: []
+      - name: "Estonian armoured trains"
+        color: estonia
+        commanders: []
+        strength: "Two trains*"
+  - name: "West Russian Volunteer Army"
+    color: landeswehr
+    commanders: ["Pavel Bermondt-Avalov"]
+    strength: "Probably under 50,000*"
+    casualties: "About 2,000*"

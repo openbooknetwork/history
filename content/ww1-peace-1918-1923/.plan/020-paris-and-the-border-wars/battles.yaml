@@ -1,0 +1,90 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: cieszyn-1919
+  page: the-coal-of-cieszyn
+  phases: false
+  name: "Seven-Day War"
+  date: "23 – 30 January 1919"
+  site: Cieszyn
+  sides:
+    - name: Czechoslovakia
+      family: czechoslovakia
+      commanders: ["Josef Šnejdárek"]
+      strength: "Kołakowski: about 14,000 to 16,000 men planned"
+      strength_claims: ["020.26"]
+    - name: Poland
+      family: poland
+      commanders: ["Franciszek Latinik"]
+      strength: "Kołakowski: 1,285 infantry and four guns on 23 January, about 4,800 men by the night of 30 January"
+      strength_claims: ["020.27"]
+  outcome: "Czechoslovak advance stopped before Skoczów; armistice in February 1919"
+- id: paju-1919
+  page: the-railway-at-valga
+  phases: false
+  name: "Battle of Paju"
+  date: "31 January 1919"
+  site: Paju
+  sides:
+    - name: "Estonians and Finns"
+      family: estonia
+      commanders: []
+      strength: "Maide: about 3,100 infantry, nine guns and four armoured trains for the whole attack on Valga"
+      strength_claims: ["020.39"]
+      forces:
+        - name: Estonia
+          family: estonia
+          commanders: ["Julius Kuperjanov"]
+          casualties: "Maide: 7 officers and 50 men dead and wounded"
+          casualties_claims: ["020.41"]
+        - name: "Finnish volunteers"
+          family: finland
+          commanders: ["Hans Kalm"]
+          casualties: "Maide: 6 officers and 60 men"
+          casualties_claims: ["020.41"]
+    - name: "Red Army"
+      family: soviet
+      commanders: []
+      strength: "Maide: about 3,300 infantry, 23 guns and two armoured trains before Valga"
+      strength_claims: ["020.39"]
+      casualties: "Maide: about 200 dead and 300 to 400 wounded, by the Estonian count"
+      casualties_claims: ["020.41"]
+  outcome: "Estonian and Finnish victory"
+- id: tisza-april-1919
+  page: the-romanians-reach-the-tisza
+  phases: false
+  name: "Romanian Advance to the Tisza"
+  date: "16 April – 1 May 1919"
+  site: "the plain between Oradea and the Tisza"
+  sides:
+    - name: Romania
+      family: romania
+      commanders: ["Gheorghe Mărdărescu", "Traian Moșoiu"]
+      strength: "64 infantry battalions, 28 cavalry squadrons and 48 batteries (Vörös Hadsereg, National Széchényi Library)"
+      strength_claims: ["020.56"]
+    - name: "Hungarian soviet republic"
+      family: hungary
+      commanders: ["Vilmos Böhm", "Aurél Stromfeld"]
+      strength: "34 battalions and 16 batteries (Vörös Hadsereg, National Széchényi Library)"
+      strength_claims: ["020.57"]
+  outcome: "Romanian victory"
+- id: vilna-1919
+  page: pilsudski-takes-vilna
+  phases: false
+  name: "Capture of Vilna"
+  date: "19 – 21 April 1919"
+  site: Vilna
+  sides:
+    - name: Poland
+      family: poland
+      commanders: ["Józef Piłsudski", "Władysław Belina-Prażmowski", "Edward Rydz-Śmigły"]
+      strength: "Wróbel: 842 cavalry and about 4,000 infantry"
+      strength_claims: ["020.78"]
+      casualties: "Morgenthau: 33 killed"
+      casualties_claims: ["020.90"]
+    - name: "Red Army"
+      family: soviet
+      commanders: []
+      strength: "Wróbel: about 4,000 men with those who came up during the fighting"
+      strength_claims: ["020.79"]
+      casualties: "About 1,800 prisoners (Wróbel), or about 1,000 (a British report)"
+      casualties_claims: ["020.85"]
+  outcome: "Polish victory"

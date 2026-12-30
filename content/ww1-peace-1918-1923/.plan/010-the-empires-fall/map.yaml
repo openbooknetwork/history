@@ -1,0 +1,113 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+prague-october-1918:
+  bbox: [9.5, 42.3, 27.0, 51.2]
+  zones: [germany-1918-10, austria-hungary-1918-10, czechoslovakia-1918-10, yugoslavia-1918-10, romania-1918-10,
+    serbia-1918-10, italy-1918-10, bulgaria-1918-10, greece-1918-10, turkey-1918-10, france-1918-10, denmark-1918,
+    soviet-1918-10, other-states-1918]
+  markers:
+    prague-1918: { name: "Prague", what: "where the National Council takes over the administration; about 50.09 N 14.42 E. In the czechoslovakia colour", note: "The Czechoslovak Republic is proclaimed, 28 October 1918", basis: sourced, why: "010.1", rank: 2 }
+    vienna-1918: { name: "Vienna", what: "where the first government of German Austria is named without the emperor; about 48.21 N 16.37 E. In the austria colour", note: "A government without the emperor, 31 October 1918", basis: sourced, why: "010.6" }
+    budapest-1918: { name: "Budapest", what: "where Count Károlyi comes to power for the National Council; about 47.50 N 19.04 E. In the hungary colour", note: "Károlyi comes to power, 31 October 1918", basis: sourced, why: "010.5" }
+    zagreb-1918: { name: "Zagreb", what: "where the parliament ends all ties with the Habsburg state; about 45.81 N 15.98 E. In the yugoslavia colour", note: "Parliament breaks with the empire, 29 October 1918", basis: sourced, why: "010.3" }
+    turciansky-svaty-martin-1918: { name: "Turčiansky Svätý Martin", what: "where the Slovak National Council declares for one state with the Czechs; about 49.07 N 18.92 E. In the czechoslovakia colour. The note gives the month, as the day is 29 or 30 October in the sources", note: "Slovaks declare for union with the Czechs, October 1918", basis: sourced, why: "010.4" }
+  unmarked:
+    Kraków: "the Polish claim to Galicia is told in a clause; the page on Lwów follows with the fight"
+    Pressburg: "an end of the land claimed in the north of Hungary, shown by the zone czechoslovakia-1918-10"
+    Košice: "as Pressburg"
+    Galicia: "a land and no place; it is still the empire's on this page"
+    eastern Galicia: "as Galicia"
+    Silesia: "part of the name of Czech Silesia"
+    Bohemia: "a land, shown by the zone czechoslovakia-1918-10"
+    Moravia: "as Bohemia"
+    Czech Silesia: "as Bohemia"
+
+lwow-november-1918:
+  bbox: [21.6, 48.4, 26.3, 51.0]
+  zones: [poland-1918-11-22, ukraine-1918-11-22, czechoslovakia-1918-10, hungary-1918-11, romania-1918-10]
+  routes:
+    - id: polish-relief-1918-lwow
+      family: poland
+      stations: ["Przemyśl", "Lwów"]
+      passage: "Zabiega, Battle for the City of Lions, IV. The Deciding Struggle: November 13-22, 1918; Kondratiuk, The Ukrainian Galician Army, on the truce of 18 November"
+      basis: sourced
+      why: "010.19 and 010.21: the relief force comes by the railway from Przemyśl with an armoured train and reaches the main station of Lwów on 20 November 1918. The route follows the railway."
+  markers:
+    lwow-city-1918: { name: "Lwów", what: "the city the two sides fight for; about 49.84 N 24.03 E. In the poland colour, as the zones show the end of the fight. It waits under the card's swords, and the text links it", note: "The Ukrainians leave in the night of 21 to 22 November 1918", basis: sourced, why: "010.12, 010.24" }
+    przemysl-1918: { name: "Przemyśl", what: "the town on the San whose capture opens the railway to Lwów; about 49.78 N 22.77 E. In the poland colour", note: "Retaken by the Poles, 10 and 11 November 1918", basis: sourced, why: "010.19" }
+  unmarked:
+    Galicia: "a land and no place, shown by the two zones of Poland and Ukraine"
+    eastern Galicia: "a land, shown by the zone ukraine-1918-11-22"
+    the San: "the river the Ukrainians want as their border, shown by the edge of the zone ukraine-1918-11-22"
+    Łyczaków: "a station inside Lwów, too close to the city's marker for this frame"
+    the Citadel: "as Łyczaków"
+
+the-armistice-terms:
+  bbox: [-5.5, 48.8, 10.5, 59.6]
+  zones: [germany-1918-11, allies-occupied-1918-12, france-1918-11, britain-1918, belgium-1918, denmark-1918,
+    italy-1918-10, austria-1918-11, czechoslovakia-1918-10, yugoslavia-1918-10, other-states-1918]
+  routes:
+    - id: german-fleet-1918-firth-of-forth
+      family: germany
+      stations: ["Wilhelmshaven", "Firth of Forth"]
+      passage: "Reuter, Scapa Flow: Das Grab der deutschen Flotte, 1. Kapitel"
+      basis: reconstruction
+      why: "010.37 and 010.38 give the two ends and the days, 19 to 21 November 1918. The course over the North Sea between them is inferred: a plain line over open sea, clear of the coasts."
+    - id: german-fleet-1918-scapa-flow
+      family: germany
+      stations: ["Firth of Forth", "Scapa Flow"]
+      passage: "Reuter, Scapa Flow: Das Grab der deutschen Flotte, 1. Kapitel"
+      basis: reconstruction
+      why: "010.39 gives the two ends, and Reuter has the ships come in past the Pentland Skerries, east of the entrance to Scapa Flow. The rest of the course along the east coast of Scotland is inferred."
+  markers:
+    wilhelmshaven-1918: { name: "Wilhelmshaven", what: "the port off which the German ships gather; about 53.52 N 8.13 E. In the germany colour. The note gives the month, as the first ships leave on 18 or 19 November in the sources", note: "The German fleet puts to sea, November 1918", basis: sourced, why: "010.37" }
+    firth-of-forth-1918: { name: "Firth of Forth", what: "the water into which British and other Allied warships lead the German fleet; about 56.05 N 3.0 W. In the britain colour", note: "The German fleet is led in, 21 November 1918", basis: sourced, why: "010.38" }
+    scapa-flow-1918: { name: "Scapa Flow", what: "the anchorage in the Orkney Islands where the German ships are held; about 58.90 N 3.05 W. In the britain colour", note: "The German ships are held here from November 1918", basis: sourced, why: "010.39" }
+    cologne-1918: { name: "Cologne", what: "the British crossing of the Rhine; about 50.94 N 6.96 E. In the britain colour", note: "British troops enter, 6 December 1918", basis: sourced, why: "010.41, 010.42", rank: 2 }
+    koblenz-1918: { name: "Koblenz", what: "the American crossing of the Rhine; about 50.36 N 7.59 E. In the allies-occupied colour, since the design has no American family", note: "The bridgehead of the Americans, December 1918", basis: sourced, why: "010.32, 010.42" }
+    mainz-1918: { name: "Mainz", what: "the French crossing of the Rhine; about 50.00 N 8.27 E. In the france colour", note: "The bridgehead of the French, December 1918", basis: sourced, why: "010.32, 010.42" }
+  unmarked:
+    the Rhine: "the river is on the base map, and the three crossings mark it"
+    Paris: "the seat of the conference to come, passed through; its page is in the next section"
+    Alsace-Lorraine: "land the Germans leave, shown French by the zone france-1918-11"
+
+belgrade-and-alba-iulia:
+  bbox: [12.3, 41.8, 28.5, 48.9]
+  zones: [yugoslavia-1918-12, romania-1918-12, hungary-1918-12, italy-occupied-1918-11, italy-1918-10,
+    austria-1918-11, czechoslovakia-1918-10, bulgaria-1918-10, greece-1918-10, turkey-1918-10, poland-1918-11-22,
+    ukraine-1918-11-22, germany-1918-11, france-1918-11, denmark-1918, soviet-1918-10, other-states-1918]
+  markers:
+    belgrade-1918: { name: "Belgrade", what: "where Prince Regent Alexander accepts the union; about 44.82 N 20.46 E. In the yugoslavia colour", note: "The South Slav lands join Serbia, 1 December 1918", basis: sourced, why: "010.44, 010.45", rank: 2 }
+    alba-iulia-1918: { name: "Alba Iulia", what: "where the assembly of Romanians votes for union; about 46.07 N 23.57 E. In the romania colour", note: "1,228 delegates vote to join Romania, 1 December 1918", basis: sourced, why: "010.49", rank: 2 }
+    bucharest-1918: { name: "Bucharest", what: "the seat of the Romanian government, which makes the union law; about 44.43 N 26.10 E. In the romania colour", note: "The union with Transylvania becomes law, December 1918", basis: sourced, why: "010.51" }
+    trieste-1918: { name: "Trieste", what: "the port on the Adriatic that Italian troops take from the sea; about 45.65 N 13.78 E. In the italy-occupied colour", note: "Italian troops land and take the city, 3 November 1918", basis: sourced, why: "010.71" }
+  unmarked:
+    Zagreb: "the National Council that sends the deputation sits there; the section's first page marks it"
+    Transylvania: "a land, shown by the zone romania-1918-12"
+    the Banat: "a land, divided between the zones romania-1918-12 and yugoslavia-1918-12"
+    Crișana: "as Transylvania"
+    Maramureș: "as Transylvania"
+    Istria: "a land, shown by the zone italy-occupied-1918-11"
+    South Tyrol: "as Istria"
+    Temesvár: "a town on the line of the Serbian army, shown by the edge of the zone yugoslavia-1918-12"
+    Subotica: "as Temesvár"
+    Baja: "as Temesvár"
+    Pécs: "as Temesvár"
+    Fiume: "inside the zone italy-occupied-1918-11; its own page comes in a later section"
+    Zara: "inside the zone italy-occupied-1918-11"
+    Sebenico: "as Zara"
+    Pola: "as Zara"
+
+the-rising-in-poznan:
+  bbox: [14.3, 51.0, 20.2, 53.7]
+  zones: [germany-1919-01, poland-1919-01-27, czechoslovakia-1919-01, austria-1918-11, denmark-1918, other-states-1918]
+  markers:
+    poznan-1918: { name: "Poznań", what: "where the rising begins; about 52.41 N 16.93 E. In the poland colour. It waits under the card's swords, and the text links it", note: "The first shots of the rising, 27 December 1918", basis: sourced, why: "010.56" }
+    inowroclaw-1919: { name: "Inowrocław", what: "the town in the north-east the volunteers take; about 52.80 N 18.26 E. In the poland colour", note: "Taken by the Poles, 5 and 6 January 1919", basis: sourced, why: "010.61" }
+    szubin-1919: { name: "Szubin", what: "the town in the north where the volunteers lose and then win; about 53.01 N 17.74 E. In the poland colour", note: "Lost on 8 January, won on 11 and 12 January 1919", basis: sourced, why: "010.61" }
+  unmarked:
+    the province of Poznań: "a land, shown by the zones poland-1919-01-27 and germany-1919-01"
+    Trier: "where the renewed armistice is signed; far west of the frame"
+    Zdziechowa: "a first clash the text only passes through"
+    Babimost: "a town in the west the Germans take in February; the zones leave it German"
+    Kargowa: "as Babimost"
+    Warsaw: "the goal of the pianist's journey; passed through"

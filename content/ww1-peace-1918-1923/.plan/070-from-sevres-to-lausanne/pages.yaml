@@ -1,0 +1,64 @@
+- id: the-sakarya
+  title: "The Sakarya"
+  date: "23 August – 13 September 1921"
+  when: "1921-08-23"
+  until: "1921-09-13"
+  tells: "The Greek army, which took Kütahya and Eskişehir in July, marches on Ankara and attacks the Turkish line behind the Sakarya and the Gök. It takes Mount Çal and pushes the line back about 20 kilometres, then runs short of ammunition and food, is struck by a Turkish counter-attack, breaks off and goes back over the river. Both sides lose heavily, and Ankara is not reached."
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8", "070.9", "070.10", "070.11", "070.12",
+    "070.13", "070.14", "070.15", "070.16", "070.17", "070.18", "070.19", "070.20", "070.21", "070.22", "070.23",
+    "070.24", "070.25"]
+  markers: [eskisehir-1921, sakarya-river, gok-river, mount-cal, polatli, ankara-1921]
+  battles: [{ id: sakarya-1921, phases: false }]
+
+- id: dumlupinar
+  title: "Dumlupınar"
+  date: "26–30 August 1922"
+  when: "1922-08-26"
+  until: "1922-08-30"
+  tells: "After a year of waiting the Turkish army, massed south of Afyonkarahisar, breaks the Greek front there. The Greek corps are split on their way west along the railway, a large part is surrounded near Dumlupınar, and the rest falls back towards Smyrna and the Sea of Marmara, burning towns and villages on the way."
+  rests_on: ["070.24", "070.25", "070.26", "070.27", "070.28", "070.29", "070.30", "070.31", "070.32", "070.33", "070.34",
+    "070.35", "070.36", "070.37", "070.38", "070.40", "070.41", "070.42", "070.101"]
+  markers: [kocatepe, afyonkarahisar-1922, dumlupinar-town, eskisehir-1922, usak-1922, smyrna-1922]
+  battles: [{ id: dumlupinar-1922, phases: false }]
+
+- id: smyrna-burns
+  title: "Smyrna Burns"
+  date: "9–22 September 1922"
+  when: "1922-09-09"
+  until: "1922-09-22"
+  tells: "The Turkish army enters Smyrna on 9 September, after the Greek army has left by sea, and the Greek rule that began in May 1919 is over. Greeks and Armenians are killed, and from 13 September a fire destroys their quarters, while refugees crowd the quay and wait for ships. The counts of the dead lie far apart, and who lit the fire is told as doubt."
+  rests_on: ["070.42", "070.43", "070.44", "070.45", "070.46", "070.47", "070.48", "070.49", "070.50", "070.51", "070.52",
+    "070.53", "070.54", "070.55", "070.56", "070.57", "070.98"]
+  markers: [smyrna-september-1922, armenian-quarter, greek-quarter, smyrna-quay]
+  battles: []
+
+- id: chanak
+  title: "Chanak"
+  date: "15 September – 11 October 1922"
+  when: "1922-09-15"
+  until: "1922-10-11"
+  tells: "The Turkish army turns north to the neutral zone of the Straits, where British troops hold Chanak and the line at İzmit. Turkish cavalry enters the zone at Erenköy, France and Italy will not fight, and it stays at a standoff. By the armistice of Mudanya, signed on 11 October, the Greeks are to leave Eastern Thrace as far as the Maritsa."
+  rests_on: ["070.58", "070.59", "070.60", "070.61", "070.62", "070.63", "070.64", "070.65", "070.66", "070.67", "070.68",
+    "070.69", "070.70", "070.71", "070.72", "070.103", "070.104", "070.105", "070.106"]
+  markers: [chanak-town, erenkoy, izmit-1922, constantinople-1922, mudanya, eastern-thrace-1922, maritsa-river-1922]
+  battles: []
+
+- id: the-ruhr
+  title: "Into the Ruhr"
+  date: "January 1923"
+  when: "1923-01-11"
+  until: "1923-01-16"
+  tells: "Germany is behind with its reparations, and French and Belgian troops march from the occupied Rhine into the Ruhr to take the coal themselves. The German government answers with passive resistance. In the same days Lithuania takes Memel from its French administration, told in a line."
+  rests_on: ["070.73", "070.74", "070.75", "070.76", "070.77", "070.79", "070.80", "070.81", "070.82", "070.83"]
+  markers: [ruhr-1923, dortmund-1923, dusseldorf-1923, duisburg-1923]
+  battles: []
+
+- id: lausanne
+  title: "The Treaty of Lausanne"
+  date: "24 July 1923"
+  when: "1923-07-24"
+  tells: "The treaty of Lausanne takes the place of Sèvres: Turkey keeps Anatolia and Eastern Thrace to the Maritsa, gives up its claim to the Arab lands, and leaves the border with Iraq open. An agreement of January makes the exchange of Greece's Muslims and Turkey's Orthodox Christians compulsory, though most of the Christians had fled before it was signed. The page ends on the map of Europe and the Near East after five years of border wars."
+  rests_on: ["070.71", "070.72", "070.84", "070.85", "070.86", "070.87", "070.88", "070.89", "070.90", "070.91", "070.92",
+    "070.93", "070.94", "070.95", "070.96", "070.97", "070.98", "070.99", "070.100", "070.102"]
+  markers: [lausanne-town, ankara-1923, constantinople-1923, smyrna-1923, eastern-thrace-1923, mosul-1923]
+  battles: []

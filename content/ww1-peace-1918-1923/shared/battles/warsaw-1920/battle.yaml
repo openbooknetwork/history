@@ -1,0 +1,19 @@
+lnglat: [21.01, 52.23]
+name: "Battle of Warsaw"
+date: "13 – 25 August 1920"
+result: "Polish victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Warsaw_(1920)
+default_language: en
+families:
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Poland"
+    color: poland
+    commanders: ["Józef Piłsudski", "Józef Haller", "Władysław Sikorski", "Franciszek Latinik", "Leonard Skierski", "Zygmunt Zieliński"]
+    strength: "Some 30,000 men more than the Red Army, between 13 and 20 August*"
+  - name: "Red Army"
+    color: soviet
+    commanders: ["Mikhail Tukhachevsky"]
+    strength: "Over 200,000 men, or at most 40,000 rifles*"
+    casualties: "About 25,000 killed, or about 10,000 or 15,000; about 65,000 taken prisoner*"

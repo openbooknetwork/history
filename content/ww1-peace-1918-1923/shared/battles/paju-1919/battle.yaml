@@ -1,0 +1,30 @@
+lnglat: [26.1, 57.82]
+name: "Battle of Paju"
+date: "31 January 1919"
+result: "Estonian and Finnish victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Paju
+images: [battle-of-paju-1919]
+default_language: en
+families:
+  estonia: { color: "#0f6f80", color_dark: "#55b9c9" }
+  finland: { color: "#a39171", color_dark: "#cbbb93" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Estonians and Finns"
+    color: estonia
+    commanders: []
+    strength: "About 3,100 infantry, nine guns and four armoured trains for the whole attack on Valga*"
+    forces:
+      - name: "Estonia"
+        color: estonia
+        commanders: ["Julius Kuperjanov"]
+        casualties: "7 officers and 50 men dead and wounded*"
+      - name: "Finnish volunteers"
+        color: finland
+        commanders: ["Hans Kalm"]
+        casualties: "6 officers and 60 men*"
+  - name: "Red Army"
+    color: soviet
+    commanders: []
+    strength: "About 3,300 infantry, 23 guns and two armoured trains before Valga*"
+    casualties: "About 200 dead and 300 to 400 wounded, by the Estonian count*"

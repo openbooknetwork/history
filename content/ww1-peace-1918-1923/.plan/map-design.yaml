@@ -1,0 +1,2143 @@
+# The map of the story. How the zones fit together: `notes`, at the end.
+extent: [-180, -58, 180, 70]            # the whole world but the ice: the page of the colonies runs from Samoa to New Guinea
+land: ["Akrotiri", "Albania", "Algeria", "Armenia", "Australia", "Austria", "Azerbaijan", "Belarus", "Belgium", "Bosnia and Herz.", "Bulgaria", "Burundi", "Cameroon", "Central African Rep.", "Chad", "China", "Congo", "Croatia", "Cyprus", "Cyprus U.N. Buffer Zone", "Czechia", "Denmark", "Dhekelia", "Egypt", "Estonia", "Finland", "France", "Gabon", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Guernsey", "Hungary", "Iran", "Iraq", "Ireland", "Isle of Man", "Israel", "Italy", "Japan", "Jersey", "Jordan", "Kosovo", "Latvia", "Lebanon", "Libya", "Lithuania", "Luxembourg", "Macedonia", "Malta", "Marshall Is.", "Micronesia", "Moldova", "Montenegro", "Morocco", "N. Cyprus", "N. Mariana Is.", "Namibia", "Nauru", "Netherlands", "New Zealand", "Nigeria", "North Korea", "Norway", "Palau", "Palestine", "Papua New Guinea", "Poland", "Portugal", "Romania", "Russia", "Rwanda", "Samoa", "San Marino", "Serbia", "Slovakia", "Slovenia", "Solomon Is.", "South Africa", "South Korea", "Spain", "Sweden", "Switzerland", "Syria", "Taiwan", "Tanzania", "Togo", "Tunisia", "Turkey", "Ukraine", "United Kingdom", "Vatican", "Åland"]
+countries: ["Afghanistan", "Akrotiri", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla", "Antigua and Barb.", "Argentina", "Armenia", "Aruba", "Ashmore and Cartier Is.", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bajo Nuevo Bank", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bermuda", "Bhutan", "Bolivia", "Bosnia and Herz.", "Botswana", "Br. Indian Ocean Ter.", "Brazil", "British Virgin Is.", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cabo Verde", "Cambodia", "Cameroon", "Canada", "Cayman Is.", "Central African Rep.", "Chad", "Chile", "China", "Clipperton I.", "Colombia", "Comoros", "Congo", "Cook Is.", "Coral Sea Is.", "Costa Rica", "Croatia", "Cuba", "Curaçao", "Cyprus", "Cyprus U.N. Buffer Zone", "Czechia", "Côte d'Ivoire", "Dem. Rep. Congo", "Denmark", "Dhekelia", "Djibouti", "Dominica", "Dominican Rep.", "Ecuador", "Egypt", "El Salvador", "Eq. Guinea", "Eritrea", "Estonia", "Ethiopia", "Faeroe Is.", "Falkland Is.", "Fiji", "Finland", "Fr. Polynesia", "Fr. S. Antarctic Lands", "France", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Greenland", "Grenada", "Guam", "Guatemala", "Guernsey", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Heard I. and McDonald Is.", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indian Ocean Ter.", "Indonesia", "Iran", "Iraq", "Ireland", "Isle of Man", "Israel", "Italy", "Jamaica", "Japan", "Jersey", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kosovo", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Macao", "Macedonia", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Is.", "Mauritania", "Mauritius", "Mexico", "Micronesia", "Moldova", "Monaco", "Mongolia", "Montenegro", "Montserrat", "Morocco", "Mozambique", "Myanmar", "N. Cyprus", "N. Mariana Is.", "Namibia", "Nauru", "Nepal", "Netherlands", "New Caledonia", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfolk Island", "North Korea", "Norway", "Oman", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Pitcairn Is.", "Poland", "Portugal", "Puerto Rico", "Qatar", "Romania", "Russia", "Rwanda", "S. Geo. and the Is.", "S. Sudan", "Saint Helena", "Saint Lucia", "Samoa", "San Marino", "Saudi Arabia", "Scarborough Reef", "Senegal", "Serbia", "Serranilla Bank", "Seychelles", "Siachen Glacier", "Sierra Leone", "Singapore", "Sint Maarten", "Slovakia", "Slovenia", "Solomon Is.", "Somalia", "Somaliland", "South Africa", "South Korea", "Spain", "Spratly Is.", "Sri Lanka", "St-Barthélemy", "St-Martin", "St. Kitts and Nevis", "St. Pierre and Miquelon", "St. Vin. and Gren.", "Sudan", "Suriname", "Sweden", "Switzerland", "Syria", "São Tomé and Principe", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos Is.", "Tuvalu", "U.S. Minor Outlying Is.", "U.S. Virgin Is.", "USNB Guantanamo Bay", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States of America", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican", "Venezuela", "Vietnam", "W. Sahara", "Wallis and Futuna Is.", "Yemen", "Zambia", "Zimbabwe", "eSwatini", "Åland"]
+max_zoom: 16
+families:
+  - id: germany
+    state: "Germany and its armies: the Empire in its frontiers of 1914 to the armistice, then the land the treaty of Versailles left it."
+    priority: 20
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "germans"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: landeswehr
+    state: "Land in Latvia held by the Baltic German Landeswehr, the Iron Division and then Bermondt's army of Germans and Russians."
+    priority: 3
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    pattern: hatch
+    aliases: ["iron-division", "bermondt", "baltic-germans"]
+    sections: ["020", "030", "040"]
+  - id: france
+    state: "France, with Algeria, Tunisia and Morocco, and the French army."
+    priority: 20
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: france-occupied
+    state: "Land the French held in Cilicia, Lebanon and Syria, from 1920 their mandate."
+    priority: 2
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    pattern: dots
+    aliases: ["french-mandate"]
+    sections: ["040", "050", "060", "070"]
+  - id: britain
+    state: "Britain, with Ireland, Gibraltar, Malta, Cyprus and Egypt, the Union of South Africa, Australia and New Zealand, and the British and Indian armies."
+    priority: 20
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "indian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: britain-mandates
+    state: "The mandates given to Britain, South Africa, Australia and New Zealand: German colonies in 1919, Palestine and Mesopotamia in 1920."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    pattern: hatch
+    aliases: ["british-mandates"]
+    sections: ["030", "040", "050", "060", "070"]
+  - id: iraq-rebels
+    state: "The land on the middle Euphrates held by the tribes that rose against the British in 1920."
+    priority: 1
+    color: "#8e24aa"
+    color_dark: "#ce7be0"
+    pattern: dots
+    aliases: ["tribes", "insurgents", "iraqi"]
+    sections: ["050", "060"]
+  - id: japan
+    state: "Japan with Korea and Formosa, and what it got of the German Empire in the Pacific and in Shandong."
+    priority: 4
+    color: "#b03a7a"
+    color_dark: "#e07ab0"
+    pattern: dots
+    aliases: ["japanese"]
+    sections: ["030"]
+  - id: allies-occupied
+    state: "Land held by the troops of several Allies together: the Rhineland, Western Thrace, and Constantinople with the Straits."
+    priority: 1
+    color: "#16a085"
+    color_dark: "#5fd3bc"
+    pattern: hatch
+    aliases: ["allies", "allied"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: undecided
+    state: "Land the treaties kept back for a vote, for the League of Nations or for the Allies, and the free cities of Danzig and Fiume."
+    priority: 3
+    color: "#5b6470"
+    color_dark: "#dfe4ec"
+    pattern: cross
+    aliases: ["league", "plebiscite", "free-state"]
+    sections: ["030", "040", "050", "060", "070"]
+  - id: italy
+    state: "Italy with Libya, Rhodes and the Dodecanese, and the Italian army."
+    priority: 18
+    color: "#72a31f"
+    color_dark: "#b2e160"
+    aliases: ["italian", "italians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: italy-occupied
+    state: "Land Italians held beyond the Italian border before a treaty gave it, D'Annunzio's Fiume with it, and the Italian sphere of Sèvres."
+    priority: 2
+    color: "#72a31f"
+    color_dark: "#b2e160"
+    pattern: hatch
+    aliases: ["d-annunzio"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: austria
+    state: "Austria-Hungary to the end of October 1918, then German Austria, from 1919 the Republic of Austria."
+    priority: 16
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["austria-hungary", "austrian", "german-austria"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: hungary
+    state: "Hungary, from 21 March to 1 August 1919 a soviet republic, and its Red Army."
+    priority: 15
+    color: "#3d7a2a"
+    color_dark: "#7cc160"
+    pattern: cross
+    aliases: ["hungarian", "hungarians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: czechoslovakia
+    state: "The Czechoslovak Republic and its army."
+    priority: 12
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    pattern: cross
+    aliases: ["czechoslovak", "czechs"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: romania
+    state: "Romania and its army."
+    priority: 13
+    color: "#5e4226"
+    color_dark: "#b7824e"
+    aliases: ["romanian", "romanians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: romania-occupied
+    state: "Land held by the Romanian army beyond its own border: Hungary past the line it might take, and Pokuttia in eastern Galicia."
+    priority: 2
+    color: "#5e4226"
+    color_dark: "#b7824e"
+    pattern: hatch
+    sections: ["020", "030", "040"]
+  - id: serbia
+    state: "Serbia and its army, to the union of 1 December 1918."
+    priority: 14
+    color: "#7b3f9e"
+    color_dark: "#b886d6"
+    pattern: dots
+    aliases: ["serbian", "serbs"]
+    sections: ["010"]
+  - id: yugoslavia
+    state: "The state of the South Slavs of the old empire, and from 1 December 1918 the Kingdom of Serbs, Croats and Slovenes."
+    priority: 14
+    color: "#7b3f9e"
+    color_dark: "#b886d6"
+    aliases: ["yugoslav", "south-slavs"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: bulgaria
+    state: "Bulgaria."
+    priority: 17
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
+    aliases: ["bulgarian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: greece
+    state: "Greece and its army."
+    priority: 17
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: hatch
+    aliases: ["greek", "greeks"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: greece-occupied
+    state: "Land in Anatolia held by the Greek army from the landing at Smyrna to September 1922."
+    priority: 2
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: cross
+    aliases: ["greek-anatolia"]
+    sections: ["030", "040", "050", "060", "070"]
+  - id: turkey
+    state: "The Ottoman Empire, then the Turkey of the Ankara government, and its armies. The two governments are one family, since a page shows one land."
+    priority: 19
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    aliases: ["ottoman", "turkish", "turks", "ankara"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: armenia
+    state: "Armenia, the state in the Caucasus until December 1920, with the land promised to it at Sèvres."
+    priority: 7
+    color: "#e08a1e"
+    color_dark: "#ffc06a"
+    pattern: cross
+    aliases: ["armenian", "armenians"]
+    sections: ["040", "050", "060", "070"]
+  - id: kurdistan
+    state: "The Kurdish land that was to have its own government by the treaty of Sèvres."
+    priority: 8
+    color: "#6d4c41"
+    color_dark: "#a88a7f"
+    pattern: dots
+    aliases: ["kurdish", "kurds"]
+    sections: ["050", "060"]
+  - id: syria
+    state: "The Arab kingdom of Syria under Faisal."
+    priority: 5
+    color: "#3f8f4f"
+    color_dark: "#82cf90"
+    pattern: dots
+    aliases: ["syrian", "arab", "faisal"]
+    sections: ["050"]
+  - id: poland
+    state: "Poland and its army."
+    priority: 10
+    color: "#e0457b"
+    color_dark: "#ff94a8"
+    aliases: ["polish", "poles"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: poland-occupied
+    state: "Land the Polish armies held in Ukraine in 1920, with Petliura's men, and the Polish insurgents in Upper Silesia in 1921."
+    priority: 1
+    color: "#e0457b"
+    color_dark: "#ff94a8"
+    pattern: hatch
+    aliases: ["polish-insurgents"]
+    sections: ["050", "060"]
+  - id: central-lithuania
+    state: "The Republic of Central Lithuania round Vilna, which depended on Poland."
+    priority: 5
+    color: "#e0457b"
+    color_dark: "#ff94a8"
+    pattern: dots
+    aliases: ["zeligowski"]
+    sections: ["050", "060", "070"]
+  - id: ukraine
+    state: "The Ukrainians: the West Ukrainian state in eastern Galicia, and the Ukrainian People's Republic."
+    priority: 11
+    color: "#2f7fd6"
+    color_dark: "#5aa0ff"
+    pattern: dots
+    aliases: ["ukrainian", "ukrainians", "petliura"]
+    sections: ["010", "020", "030", "050"]
+  - id: soviet
+    state: "Soviet Russia and the Soviet republics beside it, and the Red Army."
+    priority: 21
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russia", "red-army", "soviet-russia", "soviets"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: estonia
+    state: "Estonia and its army."
+    priority: 9
+    color: "#0f6f80"
+    color_dark: "#55b9c9"
+    pattern: dots
+    aliases: ["estonian", "estonians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: latvia
+    state: "Latvia of the Ulmanis government, and its army."
+    priority: 9
+    color: "#8c2f39"
+    color_dark: "#d9707c"
+    pattern: cross
+    aliases: ["latvian", "latvians"]
+    sections: ["030", "040", "050", "060", "070"]
+  - id: lithuania
+    state: "Lithuania and its army."
+    priority: 9
+    color: "#cddc39"
+    color_dark: "#e6f07a"
+    pattern: cross
+    aliases: ["lithuanian", "lithuanians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: finland
+    state: "Finland, and the Finnish volunteers in Estonia."
+    priority: 20
+    color: "#a39171"
+    color_dark: "#cbbb93"
+    pattern: cross
+    aliases: ["finnish", "finns"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: denmark
+    state: "Denmark."
+    priority: 20
+    color: "#00897b"
+    color_dark: "#4db6ac"
+    pattern: cross
+    aliases: ["danish"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: belgium
+    state: "Belgium and its army."
+    priority: 19
+    color: "#a69e59"
+    color_dark: "#d2cfac"
+    aliases: ["belgian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: other-states
+    state: "States whose borders no page needs, drawn as one."
+    priority: 22
+    color: "#a36a1f"
+    color_dark: "#e1a960"
+    pattern: dots
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+zones:
+  # ---- germany
+  - id: germany-1918-10
+    family: germany
+    land: "The German Empire in its frontiers of 1914, with Alsace-Lorraine, the province of Poznań, Upper Silesia, Danzig, Memel and all of Schleswig."
+    years: "28 October 1918 to 10 November 1918"
+    stands: [{ from: "1918-10-28", to: "1918-11-10" }]
+    basis: "The frontiers of 1914, as the sister stories draw them: the claims name the lands Germany lost later. What its armies still held abroad is left bare, since no claim gives a line."
+    claims: ["030.106", "030.109", "010.54", "030.110", "030.111", "030.112", "030.113"]
+    reconstruction: true
+    sections: ["010"]
+  - id: germany-1918-11
+    family: germany
+    land: "The land of germany-1918-10 without Alsace-Lorraine. The province of Poznań is still German."
+    years: "11 November 1918 to 11 January 1919"
+    stands: [{ from: "1918-11-11", to: "1919-01-11" }]
+    basis: "The treaty of Versailles counts Alsace-Lorraine as French from the armistice of 11 November 1918. The first towns the Poles win in the province of Poznań, from 27 December, leave the zone in the next stage."
+    claims: ["030.106", "010.54", "010.56", "010.61"]
+    reconstruction: true
+    sections: ["010"]
+  - id: germany-1919-01
+    family: germany
+    land: "The land of germany-1918-11 without the part of the province of Poznań inside the line of 16 February 1919: north of Szubin and Kcynia, west of Międzychód, Zbąszyń and Wolsztyn, north of Leszno and Rawicz, south of Krotoszyn."
+    years: "12 January 1919 to 27 June 1919"
+    stands: [{ from: "1919-01-12", to: "1919-06-27" }]
+    basis: "The line is that of the armistice renewed on 16 February 1919. It is drawn from the last win at Szubin on 12 January, since the Poles held most of the province then; that the line was the same in January is inferred."
+    claims: ["010.61", "010.62", "010.64", "010.65"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+  - id: germany-1919-06
+    family: germany
+    land: "Germany as the treaty of Versailles leaves it: without Alsace-Lorraine, Eupen and Malmedy, the Saar, Posen and the corridor through West Prussia, Danzig and Memel, and without the lands that wait for a vote: Schleswig, Upper Silesia, the Allenstein district and the land round Marienwerder. The Rhineland is German, with Allied troops in it, whose zone lies on top."
+    years: "28 June 1919 to 10 July 1920"
+    stands: [{ from: "1919-06-28", to: "1920-07-10" }]
+    basis: "By the terms signed on 28 June 1919, which came into force on 10 January 1920. The map shows them from the signing. Schleswig was divided in 1920 before the vote round Allenstein of 11 July; its south comes back in the next stage, as no page lies between."
+    claims: ["030.103", "030.105", "030.106", "030.107", "030.108", "030.109", "030.110", "030.111", "030.112", "030.113", "030.114", "030.115", "060.54", "060.55"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  - id: germany-1920-07
+    family: germany
+    land: "The land of germany-1919-06 with southern Schleswig, the Allenstein district and the land round Marienwerder. Upper Silesia, the Saar, Danzig and Memel are not in it."
+    years: "11 July 1920 to 19 October 1921"
+    stands: [{ from: "1920-07-11", to: "1921-10-19" }]
+    basis: "By the votes: southern Schleswig and the Allenstein district stayed German. That Marienwerder went the same way is inferred, as no claim gives its vote. German troops stormed the Annaberg on 21 May 1921, but Upper Silesia was a land under vote until it was divided on 20 October 1921: the hill stays with it in undecided until then, and the land the insurgents held lies on top without it."
+    claims: ["060.54", "060.55", "030.114", "060.88", "030.108", "030.110", "030.111", "060.92", "060.100"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  - id: germany-1921-10
+    family: germany
+    land: "The land of germany-1920-07 with the west of Upper Silesia, Oppeln, Krappitz and the Annaberg in it, but not Kattowitz."
+    years: "from 20 October 1921"
+    stands: [{ from: "1921-10-20" }]
+    basis: "By the decision of the ambassadors of 20 October 1921. The claims give Poland under a third of the land with Kattowitz and most of the industry; the course of the line between is inferred. The Rhineland and the Ruhr stay German, with the zone of the Allied troops on top."
+    claims: ["060.100", "060.101", "070.76", "070.77", "060.92", "060.93"]
+    reconstruction: true
+    sections: ["060", "070"]
+  # ---- landeswehr
+  - id: landeswehr-1919-04
+    family: landeswehr
+    land: "Courland with Liepāja, east to the Lielupe between Jelgava and Jūrmala."
+    years: "16 April 1919 to 21 May 1919"
+    stands: [{ from: "1919-04-16", to: "1919-05-21" }]
+    basis: "By places: the Germans overthrew the Latvian government at Liepāja on 16 April 1919, and the attack on Riga started from the front on the Lielupe. The land between, and that they held it by April, is inferred."
+    claims: ["030.62", "030.56"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: landeswehr-1919-05
+    family: landeswehr
+    land: "The land of landeswehr-1919-04 with Riga and the land round it on both banks of the Daugava, Jūrmala with it."
+    years: "22 May 1919 to 5 June 1919"
+    stands: [{ from: "1919-05-22", to: "1919-06-05" }]
+    basis: "Riga was taken on 22 May 1919 and Jūrmala on 23 May. The edge east of Riga is inferred."
+    claims: ["030.52", "030.56", "030.58", "030.57", "030.62"]
+    reconstruction: true
+    sections: ["030"]
+  - id: landeswehr-1919-06
+    family: landeswehr
+    land: "The land of landeswehr-1919-05 with the land north-east of Riga up to Cēsis, that town with it."
+    years: "6 June 1919 to 22 June 1919"
+    stands: [{ from: "1919-06-06", to: "1919-06-22" }]
+    basis: "The Landeswehr took Cēsis on 6 June 1919. Lielstraupe, taken on 20 June and lost in the same days, is on the edge. The edge between the towns is inferred."
+    claims: ["030.79", "030.82", "030.85", "030.52"]
+    reconstruction: true
+    sections: ["030"]
+  - id: landeswehr-1919-06-23
+    family: landeswehr
+    land: "Courland with Jelgava, but without Liepāja and the land round it, and Riga with the land to Inčukalns, without Cēsis."
+    years: "23 June 1919 to 5 July 1919"
+    stands: [{ from: "1919-06-23", to: "1919-07-05" }]
+    basis: "Cēsis was lost on the morning of 23 June 1919. The Germans left Inčukalns on 26 June for the river Jugla by Riga, a step too small for a stage of its own. They had to leave Riga by the evening of 5 July. The Germans left Liepāja on 23 June 1919, and no file read says who held it next: the town and the land round it are in no zone. How much land that is, is inferred."
+    claims: ["030.85", "030.89", "030.91", "030.62", "040.40", "030.122"]
+    reconstruction: true
+    sections: ["030"]
+  - id: landeswehr-1919-07
+    family: landeswehr
+    land: "Courland with Jelgava, but without Liepāja and the land round it, west of the Daugava, without Riga and its left bank."
+    years: "6 July 1919 to 9 October 1919"
+    stands: [{ from: "1919-07-06", to: "1919-10-09" }]
+    basis: "The Germans left Riga by 5 July 1919 and did not leave Latvia. Bermondt attacked from the side of Jelgava on 8 October. That the rest of Courland was theirs is inferred. The Germans left Liepāja on 23 June 1919, and no file read says who held it next: the town and the land round it are in no zone. How much land that is, is inferred."
+    claims: ["030.91", "040.40", "040.42", "030.62", "040.45", "030.122"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: landeswehr-1919-10
+    family: landeswehr
+    land: "The land of landeswehr-1919-07 with the west bank of the Daugava at Riga, but without Daugavgrīva and Bolderāja at the mouth of the river."
+    years: "10 October 1919 to 10 November 1919"
+    stands: [{ from: "1919-10-10", to: "1919-11-10" }]
+    basis: "Bermondt had the west bank on the morning of 10 October 1919. Daugavgrīva and Bolderāja, at the mouth of the river, were Latvian again by 15 October: too small for a stage, so they are left out of the zone from the start. Liepāja, which the Germans left on 23 June, is not in it."
+    claims: ["040.45", "040.50", "040.52", "030.122"]
+    reconstruction: true
+    sections: ["040"]
+  - id: landeswehr-1919-11
+    family: landeswehr
+    land: "Courland with Jelgava, but without Liepāja and the land round it, west of the Daugava, without Riga and its west bank, Daugavgrīva and Bolderāja."
+    years: "11 November 1919 to 30 November 1919"
+    stands: [{ from: "1919-11-11", to: "1919-11-30" }]
+    basis: "The whole of Riga was Latvian from 11 November 1919. On 19 November the Latvians were closing round Jelgava, and by the end of the month Bermondt's army was out of the town and out of Latvia. No claim gives the day of each step, so the land stays whole to the last day of the month. The Germans left Liepāja on 23 June 1919, and no file read says who held it next."
+    claims: ["040.50", "040.51", "040.52", "040.55", "040.56", "030.122"]
+    reconstruction: true
+    sections: ["040"]
+  # ---- france
+  - id: france-1918-10
+    family: france
+    land: "France in its frontiers of 1914 without Alsace-Lorraine, with Algeria, Tunisia and Morocco."
+    years: "28 October 1918 to 10 November 1918"
+    stands: [{ from: "1918-10-28", to: "1918-11-10" }]
+    basis: "The frontiers of 1914 as the sister stories draw them. The land in the north still in German hands is drawn French, as no page here is about it."
+    claims: ["030.106"]
+    reconstruction: true
+    sections: ["010"]
+  - id: france-1918-11
+    family: france
+    land: "The land of france-1918-10 with Alsace-Lorraine."
+    years: "from 11 November 1918"
+    stands: [{ from: "1918-11-11" }]
+    basis: "The treaty counts Alsace-Lorraine as French from the armistice of 11 November 1918. The African lands are as the sister stories draw them."
+    claims: ["030.106", "010.31"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  # ---- france-occupied
+  - id: france-occupied-1919-11
+    family: france-occupied
+    land: "Marash, Aintab, Islahiye and Adana with Cilicia, and Beirut with the coast of Lebanon and the Beqaa Valley."
+    years: "29 November 1919 to 10 February 1920"
+    stands: [{ from: "1919-11-29", to: "1920-02-10" }]
+    basis: "By places: the French took over Marash in the autumn of 1919, on 30 October, 4 November or 29 November in the sources, and landed at Beirut in November. The sources differ too on the night they left Marash, from 10 February 1920. The land between the places is inferred."
+    claims: ["040.90", "040.99", "040.102", "050.81", "040.93", "040.113", "050.91"]
+    reconstruction: true
+    sections: ["040"]
+  - id: france-occupied-1920-02
+    family: france-occupied
+    land: "Cilicia with Adana and Islahiye, without Marash and Aintab, and Beirut with the coast of Lebanon and the Beqaa Valley."
+    years: "2 April 1920 to 24 July 1920"
+    stands: [{ from: "1920-04-02", to: "1920-07-24" }]
+    basis: "Marash was given up between 10 and 12 February 1920. The rising at Aintab began on 1 or 2 April 1920, and the town gave itself up to the French only on 8 or 9 February 1921: it is left out between the two. The stage starts with the rising, and the weeks after Marash have none, as no page falls in them. Syria was given to France at San Remo, but Faisal held Damascus until July."
+    claims: ["040.102", "040.113", "040.114", "050.2", "050.8", "050.81", "040.93", "040.99"]
+    reconstruction: true
+    sections: ["050"]
+  - id: france-occupied-1920-07
+    family: france-occupied
+    land: "Syria with Damascus and Aleppo, Lebanon with Beirut, and Cilicia with Adana. Marash and Aintab are not in it."
+    years: "25 July 1920 to 8 February 1921"
+    stands: [{ from: "1920-07-25", to: "1921-02-08" }]
+    basis: "The French took Damascus on 25 July 1920 and Aleppo a day or two before. The treaty of Sèvres gave France a zone of influence in Cilicia, where its troops stood already. The rising at Aintab began on 1 or 2 April 1920, and the town gave itself up to the French only on 8 or 9 February 1921, so it joins in the next stage. The edges in the desert and in Cilicia are inferred."
+    claims: ["050.2", "050.78", "050.79", "050.91", "040.114", "040.93", "040.102", "050.81", "040.113"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: france-occupied-1921-02
+    family: france-occupied
+    land: "The land of france-occupied-1920-07 with Aintab."
+    years: "9 February 1921 to 19 October 1921"
+    stands: [{ from: "1921-02-09", to: "1921-10-19" }]
+    basis: "Aintab gave itself up on 8 February 1921, and the paper was signed on 9 February: the later day is taken. The French handed the town back by the peace with the Ankara government. The rest is as before."
+    claims: ["040.114", "050.2", "050.78", "050.79", "050.91", "040.93"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: france-occupied-1921-10
+    family: france-occupied
+    land: "Syria and Lebanon south of the border agreed with Ankara, without Cilicia and Aintab."
+    years: "from 20 October 1921"
+    stands: [{ from: "1921-10-20" }]
+    basis: "The border with Turkey is the one of the agreement of 20 October 1921, which the treaty of Lausanne keeps. Its course is as later maps draw it. That the French left Cilicia with this agreement is inferred."
+    claims: ["070.91", "070.25", "040.114", "050.2", "050.91"]
+    reconstruction: true
+    sections: ["060", "070"]
+  # ---- britain
+  - id: britain-1918
+    family: britain
+    land: "Great Britain and Ireland with the Orkneys, Gibraltar, Malta, Cyprus, Egypt with Sinai, the Union of South Africa, Australia with Papua, and New Zealand."
+    years: "from 28 October 1918"
+    stands: [{ from: "1918-10-28" }]
+    basis: "By states of today. The claims name South Africa, Australia and New Zealand among those who got mandates, and Cyprus as British. The rest is as the sister stories draw it. India, Canada and the other colonies are left bare, as no page is about them."
+    claims: ["030.3", "030.4", "030.5", "070.93"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  # ---- britain-mandates
+  - id: britain-mandates-1919-05
+    family: britain-mandates
+    land: "German East Africa, German South West Africa, German Samoa, Nauru, and the German possessions in the Pacific south of the Equator, New Guinea with the Bismarck Archipelago among them."
+    years: "7 May 1919 to 23 April 1920"
+    stands: [{ from: "1919-05-07", to: "1920-04-23" }]
+    basis: "By whole colonies, from the decision of 7 May 1919: East Africa to Britain, South West Africa to South Africa, Samoa to New Zealand, New Guinea to Australia, Nauru to the British Empire. Ruanda and Urundi were split off for Belgium on 21 August 1919 and stay in the zone, as no page after May shows Africa. The outlines of the colonies are those of 1914."
+    claims: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  - id: britain-mandates-1920-04
+    family: britain-mandates
+    land: "Palestine with the land east of the Jordan, and Mesopotamia with Baghdad, Basra and Mosul, beside the land of britain-mandates-1919-05 without Ruanda and Urundi."
+    years: "from 25 April 1920"
+    stands: [{ from: "1920-04-25" }]
+    basis: "By the conference of San Remo; the sources give 24 or 25 April 1920 for the decision. Mosul is in Mesopotamia. The treaty of Lausanne leaves the border with Turkey open, and both claim Mosul: it stays in the zone, as British troops held Mesopotamia. The edges in the desert are inferred."
+    claims: ["050.2", "050.3", "050.5", "050.64", "070.92", "030.2"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  # ---- iraq-rebels
+  - id: iraq-rebels-1920-07
+    family: iraq-rebels
+    land: "The middle Euphrates from Karbala to Samawa, with Najaf, Kifl, Kufa and Rumaitha, but not Hillah."
+    years: "31 July 1920 to 13 October 1920"
+    stands: [{ from: "1920-07-31", to: "1920-10-13" }]
+    basis: "By towns, for late July and August 1920. The garrison of Kufa was shut in until 17 or 18 October. Rumaitha, relieved on 20 July, lies between towns of the insurgents and is put in by inference. The British took Kifl on 14 October, and it alone leaves then."
+    claims: ["050.53", "050.54", "050.49", "050.58", "050.59"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: iraq-rebels-1920-10
+    family: iraq-rebels
+    land: "The land of iraq-rebels-1920-07 without Kifl: from Karbala to Samawa, with Najaf, Kufa and Rumaitha."
+    years: "14 October 1920 to 16 October 1920"
+    stands: [{ from: "1920-10-14", to: "1920-10-16" }]
+    basis: "The British entered Kifl on 14 October 1920, and relieved Kufa on 17 or 18 October. No claim gives the day the other towns were given up: that the insurgents still had them is inferred from Najaf, entered on 16 November."
+    claims: ["050.53", "050.58", "050.59", "050.60"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: iraq-rebels-1920-10-17
+    family: iraq-rebels
+    land: "The land of iraq-rebels-1920-10 without Kufa: from Karbala to Samawa, with Najaf and Rumaitha."
+    years: "17 October 1920 to 15 November 1920"
+    stands: [{ from: "1920-10-17", to: "1920-11-15" }]
+    basis: "Kufa was relieved on 17 October 1920 in one source and on 18 October in another: the earlier is taken. British troops marched into Najaf on 16 November, after the main fighting. No claim gives the day for Karbala, Rumaitha and Samawa, so they leave with Najaf by inference."
+    claims: ["050.53", "050.59", "050.60"]
+    reconstruction: true
+    sections: ["050", "060"]
+  # ---- japan
+  - id: japan-1919-05
+    family: japan
+    land: "Japan with Korea, Formosa and southern Sakhalin; the German islands north of the Equator, the Marianas, Carolines and Marshalls, as a mandate; and the leased land of Kiaochow with Tsingtao in Shandong."
+    years: "7 May 1919 to 30 June 1919"
+    stands: [{ from: "1919-05-07", to: "1919-06-30" }]
+    basis: "The islands by the decision of 7 May 1919, Kiaochow by that of 30 April. In the rest of Shandong Japan got rights and a railway and no land. Japan itself is as the sister stories draw it. The zone ends with June 1919, as no later page shows the Pacific."
+    claims: ["030.7", "030.10"]
+    reconstruction: true
+    sections: ["030"]
+  # ---- allies-occupied
+  - id: allies-occupied-1918-12
+    family: allies-occupied
+    land: "Germany west of the Rhine, with bridgeheads of 30 kilometres on the east bank at Cologne, Koblenz and Mainz."
+    years: "16 December 1918 to 26 November 1919"
+    stands: [{ from: "1918-12-16", to: "1919-11-26" }]
+    basis: "By the terms of the armistice. The advance began on 1 December 1918, and the British had their whole bridgehead by the evening of 16 December. That the others had theirs by then is inferred."
+    claims: ["010.31", "010.32", "010.40", "010.41", "010.42"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: allies-occupied-1919-11
+    family: allies-occupied
+    land: "The Rhineland with its bridgeheads, and Western Thrace with Dedeagach and Porto Lagos."
+    years: "27 November 1919 to 15 March 1920"
+    stands: [{ from: "1919-11-27", to: "1920-03-15" }]
+    basis: "Bulgaria gave up Western Thrace to the Allied Powers together by the treaty of 27 November 1919. Constantinople joins in the next stage, with its formal occupation. The Rhineland is held under the treaty of Versailles."
+    claims: ["040.60", "040.61", "040.62", "030.116", "030.115", "070.105"]
+    reconstruction: true
+    sections: ["040"]
+  - id: allies-occupied-1920-03
+    family: allies-occupied
+    land: "The land of allies-occupied-1919-11 with Constantinople."
+    years: "16 March 1920 to 9 August 1920"
+    stands: [{ from: "1920-03-16", to: "1920-08-09" }]
+    basis: "The Allies put Constantinople under formal occupation on 16 March 1920. They had held the forts of the Bosphorus since November 1918; how much land round the city they held is inferred. Western Thrace was ceded to Greece on 10 August 1920."
+    claims: ["070.104", "070.105", "040.61", "040.62", "030.116"]
+    reconstruction: true
+    sections: ["050"]
+  - id: allies-occupied-1920-08
+    family: allies-occupied
+    land: "The Rhineland with its bridgeheads, and the shores of the Dardanelles and the Bosporus with the Sea of Marmara between them, Constantinople, Chanak and Gallipoli with them."
+    years: "10 August 1920 to 7 March 1921"
+    stands: [{ from: "1920-08-10", to: "1921-03-07" }]
+    basis: "By the treaty of Sèvres the Straits came under international control and Constantinople stayed Turkish. The Allied troops who had occupied the city on 16 March 1920 stayed in it, so it is in the zone, with Turkey under it. No claim gives the zone its edge on land: a strip along the shores is inferred."
+    claims: ["050.82", "050.83", "050.84", "030.116", "030.115", "070.59", "070.105", "070.71"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: allies-occupied-1921-03
+    family: allies-occupied
+    land: "The land of allies-occupied-1920-08 with Düsseldorf, Duisburg and Ruhrort on the Rhine."
+    years: "8 March 1921 to 19 May 1921"
+    stands: [{ from: "1921-03-08", to: "1921-05-19" }]
+    basis: "The three towns were occupied on 8 March 1921. The rest is as before, Constantinople with it."
+    claims: ["070.76", "050.84", "030.116", "070.105"]
+    reconstruction: true
+    sections: ["060"]
+  - id: allies-occupied-1921-05
+    family: allies-occupied
+    land: "The Rhineland with its bridgeheads and Düsseldorf, Duisburg and Ruhrort; and the neutral zone round Constantinople and the Straits, from Chatalja in the west to the İzmit peninsula in the east, with Chanak, Erenköy and the shores of the Dardanelles."
+    years: "20 May 1921 to 15 January 1923"
+    stands: [{ from: "1921-05-20", to: "1923-01-15" }]
+    basis: "The Allies declared the neutral zone in May 1921, on 13, 18 or 20 May in the sources: the latest day is taken. One source has the zones at Chanak and İzmit set up by the treaty of Sèvres already. The zone is drawn by the claim that names its ends; its edge between Chanak and İzmit is inferred. The troops entered the Ruhr on 11 January 1923, and the whole of it is in the next stage, from the day they stood as far east as Dortmund."
+    claims: ["070.59", "070.64", "070.71", "070.73", "070.76", "070.77", "070.105", "070.106"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: allies-occupied-1923-01
+    family: allies-occupied
+    land: "The land of allies-occupied-1921-05 with the whole Ruhr, Essen with it, as far east as Dortmund."
+    years: "16 January 1923 to 23 July 1923"
+    stands: [{ from: "1923-01-16", to: "1923-07-23" }]
+    basis: "By the claim for 16 January 1923. The edge of the Ruhr north and south of the towns is inferred."
+    claims: ["070.77", "070.76", "070.71", "070.59"]
+    reconstruction: true
+    sections: ["070"]
+  - id: allies-occupied-1923-07
+    family: allies-occupied
+    land: "The Rhineland with its bridgeheads, Düsseldorf, Duisburg, Ruhrort and the whole Ruhr as far east as Dortmund. Constantinople and the Straits are not in it."
+    years: "from 24 July 1923"
+    stands: [{ from: "1923-07-24" }]
+    basis: "As before in Germany. The treaty of 24 July 1923 gives Constantinople and the Straits to Turkey: the last Allied troops left only in October 1923, which the map does not show."
+    claims: ["070.77", "070.85", "070.87", "070.94", "070.102", "030.116", "070.76"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- undecided
+  - id: undecided-1919-05
+    family: undecided
+    land: "Togoland and Cameroon."
+    years: "7 May 1919 to 27 June 1919"
+    stands: [{ from: "1919-05-07", to: "1919-06-27" }]
+    basis: "By whole colonies in their outlines of 1914: on 7 May 1919 they got no mandatory yet."
+    claims: ["030.8"]
+    reconstruction: true
+    sections: ["030"]
+  - id: undecided-1919-06
+    family: undecided
+    land: "The Saar, Danzig with the land round it, Memel with the strip north of the Niemen, Schleswig in two zones, Upper Silesia, the Allenstein district, and the land round Marienwerder. Togoland and Cameroon stay in it."
+    years: "28 June 1919 to 9 September 1919"
+    stands: [{ from: "1919-06-28", to: "1919-09-09" }]
+    basis: "By the articles of the treaty of Versailles, signed on 28 June 1919. The outlines of the voting areas are as later maps draw them."
+    claims: ["030.8", "030.103", "030.108", "030.110", "030.111", "030.112", "030.113", "030.114"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: undecided-1919-09
+    family: undecided
+    land: "The lands in Germany of undecided-1919-06, and the land round Klagenfurt in two zones, that town in the northern one."
+    years: "10 September 1919 to 10 July 1920"
+    stands: [{ from: "1919-09-10", to: "1920-07-10" }]
+    basis: "The treaty of 10 September 1919 sets the vote round Klagenfurt. Schleswig was divided in 1920, by 15 June in one claim, and leaves with the next stage. Togoland and Cameroon leave here: France and Britain shared them on a day no claim gives, and no later page shows Africa."
+    claims: ["040.24", "040.36", "030.108", "030.110", "030.111", "030.112", "030.113", "030.114", "060.54", "030.8"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: undecided-1920-07
+    family: undecided
+    land: "The Saar, Danzig, Memel, Upper Silesia, and the land round Klagenfurt in two zones."
+    years: "11 July 1920 to 17 November 1920"
+    stands: [{ from: "1920-07-11", to: "1920-11-17" }]
+    basis: "The Allenstein district voted for Germany on 11 July 1920. Marienwerder leaves with it by inference. The vote in the south of Carinthia was on 10 October, and the land came under Austrian rule on 18 November. Fiume, a free state by the treaty of 12 November, joins in the next stage."
+    claims: ["060.55", "030.114", "060.46", "060.52", "060.57", "060.60", "030.108", "030.110", "030.111", "030.113", "040.36"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: undecided-1920-11
+    family: undecided
+    land: "The Saar, Danzig, Memel, Upper Silesia, and the free state of Fiume."
+    years: "18 November 1920 to 19 October 1921"
+    stands: [{ from: "1920-11-18", to: "1921-10-19" }]
+    basis: "The treaty of Rapallo of 12 November 1920 made Fiume a free state. D'Annunzio held the town until the end of December, and Italian troops were in it in January 1921: the map shows the treaty. German troops stormed the Annaberg on 21 May 1921, but Upper Silesia was a land under vote until it was divided on 20 October 1921: the hill stays with it in undecided until then."
+    claims: ["060.57", "060.60", "060.64", "060.65", "060.66", "060.52", "030.108", "030.110", "030.111", "060.88", "060.92", "060.100"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: undecided-1921-10
+    family: undecided
+    land: "The Saar, Danzig, Memel, and the free state of Fiume."
+    years: "20 October 1921 to 16 February 1923"
+    stands: [{ from: "1921-10-20", to: "1923-02-16" }]
+    basis: "Upper Silesia was divided on 20 October 1921. Memel was taken by Lithuania on 15 January 1923 and passed to it in January or on 17 February: the sources differ."
+    claims: ["060.100", "060.60", "030.108", "030.110", "030.111", "070.82", "070.83"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: undecided-1923-02
+    family: undecided
+    land: "The Saar, Danzig, and the free state of Fiume."
+    years: "from 17 February 1923"
+    stands: [{ from: "1923-02-17" }]
+    basis: "As before, without Memel. No claim says that Fiume lost its freedom by July 1923."
+    claims: ["070.83", "060.60", "030.108", "030.110"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- italy
+  - id: italy-1918-10
+    family: italy
+    land: "Italy in its frontiers of 1914, with Libya, Rhodes and the Dodecanese."
+    years: "28 October 1918 to 9 September 1919"
+    stands: [{ from: "1918-10-28", to: "1919-09-09" }]
+    basis: "The frontiers of 1914 as the sister stories draw them. The land in the north-east that the Central Powers held until the armistice is drawn Italian."
+    claims: ["070.93"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: italy-1919-09
+    family: italy
+    land: "The land of italy-1918-10 with the Trentino, South Tyrol to the Brenner, and Trieste."
+    years: "10 September 1919 to 11 November 1920"
+    stands: [{ from: "1919-09-10", to: "1920-11-11" }]
+    basis: "By the treaty of Saint-Germain, signed on 10 September 1919. The eastern border was left to be fixed later: Istria and Gorizia are in italy-occupied."
+    claims: ["040.24", "040.29", "040.31"]
+    reconstruction: true
+    sections: ["040", "050", "060"]
+  - id: italy-1920-11
+    family: italy
+    land: "The land of italy-1919-09 with Gorizia, Istria, Zara, and the islands of Cherso, Lussino, Lagosta and Pelagosa. Fiume is not in it."
+    years: "from 12 November 1920"
+    stands: [{ from: "1920-11-12" }]
+    basis: "By the treaty of Rapallo of 12 November 1920. The line in the mountains east of Gorizia is as later maps draw it. Rhodes and the Dodecanese are Italian by the treaty of Lausanne, and were held before."
+    claims: ["060.57", "060.58", "060.59", "070.93", "060.60"]
+    reconstruction: true
+    sections: ["060", "070"]
+  # ---- italy-occupied
+  - id: italy-occupied-1918-11
+    family: italy-occupied
+    land: "South Tyrol to the Brenner and the Trentino, Trieste, Gorizia and Istria with Pula, Fiume, and the north of Dalmatia from Zara to Šibenik."
+    years: "19 November 1918 to 9 September 1919"
+    stands: [{ from: "1918-11-19", to: "1919-09-09" }]
+    basis: "Trieste and Trento were entered on 3 November 1918, Zara on 4 November, Pula on 5 November and Bozen on 7 November; the Brenner was reached by 10 November. The Austrian Littoral was occupied within fifteen days of 4 November, so the zone starts on 19 November; one source has it done by 9 November. The sources differ on the day the Italians occupied Fiume: 17 November in one. Battalions of France, Britain and America joined them there, but the town is drawn Italian. No claim gives the day for Šibenik, and the depth of the land held in Dalmatia is inferred. Innsbruck, entered on 23 November, is not drawn: no claim gives land held round it, or the day it was left."
+    claims: ["010.47", "040.29", "040.31", "010.71", "010.72", "010.73", "010.74", "010.75", "010.76", "010.77", "010.78", "010.79"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: italy-occupied-1919-09
+    family: italy-occupied
+    land: "Gorizia, Istria, Fiume, and the north of Dalmatia from Zara to Šibenik."
+    years: "10 September 1919 to 9 August 1920"
+    stands: [{ from: "1919-09-10", to: "1920-08-09" }]
+    basis: "The land of italy-occupied-1918-11 without South Tyrol, the Trentino and Trieste, which the treaty of 10 September 1919 gave to Italy. In Fiume D'Annunzio took the place of the troops on 12 September 1919: his men are in the same family, so the town changes no colour. No claim gives northern Dalmatia left before the treaty of Rapallo."
+    claims: ["060.62", "010.47", "040.31", "060.58", "040.24", "040.29", "010.76", "010.77", "010.78", "010.79", "060.59"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: italy-occupied-1920-08
+    family: italy-occupied
+    land: "The land of italy-occupied-1919-09, and the Italian zone of influence in the south-west of Anatolia."
+    years: "10 August 1920 to 27 September 1920"
+    stands: [{ from: "1920-08-10", to: "1920-09-27" }]
+    basis: "The zone of influence goes with the treaty of 10 August 1920. The claims say only that it lay in the south-west; its edge is inferred, and it was influence on paper and no Italian land. No claim gives it lost. It ends here with the other lands of Sèvres that were never carried out: the treaty was not ratified, and from 28 September 1920 the map of Anatolia shows who held the land, as in turkey-1920-09."
+    claims: ["050.82", "050.91", "060.62", "010.47", "060.58", "050.93", "010.76", "010.77", "010.78", "010.79"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: italy-occupied-1920-09
+    family: italy-occupied
+    land: "Gorizia, Istria, Fiume, and the north of Dalmatia from Zara to Šibenik."
+    years: "28 September 1920 to 11 November 1920"
+    stands: [{ from: "1920-09-28", to: "1920-11-11" }]
+    basis: "The land of italy-occupied-1919-09, without the zone of influence in Anatolia, which was never more than the paper of Sèvres. It ends with the treaty of Rapallo of 12 November 1920."
+    claims: ["060.57", "060.58", "060.62", "010.47", "050.93", "010.76", "010.77", "010.78", "010.79", "060.59"]
+    reconstruction: true
+    sections: ["050", "060"]
+  # ---- austria
+  - id: austria-hungary-1918-10
+    family: austria
+    land: "Austria-Hungary in its frontiers of 1914, with Galicia, the Bukovina, Transylvania, the Tyrol and Trieste, but for the land the Czechoslovak Republic and the South Slav state claim."
+    years: "28 October 1918 to 31 October 1918"
+    stands: [{ from: "1918-10-28", to: "1918-10-31" }]
+    basis: "The empire comes apart in these four days, and no border is agreed between the states that take its place. The outer frontier is that of 1914; the claimed lands are zones of their own."
+    claims: ["010.1", "010.3", "010.8", "010.9", "010.10", "010.50", "040.28", "040.29", "040.31"]
+    reconstruction: true
+    sections: ["010"]
+  - id: austria-1918-11
+    family: austria
+    land: "German Austria: Lower and Upper Austria with Vienna, Salzburg, the Tyrol north of the Brenner, Vorarlberg, Styria with Maribor, and Carinthia with Klagenfurt."
+    years: "1 November 1918 to 9 September 1919"
+    stands: [{ from: "1918-11-01", to: "1919-09-09" }]
+    basis: "The government of German Austria was named on 31 October 1918. It claimed parts of Bohemia, Moravia and western Hungary too, which the others held. Which parts of Styria and Carinthia Yugoslav troops held is not drawn: they took Klagenfurt for a time in 1919, in May or June. South Tyrol and the Trentino, which Italian troops took from 3 to 10 November 1918, are left bare until the Italian zone starts on 19 November. Italian troops entered Innsbruck on 23 November: the town stays Austrian here, as no claim gives land held round it."
+    claims: ["010.6", "010.70", "060.49", "040.32", "010.72", "010.73", "010.74"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: austria-1919-09
+    family: austria
+    land: "Austria in the border of the treaty of Saint-Germain, without South Tyrol, Maribor, Gmünd and Feldsberg, without the land round Klagenfurt that is to vote, and without western Hungary."
+    years: "10 September 1919 to 3 June 1920"
+    stands: [{ from: "1919-09-10", to: "1920-06-03" }]
+    basis: "By the treaty signed on 10 September 1919. Western Hungary lies inside the border the treaty draws, but Hungary still held it and had not agreed, so it stays Hungarian here."
+    claims: ["040.24", "040.26", "040.29", "040.32", "040.35", "040.36"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: austria-1920-06
+    family: austria
+    land: "The land of austria-1919-09 with the strip of western Hungary, the later Burgenland, Sopron with it."
+    years: "4 June 1920 to 17 November 1920"
+    stands: [{ from: "1920-06-04", to: "1920-11-17" }]
+    basis: "Hungary gave the strip up by the treaty of 4 June 1920. The town of Sopron went back to Hungary after its vote of December 1921. The map shows the treaty and not the day Austria took over, which no claim gives."
+    claims: ["050.30", "050.38", "050.40", "060.52"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: austria-1920-11
+    family: austria
+    land: "The land of austria-1920-06 with southern Carinthia and Klagenfurt."
+    years: "18 November 1920 to 13 December 1921"
+    stands: [{ from: "1920-11-18", to: "1921-12-13" }]
+    basis: "Zone A came under Austrian rule on 18 November 1920. No vote was held in zone B with Klagenfurt, as zone A chose Austria; that zone joins here too."
+    claims: ["060.46", "060.48", "060.52"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: austria-1921-12
+    family: austria
+    land: "The land of austria-1920-11 without Sopron and the villages round it."
+    years: "from 16 December 1921"
+    stands: [{ from: "1921-12-16" }]
+    basis: "Sopron voted from 14 to 16 December 1921 and went back to Hungary. The day it was handed over is in no claim."
+    claims: ["050.40", "060.52"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- hungary
+  - id: hungary-1918-11
+    family: hungary
+    land: "The Kingdom of Hungary without Croatia and without the north from Pressburg to Košice, which the Czechoslovaks claim. Transylvania and the Banat are in it."
+    years: "1 November 1918 to 30 November 1918"
+    stands: [{ from: "1918-11-01", to: "1918-11-30" }]
+    basis: "Hungary after the break of October 1918, with the old frontier in the east. The Serbian army stood on a line through Timișoara, Subotica, Baja and Pécs by the middle of November; the land behind it leaves with the next stage, as no page of November is about it."
+    claims: ["010.5", "010.9", "010.48", "010.53", "010.3", "010.50", "010.52", "050.37"]
+    reconstruction: true
+    sections: ["010"]
+  - id: hungary-1918-12
+    family: hungary
+    land: "Hungary between the lands its neighbours held or claimed: Budapest, the plain on both sides of the Tisza with Debrecen, Szeged and Miskolc, and the west with Sopron. Transylvania and the lands beside it that the assembly of Alba Iulia named, the south behind the Serbian line, and the north are not in it."
+    years: "1 December 1918 to 18 March 1919"
+    stands: [{ from: "1918-12-01", to: "1919-03-18" }]
+    basis: "In the east by the vote of 1 December 1918, which is a claim and no line of troops; in the south by the line of the Serbian army; in the north by the Czechoslovak claim. The edge between the towns is inferred."
+    claims: ["010.48", "010.49", "010.50", "010.53", "010.9", "020.48", "030.33", "040.35"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: hungary-1919-03
+    family: hungary
+    land: "The land of hungary-1918-12 as far east as Hungarian troops still stood: with Satu Mare, Carei, Oradea and Arad and a strip of land behind them."
+    years: "19 March 1919 to 19 April 1919"
+    stands: [{ from: "1919-03-19", to: "1919-04-19" }]
+    basis: "The Vyx Note of 19 March 1919 let the Romanians come forward to these four towns, so the Hungarians still held them. The stage before drew the Romanian claim, this one the troops. The towns fell from 16 April on: Oradea on 20 April. Where the front ran before is inferred."
+    claims: ["020.46", "020.47", "020.48", "020.54", "020.59", "020.60", "020.57"]
+    reconstruction: true
+    sections: ["020"]
+  - id: hungary-1919-05
+    family: hungary
+    land: "Hungary west and north-west of the Tisza, with Budapest, Szolnok and the west with Sopron. The east bank and Miskolc are not in it."
+    years: "2 May 1919 to 20 May 1919"
+    stands: [{ from: "1919-05-02", to: "1919-05-20" }]
+    basis: "The sources differ on the day the Romanians reached the Tisza north of Szeged: the end of April, 1 May or 2 May 1919. The stage before, hungary-1919-05-21, starts on 1 May, the day most of them give, with the whole east bank lost. Szolnok fell with its bridgehead by that day and was Hungarian again on 3 May. It is drawn as Hungarian on 2 May too, as the loss was too short for a stage of its own. The Czechoslovaks entered Miskolc on 2 May, and this zone starts that day."
+    claims: ["020.63", "020.64", "020.65", "020.62", "030.33", "040.35"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: hungary-1919-05-21
+    family: hungary
+    land: "The land of hungary-1919-05 with Miskolc."
+    years: "1 May 1919, and 21 May 1919 to 9 June 1919"
+    stands: [{ from: "1919-05-01", to: "1919-05-01" }, { from: "1919-05-21", to: "1919-06-09" }]
+    basis: "On 1 May 1919 the whole east bank was lost and Miskolc still Hungarian, for one day more. Szolnok had fallen to the Romanians by that day, and the Red Army took it back on 3 May. It is drawn as Hungarian on 1 May all the same: it was lost for about two days, too short for a stage of its own. The attack on Miskolc began on 20 May 1919 in one source, and another starts the counter-offensive on 19 May. They differ too on the day the town was retaken: one gives 20 May, another has the Czechoslovaks out of it by the next morning. The zone starts on 21 May, when both have it in Hungarian hands. Levice and Nové Zámky, taken on 1 to 3 June, and Košice, taken on 6 June, join in the next stage with the rest of the north, as no page turns on the days between."
+    claims: ["030.34", "030.35", "030.40", "030.41", "030.33", "020.63", "020.64", "020.65"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: hungary-1919-06
+    family: hungary
+    land: "The land of hungary-1919-05-21 with a broad wedge to the north: Košice, Prešov and Bardejov nearly to the Polish border, and Levice and Nové Zámky in the west."
+    years: "10 June 1919 to 6 July 1919"
+    stands: [{ from: "1919-06-10", to: "1919-07-06" }]
+    basis: "By towns: Bardejov, the last one north, was in Hungarian hands on 10 June 1919. The order to go back came on 21 June, and the army was behind the new line on 7 July. The edge between the towns is inferred."
+    claims: ["030.40", "030.41", "030.42", "030.46", "030.47"]
+    reconstruction: true
+    sections: ["030"]
+  - id: hungary-1919-07
+    family: hungary
+    land: "Hungary west of the Tisza and south of the line named in June 1919, with Budapest, Miskolc and Szolnok."
+    years: "7 July 1919 to 3 August 1919"
+    stands: [{ from: "1919-07-07", to: "1919-08-03" }]
+    basis: "By the claims: the army was behind the new line in the north on 7 July 1919. The bridgeheads east of the Tisza, held from 20 to 26 July, are not drawn, since the Romanians had the whole east bank again within a week."
+    claims: ["030.45", "030.47", "040.1", "040.2", "040.10", "040.17", "030.35"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: hungary-1919-08
+    family: hungary
+    land: "Hungary west of the line Magyaróvár, Kapuvár and Lake Balaton, with those two towns, Sopron and the south-west. Győr, Veszprém, Székesfehérvár and Budapest are not in it."
+    years: "4 August 1919 to 1 October 1919"
+    stands: [{ from: "1919-08-04", to: "1919-10-01" }]
+    basis: "The sources differ on the day the Romanians entered Budapest: first units on 3 August 1919 and more at noon on 4 August in one, 4 August in most, and the entry in force on 8 August in another. The zone starts on 4 August, the day most of them give. The defeat ended in the occupation of the country. The Romanians went on west of the Danube: one source has them in Győr and Veszprém by 6 August, another in Székesfehérvár on 9 August and in Veszprém and Győr on 18 August, and the attempt on Magyaróvár on 21 August failed. The sources differ on Kapuvár: in one the attempt of 28 August failed, in another Romanian scouts went from Győr through the town to Vitnyéd that day and fell back after a short fight. In neither did the Romanians stay, so the town is drawn Hungarian. The zone shows that farthest line from its first day, since no page opens in the weeks between. Their infantry left Veszprém on 2 October 1919 in one source, and Hungarian troops entered Győr and Veszprém on 4 October and Székesfehérvár on 6 October, so the zone ends on 1 October. The weeks from then to 13 November have no stage, as no page shows Hungary in them. The line between the towns is inferred."
+    claims: ["040.17", "040.19", "040.22", "040.35", "040.119"]
+    reconstruction: true
+    sections: ["040"]
+  - id: hungary-1919-11
+    family: hungary
+    land: "Hungary between the Tisza and the west with Sopron, with Budapest."
+    years: "13 November 1919 to 29 February 1920"
+    stands: [{ from: "1919-11-13", to: "1920-02-29" }]
+    basis: "The Romanians were out of Budapest by 13 November 1919 and out of the rest of Hungary by March 1920. That they went back to the Tisza first is inferred."
+    claims: ["040.22", "040.35", "020.63"]
+    reconstruction: true
+    sections: ["040"]
+  - id: hungary-1920-03
+    family: hungary
+    land: "Hungary with Budapest, Debrecen, Szeged and Sopron, without the lands its neighbours held. Baja and Pécs are still behind the Serbian line."
+    years: "1 March 1920 to 3 June 1920"
+    stands: [{ from: "1920-03-01", to: "1920-06-03" }]
+    basis: "The Romanians were gone by March 1920. The neighbours held much of the land they got before the treaty gave it."
+    claims: ["040.22", "050.39", "010.48", "040.35", "020.48", "020.59"]
+    reconstruction: true
+    sections: ["050"]
+  - id: hungary-1920-06
+    family: hungary
+    land: "Hungary in the border of the treaty of Trianon, with Budapest, Debrecen, Szeged, Baja and Pécs, without the strip in the west and Sopron."
+    years: "4 June 1920 to 13 December 1921"
+    stands: [{ from: "1920-06-04", to: "1921-12-13" }]
+    basis: "By the treaty of 4 June 1920. The town names inside the border are as later maps draw it: no claim gives the day the Serbs left Baja and Pécs."
+    claims: ["050.30", "050.33", "050.35", "050.36", "050.37", "050.38", "010.48", "020.48", "020.59", "040.35"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  - id: hungary-1921-12
+    family: hungary
+    land: "The land of hungary-1920-06 with Sopron and the villages round it."
+    years: "from 16 December 1921"
+    stands: [{ from: "1921-12-16" }]
+    basis: "Sopron voted from 14 to 16 December 1921 and went back to Hungary."
+    claims: ["050.40", "050.33"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- czechoslovakia
+  - id: czechoslovakia-1918-10
+    family: czechoslovakia
+    land: "Bohemia and Moravia in their old borders, Czech Silesia with Frýdek, and the north of Hungary from Pressburg to Košice."
+    years: "28 October 1918 to 26 January 1919"
+    stands: [{ from: "1918-10-28", to: "1919-01-26" }]
+    basis: "What the Czechoslovak leaders claimed: in October 1918 no border was agreed. In the duchy of Cieszyn the line of 5 November 1918 stands, with Frýdek Czech and Cieszyn Polish. Bohumín and Karviná, taken on 23 and 24 January 1919, join in the next stage."
+    claims: ["010.1", "010.8", "010.9", "020.12", "020.16", "020.17"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: czechoslovakia-1919-01
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1918-10 with Bohumín, Karviná, Cieszyn and the duchy to the Vistula before Skoczów."
+    years: "27 January 1919 to 24 February 1919"
+    stands: [{ from: "1919-01-27", to: "1919-02-24" }]
+    basis: "The Czechoslovaks entered Cieszyn on 27 January 1919, and the Poles held the Vistula with a bridgehead at Skoczów. They took up the line of the conference on 25 February."
+    claims: ["020.16", "020.17", "020.18", "020.22", "020.24"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: czechoslovakia-1919-02
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1918-10 with Bohumín, Karviná and the coal district north of Cieszyn. The railway from Cieszyn south to Jablunkov is Polish."
+    years: "25 February 1919 to 1 May 1919"
+    stands: [{ from: "1919-02-25", to: "1919-05-01" }]
+    basis: "By the temporary line of the conference, which was taken up on 25 February 1919. It stands until the ambassadors divided the duchy on 28 July 1920."
+    claims: ["020.24", "010.9", "020.11", "020.17", "020.92"]
+    reconstruction: true
+    sections: ["020"]
+  - id: czechoslovakia-1919-05
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1919-02 with Miskolc."
+    years: "2 May 1919 to 20 May 1919"
+    stands: [{ from: "1919-05-02", to: "1919-05-20" }]
+    basis: "Czechoslovak troops entered Miskolc on 2 May 1919. The depth of the land held round it is inferred."
+    claims: ["030.33", "030.34", "020.67"]
+    reconstruction: true
+    sections: ["030"]
+  - id: czechoslovakia-1919-05-21
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1919-02, without Miskolc, with Košice, Levice and Prešov."
+    years: "21 May 1919 to 9 June 1919"
+    stands: [{ from: "1919-05-21", to: "1919-06-09" }]
+    basis: "The sources differ on the day Miskolc was lost: one gives 20 May 1919, another has the Czechoslovaks out of it by the morning of 21 May. The zone starts on 21 May, when both have the town in Hungarian hands. Levice, Nové Zámky and Košice, lost from 1 to 6 June, leave with the next stage, as no page turns on the days between."
+    claims: ["030.35", "030.40", "030.41", "030.42"]
+    reconstruction: true
+    sections: ["030"]
+  - id: czechoslovakia-1919-06
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1919-02 without the east and south of Slovakia: without Košice, Prešov, Bardejov, Levice and Nové Zámky."
+    years: "10 June 1919 to 6 July 1919"
+    stands: [{ from: "1919-06-10", to: "1919-07-06" }]
+    basis: "The other side of hungary-1919-06. Zvolen and Banská Štiavnica, taken back from 10 June 1919, are in it."
+    claims: ["030.40", "030.41", "030.42", "030.43", "030.47"]
+    reconstruction: true
+    sections: ["030"]
+  - id: czechoslovakia-1919-07
+    family: czechoslovakia
+    land: "Bohemia, Moravia, Czech Silesia with the coal district of Karviná, and Slovakia with Pressburg, Levice, Košice and Prešov."
+    years: "7 July 1919 to 9 September 1919"
+    stands: [{ from: "1919-07-07", to: "1919-09-09" }]
+    basis: "The Hungarians were behind the new line on 7 July 1919. The line itself is drawn as the border of the treaty of Trianon, by inference."
+    claims: ["030.45", "030.47", "020.24", "050.36", "010.9", "030.40", "030.41", "030.42"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: czechoslovakia-1919-09
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1919-07 with the places round Gmünd and Feldsberg."
+    years: "10 September 1919 to 3 June 1920"
+    stands: [{ from: "1919-09-10", to: "1920-06-03" }]
+    basis: "By the treaty of Saint-Germain, signed on 10 September 1919: the old borders of Bohemia and Moravia, with a few places of Lower Austria."
+    claims: ["040.24", "040.26", "020.24", "010.9"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: czechoslovakia-1920-06
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1919-09 with the Ruthenian land south of the Carpathians."
+    years: "4 June 1920 to 27 July 1920"
+    stands: [{ from: "1920-06-04", to: "1920-07-27" }]
+    basis: "By the treaty of Trianon of 4 June 1920. No claim gives the day the Ruthenian land came to be held, so it joins with the treaty."
+    claims: ["050.30", "050.36", "040.26", "020.24"]
+    reconstruction: true
+    sections: ["050"]
+  - id: czechoslovakia-1920-07
+    family: czechoslovakia
+    land: "The land of czechoslovakia-1920-06 with the west of the duchy of Cieszyn: the coal district of Karviná, Fryštát, the whole railway from Bohumín to Jablunkov, and the part of Cieszyn west of the Olza."
+    years: "from 28 July 1920"
+    stands: [{ from: "1920-07-28" }]
+    basis: "By the decision of the ambassadors of 28 July 1920: the line runs along the Olza to Cieszyn, and from there south-east, east of the railway. The rest is as before."
+    claims: ["020.92", "050.30", "050.36", "040.26"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  # ---- romania
+  - id: romania-1918-10
+    family: romania
+    land: "The Kingdom of Romania with Moldavia, Wallachia, northern Dobruja and Bessarabia."
+    years: "28 October 1918 to 30 November 1918"
+    stands: [{ from: "1918-10-28", to: "1918-11-30" }]
+    basis: "As the story of the Eastern Front draws Romania in 1918, with Bessarabia. Southern Dobruja, which Bulgaria had held again in the war, is in the Bulgarian zone."
+    claims: ["040.68"]
+    reconstruction: true
+    sections: ["010"]
+  - id: romania-1918-12
+    family: romania
+    land: "The land of romania-1918-10 with the lands named by the assembly of Alba Iulia: Transylvania, Crișana with Oradea and Arad, Maramureș with Satu Mare, and the east of the Banat; and with the Bukovina."
+    years: "1 December 1918 to 18 March 1919"
+    stands: [{ from: "1918-12-01", to: "1919-03-18" }]
+    basis: "This is the claim of 1 December 1918: no treaty had given the land, and Hungarians still held its west. The west and centre of the Banat, which the Serbs claimed and where they stood at Timișoara, are left to them. The Bukovina joins by inference: it went to Romania by treaty, and no claim gives the day it was taken."
+    claims: ["010.49", "010.50", "010.51", "010.52", "010.48", "040.28", "020.47"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: romania-1919-03
+    family: romania
+    land: "The land of romania-1918-10 with Transylvania and the Bukovina, up to the front east of Satu Mare, Carei, Oradea and Arad, which are Hungarian."
+    years: "19 March 1919 to 19 April 1919"
+    stands: [{ from: "1919-03-19", to: "1919-04-19" }]
+    basis: "The other side of hungary-1919-03: the Vyx Note let the Romanians come forward to these towns, so they stood east of them. The front is inferred."
+    claims: ["020.46", "020.47", "020.54", "010.50", "040.28"]
+    reconstruction: true
+    sections: ["020"]
+  - id: romania-1919-05
+    family: romania
+    land: "The land of romania-1918-10 with Transylvania, the Bukovina, and the land west to Satu Mare, Carei, Oradea and Arad. The east bank of the Tisza beyond is in romania-occupied."
+    years: "1 May 1919 to 26 November 1919"
+    stands: [{ from: "1919-05-01", to: "1919-11-26" }]
+    basis: "The Romanians passed the line of the Vyx Note in April 1919. This zone ends near that line, which is close to the later border, and the occupied land beyond is a zone of its own. The Bukovina went to Romania in the treaty of 10 September 1919 too."
+    claims: ["020.47", "020.59", "020.60", "020.64", "020.63", "020.91", "040.28", "040.24", "010.50"]
+    reconstruction: true
+    sections: ["020", "030", "040"]
+  - id: romania-1919-11
+    family: romania
+    land: "The land of romania-1919-05 with southern Dobruja."
+    years: "27 November 1919 to 3 June 1920"
+    stands: [{ from: "1919-11-27", to: "1920-06-03" }]
+    basis: "Southern Dobruja stayed with Romania in the peace of 27 November 1919. That Bulgaria held it until then is only how the map shows it: no claim gives the day it was handed back."
+    claims: ["040.60", "040.68", "040.28", "020.47"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: romania-1920-06
+    family: romania
+    land: "The land of romania-1919-11 in the border of the treaty of Trianon, with Transylvania, Oradea, Arad, Satu Mare and the east of the Banat with Timișoara."
+    years: "from 4 June 1920"
+    stands: [{ from: "1920-06-04" }]
+    basis: "By the treaty of 4 June 1920. The line through the Banat is as later maps draw it."
+    claims: ["050.30", "050.35", "010.48", "010.52", "040.68", "040.28", "020.47"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  # ---- romania-occupied
+  - id: romania-occupied-1919-05
+    family: romania-occupied
+    land: "The east bank of the Tisza north of Szeged, with Debrecen and Békéscsaba, from the line of the Vyx Note to the river."
+    years: "1 May 1919 to 31 May 1919, and 16 July 1919 to 3 August 1919"
+    stands: [{ from: "1919-05-01", to: "1919-05-31" }, { from: "1919-07-16", to: "1919-08-03" }]
+    basis: "From 1 June to 15 July 1919 the same land is part of romania-occupied-1919-06, with Pokuttia. The sources differ on the day the Romanians reached the Tisza north of Szeged: the end of April, 1 May or 2 May 1919. The zone starts on 1 May, the day most of them give, with the whole east bank held. The Hungarian bridgeheads of 20 to 26 July are not drawn."
+    claims: ["020.59", "020.62", "020.63", "020.64", "040.10"]
+    reconstruction: true
+    sections: ["020", "030", "040"]
+  - id: romania-occupied-1919-06
+    family: romania-occupied
+    land: "The land of romania-occupied-1919-05, the east bank of the Tisza north of Szeged with Debrecen and Békéscsaba, and Pokuttia, the south-eastern corner of eastern Galicia south of the Dniester, next to the Bukovina."
+    years: "1 June 1919 to 15 July 1919"
+    stands: [{ from: "1919-06-01", to: "1919-07-15" }]
+    basis: "Two pieces of land in one zone, as one army held both. The east bank of the Tisza was Romanian from the start of May 1919. The Romanian army came into the south of eastern Galicia in May 1919, at the time of the Polish attack, on 23 May by Wikipedia. One source names Pokuttia and calls it the south-west, another has the army in the south-east: the zone is drawn as Pokuttia. It starts with the Polish stage of 1 June. No file read gives the day the Romanians left: the land goes to Poland with all of eastern Galicia on 16 July, by inference. The Dniester as its northern edge and the edge to the west are inferred."
+    claims: ["030.123", "020.59", "020.62", "020.63", "020.64"]
+    reconstruction: true
+    sections: ["030"]
+  - id: romania-occupied-1919-08
+    family: romania-occupied
+    land: "Hungary from the line of the Vyx Note west over the Danube to Győr, Veszprém and Székesfehérvár, with Budapest, Szolnok, Miskolc and Debrecen."
+    years: "4 August 1919 to 1 October 1919"
+    stands: [{ from: "1919-08-04", to: "1919-10-01" }]
+    basis: "The sources differ on the day the Romanians entered Budapest: first units on 3 August 1919 and more at noon on 4 August in one, 4 August in most, and the entry in force on 8 August in another. The zone starts on 4 August, the day most of them give. In Budapest they stayed until November. The Romanians went on west of the Danube: one source has them in Győr and Veszprém by 6 August, another in Székesfehérvár on 9 August and in Veszprém and Győr on 18 August, and the attempt on Magyaróvár on 21 August failed. The sources differ on Kapuvár: in one the attempt of 28 August failed, in another Romanian scouts went from Győr through the town to Vitnyéd that day and fell back after a short fight. In neither did they stay, so the town is left out of this zone. The zone shows that farthest line from its first day, since no page opens in the weeks between. Their infantry left Veszprém on 2 October 1919 in one source, and Hungarian troops entered Győr and Veszprém on 4 October and Székesfehérvár on 6 October, so the zone ends on 1 October. The weeks from then to 13 November have no stage, as no page shows Hungary in them. The line between the towns is inferred."
+    claims: ["040.17", "040.19", "040.22", "020.47", "020.59", "030.35", "040.8", "040.119"]
+    reconstruction: true
+    sections: ["040"]
+  - id: romania-occupied-1919-11
+    family: romania-occupied
+    land: "The east bank of the Tisza, with Debrecen and Békéscsaba."
+    years: "13 November 1919 to 29 February 1920"
+    stands: [{ from: "1919-11-13", to: "1920-02-29" }]
+    basis: "The Romanians were out of Budapest by 13 November 1919 and out of the rest of Hungary by March 1920. That they held the east bank last is inferred."
+    claims: ["040.22", "020.63", "020.59", "020.62"]
+    reconstruction: true
+    sections: ["040"]
+  # ---- serbia
+  - id: serbia-1918-10
+    family: serbia
+    land: "Serbia in its borders of 1913, with Kosovo and Macedonia but without the strip in the Strumica valley, which is Bulgarian."
+    years: "28 October 1918 to 30 November 1918"
+    stands: [{ from: "1918-10-28", to: "1918-11-30" }]
+    basis: "The borders of 1913 as the story of the southern fronts draws them. From the middle of November the Serbian army stood in Hungary on a line through Timișoara, Subotica, Baja and Pécs: that land joins with the union of 1 December."
+    claims: ["010.44", "010.48", "040.64"]
+    reconstruction: true
+    sections: ["010"]
+  # ---- yugoslavia
+  - id: yugoslavia-1918-10
+    family: yugoslavia
+    land: "The South Slav lands of the old empire: the Slovene lands, Croatia with Slavonia, Dalmatia, and Bosnia and Herzegovina."
+    years: "29 October 1918 to 30 November 1918"
+    stands: [{ from: "1918-10-29", to: "1918-11-30" }]
+    basis: "The parliament in Zagreb declared one state of the Slovenes, Croats and Serbs of the empire on 29 October 1918. Which lands it held is inferred from the lands the later kingdom got. From 19 November the Italian zone lies on top of its west: Gorizia, Istria, Fiume and the north of Dalmatia."
+    claims: ["010.3", "010.8", "050.37", "060.59", "010.76", "010.77", "010.78", "010.79"]
+    reconstruction: true
+    sections: ["010"]
+  - id: yugoslavia-1918-12
+    family: yugoslavia
+    land: "Serbia with Kosovo and Macedonia, Montenegro, the Slovene lands without Maribor, Croatia, Dalmatia without the north from Zara to Šibenik, Bosnia and Herzegovina, and the south of Hungary up to Timișoara, Subotica, Baja and Pécs."
+    years: "1 December 1918 to 9 September 1919"
+    stands: [{ from: "1918-12-01", to: "1919-09-09" }]
+    basis: "The South Slav lands joined Serbia on 1 December 1918. The line in Hungary is that of the Serbian army in the middle of November. That Montenegro belonged to the kingdom is inferred. The land taken round Klagenfurt for a time in 1919 is not drawn. Italian troops held Gorizia, Istria, Fiume and the north of Dalmatia: those are in italy-occupied."
+    claims: ["010.44", "010.45", "010.47", "010.48", "010.52", "060.49", "040.32", "050.37", "060.58", "010.76", "010.77", "010.78", "010.79"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: yugoslavia-1919-09
+    family: yugoslavia
+    land: "The land of yugoslavia-1918-12 with Lower Styria with Maribor, the Mieß valley and Seeland."
+    years: "10 September 1919 to 26 November 1919"
+    stands: [{ from: "1919-09-10", to: "1919-11-26" }]
+    basis: "By the treaty of Saint-Germain of 10 September 1919. Strumica, occupied on 17 November, joins with the treaty of Neuilly."
+    claims: ["040.24", "040.32", "040.67", "010.48"]
+    reconstruction: true
+    sections: ["040"]
+  - id: yugoslavia-1919-11
+    family: yugoslavia
+    land: "The land of yugoslavia-1919-09 with the strips Bulgaria gives up: the Strumica salient, Tsaribrod, and Bosilegrad with the land round it."
+    years: "27 November 1919 to 3 June 1920"
+    stands: [{ from: "1919-11-27", to: "1920-06-03" }]
+    basis: "By the treaty of Neuilly of 27 November 1919. Strumica was occupied before, on 17 November; Tsaribrod was taken over only on 6 November 1920 and Bosilegrad in the autumn of 1920. The map shows the treaty."
+    claims: ["040.60", "040.64", "040.65", "040.66", "040.67", "040.32"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: yugoslavia-1920-06
+    family: yugoslavia
+    land: "The land of yugoslavia-1919-11 in the border of the treaty of Trianon: with Croatia, Subotica and the west of the Banat, without Timișoara, Baja and Pécs. Istria and Fiume are not in it."
+    years: "4 June 1920 to 11 November 1920"
+    stands: [{ from: "1920-06-04", to: "1920-11-11" }]
+    basis: "By the treaty of 4 June 1920. The line through the Banat is as later maps draw it, and no claim gives the day the Serbs left Baja and Pécs."
+    claims: ["050.30", "050.37", "010.48", "010.52", "040.32", "040.64", "040.65", "040.66", "060.58", "060.60"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: yugoslavia-1920-11
+    family: yugoslavia
+    land: "The land of yugoslavia-1920-06 with the whole of Dalmatia but Zara, Lagosta and Pelagosa."
+    years: "from 12 November 1920"
+    stands: [{ from: "1920-11-12" }]
+    basis: "By the treaty of Rapallo of 12 November 1920. Yugoslav troops were in zone A of Carinthia for about a week in October, which is not drawn."
+    claims: ["060.57", "060.58", "060.59", "060.51", "050.37"]
+    reconstruction: true
+    sections: ["060", "070"]
+  # ---- bulgaria
+  - id: bulgaria-1918-10
+    family: bulgaria
+    land: "Bulgaria with Western Thrace and its coast on the Aegean at Dedeagach and Porto Lagos, the Strumica salient, Tsaribrod, Bosilegrad, and southern Dobruja."
+    years: "28 October 1918 to 26 November 1919"
+    stands: [{ from: "1918-10-28", to: "1919-11-26" }]
+    basis: "The land Bulgaria had before the treaty of Neuilly, from the list of what it then gave up. Southern Dobruja is in it since Bulgaria had held it again in the war; no claim gives the day it was left. Strumica, occupied by the Yugoslavs on 17 November 1919, leaves with the treaty."
+    claims: ["040.61", "040.62", "040.64", "040.65", "040.66", "040.67", "040.68"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: bulgaria-1919-11
+    family: bulgaria
+    land: "Bulgaria in the border of the treaty of Neuilly, with Sofia, the Dragoman Pass and Vidin, without a coast on the Aegean."
+    years: "from 27 November 1919"
+    stands: [{ from: "1919-11-27" }]
+    basis: "By the treaty of 27 November 1919. Tsaribrod was handed over only on 6 November 1920: the map shows the treaty."
+    claims: ["040.60", "040.61", "040.62", "040.64", "040.65", "040.66", "040.67", "040.68"]
+    reconstruction: true
+    sections: ["040", "050", "060", "070"]
+  # ---- greece
+  - id: greece-1918-10
+    family: greece
+    land: "Greece in its borders of 1913, with Salonika, Kavala, Crete, and the islands of Lemnos, Samothrace, Mytilene, Chios, Samos and Nikaria."
+    years: "28 October 1918 to 9 August 1920"
+    stands: [{ from: "1918-10-28", to: "1920-08-09" }]
+    basis: "The borders of 1913 as the sister stories draw them. The treaty of Lausanne confirms the islands to Greece."
+    claims: ["070.93", "030.14"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: greece-1920-08
+    family: greece
+    land: "The land of greece-1918-10 with Western Thrace and Dedeagach, and Eastern Thrace with Adrianople as far as the lines of Chatalja."
+    years: "10 August 1920 to 25 October 1922"
+    stands: [{ from: "1920-08-10", to: "1922-10-25" }]
+    basis: "By the treaties of 10 August 1920. Greek troops had taken Eastern Thrace shortly before. By the armistice signed on 11 October 1922 they had 15 days to leave it."
+    claims: ["040.61", "050.82", "050.85", "050.86", "070.70", "070.68", "040.62"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  - id: greece-1922-10
+    family: greece
+    land: "The land of greece-1918-10 with Western Thrace to the Maritsa."
+    years: "from 26 October 1922"
+    stands: [{ from: "1922-10-26" }]
+    basis: "The armistice of Mudanya, signed on 11 October 1922, gave the Greek army 15 days to go back over the Maritsa. That it kept to them is inferred. Eastern Thrace is then bare until it passes to Turkey on 25 November. The treaty of Lausanne makes the river the border."
+    claims: ["070.68", "070.70", "070.87", "070.93"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- greece-occupied
+  - id: greece-occupied-1919-05
+    family: greece-occupied
+    land: "Smyrna and the land close round it."
+    years: "15 May 1919 to 26 May 1919"
+    stands: [{ from: "1919-05-15", to: "1919-05-26" }]
+    basis: "The Greek army landed on 15 May 1919. Magnesia, reached on 25 May, joins in the next stage, two days later, with Aydın."
+    claims: ["030.16", "030.27", "030.30"]
+    reconstruction: true
+    sections: ["030"]
+  - id: greece-occupied-1919-05-27
+    family: greece-occupied
+    land: "Smyrna, Magnesia and Aydın with the land between them."
+    years: "27 May 1919 to 11 June 1919"
+    stands: [{ from: "1919-05-27", to: "1919-06-11" }]
+    basis: "By towns: Aydın was taken on 27 May 1919. The sources give no day for Menemen and Ayvalık: they are in the next stage. The edge is inferred."
+    claims: ["030.27", "030.28"]
+    reconstruction: true
+    sections: ["030"]
+  - id: greece-occupied-1919-06
+    family: greece-occupied
+    land: "The land of greece-occupied-1919-05-27 with Menemen, Pergamon and Ayvalık."
+    years: "12 June 1919 to 7 July 1920"
+    stands: [{ from: "1919-06-12", to: "1920-07-07" }]
+    basis: "By towns: Pergamon was occupied on 12 June 1919, and Menemen and Ayvalık on days no claim gives. The army went forward again on 22 June 1920: that land joins in the next stage, with Bursa."
+    claims: ["030.27", "030.28", "060.106"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  - id: greece-occupied-1920-07
+    family: greece-occupied
+    land: "The land of greece-occupied-1919-06 with Bursa and the land between. Uşak is not in it."
+    years: "8 July 1920 to 28 August 1920"
+    stands: [{ from: "1920-07-08", to: "1920-08-28" }]
+    basis: "The attack began on 22 June 1920, and Bursa was taken on 8 July. The treaty of Sèvres of 10 August put Smyrna and the land round it alone under Greek administration: the zone shows what the army held. The edge between the towns is inferred."
+    claims: ["030.27", "030.28", "060.106", "060.107", "050.87"]
+    reconstruction: true
+    sections: ["050"]
+  - id: greece-occupied-1920-08
+    family: greece-occupied
+    land: "The west of Anatolia from Smyrna to Uşak and Bursa, with Ayvalık, Aydın and Magnesia. İnönü, Eskişehir and Afyonkarahisar are not in it."
+    years: "29 August 1920 to 16 July 1921"
+    stands: [{ from: "1920-08-29", to: "1921-07-16" }]
+    basis: "Bursa was taken on 8 July 1920 and Uşak on 29 August 1920. The Greek army went forward from Bursa and Uşak on 23 March 1921 and was back in its old lines by 4 April. Afyonkarahisar, held for some days, is not drawn. The edge between the towns is inferred."
+    claims: ["060.76", "060.77", "060.80", "030.27", "030.28", "070.1", "070.2", "060.106", "060.107"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: greece-occupied-1921-08
+    family: greece-occupied
+    land: "The west of Anatolia with Smyrna, Bursa, Uşak, Kütahya, Eskişehir and Afyonkarahisar, and a tongue east to the Sakarya and south of the Gök. Polatlı, Haymana and Ankara are not in it."
+    years: "22 August 1921 to 10 September 1921"
+    stands: [{ from: "1921-08-22", to: "1921-09-10" }]
+    basis: "On 22 August 1921 eight Greek divisions stood south of the Gök and one west of the Sakarya. The gain of about 20 kilometres in the battle, with Mount Çal, is not in the zone, which shows the start. That Afyonkarahisar was Greek by then is inferred from the line the army held after the battle."
+    claims: ["070.1", "070.7", "070.10", "070.14", "070.15", "070.20", "070.24", "030.27", "060.76"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: greece-occupied-1921-09
+    family: greece-occupied
+    land: "The west of Anatolia behind the line Eskişehir, Kütahya, Afyonkarahisar, with Bursa and Mudanya, those towns with it."
+    years: "13 September 1921 to 26 August 1922"
+    stands: [{ from: "1921-09-13", to: "1922-08-26" }]
+    basis: "The line the Greek army held after the Sakarya, back over the river by 13 September 1921. The Turkish attack began on 26 August 1922, and Afyonkarahisar was given up on 27 August. The land of the retreat has no stage: the army was gone from Smyrna on 8 September."
+    claims: ["070.20", "070.24", "070.33", "070.35", "070.44", "060.76"]
+    reconstruction: true
+    sections: ["060", "070"]
+  # ---- turkey
+  - id: turkey-1918-10
+    family: turkey
+    land: "The Ottoman Empire without its Arab lands: Anatolia with Smyrna and Cilicia, Constantinople, and Eastern Thrace with Adrianople."
+    years: "28 October 1918 to 14 May 1919"
+    stands: [{ from: "1918-10-28", to: "1919-05-14" }]
+    basis: "No claim gives the line of these months: it is inferred from what the later treaties took. The Arab lands are left bare, as no page shows them before 1920. The Allies held the forts of the Bosphorus from 9 November 1918, and their fleet lay at Constantinople from 13 November, but the city was in name left out of the occupation until March 1920: it is drawn Turkish. In the east it ends at the frontier of 1914 with Russia."
+    claims: ["030.16", "030.17", "050.85", "050.90", "050.91", "070.70", "070.104", "070.105"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+  - id: turkey-1919-05
+    family: turkey
+    land: "The land of turkey-1918-10 without Smyrna and the land close round it."
+    years: "15 May 1919 to 26 May 1919"
+    stands: [{ from: "1919-05-15", to: "1919-05-26" }]
+    basis: "The other side of greece-occupied-1919-05: the Greek army landed on 15 May 1919."
+    claims: ["030.16", "030.27", "030.30"]
+    reconstruction: true
+    sections: ["030"]
+  - id: turkey-1919-05-27
+    family: turkey
+    land: "The land of turkey-1918-10 without Smyrna, Magnesia and Aydın."
+    years: "27 May 1919 to 11 June 1919"
+    stands: [{ from: "1919-05-27", to: "1919-06-11" }]
+    basis: "The other side of greece-occupied-1919-05-27."
+    claims: ["030.27", "030.28"]
+    reconstruction: true
+    sections: ["030"]
+  - id: turkey-1919-06
+    family: turkey
+    land: "The land of turkey-1918-10 without Smyrna, Magnesia, Aydın, Menemen, Pergamon and Ayvalık."
+    years: "12 June 1919 to 28 November 1919"
+    stands: [{ from: "1919-06-12", to: "1919-11-28" }]
+    basis: "The other side of greece-occupied-1919-06."
+    claims: ["030.27", "030.28"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: turkey-1919-11
+    family: turkey
+    land: "The land of turkey-1919-06 without Cilicia with Adana, and without Marash, Aintab and Islahiye."
+    years: "29 November 1919 to 10 February 1920"
+    stands: [{ from: "1919-11-29", to: "1920-02-10" }]
+    basis: "The other side of france-occupied-1919-11. The Turkish bands that besieged Marash held no land the claims mark out."
+    claims: ["040.90", "040.96", "040.97", "040.99", "030.28", "040.93", "040.113", "050.91"]
+    reconstruction: true
+    sections: ["040"]
+  - id: turkey-1920-02
+    family: turkey
+    land: "The land of turkey-1919-11 with Marash and Aintab. Constantinople is in it, with the Allied troops on top."
+    years: "2 April 1920 to 7 July 1920"
+    stands: [{ from: "1920-04-02", to: "1920-07-07" }]
+    basis: "The French left Marash between 10 and 12 February 1920, and the sources differ on the night. The rising at Aintab began on 1 or 2 April 1920, and the town gave itself up to the French only on 8 or 9 February 1921: the town is drawn Turkish between the two. The stage starts with the rising, as no page falls in the weeks before. Constantinople was under Allied occupation from 16 March 1920. Bursa, lost on 8 July, leaves with the next stage."
+    claims: ["040.102", "040.105", "040.114", "040.113", "060.106", "070.105"]
+    reconstruction: true
+    sections: ["050"]
+  - id: turkey-1920-07
+    family: turkey
+    land: "The land of turkey-1920-02 without Bursa and the land between it and Smyrna."
+    years: "8 July 1920 to 9 August 1920"
+    stands: [{ from: "1920-07-08", to: "1920-08-09" }]
+    basis: "Greek troops took Bursa on 8 July 1920. Eastern Thrace, taken by Greek troops shortly before 10 August, leaves with the treaty of Sèvres."
+    claims: ["060.106", "050.82", "050.86", "040.114", "070.105"]
+    reconstruction: true
+    sections: ["050"]
+  - id: turkey-1920-08
+    family: turkey
+    land: "What the treaty of Sèvres leaves of the Ottoman Empire: Constantinople, and Anatolia without the Smyrna zone, the shores of the Straits, the land for Armenia and the Kurdish land. Aintab is in it. The zones of influence of France in Cilicia and of Italy in the south-west lie on top, and so do the Greek army at Bursa and Uşak and the Allied troops in Constantinople."
+    years: "10 August 1920 to 27 September 1920"
+    stands: [{ from: "1920-08-10", to: "1920-09-27" }]
+    basis: "By the treaty signed on 10 August 1920, which was never ratified and which the Ankara government refused. The Greek army had held Bursa since 8 July and took Uşak on 29 August, beyond the zone the treaty gave it. The edges towards Armenia and the Kurdish land are inferred. No claim says what the treaty did with Aintab. The rising at Aintab began on 1 or 2 April 1920, and the town gave itself up to the French only on 8 or 9 February 1921, so it is drawn Turkish."
+    claims: ["050.82", "050.83", "050.84", "050.85", "050.87", "050.88", "050.89", "050.90", "050.91", "050.92", "050.93", "040.113", "040.114", "060.106", "060.107", "070.105"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: turkey-1920-09
+    family: turkey
+    land: "Constantinople, with the Allied troops on top, and Anatolia as the Ankara government held it: with Marash, Aintab, Eskişehir, Afyonkarahisar and Ankara and the east up to Armenia, without the Greek land from Smyrna to Bursa and Uşak, without Cilicia, and without Sarıkamış and Kars, which are Armenian."
+    years: "28 September 1920 to 29 October 1920"
+    stands: [{ from: "1920-09-28", to: "1920-10-29" }]
+    basis: "The treaty of Sèvres was not carried out, and on 28 September 1920 the Ankara army attacked Armenia from this land. Sarıkamış, entered on 29 September, and Iğdır, lost by the Armenians in October, join with Kars. The rising at Aintab began on 1 or 2 April 1920, and the town gave itself up to the French only on 8 or 9 February 1921. Bursa and Uşak were Greek since 8 July and 29 August 1920. The frontier in the east is inferred."
+    claims: ["060.16", "060.18", "060.19", "060.20", "060.21", "050.92", "050.93", "040.102", "040.113", "050.83", "050.87", "050.91", "040.114", "060.106", "060.107", "070.105"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: turkey-1920-10
+    family: turkey
+    land: "The land of turkey-1920-09 with Sarıkamış, Kars and Iğdır."
+    years: "30 October 1920 to 2 December 1920"
+    stands: [{ from: "1920-10-30", to: "1920-12-02" }]
+    basis: "Kars fell on 30 October 1920, after Sarıkamış and Iğdır. Alexandropol, occupied in November, stays Armenian on the map: the troops held it under an armistice, and the treaty did not give it to Turkey."
+    claims: ["060.19", "060.20", "060.21", "060.25", "060.26"]
+    reconstruction: true
+    sections: ["060"]
+  - id: turkey-1920-12
+    family: turkey
+    land: "The land of turkey-1920-10 with Ardahan and the whole of Surmalu with Mount Ararat."
+    years: "3 December 1920 to 8 February 1921"
+    stands: [{ from: "1920-12-03", to: "1921-02-08" }]
+    basis: "By the treaty of Alexandropol, signed in the night of 2 to 3 December 1920. Aintab leaves in the next stage, with its surrender to the French."
+    claims: ["060.26", "060.27", "060.21", "040.114"]
+    reconstruction: true
+    sections: ["060"]
+  - id: turkey-1921-02
+    family: turkey
+    land: "The land of turkey-1920-12 without Aintab. İnönü, Eskişehir, Kütahya, Afyonkarahisar and Ankara are in it, and Bursa and Uşak are Greek."
+    years: "9 February 1921 to 16 July 1921"
+    stands: [{ from: "1921-02-09", to: "1921-07-16" }]
+    basis: "Aintab gave itself up to the French on 8 February 1921, and the paper was signed on 9 February: the later day is taken. In the west it is the other side of greece-occupied-1920-08: the Greeks went forward on 23 March 1921 and were back in their lines by 4 April. Kütahya and Eskişehir were lost in July."
+    claims: ["040.114", "060.26", "060.27", "060.76", "060.77", "060.80", "060.106", "060.107", "070.1", "070.2", "070.11"]
+    reconstruction: true
+    sections: ["060"]
+  - id: turkey-1921-08
+    family: turkey
+    land: "Anatolia east of the Sakarya and north of the Gök, with Polatlı, Haymana and Ankara, and the east with Kars and Marash. Kütahya, Eskişehir and Afyonkarahisar are Greek, and Adana and Aintab French. Constantinople is in it, with the Allied troops on top."
+    years: "22 August 1921 to 10 September 1921"
+    stands: [{ from: "1921-08-22", to: "1921-09-10" }]
+    basis: "The Turkish line stood behind the Sakarya and the Gök. The ground lost in the battle, about 20 kilometres, is not drawn: the zone shows the start."
+    claims: ["070.1", "070.7", "070.10", "070.15", "070.24", "040.114", "060.21", "040.93", "040.102", "070.105"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: turkey-1921-09
+    family: turkey
+    land: "Anatolia east of the line Eskişehir, Kütahya, Afyonkarahisar, which are Greek, with Ankara and the Sakarya. Adana and Aintab are French. Constantinople is in it, with the Allied troops on top."
+    years: "13 September 1921 to 19 October 1921"
+    stands: [{ from: "1921-09-13", to: "1921-10-19" }]
+    basis: "The other side of greece-occupied-1921-09."
+    claims: ["070.20", "070.24", "040.114", "040.93", "070.105"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: turkey-1921-10
+    family: turkey
+    land: "The land of turkey-1921-09 with Cilicia with Adana, and Aintab, to the border of the agreement with France."
+    years: "20 October 1921 to 26 August 1922"
+    stands: [{ from: "1921-10-20", to: "1922-08-26" }]
+    basis: "By the agreement of 20 October 1921. The day the French left each town is in no claim. The Turkish attack on the Greek front began on 26 August 1922."
+    claims: ["070.25", "070.91", "040.114", "070.24", "070.33", "040.93", "050.91"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: turkey-1922-09
+    family: turkey
+    land: "All Anatolia with Smyrna, Bursa, Eskişehir and Afyonkarahisar, but for the neutral zone round the Straits and İzmit. Constantinople is in the neutral zone, and Eastern Thrace is not in it."
+    years: "9 September 1922 to 24 November 1922"
+    stands: [{ from: "1922-09-09", to: "1922-11-24" }]
+    basis: "The Turkish army entered Smyrna on 9 September 1922. The last Greek troops left by the Sea of Marmara by the middle of the month: the map gives that coast to Turkey some days early. Eastern Thrace is in the zone of Greece until 25 October 1922. From 26 October to 24 November it is left bare: the Greek army had 15 days from 11 October to leave, and the land passed to Turkish officials within 30 days after that."
+    claims: ["070.41", "070.42", "070.44", "070.45", "070.59", "060.76", "070.24", "070.70"]
+    reconstruction: true
+    sections: ["070"]
+  - id: turkey-1922-11
+    family: turkey
+    land: "The land of turkey-1922-09 with Eastern Thrace with Adrianople, to the Maritsa in the west and the neutral zone at Chatalja in the east."
+    years: "25 November 1922 to 23 July 1923"
+    stands: [{ from: "1922-11-25", to: "1923-07-23" }]
+    basis: "By the armistice of 11 October 1922: 15 days for the Greeks to leave, and 30 days more for the land to pass to Turkish officials. That it was kept to the day is inferred."
+    claims: ["070.68", "070.70", "070.71", "070.59"]
+    reconstruction: true
+    sections: ["070"]
+  - id: turkey-1923-07
+    family: turkey
+    land: "Turkey in the borders of the treaty of Lausanne: all Anatolia with Smyrna, Constantinople, the Straits, Eastern Thrace to the Maritsa, Karagach west of the river, and the islands of Imbros and Tenedos; in the east with Kars, in the south to the border of 1921 with Syria. Mosul is not in it."
+    years: "from 24 July 1923"
+    stands: [{ from: "1923-07-24" }]
+    basis: "By the treaty signed on 24 July 1923. The border with Iraq was left open, and Mosul, which both sides claimed, stays in the British zone. Kars and Ardahan are Turkish as since 1920."
+    claims: ["070.85", "070.87", "070.88", "070.89", "070.91", "070.92", "070.93", "060.26", "070.94"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- armenia
+  - id: armenia-1920-08
+    family: armenia
+    land: "Armenia in the Caucasus with Yerevan, Alexandropol, Kars, Sarıkamış, Ardahan and Iğdır, and the land promised to it in Anatolia, in the vilayets of Erzurum, Trebizond, Van and Bitlis."
+    years: "10 August 1920 to 27 September 1920"
+    stands: [{ from: "1920-08-10", to: "1920-09-27" }]
+    basis: "By the treaty of Sèvres, which left the border to the president of the United States. No claim gives his line: the four vilayets are drawn up to an inferred edge, and the south of Van and Bitlis is left to the Kurdish land. Armenia never held this part."
+    claims: ["050.82", "050.88", "060.16", "060.19", "060.20", "060.21", "060.25", "060.26", "060.28"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: armenia-1920-09
+    family: armenia
+    land: "Armenia with Yerevan, Alexandropol, Kars, Sarıkamış, Ardahan and Iğdır."
+    years: "28 September 1920 to 29 October 1920"
+    stands: [{ from: "1920-09-28", to: "1920-10-29" }]
+    basis: "The land the Armenians held when the war began on 28 September 1920, from the towns they then lost. Sarıkamış fell on 29 September and Iğdır by late October: both leave with Kars."
+    claims: ["060.18", "060.19", "060.20", "060.21", "060.26", "060.25", "060.28"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: armenia-1920-10
+    family: armenia
+    land: "Armenia with Yerevan, Alexandropol and Ardahan, without Kars, Sarıkamış and Iğdır."
+    years: "30 October 1920 to 2 December 1920"
+    stands: [{ from: "1920-10-30", to: "1920-12-02" }]
+    basis: "Kars fell on 30 October 1920. Alexandropol was occupied in November under the armistice and is still drawn Armenian. Ardahan was ceded by the treaty of the night of 2 to 3 December, and on 2 December power passed to a Soviet government."
+    claims: ["060.20", "060.21", "060.25", "060.26", "060.27", "060.28", "060.19"]
+    reconstruction: true
+    sections: ["060"]
+  # ---- kurdistan
+  - id: kurdistan-1920-08
+    family: kurdistan
+    land: "The Kurdish land in the south-east of Anatolia, south of the land for Armenia and north of Syria and Mesopotamia."
+    years: "10 August 1920 to 27 September 1920"
+    stands: [{ from: "1920-08-10", to: "1920-09-27" }]
+    basis: "The treaty of Sèvres gave the Kurdish land its own government and a way to independence later. No claim gives its extent: it is inferred from the lands round it."
+    claims: ["050.82", "050.89", "050.88", "050.90"]
+    reconstruction: true
+    sections: ["050", "060"]
+  # ---- syria
+  - id: syria-1920-03
+    family: syria
+    land: "The land of Faisal: Damascus with the country round it, and the land north to Aleppo. Beirut, the coast and the Beqaa Valley are French."
+    years: "8 March 1920 to 24 July 1920"
+    stands: [{ from: "1920-03-08", to: "1920-07-24" }]
+    basis: "The kingdom was declared on 8 March 1920. The claims have the government of Faisal at Damascus, and Aleppo taken by the French only on 23 or 24 July. The land between the two is inferred. Maysalun was fought on 24 July, and Damascus fell the next day."
+    claims: ["050.6", "050.8", "050.70", "050.78", "050.79", "050.81"]
+    reconstruction: true
+    sections: ["050"]
+  # ---- poland
+  - id: poland-1918-11
+    family: poland
+    land: "Western Galicia with Kraków, as far as the San but without Przemyśl."
+    years: "1 November 1918 to 4 November 1918"
+    stands: [{ from: "1918-11-01", to: "1918-11-04" }]
+    basis: "A Polish commission at Kraków acted for Galicia, and the Ukrainians wanted all of it up to the San. Przemyśl was retaken only on 10 and 11 November. In Lwów the Poles held the west of the city, which is left to the battle's card. The land of Russian Poland is left bare: no claim says who held it before the armistice."
+    claims: ["010.10", "010.16", "010.19"]
+    reconstruction: true
+    sections: ["010"]
+  - id: poland-1918-11-05
+    family: poland
+    land: "The land of poland-1918-11 with the east of the duchy of Cieszyn: Bielsko, Cieszyn, and the Polish communes of Fryštát with Karviná and Bohumín. Frýdek is Czech."
+    years: "5 November 1918 to 10 November 1918"
+    stands: [{ from: "1918-11-05", to: "1918-11-10" }]
+    basis: "By the line the local councils agreed on 5 November 1918. That Karviná and Bohumín lay on its Polish side is inferred: the Czechoslovaks had to take both on 23 January 1919, and the Poles held Karviná until the next morning."
+    claims: ["010.10", "010.16", "010.19", "020.12", "020.16", "020.17"]
+    reconstruction: true
+    sections: ["010"]
+  - id: poland-1918-11-11
+    family: poland
+    land: "The land of poland-1918-11-05 with Przemyśl, and the old Russian Poland with Warsaw. The east of the duchy of Cieszyn, with Bielsko, Cieszyn, Karviná and Bohumín, is in it."
+    years: "11 November 1918 to 21 November 1918"
+    stands: [{ from: "1918-11-11", to: "1918-11-21" }]
+    basis: "Przemyśl was Polish by 11 November 1918. In the duchy the line of 5 November stands, with Bielsko and Cieszyn Polish. Karviná and Bohumín are Polish by inference, as they were taken from the Poles only in January 1919. That Russian Poland is part of the state from the armistice is inferred, as no claim gives the day."
+    claims: ["010.19", "010.10", "020.12", "020.16", "020.17"]
+    reconstruction: true
+    sections: ["010"]
+  - id: poland-1918-11-22
+    family: poland
+    land: "The land of poland-1918-11-11 with Lwów and a strip along the railway from Przemyśl."
+    years: "22 November 1918 to 11 January 1919"
+    stands: [{ from: "1918-11-22", to: "1919-01-11" }]
+    basis: "The Ukrainians left Lwów in the night of 21 to 22 November 1918, and the Poles held the city and its railway alone. The first towns won in the province of Poznań, from 27 December, join in the next stage."
+    claims: ["010.24", "010.25", "010.56", "010.61", "020.12"]
+    reconstruction: true
+    sections: ["010"]
+  - id: poland-1919-01
+    family: poland
+    land: "The land of poland-1918-11-22 with the part of the province of Poznań inside the line of 16 February 1919: Poznań, Inowrocław, Szubin, Kcynia, Czarnków, Międzychód, Zbąszyń, Wolsztyn and Krotoszyn. Leszno and Rawicz are German."
+    years: "12 January 1919 to 26 January 1919"
+    stands: [{ from: "1919-01-12", to: "1919-01-26" }]
+    basis: "The Poles won most of the province. The line is that of the armistice renewed on 16 February 1919; that it held from the win at Szubin on 12 January is inferred. Babimost and Kargowa, lost in early February, are left out. In the duchy of Cieszyn, Bohumín was lost on 23 January and Karviná by the morning of 24 January 1919: the zone shows the land before the attack, and both leave with Cieszyn in the next stage."
+    claims: ["010.56", "010.61", "010.62", "010.63", "010.64", "010.65", "020.12", "020.16", "020.17", "020.18"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: poland-1919-01-27
+    family: poland
+    land: "The land of poland-1919-01 with the duchy of Cieszyn only east of the Vistula and at Skoczów."
+    years: "27 January 1919 to 24 February 1919"
+    stands: [{ from: "1919-01-27", to: "1919-02-24" }]
+    basis: "The Poles left Cieszyn on the evening of 26 January 1919 and held the Vistula with a bridgehead at Skoczów."
+    claims: ["020.18", "020.19", "020.22", "010.65"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: poland-1919-02
+    family: poland
+    land: "The land of poland-1919-01 with the town of Cieszyn and the railway south to Jablunkov, but not the coal district of Karviná and Bohumín."
+    years: "25 February 1919 to 18 April 1919"
+    stands: [{ from: "1919-02-25", to: "1919-04-18" }]
+    basis: "By the temporary line of the conference, taken up on 25 February 1919. Lida, taken on 17 April, and Navahrudak, on 18 April, join in the next stage. The eastern edge in Belarus is inferred."
+    claims: ["020.24", "010.65", "020.76", "020.77"]
+    reconstruction: true
+    sections: ["020"]
+  - id: poland-1919-04
+    family: poland
+    land: "The land of poland-1919-02 with Lida, Navahrudak and Baranovichi."
+    years: "19 April 1919 to 20 April 1919"
+    stands: [{ from: "1919-04-19", to: "1919-04-20" }]
+    basis: "By towns: Lida was taken on 17 April 1919, Navahrudak on 18 April and Baranovichi on 19 April. Vilna was entered on 19 April and not in Polish hands before 21 April."
+    claims: ["020.76", "020.77", "020.80", "020.83"]
+    reconstruction: true
+    sections: ["020"]
+  - id: poland-1919-04-21
+    family: poland
+    land: "The land of poland-1919-04 with Vilna."
+    years: "21 April 1919 to 31 May 1919"
+    stands: [{ from: "1919-04-21", to: "1919-05-31" }]
+    basis: "The Red Army left Vilna on 21 April 1919, and its attack at the end of April was driven off. The front round the city is inferred. In eastern Galicia the Poles still have Lwów and its railway: their advance of May joins in the next stage."
+    claims: ["020.83", "020.89", "030.63", "010.25"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: poland-1919-06
+    family: poland
+    land: "The land of poland-1919-04-21 with eastern Galicia but for the south-east corner between the Zbruch and the Dniester, and without Pokuttia, the land south of the Dniester next to the Bukovina. Ternopil and Berezhany are in it."
+    years: "1 June 1919 to 19 June 1919"
+    stands: [{ from: "1919-06-01", to: "1919-06-19" }]
+    basis: "By early June 1919 the Poles had pressed the Ukrainians into the corner between the two rivers. The days on which Chortkiv, Buchach and Ternopil were lost again, from 8 June, are not stages of their own: that land leaves with Berezhany on 20 June. Chortkiv is in the Ukrainian zone from the start. The Romanians took Pokuttia in May 1919: it is in romania-occupied-1919-06."
+    claims: ["030.63", "030.64", "030.68", "030.69", "030.70", "030.123"]
+    reconstruction: true
+    sections: ["030"]
+  - id: poland-1919-06-20
+    family: poland
+    land: "The land of poland-1919-04-21 with eastern Galicia only west of the line Holohory, Peremyshliany, Bukachivtsi, with Lwów, and without Pokuttia, the land south of the Dniester next to the Bukovina."
+    years: "20 June 1919 to 27 June 1919"
+    stands: [{ from: "1919-06-20", to: "1919-06-27" }]
+    basis: "The Poles left Berezhany on 20 June 1919, or on 21 June. The farthest Ukrainian line was reached in the last week of June and is drawn from 20 June, by inference. The Romanians took Pokuttia in May 1919: it is in romania-occupied-1919-06."
+    claims: ["030.70", "030.71", "030.69", "030.68", "030.63", "010.25", "030.123"]
+    reconstruction: true
+    sections: ["030"]
+  - id: poland-1919-06-28
+    family: poland
+    land: "The land of poland-1919-06-20 with what the treaty of Versailles gives: Posen, and a strip of West Prussia down to the Baltic. Danzig is not in it."
+    years: "28 June 1919 to 15 July 1919"
+    stands: [{ from: "1919-06-28", to: "1919-07-15" }]
+    basis: "By the treaty signed on 28 June 1919, which came into force on 10 January 1920. In Galicia the Poles broke the front on 28 June and reached the Zbruch by the middle of July: that land joins in the next stage. The Romanians took Pokuttia in May 1919: it is in romania-occupied-1919-06."
+    claims: ["030.103", "030.105", "030.109", "030.110", "030.74", "030.77", "030.71", "030.123"]
+    reconstruction: true
+    sections: ["030"]
+  - id: poland-1919-07
+    family: poland
+    land: "The land of poland-1919-06-28 with all of eastern Galicia to the Zbruch."
+    years: "16 July 1919 to 7 August 1919"
+    stands: [{ from: "1919-07-16", to: "1919-08-07" }]
+    basis: "The Ukrainian army crossed the Zbruch on 16 and 17 July 1919, and from then on Poland held all of eastern Galicia. Minsk, taken on 8 August, and the land to the Berezina join in the next stage; the days between have none, as no page falls in them. Pokuttia, which the Romanians had taken in May, joins here too: no file read gives the day they left it, so that is inferred."
+    claims: ["030.77", "030.78", "030.109", "040.27", "040.116", "030.123"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: poland-1919-09
+    family: poland
+    land: "The land of poland-1919-07 with Belarus to the Berezina, Minsk and Barysaw in it."
+    years: "10 September 1919 to 2 January 1920"
+    stands: [{ from: "1919-09-10", to: "1920-01-02" }]
+    basis: "The Poles took Minsk on 8 August 1919, reached the Berezina on 18 August and took Barysaw on 10 September. They stopped on the river, which was their front until 1920. The edge between the towns is inferred, and so is the front in Ukraine."
+    claims: ["040.116", "040.117", "040.118", "030.78", "030.109", "040.27"]
+    reconstruction: true
+    sections: ["040"]
+  - id: poland-1920-01
+    family: poland
+    land: "The land of poland-1919-09, with Minsk and Barysaw, and in Ukraine the west of Volhynia and Podolia. Daugavpils is Latvian."
+    years: "3 January 1920 to 10 July 1920"
+    stands: [{ from: "1920-01-03", to: "1920-07-10" }]
+    basis: "The Poles crossed the Daugava on 3 January 1920 and took Daugavpils, which went to Latvia. In Belarus the Berezina was their front from the summer of 1919: in March 1920 it lay five miles beyond Barysaw. The Red Army attacked there on 4 July 1920 and took Minsk on 11 July. The start line in Ukraine of 25 April is inferred. The land taken beyond it in May is in poland-occupied."
+    claims: ["040.75", "040.86", "040.87", "050.96", "050.15", "050.24", "060.70", "060.72", "050.94", "040.116", "040.117", "040.118"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: poland-1920-08
+    family: poland
+    land: "Poland west of the front of early August 1920: from the lower Vistula north of Modlin by the Wkra to Radzymin and the bridgehead east of Warsaw, south along the Vistula to Dęblin, behind the Wieprz to Lublin, and Galicia with Lwów. Białystok, Brest-Litovsk, Grodno, Vilna and Minsk are lost. In the duchy of Cieszyn it has the old town and the land to the east, with Bielsko and Skoczów."
+    years: "10 August 1920 to 16 August 1920"
+    stands: [{ from: "1920-08-10", to: "1920-08-16" }]
+    basis: "By the places of the armies about 12 August 1920. Brest-Litovsk fell between 29 July and 2 August. Radzymin, lost and won again from 13 to 15 August, is drawn Polish, as on the evening of 12 August. The front in Galicia is inferred from the fight of the Soviet cavalry for Lwów. By the decision of the ambassadors of 28 July 1920 the west of the duchy of Cieszyn, with the railway, is Czechoslovak."
+    claims: ["050.107", "050.108", "050.109", "050.96", "050.97", "050.98", "050.99", "050.100", "050.113", "050.117", "050.119", "050.16", "020.92"]
+    reconstruction: true
+    sections: ["050"]
+  - id: poland-1920-08-17
+    family: poland
+    land: "The land of poland-1920-08 with the ground won from the Wieprz north to the line Kołbiel, Radzyń, Włodawa."
+    years: "17 August 1920 to 19 August 1920"
+    stands: [{ from: "1920-08-17", to: "1920-08-19" }]
+    basis: "The striking force stood on this line on 17 August 1920. In the north the 5th Army held the Wkra and the Narew."
+    claims: ["050.126", "050.128", "050.123"]
+    reconstruction: true
+    sections: ["050"]
+  - id: poland-1920-08-20
+    family: poland
+    land: "Poland to the line Przasnysz, Maków, Ostrów, Bielsk, Brest, with Płock and Włocławek. In the south as before, with Lwów. In the duchy of Cieszyn it has the old town and the land to the east, with Bielsko and Skoczów."
+    years: "20 August 1920 to 25 August 1920"
+    stands: [{ from: "1920-08-20", to: "1920-08-25" }]
+    basis: "The Poles held this line on 20 August 1920, and the zone shows that day. Łomża, taken on 22 August, is not drawn Polish here: it joins in the next stage, as one town is too small for a stage of its own. The Soviet 4th Army was driven from Płock and Włocławek on 19 August. By the decision of the ambassadors of 28 July 1920 the west of the duchy of Cieszyn, with the railway, is Czechoslovak."
+    claims: ["050.130", "050.125", "050.132", "050.113", "020.92"]
+    reconstruction: true
+    sections: ["050"]
+  - id: poland-1920-08-26
+    family: poland
+    land: "Poland to a line west of the Niemen and the Szczara, with Łomża, Białystok and Brest-Litovsk, and Galicia with Lwów. Grodno, Lida and Pinsk are Soviet. In the duchy of Cieszyn it has the old town and the land to the east, with Bielsko and Skoczów."
+    years: "26 August 1920 to 29 September 1920"
+    stands: [{ from: "1920-08-26", to: "1920-09-29" }]
+    basis: "The Red Army had been driven beyond the Bug by 25 August 1920 and set up its new line on the Niemen and the Szczara. Grodno, taken on 26 or 27 September, Lida on 28 September and Pinsk by the end of the month join in the next stage. In Galicia and Volhynia the line is inferred. By the decision of the ambassadors of 28 July 1920 the west of the duchy of Cieszyn, with the railway, is Czechoslovak."
+    claims: ["050.132", "060.2", "060.6", "060.7", "060.8", "050.99", "050.100", "050.113", "050.130", "020.92"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: poland-1920-09
+    family: poland
+    land: "The land of poland-1920-08-26 with Grodno, Druskininkai, Lida, Baranovichi and Pinsk, and in the south Galicia to the Zbruch and the west of Volhynia. Vilna and Minsk are not in it."
+    years: "30 September 1920 to 17 March 1921"
+    stands: [{ from: "1920-09-30", to: "1921-03-17" }]
+    basis: "By towns: Grodno, Lida, Baranovichi and Pinsk were Polish by the end of September 1920. The edge to the east is drawn as the border of the treaty of Riga, which lay well to the west of the ceasefire line. Polish units were in Minsk in the middle of October and it was left to the Soviets, so it is not drawn Polish."
+    claims: ["060.5", "060.6", "060.7", "060.8", "060.13", "060.15", "060.71", "030.78", "060.38", "060.72"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: poland-1921-03
+    family: poland
+    land: "Poland in the border of the treaty of Riga, with the west of Belarus, most of Volhynia, and eastern Galicia. Minsk is Soviet, and Vilna is in central-lithuania. In the duchy of Cieszyn it has the old town and the land to the east, with Bielsko and Skoczów."
+    years: "18 March 1921 to 19 October 1921"
+    stands: [{ from: "1921-03-18", to: "1921-10-19" }]
+    basis: "By the treaty of 18 March 1921: about 250 kilometres east of the Curzon Line, close to the border of 1793 to 1795. Its course is as later maps draw it. By the decision of the ambassadors of 28 July 1920 the west of the duchy of Cieszyn, with the railway, is Czechoslovak."
+    claims: ["060.67", "060.68", "060.69", "060.70", "060.71", "060.72", "060.42", "020.92"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: poland-1921-10
+    family: poland
+    land: "The land of poland-1921-03 with the east of Upper Silesia, Kattowitz and most of the industrial district."
+    years: "20 October 1921 to 23 March 1922"
+    stands: [{ from: "1921-10-20", to: "1922-03-23" }]
+    basis: "By the decision of 20 October 1921. The course of the line is inferred: under a third of the land, with Kattowitz."
+    claims: ["060.100", "060.101", "060.72"]
+    reconstruction: true
+    sections: ["060"]
+  - id: poland-1922-03
+    family: poland
+    land: "The land of poland-1921-10 with the Vilna area."
+    years: "from 24 March 1922"
+    stands: [{ from: "1922-03-24" }]
+    basis: "The Sejm in Warsaw approved the union with Central Lithuania on 24 March 1922; one source has 4 March for it. The Allied powers recognised the border on 15 March 1923, with eastern Galicia and the Vilna area as Polish."
+    claims: ["060.74", "060.42", "060.101", "060.108"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- poland-occupied
+  - id: poland-occupied-1920-05
+    family: poland-occupied
+    land: "Ukraine from the start line of April 1920 east to the Dnieper, with Kiev and a bridgehead of about 15 kilometres on the east bank."
+    years: "7 May 1920 to 9 June 1920"
+    stands: [{ from: "1920-05-07", to: "1920-06-09" }]
+    basis: "The Poles entered Kiev on 7 May 1920 and left it about 10 June. The land was meant for the Ukrainian People's Republic, whose men marched with them. The southern end of the front is inferred."
+    claims: ["050.14", "050.17", "050.19", "050.23", "050.24"]
+    reconstruction: true
+    sections: ["050"]
+  - id: poland-occupied-1921-05
+    family: poland-occupied
+    land: "The east of the voting area of Upper Silesia, with Kattowitz, up to the Oder, but without the hill of Annaberg."
+    years: "21 May 1921 to 5 July 1921"
+    stands: [{ from: "1921-05-21", to: "1921-07-05" }]
+    basis: "The insurgents had taken the east and reached the Oder, with the Annaberg on 4 May 1921. The Germans stormed the hill on 21 May. The zone starts on that day because the page of the Annaberg opens with the storm and no page shows the weeks before; the days from 4 to 20 May have no stage. Allied troops went between the two sides in early July; the last day is inferred."
+    claims: ["060.90", "060.91", "060.92", "060.99", "060.101"]
+    reconstruction: true
+    sections: ["060"]
+  # ---- central-lithuania
+  - id: central-lithuania-1920-10
+    family: central-lithuania
+    land: "Vilna and the land round it, north to Giedraičiai."
+    years: "9 October 1920 to 23 March 1922"
+    stands: [{ from: "1920-10-09", to: "1922-03-23" }]
+    basis: "Żeligowski held Vilna on 9 October 1920 and proclaimed the Republic of Central Lithuania on 12 October. In November he was stopped near Giedraičiai and Širvintos. Its other edges are inferred. It ends with 24 March 1922, when the Sejm in Warsaw approved the union with Poland."
+    claims: ["060.38", "060.42", "060.43", "060.44", "060.108"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  # ---- ukraine
+  - id: ukraine-1918-11
+    family: ukraine
+    land: "Eastern Galicia to the San, with Przemyśl and Lwów, and the land of the Ukrainian People's Republic just east of the Zbruch."
+    years: "1 November 1918 to 10 November 1918"
+    stands: [{ from: "1918-11-01", to: "1918-11-10" }]
+    basis: "The Ukrainian National Council wanted the land to the San, and Ukrainian soldiers took Lwów on 1 November 1918. The west of the city was Polish within days: the battle's card shows it. That Przemyśl was Ukrainian is inferred, as the Poles retook it on 10 and 11 November. How far the republic beyond the Zbruch reached is not known from the claims: only a strip is drawn."
+    claims: ["010.10", "010.12", "010.13", "010.16", "010.19", "030.77"]
+    reconstruction: true
+    sections: ["010"]
+  - id: ukraine-1918-11-11
+    family: ukraine
+    land: "The land of ukraine-1918-11 without Przemyśl."
+    years: "11 November 1918 to 21 November 1918"
+    stands: [{ from: "1918-11-11", to: "1918-11-21" }]
+    basis: "Przemyśl was Polish by 11 November 1918. Lwów was left in the night of 21 to 22 November."
+    claims: ["010.19", "010.24", "010.10", "030.77"]
+    reconstruction: true
+    sections: ["010"]
+  - id: ukraine-1918-11-22
+    family: ukraine
+    land: "Eastern Galicia to the San but for Lwów and a strip along the railway to Przemyśl, and the strip just east of the Zbruch."
+    years: "22 November 1918 to 31 May 1919"
+    stands: [{ from: "1918-11-22", to: "1919-05-31" }]
+    basis: "After 22 November 1918 the Ukrainians held the country round Lwów and nearly all the rest of eastern Galicia. The Polish advance of May 1919 joins in the next stage: the claims give it only as done by early June. Pokuttia, which the Romanians took in the same month, leaves then too."
+    claims: ["010.24", "010.25", "030.63", "030.77", "030.123"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+  - id: ukraine-1919-06
+    family: ukraine
+    land: "The south-east corner of Galicia between the Zbruch and the Dniester, with Chortkiv, and the strip just east of the Zbruch."
+    years: "1 June 1919 to 19 June 1919"
+    stands: [{ from: "1919-06-01", to: "1919-06-19" }]
+    basis: "By early June 1919 the Ukrainians were pressed into this corner. Chortkiv, taken by 8 June, is put in it from the start, since it lies between the two rivers. Buchach and Ternopil, won in the middle of June, join in the next stage."
+    claims: ["030.63", "030.64", "030.68", "030.69", "030.77"]
+    reconstruction: true
+    sections: ["030"]
+  - id: ukraine-1919-06-20
+    family: ukraine
+    land: "Eastern Galicia from the Zbruch west to the line Holohory, Peremyshliany, Bukachivtsi, with Chortkiv, Buchach, Ternopil and Berezhany, and the strip just east of the Zbruch. Pokuttia, the land south of the Dniester next to the Bukovina, is not in it."
+    years: "20 June 1919 to 15 July 1919"
+    stands: [{ from: "1919-06-20", to: "1919-07-15" }]
+    basis: "The farthest line of the offensive, reached in the last week of June 1919 and drawn from the fall of Berezhany. The front broke on 28 June, and the army was over the Zbruch by 16 and 17 July: the retreat between has no stage. The Romanians took Pokuttia in May 1919, and no file read gives the day they left: it is in romania-occupied-1919-06, so it is not in this zone. The Dniester as the edge towards it is inferred."
+    claims: ["030.64", "030.68", "030.69", "030.70", "030.71", "030.74", "030.77", "030.123"]
+    reconstruction: true
+    sections: ["030"]
+  - id: ukraine-1919-07
+    family: ukraine
+    land: "The strip of the Ukrainian People's Republic just east of the Zbruch."
+    years: "16 July 1919 to 18 July 1919"
+    stands: [{ from: "1919-07-16", to: "1919-07-18" }]
+    basis: "The Galician army crossed the river into the land of the republic on 16 and 17 July 1919. No claim says how long the republic held it after that, so the zone ends with the fighting."
+    claims: ["030.77", "030.78"]
+    reconstruction: true
+    sections: ["030"]
+  # ---- soviet
+  - id: soviet-1918-10
+    family: soviet
+    land: "Soviet Russia with Petrograd and Moscow, east of Estonia, Latvia, Belarus and Ukraine."
+    years: "28 October 1918 to 17 January 1919"
+    stands: [{ from: "1918-10-28", to: "1919-01-17" }]
+    basis: "The land the Red Army came from. Between the two edges lie the lands the Germans were leaving, which stay bare. What the Red Army took there, Minsk on 10 or 11 December 1918, Valga on 18 December, Tartu, Riga on 3 January and Vilna on 5 January 1919, joins in the next stage: no page before shows that land."
+    claims: ["020.30", "020.31", "020.32", "020.71", "040.115"]
+    reconstruction: true
+    sections: ["010"]
+  - id: soviet-1919-01
+    family: soviet
+    land: "The land of soviet-1918-10 with Latvia east of Courland, Riga and Valga with it, Lithuania's east with Vilna, and Belarus with Lida, Navahrudak, Baranovichi and Minsk. Tartu and Narva are Estonian."
+    years: "18 January 1919 to 31 January 1919"
+    stands: [{ from: "1919-01-18", to: "1919-01-31" }]
+    basis: "By towns: Minsk taken in December 1918, Riga taken on 3 January 1919, Vilna on 5 January, Valga in December; Tartu and Narva lost again by 18 or 19 January. Paju was fought over on 31 January. The edges between the towns are inferred."
+    claims: ["020.31", "020.32", "020.33", "020.71", "020.76", "020.77", "020.37", "020.43", "030.53", "040.115"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: soviet-1919-02
+    family: soviet
+    land: "The land of soviet-1919-01 without Valga."
+    years: "1 February 1919 to 18 April 1919"
+    stands: [{ from: "1919-02-01", to: "1919-04-18" }]
+    basis: "The Estonians entered Valga on 1 February 1919. Lida, lost on 17 April, and Navahrudak, on 18 April, leave with the next stage."
+    claims: ["020.43", "020.76", "020.77", "020.31", "020.71"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: soviet-1919-04
+    family: soviet
+    land: "The land of soviet-1919-02 without Lida, Navahrudak and Baranovichi. Vilna is in it."
+    years: "19 April 1919 to 20 April 1919"
+    stands: [{ from: "1919-04-19", to: "1919-04-20" }]
+    basis: "The other side of poland-1919-04: Vilna was left on 21 April 1919."
+    claims: ["020.76", "020.77", "020.83"]
+    reconstruction: true
+    sections: ["020"]
+  - id: soviet-1919-04-21
+    family: soviet
+    land: "The land of soviet-1919-04 without Vilna. Riga is in it."
+    years: "21 April 1919 to 21 May 1919"
+    stands: [{ from: "1919-04-21", to: "1919-05-21" }]
+    basis: "The Red Army left Vilna on 21 April 1919. It lost Riga on 22 May."
+    claims: ["020.83", "020.89", "030.52"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: soviet-1919-05-22
+    family: soviet
+    land: "The land of soviet-1919-04-21 without what landeswehr-1919-05 takes: without Riga and the land round it on both banks of the Daugava, and without Jūrmala. The land east and north-east of Riga is in it."
+    years: "22 May 1919 to 31 May 1919"
+    stands: [{ from: "1919-05-22", to: "1919-05-31" }]
+    basis: "Riga was taken on 22 May 1919, and the Red Army went back from there. That it still held the land east and north-east of the city in the days after is inferred, and so is the end of the stage. The edge is that of landeswehr-1919-05."
+    claims: ["030.52", "030.53", "020.89"]
+    reconstruction: true
+    sections: ["030"]
+  - id: soviet-1919-05
+    family: soviet
+    land: "The land of soviet-1919-04-21 without Riga and the west of Latvia, but with the east, Latgale and Daugavpils."
+    years: "1 June 1919 to 7 August 1919"
+    stands: [{ from: "1919-06-01", to: "1919-08-07" }]
+    basis: "Riga was taken on 22 May 1919. Latgale was the last part of Latvia in Bolshevik hands, until 1920. The edge in the middle of Latvia is inferred, and so is the day: the land between Riga and that edge is in soviet-1919-05-22 to the end of May. Minsk, lost on 8 August, leaves with the next stage."
+    claims: ["030.52", "030.53", "040.75", "040.88", "040.116"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: soviet-1919-09
+    family: soviet
+    land: "The land of soviet-1919-05 without Belarus west of the Berezina: Minsk and Barysaw are Polish. Latgale and Daugavpils are in it."
+    years: "10 September 1919 to 2 January 1920"
+    stands: [{ from: "1919-09-10", to: "1920-01-02" }]
+    basis: "The other side of poland-1919-09: the Berezina was the front from the late summer of 1919. Daugavpils was lost on 3 January 1920."
+    claims: ["040.116", "040.117", "040.118", "040.75", "040.88"]
+    reconstruction: true
+    sections: ["040"]
+  - id: soviet-1920-01
+    family: soviet
+    land: "Soviet Russia with Latgale but without Daugavpils, and Belarus and Ukraine east of the Polish front, without Minsk. The Crimea is not in it."
+    years: "3 January 1920 to 29 February 1920"
+    stands: [{ from: "1920-01-03", to: "1920-02-29" }]
+    basis: "Daugavpils fell on 3 January 1920, and the rest of Latgale was cleared within a month or by the end of February: the sources differ. The Poles had held Minsk since 8 August 1919, and the Red Army took it back on 11 July 1920. The front in Ukraine is inferred. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["040.75", "040.88", "040.89", "050.96", "050.16", "050.94", "040.116", "040.117", "040.118", "050.141"]
+    reconstruction: true
+    sections: ["040"]
+  - id: soviet-1920-03
+    family: soviet
+    land: "The land of soviet-1920-01 without Latgale: Russia, Belarus east of the Berezina, and Ukraine east of the Polish start line, with Kiev. The Crimea is not in it."
+    years: "1 March 1920 to 6 May 1920"
+    stands: [{ from: "1920-03-01", to: "1920-05-06" }]
+    basis: "Latgale was cleared by the end of February 1920. The offensive in Ukraine began on 25 April, and Kiev was entered on 7 May. The start line is inferred. In Belarus the Berezina was the front, a few miles beyond Barysaw, until the Red Army attacked on 4 July 1920. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["040.88", "050.15", "050.16", "050.17", "050.94", "040.117", "040.118", "050.141"]
+    reconstruction: true
+    sections: ["050"]
+  - id: soviet-1920-05
+    family: soviet
+    land: "The land of soviet-1920-03 without the west of Ukraine to the Dnieper and without Kiev. The Crimea is not in it."
+    years: "7 May 1920 to 9 June 1920"
+    stands: [{ from: "1920-05-07", to: "1920-06-09" }]
+    basis: "The other side of poland-occupied-1920-05: the front lay along the Dnieper. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["050.17", "050.18", "050.19", "050.23", "050.141"]
+    reconstruction: true
+    sections: ["050"]
+  - id: soviet-1920-06
+    family: soviet
+    same_as: soviet-1920-03
+    years: "16 June 1920 to 10 July 1920"
+    stands: [{ from: "1920-06-16", to: "1920-07-10" }]
+    claims: ["050.24", "050.96", "050.94", "040.117", "040.118"]
+    reconstruction: true
+    sections: ["050"]
+  - id: soviet-1920-08
+    family: soviet
+    land: "Soviet Russia, Belarus and Ukraine, and the land west to the front before Warsaw: Minsk, Vilna with the land east of it, Grodno, Białystok, Brest-Litovsk, and the north of Poland by Przasnysz to the lower Vistula near Płock. The Crimea is not in it."
+    years: "10 August 1920 to 16 August 1920"
+    stands: [{ from: "1920-08-10", to: "1920-08-16" }]
+    basis: "The other side of poland-1920-08, by the places of the Soviet armies about 12 August 1920. Vilna itself, taken on 14 July, is in it. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["050.96", "050.97", "050.98", "050.99", "050.100", "050.107", "050.109", "050.94", "050.123", "050.125", "050.130", "050.141"]
+    reconstruction: true
+    sections: ["050"]
+  - id: soviet-1920-08-17
+    family: soviet
+    land: "The land of soviet-1920-08 without the ground south of the line Kołbiel, Radzyń, Włodawa. The Crimea is not in it."
+    years: "17 August 1920 to 19 August 1920"
+    stands: [{ from: "1920-08-17", to: "1920-08-19" }]
+    basis: "The other side of poland-1920-08-17. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["050.126", "050.128", "050.123", "050.97", "050.141"]
+    reconstruction: true
+    sections: ["050"]
+  - id: soviet-1920-08-20
+    family: soviet
+    land: "The land of soviet-1920-08 only east of the line Przasnysz, Maków, Ostrów, Bielsk, Brest. Vilna and Łomża are in it. The Crimea is not in it."
+    years: "20 August 1920 to 25 August 1920"
+    stands: [{ from: "1920-08-20", to: "1920-08-25" }]
+    basis: "The other side of poland-1920-08-20, as on 20 August 1920: Łomża was lost on 22 August. Lithuania came to hold Vilna at the end of August 1920. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["050.130", "050.125", "050.132", "060.34", "050.141"]
+    reconstruction: true
+    sections: ["050"]
+  - id: soviet-1920-08-26
+    family: soviet
+    land: "Soviet Russia, Ukraine, and Belarus west to the Niemen and the Szczara, with Grodno, Lida, Minsk and Pinsk. Vilna is Lithuanian. The Crimea is not in it."
+    years: "26 August 1920 to 29 September 1920"
+    stands: [{ from: "1920-08-26", to: "1920-09-29" }]
+    basis: "The other side of poland-1920-08-26. The Red Army left Vilna to Lithuania at the end of August 1920. The Whites still held the Crimea: it is in no zone until their army fled from it in the autumn of 1920."
+    claims: ["060.2", "060.6", "060.7", "060.8", "060.34", "050.96", "050.141"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: soviet-1920-09
+    family: soviet
+    land: "The land of soviet-1920-08-26 without Grodno, Lida, Baranovichi and Pinsk. Minsk is in it. The Crimea is not in it."
+    years: "30 September 1920 to 2 December 1920"
+    stands: [{ from: "1920-09-30", to: "1920-12-02" }]
+    basis: "The other side of poland-1920-09. Minsk, entered by Polish units in the middle of October 1920, was left to the Soviets. The Whites still held the Crimea when the stage begins, and their people were evacuated by 14 November 1920. The land joins only in the next stage, as no page turns on the weeks between: until then it is in no zone."
+    claims: ["060.6", "060.7", "060.8", "060.15", "060.71", "050.141"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: soviet-1920-12
+    family: soviet
+    land: "The land of soviet-1920-09 with Armenia: Yerevan and Alexandropol, without Kars, Ardahan and Iğdır, and with the Crimea."
+    years: "3 December 1920 to 17 March 1921"
+    stands: [{ from: "1920-12-03", to: "1921-03-17" }]
+    basis: "Power in Yerevan passed to a Soviet government on 2 December 1920; the zone starts the day after, with the treaty of Alexandropol. That treaty gave up Kars, Ardahan and Surmalu. The Whites were evacuated from the Crimea by 14 November 1920. That it was Soviet from then on is inferred, and it joins with this stage."
+    claims: ["060.26", "060.27", "060.28", "060.71", "060.20", "050.141"]
+    reconstruction: true
+    sections: ["060"]
+  - id: soviet-1921-03
+    family: soviet
+    land: "Soviet Russia, Soviet Belarus with Minsk and Soviet Ukraine with Kiev, east of the border of the treaty of Riga, and Soviet Armenia."
+    years: "from 18 March 1921"
+    stands: [{ from: "1921-03-18" }]
+    basis: "By the treaty of 18 March 1921. Its course is as later maps draw it."
+    claims: ["060.67", "060.68", "060.69", "060.70", "060.71", "060.72", "060.28", "050.23"]
+    reconstruction: true
+    sections: ["060", "070"]
+  # ---- estonia
+  - id: estonia-1919-01
+    family: estonia
+    land: "Estonia with Tartu, Narva and the islands, without Valga and Võru."
+    years: "18 January 1919 to 31 January 1919"
+    stands: [{ from: "1919-01-18", to: "1919-01-31" }]
+    basis: "Tartu was taken back on 14 January 1919 and Narva on 18 or 19 January. Valga and Võru were still to be taken at the end of the month. The edge between is inferred."
+    claims: ["020.33", "020.34", "020.43"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: estonia-1919-02
+    family: estonia
+    land: "Estonia with Valga, Võru, Tartu and Narva, and the islands."
+    years: "from 1 February 1919"
+    stands: [{ from: "1919-02-01" }]
+    basis: "The Estonians entered Valga on 1 February 1919. That Võru fell in these days is inferred from the order to take it. Soviet Russia recognised Estonia at Tartu on 2 February 1920. The border is as later maps draw it."
+    claims: ["020.34", "020.43", "040.89", "020.33"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  # ---- latvia
+  - id: latvia-1919-06
+    family: latvia
+    land: "The north of Latvia with Limbaži, up to the Estonian border, without Cēsis."
+    years: "6 June 1919 to 22 June 1919"
+    stands: [{ from: "1919-06-06", to: "1919-06-22" }]
+    basis: "The Latvians and Estonians stood here in June 1919: Cēsis was lost on 6 June, and the Germans attacked towards Limbaži on 19 June. The edge is inferred."
+    claims: ["030.79", "030.81", "030.86"]
+    reconstruction: true
+    sections: ["030"]
+  - id: latvia-1919-06-23
+    family: latvia
+    land: "The land of latvia-1919-06 with Cēsis and Straupe."
+    years: "23 June 1919 to 5 July 1919"
+    stands: [{ from: "1919-06-23", to: "1919-07-05" }]
+    basis: "Cēsis was entered on the morning of 23 June 1919. Lielstraupe, called Straupe here, is put in by inference."
+    claims: ["030.82", "030.85", "030.89"]
+    reconstruction: true
+    sections: ["030"]
+  - id: latvia-1919-07
+    family: latvia
+    land: "The north of Latvia with Cēsis, and Riga on both banks of the Daugava, with Daugavgrīva and Bolderāja at its mouth. The rest of Courland is in landeswehr, but for Liepāja and the land round it, which are in no zone. Latgale is Soviet."
+    years: "6 July 1919 to 9 October 1919"
+    stands: [{ from: "1919-07-06", to: "1919-10-09" }]
+    basis: "The Latvian brigade entered Riga on 6 July 1919. Latvian units stood on the west bank until the night of 9 to 10 October: that they were there from July, how deep, and at the mouth of the river too, is inferred. The Germans left Liepāja on 23 June 1919, and no file read says who held it next: the town and the land round it are in no zone. How much land that is, is inferred."
+    claims: ["030.92", "040.45", "040.88", "030.85", "040.50", "030.91", "030.122"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: latvia-1919-10
+    family: latvia
+    land: "The north of Latvia with Cēsis, Riga on the right bank of the Daugava alone, and Daugavgrīva and Bolderāja at the mouth of the river."
+    years: "10 October 1919 to 10 November 1919"
+    stands: [{ from: "1919-10-10", to: "1919-11-10" }]
+    basis: "The west bank at Riga was lost by the morning of 10 October 1919. Daugavgrīva and Bolderāja were taken back by 15 October: a gap of a few days is too small for a stage, so they are Latvian from the start."
+    claims: ["030.92", "040.45", "040.46", "040.50", "040.88", "030.85"]
+    reconstruction: true
+    sections: ["040"]
+  - id: latvia-1919-11
+    family: latvia
+    land: "The north of Latvia with Cēsis, and the whole of Riga on both banks of the Daugava, with Daugavgrīva and Bolderāja. The rest of Courland is in landeswehr, but for Liepāja and the land round it, which are in no zone. Latgale is Soviet."
+    years: "11 November 1919 to 30 November 1919"
+    stands: [{ from: "1919-11-11", to: "1919-11-30" }]
+    basis: "The Latvian army freed the whole of Riga on 11 November 1919. Courland joins once Bermondt's army has left Latvia, by the end of November. The Germans left Liepāja on 23 June 1919, and no file read says who held it next: the town and the land round it are in no zone. How much land that is, is inferred."
+    claims: ["040.50", "040.51", "040.52", "040.55", "040.88", "030.85", "030.122"]
+    reconstruction: true
+    sections: ["040"]
+  - id: latvia-1920-01
+    family: latvia
+    land: "Latvia with Riga, Courland with Liepāja and Jelgava, the north with Cēsis, and Daugavpils, without the rest of Latgale."
+    years: "3 January 1920 to 29 February 1920"
+    stands: [{ from: "1920-01-03", to: "1920-02-29" }]
+    basis: "Daugavpils was taken on 3 January 1920 and went to Latvia. The sources differ on the day the Latvians came to hold it: a Polish garrison stood there, in one source until July. The map shows whose town it became. Bermondt's army had left Courland by the end of November 1919. The rest of Latgale joins when it was cleared."
+    claims: ["040.55", "040.75", "040.86", "040.87", "040.88", "030.62", "030.85", "040.52", "040.56"]
+    reconstruction: true
+    sections: ["040"]
+  - id: latvia-1920-03
+    family: latvia
+    land: "Latvia with Riga, Courland, Latgale and Daugavpils."
+    years: "from 1 March 1920"
+    stands: [{ from: "1920-03-01" }]
+    basis: "Latgale was cleared within a month of January 1920 or by the end of February: the later is taken. The border is as later maps draw it."
+    claims: ["040.86", "040.88", "040.52", "040.56", "040.75"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  # ---- lithuania
+  - id: lithuania-1919-01
+    family: lithuania
+    land: "Lithuania with Kaunas and the west, and the land south to Suwałki. Vilna, which it claims as its capital, is not in it."
+    years: "18 January 1919 to 25 August 1920"
+    stands: [{ from: "1919-01-18", to: "1920-08-25" }]
+    basis: "The Red Army took Vilna on 5 January 1919 and the Poles in April. How far east the Lithuanians stood is in no claim: the edge is inferred."
+    claims: ["020.71", "020.72", "020.83", "060.35", "060.44"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: lithuania-1920-08
+    family: lithuania
+    land: "The land of lithuania-1919-01 with Vilna, and with Druskininkai and the Suwałki region."
+    years: "26 August 1920 to 29 September 1920"
+    stands: [{ from: "1920-08-26", to: "1920-09-29" }]
+    basis: "Lithuania came to hold Vilna at the end of August 1920. The Poles went round through the Suwałki region and took Druskininkai from the Lithuanians on 22 or 23 September: that land leaves with the next stage."
+    claims: ["060.34", "060.3", "060.5"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: lithuania-1920-09
+    family: lithuania
+    land: "The land of lithuania-1920-08 with Vilna, without Druskininkai and without the town of Suwałki."
+    years: "30 September 1920 to 8 October 1920"
+    stands: [{ from: "1920-09-30", to: "1920-10-08" }]
+    basis: "Druskininkai was lost in September 1920. The line in the Suwałki region is that of the agreement of 7 October; that Suwałki itself was Polish is inferred. Vilna was lost on 9 October."
+    claims: ["060.5", "060.35", "060.38"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: lithuania-1920-10
+    family: lithuania
+    land: "Lithuania with Kaunas, Giedraičiai and Širvintos, without Vilna. Memel is not in it."
+    years: "9 October 1920 to 16 February 1923"
+    stands: [{ from: "1920-10-09", to: "1923-02-16" }]
+    basis: "Vilna was lost on 9 October 1920. Lithuania took Memel on 15 January 1923; it joins on the later day the sources give, 17 February."
+    claims: ["060.38", "060.43", "060.44", "070.82", "070.83"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  - id: lithuania-1923-02
+    family: lithuania
+    land: "The land of lithuania-1920-10 with Memel and its strip north of the Niemen."
+    years: "from 17 February 1923"
+    stands: [{ from: "1923-02-17" }]
+    basis: "Memel went to Lithuania in January 1923 or on 17 February: the sources differ, and the later day is taken."
+    claims: ["070.82", "070.83", "060.74", "030.111"]
+    reconstruction: true
+    sections: ["070"]
+  # ---- finland
+  - id: finland-1918
+    family: finland
+    land: "Finland with Åland."
+    years: "from 28 October 1918"
+    stands: [{ from: "1918-10-28" }]
+    basis: "By the state of today, and with the frontier to Russia as the story of the Eastern Front draws it. No claim gives its border."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  # ---- denmark
+  - id: denmark-1918
+    family: denmark
+    land: "Denmark north of the frontier of 1914 in Schleswig."
+    years: "28 October 1918 to 10 July 1920"
+    stands: [{ from: "1918-10-28", to: "1920-07-10" }]
+    basis: "The frontier Germany had in Schleswig before the vote. The north, handed over on 15 June 1920 in one source, joins in the next stage, as no page lies between."
+    claims: ["030.112", "060.54"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: denmark-1920-07
+    family: denmark
+    land: "Denmark with northern Schleswig."
+    years: "from 11 July 1920"
+    stands: [{ from: "1920-07-11" }]
+    basis: "The northern zone voted for Denmark in early 1920 and went to it by 15 June. The line between the two zones is the border of today."
+    claims: ["060.54", "030.112"]
+    reconstruction: true
+    sections: ["050", "060", "070"]
+  # ---- belgium
+  - id: belgium-1918
+    family: belgium
+    land: "Belgium without Eupen and Malmedy."
+    years: "28 October 1918 to 27 June 1919"
+    stands: [{ from: "1918-10-28", to: "1919-06-27" }]
+    basis: "The border of 1914, by the state of today."
+    claims: ["030.107", "010.31"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+  - id: belgium-1919-06
+    family: belgium
+    land: "Belgium with Eupen and Malmedy."
+    years: "from 28 June 1919"
+    stands: [{ from: "1919-06-28" }]
+    basis: "By the treaty signed on 28 June 1919. The border is that of the state of today."
+    claims: ["030.103", "030.107"]
+    reconstruction: true
+    sections: ["030", "040", "050", "060", "070"]
+  # ---- other-states
+  - id: other-states-1918
+    family: other-states
+    land: "Spain, Portugal, Switzerland, Luxembourg, the Netherlands, Norway and Sweden; Albania; Persia, Georgia and Azerbaijan; and China with Shandong but without the leased land of Kiaochow."
+    years: "from 28 October 1918"
+    stands: [{ from: "1918-10-28" }]
+    basis: "By states of today, drawn as one, as their borders turn no page. China gave Japan no land in Shandong but the lease. No claim gives the rule in Georgia and Azerbaijan, so they stay in this zone to the end."
+    claims: ["030.10", "030.12"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+notes: "The box is the whole world from Cape Horn to Iceland, as in the story of the sea and the colonies, because the page of the colonies runs from Samoa at 172 degrees west to New Guinea. Every other page lies between Ireland and Persia. Each state is one zone at a time, and a new stage starts where a page needs it; `stands` leaves a few days empty where a front moved and no page turns on it. Before a treaty a zone shows who held the land, or who claimed it where the basis says so, and on the day of a treaty and after it the border the treaty draws, even where it was carried out later. Land held beyond a state's own border has a family of its own, in the state's colour with a pattern, and lies on top: the lower `priority` wins. The Rhineland and the Ruhr lie on Germany, and the spheres of Sèvres on Turkey. `allies-occupied` holds land of several Allies together, `undecided` the lands that waited for a vote, the League or the Allies. The Ottoman and the Ankara government are one family. The zone of influence of Italy, the Armenian land in Anatolia and the Kurdish land stand on paper alone, until 27 September 1920; from the next day the map shows who held the land. Left bare on purpose: South Tyrol, the Trentino and Trieste from 1 to 18 November 1918, while the Italians came in; Eastern Thrace from 26 October to 24 November 1922, between the Greek army and the Turkish officials; the Arab lands before 1920 and Arabia throughout; the old Russian lands the Germans were leaving in the autumn of 1918; Ukraine beyond the strip on the Zbruch until 1920; and the colonies and states overseas that no page is about. In the duchy of Cieszyn the line of February 1919 stands until the ambassadors divided it on 28 July 1920. Constantinople is Turkish throughout, with the Allied troops on top from their formal occupation of 16 March 1920 to the treaty of Lausanne. The phase pages of Warsaw have stages for 10, 17, 20 and 26 August 1920. No tally: the losses are in dispute."
+read:
+  "010": "d79c40df924d950951773381598922e77e557e0faa8df51cbdf7058cf14658bb"
+  "020": "ca7541170cb8b2c233c722bccfda13f2f48912c85f4c2f5cedc56615200872cf"
+  "030": "9eb46f063ece968f5703034184de56eb1a345b843d31a300d944cf0b0e858236"
+  "040": "741c8093b26d3dfb248a14489615e77543c4e3a0c89c22abfd27418ee78f9432"
+  "050": "ce89cff713114d116ca2183b82270106c128cbb0580a36e371b9c92883ed7f49"
+  "060": "2e93d6648c843a0422dc2faa85855a00a218da29e377bef8630127207c403616"
+  "070": "a1f3eae41c832da59451ffb020038b995cf92f4b7a90db2c1f0b75ebd1b4dd16"

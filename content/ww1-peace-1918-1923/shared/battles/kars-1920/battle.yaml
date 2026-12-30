@@ -1,0 +1,17 @@
+lnglat: [43.1, 40.61]
+name: "Battle of Kars"
+date: "28 September – 30 October 1920"
+result: "Victory of the Ankara government's army, which takes Kars"
+source: https://en.wikipedia.org/wiki/Turkish%E2%80%93Armenian_War
+images: [kazim-karabekir-1920]
+default_language: en
+families:
+  turkey: { color: "#6f153f", color_dark: "#d72d7c" }
+  armenia: { color: "#e08a1e", color_dark: "#ffc06a" }
+sides:
+  - name: "Ankara government"
+    color: turkey
+    commanders: ["Kazım Karabekir"]
+  - name: "Armenia"
+    color: armenia
+    commanders: ["General Bek-Pirumian", "General Hovsepian"]

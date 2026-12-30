@@ -1,0 +1,20 @@
+lnglat: [27.128, 38.419]
+name: "Greek Landing at Smyrna"
+date: "15 May 1919"
+result: "The Greek army holds Smyrna"
+source: https://en.wikipedia.org/wiki/Greek_landing_at_Smyrna
+images: [smyrna-landing-may-1919]
+default_language: en
+families:
+  greece: { color: "#1f35a3", color_dark: "#6076e1" }
+  turkey: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Greece"
+    color: greece
+    commanders: ["Nikolaos Zafeiriou"]
+    strength: "Three regiments*"
+    casualties: "2 soldiers killed and 6 wounded; 40 civilians killed or drowned and 60 wounded*"
+  - name: "Ottoman Empire"
+    color: turkey
+    commanders: []
+    casualties: "300 to 400 Turks killed or wounded*"

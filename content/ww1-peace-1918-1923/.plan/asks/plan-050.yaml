@@ -1,0 +1,22 @@
+asks:
+  - line: "N3 Jerusalem"
+    to: names
+    file: names.yaml
+    entry: "places: Jerusalem is missing"
+    says: "The agreed page list of 050 marks `jerusalem-1920` on the page `san-remo`, for the mandate of Palestine, and the
+      names have no Jerusalem. Yavuz writes it so (dergipark.org.tr-en-download-article-file-401776.txt, line 926: \"The
+      occupation of Jerusalem in 1917\"), and Temperley vol. 6 too (line 11321: \"occurred at Jerusalem in April 1920\")."
+    answer:
+      ruling: changed
+      reason: "`places` now has `Jerusalem`. No claim names it, so its entry gives the section, 050. The marker keeps its name."
+  - line: "N3 Baghdad"
+    to: names
+    file: names.yaml
+    entry: "places: Baghdad is missing"
+    says: "The agreed page list of 050 marks `baghdad-1920` on the pages `san-remo` and `the-iraqi-revolt`, and the route
+      `coningham-1920-rumaitha` starts there. The names have no Baghdad. Kappelmann writes it so
+      (archive.org-download-DTIC-ADA589751-DTIC-ADA589751-djvu.txt.txt, line 2198: \"advanced from Baghdad in a deliberate
+      manner\"), and so does Haldane."
+    answer:
+      ruling: changed
+      reason: "`places` now has `Baghdad`. No claim names it, so its entry gives the section, 050. The markers and the route keep the name."

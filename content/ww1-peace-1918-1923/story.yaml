@@ -1,0 +1,50 @@
+# One story: a timeline shown on one map. The last of eleven stories on the First World War.
+id: ww1-peace-1918-1923
+title: "The Peace, 1918 – 1923: The Treaties, the Border Wars and the New Map"
+cover: peace-conference-opening-1919-e8dab0   # the peace conference opens in Paris, 18 January 1919; shown on the main page
+span: "1918 – 1923"
+languages: [en]
+default_language: en
+extent: [-180.0, -58.0, 180.0, 70.0]
+land: [Akrotiri, Albania, Algeria, Armenia, Australia, Austria, Azerbaijan, Belarus, Belgium, Bosnia and Herz., Bulgaria, Burundi, Cameroon, Central African Rep., Chad, China, Congo, Croatia, Cyprus, Cyprus U.N. Buffer Zone, Czechia, Denmark, Dhekelia, Egypt, Estonia, Finland, France, Gabon, Georgia, Germany, Ghana, Gibraltar, Greece, Guernsey, Hungary, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kosovo, Latvia, Lebanon, Libya, Lithuania, Luxembourg, Macedonia, Malta, Marshall Is., Micronesia, Moldova, Montenegro, Morocco, N. Cyprus, N. Mariana Is., Namibia, Nauru, Netherlands, New Zealand, Nigeria, North Korea, Norway, Palau, Palestine, Papua New Guinea, Poland, Portugal, Romania, Russia, Rwanda, Samoa, San Marino, Serbia, Slovakia, Slovenia, Solomon Is., South Africa, South Korea, Spain, Sweden, Switzerland, Syria, Taiwan, Tanzania, Togo, Tunisia, Turkey, Ukraine, United Kingdom, Vatican, Åland]
+countries: [Afghanistan, Akrotiri, Albania, Algeria, American Samoa, Andorra, Angola, Anguilla, Antigua and Barb., Argentina, Armenia, Aruba, Ashmore and Cartier Is., Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bajo Nuevo Bank, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bosnia and Herz., Botswana, Br. Indian Ocean Ter., Brazil, British Virgin Is., Brunei, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Canada, Cayman Is., Central African Rep., Chad, Chile, China, Clipperton I., Colombia, Comoros, Congo, Cook Is., Coral Sea Is., Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Cyprus U.N. Buffer Zone, Czechia, Côte d'Ivoire, Dem. Rep. Congo, Denmark, Dhekelia, Djibouti, Dominica, Dominican Rep., Ecuador, Egypt, El Salvador, Eq. Guinea, Eritrea, Estonia, Ethiopia, Faeroe Is., Falkland Is., Fiji, Finland, Fr. Polynesia, Fr. S. Antarctic Lands, France, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guam, Guatemala, Guernsey, Guinea, Guinea-Bissau, Guyana, Haiti, Heard I. and McDonald Is., Honduras, Hong Kong, Hungary, Iceland, India, Indian Ocean Ter., Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Macedonia, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Is., Mauritania, Mauritius, Mexico, Micronesia, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Morocco, Mozambique, Myanmar, N. Cyprus, N. Mariana Is., Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Nicaragua, Niger, Nigeria, Niue, Norfolk Island, North Korea, Norway, Oman, Pakistan, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Pitcairn Is., Poland, Portugal, Puerto Rico, Qatar, Romania, Russia, Rwanda, S. Geo. and the Is., S. Sudan, Saint Helena, Saint Lucia, Samoa, San Marino, Saudi Arabia, Scarborough Reef, Senegal, Serbia, Serranilla Bank, Seychelles, Siachen Glacier, Sierra Leone, Singapore, Sint Maarten, Slovakia, Slovenia, Solomon Is., Somalia, Somaliland, South Africa, South Korea, Spain, Spratly Is., Sri Lanka, St-Barthélemy, St-Martin, St. Kitts and Nevis, St. Pierre and Miquelon, St. Vin. and Gren., Sudan, Suriname, Sweden, Switzerland, Syria, São Tomé and Principe, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks and Caicos Is., Tuvalu, U.S. Minor Outlying Is., U.S. Virgin Is., USNB Guantanamo Bay, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States of America, Uruguay, Uzbekistan, Vanuatu, Vatican, Venezuela, Vietnam, W. Sahara, Wallis and Futuna Is., Yemen, Zambia, Zimbabwe, eSwatini, Åland]
+max_zoom: 16
+families:
+  germany: {priority: 20, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, germans]}
+  landeswehr: {priority: 3, color: '#3d4a5c', color_dark: '#9aa8bd', pattern: hatch, aliases: [iron-division, bermondt, baltic-germans]}
+  france: {priority: 20, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [french]}
+  france-occupied: {priority: 2, color: '#1f4e9c', color_dark: '#5b8ee0', pattern: dots, aliases: [french-mandate]}
+  britain: {priority: 20, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british, indian]}
+  britain-mandates: {priority: 4, color: '#c0392b', color_dark: '#ef6b5b', pattern: hatch, aliases: [british-mandates]}
+  iraq-rebels: {priority: 1, color: '#8e24aa', color_dark: '#ce7be0', pattern: dots, aliases: [tribes, insurgents, iraqi]}
+  japan: {priority: 4, color: '#b03a7a', color_dark: '#e07ab0', pattern: dots, aliases: [japanese]}
+  allies-occupied: {priority: 1, color: '#16a085', color_dark: '#5fd3bc', pattern: hatch, aliases: [allies, allied]}
+  undecided: {priority: 3, color: '#5b6470', color_dark: '#dfe4ec', pattern: cross, aliases: [league, plebiscite, free-state]}
+  italy: {priority: 18, color: '#72a31f', color_dark: '#b2e160', aliases: [italian, italians]}
+  italy-occupied: {priority: 2, color: '#72a31f', color_dark: '#b2e160', pattern: hatch, aliases: [d-annunzio]}
+  austria: {priority: 16, color: '#d4a017', color_dark: '#f2c94c', aliases: [austria-hungary, austrian, german-austria]}
+  hungary: {priority: 15, color: '#3d7a2a', color_dark: '#7cc160', pattern: cross, aliases: [hungarian, hungarians]}
+  czechoslovakia: {priority: 12, color: '#2d7dd2', color_dark: '#6fb6ff', pattern: cross, aliases: [czechoslovak, czechs]}
+  romania: {priority: 13, color: '#5e4226', color_dark: '#b7824e', aliases: [romanian, romanians]}
+  romania-occupied: {priority: 2, color: '#5e4226', color_dark: '#b7824e', pattern: hatch}
+  serbia: {priority: 14, color: '#7b3f9e', color_dark: '#b886d6', pattern: dots, aliases: [serbian, serbs]}
+  yugoslavia: {priority: 14, color: '#7b3f9e', color_dark: '#b886d6', aliases: [yugoslav, south-slavs]}
+  bulgaria: {priority: 17, color: '#24bcbc', color_dark: '#7ae6e6', aliases: [bulgarian]}
+  greece: {priority: 17, color: '#1f35a3', color_dark: '#6076e1', pattern: hatch, aliases: [greek, greeks]}
+  greece-occupied: {priority: 2, color: '#1f35a3', color_dark: '#6076e1', pattern: cross, aliases: [greek-anatolia]}
+  turkey: {priority: 19, color: '#6f153f', color_dark: '#d72d7c', aliases: [ottoman, turkish, turks, ankara]}
+  armenia: {priority: 7, color: '#e08a1e', color_dark: '#ffc06a', pattern: cross, aliases: [armenian, armenians]}
+  kurdistan: {priority: 8, color: '#6d4c41', color_dark: '#a88a7f', pattern: dots, aliases: [kurdish, kurds]}
+  syria: {priority: 5, color: '#3f8f4f', color_dark: '#82cf90', pattern: dots, aliases: [syrian, arab, faisal]}
+  poland: {priority: 10, color: '#e0457b', color_dark: '#ff94a8', aliases: [polish, poles]}
+  poland-occupied: {priority: 1, color: '#e0457b', color_dark: '#ff94a8', pattern: hatch, aliases: [polish-insurgents]}
+  central-lithuania: {priority: 5, color: '#e0457b', color_dark: '#ff94a8', pattern: dots, aliases: [zeligowski]}
+  ukraine: {priority: 11, color: '#2f7fd6', color_dark: '#5aa0ff', pattern: dots, aliases: [ukrainian, ukrainians, petliura]}
+  soviet: {priority: 21, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russia, red-army, soviet-russia, soviets]}
+  estonia: {priority: 9, color: '#0f6f80', color_dark: '#55b9c9', pattern: dots, aliases: [estonian, estonians]}
+  latvia: {priority: 9, color: '#8c2f39', color_dark: '#d9707c', pattern: cross, aliases: [latvian, latvians]}
+  lithuania: {priority: 9, color: '#cddc39', color_dark: '#e6f07a', pattern: cross, aliases: [lithuanian, lithuanians]}
+  finland: {priority: 20, color: '#a39171', color_dark: '#cbbb93', pattern: cross, aliases: [finnish, finns]}
+  denmark: {priority: 20, color: '#00897b', color_dark: '#4db6ac', pattern: cross, aliases: [danish]}
+  belgium: {priority: 19, color: '#a69e59', color_dark: '#d2cfac', aliases: [belgian]}
+  other-states: {priority: 22, color: '#a36a1f', color_dark: '#e1a960', pattern: dots}

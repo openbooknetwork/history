@@ -1,0 +1,177 @@
+colonies-shared-out:
+  bbox: [-177, -47, 179, 58]
+  zones: [germany-1919-01, landeswehr-1919-04, france-1918-11, britain-1918, britain-mandates-1919-05, japan-1919-05, allies-occupied-1918-12, undecided-1919-05, italy-1918-10, italy-occupied-1918-11, austria-1918-11, hungary-1919-05, czechoslovakia-1919-05, romania-1919-05, romania-occupied-1919-05, yugoslavia-1918-12, bulgaria-1918-10, greece-1918-10, turkey-1918-10, poland-1919-04-21, ukraine-1918-11-22, soviet-1919-04-21, estonia-1919-02, lithuania-1919-01, finland-1918, denmark-1918, belgium-1918, other-states-1918]
+  markers:
+    german-east-africa-may-1919: { name: "German East Africa", what: "the mandate of Britain, about 6.5 S 35 E", note: "A mandate for Britain, 7 May 1919", basis: sourced }
+    south-west-africa-may-1919: { name: "South West Africa", what: "the mandate of South Africa, about 22 S 17 E", note: "A mandate for South Africa, 7 May 1919", basis: sourced }
+    cameroon-may-1919: { name: "Cameroon", what: "left open with Togoland, about 5.5 N 12.5 E", note: "Left open, like Togoland, for Britain and France", basis: sourced }
+    new-guinea-may-1919: { name: "New Guinea", what: "the German north-east of the island, the mandate of Australia, about 5 S 144 E", note: "A mandate for Australia, 7 May 1919", basis: sourced }
+    samoa-may-1919: { name: "Samoa", what: "the mandate of New Zealand, about 13.8 S 172 W, at the west edge of the map", note: "A mandate for New Zealand, 7 May 1919", basis: sourced }
+    north-pacific-islands-may-1919: { name: "the Pacific", what: "the German islands north of the Equator, the mandate of Japan", note: "Islands north of the Equator: a mandate for Japan", basis: reconstruction, why: "The source names no single island. The icon stands in the middle of the group, about 7.4 N 151.8 E, inside the zone the map design draws for them." }
+    shandong-may-1919: { name: "Shandong", what: "the German rights that go to Japan, about 36.1 N 120.3 E, by Tsingtao", note: "The German rights here go to Japan, not back to China", basis: sourced }
+  unmarked:
+    Paris: "where the decision is made: the text names it, and the page turns on the lands"
+    Togoland: "shares the marker of Cameroon, which has the same fate; its own zone shows it"
+    Tsingtao: "the port of Shandong, which has the marker"
+    the Equator: "a line the text names to part the islands"
+    Nauru: "one small island, told in a clause"
+    Peking: "the protest is one line of the text"
+landing-at-smyrna:
+  bbox: [23.4, 37.1, 29.2, 41.3]
+  zones: [italy-1918-10, yugoslavia-1918-12, bulgaria-1918-10, greece-1918-10, greece-occupied-1919-05-27, turkey-1919-05-27]
+  routes:
+    - id: greek-army-1919-smyrna
+      family: greece
+      stations: ["Kavala", "Smyrna"]
+      passage: "Greek landing at Smyrna, Wikipedia, section The Greek landing; Daleziou, chapter 2, page 89, for the sailing"
+      basis: reconstruction
+      why: "One source names Kavala as the place the division lay, and no source gives the course at sea. The line is the open way through the Aegean."
+    - id: greek-army-1919-magnesia
+      family: greece
+      stations: ["Smyrna", "Magnesia"]
+      passage: "Report of the Allied commission, October 1919 (FRUS, Paris Peace Conference, volume 9), on the occupation of Magnesia on 25 May"
+      basis: reconstruction
+      why: "The report gives the town and the day, not the road. The line joins the two towns."
+    - id: greek-army-1919-aydin
+      family: greece
+      stations: ["Smyrna", "Aydın"]
+      passage: "Report of the Allied commission, October 1919 (FRUS, Paris Peace Conference, volume 9), on the occupation of Aydın on 27 May"
+      basis: reconstruction
+      why: "The report gives the town and the day, not the road. The line joins the two towns."
+  markers:
+    kavala-may-1919: { name: "Kavala", what: "where the Greek 1st Division lay, about 40.94 N 24.41 E", note: "The Greek division sails from here, May 1919", basis: sourced }
+    smyrna-may-1919: { name: "Smyrna", what: "the town under the battle card, about 38.42 N 27.13 E; the text links it", note: "Greek troops land on the quay, 15 May 1919", basis: sourced }
+    magnesia-may-1919: { name: "Magnesia", what: "beyond the land the Council had set, about 38.61 N 27.43 E", note: "Taken by the Greek army, 25 May 1919", basis: sourced }
+    aydin-may-1919: { name: "Aydın", what: "the farthest town of the page, about 37.85 N 27.84 E", note: "Taken by the Greek army, 27 May 1919", basis: sourced }
+  unmarked:
+    Anatolia: "the whole land east of Smyrna"
+    Samsun: "on the Black Sea, far outside the frame; told in a clause"
+    Konak Square: "a square in Smyrna, too small for this frame"
+    the Aegean: "the sea the route crosses"
+hungary-strikes-north:
+  bbox: [17.4, 46.9, 22.6, 49.7]
+  zones: [germany-1919-01, austria-1918-11, hungary-1919-06, czechoslovakia-1919-06, romania-1919-05, romania-occupied-1919-05, yugoslavia-1918-12, poland-1919-06-20, ukraine-1919-06-20]
+  routes:
+    - id: hungarian-red-army-1919-bardejov
+      family: hungary
+      stations: ["Miskolc", "Košice", "Prešov", "Bardejov"]
+      passage: "Magyarország a XX. században, A Vörös Hadsereg (1919), pages I-314 to I-316"
+      basis: reconstruction
+      why: "The history gives each town with its day, 21 May, 6, 9 and 10 June, and the main thrust from Miskolc to Košice. Several divisions took part, and the line joins their towns in order."
+  markers:
+    budapest-may-1919: { name: "Budapest", what: "the seat of Kun's government, about 47.50 N 19.04 E", note: "Béla Kun's soviet government sits here", basis: sourced }
+    miskolc-may-1919: { name: "Miskolc", what: "where the campaign starts, about 48.10 N 20.78 E", note: "Attacked on 20 May 1919 and retaken by the next day", basis: sourced }
+    kosice-june-1919: { name: "Košice", what: "the town under the battle card, about 48.72 N 21.26 E; the text links it", note: "Taken by the Hungarians, evening of 6 June 1919", basis: sourced }
+    presov-june-1919: { name: "Prešov", what: "about 49.00 N 21.24 E", note: "In Hungarian hands on 9 June 1919", basis: sourced }
+    bardejov-june-1919: { name: "Bardejov", what: "the farthest point north, about 49.29 N 21.27 E", note: "The farthest town north, reached on 10 June 1919", basis: sourced }
+    levice-june-1919: { name: "Levice", what: "the western wing of the attack, about 48.22 N 18.60 E", note: "Taken by the Hungarians at the start of June 1919", basis: sourced }
+  unmarked:
+    Nové Zámky: "taken in the same days as Levice, which has the marker"
+    the Tisza: "the river the Romanians stand on, whose zone shows it"
+landeswehr-takes-riga:
+  bbox: [22.8, 56.4, 25.8, 57.3]
+  zones: [landeswehr-1919-05, estonia-1919-02, lithuania-1919-01, soviet-1919-05-22, poland-1919-04-21]
+  routes:
+    - id: landeswehr-1919-riga
+      family: landeswehr
+      stations: ["Kalnciems", "Riga"]
+      passage: "Battle of Riga (1919), Wikipedia, sections Attack plan and The battle"
+      basis: reconstruction
+      why: "The front lay on the Lielupe between Jūrmala and Jelgava. One source alone names Kalnciems as a start, and none draws the road, so the line runs from the river to the bridges."
+  markers:
+    jelgava-may-1919: { name: "Jelgava", what: "the south end of the front, about 56.65 N 23.71 E", note: "The front on the Lielupe runs from here to the sea", basis: sourced }
+    kalnciems-may-1919: { name: "Kalnciems", what: "on the Lielupe, about 56.80 N 23.61 E", note: "The attack starts here in the night to 22 May 1919", basis: reconstruction, why: "One source alone names Kalnciems, without a footnote. It lies on the front of the Lielupe that the same source gives between Jūrmala and Jelgava." }
+    daugava-bridges-may-1919: { name: "the Daugava", what: "at the old town of Riga, about 56.945 N 24.10 E; under the battle card, and the text links it", note: "A small group crosses the bridges here, 22 May 1919", basis: sourced }
+    jurmala-may-1919: { name: "Jūrmala", what: "on the coast, about 56.97 N 23.77 E", note: "Cleared in street fighting, 23 May 1919", basis: sourced }
+  unmarked:
+    the Baltic: "the text names the Baltic Germans, a people"
+    the Lielupe: "the front on it is marked by Jelgava and Kalnciems"
+    Riga: "the battle card and the marker of the bridges stand in the city"
+    Liepāja: "west of the frame, named for the overthrow of April"
+chortkiv-offensive:
+  bbox: [23.5, 48.3, 26.8, 50.3]
+  zones: [romania-1919-05, romania-occupied-1919-06, poland-1919-06-20, ukraine-1919-06-20]
+  routes:
+    - id: ukrainian-galician-army-1919-berezhany
+      family: ukraine
+      stations: ["Chortkiv", "Buchach", "Berezhany"]
+      passage: "Kondratiuk, chapter 4, pages 82 and 83"
+      basis: reconstruction
+      why: "The towns and their days are given: Chortkiv by 8 June, Buchach 11 June, Berezhany 20 June. The road between them is not."
+    - id: ukrainian-galician-army-1919-ternopil
+      family: ukraine
+      stations: ["Chortkiv", "Ternopil"]
+      passage: "Kondratiuk, chapter 4, pages 82 and 83; Encyclopedia of Ukraine, Chortkiv offensive"
+      basis: reconstruction
+      why: "One corps had Ternopil as its aim, and its march there is told without a road."
+    - id: polish-army-1919-zbruch
+      family: poland
+      stations: ["Yanchyn", "the Zbruch"]
+      passage: "Encyclopedia of Ukraine, Chortkiv offensive; Kondratiuk, chapter 4, pages 85 to 87"
+      basis: reconstruction
+      why: "The Poles broke through at Yanchyn on 28 June and had driven the Ukrainians over the river by the middle of July. No source gives the road, so the line runs straight across the land won."
+  markers:
+    chortkiv-june-1919: { name: "Chortkiv", what: "the town under the battle card, about 49.02 N 25.80 E; the text links it", note: "Taken by the Ukrainians by 8 June 1919", basis: sourced }
+    ternopil-june-1919: { name: "Ternopil", what: "the aim of the northern corps, about 49.55 N 25.59 E", note: "Fought over in the middle of June 1919", basis: sourced }
+    berezhany-june-1919: { name: "Berezhany", what: "about 49.45 N 24.94 E", note: "The Poles leave the town, about 20 June 1919", basis: sourced }
+    yanchyn-june-1919: { name: "Yanchyn", what: "a village near Peremyshliany, about 49.62 N 24.63 E", note: "The Poles break the Ukrainian front, 28 June 1919", basis: reconstruction, why: "The source names the village and gives no place. It is put by the town of Peremyshliany, where another source has the same attack." }
+    lwow-june-1919: { name: "Lwów", what: "the goal the Ukrainians did not reach, about 49.84 N 24.03 E", note: "The goal the Ukrainians do not reach", basis: sourced }
+    zbruch-july-1919: { name: "the Zbruch", what: "on the river, about 49.1 N 26.2 E", note: "The Ukrainian army crosses, 16 and 17 July 1919", basis: reconstruction, why: "The sources name the river and no crossing. The icon stands in the middle of its course." }
+  unmarked:
+    Paris: "where the ministers decide, far outside the frame"
+    Galicia: "the whole land of the page"
+    eastern Galicia: "the whole land of the page"
+    Peremyshliany: "beside Yanchyn, which has the marker"
+    Buchach: "a station of the route, told in a clause"
+    the Dniester: "a river the text names for the corner it closes"
+    Pokuttia: "the land south of the Dniester that the Romanian army holds: its zone shows it, and the text tells it in a clause"
+    Bukovina: "the Romanian land next to Pokuttia, which its zone shows"
+cesis:
+  bbox: [23.3, 56.6, 26.3, 57.9]
+  zones: [landeswehr-1919-06-23, soviet-1919-05, estonia-1919-02, latvia-1919-06-23, lithuania-1919-01]
+  routes:
+    - id: landeswehr-1919-retreat-jugla
+      family: landeswehr
+      stations: ["Cēsis", "Inčukalns", "the Jugla"]
+      passage: "Jēkabsons, Battle of Cēsis, The Second Stage"
+      basis: reconstruction
+      why: "The article gives the places and their days, 23, 26 and 27 June, and not the road. The start of the attack towards Limbaži is not given, so the attack has markers and no line."
+  markers:
+    cesis-june-1919: { name: "Cēsis", what: "the town under the battle card, about 57.31 N 25.27 E; the text links it", note: "Estonians and Latvians enter, morning of 23 June 1919", basis: sourced }
+    limbazi-june-1919: { name: "Limbaži", what: "the aim of the German attack, about 57.51 N 24.71 E", note: "The Germans attack towards the town, 19 June 1919", basis: sourced }
+    straupe-june-1919: { name: "Lielstraupe", what: "about 57.35 N 24.95 E", note: "Taken by the Iron Division, 20 June 1919", basis: sourced }
+    incukalns-june-1919: { name: "Inčukalns", what: "old trenches of the World War, about 57.10 N 24.69 E", note: "The Germans leave the old trenches, 26 June 1919", basis: sourced }
+    jugla-june-1919: { name: "the Jugla", what: "the river just east of Riga, about 56.99 N 24.27 E", note: "The German line by Riga, 27 June 1919", basis: sourced }
+    riga-july-1919: { name: "Riga", what: "about 56.95 N 24.10 E", note: "The Germans must leave by the evening of 5 July 1919", basis: sourced }
+  unmarked:
+    the Daugava: "a river the text names for the terms of the armistice"
+scapa-flow:
+  bbox: [-8, 55.2, 3, 60.4]
+  zones: [britain-1918, other-states-1918]
+  markers:
+    scapa-flow-june-1919: { name: "Scapa Flow", what: "the anchorage among the islands of Orkney, about 58.90 N 3.05 W", note: "52 of 74 German ships sink here, 21 June 1919", basis: sourced }
+  unmarked:
+    Orkney: "the islands round Scapa Flow, which has the marker"
+treaty-of-versailles:
+  bbox: [2, 46.2, 24.6, 56.6]
+  zones: [germany-1919-06, landeswehr-1919-06-23, france-1918-11, britain-1918, allies-occupied-1918-12, undecided-1919-06, italy-1918-10, italy-occupied-1918-11, austria-1918-11, hungary-1919-06, czechoslovakia-1919-06, romania-1919-05, romania-occupied-1919-06, yugoslavia-1918-12, bulgaria-1918-10, greece-1918-10, greece-occupied-1919-06, turkey-1919-06, poland-1919-06-28, ukraine-1919-06-20, soviet-1919-05, estonia-1919-02, latvia-1919-06-23, lithuania-1919-01, finland-1918, denmark-1918, belgium-1919-06, other-states-1918]
+  markers:
+    alsace-lorraine-june-1919: { name: "Alsace-Lorraine", what: "about 48.5 N 7.4 E", note: "Goes back to France", basis: sourced }
+    saar-june-1919: { name: "the Saar", what: "about 49.4 N 6.95 E", note: "Under the League for fifteen years, then a vote", basis: sourced }
+    rhineland-june-1919: { name: "the Rhineland", what: "about 50.6 N 7.0 E", note: "Stays German, with no German troops or forts", basis: sourced }
+    schleswig-june-1919: { name: "Schleswig", what: "about 54.9 N 9.2 E", note: "A vote is to fix the border with Denmark", basis: sourced }
+    polish-corridor-june-1919: { name: "the Polish corridor", what: "the strip through West Prussia, about 53.7 N 18.1 E", note: "Gives Poland a way to the sea", basis: sourced }
+    danzig-june-1919: { name: "Danzig", what: "about 54.35 N 18.65 E", note: "To be a Free City under the League", basis: sourced }
+    upper-silesia-june-1919: { name: "Upper Silesia", what: "about 50.4 N 18.4 E", note: "A vote is to choose between Germany and Poland", basis: sourced }
+  unmarked:
+    Versailles: "where the treaty is signed: the text names it, and the page turns on the lands"
+    Eupen-Malmedy: "a small strip whose land the map shows as Belgian; told in a clause"
+    Eupen: "told with Malmedy in a clause"
+    Malmedy: "told with Eupen in a clause"
+    Poznań: "in the land the map shows as Polish"
+    the Baltic: "the sea at the end of the corridor"
+    Memel: "the map shows its strip in the colour of the undecided lands"
+    Allenstein: "its district shows in the colour of the undecided lands"
+    Marienwerder: "its district shows in the colour of the undecided lands"
+    East Prussia: "the text names it as the land the corridor cuts off"
+    West Prussia: "the marker of the Polish corridor stands in it"

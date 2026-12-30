@@ -1,0 +1,21 @@
+lnglat: [32.2, 39.48]
+name: "Battle of the Sakarya"
+date: "23 August – 13 September 1921"
+result: "The Greek march on Ankara is stopped, and the Greek army goes back over the Sakarya"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Sakarya
+images: [sakarya-1921-turkish-line]
+default_language: en
+families:
+  greece: { color: "#1f35a3", color_dark: "#6076e1" }
+  turkey: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Greece"
+    color: greece
+    commanders: ["Anastasios Papoulas"]
+    strength: "Nine infantry divisions, with about 50,000 or 75,900 rifles*"
+    casualties: "3,758 dead and 18,955 wounded; by other counts about 15,000 by early September, or 20,000 lost*"
+  - name: "Ankara government"
+    color: turkey
+    commanders: ["Mustafa Kemal", "İsmet Pasha"]
+    strength: "16 smaller infantry divisions, with 54,572 rifles*"
+    casualties: "5,713 dead and 18,480 wounded; by another count about 15,000 by early September*"

@@ -1,0 +1,281 @@
+over-the-tisza:
+  bbox: [18.7, 46.2, 22.3, 48.5]
+  zones: [hungary-1919-07, romania-1919-05, romania-occupied-1919-05, czechoslovakia-1919-07, yugoslavia-1918-12, austria-1918-11, poland-1919-07]
+  routes:
+    - id: hungarian-red-army-1919-szentes
+      family: hungary
+      stations: ["Csongrád", "Szentes"]
+      passage: "The Red Army (1919), Hungarian history, on the night of 19 to 20 July; Suba, on the taking of Szentes; Perczel, in Gulyás (ed.), on 21 July"
+      basis: sourced
+    - id: hungarian-red-army-1919-szolnok
+      family: hungary
+      stations: ["Szolnok", "Szajol", "Karcag"]
+      passage: "Suba, on the advance to Szajol; The Red Army (1919), Hungarian history, on the I Corps near Karcag"
+      basis: reconstruction
+      why: "Suba has the centre push from Szolnok to Szajol, and the Hungarian history has the Romanian blow fall on the I Corps in the land round Karcag. The road between Szajol and Karcag is inferred."
+    - id: romanian-army-1919-karcag
+      family: romania
+      stations: ["Debrecen", "Karcag"]
+      passage: "Suba, on the counter-attack from Debrecen; The Red Army (1919), Hungarian history, on Karcag"
+      basis: reconstruction
+      why: "Suba has the counter-attack start from the side of Debrecen, and the Hungarian history has it strike near Karcag. The road between is inferred."
+    - id: romanian-army-1919-budapest
+      family: romania
+      stations: ["Tiszabő", "Szolnok", "Budapest"]
+      passage: "The Red Army (1919), Hungarian history, on the crossing at Tiszabő; Suba, on Szolnok on 2 August and Budapest on 4 August"
+      basis: reconstruction
+      why: "The crossing at Tiszabő, the taking of Szolnok on 2 August and the entry into Budapest are in the two works. That one line joins them is inferred, since the army came on over a wide front."
+  markers:
+    tokaj-july-1919:
+      name: "Tokaj"
+      what: "the northern crossing, of the Hungarian III Corps"
+      note: "The Hungarian III Corps crosses, 20 July 1919"
+      basis: sourced
+    szolnok-july-1919:
+      name: "Szolnok"
+      what: "the crossing in the centre, of the Hungarian I Corps, and the place of its last blow on 1 August"
+      note: "The main Hungarian force crosses, 20 July 1919"
+      basis: sourced
+    szentes-july-1919:
+      name: "Szentes"
+      what: "the town in the south that the Hungarians take, and whose bridgehead they give up on 25 July"
+      note: "The southern bridgehead, given up on 25 July 1919"
+      basis: sourced
+    tisza-river-1919:
+      name: "the Tisza"
+      what: "the river that is the front; the marker stands on it between Szolnok and Tokaj"
+      note: "The Romanians cross, night of 29 to 30 July 1919"
+      basis: sourced
+    budapest-august-1919:
+      name: "Budapest"
+      what: "the capital the Romanian army marches into"
+      note: "The Romanian army marches in, 4 August 1919"
+      basis: sourced
+  unmarked:
+    "Karcag": "the battle's card stands there"
+    "Debrecen": "the start of the Romanian counter-attack, a station of its route"
+    "Szajol": "a station of the Hungarian route in the centre, a few kilometres from Szolnok"
+    "Tiszabő": "the start of the Romanian route over the river"
+    "Csongrád": "the start of the Hungarian route in the south, across the river from Szentes"
+    "Bucharest": "the seat of the Romanian government, named in passing"
+    "Slovakia": "the land the Hungarians left in June, told in a clause"
+    "Vienna": "the place Béla Kun flees to, named in passing"
+saint-germain:
+  bbox: [9.6, 45.0, 26.6, 51.0]
+  zones: [austria-1919-09, czechoslovakia-1919-09, italy-1919-09, italy-occupied-1919-09, yugoslavia-1919-09, undecided-1919-09, hungary-1919-08, romania-1919-05, romania-occupied-1919-08, poland-1919-09, germany-1919-06, bulgaria-1918-10, france-1918-11, greece-1918-10, greece-occupied-1919-06, turkey-1919-06, soviet-1919-09, estonia-1919-02, latvia-1919-07, landeswehr-1919-07, lithuania-1919-01, denmark-1918, other-states-1918]
+  markers:
+    vienna-september-1919:
+      name: "Vienna"
+      what: "the capital of what is left; the state is German Austria until October 1919"
+      note: "Capital of a small state after 10 September 1919"
+      basis: sourced
+      rank: 2
+    prague-september-1919:
+      name: "Prague"
+      what: "the capital of the state that keeps Bohemia and Moravia in their old borders"
+      note: "Bohemia and Moravia stay whole, 10 September 1919"
+      basis: sourced
+    brenner-pass-1919:
+      name: "the Brenner"
+      what: "the pass on the new border of Italy, along the watershed of the Alps"
+      note: "The new border of Italy, 10 September 1919"
+      basis: sourced
+    trieste-1919:
+      name: "Trieste"
+      what: "the port that goes to Italy"
+      note: "Austria gives up its port to Italy, 10 September 1919"
+      basis: sourced
+    klagenfurt-1919:
+      name: "Klagenfurt"
+      what: "the town in the northern of the two zones that are to vote"
+      note: "The land round the town is to vote"
+      basis: sourced
+    sopron-1919:
+      name: "Sopron"
+      what: "the town of the west of Hungary that is promised to Austria while Hungary holds it"
+      note: "Promised to Austria, and still held by Hungary"
+      basis: sourced
+      rank: 1
+    maribor-1919:
+      name: "Maribor"
+      what: "the town of Lower Styria that Austria claimed and loses"
+      note: "Goes to Yugoslavia with Lower Styria"
+      basis: sourced
+  unmarked:
+    "Saint-Germain-en-Laye": "the place of the signing lies by Paris, far to the west, and a frame that held it would press the new borders together"
+    "Paris": "outside the frame, named in passing"
+    "Galicia": "the zone of Poland shows its west, in Polish hands"
+    "Bukovina": "the zone of Romania shows it in the east of the frame"
+    "Lower Austria": "the land round Vienna, named in a clause"
+    "the Alps": "the mountains round the Brenner, named in passing"
+    "Carinthia": "the marker of Klagenfurt shows it"
+    "Bohemia": "the zone of Czechoslovakia shows it round Prague"
+    "Moravia": "the zone of Czechoslovakia shows it"
+    "South Tyrol": "the zone of Italy shows it below the Brenner"
+    "Lower Styria": "the marker of Maribor shows it"
+    "Gmünd": "a few places on the border, told in a clause; seven icons are the limit"
+    "Feldsberg": "a few places on the border, told in a clause; seven icons are the limit"
+    "the Mieß valley": "a small part of Carinthia, told in a clause"
+    "Seeland": "a small part of Carinthia, told in a clause"
+bermondt-at-riga:
+  bbox: [23.3, 56.45, 24.9, 57.2]
+  zones: [landeswehr-1919-10, latvia-1919-10, lithuania-1919-01]
+  routes:
+    - id: west-russian-army-1919-riga
+      family: landeswehr
+      stations: ["Jelgava", "Riga"]
+      passage: "Jēkabsons, the first days of the attack on Riga, on 8 to 10 October 1919; Rettig, on the attack from Mitau, which is Jelgava"
+      basis: reconstruction
+      why: "The two works have the army set out from the side of Jelgava and reach the west bank at Riga by the morning of 10 October. The road between is inferred. The line ends on the west bank."
+  markers:
+    riga-october-1919:
+      name: "Riga"
+      what: "the capital, held on the east bank and shelled for a month; it waits under the battle's card"
+      note: "Under Bermondt's guns for a month from 10 October 1919"
+      basis: sourced
+      rank: 2
+    jelgava-october-1919:
+      name: "Jelgava"
+      what: "the town from which Bermondt commands and attacks"
+      note: "Bermondt sets out from here, 8 October 1919"
+      basis: sourced
+    daugava-1919:
+      name: "the Daugava"
+      what: "the river that is the front; the marker stands on it above the town, south-east of Riga"
+      note: "The Latvians hold the east bank from 10 October 1919"
+      basis: sourced
+    daugavgriva-1919:
+      name: "Daugavgrīva"
+      what: "the place at the mouth of the river, taken back under the guns of the Allied fleet"
+      note: "Taken back under the fire of ships by 15 October 1919"
+      basis: sourced
+      rank: 1
+  unmarked:
+    "Bolderāja": "beside Daugavgrīva, whose marker shows the place"
+    "Petrograd": "Yudenich's march is a line of the text, far to the north-east, and a frame that held it would put Riga, Daugavgrīva and Jelgava on one spot"
+    "Courland": "the zone of Bermondt's army shows it"
+    "Estonia": "outside the frame, named for its trains and for Yudenich's march"
+neuilly:
+  bbox: [21.4, 40.2, 29.2, 44.4]
+  zones: [bulgaria-1919-11, yugoslavia-1919-11, romania-1919-11, greece-1918-10, allies-occupied-1919-11, turkey-1919-06, greece-occupied-1919-06, italy-1919-09, hungary-1919-11, romania-occupied-1919-11, other-states-1918]
+  markers:
+    sofia-1919:
+      name: "Sofia"
+      what: "the capital of Bulgaria, on the road that Tsaribrod commands"
+      note: "The capital; the Dragoman Pass before it stays Bulgarian"
+      basis: sourced
+    dedeagach-1919:
+      name: "Dedeagach"
+      what: "the port on the Aegean that Bulgaria loses with Western Thrace"
+      note: "Lost with the Aegean coast, 27 November 1919"
+      basis: sourced
+    strumica-1919:
+      name: "Strumica"
+      what: "the town of the south-western salient, which goes to Yugoslavia"
+      note: "Occupied by the Yugoslavs, 17 November 1919"
+      basis: sourced
+    tsaribrod-1919:
+      name: "Tsaribrod"
+      what: "the Bulgarian town on the road from Niš to Sofia that goes to Yugoslavia"
+      note: "Given to Yugoslavia, taken over on 6 November 1920"
+      basis: sourced
+    bosilegrad-1919:
+      name: "Bosilegrad"
+      what: "the mountain town that goes to Yugoslavia with the land round it"
+      note: "Given to Yugoslavia, taken over in autumn 1920"
+      basis: sourced
+  unmarked:
+    "Neuilly-sur-Seine": "the place of the signing lies by Paris, far to the west, and a frame that held it would put the three strips of the border on one spot"
+    "Paris": "outside the frame, named in passing"
+    "Western Thrace": "the zone of the Allies shows it"
+    "Southern Dobruja": "the zone of Romania shows it"
+    "Porto Lagos": "the lesser of the two ports, named beside Dedeagach"
+    "the Dragoman Pass": "stays with Bulgaria, named in passing beside Tsaribrod"
+    "Vidin": "stays with Bulgaria, named in passing"
+    "Niš": "the end of the road through Tsaribrod, named in passing"
+    "the Aegean": "the sea along the south of the frame"
+daugavpils:
+  bbox: [23.3, 55.4, 28.6, 58.7]
+  zones: [latvia-1920-01, soviet-1920-01, poland-1920-01, lithuania-1919-01, estonia-1919-02, germany-1919-06, undecided-1919-09, finland-1918]
+  routes:
+    - id: latvian-army-1920-daugavpils
+      family: latvia
+      stations: ["Glaudāni", "Līksna", "Daugavpils"]
+      passage: "Jēkabsons, on the Polish army in the freeing of Latgale, on 3 January 1920"
+      basis: sourced
+    - id: polish-army-1920-viski
+      family: poland
+      stations: ["Daugavpils", "Višķi"]
+      passage: "Jēkabsons, on the Polish army in the freeing of Latgale, on 4 and 5 January 1920"
+      basis: sourced
+  markers:
+    daugavpils-january-1920:
+      name: "Daugavpils"
+      what: "the town and fortress taken from the Soviet Red Army; it waits under the battle's card"
+      note: "Taken from the Red Army of Soviet Russia, 3 January 1920"
+      basis: sourced
+      rank: 1
+    daugava-1920:
+      name: "the Daugava"
+      what: "the frozen river; the marker stands on it below the town, towards Riga"
+      note: "Its ice bears men and guns, 3 January 1920"
+      basis: sourced
+    riga-january-1920:
+      name: "Riga"
+      what: "the capital of Latvia, where the agreement with Poland was signed"
+      note: "Latvia and Poland agree on the attack, 30 December 1919"
+      basis: sourced
+    tartu-february-1920:
+      name: "Tartu"
+      what: "the Estonian town of the peace with Soviet Russia"
+      note: "Estonia and Soviet Russia make peace, 2 February 1920"
+      basis: sourced
+  unmarked:
+    "Višķi": "the end of the Polish route, where the two armies meet"
+    "Glaudāni": "the start of the Latvian route"
+    "Līksna": "a station of the Latvian route"
+    "Lake Stropi": "a lake at the edge of the town, where the garrison breaks out"
+    "Rēzekne": "the way the garrison goes, named in passing"
+    "Latgale": "the zone of Soviet Russia shows it, but for Daugavpils"
+    "Minsk": "far to the south-east, named in a clause on the Polish front"
+    "the Berezina": "outside the frame, named in a clause on the Polish front"
+marash:
+  bbox: [34.7, 36.2, 38.4, 38.2]
+  zones: [france-occupied-1919-11, turkey-1919-11, britain-1918]
+  routes:
+    - id: normand-1920-marash
+      family: france
+      stations: ["Islahiye", "Marash"]
+      passage: "Kerr, chapter nineteen, on the relief column, which starts on 5 February 1920 with one battalion two days ahead, and joins the garrison on 8 February"
+      basis: reconstruction
+      why: "Kerr gives the start at Islahiye, the villages on the way and the arrival before Marash. The course between them is inferred. The names of the villages are left out, since the text does not need them."
+    - id: french-retreat-1920-islahiye
+      family: france
+      stations: ["Marash", "Islahiye"]
+      passage: "Kerr, chapter twenty-four, The Retreat to Islahiye, 11 to 14 February 1920"
+      basis: reconstruction
+      why: "Kerr has the column go back over the same villages in three days. The course between them is inferred. The line runs beside that of the relief column, so that both can be read."
+  markers:
+    marash-january-1920:
+      name: "Marash"
+      what: "the town in which the French are besieged; it waits under the battle's card"
+      note: "The French are besieged from 21 January 1920"
+      basis: sourced
+      rank: 1
+    aintab-1920:
+      name: "Aintab"
+      what: "the town whose siege follows"
+      note: "Its rising against the French begins in April 1920"
+      basis: sourced
+    adana-1920:
+      name: "Adana"
+      what: "the town of General Dufieux, who is over the troops at Marash"
+      note: "General Dufieux commands the French in the land from here"
+      basis: sourced
+    islahiye-1920:
+      name: "Islahiye"
+      what: "the railway town where the relief starts and the retreat ends"
+      note: "The retreat ends at the railway, 13 to 14 February 1920"
+      basis: sourced
+  unmarked:
+    "Cilicia": "the zone of the French shows it"

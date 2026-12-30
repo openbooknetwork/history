@@ -1,0 +1,19 @@
+lnglat: [20.93, 47.31]
+name: "Battle of the Tisza"
+date: "20 – 30 July 1919"
+result: "Romanian victory"
+source: https://en.wikipedia.org/wiki/Hungarian%E2%80%93Romanian_War
+images: [hungarian-red-army-tisza-1919]
+default_language: en
+families:
+  hungary: { color: "#3d7a2a", color_dark: "#7cc160" }
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+sides:
+  - name: "Hungary"
+    color: hungary
+    commanders: ["Jenő Landler"]
+    strength: "About 36,000 rifles*"
+  - name: "Romania"
+    color: romania
+    commanders: ["Gheorghe Mărdărescu"]
+    strength: "About 75,000 on the Tisza, with about 20,000 in reserve*"

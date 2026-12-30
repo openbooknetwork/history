@@ -1,0 +1,21 @@
+lnglat: [25.28, 54.69]
+name: "Capture of Vilna"
+date: "19 – 21 April 1919"
+result: "Polish victory"
+source: https://en.wikipedia.org/wiki/Vilna_offensive
+images: [polish-troops-vilna-1919]
+default_language: en
+families:
+  poland: { color: "#e0457b", color_dark: "#ff94a8" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Poland"
+    color: poland
+    commanders: ["Józef Piłsudski", "Władysław Belina-Prażmowski", "Edward Rydz-Śmigły"]
+    strength: "842 cavalry and about 4,000 infantry*"
+    casualties: "33 killed*"
+  - name: "Red Army"
+    color: soviet
+    commanders: []
+    strength: "About 4,000 men with those who came up during the fighting*"
+    casualties: "About 1,800 prisoners, or about 1,000*"

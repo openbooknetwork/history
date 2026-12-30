@@ -309,8 +309,8 @@ def group_people(rows):
         key, *rest = words(row.name) or [""]
         # "the Bastard of Orléans" and "the Gesta" share no name: a word in lower case is no name to share. Nor is
         # an initial: "J. W. E. Wallace" and "J. M. Porro Gutiérrez" share no "J", and the "J" of "Thomas J. Green"
-        # means neither
-        if not capital(key) or initial(key, row.name):
+        # means neither. Nor is a word such as a month: "August Kork" would have every date in August asked who it is
+        if not capital(key) or key in NOT_NAMES or initial(key, row.name):
             continue
         row.key = key
         row.rest = [w.lower() for w in rest if len(w) > 3 and not numeral(w)]

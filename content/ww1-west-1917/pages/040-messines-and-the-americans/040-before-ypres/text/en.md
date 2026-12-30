@@ -6,7 +6,7 @@ From mid July the British guns pound the German lines east of Ypres. By one acco
 
 The ground under the shells is low. A ridge runs from Messines north-east past the [Gheluvelt plateau](@gheluvelt-plateau) to [Passchendaele](@passchendaele). The Germans hold all of it but the Messines end, taken in June, and [Pilckem Ridge](@pilckem-ridge) besides. The flat land below stays dry only while its streams, canals and ditches are kept clear. A great part of that drainage has been wrecked since 1914, and the shelling is tearing up the ground.
 
-The Germans wait in depth. Each regiment in the front line has its three battalions one behind another. A thinly held forward zone is to slow and wear down the attackers before they reach the main battle zone behind it, where the real fight is to be. Pillboxes built of concrete dot the positions, placed to cover one another with their fire. Behind the Menin and Passchendaele ridges wait the divisions kept for counter-attack, with most of each held further back still.
+The Germans wait in depth. Each regiment in the front line has its three battalions one behind another. A thinly held forward zone is to slow and wear down the attackers before they reach the main battle zone behind it, where the real fight is to be. [Pillboxes](#pillbox) built of concrete dot the positions, placed to cover one another with their fire. Behind the Menin and Passchendaele ridges wait the divisions kept for counter-attack, with most of each held further back still.
 
 @image ypres-pillbox-july-1917
 

@@ -2,7 +2,7 @@ After the August attacks the fighting at [Ypres](@ypres-steps) stops for about t
 
 @image plumer-portrait-1917
 
-More heavy guns, taken from the British armies further south, now stand facing the plateau. No gun can cross the crater field until a way is laid for it, so from 7 to 19 September almost all the engineers of the Australian I Anzac Corps build tracks, plank roads and light railways for guns and shells.
+More heavy guns, taken from the British armies further south, now stand facing the plateau. No gun can cross the crater field until a way is laid for it, so from 7 to 19 September almost all the engineers of the Australian I Anzac Corps build tracks, plank roads and [light railways](#light-railway) for guns and shells.
 
 @image ypres-plank-road-1917
 

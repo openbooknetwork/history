@@ -2,6 +2,7 @@
 
 from sozluk import tasks
 from story import changes
+from story.constraints import MarksHold
 from story.glossary import EntryImages
 from story.reviews import reviewer_passed
 from story.task import StoryTask
@@ -13,6 +14,7 @@ class FindEntryImages(tasks.FindEntryImagesTask, StoryTask):
     dependencies = WriteEntries
     images_kind = EntryImages
     content_types = changes.DECLARED["find-entry-images"]
+    success_constraints = MarksHold
 
     def accepts_change(self, types, before, after):
         return changes.accepts(types, before, after, self.content_types)

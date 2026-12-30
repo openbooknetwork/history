@@ -1,7 +1,7 @@
 """The tasks of the section-coordinator, one for each section: a coordinator takes the one whose `section` is
 its own."""
 
-from story.constraints import BriefAgreed, BriefSliced, stands, validated
+from story.constraints import BriefAgreed, BriefSliced, MarksHold, stands, validated
 from story.disk import ROOT, first, tally
 from story.reviews import depended, reviewer_passed
 from winslow import Producer
@@ -27,7 +27,7 @@ class WritePlan(Producer, SectionTask):
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ThinClaimsRuled, stands("brief"),
                                 stands("claims"), stands("rulings"), stands("names"), stands("map-design"),
                                 stands("rough-zones"), DesignReviewed)
-    success_constraints = validated("plan")
+    success_constraints = (validated("plan"), MarksHold)
 
     def can_check(self):
         passed = reviewer_passed(depended(self, "review-claims"))

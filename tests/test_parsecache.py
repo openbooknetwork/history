@@ -260,7 +260,7 @@ READERS = {
     "disk.read_json_yaml": lambda f: disk.read_json_yaml(f),
     "disk.read_json_yaml without copy": lambda f: disk.read_json_yaml(f, copy=False),
     "pagelists.read": lambda f: pagelists.read(f),
-    "changes._parse": lambda f: changes._parse("x.yaml", f.read_text() if f.is_file() else ""),
+    "changes.parse": lambda f: changes.parse("x.yaml", f.read_text() if f.is_file() else ""),
     "yamlread.load": lambda f: yamlread.load(yamlread.read(f)),
     "yamlread.load_file": lambda f: yamlread.load_file(f),
 }

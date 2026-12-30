@@ -6,7 +6,7 @@ from winslow import Constraint, ConstraintType
 from winslow.exceptions import ReviewCycleError
 from winslow.review.state import ReviewState
 
-from . import asks, changes, reviews, rules
+from . import asks, changes, marks, reviews, rules
 from .claims import Claims, read_from
 from .disk import ROOT, first
 from .fullplan import section_plan_lacks
@@ -110,6 +110,25 @@ class SelfChecked(Constraint):
         if found:
             task.require_action(f"{len(found)} files of the last round hold an unchecked change; {MOVE_IN}",
                                 context={"unchecked": found})
+        return True
+
+
+class MarksHold(Constraint):
+    """Of a producer that writes text a reader of the site sees: each mark of its English follows the rule
+    (story.marks). It asks for action and never rejects: a rejection in a success list fails the task, and the
+    launcher starts no agent for a failed task. It passes while a file is not written, which the task's own check
+    says. A reviewer does not hold it: Winslow blocks a reviewer while its producer is not complete, so the reviewer
+    would never be asked. Its own change is checked by `story.fingerprint --since`."""
+
+    valid_types = ConstraintType.SUCCESS
+
+    def apply(self, task):
+        found = marks.work_faults(changes.load(task.review_fingerprint()) or {}, task.story.name)
+        if found:
+            task.require_action(
+                f"{counted(len(found), 'mark')} of the texts {'breaks' if len(found) == 1 else 'break'} the rule",
+                context={"marks": first(found), "rule": 'agents/text.md, "Marks". Where a script writes the file, '
+                                                        "change the script"})
         return True
 
 

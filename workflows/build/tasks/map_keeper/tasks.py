@@ -1,7 +1,7 @@
 """The tasks of the map keeper. Each is one for the story."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, MarksHold
 from story.claims import read_from
 from story.disk import first, tally
 from story.mapdesign import MapDesign
@@ -24,6 +24,7 @@ class DrawZones(Producer, StoryTask):
     content_types = changes.DECLARED["draw-zones"]
     dependencies = ExportPlan
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = MarksHold
 
     def can_check(self):
         lists = self.page_lists.lists

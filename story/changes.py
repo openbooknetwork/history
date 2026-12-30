@@ -144,7 +144,8 @@ def load(fingerprint):
 def facts(text):
     """What a change of wording keeps: the numbers, the names, the links and markers, and the negations, as a
     sorted list."""
-    words = re.findall(r"[^\W_]+(?:'[^\W_]+)?", text)
+    # a curly apostrophe and a straight one write one name (story.marks)
+    words = re.findall(r"[^\W_]+(?:'[^\W_]+)?", re.sub("[‘’]", "'", text))
     lowered = {w for w in words if w[:1].islower()}
     numbers = re.findall(r"\d+", text)
     links = re.findall(r"\[\[[^\]]*\]\]|\{\{[^}]*\}\}|\]\([^)]*\)", text)
@@ -157,12 +158,12 @@ def _prose(old, new):
     return "wording" if facts(old) == facts(new) else "fact"
 
 
-def _leaves(data, path=()):
+def leaves(data, path=()):
     """Each leaf of parsed data by its path of keys, list items by their index."""
     if isinstance(data, dict):
-        return {k: v for key, value in data.items() for k, v in _leaves(value, (*path, str(key))).items()}
+        return {k: v for key, value in data.items() for k, v in leaves(value, (*path, str(key))).items()}
     if isinstance(data, list) and not (data and all(isinstance(x, (int, float)) for x in data)):
-        return {k: v for i, value in enumerate(data) for k, v in _leaves(value, (*path, str(i))).items()}
+        return {k: v for i, value in enumerate(data) for k, v in leaves(value, (*path, str(i))).items()}
     return {path: data}
 
 
@@ -178,10 +179,10 @@ def _field(path, old, new):
     return "fact"
 
 
-def _parse(name, text):
+def parse(name, text):
     try:
         return parsed("changes-safe", text, yaml.safe_load)
-    except yaml.YAMLError:
+    except (yaml.YAMLError, ValueError):  # a ValueError is a date that does not exist, 1431-02-30
         return None
 
 
@@ -194,10 +195,10 @@ def _file(name, old, new):
     if name.endswith(".md") or name.endswith(".txt"):
         return {_prose(old, new)}
     if name == "part" or name.endswith((".yaml", ".yml", ".json", ".geojson")):
-        before, after = (_parse(name, old), _parse(name, new)) if name != "part" else (json.loads(old), json.loads(new))
+        before, after = (parse(name, old), parse(name, new)) if name != "part" else (json.loads(old), json.loads(new))
         if before is None or after is None:
             return {"fact"}
-        a, b = _leaves(before), _leaves(after)
+        a, b = leaves(before), leaves(after)
         if set(a) != set(b):
             return {"fact"}
         return {_field(path, a[path], b[path]) for path in a if a[path] != b[path]}

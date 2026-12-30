@@ -1,7 +1,7 @@
 """The tasks of the battle-coordinator, one for each battle with phases: a coordinator takes the one whose
 `battle` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced, SectionPlanned, stands, validated
+from story.constraints import BriefAgreed, BriefSliced, MarksHold, SectionPlanned, stands, validated
 from story.disk import CONTENT, ROOT, first, tally
 from story.pagelists import PageLists
 from story.task import StoryTask
@@ -26,7 +26,7 @@ class WriteBattlePlan(Producer, StoryTask):
     dependencies = WritePlan
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned, stands("brief"),
                                 stands("rulings"), stands("names"), stands("map-design"), stands("plan"))
-    success_constraints = validated("battle-plan")
+    success_constraints = (validated("battle-plan"), MarksHold)
 
     @classmethod
     def get_parameters(cls, workflow_config):

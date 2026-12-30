@@ -2,7 +2,7 @@
 `battle` is its own."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, MarksHold
 from story.disk import first, tally
 from winslow import Producer
 
@@ -21,6 +21,7 @@ class BuildBattle(Producer, BattleTask):
     dependencies = DrawMaps
     # a phase page lists zones of its battle's page, which shows a zone that loses land as its stage
     checkability_constraints = (BriefAgreed, BriefSliced, ZonesStaged)
+    success_constraints = MarksHold
 
     def can_check(self):
         # The phase pages take their numbers after the battle's page, so the section's maps stand first. A

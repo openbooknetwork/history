@@ -67,6 +67,9 @@ the two constraints, and `tests/test_validation_workflows.py` lists which task h
 A validation's answer is kept for as long as no file it read has changed, by the files' digests (`story/rules/`).
 A rule reads a file through `Files`, or the change of that file is not seen.
 
+A producer of text that a reader of the site sees also holds `MarksHold` of `story/constraints.py`: the marks of its
+English, by `story/marks.py`. A reviewer does not. `tests/test_marks.py` lists the producers that hold it.
+
 ## One question, one answer
 
 Where two workflows ask the same question of a story, they give the same answer: one rule, in one place, reading

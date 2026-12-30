@@ -17,7 +17,7 @@ from winslow import ConstraintType
 import launcher
 from story import asks, fingerprint, rules
 from story.brief import Brief
-from story.constraints import Stands, Validated, stands, validated
+from story.constraints import MarksHold, Stands, Validated, stands, validated
 from story.disk import CONTENT
 from story.forms.files import old_form
 from story.zones import Zones
@@ -289,8 +289,8 @@ def test_each_task_holds_the_validations_of_its_files_in_the_right_list(root, mo
         assert (writes, reads) == HOLDS[name][task.get_name()], task
         assert not writes & reads, f"{task} waits on the file it writes"
         if task.is_noop:
-            # a task without run() that a success constraint rejects is FAILED, and the launcher starts nobody
-            others = [c for c in held.get(ConstraintType.SUCCESS, ()) if not isinstance(c, Validated)]
+            # a task without run() that a success constraint rejects is FAILED, and the launcher starts nobody: these two only ask
+            others = [c for c in held.get(ConstraintType.SUCCESS, ()) if not isinstance(c, (Validated, MarksHold))]
             assert not others, f"{task}: {others}"
         for validation in writes:
             assert task.get_agent_name(), task

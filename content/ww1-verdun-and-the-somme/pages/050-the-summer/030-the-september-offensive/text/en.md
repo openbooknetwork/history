@@ -2,7 +2,7 @@ At the end of August Romania declares war on the side of Britain, France and Rus
 
 @image falkenhayn-portrait-1916
 
-Field Marshal Paul von Hindenburg succeeds him, and General Erich Ludendorff works at Hindenburg's side with the title of First Quartermaster-General. They call off Germany's offensive at Verdun, and the troops it frees go to Romania and to the Somme. At Verdun the French have held Fleury again since 18 August, and by September they have won back much of the ground lost in the summer.
+Field Marshal Paul von Hindenburg succeeds him, and General Erich Ludendorff works at Hindenburg's side with the title of [First Quartermaster-General](#first-quartermaster-general). They call off Germany's offensive at Verdun, and the troops it frees go to Romania and to the Somme. At Verdun the French have held Fleury again since 18 August, and by September they have won back much of the ground lost in the summer.
 
 @image hindenburg-and-ludendorff-1916
 

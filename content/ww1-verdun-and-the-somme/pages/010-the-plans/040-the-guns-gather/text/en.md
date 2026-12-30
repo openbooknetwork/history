@@ -2,9 +2,9 @@ The German Fifth Army, which is to make the attack at [Verdun](@verdun-1915), is
 
 @image crown-prince-wilhelm-1916
 
-Through January and February the army prepares in secret. French villagers behind the German front are sent away. The army lays ten new railway lines with twenty stations and digs deep shelters where the infantry can wait. The gunners set up hundreds of guns and hide them under camouflage. Three more corps join the army, the III, the VII Reserve and the XVIII, and trains are to bring shells enough for two million rounds in the first six days.
+Through January and February the army prepares in secret. French villagers behind the German front are sent away. The army lays ten new railway lines with twenty stations and digs deep shelters where the infantry can wait. The gunners set up hundreds of guns and hide them under camouflage. Three more corps join the army, the III, the [VII Reserve](#reserve-corps) and the XVIII, and trains are to bring shells enough for two million rounds in the first six days.
 
-About 1,200 guns are massed around the salient, two thirds of them heavy or super-heavy, taken from the rest of the Western Front. On the French side there are some 390 field guns and 240 heavy ones.
+About 1,200 guns are massed around the salient, two thirds of them heavy or super-heavy, taken from the rest of the Western Front. On the French side there are some 390 [field guns](#field-gun) and 240 heavy ones.
 
 @image german-heavy-gun-verdun
 

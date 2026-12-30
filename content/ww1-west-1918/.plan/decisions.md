@@ -85,3 +85,6 @@ away ruling: section-writer-060 leaves the montfaucon marker note (pages060.mjs)
 - zh-CN: 12 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
 - zh-CN: 32 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.
 - ru: 44 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-28, reviewed by an agent and stamped.
+step glossary: done 2026-12-30, 19 terms and 5 people
+away ruling: the term list is agreed — the owner is away and asked for the run
+session glossary-20261230T041638-b96a22c8: ended

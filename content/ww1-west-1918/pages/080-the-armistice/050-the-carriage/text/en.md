@@ -4,7 +4,7 @@ On 7 November 1918 German envoys come through the front line to seek an armistic
 
 Foch, the allied supreme commander, hands them the allied terms and gives them 72 hours to accept. There is little to discuss. Foch himself comes only on the first day and the last, and the Germans talk the terms over with his officers.
 
-The Kaiser has been at [Spa](@spa-kaiser), the seat of the supreme command, since that same 7 November. The revolution that began at Kiel has spread across Germany in a week, and on 9 November it reaches Berlin. That day Prince Max of Baden announces that Wilhelm II and Crown Prince Wilhelm have given up the throne. He does it on his own authority, before the Kaiser himself has decided. He has been chancellor for about five weeks. Now Friedrich Ebert, who leads the Majority Social Democrats, takes over from him.
+The Kaiser has been at [Spa](@spa-kaiser), the seat of the supreme command, since that same 7 November. The revolution that began at Kiel has spread across Germany in a week, and on 9 November it reaches Berlin. That day Prince Max of Baden announces that Wilhelm II and Crown Prince Wilhelm have given up the throne. He does it on his own authority, before the Kaiser himself has decided. He has been chancellor for about five weeks. Now Friedrich Ebert, who leads the [Majority Social Democrats](#majority-social-democrats), takes over from him.
 
 At about two in the afternoon Philipp Scheidemann of the Social Democrats steps out onto a balcony of the [Reichstag](@reichstag-republic) and, though nobody has given him the right, declares Germany a republic. About two hours later Karl Liebknecht, of the far-left Spartacists, proclaims a socialist republic in another part of the city.
 

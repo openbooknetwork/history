@@ -6,7 +6,7 @@ Between [Arras](@arras-early-1918) and the Flesquières salient stands the Briti
 
 In its weekly summaries of 10 and 17 March, British intelligence warns of an attack between Arras and [Saint-Quentin](@st-quentin-early-1918).
 
-The Americans are not yet in the line in strength. On President Woodrow Wilson's orders, General John J. Pershing keeps his American Expeditionary Forces an army of their own, and will not let the allies spread his men among their units. He has based them in Lorraine, which has room for their supply lines and lies near [Metz](@metz), a German city and his chief goal. There he plans an army of 52 divisions to push into Germany in 1919. By March he has four divisions near ready for battle, by one count; other counts run from parts of four to six.
+The Americans are not yet in the line in strength. On President Woodrow Wilson's orders, General [John J. Pershing](#john-j-pershing) keeps his American Expeditionary Forces an army of their own, and will not let the allies spread his men among their units. He has based them in Lorraine, which has room for their supply lines and lies near [Metz](@metz), a German city and his chief goal. There he plans an army of 52 divisions to push into Germany in 1919. By March he has four divisions near ready for battle, by one count; other counts run from parts of four to six.
 
 @image pershing-1918
 

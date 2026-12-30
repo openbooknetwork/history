@@ -28,10 +28,11 @@ agents/glossary.md, and `glossary.md` in the folder `uv run python -m sozluk age
     saw, and run the launcher again with `--session`.
   - **With `away`**, typed before `--kinds` or said by the owner in this session, such as "I'll be away", you agree
     the list. Read it against `agents/glossary.md`, strike what fails its rules, agree with `--by overseer`, and
-    write `away ruling: <what> — <reason>` into the story's `.plan/decisions.md`. Run the launcher again.
+    write `away ruling: <what> — <reason>` into the story's `.plan/decisions.md`. Run the launcher
+    again with `--session`.
   - A launcher that still runs sees the agreement in its next round, and needs no second start.
   - A term for which no source can be found leaves the writer `stuck:`. Strike it, tell the owner, and run the
-    launcher again. Your report names each term that was struck.
+    launcher again with `--session`. Your report names each term that was struck.
 - **No stop for the people.** Their list and their names each have a reviewer, and the run goes on. Your report
   gives the lines of `uv run python -m sozluk people $story`: each person, the entry's title, new or existing.
 - **Left work.** Where the launcher ends with a task left, read its message, put right what stops it, and run the

@@ -110,7 +110,11 @@ class Agreement:
 
     def read(self):
         """Each agreed term by its id. A file of any other form agrees nothing, and never raises an error."""
-        data = load(self.file)
+        try:
+            data = load(self.file)
+        except (ValueError, TypeError, AttributeError, RecursionError):
+            # PyYAML raises these, and no error of its own, for a value its tag or its look promises and it is not
+            data = None
         rows = data.items() if isinstance(data, dict) else ()
         return {str(id): held for id, held in rows if isinstance(held, dict)}
 

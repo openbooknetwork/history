@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 import yaml
 
-from story.glossary import WAITS, Terms
+from story.glossary import WAITS, Agreement, Terms
 from story.tools import agree_terms
 from story.tools.agree_terms import Refused, agree, show, strike
 from tests import test_launcher
@@ -85,6 +85,18 @@ def test_only_an_entry_bound_where_the_list_says_counts_as_done(book):
     court.write_text(text)
     book.bind("war", "corvus", "corvus")
     assert writer(book)[0] != "BLOCKED"
+    # bound on its page, on another word than the list's
+    book.list({**CORVUS, "word": "ships"})
+    assert writer(book) == waits(1)
+    book.list(CORVUS)
+    # an id the story's people have
+    named = book.folder / ".plan" / "glossary" / "people-names.yaml"
+    named.write_text(yaml.safe_dump([{"name": "Corvus", "id": "corvus"}]))
+    assert writer(book) == waits(1)
+    named.unlink()
+    # an entry with no text
+    (book.entries / "corvus" / "text" / "en.md").write_text("\n")
+    assert writer(book) == waits(1)
     # the entry is a person's
     book.entry("corvus", kind="person")
     assert writer(book) == waits(1)
@@ -94,7 +106,8 @@ def test_only_an_entry_bound_where_the_list_says_counts_as_done(book):
 
 
 @pytest.mark.parametrize("text", ["", "corvus: [", "- corvus\n", "corvus\n", "corvus: owner\n",
-                                  "corvus: {by: owner}\n"])
+                                  "corvus: {by: owner}\n",
+                                  "corvus: {what: 0x_, by: owner}\n", "corvus: {what: !!int x, by: owner}\n"])
 def test_a_file_of_another_form_agrees_nothing(book, text):
     book.list(CORVUS)
     book.agreement.file.write_text(text)
@@ -179,8 +192,10 @@ def test_an_agreement_holds_for_the_list_that_was_shown_alone(book, change):
     book.list(CORVUS)
     shown = digest()
     book.list({**CORVUS, **change})
-    with pytest.raises(Refused, match="not the one that was shown"):
+    with pytest.raises(Refused, match="Show it again") as refused:
         agree(STORY, shown, "owner")
+    # the new digest would be the way to agree a list that nobody was shown
+    assert digest() not in str(refused.value)
     assert not book.agreement.file.exists()
 
 
@@ -204,6 +219,37 @@ def test_a_later_agreement_keeps_the_earlier_ones_and_drops_what_left_the_list(b
     book.list({**CORVUS, "what": "a raven"}, ANCHOR)
     agree(STORY, digest(), "overseer", today="2026-12-31")
     assert book.agreement.read()["corvus"] == {"what": "a raven", "by": "overseer", "date": "2026-12-31"}
+
+
+def test_the_owners_agreement_takes_the_place_of_the_overseers(book):
+    book.list(CORVUS)
+    agree(STORY, digest(), "overseer", today="2026-12-29")
+    agree(STORY, digest(), "owner", today="2026-12-30")
+    assert book.agreement.read()["corvus"] == {"what": CORVUS["what"], "by": "owner", "date": "2026-12-30"}
+    agree(STORY, digest(), "overseer", today="2026-12-31")
+    assert book.agreement.read()["corvus"]["by"] == "owner"
+
+
+@pytest.mark.parametrize("call", [lambda shown: agree(STORY, shown, "owner"), lambda shown: strike(STORY, "corvus")])
+def test_a_list_written_while_the_tool_works_is_left_as_it_is(book, monkeypatch, call):
+    book.list(CORVUS)
+    shown, read = digest(), Agreement.read
+
+    def meanwhile(self):
+        book.list(CORVUS, GALLEY)
+        return read(self)
+
+    monkeypatch.setattr(Agreement, "read", meanwhile)
+    with pytest.raises(Refused):
+        call(shown)
+    assert Terms(book.folder).ids() == ["corvus", "galley"] and not book.agreement.file.exists()
+
+
+def test_a_term_listed_twice_is_not_struck(book):
+    book.list(CORVUS, {**CORVUS, "what": "a raven"})
+    with pytest.raises(Refused, match="more than once"):
+        strike(STORY, "corvus")
+    assert Terms(book.folder).ids() == ["corvus", "corvus"]
 
 
 def test_a_struck_term_that_comes_back_asks_again(book):

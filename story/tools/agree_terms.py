@@ -8,7 +8,8 @@ the repo root:
     uv run python -m story.tools.agree_terms <story> --strike <id>                      # takes a term out
 
 The digest is of the whole text of the list, so an agreement holds for the list that was shown and for no other. A term
-that was agreed before with the same meaning keeps who agreed it and when. A struck term leaves both files, so one that
+that was agreed before with the same meaning keeps who agreed it and when, but the owner's agreement takes the place
+of the overseer's. A struck term leaves both files, so one that
 the picker brings back is asked about again. It refuses, with status 1 and nothing written, a digest that is not the
 list's now, a list that is not whole, and a strike of a term whose entry is written and bound."""
 
@@ -53,6 +54,13 @@ def whole(found):
         raise Refused("\n".join(["the list is not whole:", *lacks]))
 
 
+def same(found, shown):
+    """Refuses a list that is no longer the one with this digest. The digest of the list as it is now is not said:
+    whoever read it here could agree a list that nobody was shown."""
+    if digest(found) != shown:
+        raise Refused("the list is not the one with this digest: it changed since. Show it again")
+
+
 def write(file, data):
     """Puts the data in the file's place with one rename, so a check of Winslow never reads half a file."""
     new = file.with_name(f".{file.name}.new")
@@ -82,13 +90,14 @@ def show(story):
 def agree(story, shown, by, today=None):
     """Records the agreement of every term of the list that was shown."""
     found = agreement(story)
-    now = digest(found)
-    if shown != now:
-        raise Refused(f"the list is not the one that was shown: its digest is {now}, not {shown}. Show it again")
+    same(found, shown)
     whole(found)
     held, day = found.read(), today or date.today().isoformat()
     terms = found.terms.read()
-    kept = [str(term["id"]) for term in terms if found.agreed(term, held)]
+    kept = [str(term["id"]) for term in terms if found.agreed(term, held)
+            and (by != "owner" or held[str(term["id"])].get("by") == "owner")]
+    # once more: the list was read after the first look, and an agent may have written it meanwhile
+    same(found, shown)
     write(found.file, {str(term["id"]): held[str(term["id"])] if str(term["id"]) in kept else
                        {"what": one_line(term["what"]), "by": by, "date": day} for term in terms})
     return [f"{len(terms) - len(kept)} terms agreed by {by}, {len(kept)} agreed before"]
@@ -97,14 +106,18 @@ def agree(story, shown, by, today=None):
 def strike(story, id):
     """Takes a term out of the list and out of the agreement."""
     found = agreement(story)
+    before = digest(found)
     data, problem = read_yaml(found.terms.file)
     if problem or not isinstance(data, list):
         raise Refused(f"the list does not parse as a list{f': {problem}' if problem else ''}")
     if id not in found.terms.ids():
         raise Refused(f"the list has no term {id}")
+    if found.terms.ids().count(id) > 1:
+        raise Refused(f"the list has the term {id} more than once: take out the wrong one by hand")
     if id in found.done():
         raise Refused(f"the term {id} is done: its entry is written and its word is bound")
     held = found.read()
+    same(found, before)
     # the agreement first: a call that ends between the two leaves a term that waits, and never one agreed unseen
     if held.pop(id, None) is not None:
         write(found.file, held)

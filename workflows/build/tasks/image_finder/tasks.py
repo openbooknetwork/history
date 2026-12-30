@@ -1,7 +1,7 @@
 """The tasks of the image finder, one for each section: a finder takes the one whose `section` is its own."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, MarksHold
 from story.disk import ROOT
 from story.tasks.images import FindImagesTask
 
@@ -21,6 +21,7 @@ class FindImages(FindImagesTask, SectionTask):
     dependencies = WriteTexts
     eligibility_constraints = ImagesFound
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = MarksHold
 
     @property
     def images_of(self):

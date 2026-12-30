@@ -2,6 +2,7 @@
 
 from sozluk import tasks
 from story import changes
+from story.constraints import MarksHold
 from story.glossary import EntryImages, PersonEntries
 from story.task import StoryTask
 
@@ -19,6 +20,7 @@ class WritePeople(OfPeople, tasks.WritePeopleTask, StoryTask):
     entries_kind = PersonEntries
     term_images_kind = EntryImages
     content_types = changes.DECLARED["write-people"]
+    success_constraints = MarksHold
 
 
 class RetirePeopleTranslations(OfPeople, tasks.RetirePeopleTranslationsTask, StoryTask):

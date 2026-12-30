@@ -23,6 +23,7 @@ then checks the change before it prints (story.selfcheck):
 
 - It runs the names check and the linter on the files that differ between the two versions. Where they report, it
   prints their lines and "not checked", prints no `after`, and ends with status 1.
+- It reads the marks of the texts among them (story.marks), and stops in the same way.
 - Else it prints three lists: each sentence that differs, old and new; every earlier `did` of any reviewer for a
   page of those sentences; and the lines of the close-wording script for the new sentences of a text.
 - Then the two lines the reviewer copies into that file: `after`, the fingerprint now, and `changes`, the types of
@@ -30,7 +31,8 @@ then checks the change before it prints (story.selfcheck):
   with the compartment of the reviewer whose folder `--round` is in: `story-fact` for the editor's.
 
 The zones, and the work of a glossary (its entries and their images, and its people: the list, the names, the
-entries and their images), have no section, so their change is listed and not checked. `--since` without `--round` prints this text.
+entries and their images), have no section, so of their change the marks alone are checked. `--since` without
+`--round` prints this text.
 
 The last five kinds are the work of `pre-plan` and `plan`, whose producers declare no type of change. Their reviewer
 writes what the plain form prints as `after`, with no `changes` (agents/reviews.md). They take no `--since`: the
@@ -40,7 +42,7 @@ command says so and ends with status 1.
 import sys
 from pathlib import Path
 
-from . import changes, selfcheck
+from . import changes, marks, selfcheck
 from .battleplan import BattlePlan
 from .battles import BattlePages
 from .claims import Claims
@@ -117,6 +119,12 @@ def checked(before, now, round_path, story_id, kind, section=None, battle=None):
         found = selfcheck.reports(story_id, section, [name for name in files if name != "part"])
         if found:
             return [*found, NOT_CHECKED], False
+    # the marks of every kind, the glossary's too: a slip that passes here goes to the producer, and what the producer
+    # mends asks every reviewer again
+    changed = changes.load(now) or {} if differing is None else {name: new for name, (_, new) in differing.items()}
+    found = marks.work_faults(changed, story_id)
+    if found:
+        return [*(f"marks: {line}" for line in found), NOT_CHECKED], False
     lines = ["changed sentences, old then new:"]
     if differing is None:
         return [*lines, UNKNOWN, "earlier fixes of the changed pages:", UNKNOWN,

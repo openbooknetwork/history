@@ -2,6 +2,7 @@
 
 from sozluk import tasks
 from story import changes
+from story.constraints import MarksHold
 from story.glossary import PersonImages
 from story.task import StoryTask
 
@@ -14,6 +15,7 @@ class FindPersonImages(OfPeople, tasks.FindPersonImagesTask, StoryTask):
     dependencies = WritePeople
     images_kind = PersonImages
     content_types = changes.DECLARED["find-person-images"]
+    success_constraints = MarksHold
 
 
 class PlacePersonImages(OfPeople, tasks.PlacePersonImagesTask, StoryTask):

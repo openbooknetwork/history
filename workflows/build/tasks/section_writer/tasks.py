@@ -1,7 +1,7 @@
 """The tasks of the section writer, one for each section: a writer takes the one whose `section` is its own."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, MarksHold
 from story.disk import first, tally
 from story.reviews import author_of
 from story.task import TypesByStory
@@ -21,6 +21,7 @@ class WriteTexts(TypesByStory, Producer, SectionTask):
     # A reviewer that changes the work writes the types of its change, as story.fingerprint computes them.
     content_types = changes.DECLARED["write-texts"]
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = MarksHold
 
     def can_check(self):
         # The writer links the markers of the pages, so the maps stand first. Their audit runs beside the writing.

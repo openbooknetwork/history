@@ -93,6 +93,18 @@ it. A quote keeps its own tense.
 
 A person or a place takes the form `content/<story>/.plan/names.yaml` gives it for the year of the page.
 
+## Marks
+
+An English text uses one form of each mark, and `story/marks.py` holds every task that writes one to it: page
+texts, titles, map labels, cards, captions and glossary entries. Another language has marks of its own, and this is
+not its rule.
+
+- **Straight** apostrophes and quotes, `'` and `"`, also inside a quotation.
+- **The en dash** closed up between two words or figures, `Albert–Bapaume`, `1914–1915`, or with spaces in a span of
+  dates, `October – December 1348`. Never as a break in a sentence.
+- **No em dash and no ellipsis**, but inside a quotation whose source has it: `—`, `…`, never `--` or `...`.
+- **One space** between words. A no-break space stands only between a figure and its unit.
+
 ## Notes
 
 **Nobody who reports a thing is named outside a page's notes.** This holds for a modern historian, a chronicler

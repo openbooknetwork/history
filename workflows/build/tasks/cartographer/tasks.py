@@ -1,7 +1,7 @@
 """The tasks of the cartographer, one for each section: a cartographer takes the one whose `section` is its own."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
+from story.constraints import BriefAgreed, BriefSliced, MarksHold, SectionPlanned
 from story.disk import first, tally
 from story.reviews import depended, reviewer_passed
 from winslow import Producer
@@ -25,6 +25,7 @@ class DrawMaps(Producer, SectionTask):
     # ZonesStaged before NoLandBare: the first to reject ends the check, and until `stage-zones` has run a zone
     # it would add reads as bare land that only `plan` could answer
     checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, ZonesStaged, NoLandBare)
+    success_constraints = MarksHold
 
     def can_check(self):
         # A dependency holds back only a run: the gate waits for the zones' audit.

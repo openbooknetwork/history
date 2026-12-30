@@ -137,3 +137,5 @@
   of 65 tasks completed; strict-build is BLOCKED on the asset store alone, which waits for the user's upload. Last rounds
   read: the reader's fourth and the auditor's third pass with no plan fault open, and both seats pass.
 - 2026-12-29 session build-20261229T021254-eaf6bb38: ended. Agents' cost of the whole run: $395.17.
+
+- away ruling: the 19 terms of the glossary are agreed by the overseer — the owner said to add what is picked, and each term is a word a reader may not know and is told as a concept.

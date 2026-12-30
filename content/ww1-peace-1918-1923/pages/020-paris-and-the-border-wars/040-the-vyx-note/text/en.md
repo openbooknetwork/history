@@ -12,8 +12,8 @@ rejects the note and resigns.
 
 The Social Democrats are already in talks with the communists, whose leaders are in prison. Now they want an agreement
 at once. The west has given Hungary nothing, they argue, so help against the Allies must come from Soviet Russia. On 21
-March the two parties become one, and the communist leaders are set free. The same day a soviet government takes over in
-Budapest. Sándor Garbai is its head in name, but the communist Béla Kun leads it.
+March the two parties become one, and the communist leaders are set free. The same day a [soviet government](#soviet-republic) takes over in
+Budapest. Sándor Garbai is its head in name, but the communist [Béla Kun](#bela-kun) leads it.
 
 @image bela-kun-1919
 

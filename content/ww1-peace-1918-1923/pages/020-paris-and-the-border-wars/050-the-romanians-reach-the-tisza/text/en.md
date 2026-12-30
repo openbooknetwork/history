@@ -5,7 +5,7 @@ the river Maros. Smuts refuses and leaves without an agreement.
 
 Romania wants to hold as much as it can of the land it claims. On 16 April its army attacks out of Transylvania under
 General Gheorghe Mărdărescu.\*\* It is about twice as strong as the Hungarians on this front. It strikes hardest at the
-Székely Division, which holds a line of 130 kilometres with 12,000 men and is the only Hungarian unit ready for battle.
+[Székely](#szekely) Division, which holds a line of 130 kilometres with 12,000 men and is the only Hungarian unit ready for battle.
 Many of its men come from Transylvania, and most of its officers are against the revolution in Budapest.
 
 @image romanian-troops-hungary-1919

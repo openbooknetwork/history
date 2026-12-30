@@ -6,12 +6,12 @@ the Bosphorus and the Dardanelles, for the war between Greeks and Turks.\* It ru
 
 On 15 September 1922 the British government decides to hold [Chanak](@chanak-town) (now Çanakkale), on the Asian side of
 the Dardanelles. The line at [İzmit](@izmit-1922) is to be held too. The next day the government calls on the Balkan
-states and the Dominions of its empire for help. France and Italy will not fight, and on 21 September they take their
+states and the [Dominions](#dominion) of its empire for help. France and Italy will not fight, and on 21 September they take their
 troops away from Chanak.
 
 @image chanak-1922-british-troops
 
-The British force there is small at first: a squadron, a battery and one or two battalions. The British put the Turks
+The British force there is small at first: a [squadron](#squadron), a battery and one or two battalions. The British put the Turks
 against it at about 17,000. On 23 September Turkish cavalry crosses into the zone at [Erenköy](@erenkoy). British
 cavalry meets it, and nobody fires. Some days later Turks come right up to the British wire, with their rifles reversed
 to show that they do not mean to fight.

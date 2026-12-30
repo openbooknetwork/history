@@ -11,7 +11,7 @@ Lieutenant Julius Kuperjanov. The two sides before Valga are about equal in infa
 @image julius-kuperjanov-1919
 
 The manor of [Paju](@paju) is the last strong position before the town. The partisans take it on 30 January and lose it
-again in the night. On 31 January they attack time after time over open ground, and fail. Their armoured trains cannot
+again in the night. On 31 January they attack time after time over open ground, and fail. Their [armoured trains](#armoured-train) cannot
 help, because the railway is broken. The Latvians and Russians who hold the manor have guns, armoured trains and an
 armoured car behind them.
 

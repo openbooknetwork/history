@@ -21,7 +21,7 @@ widely.\*\*\* A Greek court martial sentences three people to death. In October 
 blame on the Greek command, and a part on the Ottoman authorities, who let prisoners escape and arm themselves.
 
 The Greek army goes farther than the Allies have allowed. It is in [Magnesia](@magnesia-may-1919) (now Manisa) on 25
-May and in [Aydın](@aydin-may-1919) on 27 May. Meanwhile, on 19 May, the Ottoman officer Mustafa Kemal (later Atatürk)
+May and in [Aydın](@aydin-may-1919) on 27 May. Meanwhile, on 19 May, the Ottoman officer [Mustafa Kemal](#mustafa-kemal-ataturk) (later Atatürk)
 lands at Samsun and begins to organise resistance. The war in Anatolia has begun.
 
 ### Notes

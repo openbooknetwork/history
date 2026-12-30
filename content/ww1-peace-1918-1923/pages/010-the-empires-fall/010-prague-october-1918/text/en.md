@@ -1,6 +1,6 @@
 In October 1918 the First World War is nearly over, and Austria-Hungary, the empire of the Habsburg family, is on the losing side. Many peoples live in it under Austrian or Hungarian rule. On 16 October Emperor Karl offers to turn Austria into a federation, in which each people would govern itself. The offer comes too late, and none of them accepts it.
 
-On 28 October the National Council of the Czechs goes to the governor's office in [Prague](@prague-1918) and takes over the administration. The officials and the police obey. In the evening the general of the troops gives up his command, and crowds take down the imperial eagles. The Czechoslovak Republic has come into being without a fight.
+On 28 October the National Council of the Czechs goes to the governor's office in [Prague](@prague-1918) and takes over the administration. The officials and the police obey. In the evening the general of the troops gives up his command, and crowds take down the [imperial eagles](#imperial-eagle). The Czechoslovak Republic has come into being without a fight.
 
 @image prague-28-october-1918
 

@@ -1,6 +1,6 @@
 Since January 1919 Riga has been in the hands of the Red Army of Soviet Latvia. West of the city, on the river Lielupe
 from [Jelgava](@jelgava-may-1919) to the coast, stand the troops of the German general Rüdiger von der Goltz. They are
-the Landeswehr, the army of the Baltic Germans, and the Iron Division, made up of volunteers from Germany.
+the Landeswehr, the army of the [Baltic Germans](#baltic-germans), and the Iron Division, made up of volunteers from Germany.
 
 Behind their front the Germans have a Latvian government to their liking. On 16 April they overthrew that of Kārlis
 Ulmanis, who is now on a ship under British protection, and put the pastor Andrievs Niedra in his place. Even so, a

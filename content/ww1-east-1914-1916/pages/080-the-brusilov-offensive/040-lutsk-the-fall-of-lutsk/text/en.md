@@ -10,7 +10,7 @@ the Fourth Army has shrunk, by one account, from 117,800 men to 35,000.\*\*
 
 The same day [Archduke Joseph Ferdinand](@lutsk-the-fall-of-lutsk-joseph-ferdinand) is relieved of his command in the
 middle of the battle, something new for an archduke. The German general [Alexander von
-Linsingen](@lutsk-the-fall-of-lutsk-linsingen), who commands the army group the Fourth Army belongs to, has demanded
+Linsingen](@lutsk-the-fall-of-lutsk-linsingen), who commands the [army group](#army-group) the Fourth Army belongs to, has demanded
 it, and the Austro-Hungarian high command has joined him.
 
 On 8 June Erich von Falkenhayn, chief of the German General Staff, answers the call for help. The most urgent task, he

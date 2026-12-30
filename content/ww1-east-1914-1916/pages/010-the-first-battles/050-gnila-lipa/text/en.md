@@ -1,5 +1,5 @@
 While the Austro-Hungarian armies march north, the main Russian strength in Galicia comes from the east. Aleksei
-Brusilov's Russian Eighth Army crosses the frontier on 19 August, and Nikolai Ruzsky's Russian Third Army two days
+[Brusilov](#aleksei-brusilov)'s Russian Eighth Army crosses the frontier on 19 August, and Nikolai Ruzsky's Russian Third Army two days
 later. Both move fast: by 22 August Russian troops are in the Galician towns of Brody and
 [Tarnopol](@tarnopol).
 

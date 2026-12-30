@@ -2,7 +2,7 @@ The Austro-Hungarian armies do not stop at [the San](@san-sep). In rain that tur
 back into the foothills of the Carpathian Mountains, to [the Dunajec](@dunajec) and [the Biała](@biala). By the middle of
 September the Russians have pushed them back more than 100 miles.
 
-One place stays behind: [Przemyśl](@przemysl-sep), the great fortress on the San. On 16 September the
+One place stays behind: [Przemyśl](@przemysl-sep), the great [fortress](#fortress) on the San. On 16 September the
 high command pulls its field armies away from it, and the garrison must hold out alone, "to the very last". Its commander, Hermann Kusmanek, has over 100,000 men inside its ring of forts.\*
 
 @image przemysl-1914-kusmanek-portrait

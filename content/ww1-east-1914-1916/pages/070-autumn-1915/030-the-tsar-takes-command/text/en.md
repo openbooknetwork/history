@@ -1,5 +1,5 @@
 After a summer of retreat, the Russian armies have lost all of Russian Poland. Nicholas II, the tsar, will not hear of
-peace talks, and he decides to lead the army himself. On 5 September 1915 (23 August by the Russian calendar) he
+peace talks, and he decides to lead the army himself. On 5 September 1915 (23 August by the [Russian calendar](#julian-calendar)) he
 relieves his cousin Grand Duke Nicholas, the supreme commander, and takes his place. He announces it in an order
 to the army: "We will not dishonour the Russian land."
 

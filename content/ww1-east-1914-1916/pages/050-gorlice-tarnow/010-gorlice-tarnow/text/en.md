@@ -1,5 +1,5 @@
 In the spring of 1915 Austria-Hungary has lost heavily in the Carpathians, and its army may not hold much longer.
-Erich von Falkenhayn, chief of the German General Staff, now looks east: he wants to prop up his ally and to put the
+[Erich von Falkenhayn](#erich-von-falkenhayn), chief of the German General Staff, now looks east: he wants to prop up his ally and to put the
 Russian army out of action for a time. His reasons for turning east so suddenly are not fully clear.
 
 On 13 April Falkenhayn sends Franz Conrad von Hötzendorf, the Austro-Hungarian chief of staff, a plan by telegram: at
@@ -14,7 +14,7 @@ Its eight German divisions come from the West on some 500 trains and unload at t
 
 @image mackensen-1915
 
-Heavy guns travel with them, among them the giant mortars that have already broken forts in Belgium and France.
+Heavy guns travel with them, among them the giant [mortars](#siege-mortar) that have already broken forts in Belgium and France.
 
 @image gorlice-heavy-mortar
 

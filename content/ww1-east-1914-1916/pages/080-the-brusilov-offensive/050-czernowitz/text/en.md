@@ -1,6 +1,6 @@
 While the Russian Eighth Army breaks through at Lutsk, the other end of Brusilov's front attacks too. There, between the
 Dniester and the Romanian border, Platon Lechitsky's Russian Ninth Army faces the Austro-Hungarian Seventh Army of Karl
-von Pflanzer-Baltin. Lechitsky has more battalions and more squadrons than his enemy, whose army guards the Bukovina,
+von Pflanzer-Baltin. Lechitsky has more battalions and more [squadrons](#squadron) than his enemy, whose army guards the Bukovina,
 with its capital at [Czernowitz](@czernowitz-1916).
 
 The Ninth Army attacks on 4 June. Its decisive blow falls at Okna, about 30 kilometres north of Czernowitz, where one

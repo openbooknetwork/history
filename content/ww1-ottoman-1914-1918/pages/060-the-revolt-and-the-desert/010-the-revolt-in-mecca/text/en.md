@@ -1,4 +1,4 @@
-Sharif Hussein is the emir of [Mecca](@mecca) in the Hejaz, a region in the west of Arabia. The Ottomans appointed him,
+[Sharif](#sharif) Hussein is the emir of [Mecca](@mecca) in the Hejaz, a region in the west of Arabia. The Ottomans appointed him,
 but he wants an Arab kingdom of his own and has come to an agreement with Britain. In Syria the Ottoman commander, Cemal
 Pasha, is striking hard at the leaders of the Arab movement. At the end of May 1916 fresh Ottoman troops reach
 [Medina](@medina-1916), and Hussein waits no longer.

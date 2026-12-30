@@ -6,7 +6,7 @@ On the night of 6 August 1915 two columns are to leave Anzac, climb through stee
 
 General William Birdwood, who commands at Anzac, now has about 37,000 men there. The fresh troops have come ashore by night, and the Ottomans do not know of them. General Alexander Godley is to lead about 20,000 men against the ridge.
 
-On the other side the Ottoman commander, Esad Pasha, has three divisions, about 20,000 rifles with 76 guns. The 16th holds the south, with Lone Pine. Mustafa Kemal's 19th holds the line from there to [the Nek](@the-nek-august-1915). Two regiments of the 5th wait in reserve near Boghali. The ridge itself is almost empty.
+On the other side the Ottoman commander, Esad Pasha, has three divisions, about 20,000 [rifles](#rifle-strength) with 76 guns. The 16th holds the south, with Lone Pine. Mustafa Kemal's 19th holds the line from there to [the Nek](@the-nek-august-1915). Two regiments of the 5th wait in reserve near Boghali. The ridge itself is almost empty.
 
 @image mustafa-kemal-gallipoli-1915
 

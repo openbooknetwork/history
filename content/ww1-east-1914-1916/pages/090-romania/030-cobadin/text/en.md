@@ -3,7 +3,7 @@ into [the Dobruja](@dobruja). Their goal is [Constanța](@constanta), Romania's 
 that joins it to the rest of the country. On 15 September the Romanians in front of them fall back in good order to a
 line fortified before the war, from [Rasova](@rasova) by [Cobadin](@cobadin) to [Tuzla](@tuzla).
 
-They are not alone there. Under Russia's military convention with Romania, Russian divisions have come to the Dobruja,
+They are not alone there. Under Russia's [military convention](#military-convention) with Romania, Russian divisions have come to the Dobruja,
 and with the Romanians they form the Army of the Dobruja. From 17 to 19 September Stefan Toshev's Bulgarian Third Army
 attacks the line, and the line holds. The Bulgarians and Ottomans on the spot are too few, and their lines of supply
 must be mended before shells can come up. Mackensen asks for a German division, and his army goes over to the defensive

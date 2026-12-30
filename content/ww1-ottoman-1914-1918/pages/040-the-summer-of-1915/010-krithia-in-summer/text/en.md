@@ -4,7 +4,7 @@ For 4 June General Ian Hamilton, the Allied commander, sets a smaller aim: the f
 
 @image krithia-helles-trenches-1915
 
-The infantry goes forward at noon. In the centre, Territorials from Manchester break through, in places about 900 metres deep. On the right the French reach the Haricot redoubt and are driven out of it. The Royal Naval Division beside them comes under fire from the flank and falls back too. The left gets nowhere. The centre, now alone, is ordered back in the evening, and only a few hundred metres are kept.\*\* About 4,500 British and 2,000 French soldiers are lost, and about 9,000 Ottomans, though one account has fewer.\* The Ottoman side fears a second blow, but none comes, and on 6 June it wins back some ground.
+The infantry goes forward at noon. In the centre, [Territorials](#territorial-force) from Manchester break through, in places about 900 metres deep. On the right the French reach the Haricot redoubt and are driven out of it. The Royal Naval Division beside them comes under fire from the flank and falls back too. The left gets nowhere. The centre, now alone, is ordered back in the evening, and only a few hundred metres are kept.\*\* About 4,500 British and 2,000 French soldiers are lost, and about 9,000 Ottomans, though one account has fewer.\* The Ottoman side fears a second blow, but none comes, and on 6 June it wins back some ground.
 
 From 21 June the French take trenches at [Kereves Dere](@kereves-dere), at a cost of about 2,500 men; the Ottomans lose more than 6,000. On 28 June the British gain about 900 metres along the coast at [Gully Ravine](@gully-ravine), but east of the ravine one British brigade loses nearly half its men for nothing.
 

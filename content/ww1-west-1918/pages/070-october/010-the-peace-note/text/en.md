@@ -10,7 +10,7 @@ left-wing liberals and the Social Democrats.
 @image prince-max-of-baden-1918
 
 Prince Max's first act is a note to Woodrow Wilson, the American president. It asks for an armistice on the basis
-of the Fourteen Points, the terms Wilson has put forward for a peace. The note leaves on 3 or 4 October: the
+of the [Fourteen Points](#fourteen-points), the terms Wilson has put forward for a peace. The note leaves on 3 or 4 October: the
 accounts differ on the day.
 
 The country is stunned. For four years its papers have told of victories and of wide lands conquered, and even the

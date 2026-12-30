@@ -1,7 +1,7 @@
 After Tannenberg, Paul von Rennenkampf's Russian First Army stands on a line from the Deime through Wehlau,
 [Allenburg](@allenburg), Gerdauen and Angerburg to [the Masurian Lakes](@masurian-lakes-sep). On its southern flank
 a new Russian Tenth Army is forming. On 31 August Paul von Hindenburg's German Eighth Army receives the XI Corps, the
-Guard Reserve Corps and a cavalry division from the west, with a clear task: drive Rennenkampf's army out of East
+[Guard](#guards) Reserve Corps and a cavalry division from the west, with a clear task: drive Rennenkampf's army out of East
 Prussia. Even so, the Germans have only fifteen or sixteen divisions against twenty-four.\*
 
 The advance begins on 4 September. From the 7th four German corps dig in before the Russian front between the

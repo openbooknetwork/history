@@ -1,5 +1,5 @@
 In January 1917 the Russian Twelfth Army, under General Radko Dimitriev, sets out from [Riga](@riga) to win back
-[Mitau](@mitau). The German Eighth Army of General Friedrich von Scholtz holds the town. By the old Russian calendar it
+[Mitau](@mitau). The German Eighth Army of General Friedrich von Scholtz holds the town. By the [old Russian calendar](#julian-calendar) it
 is Christmas, and the battles take their name from that.
 
 Between [Lake Babīte](@lake-babite) and Olaini lies [the Tīrelis bog](@tirelis-bog), and hard frost has made it firm

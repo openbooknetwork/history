@@ -9,7 +9,7 @@ Cristescu closes the gap by evening. Other Russians fight hard in the next days.
 
 A Romanian and Russian counter-attack fails on 10 and 11 August, and the Germans come up to the station of
 [Mărășești](@marasesti-town). That evening Cristescu loses his command to General Eremia Grigorescu. On 12 August the
-German Alpine Corps takes [Panciu](@panciu). The next morning Alexander Ragoza, the Russian commander, wants to give up
+German [Alpine Corps](#alpine-corps) takes [Panciu](@panciu). The next morning Alexander Ragoza, the Russian commander, wants to give up
 Mărășești too. Grigorescu refuses, and is given command of the whole sector, Russian troops included.
 
 @image eremia-grigorescu-1917

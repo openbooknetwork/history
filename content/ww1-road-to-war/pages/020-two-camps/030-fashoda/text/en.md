@@ -2,7 +2,7 @@ In 1898 Britain and France race each other for the upper Nile. A French column u
 
 @image marchand-expedition-1898
 
-The British are coming up the Nile from Egypt. On 2 September Herbert Kitchener, whose British and Egyptian army is conquering the Sudan in the name of Egypt's ruler, beats the Mahdist army at Omdurman. Five gunboats then carry about 1,500 British, Egyptian and Sudanese soldiers upriver, ten times Marchand's force. On 19 September Kitchener and Marchand meet courteously at the fort. Both claim the place, and both agree to wait for orders from home.
+The British are coming up the Nile from Egypt. On 2 September Herbert Kitchener, whose British and Egyptian army is conquering the Sudan in the name of Egypt's ruler, beats the [Mahdist](#mahdist) army at Omdurman. Five gunboats then carry about 1,500 British, Egyptian and Sudanese soldiers upriver, ten times Marchand's force. On 19 September Kitchener and Marchand meet courteously at the fort. Both claim the place, and both agree to wait for orders from home.
 
 In [Paris](@paris-1907) and [London](@london-1907) the news stirs fury. For two months the British navy readies for war, with battle orders drafted and reserves called up. Théophile Delcassé, French foreign minister since June, knows that the strength on the spot is Britain's. "They have soldiers. We only have arguments," he says. On 3 November France quietly orders its men to withdraw. Rather than take a steamer down the Nile through land held for Egypt, Marchand leads them out east, by way of Abyssinia and Djibouti.
 

@@ -8,7 +8,7 @@ but it is down to 4,000 men, with one shell for each gun and 75 rounds for each 
 
 Brusilov orders Przemyśl given up, and his troops leave it on the night of 2 to 3 June. On 3 June the
 11th Bavarian Division of [Kneussl](@gorlice-tarnow-przemysl-kneussl)'s corps marches in unopposed. Ten weeks
-after its fall the fortress is in the hands of the Central Powers again.
+after its fall the fortress is in the hands of the [Central Powers](#central-powers) again.
 
 The Central Powers now hold the San and Przemyśl. The Russian Third Army, under
 [Leonid Lesh](@gorlice-tarnow-przemysl-lesh), falls back towards the [Tanew](@tanew-1915), and its headquarters

@@ -1,6 +1,6 @@
 From 1 February 1917 German submarines, the U-boats, sink enemy and neutral ships alike, without warning, in [a declared war zone](@barred-zone) round Britain and France and in [the Mediterranean](@mediterranean-zone). Berlin has announced it only the day before. It ends the pledge that Germany gave the United States in May 1916, not to sink merchant ships without warning.
 
-The plan rests on a sum. If the U-boats sink 600,000 tons of shipping a month, Admiral Henning von Holtzendorff, chief of the naval staff, expects Britain to ask for peace in five months. American troops and money would come too late to matter. Germany has a little over 100 submarines ready, and about a third of them are at sea at any time.
+The plan rests on a sum. If the U-boats sink 600,000 [tons](#gross-register-ton) of shipping a month, Admiral Henning von Holtzendorff, chief of the naval staff, expects Britain to ask for peace in five months. American troops and money would come too late to matter. Germany has a little over 100 submarines ready, and about a third of them are at sea at any time.
 
 On 3 February President Woodrow Wilson breaks off relations in [Washington](@washington-february-1917) and sends the German ambassador home. He still hopes to stay out of the war, unless Germany openly attacks American ships. The same day U-53 sinks the American freighter Housatonic off [the Scilly Isles](@housatonic-sunk). But the U-boat's captain, Hans Rose, gives a warning and tows the lifeboats towards land. Nobody dies, and Wilson does not count it as such an attack.
 

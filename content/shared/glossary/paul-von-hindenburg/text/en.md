@@ -1,0 +1,11 @@
+Paul von Hindenburg became the most popular German commander of the First World War after the victory at Tannenberg. From August 1916 he led the whole German army together with Erich Ludendorff. Later, as president of Germany, he made Adolf Hitler chancellor.
+
+@image paul-von-hindenburg-portrait
+
+Hindenburg was born on 2 October 1847 in Posen, now Poznań in Poland, the son of a Prussian officer and landowner. He went to cadet school as a boy and fought in the wars against Austria in 1866 and France in 1870 and 1871. He rose steadily in the years of peace, led an army corps at Magdeburg from 1903, and retired in 1911.
+
+In August 1914 he was called back to command the Eighth Army in East Prussia, with Ludendorff as his chief of staff. Within days they destroyed a Russian army at Tannenberg, and in September they drove another out of East Prussia. Ludendorff was the more forceful of the two, but the fame went to Hindenburg. On 1 November he took command of all German forces in the East. He wanted to seek the decision of the war there, and he quarrelled for nearly two years with Erich von Falkenhayn, who would not send him enough troops for it.
+
+On 29 August 1916 he took Falkenhayn's place as chief of the General Staff. He and Ludendorff gained great power over politics too. They pressed for submarine war without limits and helped to bring down the chancellor. Their offensives of 1918 failed, and in the autumn they asked for an armistice. On 9 November Hindenburg advised the emperor, Wilhelm II, to go to the Netherlands. He then worked with the new republic to bring the troops home. In 1919 he helped to spread the false story that the army had been stabbed in the back.
+
+The parties of the right put him forward for president in 1925, and he won. From 1930 he let chancellors govern by emergency decree, without a majority in parliament. In 1932 he was elected again, this time against Hitler and with the votes of the centre and the left. On 30 January 1933 he gave way to his advisers and appointed Hitler chancellor. Four weeks later he signed the decree that opened the way to dictatorship. He died on his estate at Neudeck on 2 August 1934, and Hitler took over his office.

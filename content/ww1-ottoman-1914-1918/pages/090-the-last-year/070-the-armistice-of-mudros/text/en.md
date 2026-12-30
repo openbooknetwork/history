@@ -1,5 +1,5 @@
 In the first days of October 1918 the government in [Constantinople](@constantinople-1918) (now Istanbul) falls.\* Its
-leaders, the Committee of Union and Progress, have led the empire through the whole war. The new government wants to
+leaders, the [Committee of Union and Progress](#committee-of-union-and-progress), have led the empire through the whole war. The new government wants to
 end it, and sends three envoys to the British under Rauf Bey, the navy minister.
 
 @image rauf-bey

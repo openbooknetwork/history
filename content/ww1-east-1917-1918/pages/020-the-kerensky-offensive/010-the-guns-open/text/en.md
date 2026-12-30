@@ -19,7 +19,7 @@ Tersztyánszky. The Russians have far more men and guns. For the main attack the
 
 @image russian-guns-galicia-1917
 
-But will the men go forward? On 29 June Kerensky speaks to the 2nd Guard Division. About 6,000 soldiers stand round him
+But will the men go forward? On 29 June Kerensky speaks to the 2nd [Guard](#guards) Division. About 6,000 soldiers stand round him
 and cheer, while 4,000 others hold a meeting of their own and refuse to come over. "Down with the war!" they shout.\*
 
 The Germans know what is coming, because deserters have told them. They mean to strike back, and six divisions are to

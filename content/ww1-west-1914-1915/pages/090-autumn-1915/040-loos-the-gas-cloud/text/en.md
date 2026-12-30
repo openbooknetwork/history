@@ -9,7 +9,7 @@ it reaches them, and in some places it blows back on the British. About 2,600 of
 very few die.
 
 In the south, under [Rawlinson](@loos-the-gas-cloud-rawlinson), the 15th (Scottish) Division takes Loos in the morning
-and goes on over [Hill 70](@loos-the-gas-cloud-hill-70). German reserves win back the redoubt on its top the same day,
+and goes on over [Hill 70](@loos-the-gas-cloud-hill-70). German reserves win back the [redoubt](#redoubt) on its top the same day,
 and the Scots hold the slope below. On their right the 47th Division forms a flank facing south-east. On their left the
 1st and 7th Divisions reach the road from Lens to La Bassée, but [Hulluch](@loos-the-gas-cloud-hulluch) beside it stays
 German. Further north the 9th (Scottish) Division storms the Hohenzollern Redoubt and Fosse 8, a pit with a great slag

@@ -13,7 +13,7 @@ redoubts and two brigades of light horse under the Australian Harry Chauvel.
 On the night of 3 to 4 August the Ottoman troops follow one of these brigades back towards its camp and attack the open
 southern end of the line, among the dunes. From about 3 in the morning the horsemen give ground slowly, over Mount
 Meredith and Wellington Ridge. The attackers stop short of the camps and the railway. The day is getting hot, and their
-water bottles are empty. Late in the afternoon New Zealanders and British horsemen of the yeomanry take back Mount
+water bottles are empty. Late in the afternoon New Zealanders and British horsemen of the [yeomanry](#yeomanry) take back Mount
 Royston, on the outer flank.
 
 @image light-horse-romani-1916

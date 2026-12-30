@@ -2,7 +2,7 @@ Haig's plan for Flanders includes an attack along the Belgian coast, to be made 
 
 Beyond the [Yser](@yser) the Allies hold a small bridgehead. In the dunes by the sea it is a narrow strip; inland, in the meadows, it is deeper and reaches the edge of [Lombartzyde](@lombartzyde). The trenches give little cover, and in places their walls of sandbags are only a yard thick.
 
-The corps of German marines in Flanders means to strike before the British are ready. Its guns open on 6 July, and on the 10th the shelling is at its heaviest. Some of the shells carry a new gas that smells of mustard. The Germans mark these shells with a yellow cross and fire them here for the first time, together with shells of a second gas marked with a blue cross. One account dates the first use of mustard gas to 11 July.
+The corps of German marines in Flanders means to strike before the British are ready. Its guns open on 6 July, and on the 10th the shelling is at its heaviest. Some of the shells carry a new gas that smells of mustard. The Germans mark these shells with a yellow cross and fire them here for the first time, together with shells of a second gas marked with a blue cross. One account dates the first use of [mustard gas](#mustard-gas) to 11 July.
 
 @image yellow-cross-shell
 

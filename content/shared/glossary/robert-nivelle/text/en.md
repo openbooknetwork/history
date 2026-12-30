@@ -1,0 +1,11 @@
+Robert Nivelle led the French counter-attacks that won back Fort Douaumont and Fort Vaux at Verdun in late 1916. Their success helped to make him commander-in-chief of the French armies on the Western Front. His great offensive of April 1917 failed to break the German line, and its failure was one cause of the mutinies that followed in the French army.
+
+@image robert-nivelle-portrait
+
+Nivelle was born on 15 October 1856 at Tulle into a Protestant family. His father was a French officer and his mother was English, and he spoke English fluently. He studied at the École Polytechnique, became an artillery officer and served in Algeria and China. In 1914 he went to war as colonel of an artillery regiment. His guns helped to stop German attacks, and he was a general before the year was out.
+
+Early in 1916 he led an army corps at Verdun, and at the start of May he took over the Second Army there from Philippe Pétain. An attack on Fort Douaumont that month failed. On 23 June, when the Germans took Fleury, his order of the day told his men not to let them pass. In October he struck back with limited aims, and his infantry advanced close behind a moving curtain of shells. Fort Douaumont fell to the French on 24 October and Fort Vaux in early November. Another attack in December won more ground.
+
+That month Nivelle took over from Joseph Joffre. He promised that the methods of Verdun would break the German front within two days. The British government backed him and placed its army in France under his orders for the offensive. Other French generals had doubts, but Nivelle threatened to resign, and the government let him go on. The attack on the Chemin des Dames began on 16 April 1917. It took ground and prisoners but did not break through, and it cost the French more than 100,000 casualties. On 15 May Pétain replaced him.
+
+An inquiry into the failure came to no clear verdict and found that the government shared the blame. Nivelle was sent to North Africa as commander-in-chief that winter. He returned to France after the war, joined the army's highest council in 1920 and retired in 1921. He kept silent about the part others had played in the failure. He died in Paris in March 1924.

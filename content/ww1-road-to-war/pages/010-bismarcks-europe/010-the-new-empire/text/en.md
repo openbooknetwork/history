@@ -1,4 +1,4 @@
-On 18 January 1871 the German princes and about six hundred officers gather in the hall of mirrors of the palace of [Versailles](@versailles). Prussia and the other German states have beaten France, and their armies still besiege [Paris](@paris). After a religious service Otto von Bismarck, the Prussian minister who has led the making of a united Germany, reads out the proclamation: Wilhelm I, the Prussian king, is now German Emperor. Wilhelm's son-in-law, the grand duke of Baden, calls for a cheer for Emperor Wilhelm, and the hall answers.
+On 18 January 1871 the German princes and about six hundred officers gather in the hall of mirrors of the palace of [Versailles](@versailles). Prussia and the other German states have beaten France, and their armies still besiege [Paris](@paris). After a religious service [Otto von Bismarck](#otto-von-bismarck), the Prussian minister who has led the making of a united Germany, reads out the proclamation: Wilhelm I, the Prussian king, is now German Emperor. Wilhelm's son-in-law, the grand duke of Baden, calls for a cheer for Emperor Wilhelm, and the hall answers.
 
 @image versailles-proclamation-1871
 

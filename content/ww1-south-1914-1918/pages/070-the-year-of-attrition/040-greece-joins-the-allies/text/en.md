@@ -1,7 +1,7 @@
 Greece has been split in two since the autumn of 1916. King Constantine rules in [Athens](@athens-1917) and keeps the
 country out of the war; at [Salonika](@salonika-1917) Eleftherios Venizelos, his former prime minister, has led a
-government of his own on the Allied side since October. In the spring of 1917 France, Britain and Russia, the Protecting
-Powers of Greece, agree to end the split by force: Constantine is to go, a younger son to take the throne and Venizelos
+government of his own on the Allied side since October. In the spring of 1917 France, Britain and Russia, the [Protecting
+Powers](#protecting-powers) of Greece, agree to end the split by force: Constantine is to go, a younger son to take the throne and Venizelos
 to govern.
 
 Their man in Greece is Charles Jonnart, once Governor-General of Algeria and now High Commissioner of the three powers;

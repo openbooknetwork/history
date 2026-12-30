@@ -1,6 +1,6 @@
 The Allied fleet's attack of March 1915 has failed to force the straits of the Dardanelles. Now an army under the British general Ian Hamilton is to land on the Gallipoli peninsula and take the forts by land. The main attack comes at the southern tip. Its first aim is the height of Achi Baba.
 
-The German general Otto Liman von Sanders commands the defenders, the Ottoman Fifth Army. He cannot be strong on every shore, so he keeps most of his men behind the beaches. He himself waits at Bulair in the north, where British ships only pretend to land troops.
+The German general [Otto Liman von Sanders](#otto-liman-von-sanders) commands the defenders, the Ottoman Fifth Army. He cannot be strong on every shore, so he keeps most of his men behind the beaches. He himself waits at Bulair in the north, where British ships only pretend to land troops.
 
 At dawn on 25 April the British 29th Division of Aylmer Hunter-Weston lands on five beaches. One Ottoman battalion guards the three main ones, V, W and X. At [W Beach](@w-beach) the shells of the fleet have not cut the barbed wire, and many of the Lancashire Fusiliers are shot down as they tear at it. The rest break through.
 

@@ -25,7 +25,7 @@ troops. Capello, ill since early October, comes back from Padua on the night of 
 
 The Italians expect an attack in the last week of October, and deserters warn them of it. But nobody expects it north of
 Tolmino, and that front is lightly held. The attackers have massed between about 1,800 and over 3,300 guns, by different
-counts. At 2 a.m. on 24 October German gas shells begin to fall on the Italian gun positions and the forward trenches.
+counts. At 2 a.m. on 24 October German [gas shells](#gas-shell) begin to fall on the Italian gun positions and the forward trenches.
 
 ### Notes
 

@@ -4,7 +4,7 @@ Eleventh Army holds the line with the German 302nd Division and a mixed German a
 and belts of barbed wire several metres deep.
 
 Against them the French general Georges Lebouc has three divisions and a brigade. The Italian 35th Division holds his
-left wing and the French 17th colonial division his right, with a Russian brigade and the French 16th colonial division
+left wing and the French 17th [colonial division](#colonial-troops) his right, with a Russian brigade and the French 16th colonial division
 between them. In this sector the Allies are far stronger, with about 69 battalions and 412 guns against 40 battalions
 and 122 guns.
 

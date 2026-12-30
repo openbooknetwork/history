@@ -10,7 +10,7 @@ machine guns and officers who know modern war. In the first days it moves fast. 
 within a few kilometres of [Sibiu](@sibiu).
 
 In Germany, Romania's entry costs Erich von Falkenhayn his post as chief of the German General Staff. On 29 August Paul
-von Hindenburg is made chief in his place, with Erich Ludendorff at his side as First Quartermaster-General. Falkenhayn
+von Hindenburg is made chief in his place, with Erich Ludendorff at his side as [First Quartermaster-General](#first-quartermaster-general). Falkenhayn
 gets a new command: the German Ninth Army, built from German and Austro-Hungarian units to win Transylvania back. Arz
 now takes his orders from him.
 

@@ -4,9 +4,9 @@ It begins with the ridge of [Messines](@messines) and [Wytschaete](@wytschaete),
 
 @image messines-tunnellers
 
-The deep mines under the ridge go back to orders of January 1916; for a year now some of them have stood ready. The tunnellers from Britain, Canada and Australia have beaten the German counter-miners along the whole front save at Hill 60, at its northern end.
+The deep [mines](#tunnel-mine) under the ridge go back to orders of January 1916; for a year now some of them have stood ready. The tunnellers from Britain, Canada and Australia have beaten the German counter-miners along the whole front save at Hill 60, at its northern end.
 
-General Sir Herbert Plumer's Second Army is to attack with nine divisions and 72 of the newest tanks. Facing it is the German 4th Army of Friedrich Sixt von Armin, in the army group of Crown Prince Rupprecht of Bavaria. A corps under Maximilian von Laffert holds the ridge north of the Douve stream, and a Bavarian corps the line south of it: about four and a half divisions. By the British estimate, more than 2,000 guns of their own face perhaps 500 German ones.
+General Sir [Herbert Plumer](#herbert-plumer)'s Second Army is to attack with nine divisions and 72 of the newest tanks. Facing it is the German 4th Army of Friedrich Sixt von Armin, in the army group of Crown Prince Rupprecht of Bavaria. A corps under Maximilian von Laffert holds the ridge north of the Douve stream, and a Bavarian corps the line south of it: about four and a half divisions. By the British estimate, more than 2,000 guns of their own face perhaps 500 German ones.
 
 The Germans expect the attack. Rupprecht's chief of staff, Hermann von Kuhl, has proposed giving up the salient in time, but the commanders on the spot refuse. Whether they know of the mines is disputed. By one account the German command knows nothing of them; by another, the mining commander Füsslein warned on 10 May of deep British mines and was not heeded.
 

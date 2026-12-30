@@ -2,7 +2,7 @@ Oskar Potiorek, the Austro-Hungarian commander against Serbia, opens his third i
 
 Radomir Putnik, who leads the Serbian army, gives up [Belgrade](@belgrade-retaken) to shorten his front. Unopposed, the Austro-Hungarians enter the city on 2 December, 66 years to the day since Franz Joseph came to the throne.\*\*
 
-Meanwhile French shells have reached Serbia by the railway from the Greek port of Salonika. Živojin Mišić, commander of the Serbian First Army, stakes everything on one blow. On 3 December, the day Frank is to hold a victory parade in Belgrade, the Serbs attack along the whole front, and Mišić's army breaks through. How many men fight is disputed: about 200,000 Serbs against just over 80,000 Austro-Hungarians, or, by a correspondent with the Serbian army, under 100,000 against 400,000.
+Meanwhile French shells have reached Serbia by the railway from the Greek port of Salonika. [Živojin Mišić](#zivojin-misic), commander of the Serbian First Army, stakes everything on one blow. On 3 December, the day Frank is to hold a victory parade in Belgrade, the Serbs attack along the whole front, and Mišić's army breaks through. How many men fight is disputed: about 200,000 Serbs against just over 80,000 Austro-Hungarians, or, by a correspondent with the Serbian army, under 100,000 against 400,000.
 
 @image zivojin-misic-portrait
 

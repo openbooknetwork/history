@@ -2,7 +2,7 @@ In October 1917 the British under General Jacob van Deventer press the main Germ
 
 @image nigerian-brigade-east-africa
 
-The Nigerians reach [Namupa Mission](@namupa-mission) late on 14 October. Their scouts report a strong force at Mahiwa, and Paul von Lettow-Vorbeck, the German commander, on the march to join it. Beves does not believe it and orders them on. On 15 October one battalion goes to [Nyangao](@nyangao) and the other two to Mahiwa, where they run into heavy fire and dig in. That day Lettow-Vorbeck arrives over the hills with about five companies and two mountain guns.
+The Nigerians reach [Namupa Mission](@namupa-mission) late on 14 October. Their scouts report a strong force at Mahiwa, and Paul von Lettow-Vorbeck, the German commander, on the march to join it. Beves does not believe it and orders them on. On 15 October one battalion goes to [Nyangao](@nyangao) and the other two to Mahiwa, where they run into heavy fire and dig in. That day Lettow-Vorbeck arrives over the hills with about five companies and two [mountain guns](#mountain-gun).
 
 By the 16th the Germans have closed the way back to the mission. The battalion from Nyangao marches to help and is thrown back with heavy losses.
 

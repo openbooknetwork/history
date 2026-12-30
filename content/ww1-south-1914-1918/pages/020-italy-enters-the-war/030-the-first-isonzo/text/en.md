@@ -1,6 +1,6 @@
 Since late May the Italian armies have done no more than push back the Austro-Hungarian outposts and reach the main line. On 23 June 1915, a month after the declaration of war, Cadorna, the Italian commander, opens his first great attack on the Isonzo. The Italian Second Army under General Pietro Frugoni moves on [Gorizia](@gorizia-bridgehead), with [Tolmino](@tolmino-1915) further north as a side aim. The Italian Third Army under the Duke of Aosta attacks the Carso, the rocky plateau south of Gorizia.
 
-The Italians have about twice the men and guns of the defenders, and before Gorizia up to six times their infantry. But most of their guns are light field guns, and shells are so short that each bombardment is brief. The Austro-Hungarian Fifth Army of General Svetozar Boroević has only one line of trenches, but it leans on well-prepared defences.
+The Italians have about twice the men and guns of the defenders, and before Gorizia up to six times their infantry. But most of their guns are light [field guns](#field-gun), and shells are so short that each bombardment is brief. The Austro-Hungarian Fifth Army of General Svetozar Boroević has only one line of trenches, but it leans on well-prepared defences.
 
 @image first-isonzo-trench
 

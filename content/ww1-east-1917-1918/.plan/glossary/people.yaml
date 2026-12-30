@@ -1,0 +1,42 @@
+- name: Alexander Kerensky
+  who: Russian minister of war from May 1917, then head of the Provisional Government
+  why: the summer offensive is his, and his quarrel with Kornilov in September costs the army its last trust
+  page: kerensky-calls-for-an-attack
+  word: Alexander Kerensky
+  earlier:
+    - {page: order-no-1, why: "only a note names him, for his later view of the order; he does nothing"}
+  later: {page: the-guns-open, word: Alexander Kerensky}
+- name: Lavr Kornilov
+  who: Russian general who rises in 1917 from the Eighth Army to supreme commander
+  why: he wins the offensive's greatest success, takes over the beaten armies, and marches troops on Petrograd
+  page: kalush
+  word: Lavr Kornilov
+  earlier:
+    - {page: kerensky-calls-for-an-attack, why: "names him only as head of the army where a battalion is raised"}
+    - {page: the-guns-open, why: "names him only in the order of battle; his army has not attacked yet"}
+  later: {page: kornilov-marches, word: Lavr Kornilov}
+- name: Alexandru Averescu
+  who: Romanian general, commander of the Second Army in 1917
+  why: he leads the attack at Mărăști and the defence at Oituz, two of the three battles that keep Moldavia free
+  page: marasti
+  word: Alexandru Averescu
+  earlier: []
+  later: {page: oituz, word: Alexandru Averescu}
+- name: Max Hoffmann
+  who: German general, chief of staff of Ober Ost, the German command in the East
+  why: he leads the armistice talks, states the German demands, and gives notice of the last advance
+  page: the-guns-stop
+  word: Max Hoffmann
+  earlier:
+    - {page: tarnopol, why: "only a note names him, as the source for a general's name"}
+    - {page: riga, why: "only the notes name him, as a source"}
+    - {page: riga-the-crossing, why: "only the notes name him, as a source"}
+    - {page: osel-landing, why: "only a note names him, as a source"}
+  later: {page: the-armistice-of-brest-litovsk, word: Max Hoffmann}
+- name: Leon Trotsky
+  who: Bolshevik commissar for foreign affairs, who leads the Russian side at Brest-Litovsk
+  why: he draws the peace talks out and leaves them unsigned, which brings on the last German advance
+  page: the-armistice-of-brest-litovsk
+  word: Leon Trotsky
+  earlier: []
+  later: {page: peace-for-grain, word: Leon Trotsky}

@@ -2,7 +2,7 @@ At dawn on 9 November 1914 the German light cruiser Emden comes to [Direction Is
 
 Müller does not know that [a troop convoy](@troop-convoy-1914) is passing about 100 km to the north: ships full of Australian and New Zealand soldiers, with warships to guard them. The escort hears the call. Shortly before 7 a.m. Captain Mortimer Silver of the light cruiser Melbourne sends off another Australian light cruiser, the Sydney, under Captain John Glossop.
 
-When the Emden makes out the Sydney, it has no time to wait for its landing party. It steams out and opens fire at 9:40 a.m. from almost 9 km. But the Sydney is newer and faster, and its eight 6-inch guns throw a much heavier shell than the Emden's ten 4.1-inch guns.\* Glossop keeps the range long. The Emden loses its steering, its foremast and all its funnels, and about 11:20 a.m. Müller runs the sinking ship onto the reef of [North Keeling Island](@north-keeling-island).
+When the Emden makes out the Sydney, it has no time to wait for its landing party. It steams out and opens fire at 9:40 a.m. from almost 9 km. But the Sydney is newer and faster, and its eight [6-inch guns](#calibre) throw a much heavier shell than the Emden's ten 4.1-inch guns.\* Glossop keeps the range long. The Emden loses its steering, its foremast and all its funnels, and about 11:20 a.m. Müller runs the sinking ship onto the reef of [North Keeling Island](@north-keeling-island).
 
 @image emden-wreck-north-keeling-1914
 

@@ -99,3 +99,6 @@
   this story. The upload publishes and is the user's. Cost of the run: 248.62 usd, 5.07 usd a page.
 - zh-CN: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.
 - ru: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-29, reviewed by an agent and stamped.
+step glossary: done 2026-12-30, 17 terms and 5 people
+away ruling: the term list is agreed — the owner is away and asked for the run
+session glossary-20261229T213909-f4a33567: ended

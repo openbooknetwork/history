@@ -1,4 +1,4 @@
-In Galicia the Russians take [Lemberg](@lemberg-sep) on 3 September 1914. Franz Conrad von Hötzendorf, the
+In Galicia the Russians take [Lemberg](@lemberg-sep) on 3 September 1914. [Franz Conrad von Hötzendorf](#franz-conrad-von-hotzendorf), the
 Austro-Hungarian chief of staff, answers at once. He turns most of Moritz von Auffenberg's Austro-Hungarian Fourth
 Army round to the south-east, to strike Nikolai Ruzsky's Russian Third Army west of the city. To guard the north he leaves Archduke
 Joseph Ferdinand with no more than four infantry and two cavalry divisions. By 5 September the Fourth Army faces south, between

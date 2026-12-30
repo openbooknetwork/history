@@ -1,4 +1,4 @@
-Germany has held Alsace and the north-east of Lorraine since 1871. While the forts of Liège hold out, the French attack in Alsace, to tie down the Germans there and draw others away from the north. Louis Bonneau leads a corps of Augustin Dubail’s First Army out of [Belfort](@belfort). He reports many Germans ahead and asks for a delay, but Joseph Joffre, the French commander-in-chief, orders him on.
+Germany has held Alsace and the north-east of Lorraine since 1871. While the forts of Liège hold out, the French attack in Alsace, to tie down the Germans there and draw others away from the north. Louis Bonneau leads a [corps](#army-corps) of Augustin Dubail’s First Army out of [Belfort](@belfort). He reports many Germans ahead and asks for a delay, but Joseph Joffre, the French commander-in-chief, orders him on.
 
 On 7 August Bonneau’s men take [Altkirch](@altkirch), and on the 8th they enter [Mulhouse](@mulhouse), which its garrison has left. Paris rejoices. After forty-four years of waiting, Joffre tells the people of Alsace, French soldiers stand on their soil again.
 

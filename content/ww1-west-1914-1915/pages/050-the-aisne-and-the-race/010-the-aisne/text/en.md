@@ -10,7 +10,7 @@ On the 16th Sir John French, commander of the BEF, orders his men to entrench. G
 
 @image falkenhayn-portrait
 
-On the evening of the 14th the Prussian war minister Erich von Falkenhayn takes over command of the German armies from the ailing Helmuth von Moltke. The change is kept secret, because news of it would admit the defeat on the Marne. Falkenhayn decides to hold the Aisne and to bring the Sixth Army from Lorraine for an attack round the allied left.
+On the evening of the 14th the Prussian war minister [Erich von Falkenhayn](#erich-von-falkenhayn) takes over command of the German armies from the ailing Helmuth von Moltke. The change is kept secret, because news of it would admit the defeat on the Marne. Falkenhayn decides to hold the Aisne and to bring the Sixth Army from Lorraine for an attack round the allied left.
 
 ### Notes
 

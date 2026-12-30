@@ -3,7 +3,7 @@ since, but the Provisional Government that has replaced him in [Petrograd](@petr
 an offensive will win it a stronger voice abroad, new credits and an army that obeys again. The Allies press hard. In
 May 1917 they threaten to stop arms and money unless the army shows that it can attack again.
 
-On 18 May Alexander Kerensky replaces Alexander Guchkov as minister of war. By the end of the month he is at the front
+On 18 May [Alexander Kerensky](#alexander-kerensky) replaces Alexander Guchkov as minister of war. By the end of the month he is at the front
 to win the soldiers over. At [Kamenets-Podolsk](@kamenets-podolsk-may), the headquarters of General Aleksei Brusilov, he
 speaks to hundreds of their delegates. "I summon you not to a feast but to death!" he tells them. In many places crowds
 of soldiers cheer him, but the mood does not last. Most of the men, and the peasants more than any, have had enough of
@@ -11,7 +11,7 @@ the war.
 
 @image kerensky-at-the-front-1917
 
-To set the others an example, volunteers form storm battalions, and some call themselves "Battalions of Death". In June
+To set the others an example, volunteers form [storm battalions](#shock-troops), and some call themselves "Battalions of Death". In June
 Captain Nezhintsev is raising one in the Eighth Army of General Lavr Kornilov, at [Czernowitz](@czernowitz), the capital
 of the Austro-Hungarian Bukovina. By one judgement, the volunteers do the spirit of the army more harm than good.\*
 

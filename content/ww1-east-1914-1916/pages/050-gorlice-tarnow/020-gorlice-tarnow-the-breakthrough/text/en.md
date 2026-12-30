@@ -1,5 +1,5 @@
 At six in the morning of 2 May the guns of the Eleventh Army open fire on the Russian line between
-[Gorlice](@gorlice) and Tuchów.\* Field guns, heavy howitzers and the great mortars of Alfred Ziethen's train
+[Gorlice](@gorlice) and Tuchów.\* Field guns, heavy [howitzers](#howitzer) and the great mortars of Alfred Ziethen's train
 pound trenches that are often a single row of ditches, and the Russians have almost no heavy guns to answer.
 
 After four hours the infantry goes forward. The XLI Reserve Corps of

@@ -68,3 +68,6 @@
   `--strict --no-store` ends well with no warning. The upload is the user's. The run's cost: $234.08, $8.67 a page.
 - zh-CN: 27 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
 - ru: 27 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-29, reviewed by an agent and stamped.
+step glossary: done 2026-12-30, 21 terms and 5 people
+away ruling: the term list is agreed — the owner is away and asked for the run
+session glossary-20261230T031812-30471b91: ended

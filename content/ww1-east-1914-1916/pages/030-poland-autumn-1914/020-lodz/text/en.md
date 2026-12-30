@@ -2,7 +2,7 @@ On 1 November 1914 Kaiser Wilhelm II puts Paul von Hindenburg in command of ever
 
 @image lodz-1914-mackensen-portrait
 
-The Russians mean to march into Silesia and eastern Germany on 14 November. The Germans, who read their wireless messages, strike first. In about ten days the Ninth Army goes north by rail to [Thorn](@thorn), and the German Eighth Army gives it two corps. On 11 November Mackensen attacks near [Włocławek](@wloclawek), hits a corps of Paul von Rennenkampf's Russian First Army, and drives a wedge between that army and the Russian Second Army.
+The Russians mean to march into Silesia and eastern Germany on 14 November. The Germans, who read their [wireless](#wireless-telegraphy) messages, strike first. In about ten days the Ninth Army goes north by rail to [Thorn](@thorn), and the German Eighth Army gives it two corps. On 11 November Mackensen attacks near [Włocławek](@wloclawek), hits a corps of Paul von Rennenkampf's Russian First Army, and drives a wedge between that army and the Russian Second Army.
 
 Nikolai Ruzsky leads the Russian Northwestern Front and fights to save Sergei Scheidemann's Second Army at [Łódź](@lodz). The Russian Fifth Army of Pavel Plehve is sent north on 16 November. It comes by forced marches, joins the Second Army by the 17th, and saves it from being surrounded.
 

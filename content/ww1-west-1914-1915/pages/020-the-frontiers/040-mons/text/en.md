@@ -1,4 +1,4 @@
-In August 1914 the British Expeditionary Force, the BEF, has marched up to [Mons](@mons) in Belgium, beside the French Fifth Army, which is being driven back from the Sambre. On the night of 22 August Sir John French, who commands the BEF, agrees to hold the [Mons–Condé Canal](@mons-canal) for one day to cover the French flank.
+In August 1914 the British Expeditionary Force, the BEF, has marched up to [Mons](@mons) in Belgium, beside the French Fifth Army, which is being driven back from the Sambre. On the night of 22 August [Sir John French](#john-french), who commands the BEF, agrees to hold the [Mons–Condé Canal](@mons-canal) for one day to cover the French flank.
 
 Sir Horace Smith-Dorrien’s II Corps holds the canal alone, with one division round the loop north of Mons and the other along the straight stretch to the west, past [Saint-Ghislain](@saint-ghislain). Sir Douglas Haig’s I Corps is further back on the right and hardly fights.
 

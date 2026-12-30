@@ -1,0 +1,37 @@
+- name: Joseph Joffre
+  who: French commander-in-chief from the first day of the story to its last
+  why: he orders the French attacks of 1914, the turn at the Marne, and the offensives of 1915
+  page: the-armies-deploy
+  word: Joseph Joffre
+  earlier: []
+  later: {page: paris-prepares, word: Joseph Joffre}
+- name: Helmuth von Moltke the Younger
+  who: chief of the German General Staff until September 1914
+  why: he shapes and leads the German invasion, and loses touch with it and his command at the Marne
+  page: the-armies-deploy
+  word: Helmuth von Moltke
+  earlier: []
+  later: {page: the-eve-of-the-marne, word: Helmuth von Moltke}
+- name: Sir John French
+  who: commander of the British Expeditionary Force from August 1914 to December 1915
+  why: the British part of the story is under his command, from Mons to the quarrel over the reserves at Loos
+  page: mons
+  word: Sir John French
+  earlier:
+    - {page: the-armies-deploy, why: "names him only as the commander the BEF sails under; he does nothing there"}
+  later: {page: guise, word: Sir John French}
+- name: Sir Douglas Haig
+  who: commander of the British I Corps, then of the First Army, and of the BEF from December 1915
+  why: he leads the British attacks of 1915, and his rise over Sir John French closes the story
+  page: the-retreat-from-mons
+  word: Sir Douglas Haig
+  earlier:
+    - {page: mons, why: "only places his corps, back on the right, where it hardly fights; he does nothing there"}
+  later: {page: neuve-chapelle, word: Sir Douglas Haig}
+- name: Erich von Falkenhayn
+  who: Prussian war minister who takes over the German armies from Moltke in September 1914
+  why: he seeks the break-through at Ypres, then chooses to hold the line in the West while Germany fights Russia
+  page: the-aisne
+  word: Erich von Falkenhayn
+  earlier: []
+  later: {page: first-ypres, word: Erich von Falkenhayn}

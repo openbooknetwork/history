@@ -8,7 +8,7 @@ Stavka backs him is told differently.
 
 The main blow of the year is still to be Evert's, near Krevo, and the larger reserves stand behind him. Then on 14 May
 the Austro-Hungarians attack the Italians in the Trentino, and Italy begs for help. Brusilov must now move first: on 4
-June, with the others ten days behind him. At first his attack is taken for little more than a demonstration.
+June, with the others ten days behind him. At first his attack is taken for little more than a [demonstration](#demonstration).
 
 His method is new. All four armies are to attack at once, along the whole front from [Kovel](@kovel-1916) to
 [Czernowitz](@czernowitz-1916), so that the enemy cannot shift his reserves. The main thrust falls to Aleksei Kaledin's

@@ -8,7 +8,7 @@ On the coast the Allies can use their ships against [Duala](@duala-sep-1914), th
 
 @image rudolf-manga-bell
 
-In September British ships clear a way through the wrecks that block the river. General Charles Dobell brings about 5,000 British and French soldiers, most of them Africans, and more than 4,500 carriers. On 27 September the Germans blow down their wireless mast and raise a white flag. They do not try to hold the coast: the governor and the commander have already left, and the troops go inland. The Allies have the port, and the Germans have nearly all the rest of Kamerun.
+In September British ships clear a way through the wrecks that block the river. General Charles Dobell brings about 5,000 British and French soldiers, most of them Africans, and more than 4,500 [carriers](#carrier). On 27 September the Germans blow down their wireless mast and raise a white flag. They do not try to hold the coast: the governor and the commander have already left, and the troops go inland. The Allies have the port, and the Germans have nearly all the rest of Kamerun.
 
 ### Notes
 

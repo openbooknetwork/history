@@ -1,0 +1,40 @@
+- name: John Jellicoe
+  who: British admiral, commander of the Grand Fleet from 4 August 1914, First Sea Lord by April 1917
+  why: he leads the British main fleet at Jutland and in August 1916, and later approves the convoys
+  page: war-at-sea-begins
+  word: John Jellicoe
+  earlier: []
+  later: {page: heligoland-bight, word: John Jellicoe}
+- name: Maximilian von Spee
+  who: German vice admiral, commander of the East Asia Squadron, killed off the Falkland Islands in December 1914
+  why: the cruiser war in the Pacific and the South Atlantic is his, from Coronel to the loss of his squadron
+  page: coronel
+  word: Maximilian von Spee
+  earlier:
+    - {page: war-at-sea-begins, why: "says only where his cruisers lie when the war begins; he does nothing yet"}
+    - {page: the-fall-of-tsingtao, why: "names him only as the owner of the squadron that has lost its home port"}
+  later: {page: the-falkland-islands, word: Maximilian von Spee}
+- name: Paul von Lettow-Vorbeck
+  who: German commander of the Schutztruppe of East Africa to its surrender on 25 November 1918
+  why: the war in East Africa follows his force from Tanga in 1914 to the last surrender of the story
+  page: the-landing-at-tanga
+  word: Paul von Lettow-Vorbeck
+  earlier: []
+  later: {page: kondoa-irangi, word: Paul von Lettow-Vorbeck}
+- name: Woodrow Wilson
+  who: president of the United States, who asks Congress for war with Germany in April 1917
+  why: his notes limit the submarine war, he takes his country into the war, and his terms end the submarine war
+  page: the-lusitania
+  word: Woodrow Wilson
+  earlier: []
+  later: {page: the-zimmermann-telegram, word: Woodrow Wilson}
+- name: Reinhard Scheer
+  who: German admiral, commander of the High Seas Fleet from January 1916, head of the naval command in October 1918
+  why: he takes the fleet out to Jutland and in August 1916, recalls the submarines and approves the last sortie
+  page: the-sussex
+  word: Reinhard Scheer
+  earlier:
+    - {page: war-at-sea-begins, why: "a note alone names him, as the source of a figure; he does nothing in the story"}
+    - {page: heligoland-bight, why: "the notes alone name him, as a source; he does nothing in the story"}
+    - {page: the-raid-on-the-english-coast, why: "the notes alone name him, as a source; he does nothing in the story"}
+  later: {page: the-fleets-sail, word: Reinhard Scheer}

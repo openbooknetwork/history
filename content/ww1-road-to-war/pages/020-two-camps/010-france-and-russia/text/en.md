@@ -4,7 +4,7 @@ The governments in [Paris](@paris-1907) and [St Petersburg](@st-petersburg-1907)
 
 France wants more. In August 1892 the two chiefs of staff, General Raoul de Boisdeffre and General Nikolai Obruchev, sign a military convention.\* If Germany, or Italy backed by Germany, attacks France, Russia will throw all her available forces against Germany. If Germany, or Austria-Hungary backed by Germany, attacks Russia, France will do the same. The convention plans to send 1,300,000 French and 700,000 or 800,000 Russian soldiers against Germany, so that it must fight in the east and the west at once. All its clauses are to stay absolutely secret.
 
-One clause reaches furthest. If any power of the Triple Alliance mobilises, France and Russia mobilise all their forces at once, without first agreeing to it.
+One clause reaches furthest. If any power of the Triple Alliance [mobilises](#mobilisation), France and Russia mobilise all their forces at once, without first agreeing to it.
 
 Signed only by soldiers, the convention does not yet bind the governments. On 4 January 1894 the last of a set of diplomatic notes is exchanged, and the convention binds both states. From that day France and Russia are allies, and Paris no longer stands alone against [Berlin](@berlin-1907) and [Vienna](@vienna-1907).
 

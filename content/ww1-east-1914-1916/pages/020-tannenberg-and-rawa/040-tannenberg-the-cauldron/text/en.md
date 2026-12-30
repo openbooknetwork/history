@@ -5,7 +5,7 @@ the two towns. From the north [August von Mackensen](@tannenberg-the-cauldron-ma
 Russian XIII Corps from the north.
 
 The Russian XV and XIII Corps, going back south through the thick woods between Hohenstein and Neidenburg, run
-into a German line. They are caught in a cauldron round [Frogenau](@frogenau), west of
+into a German line. They are caught in a [cauldron](#cauldron) round [Frogenau](@frogenau), west of
 Tannenberg, and shelled all day. Their men surrender, and long columns of prisoners fill the roads;
 two Russian corps commanders are taken, one that day and one the next. From the north the German 3rd Reserve
 Division breaks through the Russian lines and reaches [Muschaken](@muschaken), east of Neidenburg.

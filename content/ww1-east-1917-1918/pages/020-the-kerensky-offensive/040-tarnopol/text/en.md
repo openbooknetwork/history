@@ -1,6 +1,6 @@
 On 19 July 1917, some days late because of the rain, the Germans strike back in Galicia. They have planned the blow
 since June. The general in charge is Arnold von Winckler, and Hugo von Kathen leads the main thrust.\*\* Before dawn 600
-guns and 180 mortars open fire north of [Zborov](@zborov-break).\* In the morning the infantry, most of it German, goes
+guns and 180 [mortars](#trench-mortar) open fire north of [Zborov](@zborov-break).\* In the morning the infantry, most of it German, goes
 forward. By night there is a gap 20 km wide in the front of the Russian Eleventh Army.
 
 The Eleventh Army is the stronger side, but it goes back almost without a halt. Units argue over whether to obey, and

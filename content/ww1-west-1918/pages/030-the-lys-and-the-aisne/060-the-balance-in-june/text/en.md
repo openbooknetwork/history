@@ -6,4 +6,4 @@ General Foch now co-ordinates the allied armies. Every day another 5,000 to 10,0
 
 @image american-troops-arrive-1918
 
-A new enemy has also reached the German lines. Influenza is spreading through the armies, and it tends to reach the Germans after it has passed through the allied ranks. In June Ludendorff complains that the spirit of his troops is "already weakened by influenza". How much the illness weakens the German army is in doubt: it has been set beside bullets and shells as a cause of the offensives' failure, and it has also been passed over as of little weight.
+A new enemy has also reached the German lines. [Influenza](#spanish-flu) is spreading through the armies, and it tends to reach the Germans after it has passed through the allied ranks. In June Ludendorff complains that the spirit of his troops is "already weakened by influenza". How much the illness weakens the German army is in doubt: it has been set beside bullets and shells as a cause of the offensives' failure, and it has also been passed over as of little weight.

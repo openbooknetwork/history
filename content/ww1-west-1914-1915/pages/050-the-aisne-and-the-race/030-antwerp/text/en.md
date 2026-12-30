@@ -2,7 +2,7 @@ The Belgian army under King Albert I has stood in the fortress of [Antwerp](@ant
 
 On 28 September the guns open fire on the outer forts to the south. The forts are out of date, and the German guns outrange theirs. [Fort Sint-Katelijne-Waver](@fort-sint-katelijne-waver) is abandoned on the 29th. [Fort Walem](@fort-walem) falls on 2 October, and the Belgians go back behind the river Nete.
 
-Winston Churchill, head of the British Admiralty, arrives on the 3rd and agrees with the Belgian prime minister, Charles de Broqueville, that the defence will go on. A brigade of British marines is in the line at [Lier](@lier) on the 4th, but the next day the Germans cross the Nete below the town. Two naval brigades, mostly raw men, come when the outer line is already lost.
+Winston Churchill, head of the British Admiralty, arrives on the 3rd and agrees with the Belgian prime minister, Charles de Broqueville, that the defence will go on. A brigade of British marines is in the line at [Lier](@lier) on the 4th, but the next day the Germans cross the Nete below the town. Two [naval brigades](#naval-brigade), mostly raw men, come when the outer line is already lost.
 
 In the night of the 6th the Belgian field army starts west over the Scheldt, through a gap under 20 km wide between the Germans and the Dutch border. The Germans cross the Scheldt at [Schoonaarde](@schoonaarde) on the 7th, too late to close the gap. Belgian, French and British troops at [Ghent](@ghent) cover the retreat.
 

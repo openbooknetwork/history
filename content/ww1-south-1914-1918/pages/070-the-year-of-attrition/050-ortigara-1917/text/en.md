@@ -10,7 +10,7 @@ thrown back.
 
 @image mount-ortigara
 
-On 25 June Austro-Hungarian shock troops storm the summit, held by 11 Italian battalions, and the Italians lose all they
+On 25 June Austro-Hungarian [shock troops](#shock-troops) storm the summit, held by 11 Italian battalions, and the Italians lose all they
 have gained.\*\*
 
 The price is about 23,000 Italians killed and wounded. Many of them are mountain troops, the best Italy has, and about

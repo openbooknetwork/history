@@ -4,7 +4,7 @@ chief of staff Luigi Cadorna, is now the key to the whole line. Only 33 of the 6
 fight.\*\* But the pursuers are short of heavy guns and shells, and their railheads lie about 100 to 145 kilometres
 behind the front.
 
-Franz Conrad von Hötzendorf, once chief of the Austro-Hungarian General Staff, now leads the army group in the Tyrol.
+Franz Conrad von Hötzendorf, once chief of the Austro-Hungarian General Staff, now leads the [army group](#army-group) in the Tyrol.
 On 9 and 10 November its Austro-Hungarian Eleventh Army attacks on the Asiago plateau. It reaches the ruins of Asiago
 and stops on 16 November, after heavy losses and the first snow. On the lower Piave the attackers win only a small
 bridgehead at [Zenson](@zenson), on the night of 12 to 13 November.

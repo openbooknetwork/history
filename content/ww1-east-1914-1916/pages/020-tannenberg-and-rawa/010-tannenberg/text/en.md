@@ -16,7 +16,7 @@ The German Eighth Army has new leaders since its defeat at Gumbinnen: Paul von H
 Ludendorff is his chief of staff. Before they arrive, Max Hoffmann, a lieutenant colonel and the deputy chief of staff,
 has drawn up a plan, and they take it up. A thin screen stays before Rennenkampf, and the rest of the army turns
 against Samsonov: by one count, two divisions hold the First Army while eight go for the Second.\*\* The
-I Corps goes the long way round by train to Deutsch-Eylau, and the XVII Corps and the I Reserve Corps march south.
+I Corps goes the long way round by train to Deutsch-Eylau, and the XVII Corps and the I [Reserve Corps](#reserve-corps) march south.
 
 @image tannenberg-1914-hindenburg-ludendorff
 
@@ -24,7 +24,7 @@ The Russians send their orders by radio, often without a code. On 24 August Germ
 Army's messages, and the Germans learn where Samsonov's corps stand and where they mean to go.
 
 The fighting of the next five days takes place around Allenstein. But the battle takes the name of
-[Tannenberg](@tannenberg), about 30 km to the west, where the Teutonic Knights were beaten in 1410.\*\*\*
+[Tannenberg](@tannenberg), about 30 km to the west, where the [Teutonic Knights](#teutonic-knights) were beaten in 1410.\*\*\*
 
 ### Notes
 

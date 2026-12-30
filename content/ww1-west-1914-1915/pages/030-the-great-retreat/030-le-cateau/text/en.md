@@ -1,6 +1,6 @@
 In the early hours of 26 August Sir Horace Smith-Dorrien learns that the Germans are close and that many of his men are only now coming in. His British II Corps has orders to go on with the retreat, but it cannot get away before daylight. He decides to stand, hit the enemy hard and then march on.
 
-West of [Le Cateau](@le-cateau) his three divisions take up a line on a low ridge. On the right many field guns stand on the open slope, some only 200 to 400 yards behind the infantry. Alexander von Kluck’s German First Army has far more men near, but by one account he brings only two infantry and three cavalry divisions into the fight. At [Cambrai](@cambrai), on the British left, French troops keep another German corps busy.
+West of [Le Cateau](@le-cateau) his three divisions take up a line on a low ridge. On the right many [field guns](#field-gun) stand on the open slope, some only 200 to 400 yards behind the infantry. Alexander von Kluck’s German First Army has far more men near, but by one account he brings only two infantry and three cavalry divisions into the fight. At [Cambrai](@cambrai), on the British left, French troops keep another German corps busy.
 
 @image le-cateau-smith-dorrien
 

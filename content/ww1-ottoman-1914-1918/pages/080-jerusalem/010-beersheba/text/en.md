@@ -1,4 +1,4 @@
-The Ottoman army has held the British at [Gaza](@gaza-late-1917) twice in spring 1917. Since the end of June General Edmund Allenby has led the British army in Egypt and Palestine. He faces a new command, the Yildirim ("lightning") Army Group under the German general Erich von Falkenhayn. It was formed to win back Baghdad, but at the end of September it is sent to Palestine, where the threat is nearer. In the same days the British in Iraq take Ramadi, on the Euphrates, with its commander, Ahmed Bey, and 3,456 prisoners.
+The Ottoman army has held the British at [Gaza](@gaza-late-1917) twice in spring 1917. Since the end of June General [Edmund Allenby](#edmund-allenby) has led the British army in Egypt and Palestine. He faces a new command, the Yildirim ("lightning") [Army Group](#army-group) under the German general Erich von Falkenhayn. It was formed to win back Baghdad, but at the end of September it is sent to Palestine, where the threat is nearer. In the same days the British in Iraq take Ramadi, on the Euphrates, with its commander, Ahmed Bey, and 3,456 prisoners.
 
 @image falkenhayn-palestine-1917
 

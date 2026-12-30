@@ -1,9 +1,9 @@
-A ban is the governor of Croatia under the king of Hungary, the crown's representative in the land. The title is
-old: the bans of Croatia are named from the 14th century, and in 1444 the ban Francis Thalléczy rides among the
-king's banners in the battle at Varna.
+A ban is the governor of Croatia under the king of Hungary, the crown's representative in the land. The king appoints
+him, and most bans are Croatian nobles.
 
 @image ban-of-croatia-portrait
 
-The ban leads the lords and troops of Croatia in war. At Mohács in 1526 the ban Ferenc Batthyány commands the
-horsemen on the right of the Hungarian line. Nikola Zrinski is ban of Croatia from 1542 to 1556, and gives up the
-post because he has too little to defend the land with.
+The title is older than the tie with Hungary: a ban is known in Croatia in the 10th century. Once the kings of Hungary
+rule Croatia too, from 1102, the ban governs there in their name. He leads the sabor, the assembly of the land, and
+commands the lords and troops of Croatia in war. The office lasts into the 20th century, by then as the head of
+Croatia's own government.

@@ -1,6 +1,6 @@
 Britain wants to guard the oil works at [Abadan](@abadan), near the head of the Persian Gulf. Indian Expeditionary Force D, a force of British and Indian troops sent from India, waits at Bahrain from 23 October 1914.
 
-Britain declares war on the Ottoman Empire on 5 November. The next day the sloop *Odin* silences the Ottoman guns at [Fao](@fao), at the mouth of the river that leads up to Basra, and about 600 troops land without a fight. Brigadier General Walter Delamain takes his brigade up the river past the oil works. By 10 November it has a camp at Sanniya, on the Ottoman bank.
+Britain declares war on the Ottoman Empire on 5 November. The next day the [sloop](#sloop) *Odin* silences the Ottoman guns at [Fao](@fao), at the mouth of the river that leads up to Basra, and about 600 troops land without a fight. Brigadier General Walter Delamain takes his brigade up the river past the oil works. By 10 November it has a camp at Sanniya, on the Ottoman bank.
 
 The Ottoman army in Mesopotamia (now Iraq) is small. Its attack on the camp, before dawn on 11 November, is driven off, and on the 15th Delamain beats an Ottoman force at [Saihan](@saihan). Lieutenant General Arthur Barrett now commands, with more troops. The main Ottoman position lies by an old mud fort near [Sahil](@sahil), and he attacks it on the 17th. Two brigades advance over open ground that heavy rain has turned to mud. The fort falls soon after 1 p.m., but the same mud stops the pursuit.
 

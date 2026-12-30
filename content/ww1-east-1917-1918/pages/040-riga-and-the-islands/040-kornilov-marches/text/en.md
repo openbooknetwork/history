@@ -6,7 +6,7 @@ General Alexander Krymov commands the march. At the news of a rising by the Bols
 
 Kerensky accuses Kornilov of plotting against his government, and dismisses him by telegram. Kornilov refuses to go, and General Vladislav Klembovsky of the Northern Front refuses to take his place. On 10 September Kornilov appeals to the army and the people.
 
-Railwaymen answer the Soviet's call: Kornilov's trains stand still, and his supporters' messages do not get through. At the head of the march is the Caucasian Native Division, the "Wild Division". Its first men leave their trains near [Pavlovsk](@pavlovsk-sept-1917), about 27 km south of Petrograd. They make friends with the soldiers sent out against them.
+Railwaymen answer the Soviet's call: Kornilov's trains stand still, and his supporters' messages do not get through. At the head of the march is the [Caucasian Native Division](#caucasian-native-division), the "Wild Division". Its first men leave their trains near [Pavlovsk](@pavlovsk-sept-1917), about 27 km south of Petrograd. They make friends with the soldiers sent out against them.
 
 @image wild-division-1917
 

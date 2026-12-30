@@ -1,6 +1,6 @@
 Early on 15 July the Germans attack on both sides of [Reims](@reims).
 
-East of the city the First and Third Armies of [Mudra and Einem](@across-the-marne-mudra-einem) cross the French forward zone with little trouble, for it is almost empty. Four to five km behind it, out of reach of the German field guns, stands the main line of [Gouraud's](@across-the-marne-gouraud) Fourth Army. There the attack stops. On 16 July the Germans try again, and nowhere do they break the main line.
+East of the city the First and Third Armies of [Mudra and Einem](@across-the-marne-mudra-einem) cross the French forward zone with little trouble, for it is almost empty. Four to five km behind it, out of reach of the German [field guns](#field-gun), stands the main line of [Gouraud's](@across-the-marne-gouraud) Fourth Army. There the attack stops. On 16 July the Germans try again, and nowhere do they break the main line.
 
 West of the city [Boehn's](@across-the-marne-boehn) Seventh Army goes over the Marne. Under fire its engineers throw bridges across at 12 points, and seven divisions get over the river. By the evening the Germans hold a bridgehead on either side of [Dormans](@dormans), about 14 km wide and 6 km deep.
 

@@ -1,0 +1,11 @@
+Philippe Pétain became a national hero of France for his defence of Verdun in 1916, and he commanded the French armies from 1917 to the end of the First World War. In 1940 he took power after the French defeat and led the Vichy regime, which worked with Nazi Germany.
+
+@image philippe-petain-portrait
+
+Pétain was born on 24 April 1856 into a farming family at Cauchy-à-la-Tour, in northern France. He entered the officers' academy of Saint-Cyr in 1876. From 1901 he taught infantry tactics at the staff college. The army believed in attack at any price, but he taught that firepower decided battles, and this slowed his career. In 1914 he was still a colonel and close to retirement.
+
+The war raised him from a brigade to an army in less than a year. In February 1916 Joseph Joffre sent him to Verdun. He manned the forts again, brought up guns, kept lorries moving along the one safe road, and relieved his divisions often. The front held. In May he rose to command the army group, and Robert Nivelle took over the army at Verdun. In May 1917, after Nivelle's great offensive had failed and mutinies had broken out, Pétain replaced him as commander-in-chief. He stopped the large attacks and gave the men more rest and leave. Some mutineers were shot, but most of the death sentences were not carried out.
+
+Pétain was made a marshal of France at the end of 1918 and shaped its army for years. In 1925 he led the campaign against the Rif rebels in Morocco, and in 1934 he was briefly minister of war. In June 1940, as the Germans overran France, he became head of the government and asked for an armistice. On 10 July parliament, meeting at Vichy, gave him full powers, and he ended the Third Republic.
+
+In October 1940 he met Hitler and chose collaboration. That month he also signed laws against the Jews. Foreign Jews were interned, and many were later deported by the Germans. He stayed in office after German troops occupied the south in November 1942. In 1944 the retreating Germans took him out of France. A French court sentenced him to death for treason in August 1945, but Charles de Gaulle changed the sentence to prison for life. Pétain died on the Île d'Yeu, off the Atlantic coast, on 23 July 1951.

@@ -1517,3 +1517,68 @@ def test_a_translation_with_cloudflare_needs_the_account_in_the_launchers_shell_
     with pytest.raises(SystemExit, match="is no id of a Cloudflare account"):
         launcher.translation_of(typed(), {"CLOUDFLARE_ACCOUNT_ID": "someoneelse"}, "a-story")
     assert launcher.translation_of(typed(source="claude"), {}, "a-story").source == "claude"
+
+
+def a_list(work="ACTION_REQUIRED", review="ACTION_REQUIRED", plan="BLOCKED"):
+    return {key: {"status": status, "signal_message": key} for key, status in
+            (("write-events-1", work), ("review-part-1", review), ("write-stories-1", plan),
+             ("rule-declined-1", "BLOCKED"))}
+
+
+# a surveyor, the historian of its list, the planner two steps behind, and the overseer
+LISTS = [
+    {"key": "write-events-1", "groups": ["surveyor"], "agent_name": "surveyor-west", "dependencies": []},
+    {"key": "review-part-1", "groups": ["collection-historian"], "agent_name": "collection-historian-west",
+     "dependencies": [{"key": "write-events-1"}]},
+    {"key": "write-stories-1", "groups": ["collection-planner"], "agent_name": "collection-planner",
+     "dependencies": [{"key": "review-part-1"}]},
+    {"key": "rule-declined-1", "groups": ["overseer"], "agent_name": "overseer",
+     "dependencies": [{"key": "review-part-1"}]},
+]
+
+
+def at_lists(workflow, *checks, elsewhere=None, local=None):
+    """The agents at work after the rounds, none of which ends."""
+    one = a_winslow(list(checks), roster=LISTS)
+    one.workflow = workflow
+    if elsewhere:
+        local.ps = f"claude -p collection: a-war\\012winslow session: s-1\\012agent name: {elsewhere}\\012\\012Read\n"
+    for _ in checks:
+        assert asyncio.run(one.round()) is True
+    return one
+
+
+@pytest.mark.parametrize("workflow, both", [("collection", False), ("briefs", False), ("build", True)])
+def test_no_agent_of_a_collection_reads_a_list_its_writer_is_still_at(local, workflow, both):
+    # the list stands and its task is complete, and the surveyor goes on writing
+    one = at_lists(workflow, a_list(review="BLOCKED"), a_list(work="COMPLETED"))
+    assert ("collection-historian-west" in one.agents) is both
+    if both:
+        return
+    one.agents["surveyor-west"].process.returncode = 0
+    assert asyncio.run(one.round()) is True and not one.agents, "the check of this round is older than the last save"
+    asyncio.run(one.round())
+    assert list(one.agents) == ["collection-historian-west"] and one.tried["collection-historian-west"] == 1
+
+
+@pytest.mark.parametrize("first, then", [
+    (a_list(work="COMPLETED"), a_list(review="COMPLETED")),                                 # a reviewer that fixes
+    (a_list("COMPLETED", "COMPLETED", "ACTION_REQUIRED"), a_list(review="COMPLETED")),      # two steps away
+])
+def test_no_writer_of_a_collection_is_started_while_an_agent_behind_it_works(local, first, then):
+    one = at_lists("collection", first, then)
+    assert len(one.agents) == 1 and "surveyor-west" not in one.agents
+
+
+def test_two_agents_that_one_round_asks_for_do_not_start_together(local):
+    assert list(at_lists("collection", a_list()).agents) == ["surveyor-west"]
+
+
+def test_an_agent_of_a_launcher_before_holds_its_reader_too(local):
+    one = at_lists("collection", a_list(work="COMPLETED"), elsewhere="surveyor-west", local=local)
+    assert not one.agents
+
+
+def test_the_overseer_holds_nobody_and_waits_for_nobody(local):
+    ruling = {**a_list("COMPLETED"), "rule-declined-1": asked("1 declined failure has no ruling")}
+    assert set(at_lists("collection", ruling).agents) == {"collection-historian-west", "overseer"}

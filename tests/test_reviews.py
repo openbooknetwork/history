@@ -749,3 +749,15 @@ def test_a_seats_prompt_passes_a_section_only_where_changed_says_nothing_changed
     assert "no `changed`: nothing changed" not in text
     full = next(line for line in text.splitlines() if "no `changed` at all" in line)
     assert "whole section" in full and reviews.NOT_KNOWN.split(", ")[1] in full
+
+
+def test_failures_too_long_for_a_signal_give_way_to_their_file():
+    """In every workflow: a producer with more failures than a signal holds is asked for them by their file."""
+    from story.task import fits, pointed
+    short = {"instructions": "read this", "failures": {"check-texts-1": [{"says": "A date."}]}}
+    assert pointed(short, {}) == short
+    many = {**short, "failures": {**short["failures"], "edit-story-1": [{"says": "x" * 500}] * 90}}
+    assert not fits(many)
+    found = pointed(many, {"edit-story-1": "reviews/round-2.yaml"})
+    assert fits(found) and found["failures"]["check-texts-1"] == [{"says": "A date."}]
+    assert "reviews/round-2.yaml" in found["failures"]["edit-story-1"] and found["instructions"] == "read this"

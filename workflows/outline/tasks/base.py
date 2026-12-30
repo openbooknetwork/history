@@ -2,10 +2,10 @@
 
 from functools import cached_property
 
+from story.sources import Sources
 from story.task import StoryTask
 
 from ..sourcemap import SourceMap
-from ..sources import Sources
 
 
 class OutlineTask(StoryTask):

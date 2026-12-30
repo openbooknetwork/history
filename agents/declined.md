@@ -1,6 +1,6 @@
 # Ruling on a declined failure
 
-For the overseer, on the task `rule-declined` of `pre-plan`, `plan` and `build`.
+For the overseer, on the task `rule-declined` of `pre-plan`, `plan`, `build`, `collection` and `briefs`.
 
 A producer that finds a reviewer's failure wrong leaves its work as it is, adds a `reply` to the failure and sets
 `actioned: true` in the reviewer's file, as point 5 of `agents/making.md` says. Winslow then blocks the producer
@@ -54,6 +54,17 @@ uv run python -m story.tools.rule_declined <story> <file> <<'EOF'
   reason: "The plan names no stage for the page."
 EOF
 ```
+
+For a collection, `--collection <collection>` stands in the place of `<story>`, and the lines go to
+`collections/.plan/<collection>/decisions.md`:
+
+```
+uv run python -m story.tools.rule_declined --collection <collection> <file> <<'EOF'
+```
+
+The owner's own change, a failure with the key `owner`, is always upheld. In `collection` and `briefs`, `for: plan` is
+of no use. Where a reply says that the planner let the list stand, read the planner's `reason` in the story's
+`corrections.yaml`: `drop` where it holds. Where it says that the story needs a split, rule `wait` with `for: person`.
 
 The tool changes the review file, writes a line for each ruling to `content/<story>/.plan/decisions.md`, and prints
 the state the pair should now have. It refuses a call it cannot carry out whole, and says why. Never edit a review

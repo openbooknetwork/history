@@ -5,6 +5,7 @@ from functools import cached_property
 from pathlib import Path
 
 from winslow import Producer, Reviewer, Task
+from winslow.conf import settings
 from winslow.exceptions import MisconfigurationError, signal_context
 
 from . import changes
@@ -51,6 +52,29 @@ def within_limit(own, context):
         longest = max(own, key=lambda key: size(own[key]))
         del own[longest]
         left.append(f"`{longest}`")
+    return cut()
+
+
+def pointed(context, reviews):
+    """The context of a producer's signal with its failures as far as they fit. Where they do not, the longest list
+    gives way to the path of its file, by `reviews`, then the next longest: Winslow refuses a context that is too
+    long with an error of the task that has no message, and then nobody is asked."""
+    failures = context.get("failures")
+    if not isinstance(failures, dict):
+        return context
+    failures = dict(failures)
+
+    def cut():
+        return {**context, "failures": failures}
+
+    # half of a signal is left to the task's own keys, its instructions among them
+    while size(failures) > settings.SIGNAL_CONTEXT_SIZE_BYTES // 2 or not fits(cut()):
+        lists = [key for key, found in failures.items() if isinstance(found, list) and found]
+        if not lists:
+            break
+        longest = max(lists, key=lambda key: size(failures[key]))
+        failures[longest] = (f"{len(failures[longest])} failures, too long for a signal: read `failures` in "
+                             f"{reviews.get(longest, 'the last file of this reviewer')}")
     return cut()
 
 
@@ -127,21 +151,23 @@ class StoryTask(Task):
     def with_agent_context(self, context):
         """The context of a signal, with the task's own keys under it. A context that cannot be read is said in
         `context_error`, so a broken file never hides the status."""
+        context = context or {}
         try:
             own = self.agent_context()
             # a producer that leaves its work as it is sets `actioned` in a reviewer's last file
             reviews = producer_reviews(self) if isinstance(self, Producer) else {}
+            context = pointed(context, reviews)
             # a reviewer's change named wrong wakes every reviewer, itself first, so each signal gives the right line
             retype = wrong_changes(self) if isinstance(self, Reviewer) else {}
             # a fix with no `after` leaves the reviewer in review, where no success constraint runs: each signal says it
             held = unchecked(self) if isinstance(self, Reviewer) else {}
             # a producer hears the failures of a review before its validations: that signal carries their lines too
-            lacks = validation_lacks(self) if "failures" in (context or {}) and "lacks" not in context else {}
+            lacks = validation_lacks(self) if "failures" in context and "lacks" not in context else {}
             own = {**own, **({"reviews": reviews} if reviews else {}), **({"retype": retype} if retype else {}),
                    **({"unchecked": held} if held else {}), **lacks}
         except Exception as error:  # noqa: BLE001 - any fault of a file the context reads
             own = {"context_error": f"{type(error).__name__}: {error}"}
-        return within_limit(own, context or {})
+        return within_limit(own, pointed(context, {}))
 
     # Winslow keeps an override of the signals legal, and its _if forms and the review mixins call these.
     def block(self, msg, context=None):

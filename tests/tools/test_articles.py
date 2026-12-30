@@ -5,7 +5,7 @@ kept: a date, a ship or a foreign word is written as one, and the text without i
 from story.articles import NO_OPENING, NOT_FETCHED, Articles, facts, opening, title_of
 from story.disk import addresses
 from story.tools import articles as tool
-from workflows.outline.sources import Sources
+from story.sources import Sources
 
 PERSON = """{{Short description|German admiral (1863–1928)}}
 {{Use dmy dates|date=May 2020}}

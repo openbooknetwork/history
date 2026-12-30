@@ -1819,7 +1819,7 @@ def walled(monkeypatch, fetched):
 
             def page(address):
                 fetched.append(address)
-                return wall.encode()
+                return wall.encode(), "text/html"
 
             monkeypatch.setattr(module, "page", page)
             monkeypatch.setattr(module, "PAUSE", 0)

@@ -119,7 +119,11 @@ class SelfChecked(Constraint):
 # its list: a rejection in a success list fails a task, and the launcher starts no agent for a failed task; a call
 # for action in a checkability list is an error of the task.
 
-MANY = {"page-list": "the page lists", "claims": "the claims", "plan": "the plans", "battle-plan": "the battle plans"}
+MANY = {"page-list": "the page lists", "claims": "the claims", "plan": "the plans", "battle-plan": "the battle plans",
+        "overviews": "the lists of overviews", "events": "the lists of events", "draft": "the drafts",
+        "brief-sources": "the lists of sources", "corrections": "the corrections"}
+# What the files of a validation are counted in, by the parameter that tells them apart.
+OF = {"battle": "battles", "part": "parts", "member": "stories"}
 FEW = 5  # the lines a reader's signal carries of a file that does not stand
 
 
@@ -140,7 +144,7 @@ def from_root(file):
 def found_for(task, name):
     """What a validation finds for a task: for the task's own section or battle where it has one, else for each
     section, or each battle with phases, of the story."""
-    per, section = rules.VALIDATIONS[name].per, getattr(task, "section", None)
+    per, section = rules.named(name).per, getattr(task, "section", None)
     if not set(per) - {key for key in per if getattr(task, key, None)}:
         return [rules.run(name, task.story, **{key: getattr(task, key) for key in per})]
     return rules.each(name, task.story, section)
@@ -211,7 +215,8 @@ class Stands(Constraint):
         found = [each for each in found_for(task, self.validation) if each.faults]
         lines = [line for each in found for line in each.lines]
         if lines:
-            of = "sections" if "battle" not in rules.VALIDATIONS[self.validation].per else "battles"
+            per = rules.named(self.validation).per
+            of = next((many for key, many in OF.items() if key in per), "sections")
             says = found[0].says if len(found) == 1 else f"{MANY[self.validation]} of {len(found)} {of}"
             # the lines are another agent's to clear: the first few say what the reader waits for
             context = {"lacks": first(lines, 40 if task.populate_missing_context else FEW)}
@@ -221,7 +226,7 @@ class Stands(Constraint):
 
 
 def _made(base, name, ending):
-    if name not in rules.VALIDATIONS:
+    if name not in rules.VALIDATIONS and name not in rules.COLLECTION:
         raise KeyError(f"no validation of story.rules is named {name}")
     title = "".join(part.title() for part in name.split("-"))
     return type(f"{title}{ending}", (base,), {"validation": name, "__doc__": base.__doc__, "__module__": __name__})

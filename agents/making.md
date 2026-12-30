@@ -13,12 +13,12 @@ a glossary's entries.
 4. Where a review failed, the context gives the failures under `failures`, by reviewer. Put each right in your work,
    where your task's file says, never in the review file. Winslow sees the change and asks every reviewer again.
 5. Where your work is right as it stands, leave it. In that reviewer's file, named under `reviews`, add `reply` to the
-   failure, with the reason, and set `actioned: true`. Change nothing else there. In `pre-plan`, `plan` and `build`
-   the overseer rules on it, as `agents/declined.md` says. In any other workflow, such as `outline` and the
-   glossary, a person decides, and your task waits for that person. The overseer drops the failure, and the failure
-   is gone. Or it upholds it, and the failure comes back to you with `ruling: uphold` and the `reason`. A failure
-   that carries a `ruling` is settled: put it right, and do not answer it again. Where the overseer lets a failure
-   wait, your task stays `BLOCKED` and nothing is asked of you.
+   failure, with the reason, and set `actioned: true`. Change nothing else there. In `pre-plan`, `plan`, `build`,
+   `collection` and `briefs` the overseer rules on it, as `agents/declined.md` says. In any other workflow, such as
+   `outline` and the glossary, a person decides, and your task waits for that person. The overseer drops the failure,
+   and the failure is gone. Or it upholds it, and the failure comes back to you with `ruling: uphold` and the
+   `reason`. A failure that carries a `ruling` is settled: put it right, and do not answer it again. Where the
+   overseer lets a failure wait, your task stays `BLOCKED` and nothing is asked of you.
 6. Where the task is blocked at the limit of reviews, set nothing. A person resolves it.
 7. **An ask.** Some lines hold your file against an earlier file that another agent owns. The context lists them
    under `ask.lines`, each with its key under `line` and the role that owns the earlier file under `to`. Read the

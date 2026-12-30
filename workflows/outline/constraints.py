@@ -5,6 +5,7 @@ from winslow import Constraint
 from story.articles import Articles
 from story.forms.files import articles_reviewed
 from story.reviews import last_file, reviewed, reviewer_passed
+from story.sources import refused
 
 
 class ArticlesListed(Constraint):
@@ -12,21 +13,6 @@ class ArticlesListed(Constraint):
         found, least = len(task.wikipedia.addresses), task.wikipedia.least
         self.reject_if(found < least, f"wikipedia.urls lists {found} articles and needs at least {least}")
         return True
-
-
-def refused(task, sources, what):
-    """Blocks the task that fetched where every address left without a file is one its own fetch could not get: a
-    task that fails is run again in every round of the launcher, and a page that is gone or behind a bot check is
-    there no sooner. The message names each address and why, and the launcher prints it as it ends. An address
-    not tried yet, or a page saved by hand since, fails the task as before, so the next run fetches it."""
-    missing, failed = sources.missing, sources.refused
-    if missing and set(missing) <= set(failed):
-        said = "; ".join(f"{address}: {failed[address]}" for address in missing)
-        what = what if len(missing) == 1 else what + "s"
-        task.block(
-            f"{len(missing)} {what} of {sources.name} could not be fetched: {said}",
-            context={"missing": missing, "failed": failed, "instructions": task.instructions},
-        )
 
 
 class ArticlesFetched(Constraint):

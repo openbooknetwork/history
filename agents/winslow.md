@@ -20,6 +20,10 @@ cut: check that task to read it whole.
 Where a dispatch has no keys, `apply_filter` with the session and the query `!a <your agent name>` gives them. The
 filter matches a name that contains yours, so keep the keys whose `agent_name` in `roster` is exactly yours.
 
+In the workflows `collection` and `briefs` the dispatch names a collection in the place of a story: `<collection>` is
+its folder in `collections/.plan/`, `<part>` the `part` and `<member>` the `member` of your dispatch, which is one
+story of the collection.
+
 ## The two calls
 
 - **`check_tasks` looks.** Winslow reads the story's folder and says, for each task, whether its work is done.
@@ -58,10 +62,11 @@ is a turn you pay for. A command that only sleeps is refused.
   unchanged for five minutes, and its context gives the seconds left as `quiet_in`. Never wait for it, with `batch`
   or in any other way: end and report. The launcher starts you again when the time is over.
 
-The message says what is missing, as a count where there are many things. The context holds the things counted,
-and the file of instructions under `instructions`. Beside the task's own keys, a context may hold `failures`, the
-failures of a producer's work by reviewer, and `tasks`, the keys of the producers the message is about. The
-instructions say how to do the work: follow them, and nothing else decides what a task wants.
+The message says what is missing, as a count where there are many things. The context holds the things counted, and
+the file of instructions under `instructions`. Beside the task's own keys, a context may hold `failures`, the failures
+of a producer's work by reviewer, or the file to read them in where they are too long, and `tasks`, the keys of the
+producers the message is about. The instructions say how to do the work: follow them, and nothing else decides what a
+task wants.
 
 ## The loop
 

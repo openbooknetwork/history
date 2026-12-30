@@ -44,3 +44,9 @@ content/**/.plan/run/*.log
 # Never a home of CLOUDFLARE_TRANSLATION_TOKEN: the token is read from the environment of the Winslow server
 # alone. The line stays so that a file a person makes by old habit cannot reach git.
 .env
+
+# What a collection is planned from, fetched from its lists of addresses
+collections/.plan/*/sources/.*/
+collections/.plan/*/stories/*/.sources/
+# A list or a draft that is still being written
+collections/.plan/**/.*.new.yaml

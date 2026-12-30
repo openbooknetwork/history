@@ -44,8 +44,8 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 
 ## Your own change in the plan and the pre-plan
 
-For a reviewer of `plan` or `pre-plan` that changed a producer's work in this round. Do these steps after your last
-edit of that work, before you write the round.
+For a reviewer of `plan`, `pre-plan`, `collection` or `briefs` that changed a producer's work in this round. Do these
+steps after your last edit of that work, before you write the round.
 
 6. Check your change yourself, now: once you name it, Winslow asks you for no new round on it. Read each entry you
    changed, whole, in the file as it now stands. Set each date, figure and name you put in beside the quote of its
@@ -58,6 +58,12 @@ edit of that work, before you write the round.
    uv run python -m story.fingerprint <story> plan <section>
    uv run python -m story.fingerprint <story> battle-plan <section> <battle>
    uv run python -m story.fingerprint <story> map-design
+   ```
+
+   In `collection` and `briefs` the work is `events <part>`, `stories` or `draft <story>`:
+
+   ```
+   uv run python -m story.fingerprint --collection <collection> draft <story>
    ```
 
 8. Write what the line prints as `after` in that producer's file of your round, in double quotes. Write `after` only

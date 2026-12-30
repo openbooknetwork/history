@@ -7,6 +7,9 @@ rules of a task. This file adds what holds for this repository alone.
 ## Layout
 
 - One folder for each workflow, in the order a story runs them: `outline/`, `pre_plan/`, `plan/`, `build/`.
+  Before them stand `collection/` and `briefs/`, which plan many stories at once: from a subject to a reviewed brief
+  for each story, which `outline` takes. Their option is `collection`, a folder of `collections/.plan/`, and what they
+  share is in `story/tasks/collection.py`.
   Then `glossary/`, which is run on a finished story and is no part of building one. Its tasks are the package
   `sozluk`'s, which every book shares: each task here names sozluk's abstract task and this book's base, and keeps
   beside it only what this book does its own way. It has two chains, the story's terms and its people, and the
@@ -23,8 +26,7 @@ rules of a task. This file adds what holds for this repository alone.
 - `tasks/base.py`, where a workflow has one, holds what every task of the workflow has, such as the story's
   folder.
 - `constraints.py`, where a workflow has one, holds the rules that two or more tasks share.
-- A class or a function that reads the story's folder sits beside these, in a file of its own: `sources.py`,
-  `sourcemap.py`.
+- A class or a function that reads the story's folder sits beside these, in a file of its own: `sourcemap.py`.
 - What two workflows share is in the package `story/` at the root of the repository, imported by its name:
   `from story.brief import Brief`. A workflow cannot import from another workflow.
 - A task two workflows do in the same way is an abstract class of `story/tasks/`: `FindImagesTask` of
@@ -48,9 +50,9 @@ the count alone.
 
 ## The validation of a file
 
-Each file of `outline`, `pre-plan` and `plan` has a validation in `story/rules/`: its form, and its rules against
-the files before it. No task runs a validation. A task holds it as a constraint, which `story/constraints.py` makes
-from the validation's name:
+Each file of `outline`, `pre-plan` and `plan`, and of a collection's plan, has a validation in `story/rules/`: its
+form, and its rules against the files before it. No task runs a validation. A task holds it as a constraint, which
+`story/constraints.py` makes from the validation's name:
 
 - `success_constraints = validated("page-list")` on the task that writes the file. It asks the task's agent for
   action, with the lines under `lacks`, and never fails the task: the launcher starts an agent for

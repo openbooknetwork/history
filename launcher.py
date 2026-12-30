@@ -5,6 +5,7 @@ own, which ends when its work is done. Run from the root of the repository, with
     uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--most 8] [--dry-run]
                               [--images later] [--note <line>] [--rulings <line>] [--starts 6]
+    uv run python launcher.py <collection|briefs> <collection> [--session <id>] [--starts 6]
     uv run python launcher.py translation <story> --source <source> --languages <code> [<code> ...]
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
@@ -36,6 +37,9 @@ session's own workflow folder, which the launcher reads from the manifest Winslo
 
 `--images later` starts a build that finds no image: its pages keep their placeholders, and a later build of the
 story without it finds them. It is an option of the `build` workflow alone, and every agent's dispatch says so.
+
+In `collection` and `briefs` no agent starts while another works on a task that its own task rests on, or the reverse:
+the two would read and write one list. It waits for that agent to end, and nothing is counted against it.
 
 The workflow `translation` (the package lisan) has a stop that this launcher holds its part of: when a model writes
 the texts and the day's budget is used up, nothing starts and nothing takes the work over. For that workflow alone
@@ -257,6 +261,21 @@ def held_entries(root, story, languages):
         return [f"held back: the entries cannot be read: {error}"]
 
 
+def resting(tasks):
+    """The keys of every task each task of a roster rests on, by its key: its dependencies, theirs, and so on."""
+    direct = {key: {dep["key"] for dep in task.get("dependencies") or []} & set(tasks) for key, task in tasks.items()}
+    found = {}
+    for key in tasks:
+        below, ahead = set(), list(direct[key])
+        while ahead:
+            one = ahead.pop()
+            if one not in below:
+                below.add(one)
+                ahead += direct[one]
+        found[key] = below
+    return found
+
+
 class Launcher:
     def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None, starts=STARTS,
                  translation=None):
@@ -293,6 +312,8 @@ class Launcher:
         # a reason to go on since: the next such end asks no more, so a task that is free at the second ask and
         # held again at each first one cannot keep the launcher alive
         self.again = False
+        # every task a task rests on, by key, as the roster gives them: a session's tasks do not change
+        self.rests = {}
 
     def reasons(self, answers):
         return reasons(answers, strict=self.translation is not None)
@@ -328,6 +349,23 @@ class Launcher:
                            for other in others)
         return False
 
+    def shares_work(self, name, asks, tasks, ended=()):
+        """True for an agent of a collection whose asking task rests on a task of an agent at work, or the other way
+        round, at any distance: the two read and write the same lists. A task is complete as soon as its file stands,
+        also a file its agent goes on writing, so a complete task does not say that its agent is done. An agent that
+        `ended` in this round counts as at work, since the check of the round is older than its last change. The
+        overseer rules on review files and is held by nobody."""
+        if self.workflow not in OF_COLLECTION or name == "overseer":
+            return False
+        if not self.rests:
+            self.rests = resting(tasks)
+        mine = {key for key, *_ in asks}
+        below = set().union(*(self.rests[key] for key in mine))
+        others = {task["agent_name"] for key, task in tasks.items() if key in below or self.rests[key] & mine}
+        others -= {None, name, "overseer"}
+        # `ps` is asked last and once: the reader of a collection rests on the agents of every story
+        return bool(others & {*self.agents, *ended}) or bool(others) and self.any_elsewhere(others)
+
     async def batch(self, tool, keys):
         """Submits a check or run batch and returns each task's outcome, by key."""
         ack = json.loads(text(await self.call(tool, session_id=self.session, keys=keys)))
@@ -350,7 +388,7 @@ class Launcher:
             # Winslow names a workflow with hyphens, `pre-plan`, where its folder has an underscore, `pre_plan`:
             # either spelling starts it
             same = str(manifest.get("workflow_class")).replace("_", "-") == self.workflow.replace("_", "-")
-            if same and values.get("story") == self.story:
+            if same and values.get(option_of(self.workflow)) == self.story:
                 self.folder = manifest.get("workflow_namespace")
         return self.folder
 
@@ -359,7 +397,8 @@ class Launcher:
         tasks, and what Winslow asked of those that ask, as the check at the time `at` gave it."""
         role = (task.get("groups") or [name])[0]
         params = "".join(f"\n{key}: \"{value}\"" for key, value in (task.get("parameters") or {}).items())
-        dispatch = f"story: {self.story}\nwinslow session: {self.session}\nagent name: {name}{params}"
+        dispatch = f"{option_of(self.workflow)}: {self.story}\nwinslow session: {self.session}"
+        dispatch += f"\nagent name: {name}{params}"
         dispatch += "\n\nRead `agents/winslow.md` in full: it says how you find your tasks, what each one wants, and " \
                     "when you are done."
         dispatch += f"\n\n{asks_block(keys, asks, at)}"
@@ -427,11 +466,14 @@ class Launcher:
     def running_elsewhere(self, name):
         """True when an agent of this name and session runs that this launcher did not start: one a launcher
         before it started, which goes on after that launcher ends."""
-        agent = f"agent name: {name}"
+        return self.any_elsewhere([name])
+
+    def any_elsewhere(self, names):
+        """True when `running_elsewhere` holds for one of the names, with one look at the processes."""
         # the name is in the dispatch's first paragraph, up to the first blank line: a context after it can hold
         # the same words
         heads = [line.split("\n\n")[0] + "\n" for line in self.running()]
-        return any(f"{agent}\n" in head or f"{agent} " in head for head in heads)
+        return any(f"agent name: {name}{end}" in head for name in names for head in heads for end in "\n ")
 
     def role_at_work(self, role):
         """True when an agent of this role and session runs: its name is the role, or the role and a hyphen."""
@@ -532,7 +574,7 @@ class Launcher:
             # an agent that ended in this round may have worked after the check: its asks wait for the next check
             if name in self.agents or name in ended or self.running_elsewhere(name):
                 continue
-            if self.waits_for_its_translator(name):
+            if self.waits_for_its_translator(name) or self.shares_work(name, asks, tasks, ended):
                 continue
             # at the limit, the agent waits for a later round: nothing is counted against it
             if self.most and len(self.agents) >= self.most and not self.dry:
@@ -749,13 +791,22 @@ def kinds_refused(workflow, story, kinds, session=None):
     return None
 
 
+# The workflows of a collection, whose one option names it. Every other workflow has the option `story`.
+OF_COLLECTION = ("collection", "briefs")
+
+
+def option_of(workflow):
+    """The option of a workflow that says what it works on."""
+    return "collection" if workflow in OF_COLLECTION else "story"
+
+
 def start_values(workflow, story, images=None, translation=None, kinds=None):
     """The values a new session of a workflow starts with. `images` is an option of `build` alone: Winslow refuses
     a value a workflow has no option for, so the other workflows are not given it. A translation is given its
     three options, always all three: Winslow writes into a session's manifest only what the session was started
     with, and an option that is not there cannot be held against what is typed later. A glossary is given its
     chains, in the order of KINDS whatever order they were typed in."""
-    values = {"story": story}
+    values = {option_of(workflow): story}
     if images and workflow.replace("_", "-") == "build":
         values["images"] = images
     if workflow == GLOSSARY and kinds:
@@ -808,7 +859,7 @@ def not_the_sessions(workflow, story, session):
     if held and word(held) != word(workflow):
         return (f"session {session} is a session of the workflow {held}, and {workflow} was typed: a session is "
                 "taken up under its own workflow, so nothing is started")
-    of = (manifest.get("workflow_values") or {}).get("story")
+    of = (manifest.get("workflow_values") or {}).get(option_of(workflow))
     if of and of != story:
         return (f"session {session} is a session of the story {of}, and {story} was typed: a session is taken up "
                 "under its own story, so nothing is started")

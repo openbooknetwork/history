@@ -24,7 +24,7 @@ import hashlib
 import re
 
 from story.disk import read_text_yaml, tally
-from story.quotes import WORDS, holds, parts, squash
+from story.quotes import WORDS, holds, length, squash
 from story.reviews import digest
 from story.rulings import Rulings
 
@@ -91,7 +91,7 @@ class Claims:
             return f"a fetched file, by its name alone, for the quote of `{name}`"
         if quote.get("kind") not in KINDS:
             return f"a `kind` of {', '.join(KINDS)} for the quote of `{name}`"
-        if not (isinstance(words, str) and len(" ".join(parts(words)).split()) >= WORDS):
+        if not (isinstance(words, str) and length(words) >= WORDS):
             return f"at least {WORDS} words of the source for the quote of `{name}`"
         if file not in texts:
             texts[file] = squash(file.read_text(errors="replace"))

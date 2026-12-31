@@ -118,7 +118,7 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Daejeon | whole story | Daejeon, South Korea | 020 (020.3) | Taejon, Taej'on |
 | Siheung | whole story | Siheung, South Korea | 020 (020.6) | Sihung |
 | Changdong | whole story | Changdong, Seoul, South Korea | 020 (020.11) | Ch'ang-dong, Chang-dong |
-| Miari | whole story | Miari, Seoul, South Korea | 020 (020.11) |  |
+| Miari | whole story | Miari, Seoul, South Korea | 020 (020.11) | Mia-ri |
 | Taereung | whole story | Taereung, Seoul, South Korea | 020 (020.11) |  |
 | Hwigyeong-dong | whole story | Hwigyeong-dong, Seoul, South Korea | 020 (020.12) |  |
 | Hoegi-dong | whole story | Hoegi-dong, Seoul, South Korea | 020 (020.18) |  |

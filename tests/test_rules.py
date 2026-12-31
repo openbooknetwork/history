@@ -2380,7 +2380,8 @@ def test_only_the_lead_page_of_a_battle_with_phases_is_held_to_its_sources(tmp_p
     end of a battle with a card alone. Those keep O29, a point and a ruling."""
 
     def rulings(*changes):
-        return rules.run("rulings", build(tmp_path, both(*changes))).lines
+        faults = rules.run("rulings", build(tmp_path, both(*changes))).faults
+        return [fault.line for fault in faults if fault.rule == "O31"]
 
     late = put(BRIEF, "sections", 1, "first", "1914-08-28")
     assert len(rulings(late)) == 1
@@ -2452,7 +2453,7 @@ def test_a_story_before_the_battle_of_an_end_is_not_asked_for_it(tmp_path):
     assert all_of(before) == [["O29", "O30"], [], ["P6", "P7", "P7"], ["P6", "P7", "P7"]]
     shutil.rmtree(before)
     shutil.copytree(build(tmp_path, late), before)
-    assert all_of(before) == [["O29"], ["O31"], ["P6"], ["P6"]]
+    assert all_of(before) == [["O29"], ["O31", "O34"], ["P6"], ["P6"]]
 
 
 GARBAGE = [
@@ -2720,3 +2721,79 @@ def test_a_phase_page_a_ruling_took_away_is_not_counted(tmp_path, ruling):
 
     faults = rules.run("page-list", build(tmp_path, change), **S020).faults
     assert [fault.line for fault in faults if fault.rule == "P8"] == []
+
+
+def order_of(faults):
+    return [(fault.rule, fault.ask, fault.key) for fault in faults if fault.rule in ("P6", "P8", "P9", "B9")]
+
+
+def test_a_page_a_phase_runs_past_is_asked_of_who_may_move_it(tmp_path):
+    """B9: the battle coordinator may change no page but its own. A day of the brief is the overseer's, and any other
+    page of the section its coordinator's."""
+    from story import asks
+
+    def past(files):
+        pages_020(files)[1]["when"] = "1914-09-08"
+
+    def past_a_plain_page(files):
+        past(files)
+        plain = {**copy.deepcopy(pages_020(files)[2]), "id": "the-road-back", "battles": [], "markers": []}
+        pages_020(files).insert(2, plain)
+        pages_020(files)[3]["when"] = "1914-09-09"
+
+    name, battle = "battle-plan", {**S020, "battle": "tannenberg-1914"}
+    assert order_of(rules.run(name, build(tmp_path / "a", past), **battle).faults) == [
+        ("B9", "overseer", "B9 the-lakes")]
+    story = build(tmp_path / "b", past_a_plain_page)
+    key = "B9 the-road-back"
+    assert order_of(rules.run(name, story, **battle).faults) == [("B9", "section-coordinator", key)]
+    file = asks.file_of(story, name, **battle)
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(dump({"asks": [{"line": key, "to": "section-coordinator", "file": "pages.yaml",
+                                    "entry": "the page the-road-back", "says": "The ring closed later."}]}))
+    held = rules.run(name, story, **battle).held
+    assert [fault.key for fault in held] == [key]
+    assert [one["line"] for one in asks.open_to(story, "section-coordinator", [name], "020")] == [key]
+    assert asks.open_to(story, "overseer", [name]) == []
+
+
+def test_a_phase_page_is_held_to_the_first_page_of_the_next_section(tmp_path):
+    from story.forms.files import Files
+    from story.rules.plan import phase_pages_run_forward
+
+    def late(files):
+        pages = files[f"{P010}/pages.yaml"]
+        pages.append({**copy.deepcopy(pages[-1]), "id": "the-last-fight", "when": "1914-08-27", "phase_of": "border-1914"})
+
+    files = Files(build(tmp_path, late))
+    assert order_of(phase_pages_run_forward(files, "010", "border-1914")) == [("B9", "overseer", "B9 tannenberg")]
+    assert order_of(phase_pages_run_forward(files, "020", "tannenberg-1914")) == []
+
+
+def test_a_day_of_the_brief_is_kept_to_the_letter_but_in_a_story_agreed_before(tmp_path):
+    from story.forms.files import DAYS_UNGIVEN
+
+    def months(files):
+        section = files[BRIEF]["sections"][1]
+        section["last"] = section["battles"][1]["when"] = "1914-09"
+
+    story = build(tmp_path, months)
+    old = shutil.copytree(story, story.with_name(DAYS_UNGIVEN[0]))
+    assert order_of(rules.run("page-list", story, **S020).faults) == [
+        ("P6", "overseer", "P6 last"), ("P9", "overseer", "P9 lakes-1914")]
+    assert order_of(rules.run("page-list", old, **S020).faults) == []
+
+
+def test_an_end_page_and_its_battle_have_one_day_in_the_brief(tmp_path):
+    """O34: `outline` would agree the brief, and every page list would then break P6 or P9."""
+    story = build(tmp_path, put(BRIEF, "sections", 1, "first", "1914-08-25"))
+    assert ("brief.yaml: one day for the `first` and the `when` of `tannenberg-1914`, which are one page, and it has "
+            "1914-08-25 and 1914-08-26, for the section 020") in rules.run("rulings", story).lines
+
+
+def test_the_phase_pages_of_a_battle_ruled_a_card_alone_go(tmp_path):
+    """B10: the battle has no coordinator any more, and the gate of the build counts every page that is written."""
+    ruled = put(".plan/rulings.yaml", "battles", [
+        {"battle": "tannenberg-1914", "ruling": "no-phases", "reason": "No file."}])
+    line = "pages.yaml: no phase page `tannenberg-the-ring`, since `tannenberg-1914` is ruled `no-phases`"
+    assert line in rules.run("plan", build(tmp_path, ruled), **S020).lines

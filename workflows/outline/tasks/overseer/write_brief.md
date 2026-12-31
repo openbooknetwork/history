@@ -66,7 +66,8 @@ sections:
 `story.yaml`, where the story has none: `id`, the folder's name, `title` and `languages`.
 
 The battles of a section stand in the order of their pages. `pre-plan` takes `first`, `last` and each `when` to the
-letter, so give the day where you know it: a month counts as its first day.
+letter, so give the day where you know it: a month counts as its first day. Where a brief that was handed over lacks
+the `when` or the `phase_days` of a battle, `brief.md` beside it lists the day of each page and phase: copy them.
 
 The phase pages of a battle stand straight after its page, and no page starts before the page ahead of it. So no
 section has a `first` before the last of the `phase_days` ahead of it, and in a section a battle with phases comes

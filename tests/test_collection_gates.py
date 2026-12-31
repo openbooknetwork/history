@@ -78,6 +78,8 @@ def test_a_hand_over_that_broke_off_is_made_again(tmp_path, monkeypatch):
     assert battles[0]["phase_days"] == ["1914-08-05", "1914-08-09"] and "phase_days" not in battles[1]
     assert [battle["when"] for battle in battles] == ["1914-08-05", "1914-09-01"]
     assert "phase_days" not in (folder / "stories/the-west/brief.yaml").read_text()
+    # a draft whose order stands gives a brief whose order stands
+    assert [fault.line for fault in rules.run("brief", home).faults if fault.rule in ("O9", "O14")] == []
     # the draft of a story that was handed over is not judged again
     whole = (folder / "stories/the-west/draft.yaml").read_text()
     pages = yaml.safe_load(whole)

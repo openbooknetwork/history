@@ -3,8 +3,9 @@
 ## Goal
 
 Each ask to you has an answer. A battle coordinator writes an ask where the card of its battle lies outside the
-`bbox` of the battle's page in your `map.yaml`, and it finds the box at fault and not the place of its card. Its
-task waits until you answer. The context lists the asks under `asks`.
+`bbox` of the battle's page in your `map.yaml`, and it finds the box at fault and not the place of its card, or
+where a page of yours starts before a phase page that stands ahead of it. Its task waits until you answer. The
+context lists the asks under `asks`.
 
 ## Reads
 
@@ -22,12 +23,16 @@ task waits until you answer. The context lists the asks under `asks`.
 - The box is right: the card stands at a place the sources do not give the battle. Answer `stands`, and give in the
   reason the place the card should have, with its claim.
 
+- A page starts before the phase page ahead of it: give it in `pages.yaml` a `when` on a later day of its own span,
+  which a source gives, and keep the true days in its `date`. Then answer `changed`. Where the page has no such
+  day, answer `stands`, and name in the reason the latest day the phase may open on.
+
 You do not answer `outline`: that ruling is the overseer's.
 
 ## Limits
 
-Write `map.yaml` of your section and the `answer` of each ask, and nothing else. A card is never moved for the
-layout of a page.
+Write `map.yaml` of your section, the `when` of the page an ask names, and the `answer` of each ask, and nothing
+else. A card is never moved for the layout of a page.
 
 ## Done
 

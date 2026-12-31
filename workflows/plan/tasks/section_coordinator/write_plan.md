@@ -151,6 +151,7 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
 
 1. **Pages.** The shape of `pages.yaml` is agreed: which pages there are, and which battles get phases. Put right what
    is written about a page where the sources say otherwise: its `title`, `date`, `when`, `tells` and `markers`.
+   The `when` of your first page, your last page and a battle's page is the brief's: write an ask, and leave it.
 2. **Sources.** For each page choose the source files its writer reads, with the headings that cover the page. Prefer
    the `scholarly` and `primary` files. Three or four files serve most pages.
 3. **Map.** A page shows seven icons at most, its battle card counted as one: mark the places its event turns on, and
@@ -205,8 +206,8 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
   `answer-plan-asks` then asks for the answer.
 - A battle with phases that the overseer rules `no-phases`, since no file gives the positions of both sides, keeps
   a card alone. The check then lists it: write its entry of `battles.yaml` with `phases: false` and all the parts
-  of a battle with a card alone, and write its card. Leave `pages.yaml` as it is: there the battle keeps
-  `phases: true`, as the brief has it.
+  of a battle with a card alone, and write its card. In `pages.yaml` the battle keeps `phases: true`, as
+  the brief has it, and any phase page of it that was written before the ruling goes.
 
 ## Done
 

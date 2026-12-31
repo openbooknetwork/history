@@ -86,19 +86,18 @@ class BriefOrder(PageOrder):
     def steps(self):
         for section in self.brief.sections:
             of = section.number
-            last, closed = Step(f"the `last` of the section {of}", section.last, of), False
+            last, battles = Step(f"the `last` of the section {of}", section.last, of), list(section.battles)
             yield Step(f"the `first` of the section {of}", section.first, of)
-            for battle in section.battles:
+            for battle in battles:
                 if battle.when is None:  # its phases have no page to follow
                     continue
                 yield Step(f"the page of `{battle.id}`", battle.when, of)
-                # the page that ends the section can be the battle's own, and its phase pages then come after `last`
-                if battle.when == section.last and battle.phase_days and not closed:
-                    closed = True
+                # the page that ends the section can be the last battle's own: its phase pages then come after `last`
+                if battle is battles[-1] and battle.when == section.last:
                     yield last
                 for number, day in enumerate(battle.phase_days or (), 1):
                     yield Step(f"phase {number} of `{battle.id}`", day, of, battle.id)
-            if not closed:
+            if not (battles and battles[-1].when == section.last):
                 yield last
 
     def line(self, step, ahead):

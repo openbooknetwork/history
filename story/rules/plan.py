@@ -11,9 +11,9 @@ the brief's `pages`, and each says its line to the agent that wrote the pages (t
 
 Each line goes to an agent that may write the file it names, or may be asked of the owner of that file: the names
 (N3, N6, N7, N8), the map architect (M2, M4, M5, C47, C48, and M7 for a zone the design does not give the page or
-one that is drawn), the zone planner (M7, for a zone whose shape is its rough one), the overseer (P3, P5, P6, B4,
-B7, and S4 for a ruling), and the section coordinator, for the `bbox` of a page that a card of a battle with phases
-lies outside (S6).
+one that is drawn), the zone planner (M7, for a zone whose shape is its rough one), the overseer (P3, P5, P6, P8, P9,
+B4, B7, B9, and S4 for a ruling), and the section coordinator, for the `bbox` of a page that a card of a battle with
+phases lies outside (S6) and for the day of a page that a phase page runs past (B9).
 
 The names agent gets N9 in its own validation, before any plan is written: a word with a capital that a claim says
 and the names do not write. N7 and N8 then hold the prose of a plan to the same test, which is the test of the
@@ -929,6 +929,16 @@ def a_route_id_once(files, section):
                     )
 
 
+def no_phase_page_of_a_card_alone(files, section):
+    """B10: a battle ruled `no-phases` has no phase page. Ones written before the ruling have no battle coordinator any
+    more, and the build would count them."""
+    rulings, data = files.rulings().value, files.data(files.plan_file(section, "pages"))[0]
+    for page in data if rulings and isinstance(data, list) else ():
+        battle = page.get("phase_of") if isinstance(page, dict) else None
+        if isinstance(battle, str) and rulings.of_battle(battle, "no-phases"):
+            yield Fault(f"pages.yaml: no phase page `{page.get('id')}`, since `{battle}` is ruled `no-phases`", "B10")
+
+
 validation(
     "plan",
     PageList,
@@ -948,6 +958,7 @@ validation(
         a_shared_marker_has_no_note,
         a_battle_in_one_section,
         a_route_id_once,
+        no_phase_page_of_a_card_alone,
         words_are_named,
     ),
     per=("section",),
@@ -1064,15 +1075,26 @@ def phase_pages_follow_their_page(files, section, battle):
         )
 
 
+def day_is_the_briefs(files, section, name):
+    """True for a page whose day the brief gives: an end of the section, or the page of a battle with a `when`."""
+    slice, pages = files.slice(section).value, files.own_pages(section).value
+    if slice is None or pages is None or name in (pages.root.written[:1] + pages.root.written[-1:]):
+        return True
+    return any(battle.when and (page := pages.page_of(battle.id)) and page.id == name for battle in slice.battles)
+
+
 def phase_pages_run_forward(files, section, battle):
     """B9: the phase pages of the battle, as they are written, are in order with the pages beside them, the first page
-    of the next section too. P8 holds the brief's days of them; the battle coordinator may open a phase on another, and
-    it alone can move one, so the line is of the battle and never of the section."""
+    of the next section too. P8 holds the brief's days of them; the battle coordinator may open a phase on another.
+    Where it is the page after them that has to move, the section coordinator is asked, or the overseer for a day that
+    is the brief's: the battle coordinator may change neither."""
     after = [number for number in files.sections() if number > section][:1]
     order = ListOrder([(number, files.data(files.plan_file(number, "pages"))[0]) for number in (section, *after)])
     for step, ahead in order.back():
         if battle in (step.battle, ahead.battle):
-            yield Fault(order.line(step, ahead), "B9", OVERSEER, f"B9 {(step if step.battle else ahead).name[1:-1]}")
+            name = step.name[1:-1]
+            theirs = step.battle is None and step.section == section and not day_is_the_briefs(files, section, name)
+            yield Fault(order.line(step, ahead), "B9", SECTION if theirs else OVERSEER, f"B9 {name}")
 
 
 def names_of(files):

@@ -130,6 +130,14 @@ def test_the_draft_of_31_december_and_the_order_that_took_its_place():
     assert [order(second).back() for order in (draft, brief)] == [[], []]
 
 
+def test_a_battle_after_the_last_page_of_its_section_is_a_step_back():
+    """No page list could keep to this brief: its last page is on the 18th, and a battle of it on the 25th."""
+    order = brief([[("1950-08-01", ()), ("1950-08-18", ("1950-08-18", "1950-08-23")), ("1950-08-25", ())]])
+    order.brief.sections[0].last = "1950-08-18"
+    ((step, ahead),) = order.back()
+    assert (step.name, ahead.when) == ("the `last` of the section 010", "1950-08-25")
+
+
 def test_the_lead_page_that_ends_a_section_is_followed_by_its_phases():
     sections = [[("1950-08-01", ()), ("1950-08-18", ("1950-08-18", "1950-08-23"))], [("1950-08-23", ())]]
     assert brief(sections).back() == []

@@ -1,5 +1,5 @@
 """The validations of `outline`: the brief, the two lists of addresses, the source map, the rulings and the rules.
-Rule ids are those of the spec: O1 to O33, F11."""
+Rule ids are those of the spec: O1 to O34, F11."""
 
 import re
 from pathlib import Path
@@ -541,12 +541,29 @@ def a_lead_page_has_its_day(files):
             )
 
 
+def an_end_has_the_day_of_its_battle(files):
+    """O34: the battle the source map names for an end of a section opens on the brief's `first` or `last`. They are one
+    page, and `pre-plan` holds it to both (P6, P9): with two days no page list could stand."""
+    brief, sources = files.brief().value, files.sources().value
+    if brief is None or sources is None:
+        return
+    for number, key, end in sources.ends:
+        section, battle = brief.section(number), brief.battles.get(end.battle)
+        if section and battle and battle.when and battle.when != getattr(section, key):
+            yield Fault(
+                f"brief.yaml: one day for the `{key}` and the `when` of `{end.battle}`, which are one page, and it has "
+                f"{getattr(section, key)} and {battle.when}, for the section {number}",
+                "O34",
+            )
+
+
 validation(
     "rulings",
     Rulings,
     plan("rulings.yaml"),
     rulings_form,
-    (phases_rest_on_positions, rulings_name_what_exists, a_lead_page_has_its_day),
+    (phases_rest_on_positions, rulings_name_what_exists, a_lead_page_has_its_day,
+     an_end_has_the_day_of_its_battle),
     says="the rulings",
     unit="entries",
     optional=True,

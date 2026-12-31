@@ -1892,3 +1892,16 @@ def test_the_phases_are_refused_before_the_brief_is_agreed_and_the_first_ruling(
     assert {"agree-coverage", "settle-brief"} <= set(asked)
     assert found["agree-brief"].status == found["slice-brief"].status == BLOCKED
     none_bad(found)
+
+
+def test_the_build_stops_at_an_order_the_engine_refuses(root, monkeypatch):  # noqa: F811
+    """The gate on a story as it is loaded: a page that steps back blocks the first work, which names `plan`."""
+    def back(files):
+        files[".plan/020-the-battle/pages.yaml"][1]["when"] = "1914-09-20"
+
+    for change, stopped in ((None, False), (back, True)):
+        early.build(root, change)
+        found = checked(root, monkeypatch, "build")
+        one = found["export-plan"]
+        assert ("start before the page ahead" in (one.message or "")) == stopped, (one.status, one.message)
+        assert not stopped or (one.status == BLOCKED and "`plan` runs again" in one.message)

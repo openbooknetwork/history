@@ -8,7 +8,7 @@ On 24 December 1949 about 70 soldiers of the southern 25th Regiment enter Seokda
 
 @image mungyeong-memorial
 
-The soldiers accuse the villagers of helping communists. Their commander reports that guerrillas did the killing. Only decades later does a South Korean truth commission find that the army did it.
+The soldiers accuse the villagers of helping communists. Their commander reports that guerrillas did the killing.
 
 At the end of 1949 the net round the Jiri mountains still stands, and the guerrillas are losing.
 
@@ -18,4 +18,4 @@ At the end of 1949 the net round the Jiri mountains still stands, and the guerri
 
 \*\* Jeon Bong-gwan, also for the winter campaign's first day and the people moved.
 
-\*\*\* Weekly Kyunghyang. Wikipedia has 86 to 88 dead. The truth commission's finding is dated 2006 or 2007.
+\*\*\* Weekly Kyunghyang. Wikipedia has 86 to 88 dead. A South Korean truth commission found in 2006 or 2007 that the army did it.

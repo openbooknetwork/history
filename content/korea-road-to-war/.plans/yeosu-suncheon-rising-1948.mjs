@@ -121,10 +121,10 @@ const east = unit(R, 'infantry', [12.1, 2.0], 2600, 1300, 90, 'east-group', 'Reb
   });
 }
 
-// --- 2. Suncheon retaken: the push from Hakgu-ri, the armoured cars, and the first landing at Yeosu ---
+// --- 2. the fight for Suncheon: the push from Hakgu-ri, the armoured cars, and the first landing at Yeosu ---
 {
   const id = 'suncheon-retaken';
-  writePlan(page(`070-${id}`, 'Suncheon Retaken', '22–23 October 1948', '1948-10-22'), {
+  writePlan(page(`070-${id}`, 'The Fight for Suncheon', '22–23 October 1948', '1948-10-22'), {
     bbox: box(-16.5, -28.5, 31.5, 14.5),
     emblem: {
       water,
@@ -150,7 +150,7 @@ const east = unit(R, 'infantry', [12.1, 2.0], 2600, 1300, 90, 'east-group', 'Reb
     markers: {
       ...place(id, 'hakgu', G),
       ...place(id, 'suncheon', G),
-      ...place(id, 'yeosu', R, 'The first landing fails'),
+      ...place(id, 'yeosu', R, 'A landing fails'),
       ...place(id, 'beolgyo', R, 'Still held by rebels'),
       [`${id}-kim-ji-hoe`]: mark([5.0, 14.0], 'user', R, 'Kim Ji-hoe'),
       [`${id}-kim-jong-won`]: mark([30.2, -15.9], 'user', G, 'Kim Jong-won'),
@@ -158,10 +158,10 @@ const east = unit(R, 'infantry', [12.1, 2.0], 2600, 1300, 90, 'east-group', 'Reb
   });
 }
 
-// --- 3. Yeosu retaken: the ambush, the second landing, the towns in the west, and the attack by land and sea ---
+// --- 3. the fight for Yeosu: the ambush, the second landing, the towns in the west, and the attack by land and sea ---
 {
   const id = 'yeosu-retaken';
-  writePlan(page(`080-${id}`, 'Yeosu Retaken', '24–27 October 1948', '1948-10-24'), {
+  writePlan(page(`080-${id}`, 'The Fight for Yeosu', '24–27 October 1948', '1948-10-24'), {
     bbox: box(-37.6, -29, 32, 9),
     emblem: {
       water,

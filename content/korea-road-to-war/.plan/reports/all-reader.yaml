@@ -1,0 +1,31 @@
+task: read-story-acf4e7a7
+round: 1
+pages_read: 23
+fixed:
+  "battle 020 yeosu-suncheon-rising-1948": 2
+  "texts 030": 1
+sent_back:
+  "maps 020": 2
+  "battle 020 yeosu-suncheon-rising-1948": 2
+files_changed:
+  - "content/korea-road-to-war/.plans/yeosu-suncheon-rising-1948.mjs"
+  - "content/korea-road-to-war/pages/020-two-states/060-the-rising-spreads/text/en.md"
+  - "content/korea-road-to-war/pages/020-two-states/070-suncheon-retaken/markers.yaml"
+  - "content/korea-road-to-war/pages/030-border-and-decision/040-war-in-the-mountains/text/en.md"
+plan_faults:
+  - pages: [war-in-the-mountains, unpa-mountain]
+    says: "The story steps back: war-in-the-mountains ends at the end of December 1949, and unpa-mountain opens in May and tells 4 August 1949."
+    propose: "Put unpa-mountain before war-in-the-mountains. The last page's words on the guerrilla war still follow both."
+  - pages: [the-soviet-army-comes, a-line-at-the-38th-parallel]
+    says: "The first page and its map bring the Soviet army to Pyongyang and the 38th parallel at the end of August 1945. The second goes back to 10 to 16 August and says that the army is still in the far north-east."
+    propose: "Stop the first page and its route at Chongjin, and tell the arrival at Pyongyang and the parallel on the-americans-land-at-inchon or on a page after the line."
+  - pages: [the-burned-villages, heights-at-kaesong]
+    says: "The page on Jeju runs to June 1949, and gives the dead up to 1954. The next page opens on 3 May 1949."
+    propose: "Keep it: the page closes the story of the island, and the step is one of weeks into a new section."
+  - pages: [march-to-the-parallel]
+    says: "The decision for the war, in Moscow in April and in Beijing in May 1950, is told only as a look back inside the page of June, though the section is named after it. rules.md has this page open on 12 June."
+    propose: "Give the decision a page of its own between stalin-is-ready and march-to-the-parallel."
+  - pages: [suncheon-retaken, yeosu-retaken]
+    says: "Both titles name the end, and stand so in .plan/020-two-states/pages.yaml. They are sent back to the battle implementor, and the plan's titles should follow."
+unclear:
+  - "read_story.md lets the reader fix a title that names the end, but story.fingerprint types every title with another capitalised word as fact, which the same file tells the reader to undo and send back."

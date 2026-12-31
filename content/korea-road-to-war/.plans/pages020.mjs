@@ -29,17 +29,19 @@ const DIRS = {
   'the-state-in-the-north': '040', 'the-regiment-at-yeosu': '050', 'the-burned-villages': '090',
 };
 
-// jeju-town, hallasan and seoul-1948 stand on two pages of different dates, before and after the southern state is
+// jeju-town and hallasan stand on two pages of different dates, before and after the southern state is
 // founded: a label with no note, and no colour, since the family that holds the place changes between the pages.
+// Seoul has an id for each of its pages, since one id has one colour: American in May 1948, South Korean from August.
 const MARKERS = {
   'jeju-town': { lnglat: P.jejuTown, icon: 'house' },
   hallasan: { lnglat: P.hallasan, icon: 'mountain' },
-  'seoul-1948': { lnglat: P.seoul, icon: 'landmark' },
+  'seoul-1948': { lnglat: P.seoul, icon: 'landmark', color: 'usa' },
   'pyongyang-1948': { lnglat: P.pyongyang, icon: 'landmark', color: 'soviet' },
   // the island, by its middle
   'jeju-election-1948': { lnglat: P.hallasan, icon: 'vote', color: 'usa' },
   'seoul-august-1948': { lnglat: P.seoul, icon: 'landmark', color: 'south-korea' },
   'pyongyang-september-1948': { lnglat: P.pyongyang, icon: 'landmark', color: 'north-korea' },
+  'seoul-september-1948': { lnglat: P.seoul, icon: 'landmark', color: 'south-korea' },
   yeosu: { lnglat: P.yeosu, icon: 'anchor', color: 'south-korea' },
   'camp-of-the-14th-regiment': { lnglat: P.sinwolri, icon: 'tent', color: 'insurgents' },
   suncheon: { lnglat: P.suncheon, icon: 'shield', color: 'south-korea' },

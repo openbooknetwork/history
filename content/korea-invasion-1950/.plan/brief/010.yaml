@@ -7,17 +7,26 @@ pages: 8
 battles:
 - id: ongjin-1950
   name: The invasion begins on the Ongjin peninsula
+  when: '1950-06-25'
   phases: false
 - id: kaesong-munsan-1950
   name: Kaesong falls and the Imjin is defended
+  when: '1950-06-25'
   phases: false
 - id: uijeongbu-1950
   name: The Uijeongbu corridor
+  when: '1950-06-25'
   phases: false
 - id: east-coast-1950
   name: Landings and retreat on the east coast
+  when: '1950-06-25'
   phases: false
 - id: chuncheon-1950
   name: The defence of Chuncheon and Hongcheon
+  when: '1950-06-25'
   phases: true
   phase_pages: 3
+  phase_days:
+  - '1950-06-25'
+  - '1950-06-27'
+  - '1950-06-27'

@@ -7,17 +7,26 @@ pages: 10
 battles:
 - id: osan-1950
   name: Task Force Smith at Osan
+  when: '1950-07-05'
   phases: true
   phase_pages: 3
+  phase_days:
+  - '1950-07-05'
+  - '1950-07-05'
+  - '1950-07-05'
 - id: cheonan-1950
   name: Pyeongtaek and Cheonan
+  when: '1950-07-06'
   phases: false
 - id: dongnak-ri-1950
   name: The ambush at Dongnak-ri
+  when: '1950-07-06'
   phases: false
 - id: jincheon-1950
   name: Jincheon
+  when: '1950-07-08'
   phases: false
 - id: jochiwon-1950
   name: Jeonui and Jochiwon
+  when: '1950-07-10'
   phases: false

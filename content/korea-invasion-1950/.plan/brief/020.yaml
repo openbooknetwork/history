@@ -7,8 +7,13 @@ pages: 7
 battles:
 - id: seoul-1950
   name: The fall of Seoul
+  when: '1950-06-27'
   phases: true
   phase_pages: 2
+  phase_days:
+  - '1950-06-27'
+  - '1950-06-28'
 - id: han-river-line-1950
   name: The line on the Han
+  when: '1950-07-01'
   phases: false

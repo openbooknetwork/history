@@ -216,6 +216,27 @@ CASES = [
     ),
     ("O5", "brief", {}, put(BRIEF, "sections", 1, "battles", 1, "phase_pages", 1), "no `phase_pages`, since"),
     ("O5", "brief", {}, put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 6), "`phase_pages` of 5 or less"),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", DROP),
+        "`phase_days`, the day each phase page opens, for the battle `tannenberg-1914` of the section 020",
+    ),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-08-28", "1914-08-29"]),
+        "a day in `phase_days` for each of its 1 phase pages, and it has 2",
+    ),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 1, "phase_days", ["1914-09-07"]),
+        "no `phase_days`, since it has `phases: false`",
+    ),
     ("O6", "brief", {}, swap(MD, "`lakes-1914` (card)", "the Lakes (card)"), "the battle id `lakes-1914` in backticks"),
     ("O6", "brief", {}, swap(MD, "Rawa is told", "`rawa-1914` is told"), "no `rawa-1914` in backticks"),
     ("O7", "brief", {}, put(BRIEF, "sections", 0, "pages", 2), "`pages` of 3 or more for the section 010"),
@@ -1083,6 +1104,22 @@ CASES = [
         put(BRIEF, "sections", 1, "first", "1914-08-28"),
         "brief.yaml: a `first` that a source of the lead page of `tannenberg-1914` gives, one of 1914-08-26, in "
         "place of 1914-08-28, for the section 020",
+    ),
+    (
+        "P8",
+        "page-list",
+        S020,
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-09-08"]),
+        "a `when` that is not before 1914-09-08, when the last phase of `tannenberg-1914` opens, for the page "
+        "`the-lakes`",
+    ),
+    (
+        "P8",
+        "page-list",
+        S020,
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-08-25"]),
+        "a `when` that is not after 1914-08-25, when the first phase of `tannenberg-1914` opens, for the page "
+        "`tannenberg`",
     ),
     (
         "P7",
@@ -2603,3 +2640,27 @@ def test_the_engine_gets_the_digits_of_a_figure_as_a_number(tmp_path):
     from story.mapdesign import MapDesign
 
     assert MapDesign(build(tmp_path, counted())).story_fields()["tally"] == FIGURES
+
+
+def test_a_section_starts_after_the_phases_ahead_of_it(tmp_path):
+    """O14, 31 Dec 2026, korea-pusan-perimeter: a brief of 38 pages was agreed, and a section of it started three days
+    before the last phase of the section ahead. No list of `pre-plan` holds a phase page, so nothing said so."""
+
+    def ahead(files):
+        files[BRIEF]["sections"][0]["battles"] = [
+            {"id": "gumbinnen-1914", "name": "Gumbinnen", "phases": True, "phase_pages": 2,
+             "phase_days": ["1914-08-20", "1914-08-27"]}]
+
+    lines = [line for found in rules.each("brief", build(tmp_path, ahead)) for line in found.lines]
+    assert ("brief.yaml: a `first` that is not before 1914-08-27, when the last phase of `gumbinnen-1914` opens, for "
+            "the section 020") in lines
+
+
+def test_a_story_agreed_before_the_phase_days_is_not_asked_for_them(tmp_path):
+    from story.forms.files import PHASES_UNDATED
+
+    story = build(tmp_path, put(BRIEF, "sections", 1, "battles", 0, "phase_days", DROP))
+    old = story.with_name(PHASES_UNDATED[0])
+    lines = {place.name: [line for found in rules.each("brief", place) for line in found.lines if "phase_days" in line]
+             for place in (story, shutil.copytree(story, old))}
+    assert len(lines[story.name]) == 1 and lines[old.name] == []

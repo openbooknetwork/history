@@ -49,7 +49,8 @@ brief: "<the value of `brief` in the context>"
 - ```
   uv run python -m story.validators.plan_check <story> <number>
   ```
-  It checks the list against its schema and the other files of the plan. Fix each problem it prints.
+  It checks the list against its schema and the other files of the plan. Fix each problem it prints, but for a battle
+  plan that is not written: the battle coordinator writes it in `plan`.
 
 ## How
 
@@ -62,6 +63,11 @@ brief: "<the value of `brief` in the context>"
   section in `content/<story>/.plan/sources.yaml`, a battle id or `none`. The brief's two dates were set for those
   pages. A battle with phases has its lead page alone in your list, so where the section ends with such a battle,
   its lead page is your last page. Where the sources speak against this, write an ask.
+- The phase pages of a battle will stand straight after its page, and the build counts them in the order of time. So no
+  page after it starts before the last of the battle's `phase_days` in `<number>.yaml`. Such a page has as `when` a
+  later day of its own span, and its `date` gives the true days; or it goes ahead of the battle.
+- A marker id stands in one section only. Where another section marks the place too, give yours an ending, such as the
+  month: `waegwan-september`.
 - A page holds one battle at most: two battles get two pages, also where they share a place or a month.
 - The battles of your list are the battles of your `<number>.yaml`, each by its `id` and with its `phases`. You add
   no battle, drop none, and neither give phases nor take them.

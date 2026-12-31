@@ -53,6 +53,7 @@ sections:
         name: Orléans
         phases: true       # true: the battle gets `phase_pages` phase pages
         phase_pages: 3     # from 1 to 5
+        phase_days: ["1428-10-12", "1429-04-29", "1429-05-04"]   # the day each phase page opens, in quotes
 ```
 
 - `phases: true` says that the battle gets its phase pages, not that it may. Your `phase_pages` is a first guess,
@@ -61,6 +62,11 @@ sections:
   sections sum to `max_pages` or fewer.
 
 `story.yaml`, where the story has none: `id`, the folder's name, `title` and `languages`.
+
+The phase pages of a battle stand straight after its page, and no page starts before the page ahead of it. So no
+section has a `first` before the last of the `phase_days` ahead of it, and in a section a battle with phases comes
+after the short events that fall inside it, or the pages after it open on a later day of their own span. Where neither
+can be, the battle gets a card alone.
 
 Sections run in time order, as "Order" in agents/outline.md says. `first` and `last` are when the first and the
 last page of a section start, not when its events end: a page that starts on 26 August and tells a battle to

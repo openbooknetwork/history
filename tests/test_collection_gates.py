@@ -4,6 +4,7 @@ agent works on what is not there yet. And the hand-over that broke off."""
 from pathlib import Path
 
 import pytest
+import yaml
 
 from story import collection, constraints
 from story.tools import agree_collection, hand_over
@@ -72,6 +73,10 @@ def test_a_hand_over_that_broke_off_is_made_again(tmp_path, monkeypatch):
     assert (home / "story.yaml").is_file() and not (home / ".plan/brief.md").exists()
     hand_over.hand_over(*call)
     assert (home / ".plan/brief.md").read_text() == (folder / "stories/the-west/brief.md").read_text()
+    # the days of the draft's phases go with it, and the collection's own brief, which the owner agreed, has none
+    battles = yaml.safe_load((home / ".plan/brief.yaml").read_text())["sections"][0]["battles"]
+    assert battles[0]["phase_days"] == ["1914-08-05", "1914-08-09"] and "phase_days" not in battles[1]
+    assert "phase_days" not in (folder / "stories/the-west/brief.yaml").read_text()
     # a file of the story's own is never written over
     (home / ".plan/brief.md").unlink()
     (home / "story.yaml").write_text("id: the-west\ntitle: Mine\n")

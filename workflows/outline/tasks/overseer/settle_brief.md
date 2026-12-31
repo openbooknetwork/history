@@ -46,7 +46,8 @@ battles:
     reason: "The user asks for its phase pages."
 ```
 
-Change `pages` and "Pages" with each count you change.
+Set `phase_days` with the count: the day each phase page opens, as the sources give it. Change `pages` and "Pages"
+with each count you change.
 
 Then the dates. A point whose id ends in `-first` or `-last` is on a date of the brief: a source gives another day
 for what the section's first or last page opens with, or Wikipedia alone gives the brief's day. `change-brief`: set

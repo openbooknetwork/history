@@ -5,12 +5,12 @@ import re
 from pathlib import Path
 
 from story.articles import Articles
-from story.brief import differ, moment
+from story.brief import differ, earlier, moment
 from story.forms import prose
 from story.forms.base import SLUG, Fault
 from story.forms.articles import Answers
 from story.forms.brief import Brief
-from story.forms.files import UNDATED, articles_reviewed, ends_judged, lines
+from story.forms.files import PHASES_UNDATED, UNDATED, articles_reviewed, ends_judged, lines
 from story.forms.rulings import Rulings
 from story.forms.sources import NONE, SourceMap
 from story.quotes import WORDS, holds, length, squash
@@ -104,12 +104,39 @@ def no_stray_folder(files):
             yield Fault(f"brief.yaml: a section for the slice `brief/{name}`, or no such slice", "F11")
 
 
+def phases_fit_the_sections(files):
+    """O14: a battle with phases gives the day each phase page opens, and no section starts before the last of them
+    in the section ahead. The lists of `pre-plan` hold no phase page, so without the days an order that no build
+    takes was agreed there."""
+    brief = files.brief().value
+    if brief is None:
+        return
+    latest = None
+    for section in brief.sections:
+        if latest and earlier(moment(section.first), moment(latest[0])):
+            yield Fault(
+                f"brief.yaml: a `first` that is not before {latest[0]}, when the last phase of `{latest[1]}` opens, "
+                f"for the section {section.number}",
+                "O14",
+            )
+        for battle in section.battles:
+            if battle.phase_days:
+                if latest is None or earlier(moment(latest[0]), moment(battle.phase_days[-1])):
+                    latest = battle.phase_days[-1], battle.id
+            elif battle.phases and Path(files.story).name not in PHASES_UNDATED:
+                yield Fault(
+                    f"brief.yaml: `phase_days`, the day each phase page opens, for the battle `{battle.id}` of the "
+                    f"section {section.number}",
+                    "O14",
+                )
+
+
 validation(
     "brief",
     Brief,
     plan("brief.yaml"),
     brief_form,
-    (brief_text_agrees, story_file, no_stray_folder),
+    (brief_text_agrees, story_file, no_stray_folder, phases_fit_the_sections),
     says="the brief",
     unit="sections",
 )

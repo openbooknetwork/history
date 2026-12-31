@@ -125,6 +125,21 @@ def articles_reviewed(story):
     return Path(story).name not in LISTED_BEFORE_REVIEW
 
 
+# The stories whose brief was agreed before a battle with phases gave its `phase_days`: a story that is built or on
+# its way is not opened again, so it is not asked for them. One of them that gives them is judged by them.
+PHASES_UNDATED = (
+    "korea-invasion-1950",
+    "korea-pusan-perimeter",
+    "korea-road-to-war",
+    "singapore",
+    "ww1-east-1917-1918",
+    "ww1-ottoman-1914-1918",
+    "ww1-peace-1918-1923",
+    "ww1-sea-and-colonies-1914-1918",
+    "ww1-south-1914-1918",
+)
+
+
 def ends_judged(story, sources):
     """False for a story of ENDS_UNNAMED whose source map does not name the battle of every end of `dates`: the
     rules that rest on `battle` (O30, O31, P7) then say nothing of it."""

@@ -6,7 +6,8 @@ The page lists of the story are agreed as they stand now, after the editor has r
 
 ## Reads
 
-- The context gives under `counts`, for each section, the count of its pages beside the count the brief expected.
+- The context gives under `counts`, for each section, the count of its `pages`, which holds no phase page, its
+  `phase-pages`, which `plan` writes, and the count the brief `expected`, which is the two together.
 - The `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`.
 
 ## Writes

@@ -5,7 +5,7 @@ on the story's branch:
 
 `<checkout>` is the folder of the checkout that holds the collection's plan. It writes, in `content/<story>/` here:
 
-- `.plan/brief.md` and `.plan/brief.yaml`, the brief as the owner agreed it;
+- `.plan/brief.md` and `.plan/brief.yaml`, the brief as the owner agreed it, with the `phase_days` of its draft;
 - `story.yaml` with its `id`, `title` and `languages`;
 - `.plan/run/brief-sources.md`: the addresses the brief was written from, the proof of each day, and its notes. The
   research coordinator of `outline` starts from it.
@@ -16,6 +16,8 @@ not follow it."""
 
 import sys
 from pathlib import Path
+
+import yaml
 
 from story import collection, disk
 from story.tools.agree_collection import unsettled
@@ -62,6 +64,21 @@ def sources_text(plan, name):
     return "\n".join(out) + "\n"
 
 
+def with_phase_days(data, draft):
+    """`brief.yaml` with the day each phase of the draft opens. The collection's own brief leaves them out: with them
+    its digest would change, and every brief the owner has agreed would have to be agreed again."""
+    days = {page.battle: [phase.first for phase in page.phases]
+            for section in draft.sections for page in section.pages if page.phases}
+    if not days:
+        return data
+    brief = yaml.safe_load(data)
+    for section in brief["sections"]:
+        for battle in section["battles"]:
+            if battle["id"] in days:
+                battle["phase_days"] = days[battle["id"]]
+    return collection.dump(brief)
+
+
 def hand_over(checkout, name, story, content=None):
     """Writes the files and returns their paths. It raises Refused before anything is written."""
     folder = Path(checkout).expanduser() / "collections" / ".plan" / name
@@ -79,6 +96,7 @@ def hand_over(checkout, name, story, content=None):
     content = content or disk.CONTENT
     home = story_dir(story, content) or content / story
     text, data = (file.read_text() for file in plan.brief_files(story))
+    data = with_phase_days(data, plan.draft(story).value)
     title = plan.stories().value.story(story).title
     brief = home / ".plan" / "brief.md"
     # the brief comes last: a hand-over that broke off has none, and a second call writes the same files again

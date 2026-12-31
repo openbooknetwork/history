@@ -32,7 +32,12 @@ class AgreePageLists(StoryTask):
         value = self.page_lists.digest
         if not self.page_lists.agreed(self.rulings):
             counts = [
-                {"section": pages.number, "pages": len(pages.pages), "expected": pages.expected}
+                {
+                    "section": pages.number,
+                    "pages": len(pages.pages),
+                    "phase-pages": sum(battle.get("phase_pages") or 0 for battle in pages.phased),
+                    "expected": pages.expected,
+                }
                 for pages in self.page_lists.lists
             ]
             self.require_action(

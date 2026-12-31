@@ -15,6 +15,7 @@
             name: Tannenberg
             phases: true           # the battle gets `phase_pages` phase pages
             phase_pages: 3         # with `phases: true`, from 1 to 5; left out with `phases: false`
+            phase_days: ["1914-08-26", "1914-08-28", "1914-08-29"]   # the `when` of each phase page
 
 The time order of the sections (O9) is held here alone: story.brief.Brief.lacks does not ask for the two dates.
 """
@@ -29,12 +30,13 @@ from story.forms.base import BattleId, Entries, Flag, Form, Number, Slug, Text, 
 
 class Battle(Form):
     entry: ClassVar[str] = "the battle `{}`"
-    rule_of: ClassVar[dict] = {"id": "O4", "phase_pages": "O5"}
+    rule_of: ClassVar[dict] = {"id": "O4", "phase_pages": "O5", "phase_days": "O14"}
 
     id: BattleId  # O4
     name: Text
     phases: Flag
     phase_pages: Whole | None = Field(None, ge=1, le=5)  # O5
+    phase_days: list[When] | None = None  # O14: who has to give them is a rule of story/rules/outline.py
 
     @model_validator(mode="after")
     def phase_pages_follow_phases(self, info: ValidationInfo):
@@ -43,6 +45,16 @@ class Battle(Form):
             say("`phase_pages`, from 1 to 5, since it has `phases: true`", "O5")
         if not self.phases and self.phase_pages is not None:
             say("no `phase_pages`, since it has `phases: false`", "O5")
+        if self.phase_days is None:
+            return self
+        if not self.phases:
+            say("no `phase_days`, since it has `phases: false`", "O14")
+        elif len(self.phase_days) != self.phase_pages:
+            say(f"a day in `phase_days` for each of its {self.phase_pages} phase pages, and it has "
+                f"{len(self.phase_days)}", "O14")
+        days = [moment(day) for day in self.phase_days]
+        if any(earlier(after, before) for before, after in zip(days, days[1:])):
+            say("`phase_days` in the order of time", "O14")
         return self
 
 

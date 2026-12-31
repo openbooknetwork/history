@@ -1,5 +1,6 @@
 """The validation of `pre-plan`: the page list of one section, against its slice of the brief and the lists of the
-sections before it. Rule ids are those of the spec: P1 to P7. The plan's validation runs P1, P3, P5, P6 and P7 again.
+sections before it. Rule ids are those of the spec: P1 to P8. The plan's validation runs P1, P3 and
+P5 to P8 again.
 
 Every rule here reads the pages that are no phase pages: a phase page is its battle's, and the battle plan's
 validation judges it (story/rules/plan.py).
@@ -179,12 +180,51 @@ def ends_carry_the_named_battle(files, section):
                 )
 
 
+def phases_fit_between_the_pages(files, section):
+    """P8: the phase pages of a battle stand straight after its page, so no page starts before the last of the brief's
+    `phase_days` of a battle ahead of it, and the battle's own page not after the first. The build's order check
+    counts phase pages, and this list has none."""
+    pages = files.own_pages(section).value
+    if pages is None:
+        return
+    before = [(files.slice(number).value, files.pages(number).value) for number in files.before(section)]
+    latest = None
+    for slice, listed in (*before, (files.slice(section).value, pages)):
+        if slice is None or listed is None:
+            continue
+        days = {battle.id: battle.phase_days for battle in slice.battles if battle.phase_days}
+        for page in listed.own:
+            if listed is pages and latest and earlier(moment(page.when), moment(latest[0])):
+                yield Fault(
+                    f"pages.yaml: a `when` that is not before {latest[0]}, when the last phase of `{latest[1]}` "
+                    f"opens, for the page `{page.id}`",
+                    "P8",
+                    "overseer",
+                    f"P8 {page.id}",
+                )
+            for battle in page.battles:
+                opens = days.get(battle.id) if battle.phases else None
+                if not opens:
+                    continue
+                if listed is pages and earlier(moment(opens[0]), moment(page.when)):
+                    yield Fault(
+                        f"pages.yaml: a `when` that is not after {opens[0]}, when the first phase of `{battle.id}` "
+                        f"opens, for the page `{page.id}`",
+                        "P8",
+                        "overseer",
+                        f"P8 {page.id}",
+                    )
+                if latest is None or earlier(moment(latest[0]), moment(opens[-1])):
+                    latest = opens[-1], battle.id
+
+
 PAGE_RULES = (
     count_is_the_briefs,
     battles_are_the_briefs,
     across_sections,
     ends_are_the_briefs,
     ends_carry_the_named_battle,
+    phases_fit_between_the_pages,
 )
 
 validation(

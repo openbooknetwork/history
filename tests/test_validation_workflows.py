@@ -149,6 +149,7 @@ def two_phases(files):
     """B4: the brief gives Tannenberg two phase pages, and its plan has one phase."""
     brief = files[".plan/brief.yaml"]
     brief["sections"][1]["battles"][0]["phase_pages"] = 2
+    brief["sections"][1]["battles"][0]["phase_days"] = ["1914-08-28", "1914-08-29"]
     brief["sections"][1]["pages"] = 6
     files[".plan/brief.md"] = files[".plan/brief.md"].replace("**Pages:** 5", "**Pages:** 6")
 

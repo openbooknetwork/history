@@ -174,7 +174,8 @@ Nothing.
 
 def fresh():
     """The files of the story, by path from its folder."""
-    tannenberg = {"id": "tannenberg-1914", "name": "Tannenberg", "phases": True, "phase_pages": 1}
+    tannenberg = {"id": "tannenberg-1914", "name": "Tannenberg", "phases": True, "phase_pages": 1,
+                  "phase_days": ["1914-08-28"]}
     sections = [
         {
             "number": "010",

@@ -60,6 +60,8 @@ class PageList:
     def __init__(self, story, entry):
         self.number, self.name = str(entry.get("number")), entry.get("id")
         self.expected = entry.get("pages")
+        # the brief's battles with phases: the list holds none of their phase pages, and `expected` counts them
+        self.phased = [battle for battle in entry.get("battles") or () if battle.get("phases")]
         self.folder = story / ".plan" / f"{self.number}-{self.name}"
         self.file = self.folder / "pages.yaml"
         self.record = self.folder / "built-from.yaml"

@@ -55,3 +55,6 @@
   Once the plan gives the-state-in-the-north its own seoul-september-1948, seoul-1948 stands on this page alone and
   takes the colour usa.") — The plan now has seoul-1948 on this page alone. Give it the colour usa.
 - session build-20261231T151915-cc99455f: ended before its last tasks, between two agents. The user asked for a restart on the new version of the repository, 1.42.0: a brief gives the day of each battle's page and phase. The story goes through outline, pre-plan, plan and build again.
+- Changed by the overseer in brief.yaml: `when` for each of the five battles and `phase_days` for the Yeosu and Suncheon rising, 19, 22 and 24 October 1948 — the new version asks for them, and they are the days the agreed page lists and the checked battle plan have. No page, count or order changes.
+- cloud ruling: the brief agreed again as it stands, 3 sections and 23 pages, 3 of them phase pages — the user agreed it on 2026-12-31, and only `when` and `phase_days` were added since. Each day was held against pages.yaml of sections 020 and 030 and is the day its page opens.
+- session outline-20261231T173943-baf53e84: started 2026-12-31, workflow outline, on 1.42.0.

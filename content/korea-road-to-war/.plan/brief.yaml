@@ -17,11 +17,14 @@ sections:
   battles:
   - id: jeju-rising-1948
     name: "The rising on Jeju"
+    when: "1948-04-03"
     phases: false
   - id: yeosu-suncheon-rising-1948
     name: "The Yeosu and Suncheon rising"
+    when: "1948-10-19"
     phases: true
     phase_pages: 3
+    phase_days: ["1948-10-19", "1948-10-22", "1948-10-24"]
 - number: "030"
   id: border-and-decision
   years: "1949 – 1950"
@@ -31,10 +34,13 @@ sections:
   battles:
   - id: kaesong-fighting-1949
     name: "The fighting at Kaesong"
+    when: "1949-05-03"
     phases: false
   - id: guerrilla-campaign-1949
     name: "The war against the guerrillas in the south"
+    when: "1949-07"
     phases: false
   - id: ongjin-fighting-1949
     name: "The fighting on the Ongjin peninsula"
+    when: "1949-08-04"
     phases: false

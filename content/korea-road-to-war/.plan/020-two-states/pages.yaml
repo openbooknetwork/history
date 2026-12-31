@@ -1,0 +1,45 @@
+- id: the-rising-on-jeju
+  title: "The Rising on Jeju"
+  date: "3 April 1948"
+  when: "1948-04-03"
+  tells: "An election is planned for the south alone. Before dawn 350 armed men, led by the South Korean Workers' Party of Jeju, attack 12 police stations on the island and the homes of rightists. They demand an end to the separate election."
+  markers: [jeju-town, hallasan]
+  battles:
+    - { id: jeju-rising-1948, phases: false }
+- id: the-south-votes
+  title: "The South Votes"
+  date: "10 May 1948"
+  when: "1948-05-10"
+  tells: "The south elects a National Assembly under a United Nations commission, and the north, which the commission could not enter, takes no part. On Jeju two of the three districts have too few voters, and their vote does not count."
+  markers: [seoul-1948, pyongyang-1948, jeju-island]
+  battles: []
+- id: the-republic-of-korea
+  title: "The Republic of Korea"
+  date: "15 August 1948"
+  when: "1948-08-15"
+  tells: "The Republic of Korea is proclaimed in Seoul with Syngman Rhee as its president. The American military government in the south ends, and the southern zone becomes the area of a state."
+  markers: [seoul-1948]
+  battles: []
+- id: the-state-in-the-north
+  title: "The State in the North"
+  date: "9 September 1948"
+  when: "1948-09-09"
+  tells: "The Democratic People's Republic of Korea is proclaimed in Pyongyang under Kim Il Sung, and the northern zone becomes the area of a second state. It claims all Korea, as the south's government does. It has an army already: the Korean People's Army was founded in February."
+  markers: [pyongyang-1948, seoul-1948]
+  battles: []
+- id: the-regiment-at-yeosu
+  title: "The Regiment at Yeosu"
+  date: "19 October 1948"
+  when: "1948-10-19"
+  tells: "The southern 14th Regiment at Yeosu is ordered to sail to Jeju against the rising there. In the evening of 19 October soldiers of the regiment refuse, shoot those who oppose them and arm themselves. The card gives the dead and hurt of the whole rising and its suppression as about 2,000 to 5,000, and says that a count by the province came to 11,131."
+  markers: [yeosu, camp-of-the-14th-regiment, suncheon, jeju-island]
+  battles:
+    - { id: yeosu-suncheon-rising-1948, phases: true }
+- id: the-burned-villages
+  title: "The Burned Villages of Jeju"
+  date: "November 1948 – February 1949"
+  when: "1948-11"
+  until: "1949-02"
+  tells: "Under martial law the government forces burn the villages of Jeju's uplands, the land more than five kilometres from the coast, from the middle of November 1948 until February 1949. They kill people there in large numbers, and also people who had moved to the coast as ordered. The government's report of 2003 estimates 25,000 to 30,000 dead for the whole conflict on the island."
+  markers: [jeju-town, hallasan]
+  battles: []

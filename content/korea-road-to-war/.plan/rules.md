@@ -17,6 +17,8 @@ The rules every agent of this story follows, beyond `agents/`.
 
 - **A thing the sources dispute is told as disputed:** results, losses, numbers and dates. The page takes no side.
 - **Kaesong, May 1949:** who began the fight is in doubt, and the page says so.
+- **The fights along the border after Kaesong:** the count of more than 400 in six months stands in the battle's card,
+  and not in the page's text, since it looks ahead of its moment.
 - **Ongjin, May 1949:** fighting there began before the attack of 4 August. One account has it from 28 May, after a
   northern battalion came over the line. Another has it begin on 4 May, probably by the south. Tell both. The 4 May
   of Cumings is of Ongjin and is never used for Kaesong.
@@ -25,6 +27,9 @@ The rules every agent of this story follows, beyond `agents/`.
 - **Yeosu and Suncheon:** the phases follow 21 October 1948 for the fight at Hakgu-ri. Suncheon is retaken on 22 to
   23 October. The dead and hurt are given as a range, with the higher count beside it.
 - **The march to the border, June 1950:** the page opens on 12 June. The days of the move differ between the sources.
+- **More differences for the claims to record:** the day the order that divides Korea is approved, 15 or 17 August 1945;
+  the numbers of 3 April 1948 on Jeju, 350 men and 12 police stations or about 500 and 11; the men of the 164th
+  Division, about 7,500 or 10,821; the days the two southern battalions went north in May 1949.
 - **Crimes against civilians and prisoners, by either side, are told in plain words,** in the section where they
   happened.
 - **South Korean, North Korean, Soviet, Chinese and American sources are each named for what they are** in the claims

@@ -1,1 +1,5 @@
 - The source map used a Cumings sentence on Ongjin for the fight at Kaesong (points 030-first, 030-who-began-kaesong). No check catches a quote set on the wrong place.
+- write_page_list.md does not say how to date the lead page of a battle with phases: 020 ran past its first phase page, and the editor put it right.
+- write_page_list.md does not say that a marker id is unique across the story: two coordinators found it by the check alone.
+- agree_page_lists.md sets the brief's count, with phase pages, beside a list's count without them: a section with phases always looks short.
+- The outline launcher started the overseer's agent twice for rulings that were the user's: $1.48 for one list of proposals.

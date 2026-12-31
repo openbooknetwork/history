@@ -1,0 +1,32 @@
+# Written by content/korea-pusan-perimeter/.plans/yeongcheon-1950.mjs. Change it there and run it again.
+title: "The Breakthrough"
+date: "2 – 6 September 1950"
+when: 1950-09-03
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (Washington, 1961), chapter XXII."
+  - "Park Dong-hwi, on the political and military meaning of the battle of Yeongcheon, Korean Journal of Political Science 32-2 (2024), in Korean."
+  - "Yi Sang-ho, \"The battle of Yeongcheon\", Encyclopedia of Korean Culture, in Korean."
+bbox: [128.85575, 35.93139, 129.0389, 36.18107]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.96974, 35.96951], [128.96977, 35.96895], [128.96526, 35.96547], [128.9602, 35.96536], [128.95793, 35.96431], [128.95675, 35.96543], [128.94815, 35.97002], [128.94362, 35.96979], [128.93774, 35.96842], [128.93236, 35.96502], [128.92559, 35.96207], [128.92192, 35.95683], [128.92079, 35.95284], [128.92236, 35.94522], [128.92315, 35.94357], [128.92314, 35.93571], [128.92594, 35.9315], [128.92585, 35.92896], [128.92694, 35.9261], [128.92831, 35.92552], [128.92806, 35.92106], [128.92628, 35.91871], [128.92447, 35.91755], [128.92089, 35.91684], [128.9169, 35.9172], [128.91315, 35.91684], [128.91165, 35.91458], [128.91005, 35.91493], [128.90863, 35.91542], [128.90197, 35.92135], [128.89962, 35.9225], [128.89845, 35.92216], [128.89204, 35.92428], [128.8851, 35.92913], [128.87872, 35.93079], [128.8719, 35.92976], [128.85712, 35.92423], [128.85334, 35.9213], [128.8503, 35.91567], [128.84723, 35.91237]], width: 180, id: geumho, name: The Geumho river}
+    - {path: [[128.84055, 35.90921], [128.8425, 35.90862], [128.8461, 35.9108], [128.84723, 35.91237], [128.84247, 35.91045], [128.84055, 35.90921], [128.82763, 35.90917], [128.821, 35.90809], [128.81363, 35.90561], [128.80997, 35.90365], [128.80392, 35.89786], [128.8, 35.8968]], width: 180, id: geumho, name: The Geumho river}
+  units:
+    - {side: south-korea, type: infantry, at: [128.92457, 36.13312], width: 4200, depth: 1000, facing: 10, id: southern-8th-division, name: 'The southern 8th Division, on its line of 4 September north of Jacheon'}
+    - {side: south-korea, type: infantry, at: [128.89682, 36.05804], width: 3000, depth: 1000, facing: 10, id: southern-8th-division, name: 'The southern 8th Division, on its line of 4 September near Seoncheon-dong'}
+    - {side: north-korea, type: infantry, at: [128.92901, 36.15122], width: 4400, depth: 1100, facing: 190, id: northern-15th-division, name: 'The northern 15th Division, its main body; the division has about 3,600 men in its three regiments, or about 4,200 in all'}
+    - {side: north-korea, type: armour, at: [128.9945, 36.14036], width: 1700, depth: 1000, facing: 200, id: northern-tanks, name: 'Northern tanks, twelve by one account'}
+    - {side: north-korea, type: infantry, at: [128.96897, 35.94677], width: 2600, depth: 900, facing: 150, id: northern-foremost-troops, name: 'The foremost northern troops, on the hills south and south-east of the town on 6 September'}
+    - {side: usa, type: armour, at: [128.89793, 35.9739], width: 1500, depth: 900, facing: 90, id: american-tanks, name: 'Five American tanks, which help win the town back on the afternoon of 6 September, by one account'}
+  arrows:
+    - {side: south-korea, path: [[128.90126, 36.12679], [128.87684, 36.09603], [128.86907, 36.05985], [128.88128, 36.02185]], width: 380, id: southern-8th-division, name: 'The southern 8th Division breaks up and falls back, 5 September', style: dashed}
+    - {side: north-korea, path: [[128.92013, 36.14488], [128.91791, 36.14036], [128.9168, 36.13493]], width: 420, id: northern-15th-division, name: The northern 15th Division attacks from the north}
+    - {side: north-korea, path: [[128.99117, 36.13403], [128.9723, 36.10508], [128.94677, 36.08699], [128.92235, 36.08065]], width: 320, id: northern-tanks, name: A northern tank gets behind the southern line}
+    - {side: north-korea, path: [[129.02336, 36.13222], [129.02003, 36.07703], [128.98673, 36.01823], [128.95565, 35.992], [128.939, 35.973], [128.94899, 35.96124], [128.96175, 35.95219]], width: 420, id: northern-foremost-troops, name: 'Northern troops come down into the town on 6 September, and go on to the hills beyond it'}
+    - {side: usa, path: [[128.90681, 35.9739], [128.91791, 35.9739], [128.92901, 35.97345]], width: 320, id: american-tanks, name: 'American tanks and southern troops win the town back, by one account'}
+  clashes:
+    - {at: [128.93789, 36.14217], size: 800}
+markers: [yeongcheon-the-breakthrough-town, yeongcheon-the-breakthrough-bohyeon, yeongcheon-the-breakthrough-jacheon]

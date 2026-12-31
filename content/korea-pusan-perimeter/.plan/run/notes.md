@@ -23,3 +23,4 @@
   fail the check. Reviewers' own quotes failed it too, and each cost a researcher's run.
 - plan, 2026-12-31: `plan_check` asks for a description in `references.urls` that no task writes; nine agents reported it.
 - plan, 2026-12-31: a fact checker left a Korean word in a plan's `opens`, and the names check looks at capitals alone.
+- build: the overseer's background command stops after two hours, which cuts the launcher off in the middle of `build`; the launcher was started again on the same session.

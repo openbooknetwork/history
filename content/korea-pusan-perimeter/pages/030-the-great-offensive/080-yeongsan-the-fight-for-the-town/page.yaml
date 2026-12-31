@@ -1,0 +1,36 @@
+# Written by content/korea-pusan-perimeter/.plans/second-nakdong-bulge-1950.mjs. Change it there and run it again.
+title: "The Fight for Yeongsan"
+date: "2 September 1950"
+when: 1950-09-02
+zones: []
+routes: []
+sources:
+  - "R. E. Appleman, South to the Naktong, North to the Yalu, US Army official history, ch. 24"
+  - "L. Montross and N. A. Canzona, U.S. Marine Operations in Korea, vol. 1, The Pusan Perimeter"
+map_sources:
+  - text: "River, road and places: © OpenStreetMap contributors, ODbL"
+    url: https://www.openstreetmap.org/copyright
+bbox: [128.494, 35.434, 128.566, 35.471]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.35968, 35.58], [128.36069, 35.57638], [128.3596, 35.56896], [128.35692, 35.56377], [128.35027, 35.55343], [128.34959, 35.55057], [128.34981, 35.54497], [128.35184, 35.53695], [128.361, 35.52688], [128.37158, 35.51797], [128.39124, 35.50957], [128.40392, 35.50258], [128.41825, 35.4956], [128.42344, 35.49188], [128.42478, 35.48973], [128.42524, 35.48804], [128.42487, 35.48356], [128.42158, 35.47731], [128.41998, 35.47552], [128.41503, 35.4718], [128.41025, 35.46909], [128.39478, 35.46322], [128.38279, 35.45807], [128.3801, 35.45628], [128.37695, 35.45322], [128.37569, 35.45051], [128.37482, 35.44691], [128.37595, 35.4413], [128.37724, 35.43896], [128.38597, 35.4277], [128.38874, 35.42593], [128.39549, 35.42286], [128.40596, 35.4198], [128.4188, 35.4173], [128.42191, 35.41601], [128.424, 35.41442], [128.42652, 35.41147], [128.43686, 35.39295], [128.44007, 35.38929], [128.44457, 35.38647], [128.44999, 35.38438], [128.46367, 35.38111], [128.47193, 35.3806], [128.47679, 35.38103], [128.47995, 35.38188], [128.49677, 35.39501], [128.49952, 35.3964], [128.50393, 35.39732], [128.50925, 35.39711], [128.51472, 35.39599], [128.53283, 35.38743], [128.5519, 35.37991], [128.55848, 35.37837], [128.56499, 35.37803], [128.57388, 35.37857], [128.58047, 35.37973], [128.58504, 35.38296], [128.59365, 35.39217], [128.59653, 35.3936], [128.6, 35.39317]], width: 280, id: nakdong, name: The Nakdong}
+  works:
+    - {side: neutral, width: 35, id: road, name: The road from the river by Yeongsan to Miryang, path: [[128.383, 35.44], [128.3884, 35.4354], [128.3985, 35.4271], [128.4107, 35.424], [128.4188, 35.4316], [128.4203, 35.4359], [128.4302, 35.4418], [128.4355, 35.4454], [128.4407, 35.4448], [128.4489, 35.4492], [128.4495, 35.4584], [128.4594, 35.4578], [128.4701, 35.4571], [128.4811, 35.4587], [128.4891, 35.4605], [128.4983, 35.4573], [128.5089, 35.4589], [128.5189, 35.4595], [128.5265, 35.4567], [128.5272, 35.4523], [128.5277, 35.4508], [128.5326, 35.4483], [128.5372, 35.4456], [128.5493, 35.4447], [128.5577, 35.4436]]}
+  units:
+    - {side: usa, type: infantry, at: [128.5355, 35.4512], width: 520, depth: 260, facing: 325, id: engineers, name: 'American engineers of the 2nd Engineer Battalion, fighting as infantry on the hill'}
+    - {side: usa, type: armour, at: [128.5215, 35.4475], width: 380, depth: 240, facing: 10, id: american-tanks, name: American tanks at the edge of the town}
+    - {side: usa, type: infantry, at: [128.5435, 35.4478], width: 560, depth: 280, facing: 290, id: ninth-infantry, name: '9th Infantry under John Hill, with its 2nd Battalion in front'}
+    - {side: usa, type: infantry, at: [128.5555, 35.4458], width: 560, depth: 280, facing: 280, id: marines-second-battalion, name: '2nd Battalion, 5th Marines, under Raymond Murray, covering the road'}
+    - {side: north-korea, type: infantry, at: [128.505, 35.4655], width: 800, depth: 300, facing: 110, id: first-regiment, name: '1st Regiment, northern 9th Division, under Pak Kyo-sam'}
+    - {side: north-korea, type: infantry, at: [128.503, 35.4495], width: 800, depth: 300, facing: 85, id: second-regiment, name: '2nd Regiment, northern 9th Division, under Pak Kyo-sam'}
+    - {side: north-korea, type: infantry, at: [128.523, 35.4562], width: 480, depth: 260, facing: 140, id: town-battalion, name: 'Northern infantry in Yeongsan, about a battalion'}
+    - {side: north-korea, type: armour, at: [128.5297, 35.458], width: 340, depth: 240, facing: 165, id: northern-tanks, name: Four northern tanks in Yeongsan}
+  arrows:
+    - {side: north-korea, path: [[128.5065, 35.446], [128.511, 35.4437], [128.516, 35.446], [128.5175, 35.4505], [128.5205, 35.4545]], width: 90, id: town-battalion, name: Northern troops enter the town from the south in the night}
+    - {side: north-korea, path: [[128.5205, 35.4582], [128.516, 35.4615], [128.51, 35.462]], width: 70, id: town-battalion, name: The northern troops are driven into the hills by evening, style: dashed}
+    - {side: usa, path: [[128.54, 35.4468], [128.5345, 35.447], [128.529, 35.4495], [128.5245, 35.4522], [128.5175, 35.4545], [128.512, 35.4565]], width: 90, id: ninth-infantry, name: The 9th Infantry and tanks win the town back at 15:00 and go on to the first low hills}
+    - {side: usa, path: [[128.565, 35.4432], [128.562, 35.4442], [128.5592, 35.4452]], width: 80, id: marines-second-battalion, name: The Marines come up the road}
+  clashes:
+    - {at: [128.532, 35.4545], size: 150}
+markers: [yeongsan-the-fight-for-the-town-yeongsan, yeongsan-the-fight-for-the-town-hill, yeongsan-the-fight-for-the-town-murray, yeongsan-the-fight-for-the-town-pak]

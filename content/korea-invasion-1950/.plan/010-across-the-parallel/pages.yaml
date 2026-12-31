@@ -25,14 +25,6 @@
   markers: [dongducheon, pocheon, uijeongbu]
   battles:
     - { id: uijeongbu-1950, phases: false }
-- id: chuncheon-and-hongcheon
-  title: "The Defence of Chuncheon"
-  date: "25 June 1950"
-  when: "1950-06-25"
-  tells: "The northern II Corps is to take Chuncheon and Hongcheon on the first day and then turn west towards Suwon, behind the southern army. In its way stands the southern 6th Division, with one regiment before Chuncheon, one before Hongcheon and one in reserve at Wonju. Its positions are fully manned on 25 June."
-  markers: [chuncheon, hongcheon, wonju-reserve, hwacheon, inje]
-  battles:
-    - { id: chuncheon-1950, phases: true }
 - id: east-coast-landings
   title: "Landings on the East Coast"
   date: "25–28 June 1950"
@@ -42,3 +34,11 @@
   markers: [gangneung, samcheok, jeongdongjin, daegwallyeong, transport-sunk]
   battles:
     - { id: east-coast-1950, phases: false }
+- id: chuncheon-and-hongcheon
+  title: "The Defence of Chuncheon"
+  date: "25 June 1950"
+  when: "1950-06-25"
+  tells: "The northern II Corps is to take Chuncheon and Hongcheon on the first day and then turn west towards Suwon, behind the southern army. In its way stands the southern 6th Division, with one regiment before Chuncheon, one before Hongcheon and one in reserve at Wonju. Its positions are fully manned on 25 June."
+  markers: [chuncheon, hongcheon, wonju-reserve, hwacheon, inje]
+  battles:
+    - { id: chuncheon-1950, phases: true }

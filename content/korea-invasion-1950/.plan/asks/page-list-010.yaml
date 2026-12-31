@@ -1,0 +1,6 @@
+asks:
+  - line: "P7 last"
+    to: overseer
+    file: sources.yaml
+    entry: "`dates`, the section 010, `last`"
+    says: "The page list has the order of the agreed brief: the user ruled on 2026-12-31 that the east coast page goes ahead of Chuncheon (decisions.md), and brief/010.md and brief/010.yaml have it so. `last` in sources.yaml was not changed with the brief: it still has `battle: east-coast-1950`, with the `opens` and the quotes of that page. It should have `chuncheon-1950`, whose lead page opens on 25 June 1950 too, so the brief's date `last` stands. A source for it is encykorea.aks.ac.kr-Article-E0058023.txt, which the claims 010.51 and 010.53 of research/010.yaml quote for the attack of 25 June; koreanwaronline.com-history-Appleman-Chapter3.txt has the positions there fully manned when the attack came (claim 010.49)."

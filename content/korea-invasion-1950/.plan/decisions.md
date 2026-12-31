@@ -46,3 +46,4 @@
 - session pre-plan-20261231T163120-477ec898: ended.
 - 2026-12-31: step pre-plan-check: done again, on the user's ruling for 010. Six page lists, 32 pages, all in time order with their phases. Cost so far $77.47, the research of the stopped `plan` run in it.
 - The transcripts of this run are not packed: the repo is public, and each transcript holds the user's email address. They stay in the container until the user rules.
+- 2026-12-31: the user's ruling: the transcripts stay out of the public branch, for the whole run. Step 2 of "Commits" in `agents/cloud.md` is left out at every save, and the pull request names no unpack of transcripts.

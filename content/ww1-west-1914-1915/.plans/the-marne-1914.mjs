@@ -280,7 +280,7 @@ const L = 5400;
 writePlan(page('060-marne-to-the-aisne', 'The Marne: back to the Aisne', '10 – 13 September 1914', '1914-09-10', 'aisne', ['edmonds', 'perris', 'cochet', 'wiki']), {
   bbox: front,
   emblem: {
-    water: rivers(front, ['marne', 'ourcq', 'grand-morin', 'petit-morin', 'vesle', 'aisne', 'oise'], 750, 0.008),
+    water: rivers(front, ['marne', 'ourcq', 'grand-morin', 'petit-morin', 'vesle', 'aisne', 'oise'], 750, 0.009),
     units: [
       unit(G, [3.260, 49.462], 35000, L, 185, 'german-first-army', 'German First Army under Kluck, on the heights north of the Aisne'),
       unit(G, [4.130, 49.300], 20000, L, 215, 'second-army', 'German Second Army under Bülow, on the hills near Reims'),

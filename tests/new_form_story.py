@@ -174,7 +174,8 @@ Nothing.
 
 def fresh():
     """The files of the story, by path from its folder."""
-    tannenberg = {"id": "tannenberg-1914", "name": "Tannenberg", "phases": True, "phase_pages": 1}
+    tannenberg = {"id": "tannenberg-1914", "name": "Tannenberg", "phases": True, "phase_pages": 1,
+                  "when": "1914-08-26", "phase_days": ["1914-08-28"]}
     sections = [
         {
             "number": "010",
@@ -190,9 +191,9 @@ def fresh():
             "id": "the-battle",
             "years": "26 August – September 1914",
             "first": "1914-08-26",
-            "last": "1914-09",
+            "last": "1914-09-13",
             "pages": 5,
-            "battles": [tannenberg, {"id": "lakes-1914", "name": "The Lakes", "phases": False}],
+            "battles": [tannenberg, {"id": "lakes-1914", "name": "The Lakes", "when": "1914-09-07", "phases": False}],
         },
     ]
     files = {
@@ -203,7 +204,7 @@ def fresh():
         "left East Prussia by the middle of September 1914.",
         ".wikipedia/Tannenberg.infobox.txt": "The infobox.",
         ".references/book.txt": "The book. Germany gave the order to mobilise on 1 August. The first corps reached "
-        "the border on 20 August. The battle opened on 26 August.",
+        "the border on 20 August. The battle opened on 26 August. By 13 September the Russians had left East Prussia.",
         ".plan/brief.yaml": {"form": 2, "max_pages": 12, "sections": sections},
         ".plan/brief.md": BRIEF_MD,
         ".plan/rules.md": "# Story rules\n\nDates are in the Gregorian calendar.\n",
@@ -242,7 +243,7 @@ def fresh():
                         "battle": "none",
                         "opens": "What came after the battle",
                         "sources": [
-                            dated("Tannenberg.wiki", "1914-09", "left East Prussia by the middle of September 1914")
+                            dated("book.txt", "1914-09-13", "By 13 September the Russians had left East Prussia")
                         ],
                     },
                 },

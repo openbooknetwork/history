@@ -140,7 +140,7 @@ const pages = [
       'dusseldorf-1923': { at: P.dusseldorf, icon: 'flag', color: 'allies-occupied' },
       'duisburg-1923': { at: P.duisburg, icon: 'flag', color: 'allies-occupied' },
     } },
-  { dir: '060-lausanne', id: 'lausanne', routes: [],
+  { dir: '060-lausanne', id: 'lausanne', lakes: false, routes: [],
     markers: {
       'lausanne-town': { at: P.lausanne, icon: 'scroll', color: 'other-states' },
       'ankara-1923': { at: P.ankara, icon: 'landmark', color: 'turkey' },
@@ -192,6 +192,7 @@ for (const p of pages) {
   const when = pp.until ? `{ from: ${day(pp.when)}, to: ${day(pp.until)} }` : day(pp.when);
   let y = HEAD + `title: ${q(pp.title)}\ndate: ${q(pp.date)}\nwhen: ${when}\nbbox: [${mp.bbox.join(', ')}]\n` +
     `zones: ${list(zonesOf(p.id))}\nroutes: ${list(p.routes)}\nmarkers: ${list(ids)}\n`;
+  if (p.lakes === false) y += 'lakes: false\n';
   const battle = battles.find(b => b.page === p.id);
   if (battle) y += `battle: ${battle.id}\n`;
   // A reviewer may fill the sources in page.yaml: a rerun keeps the lines already there.

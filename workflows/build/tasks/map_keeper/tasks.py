@@ -11,7 +11,7 @@ from story.stages import StageError, Stages
 from story.zones import Zones
 from winslow import Constraint, Producer, transient_property
 
-from ...constraints import StagedByRule
+from ...constraints import PagesInOrder, StagedByRule
 from ..overseer.tasks import ExportPlan
 
 
@@ -23,7 +23,7 @@ class DrawZones(Producer, StoryTask):
     agent_name = "map-keeper"
     content_types = changes.DECLARED["draw-zones"]
     dependencies = ExportPlan
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, PagesInOrder)
     success_constraints = MarksHold
 
     def can_check(self):

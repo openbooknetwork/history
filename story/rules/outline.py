@@ -1,5 +1,5 @@
 """The validations of `outline`: the brief, the two lists of addresses, the source map, the rulings and the rules.
-Rule ids are those of the spec: O1 to O33, F11."""
+Rule ids are those of the spec: O1 to O34, F11."""
 
 import re
 from pathlib import Path
@@ -10,9 +10,10 @@ from story.forms import prose
 from story.forms.base import SLUG, Fault
 from story.forms.articles import Answers
 from story.forms.brief import Brief
-from story.forms.files import UNDATED, articles_reviewed, ends_judged, lines
+from story.forms.files import DAYS_UNGIVEN, UNDATED, articles_reviewed, ends_judged, lines
 from story.forms.rulings import Rulings
 from story.forms.sources import NONE, SourceMap
+from story.pageorder import BriefOrder
 from story.quotes import WORDS, holds, length, squash
 from story.rules import validation
 
@@ -104,12 +105,34 @@ def no_stray_folder(files):
             yield Fault(f"brief.yaml: a section for the slice `brief/{name}`, or no such slice", "F11")
 
 
+def battles_give_their_days(files):
+    """O14: each battle gives the day its page opens, and one with phases the day of each phase page. `pre-plan` lists
+    no phase page, so an order that no build takes was agreed there."""
+    brief = files.brief().value
+    excused = Path(files.story).name in DAYS_UNGIVEN
+    for section in brief.sections if brief else ():
+        for battle in section.battles:
+            where = f"for the battle `{battle.id}` of the section {section.number}"
+            if battle.when is None and (battle.phase_days or not excused):
+                yield Fault(f"brief.yaml: `when`, the day its page opens, {where}", "O14")
+            if battle.phases and battle.phase_days is None and not excused:
+                yield Fault(f"brief.yaml: `phase_days`, the day each phase page opens, {where}", "O14")
+
+
+def days_run_forward(files):
+    """O9: the days the brief gives are in the order the build holds the pages to."""
+    brief = files.brief().value
+    order = BriefOrder(brief)
+    for step, ahead in order.back() if brief else ():
+        yield Fault(order.line(step, ahead), "O9")
+
+
 validation(
     "brief",
     Brief,
     plan("brief.yaml"),
     brief_form,
-    (brief_text_agrees, story_file, no_stray_folder),
+    (brief_text_agrees, story_file, no_stray_folder, battles_give_their_days, days_run_forward),
     says="the brief",
     unit="sections",
 )
@@ -518,12 +541,29 @@ def a_lead_page_has_its_day(files):
             )
 
 
+def an_end_has_the_day_of_its_battle(files):
+    """O34: the battle the source map names for an end of a section opens on the brief's `first` or `last`. They are one
+    page, and `pre-plan` holds it to both (P6, P9): with two days no page list could stand."""
+    brief, sources = files.brief().value, files.sources().value
+    if brief is None or sources is None:
+        return
+    for number, key, end in sources.ends:
+        section, battle = brief.section(number), brief.battles.get(end.battle)
+        if section and battle and battle.when and battle.when != getattr(section, key):
+            yield Fault(
+                f"brief.yaml: one day for the `{key}` and the `when` of `{end.battle}`, which are one page, and it has "
+                f"{getattr(section, key)} and {battle.when}, for the section {number}",
+                "O34",
+            )
+
+
 validation(
     "rulings",
     Rulings,
     plan("rulings.yaml"),
     rulings_form,
-    (phases_rest_on_positions, rulings_name_what_exists, a_lead_page_has_its_day),
+    (phases_rest_on_positions, rulings_name_what_exists, a_lead_page_has_its_day,
+     an_end_has_the_day_of_its_battle),
     says="the rulings",
     unit="entries",
     optional=True,

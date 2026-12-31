@@ -18,6 +18,7 @@ from story.forms import prose
 from story.forms.base import Fault, read_data
 from story.forms.brief import Brief
 from story.forms.collection import Corrections, Draft, Events, Scope, Stories
+from story.pageorder import DraftOrder
 from story.quotes import WORDS, length, parts, places, squash
 from story.rules import COLLECTION, validation
 from story.rules.outline import address_faults
@@ -314,17 +315,14 @@ def makes_a_brief(files, member):
 
 
 def in_time_order(files, member):
-    """D2: the pages of a section run forward, each held to every page before it."""
+    """D2: the pages run forward as the build will hold them, phase pages counted. Once the brief is handed over it is
+    the story's own and may have moved on, so its draft is not judged again."""
     found = _draft(files, member)
-    for section in found[1].sections if found else ():
-        latest = None  # the last page that gave a day: "1939-12" between two days hides no step back
-        for place, page in enumerate(section.pages, 1):
-            now, where = moment(page.when), f"for the page {place} of the section {section.number}"
-            if latest and earlier(now, latest):
-                yield Fault(f"draft.yaml: a `when` that is not before that of a page ahead of it, and it has "
-                            f"{page.when}, {where}", "D2")
-            if latest is None or len(now) >= len(latest) or earlier(latest, now):
-                latest = now
+    if not found or files.written(found[0].draft_file(member).with_name("handed-over.yaml")):
+        return
+    order = DraftOrder(found[1])
+    for step, ahead in order.back():
+        yield Fault(order.line(step, ahead), "D2")
 
 
 def tells_its_events(files, member):

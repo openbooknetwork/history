@@ -6,7 +6,7 @@ from story.disk import first, tally
 from story.reviews import depended, reviewer_passed
 from winslow import Producer
 
-from ...constraints import NoLandBare, ZonesStaged
+from ...constraints import NoLandBare, PagesInOrder, ZonesStaged
 from ..base import SectionTask
 from ..map_auditor.tasks import AuditZones
 from ..map_keeper.tasks import StageZones
@@ -24,7 +24,7 @@ class DrawMaps(Producer, SectionTask):
     # the section's plan is the plan workflow's: its maps start once it is whole
     # ZonesStaged before NoLandBare: the first to reject ends the check, and until `stage-zones` has run a zone
     # it would add reads as bare land that only `plan` could answer
-    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, ZonesStaged, NoLandBare)
+    checkability_constraints = (BriefAgreed, BriefSliced, PagesInOrder, SectionPlanned, ZonesStaged, NoLandBare)
     success_constraints = MarksHold
 
     def can_check(self):

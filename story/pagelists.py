@@ -19,8 +19,9 @@ import re
 
 import yaml
 
-from .brief import WHEN, Brief
+from .brief import Brief
 from .disk import parse_base, tally
+from .pageorder import ListOrder, key
 from .parsecache import parsed
 from .reviews import digest
 
@@ -40,15 +41,6 @@ def read(file):
         return None
 
 
-def order(when):
-    """A `when` as a number that sorts: a year BC counts backwards and its months forwards."""
-    match = WHEN.fullmatch(str(when))
-    if not match:
-        return None
-    sign, year, month, day = match.groups()
-    return (-1 if sign else 1) * int(year) * 10000 + int(month or 0) * 100 + int(day or 0)
-
-
 def twice(values):
     """The values that occur more than once, in the order they first do."""
     return [value for value in dict.fromkeys(values) if values.count(value) > 1]
@@ -60,6 +52,8 @@ class PageList:
     def __init__(self, story, entry):
         self.number, self.name = str(entry.get("number")), entry.get("id")
         self.expected = entry.get("pages")
+        # the brief's battles with phases: the list holds none of their phase pages, and `expected` counts them
+        self.phased = [battle for battle in entry.get("battles") or () if battle.get("phases")]
         self.folder = story / ".plan" / f"{self.number}-{self.name}"
         self.file = self.folder / "pages.yaml"
         self.record = self.folder / "built-from.yaml"
@@ -94,7 +88,7 @@ class PageList:
         lacks += [f"`{part}` as text" for part in TEXTS if part in page and not isinstance(page[part], str)]
         if isinstance(page.get("id"), str) and not NAME.fullmatch(page["id"]):
             lacks.append("an `id` in lower case with hyphens")
-        if isinstance(page.get("when"), str) and order(page["when"]) is None:
+        if isinstance(page.get("when"), str) and key(page["when"]) is None:
             lacks.append("a `when` as a year, a year and a month, or a full date")
         markers = page.get("markers")
         if "markers" in page and not (isinstance(markers, list) and all(NAME.fullmatch(str(m)) for m in markers)):
@@ -129,10 +123,9 @@ class PageList:
         lacks = [f"pages.yaml: {lack} for the page `{name}`" for name, lack in each]
         ids = [page.get("id") for page in pages]
         lacks += [f"pages.yaml: one page only with the id `{name}`" for name in twice(ids)]
-        whens = [order(page.get("when")) for page in pages]
-        for before, after, page in zip(whens, whens[1:], pages[1:]):
-            if before is not None and after is not None and after < before:
-                lacks.append(f"pages.yaml: a `when` not before the page ahead of it for the page `{page.get('id')}`")
+        # without the phase pages: a line on one would block its battle coordinator, who alone can put it right
+        for step, _ in ListOrder([(self.number, pages)], {}).back():
+            lacks.append(f"pages.yaml: a `when` not before the page ahead of it for the page {step.name}")
         phased = {battle.get("id") for battle in self.battles if battle.get("phases") == "true"}
         for page in pages:
             if "phase_of" in page and page["phase_of"] not in phased:
@@ -189,14 +182,11 @@ class PageLists:
 
     def across(self):
         """The faults a script can see from one section to the next, each a mapping with what it `says`."""
-        faults, last = [], None
-        for pages in self.lists:
-            whens = [(page.get("id"), order(page.get("when"))) for page in pages.pages]
-            whens = [(name, when) for name, when in whens if when is not None]
-            if whens and last and whens[0][1] < last[1]:
-                says = f"the page `{whens[0][0]}` starts before `{last[0]}`, the last page of the section ahead"
-                faults.append({"section": pages.number, "says": says})
-            last = whens[-1] if whens else last
+        faults = []
+        for step, ahead in ListOrder([(pages.number, pages.pages) for pages in self.lists], {}).back():
+            if step.section != ahead.section:  # a step back inside a section is a lack of its own list
+                says = f"the page {step.name} starts before {ahead.name}, the last page of the section ahead"
+                faults.append({"section": step.section, "says": says})
         owners = {"marker": {}, "page": {}, "battle": {}}
         for pages in self.lists:
             ids = {

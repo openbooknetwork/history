@@ -46,7 +46,7 @@ def a_phase_page_as_the_end(files):
 def the_briefs_day_is_the_phase_pages(files):
     """The source map put right, with the lead page and its day, and the brief as the overseer left it: its
     `first` on the day of the ring, by a ruling `change-brief`."""
-    files[BRIEF]["sections"][1]["first"] = RING
+    files[BRIEF]["sections"][1]["first"] = files[BRIEF]["sections"][1]["battles"][0]["when"] = RING
     files[SOURCES]["against-the-brief"].append(dict(POINT))
     files[RULINGS]["against-the-brief"].append(dict(RULING))
 
@@ -85,7 +85,10 @@ def test_the_outline_does_not_end_on_the_day_of_a_phase_page(root, monkeypatch):
     # agrees the brief again; the outline ends
     def overseer(live, name, sent):
         assert live.context(name)["lacks"] == [O31]
-        rewrite(story / BRIEF, lambda brief: brief["sections"][1].update(first=LEAD))
+        def lead(brief):
+            brief["sections"][1]["first"] = brief["sections"][1]["battles"][0]["when"] = LEAD
+
+        rewrite(story / BRIEF, lead)
         rewrite(story / RULINGS, lambda rulings: rulings["brief"].update(agreed=Brief(story).digest))
 
     workflow = early.load("outline", early.STORY, monkeypatch, root / "content")

@@ -180,6 +180,25 @@ def test_the_rulings_reach_the_overseer_alone(local, capsys):
         assert ("The user is away" in capsys.readouterr().out) is told
 
 
+def test_no_agent_is_started_for_a_ruling_that_nobody_handed_over(local, capsys):
+    # 31 Dec 2026, korea-pusan-perimeter: the overseer's agent was started twice for the user's rulings, and proposed
+    roster = [{"key": "settle-brief-1", "name": "settle-brief", "groups": ["overseer"], "agent_name": "overseer"},
+              {"key": "write-rules-1", "name": "write-rules", "groups": ["overseer"], "agent_name": "overseer"}]
+    waits = {"settle-brief-1": asked("9 points have no ruling"), "write-rules-1": PASSED}
+    one = a_winslow([waits], roster)
+    while asyncio.run(one.round()):
+        assert not one.agents
+    said = capsys.readouterr().out.splitlines()
+    assert not local.started and said[-1].startswith("waits: settle-brief-1 for a ruling")
+    assert any("no --rulings line hands it over: 9 points have no ruling" in line for line in said)
+    # its other tasks need nobody's word, and with the line the ruling is the agent's
+    one = a_winslow([{**waits, "write-rules-1": asked("rules.md is not written")}], roster)
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"overseer"}
+    one = a_winslow([waits], roster)
+    one.rulings = "The user is away: the rulings are yours."
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"overseer"}
+
+
 def test_long_contexts_give_way_under_the_cap():
     asks = [{"key": f"check-texts-{n}", "message": f"message {n}", "context": {"failures": "é" * (20_000 + n)}}
             for n in range(7)]

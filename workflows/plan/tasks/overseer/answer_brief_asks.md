@@ -52,6 +52,9 @@ thin-claims:
 - A figure on a claim that Wikipedia alone gives: where the story may tell it, write the ruling `tell` or `doubt`
   under `thin-claims`, then answer `changed`. Where it may not, answer `stands`: the coordinator then cites another
   claim or takes the figure out.
+- A phase page opens after a page behind it whose day the brief gives: where the phase can open earlier, or the battle
+  can do without it, answer `stands` and give the day, or write the ruling `fewer-phases` and answer `changed`.
+  Where neither is right by the sources, the order of the brief is wrong: answer `outline`.
 - Any other fault of the brief: answer `outline`, as the file above says.
 
 ## Done

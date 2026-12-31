@@ -216,6 +216,42 @@ CASES = [
     ),
     ("O5", "brief", {}, put(BRIEF, "sections", 1, "battles", 1, "phase_pages", 1), "no `phase_pages`, since"),
     ("O5", "brief", {}, put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 6), "`phase_pages` of 5 or less"),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", DROP),
+        "`phase_days`, the day each phase page opens, for the battle `tannenberg-1914` of the section 020",
+    ),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-08-28", "1914-08-29"]),
+        "a day in `phase_days` for each of its 1 phase pages, and it has 2",
+    ),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 1, "phase_days", ["1914-09-07"]),
+        "no `phase_days`, since it has `phases: false`",
+    ),
+    (
+        "O14",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 1, "when", DROP),
+        "`when`, the day its page opens, for the battle `lakes-1914` of the section 020",
+    ),
+    (
+        "O9",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-09-08"]),
+        "a day that is not before 1914-09-08, the day of phase 1 of `tannenberg-1914`, and it has 1914-09-07, for the "
+        "page of `lakes-1914`",
+    ),
     ("O6", "brief", {}, swap(MD, "`lakes-1914` (card)", "the Lakes (card)"), "the battle id `lakes-1914` in backticks"),
     ("O6", "brief", {}, swap(MD, "Rawa is told", "`rawa-1914` is told"), "no `rawa-1914` in backticks"),
     ("O7", "brief", {}, put(BRIEF, "sections", 0, "pages", 2), "`pages` of 3 or more for the section 010"),
@@ -229,13 +265,14 @@ CASES = [
     ("O8", "brief", {}, put(BRIEF, "max_pages", 7), "7 pages at most, its `max_pages`, and the sections have 8"),
     ("O9", "brief", {}, put(BRIEF, "sections", 0, "first", DROP), "brief.yaml: `first` for the section 010"),
     ("O9", "brief", {}, put(BRIEF, "sections", 0, "last", "August 1914"), "`last` as a year, a year and a month"),
-    ("O9", "brief", {}, put(BRIEF, "sections", 0, "last", "1914-07"), "a `last` that is not before its `first`"),
+    ("O9", "brief", {}, put(BRIEF, "sections", 0, "last", "1914-07"), "1914-07, for the `last` of the section 010"),
     (
         "O9",
         "brief",
         {},
         put(BRIEF, "sections", 1, "first", "1914-08-19"),
-        "a `first` that is not before the `last` of the section 010 for the section 020",
+        "a day that is not before 1914-08-20, the day of the `last` of the section 010, and it has 1914-08-19, for the "
+        "`first` of the section 020",
     ),
     ("O11", "brief", {}, swap(MD, "## Sections", "## Parts"), "brief.md: the heading `## Sections`"),
     ("O11", "brief", {}, swap(MD, "The armies gather.", ""), "`**Tells:**` with a line or more for the section 010"),
@@ -491,11 +528,12 @@ CASES = [
         "an `until` that is not before its `when` for the page `the-road`",
     ),
     (
-        "P5",
+        "P8",
         "page-list",
         S020,
         put(f"{P010}/pages.yaml", 2, "when", "1914-08-27"),
-        "a first page not before `the-border`, 1914-08-27, the last page of the section 010, for the page `tannenberg`",
+        "a `when` that is not before 1914-08-27, when `the-border` opens, and it has 1914-08-26, for the page "
+        "`tannenberg`",
     ),
     (
         "P5",
@@ -505,11 +543,18 @@ CASES = [
         "no marker id `berlin`, which the section 010 has too",
     ),
     (
-        "P5",
-        "brief",
-        {},
-        put(BRIEF, "sections", 0, "last", "1914-08"),
-        "the day in its `first` and in the `last` of the section 010, which are of one month, for the section 020",
+        "P9",
+        "page-list",
+        S020,
+        put(f"{P020}/pages.yaml", 2, "when", "1914-09-08"),
+        "the brief's `when` of `lakes-1914`, 1914-09-07, and it has 1914-09-08, for the page `the-lakes`",
+    ),
+    (
+        "P6",
+        "page-list",
+        S020,
+        put(BRIEF, "sections", 1, "last", "1914-09"),
+        "the brief's `last`, 1914-09, as the `when` of its last page, and `the-end` has 1914-09-13",
     ),
     (
         "P6",
@@ -518,7 +563,7 @@ CASES = [
         put(f"{P020}/pages.yaml", 0, "when", "1914-08-27"),
         "the brief's `first`, 1914-08-26, as the `when` of its first page, and `tannenberg` has 1914-08-27",
     ),
-    ("P6", "plan", S020, put(f"{P020}/pages.yaml", 4, "when", "1914-10-02"), "the brief's `last`, 1914-09,"),
+    ("P6", "plan", S020, put(f"{P020}/pages.yaml", 4, "when", "1914-10-02"), "the brief's `last`, 1914-09-13,"),
     (
         "L1",
         "claims",
@@ -1083,6 +1128,22 @@ CASES = [
         put(BRIEF, "sections", 1, "first", "1914-08-28"),
         "brief.yaml: a `first` that a source of the lead page of `tannenberg-1914` gives, one of 1914-08-26, in "
         "place of 1914-08-28, for the section 020",
+    ),
+    (
+        "P8",
+        "page-list",
+        S020,
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-09-08"]),
+        "a `when` that is not before 1914-09-08, when phase 1 of `tannenberg-1914` opens, and it has "
+        "1914-09-07, for the page `the-lakes`",
+    ),
+    (
+        "P8",
+        "page-list",
+        S020,
+        put(BRIEF, "sections", 1, "battles", 0, "phase_days", ["1914-08-25"]),
+        "a `when` that is not after 1914-08-25, when phase 1 of `tannenberg-1914` opens, and it has "
+        "1914-08-26, for the page `tannenberg`",
     ),
     (
         "P7",
@@ -2114,13 +2175,13 @@ def test_a_month_and_a_day_of_one_month_need_no_point(tmp_path):
     """O29 (a): two dates differ only as far as both give the date."""
     last = (SOURCES, "dates", "020", "last", "sources")
     month = {"file": "Tannenberg.wiki", "when": "1914-08", "quote": "from 26 to 30 August 1914"}
-    change = both(put(*last, 0, "when", "1914-09-13"), put(*FIRST_020[:-1], ADD, month))
+    change = both(put(*last, ADD, {**month, "when": "1914-09"}), put(*FIRST_020[:-1], ADD, month))
     assert rules.run("source-map", build(tmp_path, change)).lines == []
     # a day of another month is another date
     story = build(tmp_path, put(*last, 0, "when", "1914-10-01"))
     (line,) = lines_of(story, "O29")
     assert "a point `020-last`" in line
-    assert "`Tannenberg.wiki` gives 1914-10-01 and the brief's `last` is 1914-09" in line
+    assert "`book.txt` gives 1914-10-01 and the brief's `last` is 1914-09-13" in line
 
 
 def test_a_day_that_wikipedia_alone_gives_needs_a_point(tmp_path):
@@ -2319,7 +2380,8 @@ def test_only_the_lead_page_of_a_battle_with_phases_is_held_to_its_sources(tmp_p
     end of a battle with a card alone. Those keep O29, a point and a ruling."""
 
     def rulings(*changes):
-        return rules.run("rulings", build(tmp_path, both(*changes))).lines
+        faults = rules.run("rulings", build(tmp_path, both(*changes))).faults
+        return [fault.line for fault in faults if fault.rule == "O31"]
 
     late = put(BRIEF, "sections", 1, "first", "1914-08-28")
     assert len(rulings(late)) == 1
@@ -2355,6 +2417,7 @@ def test_an_end_page_carries_the_battle_of_its_end(tmp_path):
     lakes_last = both(
         put(f"{P020}/pages.yaml", 2, "battles", []),
         put(f"{P020}/pages.yaml", 4, "battles", [{"id": "lakes-1914", "phases": False}]),
+        put(BRIEF, "sections", 1, "battles", 1, "when", "1914-09-13"),
     )
     assert found(lakes_last) == []
     assert found(lakes_last, put(*LAST_020, "battle", "lakes-1914")) == []
@@ -2390,7 +2453,7 @@ def test_a_story_before_the_battle_of_an_end_is_not_asked_for_it(tmp_path):
     assert all_of(before) == [["O29", "O30"], [], ["P6", "P7", "P7"], ["P6", "P7", "P7"]]
     shutil.rmtree(before)
     shutil.copytree(build(tmp_path, late), before)
-    assert all_of(before) == [["O29"], ["O31"], ["P6"], ["P6"]]
+    assert all_of(before) == [["O29"], ["O31", "O34"], ["P6"], ["P6"]]
 
 
 GARBAGE = [
@@ -2603,3 +2666,134 @@ def test_the_engine_gets_the_digits_of_a_figure_as_a_number(tmp_path):
     from story.mapdesign import MapDesign
 
     assert MapDesign(build(tmp_path, counted())).story_fields()["tally"] == FIGURES
+
+
+def test_a_section_starts_after_the_phases_ahead_of_it(tmp_path):
+    """O9, 31 Dec 2026, korea-pusan-perimeter: a brief of 38 pages was agreed, and a section of it started three days
+    before the last phase of the section ahead. No list of `pre-plan` holds a phase page, so nothing said so."""
+
+    def ahead(files):
+        files[BRIEF]["sections"][0]["battles"] = [
+            {"id": "gumbinnen-1914", "name": "Gumbinnen", "phases": True, "phase_pages": 2,
+             "when": "1914-08-20", "phase_days": ["1914-08-20", "1914-08-27"]}]
+
+    lines = [line for found in rules.each("brief", build(tmp_path, ahead)) for line in found.lines]
+    assert ("brief.yaml: a day that is not before 1914-08-27, the day of phase 2 of `gumbinnen-1914`, and it has "
+            "1914-08-26, for the `first` of the section 020") in lines
+
+
+def test_a_story_agreed_before_the_phase_days_is_not_asked_for_them(tmp_path):
+    from story.forms.files import DAYS_UNGIVEN
+
+    story = build(tmp_path, put(BRIEF, "sections", 1, "battles", 0, "phase_days", DROP))
+    old = story.with_name(DAYS_UNGIVEN[0])
+    lines = {place.name: [line for found in rules.each("brief", place) for line in found.lines if "phase_days" in line]
+             for place in (story, shutil.copytree(story, old))}
+    assert len(lines[story.name]) == 1 and lines[old.name] == []
+
+
+def pages_020(files):
+    return files[f"{P020}/pages.yaml"]
+
+
+def test_a_phase_page_too_late_is_its_battles_fault_and_never_the_sections(tmp_path):
+    """B9: a line of `plan` or of the page list would block the battle coordinator, who alone can move the page."""
+    from story.fullplan import section_list_lacks
+    from story.pagelists import PageLists
+
+    def late(files):
+        pages_020(files)[1]["when"] = "1914-09-20"
+
+    story = build(tmp_path, late)
+    of = {name: [f.line for f in rules.run(name, story, **S020, **more).faults]
+          for name, more in (("page-list", {}), ("plan", {}), ("battle-plan", {"battle": "tannenberg-1914"}))}
+    order = {name: [line for line in lines if "is not before" in line] for name, lines in of.items()}
+    assert order["page-list"] == order["plan"] == [] and len(order["battle-plan"]) == 1
+    assert "when `tannenberg-the-ring` opens" in order["battle-plan"][0]
+    assert not [line for line in section_list_lacks(PageLists(story), "020") if "`when`" in line]
+
+
+@pytest.mark.parametrize("ruling", [{"ruling": "no-phases"}, {"ruling": "fewer-phases", "pages": 1}])
+def test_a_phase_page_a_ruling_took_away_is_not_counted(tmp_path, ruling):
+    def change(files):
+        files[BRIEF]["sections"][1]["battles"][0]["phase_days"] = ["1914-09-08"]
+        files[".plan/rulings.yaml"]["battles"] = [{"battle": "tannenberg-1914", "reason": "No file.", **ruling}]
+
+    faults = rules.run("page-list", build(tmp_path, change), **S020).faults
+    assert [fault.line for fault in faults if fault.rule == "P8"] == []
+
+
+def order_of(faults):
+    return [(fault.rule, fault.ask, fault.key) for fault in faults if fault.rule in ("P6", "P8", "P9", "B9")]
+
+
+def test_a_page_a_phase_runs_past_is_asked_of_who_may_move_it(tmp_path):
+    """B9: the battle coordinator may change no page but its own. A day of the brief is the overseer's, and any other
+    page of the section its coordinator's."""
+    from story import asks
+
+    def past(files):
+        pages_020(files)[1]["when"] = "1914-09-08"
+
+    def past_a_plain_page(files):
+        past(files)
+        plain = {**copy.deepcopy(pages_020(files)[2]), "id": "the-road-back", "battles": [], "markers": []}
+        pages_020(files).insert(2, plain)
+        pages_020(files)[3]["when"] = "1914-09-09"
+
+    name, battle = "battle-plan", {**S020, "battle": "tannenberg-1914"}
+    assert order_of(rules.run(name, build(tmp_path / "a", past), **battle).faults) == [
+        ("B9", "overseer", "B9 the-lakes")]
+    story = build(tmp_path / "b", past_a_plain_page)
+    key = "B9 the-road-back"
+    assert order_of(rules.run(name, story, **battle).faults) == [("B9", "section-coordinator", key)]
+    file = asks.file_of(story, name, **battle)
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(dump({"asks": [{"line": key, "to": "section-coordinator", "file": "pages.yaml",
+                                    "entry": "the page the-road-back", "says": "The ring closed later."}]}))
+    held = rules.run(name, story, **battle).held
+    assert [fault.key for fault in held] == [key]
+    assert [one["line"] for one in asks.open_to(story, "section-coordinator", [name], "020")] == [key]
+    assert asks.open_to(story, "overseer", [name]) == []
+
+
+def test_a_phase_page_is_held_to_the_first_page_of_the_next_section(tmp_path):
+    from story.forms.files import Files
+    from story.rules.plan import phase_pages_run_forward
+
+    def late(files):
+        pages = files[f"{P010}/pages.yaml"]
+        pages.append({**copy.deepcopy(pages[-1]), "id": "the-last-fight", "when": "1914-08-27", "phase_of": "border-1914"})
+
+    files = Files(build(tmp_path, late))
+    assert order_of(phase_pages_run_forward(files, "010", "border-1914")) == [("B9", "overseer", "B9 tannenberg")]
+    assert order_of(phase_pages_run_forward(files, "020", "tannenberg-1914")) == []
+
+
+def test_a_day_of_the_brief_is_kept_to_the_letter_but_in_a_story_agreed_before(tmp_path):
+    from story.forms.files import DAYS_UNGIVEN
+
+    def months(files):
+        section = files[BRIEF]["sections"][1]
+        section["last"] = section["battles"][1]["when"] = "1914-09"
+
+    story = build(tmp_path, months)
+    old = shutil.copytree(story, story.with_name(DAYS_UNGIVEN[0]))
+    assert order_of(rules.run("page-list", story, **S020).faults) == [
+        ("P6", "overseer", "P6 last"), ("P9", "overseer", "P9 lakes-1914")]
+    assert order_of(rules.run("page-list", old, **S020).faults) == []
+
+
+def test_an_end_page_and_its_battle_have_one_day_in_the_brief(tmp_path):
+    """O34: `outline` would agree the brief, and every page list would then break P6 or P9."""
+    story = build(tmp_path, put(BRIEF, "sections", 1, "first", "1914-08-25"))
+    assert ("brief.yaml: one day for the `first` and the `when` of `tannenberg-1914`, which are one page, and it has "
+            "1914-08-25 and 1914-08-26, for the section 020") in rules.run("rulings", story).lines
+
+
+def test_the_phase_pages_of_a_battle_ruled_a_card_alone_go(tmp_path):
+    """B10: the battle has no coordinator any more, and the gate of the build counts every page that is written."""
+    ruled = put(".plan/rulings.yaml", "battles", [
+        {"battle": "tannenberg-1914", "ruling": "no-phases", "reason": "No file."}])
+    line = "pages.yaml: no phase page `tannenberg-the-ring`, since `tannenberg-1914` is ruled `no-phases`"
+    assert line in rules.run("plan", build(tmp_path, ruled), **S020).lines

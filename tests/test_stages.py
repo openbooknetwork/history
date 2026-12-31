@@ -387,6 +387,17 @@ def test_a_phase_page_lists_no_zone_that_its_battles_page_does_not(story, monkey
     assert battle_again(story, ["realm", "patch-1915"]).lacks() == []  # a story before the rule is held to nothing new
 
 
+def test_a_phase_page_is_built_on_its_day_of_the_plan(story):
+    pages = battle(story, [])
+    pages.list.pages[-1]["when"] = "1915-04-25"
+    file = story / "pages" / "010-first" / "011-landing-the-assault" / "page.yaml"
+    built = json.loads(file.read_text())
+    for when, lacks in (("1915-04-25", []), ("1915-04-26", [
+            "the phase page `landing-the-assault`: the `when` of pages.yaml, 1915-04-25"])):
+        file.write_text(json.dumps({**built, "when": when}))
+        assert pages.lacks() == lacks
+
+
 def battle_again(story, zones):
     shutil.rmtree(story / "pages")
     shutil.rmtree(story / ".plans")

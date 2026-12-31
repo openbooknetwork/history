@@ -11,7 +11,8 @@ of the claims, so that the research runs on a settled list. Every event of your 
 
 - `content/<story>/.plan/brief/<number>.md`, your slice of the brief: the story's strategy and your section's years,
   events and battles. Your section's lines are your limits. `<number>.yaml` beside it holds the count of pages the
-  brief expects, its two dates, and its battles, each with its `id`, its `phases` and its `phase_pages`.
+  brief expects, its two dates, and its battles, each with its `id`, its `when`, its `phases`, its
+  `phase_pages` and its `phase_days`.
 - `content/<story>/.plan/sources.md`, the source map: what covers your section, and which file gives the positions
   and movements of a battle. Each file it names is in `content/<story>/.wikipedia/` or `.references/`. Open one for
   the full account.
@@ -49,19 +50,25 @@ brief: "<the value of `brief` in the context>"
 - ```
   uv run python -m story.validators.plan_check <story> <number>
   ```
-  It checks the list against its schema and the other files of the plan. Fix each problem it prints.
+  It checks the list against its schema and the other files of the plan. Fix each problem it prints, but for a battle
+  plan that is not written: the battle coordinator writes it in `plan`.
 
 ## How
 
 - Two events that change the map in the same place within a few years share a page.
 - No page starts before the page ahead of it, the last page of the section before yours included.
 - Your first page has the `when` your `<number>.yaml` gives as `first`, and your last page the one it gives as
-  `last`: the sections were set in time order by these two. A `when` may say more than the brief's, a day where the
-  brief has a month. Where your section and its neighbour share a month in the two dates, both need the day.
+  `last`, and the page of each battle the `when` of that battle, letter for letter: the brief's order was held on
+  these days. Where the sources give the day and the brief a month, write an ask.
 - Your first and your last page carry the battles the source map names for them: `battle` under `dates` of your
   section in `content/<story>/.plan/sources.yaml`, a battle id or `none`. The brief's two dates were set for those
   pages. A battle with phases has its lead page alone in your list, so where the section ends with such a battle,
   its lead page is your last page. Where the sources speak against this, write an ask.
+- The phase pages of a battle will stand straight after its page, and the build counts them in the order of time. So no
+  page after it starts before the last of the battle's `phase_days` in `<number>.yaml`. Such a page has as `when` a
+  later day of its own span, and its `date` gives the true days; or it goes ahead of the battle.
+- A marker id stands in one section only. Where another section marks the place too, give yours an ending, such as the
+  month: `waegwan-september`.
 - A page holds one battle at most: two battles get two pages, also where they share a place or a month.
 - The battles of your list are the battles of your `<number>.yaml`, each by its `id` and with its `phases`. You add
   no battle, drop none, and neither give phases nor take them.

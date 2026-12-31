@@ -43,16 +43,19 @@ sections:
     id: the-road-to-chinon # lower case with hyphens, as in the heading
     years: 1425 – April 1429
     first: "1425-01"       # the day, month or year its first page starts, as a page's `when`, in quotes
-    last: "1429-04"        # the same for its last page
+    last: "1429-04-29"     # the same for its last page
     pages: 5               # the count of "Pages", phase pages counted
     battles:               # each battle of "Battles", or [] where the section has none
       - id: herrings-1429  # `<name>-<year>`, no two alike in the story: every later file uses it
         name: the Herrings
+        when: "1429-02-12" # the day, month or year the page of the battle starts, in quotes
         phases: false      # false: a card alone, and no `phase_pages`
       - id: orleans-1429
         name: Orléans
+        when: "1428-10-12"
         phases: true       # true: the battle gets `phase_pages` phase pages
         phase_pages: 3     # from 1 to 5
+        phase_days: ["1428-10-12", "1429-04-29", "1429-05-04"]   # the day each phase page opens, in quotes
 ```
 
 - `phases: true` says that the battle gets its phase pages, not that it may. Your `phase_pages` is a first guess,
@@ -61,6 +64,15 @@ sections:
   sections sum to `max_pages` or fewer.
 
 `story.yaml`, where the story has none: `id`, the folder's name, `title` and `languages`.
+
+The battles of a section stand in the order of their pages. `pre-plan` takes `first`, `last` and each `when` to the
+letter, so give the day where you know it: a month counts as its first day. Where a brief that was handed over lacks
+the `when` or the `phase_days` of a battle, `brief.md` beside it lists the day of each page and phase: copy them.
+
+The phase pages of a battle stand straight after its page, and no page starts before the page ahead of it. So no
+section has a `first` before the last of the `phase_days` ahead of it, and in a section a battle with phases comes
+after the short events that fall inside it, or the pages after it open on a later day of their own span. Where neither
+can be, the battle gets a card alone.
 
 Sections run in time order, as "Order" in agents/outline.md says. `first` and `last` are when the first and the
 last page of a section start, not when its events end: a page that starts on 26 August and tells a battle to

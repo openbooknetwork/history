@@ -2,3 +2,13 @@ id: korea-invasion-1950
 title: "The Invasion of South Korea"
 languages:
 - en
+extent: [123.5, 32.8, 140.8, 43.2]
+land: [North Korea, South Korea]
+countries: [China, Japan, North Korea, Russia, South Korea]
+max_zoom: 16
+families:
+  north-occupied: {priority: 0, color: '#b3262e', color_dark: '#f0787f', pattern: hatch}
+  north-korea: {priority: 1, color: '#b3262e', color_dark: '#f0787f', aliases: [north, northern, north-korean]}
+  south-korea: {priority: 2, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [south, southern, south-korean]}
+  usa: {priority: 3, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, americans, united-states]}
+  civilians: {priority: 4, color: '#a87900', color_dark: '#e6b84d', aliases: [refugees]}

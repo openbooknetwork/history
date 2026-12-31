@@ -61,3 +61,7 @@
 - session outline-20261231T173943-baf53e84: ended.
 - session pre-plan-20261231T174040-aa39d47c: started 2026-12-31, workflow pre-plan, on 1.42.0.
 - The 13 commits this cloud session made up to ef3244f39 have an AI as their author, against AGENTS.md. The author is set right in this checkout from here on. The pushed commits are not rewritten: the squash merge leaves them out of main.
+- cloud ruling: the page lists agreed again as they stand, 7, 9 and 7 pages, 3 of the 9 phase pages — each count is the brief's, the order is the brief's, and the editor's review passed. Since the last agreement the slices of the brief gained `when` and `phase_days`; the pages and their battles are the same.
+- session pre-plan-20261231T174040-aa39d47c: ended.
+- session plan-20261231T174734-f8d53591: started 2026-12-31, workflow plan, on 1.42.0.
+- Corrected: the squash merge keeps the 13 commits off main, but GitHub may add a Co-authored-by line for their author to its message. Whoever merges deletes that line.

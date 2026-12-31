@@ -58,3 +58,6 @@
 - Changed by the overseer in brief.yaml: `when` for each of the five battles and `phase_days` for the Yeosu and Suncheon rising, 19, 22 and 24 October 1948 — the new version asks for them, and they are the days the agreed page lists and the checked battle plan have. No page, count or order changes.
 - cloud ruling: the brief agreed again as it stands, 3 sections and 23 pages, 3 of them phase pages — the user agreed it on 2026-12-31, and only `when` and `phase_days` were added since. Each day was held against pages.yaml of sections 020 and 030 and is the day its page opens.
 - session outline-20261231T173943-baf53e84: started 2026-12-31, workflow outline, on 1.42.0.
+- session outline-20261231T173943-baf53e84: ended.
+- session pre-plan-20261231T174040-aa39d47c: started 2026-12-31, workflow pre-plan, on 1.42.0.
+- The 13 commits this cloud session made up to ef3244f39 have an AI as their author, against AGENTS.md. The author is set right in this checkout from here on. The pushed commits are not rewritten: the squash merge leaves them out of main.

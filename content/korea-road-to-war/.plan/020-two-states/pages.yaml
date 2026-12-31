@@ -1,0 +1,79 @@
+- id: the-rising-on-jeju
+  title: "The Rising on Jeju"
+  date: "April 1948"
+  when: "1948-04-03"
+  until: "1948-04"
+  tells: "An election is planned for the south alone. Before dawn on 3 April 350 armed men, led by the South Korean Workers' Party of Jeju, attack 12 police stations on the island and the homes of rightists. They demand an end to the separate election. Talks at the end of the month bring no peace."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.13", "020.14", "020.16", "020.17", "020.20"]
+  markers: [jeju-town, hallasan]
+  battles:
+    - { id: jeju-rising-1948, phases: false }
+- id: the-south-votes
+  title: "The South Votes"
+  date: "10 May 1948"
+  when: "1948-05-10"
+  tells: "The south elects a National Assembly under a United Nations commission, and the north, which the commission could not enter, takes no part. On Jeju two of the three districts have too few voters, and their vote does not count."
+  rests_on: ["020.9", "020.18", "020.19", "020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31"]
+  markers: [seoul-1948, pyongyang-1948, jeju-election-1948]
+  battles: []
+- id: the-republic-of-korea
+  title: "The Republic of Korea"
+  date: "15 August 1948"
+  when: "1948-08-15"
+  tells: "The Republic of Korea is proclaimed in Seoul with Syngman Rhee as its president. The American military government in the south ends, and the southern zone becomes the area of a state."
+  rests_on: ["020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.39", "020.47"]
+  markers: [seoul-august-1948]
+  battles: []
+- id: the-state-in-the-north
+  title: "The State in the North"
+  date: "9 September 1948"
+  when: "1948-09-09"
+  tells: "The Democratic People's Republic of Korea is proclaimed in Pyongyang under Kim Il Sung, and the northern zone becomes the area of a second state. It claims all Korea, as the south's government does. It has an army already: the Korean People's Army was founded in February."
+  rests_on: ["020.39", "020.42", "020.43", "020.44", "020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52", "020.53"]
+  markers: [pyongyang-september-1948, seoul-september-1948]
+  battles: []
+- id: the-regiment-at-yeosu
+  title: "The Regiment at Yeosu"
+  date: "19 October 1948"
+  when: "1948-10-19"
+  tells: "The southern 14th Regiment at Yeosu is ordered to sail to Jeju against the rising there. In the evening of 19 October soldiers of the regiment refuse, shoot those who oppose them and arm themselves. The card gives the dead and hurt of the whole rising and its suppression as about 2,000 to 5,000, and says that a count by the province came to 11,131."
+  rests_on: ["020.55", "020.56", "020.57", "020.58", "020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.98", "020.99"]
+  markers: [yeosu, camp-of-the-14th-regiment, suncheon, jeju-island]
+  battles:
+    - { id: yeosu-suncheon-rising-1948, phases: true }
+- id: the-rising-spreads
+  title: "The Rising Spreads"
+  date: "19–21 October 1948"
+  when: "1948-10-19"
+  until: "1948-10-21"
+  tells: "In the night the rebels march from their camp into Yeosu and take it. On the morning of 20 October many of them go by train to Suncheon. Two companies posted there join them, a company sent from Gwangju goes over to them, and the town falls in the afternoon. On 21 October they spread east to Gwangyang and west to Beolgyo and Boseong. North of Suncheon, at Hakgu-ri, a battalion of the 4th Regiment stops their main force on its way to the Jiri mountains. In the towns rebels and local leftists kill policemen, right-wing leaders and members of their families."
+  phase_of: yeosu-suncheon-rising-1948
+  markers: []
+  battles: []
+- id: suncheon-retaken
+  title: "The Fight for Suncheon"
+  date: "22–23 October 1948"
+  when: "1948-10-22"
+  until: "1948-10-23"
+  tells: "Government troops push south from Hakgu-ri into Suncheon, two battalions of the 12th Regiment ahead. They pull back for the night and come in again in the morning behind armoured cars. Most of the rebel soldiers have left the town, and those who still fight are a rest of the regiment and armed townspeople, school pupils among them. The sources give 22 or 23 October as the day the town is retaken. A first landing at Yeosu from the sea fails on 23 October."
+  phase_of: yeosu-suncheon-rising-1948
+  markers: []
+  battles: []
+- id: yeosu-retaken
+  title: "The Fight for Yeosu"
+  date: "24–27 October 1948"
+  when: "1948-10-24"
+  until: "1948-10-27"
+  tells: "On 24 October rebels ambush the troops who come down the road to Yeosu and drive them back, and a second landing fails. On 25 October troops take heights outside the town and shell it, then go back to the outskirts for the night. On 26 and 27 October they attack by land and sea with armoured cars and mortars, and take the burning town. The main rebel force has gone to the Baekun and Jiri mountains. In the towns they have taken, soldiers and police gather the people, have suspected helpers of the rebels pointed out, and shoot many without a trial. Many of the dead had no part in the rising."
+  phase_of: yeosu-suncheon-rising-1948
+  markers: []
+  battles: []
+- id: the-burned-villages
+  title: "The Burned Villages of Jeju"
+  date: "November 1948 – June 1949"
+  when: "1948-11"
+  until: "1949-06"
+  tells: "Under martial law the government forces burn the villages of Jeju's uplands, the land more than five kilometres from the coast, from the middle of November 1948 until February 1949. They kill people there in large numbers, and also people who had moved to the coast as ordered. The rising is as good as over in June 1949. The government's report of 2003 estimates 25,000 to 30,000 dead for the whole conflict on the island."
+  rests_on: ["020.15", "020.16", "020.32", "020.104", "020.105", "020.106", "020.107", "020.108", "020.109", "020.110", "020.111", "020.112", "020.113", "020.114", "020.115", "020.116", "020.117", "020.118", "020.119", "020.120", "020.121"]
+  markers: [jeju-town-1949, hallasan-1949]
+  battles: []

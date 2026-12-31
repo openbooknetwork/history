@@ -1,0 +1,14 @@
+- The source map used a Cumings sentence on Ongjin for the fight at Kaesong (points 030-first, 030-who-began-kaesong). No check catches a quote set on the wrong place.
+- write_page_list.md does not say how to date the lead page of a battle with phases: 020 ran past its first phase page, and the editor put it right.
+- write_page_list.md does not say that a marker id is unique across the story: two coordinators found it by the check alone.
+- agree_page_lists.md sets the brief's count, with phase pages, beside a list's count without them: a section with phases always looks short.
+- The outline launcher started the overseer's agent twice for rulings that were the user's: $1.48 for one list of proposals.
+- The warm-up build of a cloud run fails before `build` has made any page ("Cannot convert undefined or null to object"): the command asks for it in every session, also one that starts at `plan`.
+- An address added to references.urls with no description fails plan_check, and no task of `plan` asks its owner: eight agents reported it, and the workflow ended COMPLETED with the fault.
+- `name-battle-people` completes while the battle plan is missing, and has to be asked again once it is written.
+- The check of a quote and write_claims.md differ on spaces: the file says spacing does not count, and the check refuses a quote whose joined words were split. Three researchers lost a round.
+- agents/cloud.md has the transcripts packed raw into a public branch: they hold the user's e-mail address and text of the references that pack.py seals. The tool needs a seal or a scrub.
+- The check of a plan does not see one marker id on two pages where another state holds the place: the reader found it in the built story, and it cost a run of plan and of build.
+- A cloud container sets the git author to an AI in /root/.gitconfig, against AGENTS.md, and story.tools.save does not see it.
+- A fault of the plan that the reader finds is written to its report alone: no task carries it to a decision, and it stood in two rounds.
+- A correction of a card in the plan does not reach shared/battles/<id>/battle.yaml, and plan_check prints ok all the same: two agents put the cards right by hand. card_guard compares no commanders.

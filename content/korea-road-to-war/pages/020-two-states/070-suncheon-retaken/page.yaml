@@ -1,0 +1,41 @@
+# Written by content/korea-road-to-war/.plans/yeosu-suncheon-rising-1948.mjs. Change it there and run it again.
+title: "The Fight for Suncheon"
+date: "22–23 October 1948"
+when: "1948-10-22"
+zones: []
+routes: []
+sources:
+  - "Lim Young-tae, article on the rising of Yeosu and Suncheon, Tongil News, 7 June 2016."
+  - "Encyclopedia of Korean Culture (Academy of Korean Studies), article on the Yeosu and Suncheon 10·19 incident (2015)."
+  - "National Institute of Korean History, article on the rising of Yeosu and Suncheon."
+  - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (Center of Military History, 1985), ch. II."
+  - "Soul Park and Seung Joon Paik, 'Command coordination and tactical effectiveness in counter-insurgency operations: lessons from the South Korean campaign'."
+bbox: [127.30415, 34.69817, 127.83025, 35.08717]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[127.51223, 35.08], [127.51137, 35.07896], [127.51115, 35.07647], [127.50958, 35.07581], [127.50884, 35.07445], [127.5078, 35.07392], [127.50741, 35.07277], [127.50445, 35.0709], [127.50455, 35.06971], [127.5036, 35.06866], [127.50243, 35.0682], [127.50295, 35.0658], [127.50077, 35.06435], [127.49926, 35.06201], [127.49767, 35.06092], [127.49674, 35.0579], [127.49754, 35.05526], [127.49879, 35.05457], [127.49892, 35.05368], [127.49848, 35.053], [127.49685, 35.05243], [127.49599, 35.05086], [127.49693, 35.04953], [127.50081, 35.04837], [127.50324, 35.04241], [127.50259, 35.04025], [127.50091, 35.04003], [127.499, 35.03858], [127.49799, 35.03597], [127.49925, 35.03411], [127.50283, 35.03205], [127.50331, 35.03103], [127.50259, 35.02691], [127.50093, 35.02268], [127.5005, 35.0195], [127.49893, 35.01685], [127.49894, 35.01425], [127.50024, 35.01265], [127.50416, 35.01156], [127.50689, 35.009], [127.50632, 35.00625], [127.50462, 35.00258], [127.50226, 34.99945], [127.50448, 34.99453], [127.50563, 34.99311], [127.50568, 34.99207], [127.50172, 34.98874], [127.49431, 34.98495], [127.4918, 34.98159], [127.49013, 34.9813], [127.48572, 34.97898], [127.4844, 34.97786], [127.48415, 34.97691], [127.48484, 34.97509], [127.48977, 34.97085], [127.48967, 34.96722], [127.49036, 34.96557], [127.49025, 34.96377], [127.48879, 34.96148], [127.48865, 34.96014], [127.49207, 34.95174], [127.49653, 34.94712], [127.49938, 34.94074], [127.50096, 34.9383], [127.50143, 34.93713], [127.50087, 34.93338], [127.50295, 34.92817], [127.50392, 34.92689], [127.50781, 34.9256], [127.51033, 34.92286], [127.518, 34.91986], [127.51963, 34.9176], [127.51955, 34.91497], [127.51879, 34.91312], [127.51743, 34.91189], [127.5154, 34.9082], [127.51604, 34.9033]], width: 160, id: suncheon-river, name: The river through Suncheon}
+    - {path: [[127.69702, 34.77865], [127.69654, 34.77798], [127.697, 34.7772], [127.6956, 34.77559], [127.69565, 34.77476], [127.69446, 34.77384], [127.69392, 34.77194], [127.69427, 34.77079], [127.6957, 34.76976], [127.70184, 34.76738], [127.70305, 34.76478], [127.70472, 34.76277], [127.70662, 34.76169], [127.70732, 34.76055], [127.71027, 34.75918], [127.71241, 34.75749], [127.72013, 34.75593], [127.72355, 34.75588], [127.72514, 34.75535], [127.72716, 34.75568], [127.72847, 34.7546], [127.72874, 34.75396], [127.72815, 34.75207], [127.72669, 34.75044], [127.72669, 34.74937], [127.72928, 34.74559], [127.72938, 34.73923], [127.73064, 34.73781], [127.73292, 34.73766]], width: 120, id: yeosu-stream, name: The stream through Yeosu}
+  units:
+    - {side: south-korea, type: infantry, at: [127.48281, 35.05732], width: 2800, depth: 1300, facing: 180, id: 4th-regiment-battalion, name: 'A battalion of the 4th Regiment under Major Park Gi-byeong, about 470 men'}
+    - {side: insurgents, type: infantry, at: [127.31621, 34.84382], width: 2600, depth: 1300, facing: 270, id: west-group, name: Rebels who went west and hold Beolgyo and Boseong}
+    - {side: insurgents, type: infantry, at: [127.61762, 34.97409], width: 2600, depth: 1300, facing: 90, id: east-group, name: Rebels who went east and hold Gwangyang}
+    - {side: south-korea, type: infantry, at: [127.45212, 34.96414], width: 3000, depth: 1300, facing: 110, id: 12th-regiment, name: Two battalions of the 12th Regiment}
+    - {side: south-korea, type: armour, at: [127.51459, 34.96776], width: 2200, depth: 1200, facing: 150, id: armoured-cars, name: Armoured cars at the head of the second attack}
+    - {side: insurgents, type: irregular, at: [127.53323, 34.93881], width: 2800, depth: 1300, facing: 320, id: suncheon-defenders, name: 'Those who fight on in Suncheon: a remnant of the regiment with armed townspeople and school pupils'}
+    - {side: insurgents, type: infantry, at: [127.56611, 35.02113], width: 3000, depth: 1300, facing: 40, id: rebel-main-force, name: 'The main rebel force under Lieutenant Kim Ji-hoe, gone from Suncheon to the mountains'}
+    - {side: insurgents, type: infantry, at: [127.71407, 34.75517], width: 2600, depth: 1300, facing: 100, id: yeosu-rebels, name: Rebels at Yeosu under Sergeant Ji Chang-su}
+    - {side: south-korea, type: infantry, at: [127.79847, 34.75155], width: 2600, depth: 1300, facing: 265, id: 5th-regiment-battalion, name: 'A battalion of the 5th Regiment under Kim Jong-won, come by ship from Busan'}
+  arrows:
+    - {side: south-korea, path: [[127.45869, 35.02113], [127.46198, 35.00304], [127.47185, 34.98314], [127.48062, 34.96867]], width: 380, id: push-into-suncheon, name: The 12th Regiment pushes south from Hakgu-ri into Suncheon}
+    - {side: south-korea, path: [[127.49267, 34.96686], [127.49596, 34.9958], [127.48829, 35.03742]], width: 300, id: back-for-the-night, name: The troops fall back out of the town for the night, style: dashed}
+    - {side: south-korea, path: [[127.51021, 35.01933], [127.51569, 34.99761], [127.51679, 34.97681]], width: 420, id: armoured-cars-attack, name: The armoured cars lead the troops in again in the morning}
+    - {side: south-korea, path: [[127.40828, 35.03199], [127.41047, 35.00304], [127.43677, 34.97138]], width: 380, id: 12th-regiment-again, name: The 12th Regiment comes in again behind the armoured cars}
+    - {side: insurgents, path: [[127.53432, 34.96414], [127.54638, 34.98495], [127.55844, 35.00847]], width: 380, id: main-force-leaves, name: The main rebel force leaves Suncheon for the mountains, style: dashed}
+    - {side: insurgents, path: [[127.57488, 35.03018], [127.59022, 35.04827], [127.60118, 35.0718]], width: 380, id: to-the-mountains, name: Towards the Baekun and Jiri mountains, style: dashed}
+    - {side: south-korea, path: [[127.83135, 34.69727], [127.82806, 34.72622], [127.80943, 34.74793], [127.75901, 34.74431]], width: 380, id: first-landing, name: The battalion tries to land at Yeosu on 23 October and fails}
+  clashes:
+    - {at: [127.46308, 35.00033], size: 1100}
+    - {at: [127.52446, 34.95329], size: 1100}
+    - {at: [127.75792, 34.74974], size: 1100}
+markers: [suncheon-retaken-hakgu, suncheon-retaken-suncheon, suncheon-retaken-yeosu, suncheon-retaken-beolgyo, suncheon-retaken-kim-ji-hoe, suncheon-retaken-kim-jong-won]

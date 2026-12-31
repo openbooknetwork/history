@@ -80,3 +80,7 @@
   which stands on 11 July, the page's first day. The page then keeps its place in the date order of the agreed brief.")
   — The plan now names the stage: map.yaml of 030 gives down-the-west-coast the zone north-occupied-1950-07-10 in place
   of north-occupied-1950-07-23. Draw the page with it.
+- session build-20261231T200458-1999454b: ended. All 49 tasks of the run completed; `harita check`, `rules_lint`, `generated_check` and `names_check` print `ok`. The story auditor left three faults of the plan, ruled on below.
+- cloud ruling: `seoul-in-danger` no longer has the northern army "at the foot of the last hills before Seoul" in the afternoon of 27 June — the one source for those hours, First_Battle_of_Seoul.wiki, has it halted at Changdong, with a lull at Miari. I changed the account in `text.yaml` of 020 and added the sentence and its quote to claim 020.11; `plan` and `build` run again for it.
+- cloud ruling: the rivers stay undrawn on the pages that are no battle plan (the Han, the Geum, the Seomjin, the Nam, the Nakdong) — the auditor found no way in harita to draw a river there. Left to the user: whether harita is to draw rivers. It weighs most on `han-bridges`.
+- cloud ruling: the card of Chuncheon names no northern commander for now — the auditor found three names in the South Korean official history, volume 3, but they need a claim, their forms in `names.yaml` and a review. Left open, and no text is wrong without them.

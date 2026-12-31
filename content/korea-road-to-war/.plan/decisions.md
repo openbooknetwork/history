@@ -97,3 +97,4 @@
 - step story: done. 2026-12-31. The story audited; check, rules_lint, names_check, generated_check and plan_check ok; the build without --strict warns of 43 images that wait and of nothing else. Images are left for later. Cost of the story $163.99.
 - session build-20261231T182905-f961d7dc: ended.
 - Left in the plan alone, and in no page: text.yaml of 010 and 030 and the brief keep older wordings of 010.30, 030.11, 030.13, 030.24 and 030.37, where the audited pages are right. To change them would open the reviews again.
+- The draft pull request is open: https://github.com/openbooknetwork/history/pull/12. Left: the images, the read on a phone by the user, the upload with the strict build, the translations.

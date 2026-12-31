@@ -25,3 +25,4 @@
 - plan, 2026-12-31: a fact checker left a Korean word in a plan's `opens`, and the names check looks at capitals alone.
 - build: the overseer's background command stops after two hours, which cuts the launcher off in the middle of `build`; the launcher was started again on the same session.
 - build: the cloud container's git identity is "Claude", so the first five commits of this run carry it as their author, against AGENTS.md; later saves take the author of the story's earlier commits. A squash merge has to leave out the co-author line GitHub proposes for those five.
+- build: a fault of the plan that the story auditor finds is seen only after every other pass, and takes a run of `plan` and of `build` again. The losses of both sides could be held against the sources when a battle's card is planned.

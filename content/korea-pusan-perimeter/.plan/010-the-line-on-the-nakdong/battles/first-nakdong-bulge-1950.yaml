@@ -6,8 +6,8 @@ sources:
     gives: "the regiments of both sides by hill and by day, the crossings, the northern bridge under the water, the fight round Yeongsan, the last attack and the northern losses"
     claims: ["010.27", "010.28", "010.30", "010.33", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50", "010.51", "010.52", "010.53", "010.54", "010.55", "010.56", "010.57", "010.58", "010.59", "010.62"]
   - file: ".references/archive.org-attack-20On-20The-20Naktong-2C-201950-20by-20Dr-2C-20William-20Glenn-20Robertson-djvu.txt.txt"
-    gives: "the same battle from the records of the American units, with other days and other holders for some of the hills"
-    claims: ["010.27", "010.30", "010.33", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.52", "010.53", "010.54", "010.56", "010.57", "010.62"]
+    gives: "the same battle from the records of the American units, with other days and other holders for some of the hills, and the losses of the American 24th Division"
+    claims: ["010.27", "010.30", "010.33", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.52", "010.53", "010.54", "010.56", "010.57", "010.62", "010.114"]
   - file: .references/gutenberg.org-cache-epub-65007-pg65007-images.txt
     gives: "the Marines on Obong-ri ridge and the hills behind it, hour by hour, and their losses"
     claims: ["010.40", "010.48", "010.50", "010.51", "010.52", "010.55", "010.56", "010.60", "010.62"]
@@ -131,15 +131,16 @@ phases:
       - { unit: us-34th-infantry, does: "meets the Marines at the river on the morning of 19 August", basis: sourced, claim: "010.57" }
     decides: >-
       The northern foothold is gone. By the afternoon of 19 August no northern troops are left in the bulge, and the
-      northern 4th Division is a wreck of about 3,500 men, by prisoners' accounts (010.57, 010.58).
+      northern 4th Division is a wreck of about 3,500 men, by prisoners' accounts (010.57, 010.58). The page gives the
+      losses of the American 24th Division beside those of the Marines, as its own records list them (010.60, 010.114).
 card:
   site: "Cloverleaf Hill and Obong-ri ridge, in the Nakdong bulge west of Yeongsan"
   sides:
     - name: "American army and Marines"
       family: usa
       commanders: ["John Church", "John Hill", "Edward Craig"]
-      casualties: "The Marines lost 66 dead, 278 wounded and 1 missing (Montross and Canzona)"
-      casualties_claims: ["010.60"]
+      casualties: "The Marines lost 66 dead, 278 wounded and 1 missing (Montross and Canzona); the 24th Division listed 71 killed, 585 wounded and 563 missing (Robertson)"
+      casualties_claims: ["010.60", "010.114"]
     - name: "Northern army"
       family: north-korea
       commanders: ["Lee Kwon-mu"]

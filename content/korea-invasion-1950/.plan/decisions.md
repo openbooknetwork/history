@@ -60,3 +60,6 @@
 - cloud ruling: the page lists are agreed again, 43 pages, 11 of them phase pages: 010 8, 020 7, 030 10, 040 9, 050 5, 060 4 — each count is the brief's, each battle and each phase page opens on the day the brief gives, the editor's fourth round passed all six lists, and since the last agreement no page was dropped or moved: the stopped `plan` run added the phase pages, the claims each page rests on and closer wording.
 - session pre-plan-20261231T174005-7bcc3dda: ended.
 - 2026-12-31: step pre-plan-check: done on version 1.42.0. 43 pages, all in date order. Cost so far $148.11.
+- session plan-20261231T174724-bf5cce57: ended.
+- 2026-12-31: steps research, names, map-design, rough-zones, plans and plan-check: done. All 46 tasks of `plan` completed: six section plans, 24 battle cards, four battle plans with 11 phase pages. The sources match their packs by checksum. Cost so far $151.33.
+- `draft: true` is in `story.yaml`: the build finds its images later.

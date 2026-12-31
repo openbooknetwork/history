@@ -32,3 +32,4 @@
 - session plan-20261231T134229-ba921126: ended.
 - cloud ruling: the transcripts of this session are not packed or pushed — the repository is public, and 38 of 39 hold the user's e-mail address and 35 read the sealed references. They stay in the container until the user rules.
 - `draft: true` written into story.yaml before the first run of build.
+- session build-20261231T151915-cc99455f: started 2026-12-31, workflow build, with `--images later`.

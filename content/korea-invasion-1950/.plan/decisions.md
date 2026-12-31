@@ -57,3 +57,6 @@
 - 2026-12-31: `main` merged at version 1.42.0, and the server started again on it. I gave `brief.yaml` the `when` of each battle, from the agreed page lists, and the `phase_days` of the four battles with phases, from `brief.md`. No day changed.
 - cloud ruling: the brief is agreed again with 43 pages in six sections, 11 of them phase pages: 010 8, 020 7, 030 10, 040 9, 050 5, 060 4 — it now gives the day of each battle and of each phase page, as version 1.42.0 asks. Each day is the one `brief.md` gives, all run forward, and no day, page or count changed.
 - session outline-20261231T173910-5c1e9662: ended. The brief is agreed in the form of 1.42.0.
+- cloud ruling: the page lists are agreed again, 43 pages, 11 of them phase pages: 010 8, 020 7, 030 10, 040 9, 050 5, 060 4 — each count is the brief's, each battle and each phase page opens on the day the brief gives, the editor's fourth round passed all six lists, and since the last agreement no page was dropped or moved: the stopped `plan` run added the phase pages, the claims each page rests on and closer wording.
+- session pre-plan-20261231T174005-7bcc3dda: ended.
+- 2026-12-31: step pre-plan-check: done on version 1.42.0. 43 pages, all in date order. Cost so far $148.11.

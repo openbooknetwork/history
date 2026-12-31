@@ -1,0 +1,47 @@
+- id: troops-land-at-busan
+  title: "Fresh Troops at Busan"
+  date: "31 July – 3 August 1950"
+  when: "1950-07-31"
+  until: "1950-08-03"
+  tells: "The first ground troops from the United States land at Busan: the 9th Infantry Regiment on 31 July, and a brigade of Marines, whose ships arrive on 2 August. The infantry goes into reserve at Gyeongsan near Daegu, and the Marines go to Masan."
+  markers: [busan, gyeongsan, daegu, masan]
+  battles: []
+- id: the-notch-and-jindong-ri
+  title: "Two Roads to Masan"
+  date: "2 – 3 August 1950"
+  when: "1950-08-02"
+  until: "1950-08-03"
+  tells: "Two American columns probe west from Masan towards Jinju, and run into the northern 6th Division coming the other way on both roads. One is stopped at the pass called the Notch. The other gets back to Jindong-ri at midnight and beats off an attack there the next morning. Both roads to Masan are held."
+  markers: [masan, jinju, the-notch, jindong-ri]
+  battles: [{ id: chindong-ni-1950, phases: false }]
+- id: behind-the-nakdong
+  title: "Behind the Nakdong"
+  date: "5 August 1950"
+  when: "1950-08-05"
+  tells: "By 4 August the divisions are behind the Nakdong and the bridges are blown. At Waegwan hundreds of refugees are lost when the bridge goes up. The line round Busan is about 100 miles by 50, with about 92,000 men at the front against about 70,000. The northern 4th Division, about 7,000 strong, stands across the river from the bend west of Yeongsan, the Nakdong bulge, which the American 24th Division holds thinly."
+  markers: [busan, daegu, waegwan, masan, yeongsan, nakdong-bulge]
+  battles: [{ id: first-nakdong-bulge-1950, phases: true }]
+- id: task-force-kean
+  title: "Task Force Kean"
+  date: "7 – 14 August 1950"
+  when: "1950-08-07"
+  until: "1950-08-14"
+  tells: "The first American counterattack of the war goes west from Masan on three roads, with Army troops and Marines, and meets an attack of the northern 6th Division head-on. The Marines come within reach of Sacheon, but on 12 August two battalions of guns are destroyed at Bongam-ri. The bodies of 55 of the gunners are left in a house near by, and 20 more gunners are shot through the head. By 14 August both sides are about where they began."
+  markers: [masan, jindong-ri, bongam-ri, sacheon, jinju]
+  battles: [{ id: task-force-kean-1950, phases: false }]
+- id: crossings-below-waegwan
+  title: "Wading the Nakdong"
+  date: "9 – 14 August 1950"
+  when: "1950-08-09"
+  until: "1950-08-14"
+  tells: "The northern 3rd Division wades the Nakdong below Waegwan before dawn on 9 August. One regiment gets across and is broken on Hill 268, and the other two are caught in the water under flares. The 10th Division tries further south from 12 August and is thrown back at Yongpo on 14 August. Prisoners put the losses of the 10th Division at 2,500."
+  markers: [daegu, waegwan, hill-268, yongpo]
+  battles: [{ id: daegu-river-crossings-1950, phases: false }]
+- id: pohang-and-gigye
+  title: "Pohang and Gigye"
+  date: "10 – 20 August 1950"
+  when: "1950-08-10"
+  until: "1950-08-20"
+  tells: "The northern 12th Division comes out of the mountains at Gigye, and the 5th cuts the coast road north of Pohang. Northern troops enter the town; the sources differ on the day, from 10 to 13 August. The southern 3rd Division, cut off on the coast, is taken off by ship in the night of 16 August, more than 9,000 men. The southern Capital Division, with American tanks and guns, drives the attackers back beyond Gigye by 20 August."
+  markers: [pohang, gigye, angang, gyeongju]
+  battles: [{ id: pohang-1950, phases: false }]

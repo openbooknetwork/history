@@ -1,0 +1,73 @@
+- id: one-attack-on-every-road
+  title: "One Attack on Every Road"
+  date: "About 20 August 1950"
+  when: "1950-08-20"
+  tells: "On or about 20 August the northern army orders one attack on the whole perimeter by five groups of divisions:
+    to Masan, to Miryang, to Daegu, to Yeongcheon and to Gyeongju. The two groups in the south are to begin on 31
+    August, the three in the north and east on 2 September. About 98,000 men are gathered for it by 1 September.
+    Perhaps a third are raw recruits, most of them taken by force in the south, with few weapons."
+  markers: [masan-plan, miryang-plan, daegu-plan, yeongcheon-plan, gyeongju-plan, busan-plan]
+  battles: []
+- id: the-way-to-gyeongju
+  title: "The Way to Gyeongju"
+  date: "27 August – 12 September 1950"
+  when: "1950-08-27"
+  until: "1950-09-12"
+  tells: "Before dawn on 27 August, days ahead of the plan, the northern 12th Division strikes the southern Capital
+    Division and takes Gigye, and the southern I Corps begins to break. General Walker sends General Coulter to
+    Gyeongju and hurries the American 21st Infantry over from near Daegu. Angang falls in the night of 3 to 4
+    September, northern troops stand three miles from Gyeongju, and Pohang is in northern hands by 6 September. The
+    rest of the American 24th Division comes over. American and southern troops fight for the hills between Angang and
+    Gyeongju and win Hill 482, south-west of the airfield at Yeonil. By 12 September the attack is spent."
+  markers: [gigye-september, angang-september, pohang-september, gyeongju-september, yeonil-airfield-september, hill-300,
+    hill-482]
+  battles: [{ id: gyeongju-1950, phases: false }]
+- id: across-the-nam
+  title: "Across the Nam"
+  date: "31 August – 7 September 1950"
+  when: "1950-08-31"
+  until: "1950-09-07"
+  tells: "Before midnight on 31 August the northern 7th Division crosses the Nam, scatters the police who guard the low
+    ground and pours in behind the American 35th Infantry. The regiment stays on its hills, Sibidang mountain above the
+    Masan road among them, while about 3,000 northern soldiers are behind it. Battalions of the American 27th Infantry
+    fight from 2 September to clear its rear. American prisoners are tortured and killed behind the lines, and near
+    Changwon guerrillas shoot the bound crew of a radio station. By 7 September the northern survivors are trying to
+    get back over the Nam. The American 25th Division buries more than 2,000 northern dead behind its lines."
+  markers: [nam-crossing, sibidang-mountain, komam-ri-september, namji-bridge, chirwon, changwon-radio-station]
+  battles: [{ id: nam-river-1950, phases: false }]
+- id: the-pass-at-haman
+  title: "The Pass West of Haman"
+  date: "31 August – 5 September 1950"
+  when: "1950-08-31"
+  until: "1950-09-05"
+  tells: "In the same night the northern 6th Division attacks the pass west of Haman. The 2nd Battalion of the American
+    24th Infantry breaks, the 1st breaks when it is sent to counterattack, and the town is lost by morning. In the
+    afternoon of 1 September a battalion of the 27th Infantry attacks through burning Haman, and by noon the next day
+    it has won back the ridge west of the town. It holds the ridge against a heavy attack on 3 September. A last
+    northern raid into Haman fails on 5 September."
+  markers: [haman-september, haman-pass, haman-ridge, masan-september]
+  battles: [{ id: haman-1950, phases: false }]
+- id: the-road-to-miryang
+  title: "The Road to Miryang"
+  date: "31 August 1950"
+  when: "1950-08-31"
+  tells: "A week before, about 300,000 refugees were led away from behind the river at Yeongsan and Changnyeong. The
+    American 2nd Division has taken over the bend of the Nakdong from the 24th, and its 9th Infantry holds the river
+    hills with posts far apart. The new northern 9th Division waits across the river. Its orders are to take Miryang
+    and Samnangjin and so cut the road and railway between Daegu and Busan. It believes that the American 24th
+    Division still stands opposite."
+  markers: [yeongsan-september, miryang-september, samnangjin, nakdong-bulge-september]
+  battles: [{ id: second-nakdong-bulge-1950, phases: true }]
+- id: the-division-cut-in-two
+  title: "Cut in Two at Changnyeong"
+  date: "31 August – 9 September 1950"
+  when: "1950-08-31"
+  until: "1950-09-09"
+  tells: "North of the bend, soldiers with torches come down to the river at dusk on 31 August, and in the night the
+    northern 2nd Division crosses against the American 23rd Infantry. By the next morning northern troops are on the
+    road between Changnyeong and Yeongsan, and the American 2nd Division is cut in two. The 1st Battalion of the 23rd
+    is cut off near lake Upo until help breaks through to it. Northern troops enter Changnyeong on 2 September. The 23rd
+    Infantry gathers in a ring west of the town and beats off the last great attack on 8 and 9 September. A captured
+    northern medical officer says that his division lost 1,300 killed there in two weeks."
+  markers: [changnyeong-september, upo-lake, changnyeong-crossing, ring-of-the-23rd]
+  battles: [{ id: changnyeong-1950, phases: false }]

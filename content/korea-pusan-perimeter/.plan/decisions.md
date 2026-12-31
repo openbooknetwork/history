@@ -46,3 +46,9 @@
 - step final-brief: done again, 2026-12-31, in the cloud: the brief of 35 pages agreed with the opening day of each
   battle and phase, and its slices cut again. Cost so far: 18.74 usd.
 - session outline-20261231T181843-8f740cf1: ended
+- 2026-12-31 cloud ruling: the page lists agreed again at 23 pages (6, 6, 6, 5) — no `pages.yaml` changed since the last
+  agreement, only the brief they were built from; with the 12 phase pages of the four battles they make the brief's 35,
+  and each battle's page opens on the day the brief now gives it.
+- step pre-plans: done again, 2026-12-31, in the cloud: four page lists, unchanged, held against the brief's opening days.
+- step pre-plan-check: done again, 2026-12-31, in the cloud: 23 pages listed, 12 phase pages to come. Cost so far: 21.05 usd.
+- session pre-plan-20261231T182039-3b626202: ended

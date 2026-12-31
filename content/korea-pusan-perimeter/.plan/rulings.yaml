@@ -7,10 +7,10 @@ against-the-brief:
     reason: "Appleman has the force back about where it began on 14 August; 13 August is the day of the order to stop."
   - point: 010-last
     ruling: keep-brief
-    reason: "The page opens with the coast road cut, on 10 August in Appleman; 9 August is the start of the fighting in the whole area."
+    reason: "The coast road is cut on 10 August, and the page's date line says so; its `when` is 14 August, inside its span, since it follows the last phase page of the first bulge."
   - point: 020-first
     ruling: keep-brief
-    reason: "The southern 1st Division gathers at Dabu-dong on 13 August; 11 August is the order to draw the line in, the night of 12 August the move."
+    reason: "The southern 1st Division gathers at Dabu-dong on 13 August, and the page's date line says so; its `when` is 14 August, inside its span, since it follows the last page of 010."
   - point: 020-last
     ruling: keep-brief
     reason: "The 27th Infantry is ordered to attack up the road on 18 August; on 17 August it was sent only north of Daegu."
@@ -20,6 +20,12 @@ against-the-brief:
   - point: 020-hill-303
     ruling: change-brief
     reason: "The 26 bodies stay, as Appleman counts them; the brief adds the Senate report's count of about 45 shot and four who lived as a doubt."
+  - point: 030-first
+    ruling: keep-brief
+    reason: "The order was given about 20 August, and the page's date line says so; its `when` is 23 August, since it follows the last phase page of the Bowling Alley, which opens that day."
+  - point: 040-first
+    ruling: keep-brief
+    reason: "The 7th Cavalry first attacks Hill 518 on 2 September, and the page's date line says so; its `when` is 3 September, inside its span, since it follows the last phase page of the second bulge."
   - point: 040-yeongcheon
     ruling: change-brief
     reason: "Appleman's 2 September and 3,600 men stay; Park's start on 25 August and 4,200 men go under what could not be confirmed."
@@ -27,6 +33,6 @@ against-the-brief:
     ruling: change-brief
     reason: "One line on the lead page of Yeongcheon tells it; no page and no card, so the count of pages stays."
 brief:
-  agreed: "ee25192d9e8fc24f65a0a2d251d83958243ea7085f62188639d3cbec7fba3ddc"
+  agreed: "1c6fb1af21d031a1202ebce76d3a4c2b54a5c9bd2719d75da5172bf02576d0c5"
 page-lists:
   agreed: "2344f8bb80b20fed31ef9bff884abcdf7f2e059edf1303dd96e40ce7af2cd6c1"

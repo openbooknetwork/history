@@ -19,18 +19,16 @@
   far: 12.68 usd.
 - session pre-plan-20261231T124639-436b5418: ended
 
-## Left to do, before `plan` is started
+## The order of the pages, 2026-12-31
 
-- **For the user: the order of the pages breaks once the phase pages stand in it.** `pre-plan` reads the lists without
-  phase pages, so it passed. With the days of the brief's phases put in, the check of the page lists fails in four
-  places: `task-force-kean` (7 August) after the first bulge's last phase (14 August); `hill-303` (15 August) after
-  Dabu-dong's (21 August); `the-division-cut-in-two` (31 August) after the second bulge's (3 September); and section
-  030 (20 August) after the Bowling Alley's (23 August).
-  - Proposed: Dabu-dong keeps a card alone, which makes 35 pages. Changnyeong goes before the second bulge. Seven pages
-    open on a later day inside their own span, as Hill 70 does in `ww1-west-1917`, and the order of 20 August opens on
-    23 August. The same check passes on a copy with these changes.
-  - It changes the brief, so `outline` and `pre-plan` run again after the ruling.
-- For the user: `the-line-still-stands` says that no other fifteen days of the war cost the Americans more men, which
-  looks past the story's end. Proposed: the comparison goes to a note. It is a line of the brief.
-- For the coordinators in `plan`: 020 says "the hills of Sibidang", 030 "Sibidang mountain". One name is wanted.
+- 2026-12-31 the user's ruling: the page order is changed so that it can be built. With the phase pages in it, the lists
+  of 38 pages stepped back in time in four places. Dabu-dong keeps a card alone, Changnyeong goes before the second
+  bulge, seven pages open on a later day of their own span, and the order of 20 August opens on 23 August: 35 pages.
+  The comparison with the rest of the war goes to a note.
+- 2026-12-31 away ruling: both sections write "Sibidang mountain" — one place has one name.
+- 2026-12-31 cloud ruling: 030 keeps 23 August as its first day — the order of about 20 August stands in the date
+  line, and the page follows the last phase page of the Bowling Alley.
+- 2026-12-31 cloud ruling: 040 keeps 3 September as its first day — the attack on Hill 518 from 2 September stands in
+  the date line, and the page follows the last phase page of the second bulge.
+- 2026-12-31 cloud ruling: the brief of 35 pages is agreed as it stands — the user approved it before going away.
 - For the researcher of 020: the government page puts the southern 15th Regiment on Hill 328, Appleman the 13th.

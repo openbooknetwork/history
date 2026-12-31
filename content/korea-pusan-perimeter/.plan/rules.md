@@ -11,6 +11,15 @@ The rules every agent of this story follows, beyond `agents/`.
 - **Phase pages go only to a battle whose sources give positions and movements of both sides.**
 - **The southern 6th Division at Sinnyeong is told in a line on the lead page of Yeongcheon.** It gets no page and
   no card.
+- **No page starts before the page ahead of it, phase pages counted.** A page that follows the phases of a longer
+  battle has as `when` a later day of its own span, the day the brief gives it. Its `date` line, its text and its
+  card give the true days, and its map may show the whole span.
+- **The order for the great attack was given about 20 August.** Its page has 23 August as `when`, for the order of the
+  pages alone: no date line, text or note gives 23 August as the day of the order.
+- **The phases of the battles open on these days.** The first bulge: 5, 8 and 14 August. The Bowling Alley: 18, 21
+  and 23 August. The second bulge: 31 August, 2 and 3 September. Yeongcheon: 3, 7 and 9 September, and its first
+  phase tells from 2 September.
+- **Dabu-dong is told on one page with a card.** The page tells the mountains, and the Bowling Alley the road below.
 - **A raid that bombs people at home is no battle.** Its kind is raid.
 
 ## Names
@@ -42,5 +51,8 @@ The rules every agent of this story follows, beyond `agents/`.
   - the days on which Yeongcheon was lost and won back, the day the attack on it began, and the strength of the
     northern 15th Division, about 3,600 or about 4,200 men;
   - the day the commander of the northern 13th Division's artillery gave himself up, 21 or 22 August.
+- **No page looks past 15 September.** That no other fifteen days of the war cost the Americans more men goes to a
+  note, never into the text of the last page.
+- **Sibidang is a mountain:** "Sibidang mountain" in every section.
 - **Task Force Kean ends on 14 August,** when the force is back about where it began. 13 August is the day of the
   order to stop.

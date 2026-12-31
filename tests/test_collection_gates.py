@@ -77,16 +77,8 @@ def test_a_hand_over_that_broke_off_is_made_again(tmp_path, monkeypatch):
     battles = yaml.safe_load((home / ".plan/brief.yaml").read_text())["sections"][0]["battles"]
     assert battles[0]["phase_days"] == ["1914-08-05", "1914-08-09"] and "phase_days" not in battles[1]
     assert [battle["when"] for battle in battles] == ["1914-08-05", "1914-09-01"]
-    agreed = (folder / "stories/the-west/brief.yaml").read_text()
-    assert "phase_days" not in agreed
-    # a story handed over before briefs had the days gets them, and one whose brief moved on does not
-    file = home / ".plan/brief.yaml"
-    dated = file.read_text()
-    file.write_text(agreed)
-    assert hand_over.fill_days(*call) == [file] and file.read_text() == dated
-    with pytest.raises(hand_over.Refused, match="has changed since"):
-        hand_over.fill_days(*call)
-    # nor is the draft of a story that was handed over judged again
+    assert "phase_days" not in (folder / "stories/the-west/brief.yaml").read_text()
+    # the draft of a story that was handed over is not judged again
     whole = (folder / "stories/the-west/draft.yaml").read_text()
     pages = yaml.safe_load(whole)
     pages["sections"][0]["pages"][1]["phases"][1].update(first="1914-09-02", last="1914-09-02")

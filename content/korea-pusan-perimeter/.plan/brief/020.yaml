@@ -7,20 +7,30 @@ pages: 9
 battles:
 - id: dabu-dong-1950
   name: Dabu-dong and Yuhak mountain
+  when: '1950-08-14'
   phases: false
 - id: hill-303-1950
   name: Hill 303 at Waegwan
+  when: '1950-08-15'
   phases: false
 - id: tongyeong-1950
   name: The landing at Tongyeong
+  when: '1950-08-17'
   phases: false
 - id: komam-ni-1950
   name: Komam-ri and the road to Masan
+  when: '1950-08-17'
   phases: false
 - id: battle-mountain-1950
   name: Battle Mountain
+  when: '1950-08-18'
   phases: false
 - id: bowling-alley-1950
   name: The Bowling Alley
+  when: '1950-08-18'
   phases: true
   phase_pages: 3
+  phase_days:
+  - '1950-08-18'
+  - '1950-08-21'
+  - '1950-08-23'

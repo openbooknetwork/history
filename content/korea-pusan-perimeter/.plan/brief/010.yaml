@@ -7,17 +7,26 @@ pages: 9
 battles:
 - id: chindong-ni-1950
   name: The Notch and Jindong-ri
+  when: '1950-08-02'
   phases: false
 - id: first-nakdong-bulge-1950
   name: The first battle of the Nakdong bulge
+  when: '1950-08-05'
   phases: true
   phase_pages: 3
+  phase_days:
+  - '1950-08-05'
+  - '1950-08-08'
+  - '1950-08-14'
 - id: task-force-kean-1950
   name: Task Force Kean
+  when: '1950-08-14'
   phases: false
 - id: daegu-river-crossings-1950
   name: The crossings of the Nakdong below Waegwan
+  when: '1950-08-14'
   phases: false
 - id: pohang-1950
   name: Pohang and Gigye in August
+  when: '1950-08-14'
   phases: false

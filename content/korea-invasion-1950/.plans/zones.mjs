@@ -41,7 +41,7 @@ const E1 = est(SEA, [end(E0), [129.6, 36.505]]);
 const E2N = est(SEA, [end(E1), [129.6, 36.45]]);
 const E2S = est(SEA, [end(E2N), [129.6, 36.385]]);
 const W0 = est(SEA + '; Ganghwa and Yeongjong go with Incheon', [[126.68, 37.31], [126.60, 37.35], [126.45, 37.34], [126.33, 37.40], [126.18, 37.60], [126.13, 37.73]]);
-const W00 = est(SEA, [end(W0), [125.95, 37.75], [125.80, 37.83], [125.72, 38]]);
+const W00 = est(SEA, [end(W0), [125.95, 37.75], [125.72, 37.80], [125.72, 38]]);
 const W1 = est(SEA, [[126.80, 36.99], [126.70, 37.08], [126.58, 37.17], [126.42, 37.20], [126.38, 37.30], [126.33, 37.40]]);
 const W0N = est(SEA + '; Ganghwa and Yeongjong go with Incheon', [end(W1), [126.18, 37.60], [126.13, 37.73]]);
 const W2 = est(SEA, [[126.60, 35.985], [126.45, 36.00], [126.40, 36.20], [126.22, 36.35], [126.00, 36.60], [126.00, 36.85], [126.30, 37.08], [126.42, 37.20]]);
@@ -52,7 +52,7 @@ const W4 = est(SEA, [[126.32, 35.21], [126.21, 35.24], [126.21, 35.62], [126.28,
 const W3N = est(SEA, [end(W4), [126.25, 36.05], [126.22, 36.35]]);
 const W5 = est(SEA, [[127.835, 34.50], [127.70, 34.44], [127.40, 34.37], [127.20, 34.40], [127.13, 34.27], [127.00, 34.09], [126.45, 34.08], [125.97, 34.25], [125.85, 34.60], [125.85, 34.95], [126.02, 35.20], [126.21, 35.24]]);
 const W4N = est(SEA, [end(W5), [126.21, 35.62], [126.28, 35.75]]);
-const NORYANG = est('the strait between Namhae and the land by Hadong and Yeosu: Namhae is left southern until the last stage, since no claim gives a day for it', [[127.885, 34.955], [127.83, 34.95], [127.805, 34.86], [127.82, 34.74], [127.835, 34.50]]);
+const NORYANG = est('the strait between Namhae and the land by Hadong and Yeosu: Namhae is left southern until the last stage, since no claim gives a day for it', [[127.905, 34.950], [127.885, 34.941], [127.865, 34.933], [127.83, 34.92], [127.805, 34.86], [127.82, 34.74], [127.835, 34.50]]);
 const W6 = est(SEA + '; Namhae and Changseon go with Jinju', [[128.12, 34.91], [128.11, 34.75], [128.12, 34.66], [127.95, 34.62], [127.835, 34.50]]);
 const NW = [W00], N1 = [W0N, W00], N2 = [W1N, ...N1], N3 = [W2N, ...N2], N4 = [W3N, ...N3], N5 = [W4N, ...N4];   // what lies north of W0, W1, ...
 
@@ -80,13 +80,13 @@ const DDC = z.region(parallel(127.00, 127.11), est('the road by Dongducheon, tak
 const POCHEON = z.region(parallel(127.15, 127.27), est('the road by Pocheon, lost on 25 June by one account (010.36), to just south of the town: its width is the drawer\'s; no source gives a line', [[127.27, 38], [127.25, 37.92], [127.225, 37.86], [127.17, 37.86], [127.155, 37.92], [127.15, 38]]));
 
 // 27 June: to the foot of the Miari hills, the Soyang, and the coast to Gangneung
-const SOY = src('010.58', SOYANG, [128.056, 37.994], [127.760, 37.912]);       // the southern line of 26 June
-const SOYN = est('from the parallel to the Soyang, where the river comes south of it', [[128.06, 38], start(SOY)]);
+const SOY = src('010.58', SOYANG, [127.929, 37.998], [127.760, 37.912]);       // the southern line of 26 June
+const SOYN = est('from the parallel to the Soyang, where the river comes south of it for good: above that point it winds along the parallel and north of it', [[127.93, 38], start(SOY)]);
 const BONGUI = est('round Bonguisan, the hill above Chuncheon that is taken on 27 June (010.60), the town below it left southern, and back to the mouth of the Soyang; no source gives a line', [end(SOY), [127.755, 37.893], [127.738, 37.887], [127.720, 37.889], [127.705, 37.899]]);
 const HILLS = est('the mountains between Chuncheon and Uijeongbu, north of Gapyeong: Pocheon inside; no source gives a line', [end(BONGUI), [127.65, 37.925], [127.55, 37.95], [127.38, 37.92], [127.28, 37.85], [127.17, 37.78]]);
 const MIARI = est('north of the last southern line before Seoul, from Miari to Hwigyeong-dong (020.12): Uijeongbu and Changdong inside (010.42, 020.11), Miari and Taereung outside; no source gives the northern edge', [end(HILLS), [127.12, 37.70], [127.095, 37.64], [127.06, 37.622], [127.02, 37.615], [126.99, 37.635]]);
 const CORRW = est('the west side of the Uijeongbu corridor, short of the southern 1st Division on the Imjin and at Bongilcheon (010.27, 020.16); no source gives a line', [end(MIARI), [126.98, 37.72], [126.97, 37.85], [126.955, 38]]);
-const CORR27 = z.region(parallel(126.955, 128.06), SOYN, SOY, BONGUI, HILLS, MIARI, CORRW);
+const CORR27 = z.region(parallel(126.955, 127.93), SOYN, SOY, BONGUI, HILLS, MIARI, CORRW);
 const COASTW = est('the inland edge of the coast road from the parallel to Gangneung, taken on 27 June (010.82); no source gives a line', [[128.617, 37.85], [128.55, 37.90], [128.45, 38]]);
 const COAST27 = z.region(parallel(128.45, 129.25), est(SEA, [[129.25, 38], [129.25, 37.71]]),
   est('just south of Gangneung, taken on 27 June (010.82), the pass of Daegwallyeong left southern (020.84); no source gives a line', [[129.25, 37.71], [128.88, 37.715], [128.80, 37.735], [128.68, 37.80], start(COASTW)]), COASTW);
@@ -99,7 +99,7 @@ const HANF = src('020.84', HAN, end(HANC), [127.085, 37.523]);                 /
 const HANE = src('020.84', HAN, end(HANF), [127.150, 37.573]);
 const SEOULE = est('east of Seoul, taken on 28 June (020.24): Deokso and Yangsu-ri left, since the northern 2nd Division comes there on 29 or 30 June (010.90); no source gives a line', [end(HANE), [127.165, 37.65], end(HILLS)]);
 const CHUNS = est('just south of Chuncheon, which the north enters on the morning of 28 June (010.62), the Wonchang pass left southern (010.63); no source gives a line', [end(SOY), [127.79, 37.865], [127.735, 37.840], [127.685, 37.850], [127.675, 37.890], end(BONGUI)]);
-const ALL28 = z.region(parallel(125.72, 128.06), SOYN, SOY, CHUNS, HILLS, back(SEOULE), back(HANE), back(HANF), back(HANC), back(HANW), MOUTH, ESTUARY, W00);
+const ALL28 = z.region(parallel(125.72, 127.93), SOYN, SOY, CHUNS, HILLS, back(SEOULE), back(HANE), back(HANF), back(HANC), back(HANW), MOUTH, ESTUARY, W00);
 
 // 30 June: Gimpo, the foothold, the bridgehead, Hongcheon and Hajinbu
 const P30 = parallel(125.72, 128.16);
@@ -107,7 +107,7 @@ const HONGC = est('the front in the mountains: Chuncheon, the Wonchang pass and 
 const BRIDGEH = est('the bridgehead of the northern 2nd Division south of the Han, with Habeoncheon-ri and Gyeongan-ri, and the crossings by Deokso and Yangsu-ri (010.90): Gimnyangjang outside; its depth is inferred', [end(HONGC), [127.38, 37.53], [127.33, 37.46], [127.29, 37.385], [127.21, 37.385], [127.18, 37.47], [127.175, 37.56], end(HANE)]);
 const FOOT = est('the foothold on the south bank from the crossing of 30 June towards Sinsa-ri (020.69), the village left southern: its depth is inferred', [end(HANF), [127.080, 37.508], [127.045, 37.510], end(HANC)]);
 const GIMPO = est('south of the airfield of Gimpo, northern by 29 June (020.69): Yeongdeungpo and Incheon outside (020.73); no source gives a line', [end(HANW), [126.845, 37.543], [126.78, 37.535], [126.70, 37.545], [126.62, 37.58], [126.565, 37.60]]);
-const YEOMHA = est('the strait between the Gimpo peninsula and Ganghwa, which stays southern until Incheon falls', [end(GIMPO), [126.530, 37.64], [126.522, 37.70], [126.527, 37.75], end(MOUTH)]);
+const YEOMHA = est('the strait between the Gimpo peninsula and Ganghwa, which stays southern until Incheon falls', [end(GIMPO), [126.548, 37.64], [126.540, 37.70], [126.535, 37.75], end(MOUTH)]);
 const ALL30 = z.region(P30, HONGC, BRIDGEH, back(HANE), FOOT, back(HANC), GIMPO, YEOMHA, ESTUARY, W00);
 const COAST30 = z.region(parallel(128.45, 129.25), est(SEA, [[129.25, 38], [129.25, 37.68]]),
   est('the pass of Daegwallyeong and the road to Hajinbu, which the southern 8th Division leaves on 29 June (010.84): Samcheok outside; no source gives a line', [[129.25, 37.68], [128.90, 37.675], [128.78, 37.65], [128.62, 37.60], [128.52, 37.60], [128.50, 37.665], [128.58, 37.72], start(COASTW)]), COASTW);
@@ -120,7 +120,7 @@ const F05E = est('behind Uljin and the coast road from Samcheok (010.86, 040.103
 const F05 = est('Samcheok, Hoengseong and Wonju inside (010.86, 020.85), Gimnyangjang (010.91) and the ridge north of Osan (030.21), Osan outside, and Suwon and Incheon (020.82, 020.83)' + LINE, [N, [129.00, 37.38], [128.80, 37.48], [128.62, 37.56], [128.45, 37.58], [128.25, 37.58], [128.13, 37.48], [128.05, 37.34], [127.95, 37.30], [127.62, 37.33], [127.45, 37.31], [127.30, 37.22], [127.20, 37.195], [127.085, 37.170], [127.02, 37.171], [126.85, 37.25], start(W0)]);
 
 const F06E = est('the mountains from the coast to south of Jecheon, where the northern history has its troops on 6 July (the design, after 030.44)' + LINE, [N, [128.80, 37.36], [128.50, 37.30], [128.25, 37.08]]);
-const F06 = est('Dongnak-ri at the tip of its road (030.38), Eumseong and Chungju outside (030.43, 030.44), Anseong and Pyeongtaek inside (030.86, 030.24)' + LINE, [end(F06E), [127.95, 37.05], [127.82, 37.02], [127.71, 36.985], [127.67, 36.985], [127.55, 37.05], [127.44, 37.035], [127.36, 36.985], [127.28, 36.965], [127.17, 36.96], [127.08, 36.955], [126.95, 36.96], start(W1)]);
+const F06 = est('Dongnak-ri at the tip of its road (030.38), Eumseong and Chungju outside (030.43, 030.44), Anseong and Pyeongtaek inside (030.86, 030.24)' + LINE, [end(F06E), [127.95, 37.05], [127.82, 37.02], [127.71, 36.985], [127.67, 36.985], [127.55, 37.05], [127.44, 37.035], [127.36, 36.985], [127.28, 36.965], [127.17, 36.96], [127.08, 36.95], [127.00, 36.925], [126.90, 36.915], [126.84, 36.95], start(W1)]);
 
 const F08 = est('Chungju, Jincheon and Cheonan inside (030.44, 030.48, 030.31), Eumseong, the hills south of Jincheon and Jeonui outside (030.43, 030.50, 030.65)' + LINE, [end(F06E), [128.10, 36.95], [127.95, 36.92], [127.80, 36.965], [127.60, 36.975], [127.49, 36.865], [127.455, 36.846], [127.40, 36.846], [127.32, 36.83], [127.22, 36.765], [127.13, 36.76], [126.95, 36.88]]);
 const ASAN = est('the bay of Asan, Asan and Yesan outside: the northern 6th Division turns that way only on 11 July (030.76)' + LINE, [end(F08), [126.86, 36.95], start(W1)]);
@@ -132,7 +132,7 @@ const F10 = est('Danyang, Eumseong, the hills south of Jincheon and Jeonui insid
 const F14C = est('Uljin, Pyeonghae and Yeonghae inside (040.103, 040.105, 040.106), the hills north of Yeongdeok outside: the depth of the strip is inferred' + LINE, [end(E1), [129.33, 36.505], [129.30, 36.95], N]);
 const GAPM = [127.402, 36.457];                                                // the mouth of the Gapcheon on the Geum
 const F14N = est('from the hills south of Cheongju, lost on 13 July (030.54), to the Geum, Boeun outside' + LINE, [[127.58, 36.62], [127.45, 36.50], GAPM]);
-const F14 = est('Goesan and Yeonpung inside (040.38), the passes of Joryeong and Ihwaryeong outside (040.39, 040.41)' + LINE, [end(F10E), [128.10, 36.87], [128.03, 36.82], [128.022, 36.765], [128.005, 36.745], [127.90, 36.74], [127.82, 36.745], [127.70, 36.71], start(F14N)]);
+const F14 = est('Goesan and Yeonpung inside (040.38), the passes of Joryeong and Ihwaryeong outside (040.39, 040.41)' + LINE, [end(F10E), [128.28, 36.90], [128.05, 36.875], [128.03, 36.82], [128.022, 36.765], [128.005, 36.745], [127.90, 36.74], [127.82, 36.745], [127.70, 36.71], start(F14N)]);
 const GEUM_E = src('040.4', GEUM, GAPM, [127.190, 36.447]);                    // the Americans on the river, Gongju on the left
 const GONGJU = est('the south bank at Gongju, crossed on 14 July (040.6), as far as the guns at Samyo, three miles south of the river (040.8): its width is inferred', [end(GEUM_E), [127.17, 36.395], [127.10, 36.375], [127.04, 36.395], [127.055, 36.422]]);
 const GEUM_M = src('040.4', GEUM, end(GONGJU), [126.985, 36.163]);
@@ -169,7 +169,7 @@ const F26 = est('ten miles west of Sangju (050.18), the hills north of Hwanggan 
 
 // 29 July: Anui, Geochang, Hwanggan, Chirye
 const F29N = est('between Yeongju and the north of Andong, where the northern history has its troops on 29 July (050.3)' + LINE, [N, [129.05, 37.20], [128.95, 37.05], [128.85, 36.72], [128.75, 36.65], [128.35, 36.69], start(F26H)]);
-const F29 = est('eight miles west of Sangju (050.21), No Gun Ri, Hwanggan, Chirye, Geochang and Anui inside (050.58, 050.45, 050.66, 060.29, 060.22), Gimcheon and Sanje-ri outside (060.28), and the road from Hadong to six miles south-west of Jinju (060.33)' + LINE, [H26, [128.01, 36.52], [128.015, 36.38], [127.96, 36.16], [127.98, 36.08], [128.07, 36.04], [128.08, 35.95], [127.95, 35.90], [127.94, 35.80], [127.99, 35.73], [127.99, 35.66], [127.82, 35.52], [127.80, 35.35], [127.88, 35.21], [127.99, 35.17], [128.035, 35.125], [127.96, 35.04], start(NORYANG)]);
+const F29 = est('eight miles west of Sangju (050.21), No Gun Ri, Hwanggan, Chirye, Geochang and Anui inside (050.58, 050.45, 050.66, 060.29, 060.22), Gimcheon and Sanje-ri outside (060.28), and the road from Hadong to six miles south-west of Jinju (060.33)' + LINE, [H26, [128.01, 36.52], [128.015, 36.38], [127.96, 36.16], [127.98, 36.08], [128.07, 36.04], [128.08, 35.95], [127.95, 35.90], [127.94, 35.80], [127.99, 35.73], [127.99, 35.66], [127.82, 35.52], [127.80, 35.35], [127.88, 35.21], [127.99, 35.17], [128.035, 35.125], [127.96, 35.04], [127.945, 34.965], start(NORYANG)]);
 
 // 4 August: the rectangle round Busan
 const NAKD = src('060.54', NAKDONG, [128.387, 36.080], [128.440, 35.400]);     // "the Nakdong lay on the west"

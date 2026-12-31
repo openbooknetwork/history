@@ -63,3 +63,4 @@
 - session plan-20261231T174724-bf5cce57: ended.
 - 2026-12-31: steps research, names, map-design, rough-zones, plans and plan-check: done. All 46 tasks of `plan` completed: six section plans, 24 battle cards, four battle plans with 11 phase pages. The sources match their packs by checksum. Cost so far $151.33.
 - `draft: true` is in `story.yaml`: the build finds its images later.
+- session build-20261231T175805-c1174722: ended. The map keeper drew the shared zones, and the user had the run stopped for Winslow 0.16.0.

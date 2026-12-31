@@ -74,7 +74,7 @@ lines:
     from: [126.13, 37.73]
     to: [125.72, 38]
     points: 4
-    km: 52
+    km: 59.2
   - 'n': 10
     kind: estimate
     why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
@@ -150,10 +150,10 @@ lines:
   - 'n': 20
     kind: estimate
     why: 'the strait between Namhae and the land by Hadong and Yeosu: Namhae is left southern until the last stage, since no claim gives a day for it'
-    from: [127.885, 34.955]
+    from: [127.905, 34.95]
     to: [127.835, 34.5]
-    points: 5
-    km: 55.4
+    points: 7
+    km: 54.8
   - 'n': 21
     kind: estimate
     why: >-
@@ -280,17 +280,17 @@ lines:
     kind: sourced
     claim: '010.58'
     feature: soyang
-    from: [128.0562, 37.9938]
+    from: [127.9293, 37.9983]
     to: [127.7459, 37.9099]
-    points: 32
-    km: 46.6
+    points: 19
+    km: 25.8
   - 'n': 38
     kind: estimate
-    why: from the parallel to the Soyang, where the river comes south of it
-    from: [128.06, 38]
-    to: [128.0562, 37.9938]
+    why: 'from the parallel to the Soyang, where the river comes south of it for good: above that point it winds along the parallel and north of it'
+    from: [127.93, 38]
+    to: [127.9293, 37.9983]
     points: 2
-    km: 0.8
+    km: 0.2
   - 'n': 39
     kind: estimate
     why: >-
@@ -327,9 +327,9 @@ lines:
     kind: sourced
     claim: '010.5'
     from: [126.955, 38]
-    to: [128.06, 38]
+    to: [127.93, 38]
     points: 2
-    km: 96.8
+    km: 85.4
   - 'n': 44
     kind: estimate
     why: the inland edge of the coast road from the parallel to Gangneung, taken on 27 June (010.82); no source gives a line
@@ -419,9 +419,9 @@ lines:
     kind: sourced
     claim: '010.5'
     from: [125.72, 38]
-    to: [128.06, 38]
+    to: [127.93, 38]
     points: 2
-    km: 205
+    km: 193.6
   - 'n': 56
     kind: sourced
     claim: '010.5'
@@ -465,7 +465,7 @@ lines:
     from: [126.565, 37.6]
     to: [126.5095, 37.7961]
     points: 5
-    km: 23.1
+    km: 22.6
   - 'n': 62
     kind: sourced
     claim: '010.5'
@@ -517,8 +517,8 @@ lines:
       a line
     from: [128.25, 37.08]
     to: [126.8, 36.99]
-    points: 13
-    km: 135.3
+    points: 15
+    km: 138.9
   - 'n': 69
     kind: estimate
     why: >-
@@ -574,8 +574,8 @@ lines:
     why: Goesan and Yeonpung inside (040.38), the passes of Joryeong and Ihwaryeong outside (040.39, 040.41); no source gives a line
     from: [128.4, 36.93]
     to: [127.58, 36.62]
-    points: 9
-    km: 87.3
+    points: 10
+    km: 89.6
   - 'n': 76
     kind: sourced
     claim: '040.4'
@@ -730,9 +730,9 @@ lines:
       ten miles west of Sangju (050.18), the hills north of Hwanggan (050.42), Yeongdong inside (050.34), No Gun Ri and Hwanggan outside, and the west side of
       Anui (060.22), Hadong inside (060.3), Hoengcheon outside (060.6); no source gives a line
     from: [128.05, 36.6]
-    to: [127.885, 34.955]
+    to: [127.905, 34.95]
     points: 14
-    km: 203.1
+    km: 204.7
   - 'n': 97
     kind: estimate
     why: between Yeongju and the north of Andong, where the northern history has its troops on 29 July (050.3); no source gives a line
@@ -746,9 +746,9 @@ lines:
       eight miles west of Sangju (050.21), No Gun Ri, Hwanggan, Chirye, Geochang and Anui inside (050.58, 050.45, 050.66, 060.29, 060.22), Gimcheon and Sanje-ri
       outside (060.28), and the road from Hadong to six miles south-west of Jinju (060.33); no source gives a line
     from: [128.05, 36.6]
-    to: [127.885, 34.955]
-    points: 18
-    km: 218.1
+    to: [127.905, 34.95]
+    points: 19
+    km: 218.9
   - 'n': 99
     kind: sourced
     claim: '060.54'
@@ -799,146 +799,147 @@ zones:
     inside: {kaesong: ok, ongjin: ok, yonan: ok, gorangpo: ok, chuncheon: ok, busan: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok}
     outside: {haeju: ok, cheorwon: ok, hwacheon: ok, inje: ok}
   north-occupied-1950-06-25:
-    lines: [9, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
-    edge_km: 504
+    lines: [9, 23, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+    cut_by: [25]
+    edge_km: 487
     sourced_km: 242
-    estimated_km: 262
+    estimated_km: 245
     other_km: 0
     inside: {yonan: ok, kaesong: ok, dongducheon: ok, pocheon: ok}
     outside: {bupo: ok, munsan: ok, gorangpo: ok, uijeongbu: ok, chuncheon: ok, hongcheon: ok, gangneung: ok, uljin: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-06-27:
     lines: [9, 23, 24, 28, 29, 30, 31, 32, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
     cut_by: [38]
-    edge_km: 932
-    sourced_km: 435
-    estimated_km: 496
-    other_km: 1
+    edge_km: 862
+    sourced_km: 403
+    estimated_km: 459
+    other_km: 0
     inside: {ongjin: ok, bupo: ok, yonan: ok, kaesong: ok, dongducheon: ok, pocheon: ok, uijeongbu: ok, changdong: ok, bonguisan: ok, gangneung: ok, uljin: ok}
     outside: {samcheok: ok, munsan: ok, gorangpo: ok, bongilcheon: ok, miari: ok, seoul: ok, chuncheon: ok, hongcheon: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-06-28:
     lines: [9, 23, 24, 30, 31, 37, 40, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]
     cut_by: [38]
-    edge_km: 936
-    sourced_km: 473
-    estimated_km: 462
-    other_km: 1
+    edge_km: 866
+    sourced_km: 361
+    estimated_km: 426
+    other_km: 79
     inside: {bupo: ok, kaesong: ok, seoul: ok, miari: ok, munsan: ok, gorangpo: ok, bongilcheon: ok, chuncheon: ok, gangneung: ok, uljin: ok}
     outside: {gimpo: ok, gimpo-airfield: ok, yeongdeungpo: ok, gapyeong: ok, deokso: ok, yangsu-ri: ok, wonchang: ok, hongcheon: ok, daegwallyeong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-06-30:
     lines: [9, 23, 24, 31, 44, 48, 50, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64]
-    edge_km: 991
-    sourced_km: 382
-    estimated_km: 609
-    other_km: 0
+    edge_km: 953
+    sourced_km: 278
+    estimated_km: 572
+    other_km: 103
     inside: {seoul: ok, gimpo: ok, gimpo-airfield: ok, gapyeong: ok, deokso: ok, yangsu-ri: ok, gyeongan-ri: ok, wonchang: ok, hongcheon: ok, daegwallyeong: ok, hajinbu: ok, uljin: ok}
     outside: {yeongdeungpo: ok, noryangjin: ok, sinsa-ri: ok, incheon: ok, gimnyangjang: ok, hoengseong: ok, wonju: ok, samcheok: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-05:
     lines: [4, 8, 9, 22, 23, 24, 65, 66]
-    edge_km: 1076
-    sourced_km: 381
-    estimated_km: 694
-    other_km: 1
+    edge_km: 1038
+    sourced_km: 168
+    estimated_km: 658
+    other_km: 212
     inside: {yeongdeungpo: ok, noryangjin: ok, sinsa-ri: ok, siheung: ok, anyang: ok, incheon: ok, suwon: ok, osan-ridge: ok, gimnyangjang: ok, hoengseong: ok, wonju: ok, gangneung: ok, samcheok: ok, uljin: ok}
     outside: {pyeonghae: ok, yeonghae: ok, osan: ok, anseong: ok, pyeongtaek: ok, eumseong: ok, chungju: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-06:
     lines: [4, 9, 10, 11, 22, 23, 24, 65, 67, 68]
-    edge_km: 1082
-    sourced_km: 381
-    estimated_km: 701
-    other_km: 0
+    edge_km: 1048
+    sourced_km: 168
+    estimated_km: 668
+    other_km: 212
     inside: {osan: ok, pyeongtaek: ok, anseong: ok, dongnak-ri: ok, jecheon: ok, uljin: ok}
     outside: {pyeonghae: ok, cheonan: ok, jincheon: ok, eumseong: ok, chungju: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-08:
     lines: [4, 9, 10, 11, 22, 23, 24, 65, 67, 69, 70]
-    edge_km: 1102
-    sourced_km: 381
-    estimated_km: 721
-    other_km: 0
+    edge_km: 1065
+    sourced_km: 168
+    estimated_km: 685
+    other_km: 212
     inside: {cheonan: ok, jincheon: ok, chungju: ok}
     outside: {jeonui: ok, jatgogae: ok, eumseong: ok, danyang: ok, pyeonghae: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-10:
     lines: [4, 9, 10, 11, 22, 23, 24, 65, 70, 71, 72]
-    edge_km: 1109
-    sourced_km: 381
-    estimated_km: 728
-    other_km: 0
+    edge_km: 1072
+    sourced_km: 168
+    estimated_km: 692
+    other_km: 212
     inside: {jeonui: ok, jatgogae: ok, eumseong: ok, danyang: ok}
     outside: {jochiwon: ok, cheongju: ok, gongju: ok, yesan: ok, ihwaryeong: ok, punggi: ok, pyeonghae: ok, goesan: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-14:
     lines: [4, 5, 9, 11, 12, 13, 22, 23, 24, 71, 73, 74, 75, 76, 77, 78, 79]
-    edge_km: 1422
-    sourced_km: 503
-    estimated_km: 918
-    other_km: 1
+    edge_km: 1387
+    sourced_km: 289
+    estimated_km: 884
+    other_km: 214
     inside: {jochiwon: ok, cheongju: ok, yesan: ok, gongju: ok, goesan: ok, yeonpung: ok, pyeonghae: ok, yeonghae: ok}
     outside: {daepyeong-ri: ok, nonsan: ok, gunsan: ok, boeun: ok, ihwaryeong: ok, joryeong: ok, punggi: ok, yeongdeok: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-17:
     lines: [4, 5, 6, 7, 9, 11, 12, 13, 22, 23, 24, 71, 74, 79, 80, 81, 82, 83, 84]
-    edge_km: 1412
-    sourced_km: 430
-    estimated_km: 980
-    other_km: 2
+    edge_km: 1374
+    sourced_km: 217
+    estimated_km: 944
+    other_km: 213
     inside: {daepyeong-ri: ok, duman-ri: ok, nonsan: ok, ihwaryeong: ok, joryeong: ok, mungyeong: ok, yeongdeok: ok}
     outside: {yuseong: ok, daejeon: ok, gunsan: ok, boeun: ok, hwaryeongjang: ok, hamchang: ok, ganggu: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-19:
     lines: [4, 5, 6, 7, 9, 11, 12, 13, 22, 23, 24, 71, 74, 79, 80, 81, 82, 83, 85, 86]
-    edge_km: 1422
-    sourced_km: 461
-    estimated_km: 960
-    other_km: 1
+    edge_km: 1385
+    sourced_km: 247
+    estimated_km: 924
+    other_km: 214
     inside: {yuseong: ok, nonsan: ok, yeongdeok: ok}
     outside: {daejeon: ok, daejeon-airfield: ok, geumsan: ok, okcheon: ok, gunsan: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-20:
     lines: [4, 5, 6, 7, 9, 11, 13, 14, 15, 22, 23, 24, 71, 74, 80, 81, 82, 83, 87, 88]
-    edge_km: 1493
-    sourced_km: 381
-    estimated_km: 1112
-    other_km: 0
+    edge_km: 1456
+    sourced_km: 168
+    estimated_km: 1076
+    other_km: 212
     inside: {daejeon: ok, daejeon-airfield: ok, gunsan: ok, jeonju: ok}
     outside: {okcheon: ok, geumsan: ok, gwangju: ok, yeongdong: ok, boeun: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-21:
     lines: [4, 5, 6, 7, 9, 11, 13, 14, 15, 22, 23, 24, 74, 80, 81, 83, 88, 89, 90, 91]
-    edge_km: 1515
-    sourced_km: 381
-    estimated_km: 1134
-    other_km: 0
+    edge_km: 1478
+    sourced_km: 168
+    estimated_km: 1097
+    other_km: 213
     inside: {okcheon: ok, punggi: ok, yeongju: ok}
     outside: {yeongdong: ok, geumsan: ok, gwangju: ok, boeun: ok, hwaryeongjang: ok, sangju: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-23:
     lines: [4, 5, 6, 7, 9, 11, 13, 15, 16, 17, 22, 23, 24, 80, 81, 90, 91, 92, 93]
-    edge_km: 1592
-    sourced_km: 381
-    estimated_km: 1211
-    other_km: 0
+    edge_km: 1555
+    sourced_km: 168
+    estimated_km: 1174
+    other_km: 213
     inside: {gwangju: ok, jeonju: ok, geumsan: ok, boeun: ok}
     outside: {yeongdong: ok, americans-before-yeongdong: ok, hwanggan: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hwaryeongjang: ok, sangju: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-26:
     lines: [4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20, 22, 23, 24, 80, 90, 94, 95, 96]
-    edge_km: 1898
-    sourced_km: 381
-    estimated_km: 1517
-    other_km: 0
+    edge_km: 1862
+    sourced_km: 168
+    estimated_km: 1481
+    other_km: 213
     inside: {yeongdong: ok, hwaryeongjang: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hadong: ok, mungyeong: ok}
     outside: {no-gun-ri: ok, hwanggan: ok, sangju: ok, hamchang: ok, andong: ok, anui: ok, geochang: ok, jinju: ok, hoengcheon: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-29:
     lines: [4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20, 22, 23, 24, 80, 94, 97, 98]
-    edge_km: 1916
-    sourced_km: 381
-    estimated_km: 1534
-    other_km: 1
+    edge_km: 1878
+    sourced_km: 168
+    estimated_km: 1498
+    other_km: 212
     inside: {anui: ok, geochang: ok, no-gun-ri: ok, hwanggan: ok, chirye: ok, hoengcheon: ok, hadong: ok}
     outside: {jinju: ok, sanje-ri: ok, hapcheon: ok, gimcheon: ok, sangju: ok, hamchang: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-08-04:
     lines: [4, 5, 6, 9, 11, 13, 15, 17, 18, 19, 21, 22, 23, 24, 99, 100, 101, 102]
-    edge_km: 1740
-    sourced_km: 529
-    estimated_km: 1210
-    other_km: 1
+    edge_km: 1702
+    sourced_km: 315
+    estimated_km: 1174
+    other_km: 213
     inside: {jinju: ok, hapcheon: ok, gimcheon: ok, hamchang: ok, sangju: ok, andong: ok, chirye: ok, geochang: ok}
     outside: {masan: ok, daegu: ok, waegwan: ok, yeongdeok: ok, pohang: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
 totals:
   zones: 19
   sourced_lines: 24
   estimated_lines: 78
-  sourced_km: 2248
-  estimated_km: 8736
+  sourced_km: 2204
+  estimated_km: 8738

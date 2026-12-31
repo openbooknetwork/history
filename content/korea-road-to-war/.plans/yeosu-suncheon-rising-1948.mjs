@@ -131,7 +131,7 @@ const east = unit(R, 'infantry', [12.1, 2.0], 2600, 1300, 90, 'east-group', 'Reb
       units: [fourth, west, east,
         unit(G, 'infantry', [-3.0, 0.9], 3000, 1300, 110, '12th-regiment', 'Two battalions of the 12th Regiment'),
         unit(G, 'armour', [2.7, 1.3], 2200, 1200, 150, 'armoured-cars', 'Armoured cars at the head of the second attack'),
-        unit(R, 'irregular', [4.4, -1.9], 2800, 1300, 320, 'suncheon-defenders', 'Those who fight on in Suncheon: a rest of the regiment with armed townspeople and school pupils'),
+        unit(R, 'irregular', [4.4, -1.9], 2800, 1300, 320, 'suncheon-defenders', 'Those who fight on in Suncheon: a remnant of the regiment with armed townspeople and school pupils'),
         unit(R, 'infantry', [7.4, 7.2], 3000, 1300, 40, 'rebel-main-force', 'The main rebel force under Lieutenant Kim Ji-hoe, gone from Suncheon to the mountains'),
         unit(R, 'infantry', [20.9, -22.2], 2600, 1300, 100, 'yeosu-rebels', 'Rebels at Yeosu under Sergeant Ji Chang-su'),
         unit(G, 'infantry', [28.6, -22.6], 2600, 1300, 265, '5th-regiment-battalion', 'A battalion of the 5th Regiment under Kim Jong-won, come by ship from Busan'),

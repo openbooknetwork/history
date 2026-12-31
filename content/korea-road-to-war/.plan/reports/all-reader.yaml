@@ -1,17 +1,17 @@
 task: read-story-acf4e7a7
-round: 1
+round: 2
 pages_read: 23
+pages_captured_again: [the-south-votes, the-state-in-the-north, suncheon-retaken, yeosu-retaken, the-burned-villages]
 fixed:
-  "battle 020 yeosu-suncheon-rising-1948": 2
-  "texts 030": 1
-sent_back:
-  "maps 020": 2
-  "battle 020 yeosu-suncheon-rising-1948": 2
+  "battle 020 yeosu-suncheon-rising-1948": 1
+sent_back: {}
+round_1:
+  fixed: {"battle 020 yeosu-suncheon-rising-1948": 2, "texts 030": 1}
+  sent_back: {"maps 020": 2, "battle 020 yeosu-suncheon-rising-1948": 2}
+  settled: "All four failures sent back are put right in the pages."
 files_changed:
   - "content/korea-road-to-war/.plans/yeosu-suncheon-rising-1948.mjs"
-  - "content/korea-road-to-war/pages/020-two-states/060-the-rising-spreads/text/en.md"
-  - "content/korea-road-to-war/pages/020-two-states/070-suncheon-retaken/markers.yaml"
-  - "content/korea-road-to-war/pages/030-border-and-decision/040-war-in-the-mountains/text/en.md"
+  - "content/korea-road-to-war/pages/020-two-states/070-suncheon-retaken/page.yaml"
 plan_faults:
   - pages: [war-in-the-mountains, unpa-mountain]
     says: "The story steps back: war-in-the-mountains ends at the end of December 1949, and unpa-mountain opens in May and tells 4 August 1949."
@@ -25,7 +25,11 @@ plan_faults:
   - pages: [march-to-the-parallel]
     says: "The decision for the war, in Moscow in April and in Beijing in May 1950, is told only as a look back inside the page of June, though the section is named after it. rules.md has this page open on 12 June."
     propose: "Give the decision a page of its own between stalin-is-ready and march-to-the-parallel."
+  - pages: [the-rising-on-jeju, the-burned-villages]
+    says: "Jeju town and Hallasan are drawn in the default red on both pages, since one id serves a page of the American zone and a page of the Republic of Korea. The cartographer left them without a colour on purpose. It is the fault that Seoul had, and no northern side stands on these maps to confuse the reader."
+    propose: "Give each page its own ids, as Seoul now has, with usa and south-korea. It can wait."
   - pages: [suncheon-retaken, yeosu-retaken]
-    says: "Both titles name the end, and stand so in .plan/020-two-states/pages.yaml. They are sent back to the battle implementor, and the plan's titles should follow."
+    says: "The pages now have the titles The Fight for Suncheon and The Fight for Yeosu. .plan/020-two-states/pages.yaml, lines 54 and 63, still has Suncheon Retaken and Yeosu Retaken."
+    propose: "Put the new titles in pages.yaml."
 unclear:
   - "read_story.md lets the reader fix a title that names the end, but story.fingerprint types every title with another capitalised word as fact, which the same file tells the reader to undo and send back."

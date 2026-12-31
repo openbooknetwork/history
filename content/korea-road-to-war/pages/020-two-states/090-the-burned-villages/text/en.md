@@ -13,7 +13,7 @@ troops also kill people who moved to the coast as ordered, and accuse them of he
 
 @image jeju-people-held-1948
 
-Many islanders, in fear for their lives, spend the winter in hiding on [Hallasan](@hallasan). Anyone caught there goes
+Many islanders spend the winter in hiding on [Hallasan](@hallasan), in fear for their lives. Anyone caught there goes
 to prison or is shot.
 
 @image hallasan-winter-snow

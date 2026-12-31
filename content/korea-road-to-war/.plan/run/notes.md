@@ -10,3 +10,4 @@
 - agents/cloud.md has the transcripts packed raw into a public branch: they hold the user's e-mail address and text of the references that pack.py seals. The tool needs a seal or a scrub.
 - The check of a plan does not see one marker id on two pages where another state holds the place: the reader found it in the built story, and it cost a run of plan and of build.
 - A cloud container sets the git author to an AI in /root/.gitconfig, against AGENTS.md, and story.tools.save does not see it.
+- A fault of the plan that the reader finds is written to its report alone: no task carries it to a decision, and it stood in two rounds.

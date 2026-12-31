@@ -67,3 +67,6 @@
 - Corrected: the squash merge keeps the 13 commits off main, but GitHub may add a Co-authored-by line for their author to its message. Whoever merges deletes that line.
 - session plan-20261231T174734-f8d53591: ended. Nothing to do on 1.42.0, all 28 tasks completed.
 - session build-20261231T174756-9f9f0b78: started 2026-12-31, workflow build, on 1.42.0, with `--images later`.
+- The container restarted on 2026-12-31 at about 17:58 UTC. The server and the build session came back, the reader had ended its round, and the launcher was started again on session build-20261231T174756-9f9f0b78.
+- cloud ruling: the reader's faults of the plan do not change the build — the order of war-in-the-mountains and unpa-mountain, the Soviet army's arrival at the parallel told before the line is drawn, and the decision for war told as a look back are the shape of the brief, which the user agreed. They go to the user with the pull request.
+- cloud ruling: Jeju town and Hallasan keep their default red, and pages.yaml keeps the two old phase titles — the reader says that the first can wait, and the second shows on no page. Both go to the user with the pull request.

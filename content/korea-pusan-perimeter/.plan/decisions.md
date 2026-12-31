@@ -40,3 +40,9 @@
 - session pre-plan-20261231T152630-d082b21b: ended
 - For the writer of `bowling-alley`: the page follows Dabu-dong's, which runs to 28 August. Word its stake, "if they
   fall, the road cannot be held", as the fear of 18 August.
+- 2026-12-31 away ruling: the brief of 35 pages is agreed again — since the last agreement `brief.yaml` alone changed,
+  by the day each battle's page and each phase page opens, and those days are the ones of `brief.md`, `rules.md` and
+  the page lists. Yeongcheon's first phase opens on 3 September and tells from 2 September, as `rules.md` says.
+- step final-brief: done again, 2026-12-31, in the cloud: the brief of 35 pages agreed with the opening day of each
+  battle and phase, and its slices cut again. Cost so far: 18.74 usd.
+- session outline-20261231T181843-8f740cf1: ended

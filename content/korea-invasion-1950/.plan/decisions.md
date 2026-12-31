@@ -73,3 +73,10 @@
 - cloud ruling: the page `down-the-west-coast` keeps its place and takes the stage `north-occupied-1950-07-10` instead of `north-occupied-1950-07-23` — the page opens on 11 July and stands before the Geum and Daejeon, so the later stage gave their loss away. The reader proposed to move the page after Daejeon; that changes the brief's page counts and breaks the order by first day, so I did not take it. `text.yaml` of 030 says the same, and asks that the page give nothing away of the fall of Daejeon.
 - cloud ruling: the page `han-bridges` keeps its place after `seoul-falls` — its phase pages may not be parted, and its text now opens after midnight on 28 June, which tells the reader that it goes back.
 - session plan-20261231T195806-ac895914: ended. All 46 tasks of `plan` completed with the new stage of `down-the-west-coast`; the fact-checker read section 030 again. Cost so far $267.89.
+- 2026-12-31 ruling on a declined failure: read-story-acf4e7a7 on draw-maps-35b77b12, page down-the-west-coast: upheld
+  (before: waits for the plan, "The fault is real and the plan's: 030-the-first-americans/map.yaml gives
+  down-the-west-coast the zone north-occupied-1950-07-23, and the check of draw-maps asks for exactly the zones of
+  map.yaml. Proposed for the plan: north-occupied-1950-07-10 in its place, which the notes of map-design.yaml allow and
+  which stands on 11 July, the page's first day. The page then keeps its place in the date order of the agreed brief.")
+  — The plan now names the stage: map.yaml of 030 gives down-the-west-coast the zone north-occupied-1950-07-10 in place
+  of north-occupied-1950-07-23. Draw the page with it.

@@ -3,3 +3,4 @@
 - write_page_list.md does not say that a marker id is unique across the story: two coordinators found it by the check alone.
 - agree_page_lists.md sets the brief's count, with phase pages, beside a list's count without them: a section with phases always looks short.
 - The outline launcher started the overseer's agent twice for rulings that were the user's: $1.48 for one list of proposals.
+- The warm-up build of a cloud run fails before `build` has made any page ("Cannot convert undefined or null to object"): the command asks for it in every session, also one that starts at `plan`.

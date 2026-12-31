@@ -15,3 +15,4 @@
 - For the claims of 020 and 030, reported by the section coordinators: the numbers of 3 April 1948 on Jeju (350 men and 12 stations, or about 500 and 11), the strength of the 164th Division (about 7,500 or 10,821), and the days the two southern battalions went north. Record each difference.
 - step pre-plans: done. 2026-12-31. The page lists of the three sections. Cost so far $8.99.
 - session pre-plan-20261231T124601-00f9c3b8: ended.
+- session plan-20261231T134229-ba921126: started 2026-12-31, workflow plan, in the cloud. The rulings are the overseer's.

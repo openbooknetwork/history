@@ -7,7 +7,7 @@ Armenia lies across that road.
 
 On 28 September the Turkish army in the east attacks under Kazım Karabekir. The next day it enters
 [Sarikamish](@sarikamis) (now Sarıkamış), which the Armenians have left. In October they lose [Iğdır](@igdir), and on 30
-October [Kars](@kars-town), their main fortress. By one account the town is given up without resistance, after hard
+October [Kars](@kars-town), their main [fortress](#fortress). By one account the town is given up without resistance, after hard
 battles on the way to it.
 
 @image kars-refugees-1920

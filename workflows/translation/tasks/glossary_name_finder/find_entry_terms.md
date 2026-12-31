@@ -18,6 +18,8 @@
 - **Two sources are two files.** Two quotes of one file count as one source.
 - **A failure of the reviewer** names an id and what its quotes are of. Look that term up again in other
   sources, and change its key. You write no title and no text.
+- **`status: decided` is the owner's.** You never write it, and you never change a term that has it. A term you
+  cannot find is `unsourced`.
 - **Prefer a specialist work** to a general one: a military or naval history in the language before its
   Wikipedia.
 

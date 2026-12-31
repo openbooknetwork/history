@@ -9,8 +9,8 @@ the main decisions, and the full conference sees a question only once they have 
 seat at all. Germany is not heard, and its delegation is not asked to Paris until the end of April. Russia is left out
 too. Of all the peoples of its old empire, only the Poles have a place.
 
-Germany itself is in unrest. In [Berlin](@berlin-1919) the Spartacists, who belong to the far left, have risen in arms
-against the government this January. Freikorps under the Social Democrat Gustav Noske have just put the rising down. The
+Germany itself is in unrest. In [Berlin](@berlin-1919) the [Spartacists](#spartacist), who belong to the far left, have risen in arms
+against the government this January. Freikorps under the [Social Democrat](#majority-social-democrats) Gustav Noske have just put the rising down. The
 Freikorps are units of volunteers, many of them former soldiers. In Berlin they act fast and with great violence. On
 15 January, after the fighting, officers and soldiers of the troops sent into the city murder Rosa Luxemburg and Karl
 Liebknecht, the leaders of the German Communist Party.

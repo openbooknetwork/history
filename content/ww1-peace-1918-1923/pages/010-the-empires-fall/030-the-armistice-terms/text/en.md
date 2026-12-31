@@ -2,7 +2,7 @@ On 11 November 1918 an armistice between Germany and the Allies stops the fighti
 
 The German armies have 15 days to leave Belgium, France, Luxembourg and Alsace-Lorraine, which Germany took from France in 1871. Within 31 days they must be out of all the land west of the Rhine. The Allies are to hold the crossings of the river at [Mainz](@mainz-1918), [Koblenz](@koblenz-1918) and [Cologne](@cologne-1918), each with a bridgehead of 30 km on the east bank. Germany must hand over 5,000 guns, 25,000 machine-guns, 5,000 locomotives, 150,000 railway wagons and all its submarines. The Allied blockade goes on.
 
-Ten battleships, 6 battle cruisers, 8 light cruisers and 50 destroyers are to be disarmed and held in port. In the third week of November the German ships put to sea from [Wilhelmshaven](@wilhelmshaven-1918) under Rear Admiral Ludwig von Reuter.\* One torpedo boat strikes a mine and sinks. On the morning of 21 November British and other Allied warships meet the Germans, close in on both sides and lead them into the [Firth of Forth](@firth-of-forth-1918), in Scotland.
+Ten battleships, 6 [battle cruisers](#battlecruiser), 8 light cruisers and 50 destroyers are to be disarmed and held in port. In the third week of November the German ships put to sea from [Wilhelmshaven](@wilhelmshaven-1918) under Rear Admiral Ludwig von Reuter.\* One [torpedo boat](#torpedo-boat) strikes a mine and sinks. On the morning of 21 November British and other Allied warships meet the Germans, close in on both sides and lead them into the [Firth of Forth](@firth-of-forth-1918), in Scotland.
 
 @image german-fleet-firth-of-forth-1918
 

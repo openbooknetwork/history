@@ -89,3 +89,5 @@
 step glossary: done 2026-12-29, 11 terms and 5 people
 away ruling: the term list of 11 is agreed — the owner is away and asked for the run
 session glossary-20261229T173013-4257ba9c: ended
+- ru: 16 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-30, reviewed by an agent and stamped.
+- zh-CN: 16 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-30, reviewed by an agent and stamped.

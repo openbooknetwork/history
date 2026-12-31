@@ -5,8 +5,8 @@ Poland will help him to win back a state with Kiev as its capital.
 @image pilsudski-and-petliura-1920
 
 Józef Piłsudski is Poland's head of state and its commander-in-chief. He knows that the Red Army of Soviet Russia is
-gathering in the north, in Belarus. He wants to destroy the weaker Soviet armies in the south first, and then send most
-of his divisions north.
+gathering in the north, in Belarus. He wants to destroy the weaker Soviet [armies](#field-army) in the south first, and then send most
+of his [divisions](#division) north.
 
 On 25 April three Polish armies attack, with Petliura's men beside them. On 7 May troops under General Edward
 Rydz-Śmigły enter [Kiev](@kiev) (now Kyiv), and nobody defends it. The battle that Piłsudski hoped for has not taken

@@ -591,6 +591,27 @@ def test_the_finder_of_terms_is_asked_for_each_key_and_this_books_check_holds_ea
     assert launcher.held_entries(bound, "no-such-story", ["tr"]) == []
 
 
+def test_a_term_the_owner_decided_needs_no_source_and_shows_its_decision(monkeypatch, bound):
+    finder, _ = a_task(monkeypatch, bound, "find-entry-terms", source="claude")
+    whole = {"name": "Şogun", "status": "decided", "decision": "The owner, 2026-12-31: no source.",
+             "tried": ["an encyclopedia: no article", "a history: none"]}
+    for left_out in ("decision", "tried"):
+        quoted(bound, {"shogun": {key: value for key, value in whole.items() if key != left_out}})
+        kind, message, context = signal(finder)
+        assert (kind, message) == ("TaskActionRequired", "the terms of tr lack 1 things"), left_out
+        assert "status decided is the owner's alone" in context["lacks"][0]
+    # the word itself is still needed
+    quoted(bound, {"shogun": {key: value for key, value in whole.items() if key != "name"}})
+    assert "shogun: status decided takes a name" in signal(finder)[2]["lacks"]
+    quoted(bound, {"shogun": whole})
+    assert signal(finder) is True
+    unit = GlossaryEntries(bound, "a-story")
+    assert unit.held("tr") == {} and unit.missing("tr") == unit.texts()
+    # an agent can write the status as well, so the launcher shows the owner each term that has it
+    assert launcher.held_entries(bound, "a-story", ["tr"]) == [
+        "decided by the owner in tr: shogun: Şogun: The owner, 2026-12-31: no source."]
+
+
 def test_W18_a_story_with_bindings_is_taken_and_one_with_no_list_of_terms_is_not(monkeypatch, bound):
     """Until the glossary's tasks were in the workflow, every run of a story whose texts bind a word was refused
     at its start. Now the entries are a unit of the run. What is still refused is a story that binds a word and

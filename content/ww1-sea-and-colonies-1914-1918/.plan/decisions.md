@@ -104,3 +104,5 @@ ruling of the overseer, glossary: the word of the term minister is "minister", n
 step glossary: done 2026-12-30, 12 terms and 5 people
 away ruling: the term list is agreed — the owner is away and asked for the run
 session glossary-20261229T224004-82d826a0: ended
+- ru: 13 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-30, reviewed by an agent and stamped.
+- zh-CN: 13 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-30, reviewed by an agent and stamped.

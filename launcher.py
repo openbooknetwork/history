@@ -248,12 +248,16 @@ def moving(answer):
 
 def held_entries(root, story, languages):
     """A line for each entry of the story's glossary that a translation holds back in a language, with the
-    reason: such an entry is not translated, and the site shows it in English. The launcher says each at its
+    reason: such an entry is not translated, and the site shows it in English. Then a line for each term the
+    terms file calls the owner's decision. The launcher says each at its
     end, so the owner reads it there and it does not rest on an agent's report alone. It reads files alone."""
     try:
         unit = GlossaryEntries(Path(root), story)
-        return [f"held back in {lang}: {reason}: the site shows this entry in English"
+        held = [f"held back in {lang}: {reason}: the site shows this entry in English"
                 for lang in languages for reason in unit.held(lang).values()]
+        # an agent could write the status too, so the owner is shown each term that is said to be theirs
+        return held + [f"decided by the owner in {lang}: {id}: {term.get('name')}: {term.get('decision')}"
+                       for lang in languages for id, term in unit.decided(lang).items()]
     except LookupError:
         # no such story in this folder: the run is refused elsewhere, and there is no entry to name
         return []

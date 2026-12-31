@@ -1,4 +1,4 @@
-6月7日凌晨3时10分，从北面的[60号高地](@messines-the-mines-hill-60)到南面的[普卢赫斯泰尔特森林](@messines-the-mines-ploegsteert-wood)边缘，十九枚地雷在约20秒内于德军前沿防线下爆炸。南端还有四枚在进攻正面以外，没有引爆。[普卢默](@messines-the-mines-plumer)第二集团军的突击师在徐进弹幕后面，从约17,000码（约15.5公里）宽的正面出击：第10军在北面，横跨伊普尔—科明运河；第9军在中央，面对[维茨沙特](@messines-the-mines-wytschaete)；第二澳新军团在南面，指向[梅西讷](@messines-the-mines-messines)。
+6月7日凌晨3时10分，从北面的[60号高地](@messines-the-mines-hill-60)到南面的[普卢赫斯泰尔特森林](@messines-the-mines-ploegsteert-wood)边缘，十九枚地雷在约20秒内于德军前沿防线下爆炸。南端还有四枚在进攻正面以外，没有引爆。[普卢默](@messines-the-mines-plumer)第二集团军的突击师在徐进弹幕后面，从约17,000码（约15.5公里）宽的正面出击：第10军在北面，横跨伊普尔—科明运河；第9军在中央，面对[维茨沙特](@messines-the-mines-wytschaete)；第二[澳新军团](#anzac)在南面，指向[梅西讷](@messines-the-mines-messines)。
 
 地雷炸死多少德军，说法不一，而且德军前沿守军大多不在爆炸范围之内。[拉弗特](@messines-the-mines-laffert)的军，即维茨沙特集团，其每个前线团都有一个营在射击线，一个营在山脊上，一个营在远侧山坡的奥斯特韦恩防线内及其后方。防御首先在南面的梅西讷周围崩溃，以北的各部队相继发现侧翼暴露。幸存者退到奥斯特韦恩防线。只有运河边弃土堤上的守军坚守不退。
 

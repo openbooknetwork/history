@@ -10,7 +10,7 @@
 
 @image hoffmann-czernin-kuhlmann
 
-1月，外交人民委员列夫·托洛茨基从[彼得格勒](@petrograd-talks)前来率领俄方代表。他拖延谈判，希望别处爆发革命，或者协约国加入和谈。
+1月，外交[人民委员](#peoples-commissar)[列夫·托洛茨基](#leon-trotsky)从[彼得格勒](@petrograd-talks)前来率领俄方代表。他拖延谈判，希望别处爆发革命，或者协约国加入和谈。
 
 @image trotsky-brest-litovsk
 

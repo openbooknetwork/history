@@ -1,4 +1,4 @@
-29日，德军合拢包围圈。[弗朗索瓦](@tannenberg-the-cauldron-francois)派德国第1军的部队经[奈登堡](@neidenburg)继续前往[维伦贝格](@willenberg)，控制两城之间的道路。从北面，[奥古斯特·冯·马肯森](@tannenberg-the-cauldron-mackensen)的第17军向[耶德瓦布诺](@jedwabno)推进，其巡逻队与第1军的巡逻队会合。德国第1预备军从北面逼近俄国第13军。
+29日，德军合拢[包围圈](#cauldron)。[弗朗索瓦](@tannenberg-the-cauldron-francois)派德国第1军的部队经[奈登堡](@neidenburg)继续前往[维伦贝格](@willenberg)，控制两城之间的道路。从北面，[奥古斯特·冯·马肯森](@tannenberg-the-cauldron-mackensen)的第17军向[耶德瓦布诺](@jedwabno)推进，其巡逻队与第1军的巡逻队会合。德国第1预备军从北面逼近俄国第13军。
 
 俄国第15军和第13军穿过霍亨施泰因与奈登堡之间的茂密森林向南退却，撞上了德军的一道防线。它们在坦能堡以西的[弗罗根瑙](@frogenau)一带陷入重围，整天遭到炮击。士兵们投降，长长的俘虏队伍挤满了道路；两名俄国军长被俘，一名在当天，一名在次日。从北面，德国第3预备师突破俄军防线，到达奈登堡以东的[穆沙肯](@muschaken)。
 

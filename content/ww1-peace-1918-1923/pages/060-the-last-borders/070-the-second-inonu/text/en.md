@@ -6,7 +6,7 @@ far as [İnönü](@inonu-town) and back again.
 @image greek-army-march-1921
 
 On 23 March the Greeks attack from both towns at once. The southern force takes
-[Afyonkarahisar](@afyonkarahisar-march-1921). The northern force comes up against İsmet Pasha (later İnönü), who
+[Afyonkarahisar](@afyonkarahisar-march-1921). The northern force comes up against [İsmet Pasha](#ismet-inonu) (later İnönü), who
 commands the Western Front of the Ankara government. While the conference talked, the Turkish army dug trenches on the
 heights near İnönü and brought up guns.
 

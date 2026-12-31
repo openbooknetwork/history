@@ -1,7 +1,7 @@
 The Red Army has held [Vilna](@vilna-april-1919) (now Vilnius) since 5 January 1919, when the Germans left the city and
 it moved in. Lithuania claims Vilna as its historic capital. On 10 April the peace conference's commission on Poland
 agrees on a border that leaves the city on the side of Lithuania. Six days later the Poles attack, and their head of
-state, Józef Piłsudski, directs the attack himself.
+state, [Józef Piłsudski](#jozef-pilsudski), directs the attack himself.
 
 Attacks on [Lida](@lida), [Navahrudak](@navahrudak) and [Baranovichi](@baranovichi) draw the Red Army away. Lida, taken
 on 17 April, is also the junction that the Poles need for their trains. About 800 cavalry under Colonel Władysław

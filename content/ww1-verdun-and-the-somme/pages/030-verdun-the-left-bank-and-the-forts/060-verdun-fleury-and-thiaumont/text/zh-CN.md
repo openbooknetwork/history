@@ -1,4 +1,4 @@
-6月22日，德军火炮向法军炮兵阵地发射了超过11.6万枚双光气毒气弹，造成1600多人伤亡，并使许多火炮哑火。
+6月22日，德军火炮向法军炮兵阵地发射了超过11.6万枚双光气[毒气弹](#gas-shell)，造成1600多人伤亡，并使许多火炮哑火。
 
 6月23日上午5时，德军在约5公里宽的正面上进攻，在法军防线上打出一个约3公里乘2公里的突出部。他们占领[蒂奥蒙要塞](@verdun-fleury-and-thiaumont-thiaumont)和弗鲁瓦德泰尔要塞，攻占[弗勒里](@verdun-fleury-and-thiaumont-fleury)和[沙佩勒圣凡](@verdun-fleury-and-thiaumont-sainte-fine)，并逼近[苏维尔堡](@verdun-fleury-and-thiaumont-souville)。那里距凡尔登的城堡约5公里。当天，[尼韦勒](@verdun-fleury-and-thiaumont-nivelle)在当日命令中要求第二集团军不许德军通过。原话是“你们不会让他们通过，我的战友们”，或者像流传的那样：“他们休想通过！”
 

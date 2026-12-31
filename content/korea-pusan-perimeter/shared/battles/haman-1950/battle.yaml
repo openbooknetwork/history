@@ -1,0 +1,20 @@
+lnglat: [128.395, 35.243]
+name: "Battle of Haman"
+date: "31 August – 5 September 1950"
+result: "The ridge west of Haman is lost and won back by the Americans"
+source: https://en.wikipedia.org/wiki/Battle_of_Haman
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+images: [mountains-west-of-haman-1950]
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["William Kean", "Arthur Champeny", "Gilbert Check"]
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+    strength: "6th Division about 10,000 men, or 6,380*"
+    casualties: "About 1,000 men lost on 2 and 3 September*"

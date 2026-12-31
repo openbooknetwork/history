@@ -14,3 +14,12 @@
   pages yet: "Cannot convert undefined or null to object".
 - cloud, 2026-12-31: `harita build --story black-death`, run once to compare, stood at zone 969 of 1744 for over ten
   minutes with one core at full load, and was stopped.
+- plan, 2026-12-31: a plan's reviewer that finds the map design at fault can only fail the section's coordinator, who may
+  not change it nor write an ask: three failures were declined and the overseer changed the design. `check-plan` should
+  send such a failure to the map architect.
+- plan, 2026-12-31: `names`, `design-map` and some researchers were started while the claims were still in review, and
+  ran again, `names` six times.
+- plan, 2026-12-31: Appleman's chapters from koreanwaronline.com lose the space at each line break, so quotes typed with it
+  fail the check. Reviewers' own quotes failed it too, and each cost a researcher's run.
+- plan, 2026-12-31: `plan_check` asks for a description in `references.urls` that no task writes; nine agents reported it.
+- plan, 2026-12-31: a fact checker left a Korean word in a plan's `opens`, and the names check looks at capitals alone.

@@ -1,0 +1,19 @@
+lnglat: [128.4115, 36.0124]
+name: "Battle of Hill 303"
+date: "15 to 17 August 1950"
+result: "American victory: the hill is retaken on 17 August"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter19.htm
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American 5th Cavalry"
+    color: usa
+    commanders: ["Marcel Crombez"]
+    casualties: "26 prisoners found shot, or about 45 shot, of whom four lived*"
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "About 700 on the hill on 16 August*"
+    casualties: "About 500 killed or wounded, by an American estimate*"

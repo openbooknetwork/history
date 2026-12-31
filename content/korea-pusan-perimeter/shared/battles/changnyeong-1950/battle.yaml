@@ -1,0 +1,20 @@
+lnglat: [128.4, 35.525]
+name: "Battle of Changnyeong"
+date: "31 August – 9 September 1950"
+result: "The American 2nd Division is cut in two, and the northern attack is stopped west of the town"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Naktong_Bulge
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Lawrence Keiser", "Paul Freeman"]
+    strength: "1st Battalion of the 23rd Infantry about 1,100 men, about 600 by 4 September*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Choe Hyon"]
+    strength: "2nd Division about 6,000 men*"
+    casualties: "1,300 killed and 2,500 wounded in the first two weeks of September*"

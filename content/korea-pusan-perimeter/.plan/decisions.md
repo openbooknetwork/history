@@ -52,3 +52,43 @@
 - step pre-plans: done again, 2026-12-31, in the cloud: four page lists, unchanged, held against the brief's opening days.
 - step pre-plan-check: done again, 2026-12-31, in the cloud: 23 pages listed, 12 phase pages to come. Cost so far: 21.05 usd.
 - session pre-plan-20261231T182039-3b626202: ended
+- 2026-12-31 ruling on a declined failure: check-plan-f3281408 on write-plan-fe0a0822, page the-notch-and-jindong-ri:
+  dropped — The fault was real and lay in map-design.yaml, not in the plan of 010. The overseer put it right there:
+  Seobuk mountain is out of south-korea-1950-07-31, 1950-08-05 and 1950-08-08, by 010.16 and Appleman, chapter 14, line
+  71, and chapter 20, line 38. The zone planner draws the rough shapes again.
+- 2026-12-31 ruling on a declined failure: check-plan-f3281408 on write-plan-fe0a0822, page task-force-kean: dropped —
+  The fault was real and lay in map-design.yaml, not in the plan of 010. The overseer put it right there: the highest
+  peak of Seobuk mountain is out of the stages of 14, 17, 18 and 21 August, and in from 23 August, by Appleman, chapter
+  16, lines 37 and 114, and chapter 20, line 48. The zone planner draws the rough shapes again.
+- 2026-12-31 ruling on a declined failure: check-plan-e32dbafd on write-plan-c772edfe, page dabu-dong: dropped — The
+  fault was real and lay in map-design.yaml, not in the plan of 020. The overseer put it right there: Sinjumak is in
+  south-korea-1950-08-14 and out from south-korea-1950-08-17, by 020.2, 020.3, 020.7 and 020.10. The zone planner draws
+  the rough shapes again.
+- 2026-12-31 cloud ruling: `map-design.yaml` changed by the overseer, eight zones of south-korea-1950, for three failures
+  that the coordinators of 010 and 020 declined as another producer's. Seobuk mountain is out of the stages of 31 July,
+  5 and 8 August, and its highest peak out of those of 14, 17, 18 and 21 August — the northern base on 3 August (010.16),
+  in northern hands through Task Force Kean (Appleman, chapter 16, lines 37 and 114). The peak is in from 23 August:
+  Appleman has it won again on 22 August (chapter 20, line 48), but no claim gives that day, so the zone calls it
+  inferred. Sinjumak is in the stage of 14 August and out from 17 August (020.2, 020.3, 020.7, 020.10). The fact
+  checker reads the design again, and the zone planner draws the eight rough zones again.
+- 2026-12-31 cloud ruling: three doubts added to `rules.md` before the build: the soldiers taken off by ship on 16
+  August, the peak of Seobuk mountain, and the dead on the beach at Pohang — the claims 010.101, 020.105 with 040.119,
+  and 030.19 give two accounts each.
+- 2026-12-31 cloud ruling: the shelling of the refugees at Pohang stays on `the-way-to-gyeongju` — `rules.md` has crimes
+  against civilians told where they happened. It rests on two reports of the Associated Press, and the text says so.
+- 2026-12-31 cloud ruling: Komam-ri keeps its spelling — the brief and the titles have it, and one Wikipedia article alone
+  speaks for Goam-ri.
+- 2026-12-31 cloud ruling: the card of Yeongcheon keeps Walker on the southern side and the Americans as a force of their
+  own for the five tanks — the battle's coordinator proposed it, by 040.68 and Park Dong-hwi.
+- 2026-12-31 the overseer changed two files of others: `references.urls`, the description of two addresses that lacked it,
+  and `battles/yeongcheon-1950.yaml`, where "from 죽장" is out of the `opens` of the first phase, a place no claim gives.
+- 2026-12-31 the two lines for the writers of `bowling-alley` and `yeongsan-the-marines-attack` stand in `rules.md`, since no
+  writer reads this file.
+- step research: done, 2026-12-31: 447 claims of four sections, reviewed; no `thin` claim waited for a ruling. Three
+  sources were added, 70 in all, 0 failed.
+- step names: done, 2026-12-31.
+- step map-design: done, 2026-12-31: the design held against the claims.
+- step rough-zones: done, 2026-12-31.
+- step plans: done, 2026-12-31: four section plans, four battle plans, the cards.
+- step plan-check: done, 2026-12-31: every plan reviewed, `plan_check` prints ok. Cost so far: 118.35 usd.
+- session plan-20261231T182231-027d4ded: ended

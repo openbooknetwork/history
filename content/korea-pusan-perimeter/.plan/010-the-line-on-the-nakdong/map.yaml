@@ -1,0 +1,293 @@
+# The map of section 010. The phase pages of the first battle of the bulge are the battle coordinator's.
+troops-land-at-busan:
+  bbox: [128.15, 34.95, 129.4, 36.0]
+  zones: [south-korea-1950-07-31, north-korea-1950]
+  routes:
+    - id: us-9th-infantry-1950-gyeongsan
+      family: usa
+      stations: ["Busan", "Gyeongsan"]
+      passage: "Appleman, chapter 15, \"U.S. Air Action and Build-up in the First Month\": the 9th Infantry lands on 31 July and goes at once to Kyongsan"
+      basis: sourced
+    - id: us-5th-regimental-1950-masan
+      family: usa
+      stations: ["Busan", "Masan"]
+      passage: "Appleman, chapter 15, \"U.S. Air Action and Build-up in the First Month\": the 5th Regimental Combat Team lands on 31 July and is north of Masan by the morning of 2 August"
+      basis: sourced
+    - id: us-marines-1950-changwon
+      family: usa
+      stations: ["Busan", "Changwon"]
+      passage: "Montross and Canzona, chapter V: by road and rail on the morning of 3 August, in place round Changwon by 16:00"
+      basis: sourced
+  markers:
+    busan-landing:
+      name: "Busan"
+      what: "the harbour where the fresh American troops came ashore"
+      note: "Fresh American troops land from 31 July 1950"
+      basis: sourced
+    gyeongsan:
+      name: "Gyeongsan"
+      what: "army reserve, ten miles south-east of Daegu"
+      note: "Reserve post of the 9th Infantry, from 31 July 1950"
+      basis: sourced
+    daegu: { name: "Daegu", what: "the city the reserve at Gyeongsan stands behind", basis: sourced }
+    masan: { name: "Masan", what: "the town the 25th Division and the 5th Regimental Combat Team were sent to hold", basis: sourced, rank: 2 }
+    changwon:
+      name: "Changwon"
+      what: "where the Marine brigade gathered, 6½ miles from Masan"
+      note: "The Marines are in place, afternoon of 3 August 1950"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Jinju: "It lies west of the frame. The text names it once, as the town just lost."
+    Hawaii: "Far off the map: where the 5th Regimental Combat Team came from."
+the-notch-and-jindong-ri:
+  bbox: [128.0, 34.98, 128.7, 35.38]
+  zones: [south-korea-1950-07-31, north-korea-1950]
+  routes:
+    - id: us-27th-infantry-1950-jinju-pass
+      family: usa
+      stations: ["Jindong-ri", "Bongam-ri", "Muchon-ri", "the pass before Jinju"]
+      passage: "Appleman, chapter 14, \"Colonel Check's Reconnaissance in Force Toward Chinju\""
+      basis: sourced
+      why: "The way out, from 04:00 on 2 August. The battalion came back by the same road by midnight, and the text tells the return. It reached the low hills at the foot of the pass, east of Jinju, and no further: the route stops there."
+    - id: us-29th-infantry-1950-the-notch
+      family: usa
+      stations: ["Jungam-ri", "the Notch"]
+      passage: "Appleman, chapter 14, \"The Battle at the Notch\": off from Chungam-ni at 06:15 on 2 August, stopped just below the pass"
+      basis: sourced
+    - id: northern-6th-1950-the-notch
+      family: north-korea
+      stations: ["Jinju", "Muchon-ri", "the Notch"]
+      passage: "Appleman, chapter 14, \"The Battle at the Notch\": from Chinju the northern 6th Division followed the 19th Infantry, most of its foremost units on the northern road"
+      basis: reconstruction
+      why: "Appleman gives Jinju, the northern road and the Notch. That the road ran by the fork at Muchon-ri is his too, in \"The Two Roads to Masan\"; that these troops marched the whole of it is inferred."
+    - id: northern-14th-regiment-1950-jindong-ri
+      family: north-korea
+      stations: ["Seobuk mountain", "Jindong-ri"]
+      passage: "Appleman, chapter 14, \"The Affair at Chindong-ni\""
+      basis: reconstruction
+      why: "Appleman puts the base of the attackers on Sobuk-san, north of the village, and has them on the bluff above it on the morning of 3 August. Their path between the two is inferred."
+  markers:
+    masan: { name: "Masan", what: "the town both roads lead to", basis: sourced }
+    jinju: { name: "Jinju", what: "lost to the northern 6th Division on 31 July", basis: sourced }
+    the-notch:
+      name: "the Notch"
+      what: "the pass on the northern road, held by the 19th Infantry"
+      note: "An American column is stopped here, 2 August 1950"
+      basis: sourced
+    jindong-ri: { name: "Jindong-ri", what: "the village on the southern road, attacked on the morning of 3 August", basis: sourced }
+  unmarked:
+    Muchon-ri: "The fork of the two roads: a station of two routes, which the text passes through."
+    Jungam-ri: "Three miles from the Notch: the first station of an American route shows it."
+    Bongam-ri: "A village on the southern road, a station of the American route. Its own page marks it."
+    Seobuk mountain: "The base of the attackers: the first station of their route shows it."
+behind-the-nakdong:
+  bbox: [127.95, 34.9, 129.7, 36.5]
+  zones: [south-korea-1950-08-05, north-korea-1950]
+  markers:
+    busan: { name: "Busan", what: "the port behind the whole line", basis: sourced }
+    daegu: { name: "Daegu", what: "ten miles behind the river", basis: sourced }
+    waegwan-bridge:
+      name: "Waegwan"
+      what: "the most important bridges on the river, blown at dusk on 3 August"
+      note: "Bridge blown with refugees on it, 3 August 1950"
+      basis: sourced
+    masan: { name: "Masan", what: "the southern end of the line", basis: sourced }
+    yeongsan:
+      name: "Yeongsan"
+      what: "the town behind the bulge, with one battalion in reserve near it"
+      note: "One battalion waits in reserve near here, 5 August 1950"
+      basis: sourced
+    nakdong-bulge:
+      name: "the Nakdong bulge"
+      what: "the bend of the river, four miles by five, held by three companies"
+      note: "Three companies hold the river hills, 5 August 1950"
+      basis: sourced
+  unmarked:
+    Yeongdeok: "The north-east end of the line, named once. The edge of the zone shows it."
+    Changnyeong: "Named once, as the place where the crossing was expected."
+    Nakdong: "The river is the edge of the zone and is drawn on the base map; a marker would be an eighth icon."
+task-force-kean:
+  bbox: [127.95, 34.82, 128.72, 35.38]
+  zones: [south-korea-1950-08-14, north-korea-1950]
+  routes:
+    - id: us-35th-infantry-1950-jinju-pass
+      family: usa
+      stations: ["the Notch", "Muchon-ri", "the pass before Jinju"]
+      passage: "Appleman, chapter 16, \"Who Attacks Whom?\" for 7 and 8 August; \"Bloody Gulch - Artillery Graveyard\" for the pass"
+      basis: sourced
+      why: "It waited before Muchon-ri from 8 August and went on to the pass, with a battalion of the 5th Regimental Combat Team, on 11 August."
+    - id: us-5th-marines-1950-sacheon
+      family: usa
+      stations: ["Jindong-ri", "Goseong", "Changcheon"]
+      passage: "Appleman, chapter 16, \"The 5th Marines on the Coastal Road\"; Montross and Canzona, chapters VII and VIII"
+      basis: sourced
+      why: "From 9 August to 12 August. It stops at Changcheon, three and a half miles short of Sacheon, and never reaches the town."
+    - id: us-5th-regimental-1950-bongam-ri
+      family: usa
+      stations: ["Jindong-ri", "Bongam-ri", "Muchon-ri", "the pass before Jinju"]
+      passage: "Appleman, chapter 16, \"Bloody Gulch - Artillery Graveyard\""
+      basis: sourced
+      why: "One battalion went the whole way. The guns were lost at Bongam-ri behind it."
+    - id: northern-6th-1950-hill-255
+      family: north-korea
+      stations: ["Seobuk mountain", "Hill 255"]
+      passage: "Appleman, chapter 16, \"Who Attacks Whom?\""
+      basis: reconstruction
+      why: "Appleman has the northern troops move round Jindong-ri in the night of 6 August and hold Hill 255 just east of it, and has Sobuk-san in their hands throughout. That they came down from that mountain is inferred."
+    - id: northern-13th-regiment-1950-bongam-ri
+      family: north-korea
+      stations: ["Dundeok", "Bongam-ri"]
+      passage: "Appleman, chapter 16, \"Bloody Gulch - Artillery Graveyard\": the armour came down the dirt trail from the mining area of Tundok"
+      basis: reconstruction
+      why: "Appleman gives the trail and has the armour on it north of the village. That it set out from Dundeok itself is inferred. The infantry came from three sides, and the text tells that."
+  markers:
+    masan: { name: "Masan", what: "where the attack started and the town it covered", basis: sourced }
+    jindong-ri: { name: "Jindong-ri", what: "where the two attacks met on 7 August", basis: sourced }
+    bongam-ri:
+      name: "Bongam-ri"
+      what: "where the guns of two battalions were lost and prisoners were killed"
+      note: "Two artillery battalions overrun, 12 August 1950"
+      basis: sourced
+    goseong:
+      name: "Goseong"
+      what: "where aircraft caught the northern motorized regiment on the road"
+      note: "The Marines enter, 11 August 1950"
+      basis: sourced
+    sacheon:
+      name: "Sacheon"
+      what: "the town the Marines came within four miles of"
+      note: "The Marines are four miles away, noon, 12 August 1950"
+      basis: sourced
+    jinju: { name: "Jinju", what: "the aim of the attack, seen from the pass and not reached", basis: sourced }
+  unmarked:
+    Muchon-ri: "The fork where two of the three columns met: a station of their routes."
+    the Notch: "The first station of the northern column's route shows it, and the page before marks it."
+    Daegu: "North of the frame: the text names it for the aim of the attack alone."
+    Changcheon: "The end of the Marines' route shows it, close to Sacheon."
+    Hill 342: "West of Jindong-ri and within two miles of it: its icon would stand on the village's."
+    Hill 255: "Just east of Jindong-ri: the end of a northern route shows it."
+    Seobuk mountain: "The first station of a northern route shows it."
+    Nam: "The river is on the base map; the text names it once, for the northern line of 14 August."
+crossings-below-waegwan:
+  bbox: [128.2, 35.6, 128.75, 36.08]
+  zones: [south-korea-1950-08-14, north-korea-1950]
+  routes:
+    - id: northern-3rd-1950-hill-268
+      family: north-korea
+      stations: ["the crossing two miles south of the bridge at Waegwan", "Hill 268"]
+      passage: "Appleman, chapter 19, \"The North Koreans Cross the Naktong for the Attack on Taegu\" and \"Triangulation Hill\""
+      basis: sourced
+      why: "The 7th Regiment alone, from about 03:00 on 9 August. The 8th and 9th Regiments, just south of it, were turned back in the water and have no route."
+    - id: northern-10th-1950-yongpo
+      family: north-korea
+      stations: ["Goryeong", "Yongpo", "Samuni-dong"]
+      passage: "Appleman, chapter 19, \"The Enemy 10th Division's Crossing at Yongpo\""
+      basis: sourced
+      why: "The attack of 14 August, which reached Samuni-dong. That of 12 August came by the same half-destroyed bridge."
+    - id: us-7th-cavalry-1950-hill-268
+      family: usa
+      stations: ["Daegu", "Hill 268"]
+      passage: "Appleman, chapter 19, \"Triangulation Hill\": from its camp just outside Taegu on the morning of 9 August"
+      basis: sourced
+  markers:
+    daegu: { name: "Daegu", what: "the city both crossings aimed at", basis: sourced }
+    waegwan: { name: "Waegwan", what: "the crossing of 9 August was two miles south of its bridge", basis: sourced }
+    hill-268:
+      name: "Hill 268"
+      what: "beside the main road and railway, three miles south-east of Waegwan"
+      note: "Taken by the 7th Cavalry, 10 August 1950"
+      basis: sourced
+    yongpo:
+      name: "Yongpo"
+      what: "at the half-destroyed bridge on the road from Goryeong to Daegu"
+      note: "Northern bridgehead gone by dusk, 14 August 1950"
+      basis: sourced
+    hill-409:
+      name: "Hill 409"
+      what: "the one foothold the northern 10th Division kept, near Hyeonpung"
+      note: "Northern foothold from the night of 11 August 1950"
+      basis: sourced
+  unmarked:
+    Goryeong: "The first station of a northern route shows it."
+    Nakdong: "The river is the edge of the zone and is on the base map, and both crossings cut it."
+    Masan: "South of the frame: named once, to join this page to the one before."
+    Samuni-dong: "A mile and a half from Yongpo: the end of the route shows it."
+    Hyeonpung: "Named only to say where Hill 409 is."
+pohang-and-gigye:
+  bbox: [128.65, 35.72, 129.7, 36.62]
+  zones: [south-korea-1950-08-14, north-korea-1950]
+  routes:
+    - id: northern-12th-1950-pohang
+      family: north-korea
+      stations: ["Andong", "Gigye", "Pohang"]
+      passage: "Appleman, chapter 18, \"The North Koreans Reach Pohang-dong\" and \"The North Koreans Turned Back From the Kyongju Corridor\""
+      basis: sourced
+      why: "The three places are Appleman's. Between Andong and Gigye the mountains had no good road, and he gives no place: the line there is only the direction."
+    - id: northern-5th-1950-heunghae
+      family: north-korea
+      stations: ["Yeongdeok", "Heunghae"]
+      passage: "Appleman, chapter 18, \"The North Koreans Reach Pohang-dong\""
+      basis: sourced
+      why: "It went round the southern 3rd Division on the land side, and cut the coast road behind it at Heunghae on 10 August. The line passes inland of the evacuation beach, not along the shore."
+    - id: northern-12th-1950-bihak-mountain
+      family: north-korea
+      stations: ["Pohang", "Gigye", "Bihak mountain"]
+      passage: "Appleman, chapter 18, \"The North Koreans Turned Back From the Kyongju Corridor\": the order of 20:00 on 17 August to draw back through Gigye, and the order of the next day to gather on Bihak mountain"
+      basis: sourced
+    - id: southern-capital-1950-gigye
+      family: south-korea
+      stations: ["Angang", "Gigye"]
+      passage: "Appleman, chapter 18, \"The North Koreans Turned Back From the Kyongju Corridor\"; Encyclopedia of Korean Culture, the battle of the Angang area"
+      basis: sourced
+      why: "The attack of 15 to 20 August. It ended more than two miles north of Gigye."
+    - id: southern-3rd-1950-guryongpo
+      family: south-korea
+      stations: ["the beach north of Pohang", "Guryongpo"]
+      passage: "Appleman, chapter 18, \"The ROK 3d Division Evacuated by Sea\"; Field, chapter 6, section 3"
+      basis: sourced
+      why: "By sea, in the night of 16 August and the next day. The route stays on the water round the cape."
+    - id: us-9th-infantry-1950-yeonil
+      family: usa
+      stations: ["Gyeongsan", "Gyeongju", "Yeonil airfield"]
+      passage: "Appleman, chapter 18, \"The North Koreans Reach Pohang-dong\": Task Force Bradley, night of 10 August"
+      basis: sourced
+  markers:
+    pohang:
+      name: "Pohang"
+      what: "the port northern troops entered between 10 and 13 August"
+      note: "Northern troops come in from the hills, August 1950"
+      basis: sourced
+    gigye:
+      name: "Gigye"
+      what: "where the northern 12th Division came out of the mountains"
+      note: "The southern army is back in the town, 18 August 1950"
+      basis: sourced
+    angang:
+      name: "Angang"
+      what: "where the southern Capital Division gathered"
+      note: "The southern counterattack starts, 15 August 1950"
+      basis: sourced
+    gyeongju:
+      name: "Gyeongju"
+      what: "the town on the valley road that leads south to Busan"
+      basis: sourced
+    yeonil-airfield:
+      name: "Yeonil airfield"
+      what: "six miles south of Pohang, held by American infantry and tanks"
+      note: "The American aircraft leave, 13 August 1950"
+      basis: sourced
+    evacuation-beach:
+      name: "the beach north of Pohang"
+      what: "where four landing ships took off the southern 3rd Division"
+      note: "Southern troops are taken off by sea, 16 August 1950"
+      basis: reconstruction
+      why: "Appleman has the beach at Toksong-ni, four miles south of Jangsa-dong, which he puts twenty miles north of Pohang. Field has the division at Chongha, ten miles north of Pohang. The marker stands on the shore between those two distances, inside the pocket that the map design draws on this coast."
+  unmarked:
+    Andong: "Off the thick of the page: the first station of a northern route shows it."
+    Busan: "South of the frame: the text names it as the end of the valley road."
+    Yeongdeok: "The first station of a northern route shows it."
+    Heunghae: "The end of a northern route shows it, five miles from Pohang."
+    Guryongpo: "The end of the sea route shows it."
+    Ganggu-dong: "Named once, for the bridge blown on 9 August, before the page's days."
+    Bihak mountain: "The end of the northern retreat shows it."

@@ -1,0 +1,25 @@
+lnglat: [128.5375, 36.085]
+name: "Battle of the Bowling Alley"
+date: "18 to 25 August 1950"
+result: "Southern and American victory: the northern attack down the road to Daegu fails"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter19.htm
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "Southern and American armies"
+    color: south-korea
+    forces:
+      - name: "Southern 1st Division"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+      - name: "American 27th and 23rd Infantry"
+        color: usa
+        commanders: ["John Michaelis", "Paul Freeman"]
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "The 13th Division, reported to have 14 tanks, and a regiment of the 1st Division*"
+    casualties: "13 tanks, 5 self-propelled guns and 23 vehicles from 18 to 25 August, as the Americans confirmed; in the night of 21 August about 1,300 casualties by an American estimate, or over 1,300 dead*"

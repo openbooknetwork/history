@@ -1,0 +1,114 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: dabu-dong-1950
+  page: dabu-dong
+  phases: false
+  name: Battle of Dabu-dong
+  date: "13 to 28 August 1950"
+  site: Dabu-dong and Yuhak mountain
+  sides:
+    - name: Southern and American armies
+      family: south-korea
+      commanders: []
+      forces:
+        - name: Southern 1st Division
+          family: south-korea
+          commanders: [Paik Sun-yup]
+          casualties: "South Korean government page: 600 to 700 men a day on average, about 19 August"
+          casualties_claims: ["020.21"]
+        - name: American 23rd Infantry
+          family: usa
+          commanders: [Paul Freeman]
+    - name: Northern army
+      family: north-korea
+      commanders: []
+      strength: "Three divisions, the 3rd, 13th and 15th (South Korean government page)"
+      strength_claims: ["020.4"]
+      casualties: "South Korean government page: about 3,000 in the 13th Division, 1,500 of them on Yuhak mountain"
+      casualties_claims: ["020.11"]
+  outcome: "Southern victory: the northern army does not break through to Daegu"
+- id: hill-303-1950
+  page: hill-303
+  phases: false
+  name: Battle of Hill 303
+  date: "15 to 17 August 1950"
+  site: Hill 303, just north of Waegwan
+  sides:
+    - name: American 5th Cavalry
+      family: usa
+      commanders: [Marcel Crombez]
+      casualties: "Appleman: 26 prisoners found shot; US Senate report: about 45 shot, of whom four lived"
+      casualties_claims: ["020.40"]
+    - name: Northern army
+      family: north-korea
+      commanders: []
+      strength: "Appleman: about 700 on the hill on 16 August"
+      strength_claims: ["020.32"]
+      casualties: "Appleman: about 500 killed or wounded, by an American estimate"
+      casualties_claims: ["020.34"]
+  outcome: "American victory: the hill is retaken on 17 August"
+- id: tongyeong-1950
+  page: tongyeong-landing
+  phases: false
+  name: Landing at Tongyeong
+  date: "17 to 19 August 1950"
+  site: Tongyeong
+  sides:
+    - name: Southern Marines
+      family: south-korea
+      commanders: [Kim Seong-eun]
+      strength: "Field: 600; Appleman: three companies"
+      strength_claims: ["020.56"]
+      casualties: "Encyclopedia of Korean Culture: 19 killed and 47 wounded, perhaps with later fighting"
+      casualties_claims: ["020.55"]
+    - name: Northern army
+      family: north-korea
+      commanders: []
+      strength: "Encyclopedia of Korean Culture: 650; Appleman: a reinforced battalion"
+      strength_claims: ["020.46"]
+      casualties: "Appleman: about 350; Encyclopedia of Korean Culture: 469 killed and 83 captured, perhaps with later fighting"
+      casualties_claims: ["020.53"]
+  outcome: "Southern victory: the northern troops are driven out of the town"
+- id: komam-ni-1950
+  page: komam-ri
+  phases: false
+  name: Battle of Komam-ri
+  date: "17 to 23 August 1950"
+  site: Sibidang mountain, west of Komam-ri
+  sides:
+    - name: American 35th Infantry
+      family: usa
+      commanders: [Henry Fisher]
+    - name: Northern 6th Division
+      family: north-korea
+      commanders: [Pang Ho-san]
+      strength: "Appleman: about 8,500 in the whole division, about 21 August"
+      strength_claims: ["020.60"]
+      casualties: "On 20 August, by an American estimate: about 350 killed (Appleman), or about 350 casualties (Black Soldier, White Army)"
+      casualties_claims: ["020.64"]
+  outcome: "American victory: the attackers break off on 23 August"
+- id: battle-mountain-1950
+  page: battle-mountain
+  phases: false
+  name: Battle Mountain
+  date: "18 to 31 August 1950"
+  site: Battle Mountain, west of Haman
+  sides:
+    - name: Americans and southern police
+      family: usa
+      commanders: []
+      forces:
+        - name: American 24th Infantry
+          family: usa
+          commanders: [Arthur Champeny]
+        - name: Southern police
+          family: south-korea
+          commanders: []
+    - name: Northern 6th Division
+      family: north-korea
+      commanders: [Pang Ho-san]
+      strength: "Appleman: about 8,500 in the whole division, about 21 August"
+      strength_claims: ["020.60"]
+  outcome: "Undecided at the end of August"
+- id: bowling-alley-1950
+  page: bowling-alley
+  phases: true

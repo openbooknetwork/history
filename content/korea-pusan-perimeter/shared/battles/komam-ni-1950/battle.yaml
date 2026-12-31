@@ -1,0 +1,18 @@
+lnglat: [128.366, 35.28]
+name: "Battle of Komam-ri"
+date: "17 to 23 August 1950"
+result: "American victory: the attackers break off on 23 August"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter20.htm
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American 35th Infantry"
+    color: usa
+    commanders: ["Henry Fisher"]
+  - name: "Northern 6th Division"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+    strength: "About 8,500 in the whole division, about 21 August*"
+    casualties: "On 20 August, by an American estimate: about 350 killed, or about 350 casualties*"

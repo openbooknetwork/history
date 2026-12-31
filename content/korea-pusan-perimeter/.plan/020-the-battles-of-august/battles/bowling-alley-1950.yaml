@@ -1,0 +1,129 @@
+# The battle in the Bowling Alley. The battle implementor lays the phase pages out from this file, and the auditor judges by it.
+id: bowling-alley-1950
+name: "Battle of the Bowling Alley"
+date: "18 to 25 August 1950"
+sources:
+  - file: .references/koreanwaronline.com-history-Appleman-Chapter19.txt
+    gives: "Appleman, chapter 19, Bowling Alley - the Sangju-Taegu Corridor: the ground, the positions of both sides, the movements of each night with their hours, and the losses"
+    claims: ["020.10", "020.20", "020.22", "020.80", "020.81", "020.82", "020.83", "020.84", "020.85", "020.86", "020.87", "020.88", "020.89", "020.90", "020.91", "020.92", "020.93", "020.94", "020.95", "020.96", "020.97", "020.98", "020.99", "020.100", "020.101", "020.102", "020.104"]
+  - file: .references/korea.kr-news-issueQAView.do-newsId-148695114.txt
+    gives: "South Korean government page: the southern regiments beside the valley, the main and the side attack of 21 August, the loss of that night, Yuhak mountain retaken, and Paik's own account"
+    claims: ["020.20", "020.22", "020.23", "020.80", "020.88", "020.89", "020.90", "020.92", "020.93", "020.96", "020.102", "020.104"]
+  - file: .references/archive.org-download-DTIC-ADA387106-DTIC-ADA387106-djvu.txt.txt
+    gives: "Dill: the southern troops on the mountains as cover for the valley floor, and the strikes on the northern guns"
+    claims: ["020.94", "020.95", "020.102"]
+ground:
+  field: >-
+    One road in a narrow valley. From Dabu-dong the road to Sangju runs north, nearly straight, between the mountain
+    mass of Yuhak mountain on the west and a like mass on the east that rises southward to Gasan (020.84). A stream
+    runs close beside the road, on its west. The American line lies across the road and the stream bed just north of
+    Soi-ri, about two miles north of Dabu-dong (020.82, 020.83). A little over a mile in front of it the road forks at
+    Cheonpyeong, left to Sangju and right to Gunwi, and Sinjumak lies on the curve of the Sangju road just beyond the
+    fork, behind hills that hide it from the American line (020.84), two miles in front of that line (020.85).
+    Places on the map of today, [longitude, latitude], by OpenStreetMap: Dabu-dong [128.523, 36.045]; the peak of Yuhak
+    mountain [128.504, 36.066]; Gasan [128.583, 36.038]. The village of Cheonpyeong today has its centre at
+    [128.537, 36.080], south of the fork.
+    Reconstruction, by the miles of Appleman along the road of today: Soi-ri about [128.538, 36.070]; the American line
+    across the valley about [128.539, 36.075]; the fork about [128.5355, 36.093], where the roads of today to Sangju and
+    to Gunwi part; Sinjumak about [128.526, 36.1005]. The road from Dabu-dong passes [128.529, 36.054],
+    [128.536, 36.058], [128.5375, 36.066], [128.539, 36.073], [128.537, 36.080], [128.538, 36.087] and the fork. Behind
+    Dabu-dong it runs south-east by [128.539, 36.037], [128.546, 36.027] and [128.5505, 36.012] towards Daegu. The place
+    nine miles from Daegu and six miles behind the American line is about [128.552, 36.004], and the guns eight miles
+    from Daegu about [128.556, 35.990]. The orchard with the northern guns is about [128.510, 36.100].
+    The ground file holds the stream of today, the Hancheon, from just south of the American line to beyond Sinjumak.
+    It has no road.
+  facing: "The Americans face north up the road, with the southern 1st Division on the heights at both sides facing north too. The northern 13th Division faces south, towards Daegu. The American 23rd Infantry, behind, guards the guns and the road, and from 22 August fights to the east."
+  front: unknown
+  water: true
+  basis: sourced
+sides:
+  - name: "Southern 1st Division"
+    family: south-korea
+    units:
+      - { id: south-west-heights, type: "infantry of the southern 1st Division on the heights west of the road", commander: "Paik Sun-yup, southern 1st Division", strength: unknown, claim: "020.83" }
+      - { id: south-east-heights, type: "infantry of the southern 1st Division on the heights east of the road", commander: "Paik Sun-yup, southern 1st Division", strength: unknown, claim: "020.83" }
+      - { id: south-10th-regiment, type: "infantry, troops of the southern 10th Regiment on the Gasan side, on the right of the division", strength: "a battalion in Appleman, the regiment on the South Korean government page", claim: "020.20" }
+  - name: "American forces"
+    family: usa
+    units:
+      - { id: us-27th-1st-battalion, type: "infantry, the 1st Battalion of the 27th Infantry, left of the road, with C Company furthest forward on high ground", commander: "John Michaelis, 27th Infantry", strength: "one battalion, its men unknown", claim: "020.83" }
+      - { id: us-27th-2nd-battalion, type: "infantry, the 2nd Battalion of the 27th Infantry, on the road and east of it", commander: "John Michaelis, 27th Infantry", strength: "one battalion, its men unknown", claim: "020.83" }
+      - { id: us-tanks, type: "tanks, on the road and in the stream bed", strength: unknown, claim: "020.83" }
+      - { id: us-guns, type: "artillery, behind the infantry", strength: unknown, claim: "020.83" }
+      - { id: us-23rd, type: "infantry, the 23rd Infantry, by the guns and on the road behind the 27th", commander: "Paul Freeman, 23rd Infantry", strength: unknown, claim: "020.86" }
+  - name: "Northern army"
+    family: north-korea
+    units:
+      - { id: north-guns, type: "artillery of the northern 13th Division, in an orchard north of Yuhak mountain", commander: "Jeong Bong-uk, artillery of the northern 13th Division", strength: "Appleman: seven 122-mm howitzers and thirteen 76-mm guns still in use on 22 August", claim: "020.94" }
+      - { id: north-ridge-infantry, type: "infantry of the northern 13th Division, against the heights beside the valley", strength: unknown, claim: "020.88" }
+      - { id: north-tanks, type: "tanks and self-propelled guns with the northern 13th Division", strength: "Appleman: reported to have 14 tanks", claim: "020.81" }
+      - { id: north-valley-infantry, type: "infantry of the northern 13th Division, on the road", strength: unknown, claim: "020.80" }
+      - { id: north-1st-regiment, type: "infantry, the 1st Regiment of the northern 1st Division, from Gunwi", strength: unknown, claim: "020.92" }
+phases:
+  - page: bowling-alley-first-nights
+    title: "The First Night Attacks"
+    opens: "Dusk on 18 August. The 27th Infantry is dug in across the road just north of Soi-ri: the 1st Battalion on the left with C Company furthest forward, the 2nd Battalion on the road and east of it, tanks on the road and in the stream bed, the guns behind (020.83). The southern 1st Division holds the heights on both sides (020.83). The northern 13th Division is in front, its tanks hidden, it seems, at Sinjumak beyond the fork (020.84). The 23rd Infantry and the southern 10th Regiment are not there yet; both come on 19 August (020.20)."
+    moves:
+      - { unit: north-tanks, does: "come down the road from Sinjumak shortly after dark on 18 August, two tanks and a self-propelled gun; both tanks are stopped, the self-propelled gun is destroyed, and three more tanks turn back", basis: sourced, claim: "020.85" }
+      - { unit: north-valley-infantry, does: "follows the tanks down the road, and tries again, much more weakly, about two hours after the first action is over", basis: sourced, claim: "020.85" }
+      - { unit: us-27th-2nd-battalion, does: "holds its line on the road and east of it, and stops the tanks with bazooka teams", basis: reconstruction, why: "020.85 has bazooka teams stop both tanks and names no battalion. The battalion held the road by 020.83, and Appleman, in the text around the quotes, has the teams come from its F Company." }
+      - { unit: us-27th-1st-battalion, does: "holds its line left of the road", basis: reconstruction, why: "020.83 gives its place, and 020.85 and 020.87 have the attacks driven back; no claim tells its own part." }
+      - { unit: us-guns, does: "destroy the self-propelled gun, and break up the second try", basis: sourced, claim: "020.85" }
+      - { unit: south-west-heights, does: "attacks along the ridge on the morning of 19 August and gains some ground", basis: sourced, claim: "020.86" }
+      - { unit: south-east-heights, does: "attacks along the ridge on the morning of 19 August and gains some ground", basis: sourced, claim: "020.86" }
+      - { unit: us-23rd, does: "comes up on 19 August, eight miles north of Daegu, to guard the guns and the road behind the 27th", basis: sourced, claim: "020.86" }
+      - { unit: south-10th-regiment, does: "comes to the Gasan side on 19 August, into the gap on the right of the southern 1st Division", basis: sourced, claim: "020.20" }
+      - { unit: north-tanks, does: "come down the valley again in the night of 20 August, under a bright moon, and are driven back", basis: sourced, claim: "020.87" }
+      - { unit: north-valley-infantry, does: "attacks with the tanks in the night of 20 August and is driven back at 150 to 200 yards", basis: sourced, claim: "020.87" }
+    decides: "The line across the road holds against the first night attacks, and the Americans now have a second regiment behind it."
+  - page: bowling-alley-great-night-battle
+    title: "The Great Night Battle"
+    opens: "The evening of 21 August. The 27th Infantry stands where it dug in, with the southern 1st Division on the heights at both sides (020.83, 020.95). The 23rd Infantry is behind, by the guns and on the road (020.86), and the southern 10th Regiment on the Gasan side (020.20). The northern 13th Division is in front, in the valley and against the ridges (020.88). The northern 15th Division has left Yuhak mountain for the east about 20 August (020.22)."
+    moves:
+      - { unit: north-tanks, does: "come down the road in the night of 21 to 22 August, nine tanks and several self-propelled guns; the tanks of the two sides fire at each other for about five hours, and the column is destroyed", basis: sourced, claim: "020.89" }
+      - { unit: north-valley-infantry, does: "attacks down the valley with the tanks in the main attack", basis: sourced, claim: "020.88" }
+      - { unit: north-ridge-infantry, does: "attacks the southern troops on the ridges at the same time", basis: sourced, claim: "020.88" }
+      - { unit: us-tanks, does: "fire up the road at the northern tanks for about five hours", basis: sourced, claim: "020.88" }
+      - { unit: us-27th-1st-battalion, does: "holds its line left of the road", basis: reconstruction, why: "020.88 has the attack come down on the regiment and 020.89 has the column destroyed; no claim tells the part of each battalion." }
+      - { unit: us-27th-2nd-battalion, does: "holds its line on the road and east of it", basis: reconstruction, why: "020.88 has the attack come down on the regiment and 020.89 has the column destroyed; no claim tells the part of each battalion." }
+      - { unit: south-west-heights, does: "is attacked on the ridge; by Paik's own account a battalion falls back on the morning of 21 August, before the night attack, and he leads it up again", basis: sourced, claim: "020.96" }
+      - { unit: south-east-heights, does: "is attacked on the ridge in the same night", basis: sourced, claim: "020.88" }
+      - { unit: north-1st-regiment, does: "goes round by the ridges east of the valley, and about noon on 22 August fires on the road and the guns, six miles behind the 27th Infantry and nine miles from Daegu", basis: sourced, claim: "020.92" }
+      - { unit: north-guns, does: "are struck by aircraft and guns after their commander gives himself up and tells where they stand", basis: sourced, claim: "020.94" }
+    decides: "The greatest attack down the road is destroyed, but a northern regiment stands behind the Americans on the heights east of their only road."
+  - page: bowling-alley-the-rear-cleared
+    title: "The Rear Cleared"
+    opens: "Dawn on 23 August. The 27th Infantry still holds its line across the road (020.83), with the southern 1st Division on the heights beside it (020.95); on the west it has won back Yuhak mountain by a night attack, on 22 August by the South Korean government page (020.23). The 1st Regiment of the northern 1st Division is on the high ground east of the road, behind the 27th (020.92), and the 23rd Infantry faces it from the road and the guns (020.86). The northern 13th Division is still in front."
+    moves:
+      - { unit: us-23rd, does: "attacks at dawn on 23 August and clears most of the high ground east of the road", basis: sourced, claim: "020.97" }
+      - { unit: north-1st-regiment, does: "is driven from most of the high ground east of the road", basis: sourced, claim: "020.97" }
+      - { unit: north-valley-infantry, does: "blows up the road in front of the Americans on 23 August, mines it and draws back", basis: sourced, claim: "020.98" }
+      - { unit: north-valley-infantry, does: "attacks once more shortly after midnight in the night of 24 August, about two companies, and fails", basis: sourced, claim: "020.99" }
+      - { unit: north-tanks, does: "come down with the last attack, a few tanks, and two are lost", basis: sourced, claim: "020.99" }
+      - { unit: north-ridge-infantry, does: "draws back with its division", basis: reconstruction, why: "020.98 has the whole 13th Division draw back and does not name its troops on the ridges." }
+      - { unit: us-guns, does: "destroy two tanks in the last attack", basis: sourced, claim: "020.99" }
+      - { unit: us-27th-1st-battalion, does: "hands its line to the southern 1st Division from 18:00 on 25 August to 03:45 on 26 August", basis: sourced, claim: "020.100" }
+      - { unit: us-27th-2nd-battalion, does: "hands its line to the southern 1st Division from 18:00 on 25 August to 03:45 on 26 August", basis: sourced, claim: "020.100" }
+      - { unit: south-west-heights, does: "takes over the line in the valley with its division", basis: reconstruction, why: "020.100 has the southern 1st Division take over the valley and names no regiment. The troops on the heights beside it are the nearest." }
+    decides: "The northern attack down the road has failed. The southern 1st Division and the Americans hold the way to Daegu."
+card:
+  site: "the valley road north of Dabu-dong, between Soi-ri and Cheonpyeong"
+  sides:
+    - name: "Southern and American armies"
+      family: south-korea
+      commanders: []
+      forces:
+        - name: "Southern 1st Division"
+          family: south-korea
+          commanders: ["Paik Sun-yup"]
+        - name: "American 27th and 23rd Infantry"
+          family: usa
+          commanders: ["John Michaelis", "Paul Freeman"]
+    - name: "Northern army"
+      family: north-korea
+      commanders: []
+      strength: "Appleman: the 13th Division, reported to have 14 tanks, and a regiment of the 1st Division"
+      strength_claims: ["020.80", "020.81", "020.92"]
+      casualties: "Appleman: 13 tanks, 5 self-propelled guns and 23 vehicles from 18 to 25 August, as the Americans confirmed; in the night of 21 August about 1,300 casualties by an American estimate (Appleman), or over 1,300 dead (South Korean government page)"
+      casualties_claims: ["020.90", "020.101"]
+  outcome: "Southern and American victory: the northern attack down the road to Daegu fails"

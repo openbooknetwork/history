@@ -1,0 +1,150 @@
+id: first-nakdong-bulge-1950
+name: "The first battle of the Nakdong bulge"
+date: "5 – 19 August 1950"
+sources:
+  - file: .references/koreanwaronline.com-history-Appleman-Chapter17.txt
+    gives: "the regiments of both sides by hill and by day, the crossings, the northern bridge under the water, the fight round Yeongsan, the last attack and the northern losses"
+    claims: ["010.27", "010.28", "010.30", "010.33", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50", "010.51", "010.52", "010.53", "010.54", "010.55", "010.56", "010.57", "010.58", "010.59", "010.62"]
+  - file: ".references/archive.org-attack-20On-20The-20Naktong-2C-201950-20by-20Dr-2C-20William-20Glenn-20Robertson-djvu.txt.txt"
+    gives: "the same battle from the records of the American units, with other days and other holders for some of the hills"
+    claims: ["010.27", "010.30", "010.33", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.52", "010.53", "010.54", "010.56", "010.57", "010.62"]
+  - file: .references/gutenberg.org-cache-epub-65007-pg65007-images.txt
+    gives: "the Marines on Obong-ri ridge and the hills behind it, hour by hour, and their losses"
+    claims: ["010.40", "010.48", "010.50", "010.51", "010.52", "010.55", "010.56", "010.60", "010.62"]
+  - file: .references/journal.kci.go.kr-imhc-archive-articlePdf-artiId-ART001536000.txt
+    gives: "the northern crossings, the beaten one in the north among them, and the bridge under the water"
+    claims: ["010.27", "010.28", "010.33", "010.34", "010.37", "010.41", "010.46"]
+ground:
+  field: >-
+    A loop of the Nakdong west of Yeongsan, about four miles from east to west and five from north to south
+    (010.30). The river closes it on the north, the west and the south. The first American line is three posts on the
+    river hills, with gaps of more than two and more than three miles between them (010.30). The northern troops cross
+    at the Ohang ferry, due west of Yeongsan (010.33). Appleman puts that ferry at the northern edge of the bulge, in
+    a passage no claim quotes. From 7 August the fight is for two heights on the road from Yeongsan to the river, about
+    five miles west of the town: Cloverleaf Hill (Hill 165) north of the road, with the village of Dugok at its foot,
+    and Obong-ri ridge south of it (010.37, 010.62). Appleman gives the ridge a length of a mile and a half and puts
+    both heights about three miles east of the river, in passages no claim quotes. Behind the ridge, towards the river,
+    stand Hill 207 (206 in Appleman) and Hill 311 (010.55). Namji and its bridge are south of the town (010.42), and
+    the road to Miryang runs east from it (010.44). The ground file holds the Nakdong, from OpenStreetMap, in its
+    course of today.
+  facing: >-
+    The Americans face west, towards the river, and the northern troops face east, towards Yeongsan (010.33, 010.37,
+    010.38). From 11 to 13 August there is a second fight behind the American line: northern troops hold the road
+    east of Yeongsan and the ground south of it, and the Americans come at them north from Namji and west from
+    Miryang (010.43, 010.44, 010.45).
+  front: "about five miles from north to south, the breadth of the bulge (010.30)"
+  water: true
+  basis: sourced
+sides:
+  - name: "American army"
+    family: usa
+    units:   # south to north, the left to the right of a line that faces west; then those who fought behind the line
+      - { id: us-21st-1st-battalion, type: "infantry, the 1st Battalion of the American 21st Infantry", strength: unknown, claim: "010.50" }
+      - { id: marines-1st-battalion, type: "infantry, the 1st Battalion of the 5th Marines", commander: "Raymond Murray, 5th Marines", strength: unknown, claim: "010.52" }
+      - { id: marines-2nd-battalion, type: "infantry, the 2nd Battalion of the 5th Marines", commander: "Raymond Murray, 5th Marines", strength: unknown, claim: "010.51" }
+      - { id: us-9th-infantry, type: "infantry, two battalions of the American 9th Infantry", commander: "John Hill", strength: unknown, claim: "010.38" }
+      - { id: us-34th-river-companies, type: "infantry, three companies of the American 34th Infantry on the river hills", strength: unknown, claim: "010.30" }
+      - { id: us-34th-1st-battalion, type: "infantry, the 1st Battalion of the American 34th Infantry", strength: unknown, claim: "010.35" }
+      - { id: us-34th-infantry, type: "infantry, the American 34th Infantry as one body from 17 August: the two units above together, not more men", strength: unknown, claim: "010.50" }
+      - { id: us-19th-infantry, type: "infantry, the American 19th Infantry", commander: "Ned Moore", strength: unknown, claim: "010.35" }
+      - { id: us-27th-infantry, type: "infantry, the American 27th Infantry, its 2nd Battalion first", commander: "Gordon Murch, 2nd Battalion", strength: unknown, claim: "010.43" }
+      - { id: us-rear-troops, type: "clerks, bakers, military police and others of the American 24th Division", strength: "Appleman: about 135", claim: "010.44" }
+      - { id: us-23rd-1st-battalion, type: "infantry, the 1st Battalion of the American 23rd Infantry", strength: unknown, claim: "010.45" }
+  - name: "Northern army"
+    family: north-korea
+    units:   # north to south, the left to the right of a line that faces east; then what stood behind or came round
+      - { id: north-second-crossing, type: "infantry, the force that tried to cross further north on the first night", strength: unknown, claim: "010.34" }
+      - { id: north-5th-regiment, type: "infantry, the 5th Regiment of the northern 4th Division", commander: "Lee Kwon-mu, 4th Division", strength: "Appleman: about 1,500 at the start", claim: "010.49" }
+      - { id: north-16th-regiment, type: "infantry, the 16th Regiment of the northern 4th Division, its 3rd Battalion first over the river", commander: "Lee Kwon-mu, 4th Division", strength: "Appleman: about 1,500 at the start, and 800 in the first crossing", claim: "010.33" }
+      - { id: north-18th-regiment, type: "infantry, the 18th Regiment of the northern 4th Division", commander: "Lee Kwon-mu, 4th Division", strength: "Appleman: about 1,500 at the start", claim: "010.49" }
+      - { id: north-southern-group, type: "infantry, the northern troops who came round the south of the bulge", strength: unknown, claim: "010.42" }
+      - { id: north-guns, type: "artillery", strength: "Appleman: about 12 guns over the river in the night of 10 August", claim: "010.41" }
+      - { id: north-tanks, type: "T-34 tanks", strength: "Appleman, Robertson: 4 on 17 August", claim: "010.53" }
+phases:
+  - page: nakdong-bulge-the-crossing
+    title: "Between the posts"
+    opens: >-
+      Midnight of 5 to 6 August. The us-34th-river-companies hold three hills over the river, I Company in the north,
+      L in the middle and K in the south, with a gap of more than two miles between the first two and of more than
+      three between the others. The us-34th-1st-battalion is in reserve near Yeongsan (010.30). The north-16th-regiment
+      is across the river at the Ohang ferry, due west of Yeongsan, with its 3rd Battalion in front (010.33), and the
+      north-second-crossing is on the far bank further north, before the American 21st Infantry (010.34). The
+      us-19th-infantry is no part of the line yet: Appleman has it in the rear, in a passage no claim quotes.
+    moves:
+      - { unit: north-16th-regiment, does: "800 men of the 3rd Battalion wade and raft over at the Ohang ferry and go between the American posts, inland towards Yeongsan", basis: sourced, claim: "010.33" }
+      - { unit: north-second-crossing, does: "tries to cross further north the same night, runs into mines and gunfire and is driven back over the river", basis: sourced, claim: "010.34" }
+      - { unit: us-34th-1st-battalion, does: "strikes back west along the road on 6 August: C Company is cut to pieces near the lost command post, B Company digs in on part of Cloverleaf Hill, and A Company reaches the river", basis: sourced, claim: "010.35" }
+      - { unit: us-19th-infantry, does: "attacks west along the northern side on 6 August and traps about 300 northern troops in a village east of Ohang Hill", basis: sourced, claim: "010.35" }
+      - { unit: us-19th-infantry, does: "attacks again on 7 August: the attack fails in the heat in Appleman; in Robertson it wins Ohang Hill by the river, and takes Hill 165 at nightfall and loses it within hours", basis: sourced, claim: "010.37" }
+      - { unit: north-16th-regiment, does: "takes the greater part of Cloverleaf Hill and of Obong-ri ridge on 7 August, in Appleman, on both sides of the road", basis: sourced, claim: "010.37" }
+      - { unit: north-18th-regiment, does: "about two more northern battalions cross in the night of 7 to 8 August", basis: reconstruction, why: "The crossing of about two battalions is sourced (010.36), and no claim names their regiment. The 18th is taken because it stands behind the 16th by 14 August (010.49)." }
+    decides: >-
+      The northern troops have a foothold and, by Appleman, the two heights on the road, from which they see the way to
+      Yeongsan. The American reserve is spent and has not thrown them back.
+  - page: nakdong-bulge-task-force-hill
+    title: "Task Force Hill"
+    opens: >-
+      Late afternoon of 8 August. The north-16th-regiment holds the greater part of Cloverleaf Hill and of Obong-ri
+      ridge (010.37), with the north-18th-regiment coming up behind it (reconstruction, from 010.36 and 010.49). The
+      us-9th-infantry, fresh from the United States, stands east of the two heights, astride the road (010.38; that
+      it stands astride the road is Appleman's, in a passage no claim quotes). The us-19th-infantry is on its right to
+      the north. What is left of the us-34th-1st-battalion is near the road (reconstruction, from its attack of 6 August,
+      010.35), and some of the us-34th-river-companies are still on the river hills.
+    moves:
+      - { unit: us-9th-infantry, does: "attacks west on 8 August: in Appleman it gains part of Cloverleaf Hill and of Obong-ri ridge and loses the ridge again that night; in Robertson the right falters almost at once and the left reaches the hills south and east of Dugok", basis: sourced, claim: "010.38" }
+      - { unit: north-16th-regiment, does: "counterattacks on 10 August, throws back the 2nd Battalion of the 9th Infantry and, in Appleman, wins back all it had lost on Cloverleaf Hill; Robertson has the Americans clear Hill 165 that morning", basis: sourced, claim: "010.39" }
+      - { unit: us-19th-infantry, does: "fights for Ohang Hill on 10 August: taken by the Americans in Appleman, by the northern troops in Robertson", basis: sourced, claim: "010.39" }
+      - { unit: us-9th-infantry, does: "comes with all the troops in the bulge under John Hill on the evening of 10 August, as Task Force Hill", basis: sourced, claim: "010.40" }
+      - { unit: north-guns, does: "cross in the night of 10 August by a bridge hidden about a foot under the water, and on rafts, with trucks, heavy mortars and more infantry", basis: sourced, claim: "010.41" }
+      - { unit: us-9th-infantry, does: "attacks with Task Force Hill on 11 August: the attack fails completely in Appleman; Robertson has it win back most of the ground lost the day before", basis: sourced, claim: "010.42" }
+      - { unit: north-southern-group, does: "comes round the south, behind Task Force Hill, and takes the bridge at Namji: on the morning of 11 August in Appleman; in Robertson northern troops are in Namji from the evening of 9 August", basis: sourced, claim: "010.42" }
+      - { unit: us-27th-infantry, does: "its 2nd Battalion comes north from Masan, wins a bridgehead over the bridge at Namji in the night and fights up the road the next day: 11 and 12 August in Appleman, a day earlier in Robertson", basis: sourced, claim: "010.43" }
+      - { unit: north-southern-group, does: "blocks the road to Miryang in the night of 11 to 12 August, up to three miles east of Yeongsan", basis: sourced, claim: "010.44" }
+      - { unit: us-rear-troops, does: "go out from Miryang to stop the northern troops going further east", basis: sourced, claim: "010.44" }
+      - { unit: us-27th-infantry, does: "reaches Yeongsan from the south in mid-afternoon on 13 August", basis: sourced, claim: "010.45" }
+      - { unit: us-23rd-1st-battalion, does: "comes west from Miryang on 13 August, and by evening the road is clear", basis: sourced, claim: "010.45" }
+    decides: >-
+      Yeongsan and the road to Miryang are saved, but the northern division is over the river with its guns and still
+      bars the road at Cloverleaf Hill and Obong-ri ridge.
+  - page: nakdong-bulge-obong-ri
+    title: "Obong-ri ridge"
+    opens: >-
+      Morning of 14 August, in rain. The north-5th-regiment is in the north before the us-19th-infantry, the
+      north-16th-regiment on Cloverleaf Hill and Obong-ri ridge, and the north-18th-regiment partly behind it and
+      partly in the south and east of the bulge (010.49). The us-9th-infantry stands before Cloverleaf Hill (010.47).
+      The us-34th-1st-battalion before the ridge and the us-21st-1st-battalion south of it are Appleman's and
+      Robertson's, in passages no claim quotes. By the morning of 17 August the line is, from south to north, the
+      us-21st-1st-battalion, the Marines before Obong-ri ridge, the us-9th-infantry before Cloverleaf Hill, the
+      us-34th-infantry and the us-19th-infantry. Against them the north-18th-regiment, with a battalion of the 16th, holds the
+      ridge, and other parts of the north-16th-regiment hold Cloverleaf Hill (010.50).
+    moves:
+      - { unit: us-9th-infantry, does: "attacks on 14 August without the air strike, gains parts of Cloverleaf Hill and loses some sixty men of one battalion in an hour; Obong-ri ridge is not taken", basis: sourced, claim: "010.47" }
+      - { unit: us-34th-1st-battalion, does: "attacks Obong-ri ridge in the last attack of Task Force Hill on 15 August, which fails", basis: reconstruction, why: "The failure of the last attack is sourced (010.48). That this battalion made it on the ridge is Appleman's, in a passage no claim quotes." }
+      - { unit: north-18th-regiment, does: "comes forward on to Obong-ri ridge by 17 August", basis: reconstruction, why: "It is partly behind the 16th on 14 August (010.49) and holds the ridge on 17 August (010.50). The move between the two is inferred." }
+      - { unit: marines-2nd-battalion, does: "attacks Obong-ri ridge alone at 08:00 on 17 August and is thrown back with 23 killed and 119 wounded", basis: sourced, claim: "010.51" }
+      - { unit: us-9th-infantry, does: "takes Cloverleaf Hill in the afternoon of 17 August: without difficulty after 16:00 in Appleman, after a fight from 13:00 to nightfall in Robertson", basis: sourced, claim: "010.52" }
+      - { unit: marines-1st-battalion, does: "takes the northern knobs of Obong-ri ridge the same afternoon, Hill 102 at 17:10 and then Hill 109", basis: sourced, claim: "010.52" }
+      - { unit: north-tanks, does: "come down the road between the two heights on the evening of 17 August; three are destroyed by rockets, recoilless guns and Pershing tanks, the fourth from the air", basis: sourced, claim: "010.53" }
+      - { unit: north-18th-regiment, does: "counterattacks the Marines on the ridge at 02:30 on 18 August and has failed by daylight", basis: reconstruction, why: "The counterattack is sourced (010.55), and no claim names the regiment. The 18th held the ridge (010.50)." }
+      - { unit: marines-1st-battalion, does: "takes the rest of the ridge on 18 August, from north to south", basis: reconstruction, why: "That the Marines took the ridge from north to south is sourced (010.55). The battalion is the one on the northern knobs the evening before (010.52)." }
+      - { unit: north-16th-regiment, does: "flees west over the river from noon on 18 August under shells and air attack, with the rest of the division; most of those left cross in the night", basis: sourced, claim: "010.56" }
+      - { unit: us-34th-infantry, does: "meets the Marines at the river on the morning of 19 August", basis: sourced, claim: "010.57" }
+    decides: >-
+      The northern foothold is gone. By the afternoon of 19 August no northern troops are left in the bulge, and the
+      northern 4th Division is a wreck of about 3,500 men, by prisoners' accounts (010.57, 010.58).
+card:
+  site: "Cloverleaf Hill and Obong-ri ridge, in the Nakdong bulge west of Yeongsan"
+  sides:
+    - name: "American army and Marines"
+      family: usa
+      commanders: ["John Church", "John Hill", "Edward Craig"]
+      casualties: "The Marines lost 66 dead, 278 wounded and 1 missing (Montross and Canzona)"
+      casualties_claims: ["010.60"]
+    - name: "Northern army"
+      family: north-korea
+      commanders: ["Lee Kwon-mu"]
+      strength: "About 7,000 (Appleman), no more than 8,000 (Robertson), or 1,500 (Jang)"
+      strength_claims: ["010.27"]
+      casualties: "More than 1,200 dead buried by the American 24th Division; about 3,500 men left in the northern 4th Division on 19 August, by prisoners' accounts (Appleman)"
+      casualties_claims: ["010.59", "010.58"]
+  outcome: "The northern foothold east of the river destroyed"

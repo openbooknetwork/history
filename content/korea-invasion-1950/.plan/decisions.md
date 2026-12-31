@@ -42,3 +42,7 @@
 - session pre-plan-20261231T162857-3c243e2e: ended. The page list of 010 waits for `outline`.
 - I changed `sources.yaml` myself, `dates`, 010, `last`: the battle is `chuncheon-1950`, no longer `east-coast-1950`, with a quote each from the Encyclopedia of Korean Culture and Appleman, chapter 3, read in the files. The brief's new order made the entry wrong, and the date stands.
 - session outline-20261231T163035-b003497b: ended. `sources.yaml` stands.
+- cloud ruling: the page lists are agreed again, 32 pages and 11 phase pages, 43 in all — each count is the brief's once its phase pages are added, 010 has the east coast page ahead of Chuncheon by the user's ruling, and the pages run in time order. The lists of 020 and 040 no longer tell what rested on the dropped claims 020.53, 040.31 and 040.49.
+- session pre-plan-20261231T163120-477ec898: ended.
+- 2026-12-31: step pre-plan-check: done again, on the user's ruling for 010. Six page lists, 32 pages, all in time order with their phases. Cost so far $77.47, the research of the stopped `plan` run in it.
+- The transcripts of this run are not packed: the repo is public, and each transcript holds the user's email address. They stay in the container until the user rules.

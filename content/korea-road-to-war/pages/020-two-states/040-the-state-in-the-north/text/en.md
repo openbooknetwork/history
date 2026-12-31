@@ -1,7 +1,7 @@
-In the south the Republic of Korea has stood since 15 August 1948, with its government in [Seoul](@seoul-1948). The
-north answers within a month. It has had a draft constitution since the spring, and that draft names Seoul as the
-capital of the whole country. [Pyongyang](@pyongyang-september-1948) is to take its place only until Korea has one
-government.
+In the south the Republic of Korea has stood since 15 August 1948, with its government in
+[Seoul](@seoul-september-1948). The north answers within a month. It has had a draft constitution since the spring, and
+that draft names Seoul as the capital of the whole country. [Pyongyang](@pyongyang-september-1948) is to take its place
+only until Korea has one government.
 
 On 25 August 1948 the north holds an election for a Supreme People's Assembly. The Assembly claims to speak for the
 south too: 360 of its 572 deputies stand for the south. Early in September it adopts the constitution. On 9 September

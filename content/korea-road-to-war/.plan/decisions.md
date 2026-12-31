@@ -54,3 +54,4 @@
   (before: waits for the plan, "One id has one colour, and usa would be wrong for the same marker on 9 September 1948.
   Once the plan gives the-state-in-the-north its own seoul-september-1948, seoul-1948 stands on this page alone and
   takes the colour usa.") — The plan now has seoul-1948 on this page alone. Give it the colour usa.
+- session build-20261231T151915-cc99455f: ended before its last tasks, between two agents. The user asked for a restart on the new version of the repository, 1.42.0: a brief gives the day of each battle's page and phase. The story goes through outline, pre-plan, plan and build again.

@@ -1,0 +1,40 @@
+form: 2
+max_pages: 50
+sections:
+- number: "010"
+  id: two-occupations
+  years: "1945 – 1947"
+  first: "1945-08-09"
+  last: "1947-11-14"
+  pages: 7
+  battles: []
+- number: "020"
+  id: two-states
+  years: "1948 – 1949"
+  first: "1948-04-03"
+  last: "1948-11"
+  pages: 9
+  battles:
+  - id: jeju-rising-1948
+    name: "The rising on Jeju"
+    phases: false
+  - id: yeosu-suncheon-rising-1948
+    name: "The Yeosu and Suncheon rising"
+    phases: true
+    phase_pages: 3
+- number: "030"
+  id: border-and-decision
+  years: "1949 – 1950"
+  first: "1949-05-03"
+  last: "1950-06-12"
+  pages: 7
+  battles:
+  - id: kaesong-fighting-1949
+    name: "The fighting at Kaesong"
+    phases: false
+  - id: guerrilla-campaign-1949
+    name: "The war against the guerrillas in the south"
+    phases: false
+  - id: ongjin-fighting-1949
+    name: "The fighting on the Ongjin peninsula"
+    phases: false

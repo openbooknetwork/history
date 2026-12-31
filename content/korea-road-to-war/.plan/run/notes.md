@@ -1,0 +1,1 @@
+- The source map used a Cumings sentence on Ongjin for the fight at Kaesong (points 030-first, 030-who-began-kaesong). No check catches a quote set on the wrong place.

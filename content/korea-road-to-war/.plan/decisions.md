@@ -34,3 +34,12 @@
 - `draft: true` written into story.yaml before the first run of build.
 - session build-20261231T151915-cc99455f: started 2026-12-31, workflow build, with `--images later`.
 - The user ruled on 2026-12-31: no transcripts of this run are packed or pushed, at any step. Step 2 of "Commits" in agents/cloud.md is left out.
+- 2026-12-31 ruling on a declined failure: read-story-acf4e7a7 on draw-maps-60e17549, page the-state-in-the-north: waits
+  for the plan — pages.yaml and map.yaml of section 020 give seoul-1948 to this page and to the-south-votes, and
+  draw_maps.md freezes the ids. In the plan, this page takes an id of its own, seoul-september-1948, with no note. The
+  cartographer then gives it the colour south-korea, and the writer moves the link in the text.
+- 2026-12-31 ruling on a declined failure: read-story-acf4e7a7 on draw-maps-60e17549, page the-south-votes: waits for
+  the plan — One id has one colour, and usa would be wrong for the same marker on 9 September 1948. Once the plan gives
+  the-state-in-the-north its own seoul-september-1948, seoul-1948 stands on this page alone and takes the colour usa.
+- Corrected by the overseer in pages.yaml and map.yaml of section 020: the marker of Seoul on the-state-in-the-north is seoul-september-1948, and seoul-1948 stands on the-south-votes alone — one id has one colour, and Seoul is American in May 1948 and South Korean in September. plan runs again, then build.
+- session plan-20261231T172726-8fb9f187: started 2026-12-31, workflow plan again, for the marker of Seoul.

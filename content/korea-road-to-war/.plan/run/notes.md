@@ -8,3 +8,4 @@
 - `name-battle-people` completes while the battle plan is missing, and has to be asked again once it is written.
 - The check of a quote and write_claims.md differ on spaces: the file says spacing does not count, and the check refuses a quote whose joined words were split. Three researchers lost a round.
 - agents/cloud.md has the transcripts packed raw into a public branch: they hold the user's e-mail address and text of the references that pack.py seals. The tool needs a seal or a scrub.
+- The check of a plan does not see one marker id on two pages where another state holds the place: the reader found it in the built story, and it cost a run of plan and of build.

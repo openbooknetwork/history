@@ -4,6 +4,7 @@ from winslow import Constraint, ConstraintType
 
 from story import rules
 from story.disk import first
+from story.pageorder import ListOrder
 from story.stages import Stages
 
 
@@ -14,6 +15,26 @@ class ImagesFound(Constraint):
 
     def apply(self, task):
         self.reject_if(task.workflow_config.images == "later", "the images of this build are found later")
+        return True
+
+
+class PagesInOrder(Constraint):
+    """Of each task that starts the work on pages: the pages of the plan, phase pages counted, are in an order the
+    engine takes. It refuses the whole story for one page that steps back, once every map is drawn. A dependency
+    holds back only a run, so each of these tasks names the rule itself. No task of the build may change a plan: the
+    overseer runs `plan` again."""
+
+    valid_types = ConstraintType.CHECKABILITY
+
+    def apply(self, task):
+        order = ListOrder([(pages.number, pages.pages) for pages in task.page_lists.lists])
+        lines = [f"the section {step.section}: {order.line(step, ahead)}" for step, ahead in order.back()]
+        self.reject_if(
+            lines,
+            f"{len(lines)} page{'' if len(lines) == 1 else 's'} of the plan start before the page ahead; `plan` runs "
+            "again, then `build`",
+            context={"lacks": first(lines)},
+        )
         return True
 
 

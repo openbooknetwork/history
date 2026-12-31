@@ -8,7 +8,7 @@ The YAML holds what a task acts on, the sections and what each is sized for:
         years: 1407 – 1424
         first: "1407-11"       # the `when` of its first page, in the form of a page's `when`, in quotes
         last: "1424-08"        # the `when` of its last page: no section starts before the `last` of the one ahead;
-                               # story/forms/brief.py holds the two dates, for a brief of the new form
+                               # story/rules/outline.py holds the two dates, for a brief of the new form
         pages: 6               # the count expected; in a brief of the new form its phase pages are counted
         battles:               # each battle the section tells, or []
           - name: Agincourt

@@ -87,8 +87,11 @@ def cases():
     @case("D1", "two-pages", "three to eight pages")
     def _(f): f["scope.yaml"]["title"] = "A War"; f[EAST]["sections"][0]["pages"].pop(1)
 
-    @case("D2", "a-step-back", "not before that of a page ahead")
+    @case("D2", "a-step-back", "for the page 2 of the section 010")
     def _(f): pages(f).insert(0, pages(f).pop(1))
+
+    @case("D2", "a-page-inside-the-phases-ahead", "when phase 2 on the page 2 of the section 010 opens")
+    def _(f): pages(f)[1]["phases"][1].update(first="1914-09-02", last="1914-09-02")
 
     @case("D3", "an-event-untold", "a page that tells the event `border-1914`")
     def _(f): pages(f)[0].update(opens="town-1914", events=["town-1914"])
@@ -164,7 +167,7 @@ def cases():
     @case("D1", "a-heading-in-the-opening", "no line that starts with")
     def _(f): f[WEST]["opening"] = "The war.\n### 030 extra, 1914\n"
 
-    @case("D2", "a-step-back-behind-a-month", "it has 1914-08-04, for the page 3")
+    @case("D2", "a-month-behind-a-day", "it has 1914-08, for the page 2")
     def _(f):
         for page, when in zip(pages(f), ("1914-08-05", "1914-08", "1914-08-04")):
             page["when"] = when

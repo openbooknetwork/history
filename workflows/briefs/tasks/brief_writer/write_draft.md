@@ -69,7 +69,10 @@ A `file` in this form is `<part>/<name>` for a file of `sources/.<part>/`, or `<
 4. `when` is the day the page starts. It is the day the event under `opens` begins. Where the page rightly starts on
    another day, such as the second month of a long siege, say why under `instead` and give a proof of that day. Never
    use `instead` for a day the list has wrong: that is a correction.
-5. Pages stand in the order of `when`. Where a battle's phases run past the start of the next page, that is no fault.
+5. Pages stand in the order of `when`, and the phase pages of a battle stand straight after its page. So no page starts
+   before the `first` of the last phase ahead of it, in the section before too: the book does not build otherwise.
+   Put the short events that fall inside a battle ahead of its page, or start the page after it on a later day of its
+   own, with `instead` and a proof. Where neither can be, use fewer phases, and say so in your report.
 6. A battle that events.yaml has `as: phases` or `as: page` stands under `battle` of one page that tells it, and that
    page tells no day after its first phase begins. Phases follow the course of the battle as a source gives it. The
    event list gives the most; use fewer where the source shows fewer. Leave out no days of heavy fighting between two

@@ -1,9 +1,10 @@
-"""The time order of the sections of a brief. The form of the brief holds it (story/forms/brief.py, rule O9), for a
-brief of the new form: `Brief.lacks()`, which the build of a story of the old form calls, says nothing of the dates."""
+"""The time order of the sections of a brief. The rule O9 of story/rules/outline.py holds it, for a brief of the new
+form: `Brief.lacks()`, which the build of a story of the old form calls, says nothing of the dates."""
 
 import pytest
 import yaml
 
+from story import rules
 from story.brief import Brief
 from story.forms.base import read
 from story.forms.brief import Brief as Form
@@ -30,26 +31,28 @@ def brief(folder, *spans):
 
 
 def dated(folder, *spans):
-    """What the form of the brief says of the dates of its sections."""
+    """What the validation of the brief says of the dates of its sections."""
     brief(folder, *spans)
-    faults = read(Form, folder / ".plan" / "brief.yaml", "brief.yaml").faults
-    return [fault.line for fault in faults if fault.rule == "O9"]
+    return [fault.line for fault in rules.run("brief", folder).faults if fault.rule == "O9"]
 
 
 def test_sections_that_run_in_time_order_lack_nothing(tmp_path):
-    assert dated(tmp_path, ("1914-08-17", "1914-08-26"), ("1914-08-27", "1914-09"), ("1914-10", "1914-12")) == []
+    assert dated(tmp_path, ("1914-08-17", "1914-08-26"), ("1914-08-27", "1914-09-13"), ("1914-10", "1914-12")) == []
 
 
 def test_a_section_that_starts_before_the_last_page_of_the_one_ahead_is_refused(tmp_path):
     """East Prussia to 16 September, then Galicia from 23 August."""
     assert dated(tmp_path, ("1914-08-17", "1914-09-16"), ("1914-08-23", "1914-09-11")) == [
-        "brief.yaml: a `first` that is not before the `last` of the section 010 for the section 020"
+        "brief.yaml: a day that is not before 1914-09-16, the day of the `last` of the section 010, and it has "
+        "1914-08-23, for the `first` of the section 020"
     ]
 
 
-@pytest.mark.parametrize("first, last", [("1914-09", "1914-09-12"), ("1914", "1914-03"), ("-0334-03", "-0334")])
-def test_a_date_is_compared_as_far_as_both_give_it(tmp_path, first, last):
-    assert dated(tmp_path, (last, last), (first, last)) == []
+@pytest.mark.parametrize("first, last", [("1914-09", "1914-09-12"), ("1914", "1914-03"), ("-0334", "-0334-03")])
+def test_a_month_counts_as_its_first_day_as_in_the_build(tmp_path, first, last):
+    assert len(dated(tmp_path, (last, last), (first, last))) == 1
+    (tmp_path / "on").mkdir()
+    assert dated(tmp_path / "on", (first, first), (last, last)) == []
 
 
 def test_years_before_christ_run_backwards(tmp_path):
@@ -79,7 +82,8 @@ def test_a_section_without_its_two_dates_is_refused(tmp_path, first, last, said)
 
 def test_a_section_that_ends_before_it_starts_is_refused(tmp_path):
     assert dated(tmp_path, ("1914-09", "1914-08")) == [
-        "brief.yaml: a `last` that is not before its `first` for the section 010"
+        "brief.yaml: a day that is not before 1914-09, the day of the `first` of the section 010, and it has 1914-08, "
+        "for the `last` of the section 010"
     ]
 
 

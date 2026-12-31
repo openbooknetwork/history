@@ -80,6 +80,9 @@ class BattlePages:
             units = emblem.get("units") if isinstance(emblem, dict) else None
             if not (isinstance(emblem, dict) and emblem.get("kind") == "battle-plan" and units):
                 lacks.append(f"the phase page `{page}`: a page.yaml with a `battle-plan` emblem and its units")
+            planned_page = next(p for p in self.list.pages if p.get("id") == page)
+            days = self.maps.day_lacks(data, planned_page) if isinstance(data, dict) else []
+            lacks += [f"the phase page `{page}`: {lack}" for lack in days]
             drawn |= {unit.get("id") for unit in units or [] if isinstance(unit, dict)}
             text = folder / "text" / "en.md"
             if not (text.is_file() and text.read_text().strip()):

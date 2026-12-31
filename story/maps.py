@@ -12,6 +12,7 @@ from pathlib import Path
 
 from . import zonepatches
 from .disk import ROOT, read_json_yaml
+from .forms.files import old_form
 # The plan and page files are only read here and by the callers of SectionMaps.plan, which build new mappings and
 # digests from them, so the memo's own data is handed out with copy=False.
 from .reviews import digest
@@ -169,6 +170,15 @@ class SectionMaps:
             found |= set(data) if isinstance(data, dict) else set()
         return found
 
+    def day_lacks(self, data, page):
+        """The `when` of a built page is the plan's: the order was held on the plan, and the engine reads the page. A
+        story of the old form was built before anything compared the two."""
+        when = data.get("when")
+        if not (when and page.get("when")) or old_form(self.story):  # PARTS names a `when` that is missing
+            return []
+        starts = when.get("from") if isinstance(when, dict) else when
+        return [] if str(starts) == str(page.get("when")) else [f"the `when` of pages.yaml, {page.get('when')}"]
+
     def page_lacks(self, page, planned, battles):
         """What one page's files lack against its plan, each as the part of a line after the page's id."""
         folder = self.page_folder(page["id"])
@@ -194,6 +204,7 @@ class SectionMaps:
             lacks.append("the `zones` of map.yaml" + (", " + ", and ".join(given) if given else ""))
         if sorted(ids(data.get("routes"))) != sorted(ids(planned.get("routes"))):
             lacks.append("the `routes` of map.yaml")
+        lacks += self.day_lacks(data, page)
         if ids(data.get("markers")) != ids(page.get("markers")):
             lacks.append("the `markers` of pages.yaml, in their order, each id as planned")
         if "tally" in planned and data.get("tally") != planned["tally"]:

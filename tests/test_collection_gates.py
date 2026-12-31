@@ -4,8 +4,9 @@ agent works on what is not there yet. And the hand-over that broke off."""
 from pathlib import Path
 
 import pytest
+import yaml
 
-from story import collection, constraints
+from story import collection, constraints, rules
 from story.tools import agree_collection, hand_over
 from tests import a_collection as made
 from tests import early
@@ -72,6 +73,23 @@ def test_a_hand_over_that_broke_off_is_made_again(tmp_path, monkeypatch):
     assert (home / "story.yaml").is_file() and not (home / ".plan/brief.md").exists()
     hand_over.hand_over(*call)
     assert (home / ".plan/brief.md").read_text() == (folder / "stories/the-west/brief.md").read_text()
+    # the days of the draft's phases go with it, and the collection's own brief, which the owner agreed, has none
+    battles = yaml.safe_load((home / ".plan/brief.yaml").read_text())["sections"][0]["battles"]
+    assert battles[0]["phase_days"] == ["1914-08-05", "1914-08-09"] and "phase_days" not in battles[1]
+    assert [battle["when"] for battle in battles] == ["1914-08-05", "1914-09-01"]
+    assert "phase_days" not in (folder / "stories/the-west/brief.yaml").read_text()
+    # a draft whose order stands gives a brief whose order stands
+    assert [fault.line for fault in rules.run("brief", home).faults if fault.rule in ("O9", "O14")] == []
+    # the draft of a story that was handed over is not judged again
+    whole = (folder / "stories/the-west/draft.yaml").read_text()
+    pages = yaml.safe_load(whole)
+    pages["sections"][0]["pages"][1]["phases"][1].update(first="1914-09-02", last="1914-09-02")
+    made.write(folder, "stories/the-west/draft.yaml", pages)
+    found = lambda: [f for f in rules.run("draft", folder, member="the-west").faults if f.rule == "D2"]  # noqa: E731
+    assert len(found()) == 1
+    made.write(folder, "stories/the-west/handed-over.yaml", {"to": "a folder"})
+    assert found() == []
+    made.write(folder, "stories/the-west/draft.yaml", whole)
     # a file of the story's own is never written over
     (home / ".plan/brief.md").unlink()
     (home / "story.yaml").write_text("id: the-west\ntitle: Mine\n")

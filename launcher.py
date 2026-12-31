@@ -657,15 +657,20 @@ class Launcher:
         for key, o in outcomes.items():
             if o["status"] in ("BLOCKED", "ERROR"):
                 print(f"{o['status']} {key}: {o.get('signal_message')}", flush=True)
+        unruled = self.unruled(tasks, outcomes)
+        for key in unruled:
+            print(f"waits: {key} waits for a ruling, and no --rulings line hands it over: "
+                  f"{outcomes[key].get('signal_message')}", flush=True)
         left = ([f"{', '.join(limits)} started no more, with {sum(map(len, asking.values()))} of {len(outcomes)} "
                  f"tasks that still ask"] if limits else [])
         left += [f"{', '.join(spent)} FAILED after every run"] if spent else []
         # the last line, for whoever reads the end of the output alone: it names every task that is left
         held_back = [f"{', '.join(waiting)} cannot run yet"] if waiting else []
+        held_back += [f"{', '.join(unruled)} for a ruling"] if unruled else []
         if left:
             print(f"stuck: {'; '.join(left + held_back)}: a person looks at each", flush=True)
-        elif waiting:
-            print(f"waits: {held_back[0]}: a person looks at what each waits for", flush=True)
+        elif held_back:
+            print(f"waits: {'; '.join(held_back)}: a person looks at what each waits for", flush=True)
         elif self.translation is not None:
             # a run that is refused leaves every task BLOCKED and none FAILED: the overseer's notes bind it by the
             # word `waits:`, so the word is said wherever a task is left
@@ -708,8 +713,25 @@ class Launcher:
         print(f"waits: {stop}", flush=True)
         return False
 
+    def asks(self, tasks, outcomes):
+        """What each agent name's tasks ask, less the rulings nobody handed over: they wait for the user."""
+        asking, sent = self.every_ask(tasks, outcomes)
+        if self.rulings:
+            return asking, sent
+        waits = set(self.unruled(tasks, outcomes))
+        asking = {name: kept for name, asks in asking.items() if (kept := [ask for ask in asks if ask[0] not in waits])}
+        return asking, {name: [ask for ask in sent[name] if ask["key"] not in waits] for name in asking}
+
+    def unruled(self, tasks, outcomes):
+        """The tasks that ask for a ruling while no `--rulings` line says who gives it. An agent started for one can
+        only propose, and is then started again: it cost two dollars a story, and the ruling was still the user's."""
+        if self.rulings:
+            return []
+        return [key for key, o in outcomes.items()
+                if o["status"] == "ACTION_REQUIRED" and tasks[key].get("name") in RULINGS]
+
     @staticmethod
-    def asks(tasks, outcomes):
+    def every_ask(tasks, outcomes):
         """What each agent name's tasks ask, by name: as the launcher compares it from round to round, and as a
         dispatch sends it."""
         asking, sent = {}, {}
@@ -761,6 +783,9 @@ IMAGES_LATER = ("The images of this story are found later, in another build: no 
                 "`agents/placeholders.md` says.")
 
 
+# The overseer's tasks that are a ruling and nothing else. Its other tasks, such as the rules, need no one's word.
+RULINGS = ("agree-coverage", "settle-brief", "agree-brief", "agree-page-lists", "agree-thin-claims",
+           "answer-brief-asks", "rule-declined")
 TRANSLATION = "translation"
 # The units of a translation's run, as the tasks of `workflows/translation/` name them: lisan's question before
 # any agent starts reads the same texts as the gates.

@@ -158,6 +158,10 @@ battle out from the plan, and the battle auditor judges the result by it.
   `account` in `text.yaml`. These two fields are the only parts of the section's plan you change. Where the later
   event is no part of your battle, cut nothing and say so in your report: the page list is then wrong, and the
   overseer rules.
+- Your phase pages run forward with the pages beside them: none opens before your lead page, and no page after them,
+  the first of the next section too, starts before your last. Where the check lists one, move the phase to a day of
+  its own fighting that fits. Where no such day fits, write an ask to the
+  role the check names.
 - Where the check says the battle is dated from days before your first phase page opens, or that the lead page tells
   such days, no phase page holds them. What the claims say of those days decides:
   - They hold fighting of the battle: open your first phase page on the day that fighting starts, and move it there

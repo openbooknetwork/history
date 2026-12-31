@@ -123,6 +123,8 @@ sessions, so end each one you are done with, a dry run's too.
   that is no translation, `waits:` is also said where tasks are left `BLOCKED` and none is `FAILED`.
 - An agent whose tasks ask the same thing after two sessions is started no more. The launcher names it. Read its
   result in `.winslow/local/agents/`, put right what stops it, and run the launcher again with `--session`.
+- Without `--rulings` the launcher starts no agent for a task that is a ruling: the ruling is then the user's. It
+  ends with a line that begins with `waits:` and names each such task.
 - You start no agent of a workflow by hand, and you pass no fault from one agent to another: a reviewer writes its
   failures in a round file, and Winslow asks the producer again.
 

@@ -125,7 +125,9 @@ The map cuts each large natural lake out of the land and the zones, so it shows 
 state's flag over its land, with an emblem such as `crescent-star` in `plugins/emblems/`, the lakes read as holes in
 the flag. Such a page has `lakes: false` in its `page.yaml`.
 
-Every other page leaves the field out, and no page takes it to tidy a map. A battle plan is no flag, and neither is a
+A page without a flag has the field only where the owner asked for it: `reforms` of `ataturk-turkish-republic`, which
+follows two flag pages, and `lausanne` of `ww1-peace-1918-1923`. Leave it there. Every other page leaves the field
+out, and no page takes it to tidy a map. A battle plan is no flag, and neither is a
 marker's `flag` icon. This rule asks for no flag: add none that you were not asked for. A lake that a border crosses
 stays water with the field too, and that is no fault: "Lakes" in `node_modules/@openbooknetwork/harita/docs/map.md`.
 

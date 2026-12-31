@@ -149,6 +149,7 @@ def two_phases(files):
     """B4: the brief gives Tannenberg two phase pages, and its plan has one phase."""
     brief = files[".plan/brief.yaml"]
     brief["sections"][1]["battles"][0]["phase_pages"] = 2
+    brief["sections"][1]["battles"][0]["phase_days"] = ["1914-08-28", "1914-08-29"]
     brief["sections"][1]["pages"] = 6
     files[".plan/brief.md"] = files[".plan/brief.md"].replace("**Pages:** 5", "**Pages:** 6")
 
@@ -1520,7 +1521,8 @@ def test_a_changed_brief_that_adds_a_battle_asks_for_the_source_map_again(root, 
     research coordinator is asked, with an agent to start."""
 
     def rawa(files):
-        files[".plan/brief.yaml"]["sections"][1]["battles"].append({"id": "rawa-1914", "name": "Rawa", "phases": False})
+        files[".plan/brief.yaml"]["sections"][1]["battles"].append({"id": "rawa-1914", "name": "Rawa",
+                                                                   "when": "1914-09-10", "phases": False})
         files[".plan/brief.md"] = files[".plan/brief.md"].replace(
             "`lakes-1914` (card)", "`lakes-1914`, `rawa-1914` (card)"
         )
@@ -1890,3 +1892,16 @@ def test_the_phases_are_refused_before_the_brief_is_agreed_and_the_first_ruling(
     assert {"agree-coverage", "settle-brief"} <= set(asked)
     assert found["agree-brief"].status == found["slice-brief"].status == BLOCKED
     none_bad(found)
+
+
+def test_the_build_stops_at_an_order_the_engine_refuses(root, monkeypatch):  # noqa: F811
+    """The gate on a story as it is loaded: a page that steps back blocks the first work, which names `plan`."""
+    def back(files):
+        files[".plan/020-the-battle/pages.yaml"][1]["when"] = "1914-09-20"
+
+    for change, stopped in ((None, False), (back, True)):
+        early.build(root, change)
+        found = checked(root, monkeypatch, "build")
+        one = found["export-plan"]
+        assert ("start before the page ahead" in (one.message or "")) == stopped, (one.status, one.message)
+        assert not stopped or (one.status == BLOCKED and "`plan` runs again" in one.message)

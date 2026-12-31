@@ -8,4 +8,4 @@ From there the army moves down the coast, while the Soviet navy lands men from t
 
 @image soviet-landing-korea-1945
 
-Soviet troops enter [Pyongyang](@pyongyang), in the west of the country, late in the month. Around the end of August they reach the 38th parallel, a line of latitude across the middle of Korea. In less than a month, 35 years of Japanese rule have ended in the north, and the Soviet army holds it.
+With Chongjin the Soviet army holds a strip of coast in the far north-east of Korea. The rest of the country is still in Japanese hands.

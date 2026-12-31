@@ -34,11 +34,6 @@ const P = {
   jinju: [128.1077, 35.1802],
   masan: [128.5678, 35.1971],       // the office of Masanhappo, the old town
   // towns the roads pass, for the routes alone
-  kyongsong: [129.6046, 41.5857], myongchon: [129.6280, 41.0582], kilju: [129.3230, 40.9610],
-  kimchaek: [129.1960, 40.6667], tanchon: [128.9039, 40.4591], pukchong: [128.5002, 40.1610],
-  hongwon: [127.9609, 40.0229], hamhung: [127.5384, 39.9165], kowon: [127.2438, 39.4404],
-  yangdok: [126.6473, 39.2199], songchon: [126.2235, 39.2898], hwangju: [125.7606, 38.6947],
-  sariwon: [125.7555, 38.5094], pyongsan: [126.3979, 38.3381], kumchon: [126.4749, 38.1632],
   bupyeong: [126.7230, 37.4933], yeongdeungpo: [126.9075, 37.5156],
 };
 
@@ -55,14 +50,6 @@ const ROUTES = {
     name: 'The Soviet army advances from Kyonghung to Chongjin, August 1945',
     line: [P.kyonghung, P.chonghak, P.unggi, P.najin, [130.20, 42.24], [130.10, 42.17], [130.00, 42.09],
       [129.92, 41.98], [129.83, 41.87], P.chongjin] },
-  // Reconstruction. Chongjin, Pyongyang and Kaesong are the sources' (010.6, 010.7, 010.16); the road between them is
-  // inferred: down the east coast to Hamhung, over the hills by Yangdok, and south from Pyongyang by Sariwon. The
-  // first bend, inland of Chongjin, keeps the route's number clear of the label Chongjin.
-  'soviet-army-1945-kaesong': {
-    name: 'The Soviet army goes on from Chongjin to Pyongyang and Kaesong',
-    line: [P.chongjin, [129.51, 41.69], P.kyongsong, P.myongchon, P.kilju, P.kimchaek, P.tanchon,
-      [128.76, 40.42], [128.62, 40.33], P.pukchong, [128.12, 40.12], [128.02, 40.08], P.hongwon, P.hamhung,
-      P.kowon, P.yangdok, P.songchon, P.pyongyang, P.hwangju, P.sariwon, P.pyongsan, P.kumchon, P.kaesong] },
   // Both ends are Sawyer's (010.19, 010.50); between them the line follows the towns on the road.
   'us-7th-division-1945-seoul': {
     name: 'The US 7th Infantry Division goes from Inchon to Seoul, 9 September 1945',
@@ -138,10 +125,13 @@ for (const p of pages) {
   let y = HEAD + `title: ${q(p.title)}\ndate: ${q(p.date)}\nwhen: ${when}\nbbox: [${map.bbox.join(', ')}]\n` +
     `zones: [${zonesOf(p.id).join(', ')}]\nroutes: [${routes.map(r => r.id).join(', ')}]\n` +
     `markers: [${p.markers.join(', ')}]\n`;
-  // A reviewer may fill the sources in page.yaml: a rerun keeps the lines already there.
+  // A reviewer may fill the sources in page.yaml: a rerun keeps the lines already there, and adds each source of
+  // the plan that they lack.
   const file = path.join(dir, 'page.yaml');
-  const kept = fs.existsSync(file) && fs.readFileSync(file, 'utf8').match(/^sources:\n(?:  - .*\n)+/m);
-  y += kept ? kept[0] : 'sources:\n' + texts[p.id].sources.map(s => `  - ${q(s)}\n`).join('');
+  const kept = fs.existsSync(file) && fs.readFileSync(file, 'utf8').match(/^sources:\n((?:  - .*\n)+)/m);
+  const lines = kept ? kept[1].split(/(?<=\n)/) : [];
+  for (const line of texts[p.id].sources.map(t => `  - ${q(t)}\n`)) if (!lines.includes(line)) lines.push(line);
+  y += 'sources:\n' + lines.join('');
   fs.writeFileSync(file, y);
 
   for (const r of routes) {

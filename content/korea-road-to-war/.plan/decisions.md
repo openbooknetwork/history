@@ -87,3 +87,13 @@
 - session plan-20261231T182121-cfa21044: started 2026-12-31, workflow plan, with Winslow 0.16.0.
 - session plan-20261231T182121-cfa21044: ended. The changed plan checked, plan_check ok.
 - session build-20261231T182905-f961d7dc: started 2026-12-31, workflow build, with Winslow 0.16.0.
+- step maps: done. 2026-12-31. The shared zones and the maps of three sections, audited.
+- step texts: done. 2026-12-31. The texts of 23 pages.
+- step phases: done. 2026-12-31. The three phase pages of the Yeosu and Suncheon rising, audited.
+- step facts: done. 2026-12-31. The fact check and the review of each section.
+- step edit: done. 2026-12-31.
+- step read: done. 2026-12-31. The story read in order on a phone, nothing left to send back.
+- step revise: done. 2026-12-31. Four changed sentences read by the two seats, no fault.
+- step story: done. 2026-12-31. The story audited; check, rules_lint, names_check, generated_check and plan_check ok; the build without --strict warns of 43 images that wait and of nothing else. Images are left for later. Cost of the story $163.99.
+- session build-20261231T182905-f961d7dc: ended.
+- Left in the plan alone, and in no page: text.yaml of 010 and 030 and the brief keep older wordings of 010.30, 030.11, 030.13, 030.24 and 030.37, where the audited pages are right. To change them would open the reviews again.

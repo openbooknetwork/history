@@ -1,4 +1,6 @@
-Japan has given up the war, but the south of Korea is still waiting for the American army. On 6 September 1945 a congress in [Seoul](@seoul-surrender-1945) proclaims a People's Republic of Korea. Behind it stands the committee of Lyuh Woon-hyung, a well-known politician, which has been preparing a Korean state. The committee acts in haste: the Americans are about to land.
+Japan has given up the war. In the north of Korea the Soviet army has gone on to Pyongyang, and around the end of August it comes to the 38th parallel, the line of latitude where its zone ends. South of the line, Korea is still waiting for the American army.
+
+On 6 September 1945 a congress in [Seoul](@seoul-surrender-1945) proclaims a People's Republic of Korea. Behind it stands the committee of Lyuh Woon-hyung, a well-known politician, which has been preparing a Korean state. The committee acts in haste: the Americans are about to land.
 
 @image lyuh-woon-hyung
 

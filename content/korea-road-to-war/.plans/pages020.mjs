@@ -29,12 +29,13 @@ const DIRS = {
   'the-state-in-the-north': '040', 'the-regiment-at-yeosu': '050', 'the-burned-villages': '090',
 };
 
-// jeju-town and hallasan stand on two pages of different dates, before and after the southern state is
-// founded: a label with no note, and no colour, since the family that holds the place changes between the pages.
-// Seoul has an id for each of its pages, since one id has one colour: American in May 1948, South Korean from August.
+// One id has one colour, so a place has an id for each family that holds it: Seoul, Jeju town and Hallasan are American
+// before August 1948 and South Korean from then on.
 const MARKERS = {
-  'jeju-town': { lnglat: P.jejuTown, icon: 'house' },
-  hallasan: { lnglat: P.hallasan, icon: 'mountain' },
+  'jeju-town': { lnglat: P.jejuTown, icon: 'house', color: 'usa' },
+  hallasan: { lnglat: P.hallasan, icon: 'mountain', color: 'usa' },
+  'jeju-town-1949': { lnglat: P.jejuTown, icon: 'house', color: 'south-korea' },
+  'hallasan-1949': { lnglat: P.hallasan, icon: 'mountain', color: 'south-korea' },
   'seoul-1948': { lnglat: P.seoul, icon: 'landmark', color: 'usa' },
   'pyongyang-1948': { lnglat: P.pyongyang, icon: 'landmark', color: 'soviet' },
   // the island, by its middle
@@ -104,15 +105,16 @@ for (const p of pages) {
 }
 
 // A marker two pages show is written once, in the story's shared markers. The other sections write there too: this
-// script changes its own block alone.
+// script changes its own block alone, and takes it out where no marker of the section stands on two pages.
 const OPEN = `# section 020: written by ${STORY}/.plans/pages020.mjs. Change it there and run it again.\n`;
 const CLOSE = '# section 020: the end\n';
 const sharedFile = `${STORY}/shared/markers.yaml`;
 const old = fs.existsSync(sharedFile) ? fs.readFileSync(sharedFile, 'utf8') : '';
-const block = OPEN + [...new Set(pages.flatMap(p => p.markers))].filter(isShared)
-  .map(id => yamlMarker(id, maps[pages.find(p => p.markers.includes(id)).id].markers[id])).join('') + CLOSE;
+const shared = [...new Set(pages.flatMap(p => p.markers))].filter(isShared)
+  .map(id => yamlMarker(id, maps[pages.find(p => p.markers.includes(id)).id].markers[id])).join('');
+const block = shared && OPEN + shared + CLOSE;
 const at = old.indexOf(OPEN);
 const end = old.indexOf(CLOSE);
-fs.writeFileSync(sharedFile, at < 0 ? old + (old && !old.endsWith('\n') ? '\n' : '') + block
+if (at >= 0 || block) fs.writeFileSync(sharedFile, at < 0 ? old + (old && !old.endsWith('\n') ? '\n' : '') + block
   : old.slice(0, at) + block + old.slice(end + CLOSE.length));
 console.log('section 020: wrote', pages.length, 'pages');

@@ -14,7 +14,7 @@ In Pyongyang Kim Il Sung, the leader of the north, also wants to unite Korea by 
 
 ### Notes
 
-\* Figures: Cumings for the rout, the 4,000 to 6,000 men and the southern losses; The Korean War in Gyeonggi for the two battalions and the end of November.
+\* Figures: Cumings for the rout, the 4,000 to 6,000 men and the southern losses; The Korean War in Gyeonggi for the two battalions and the end of November; the Yonhap Sinmun for the 60 dead of 23 June.
 
 \*\* The American embassy has 28 May, and Cumings 4 May. Two South Korean works have a northern attack on 21 May.
 

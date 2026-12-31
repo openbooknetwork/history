@@ -35,7 +35,7 @@ const P = {
 
 const DIRS = {
   'heights-at-kaesong': '010', 'last-americans-sail': '020', 'divisions-from-manchuria': '030',
-  'war-in-the-mountains': '040', 'unpa-mountain': '050', 'stalin-is-ready': '060', 'march-to-the-parallel': '070',
+  'unpa-mountain': '040', 'war-in-the-mountains': '050', 'stalin-is-ready': '060', 'march-to-the-parallel': '070',
 };
 
 const MARKERS = {

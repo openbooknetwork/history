@@ -26,7 +26,7 @@ fighting goes on.
 
 ### Notes
 
-\* Figures: Encyclopedia of Korean Culture for the 350; Park and Paik for the 600 and the police.
+\* Figures: Encyclopedia of Korean Culture for the 350; Wikipedia for the 400 and the 500; Park and Paik for the 600 and the police; the South Korean government's report of 2003, in Yang, for the dead.
 
 \*\* Wikipedia gives 400 or about 500 armed men with thousands of helpers, and 11 of the island's 24 police stations.
 

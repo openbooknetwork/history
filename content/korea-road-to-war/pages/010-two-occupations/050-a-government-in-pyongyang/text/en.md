@@ -1,10 +1,10 @@
 Since the start of the occupation the Soviet side has kept the 38th parallel closed. It has stopped the railways and most other traffic to the south, and there are roadblocks all along the line.
 
-On 8 February 1946, by most accounts, a meeting in [Pyongyang](@pyongyang-committee-1946) goes a step further. The parties, associations and local people's committees of the north have sent delegates, and together they found the Provisional People's Committee of North Korea. It is a central government for the whole Soviet zone.
+On 8 February 1946, by most accounts, a meeting in [Pyongyang](@pyongyang-committee-1946) goes a step further.\* The parties, associations and local people's committees of the north have sent delegates, and together they found the Provisional People's Committee of North Korea. It is a central government for the whole Soviet zone.
 
 @image provisional-peoples-committee-1946
 
-Its chairman is Kim Il Sung, a communist whom the Soviet side backs. The committee's first tasks include preparing a land reform and punishing Koreans who served the Japanese. Accounts differ on who stands behind it: the Soviet Union itself, or the communists of Korea under Soviet guidance.\*
+Its chairman is Kim Il Sung, a communist whom the Soviet side backs. The committee's first tasks include preparing a land reform and punishing Koreans who served the Japanese. Accounts differ on who stands behind it: the Soviet Union itself, or the communists of Korea under Soviet guidance.\*\*
 
 @image kim-il-sung-1946
 
@@ -14,4 +14,6 @@ The two zones have the same land as before. But the line between them, which was
 
 ### Notes
 
-\* The National Archives of Korea for the Soviet Union, Gwang-Oon Kim for the Korean communists.
+\* Schnabel gives 12 February.
+
+\*\* The National Archives of Korea for the Soviet Union, Gwang-Oon Kim for the Korean communists.

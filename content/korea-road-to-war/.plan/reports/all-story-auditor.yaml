@@ -1,33 +1,31 @@
 task: audit-story-f7209041
-round: 1
+round: 2
 pages_read: 23
-fixed: {"texts 010": 1, "texts 020": 3, "texts 030": 4}
+fixed: {}
 sent_back: {}
-files_changed:
-  - "content/korea-road-to-war/pages/010-two-occupations/050-a-government-in-pyongyang/text/en.md"
-  - "content/korea-road-to-war/pages/020-two-states/010-the-rising-on-jeju/text/en.md"
-  - "content/korea-road-to-war/pages/020-two-states/090-the-burned-villages/text/en.md"
-  - "content/korea-road-to-war/pages/030-border-and-decision/010-heights-at-kaesong/text/en.md"
-  - "content/korea-road-to-war/pages/030-border-and-decision/030-divisions-from-manchuria/text/en.md"
-  - "content/korea-road-to-war/pages/030-border-and-decision/040-war-in-the-mountains/text/en.md"
+files_changed: []
+round_1:
+  fixed: {"texts 010": 1, "texts 020": 3, "texts 030": 4}
+  sent_back: {}
+  settled: "The bodies put right in round 1 stand in the pages."
 plan_faults:
-  - file: ".plan/020-two-states/battles.yaml, jeju-rising-1948"
-    says: "The strength is '350 armed men on 3 April 1948' alone, and the card follows it. Claim 020.4 is disputed: 350, 400 or about 500. The page's text now says 350 to 500, so card and text differ until the plan changes."
-    propose: "Give '350, 400 or about 500 armed men on 3 April 1948' in the plan and on the card."
-  - file: ".plan/020-two-states/battles.yaml, jeju-rising-1948"
-    says: "The card gives no losses at all, though 020.116 has 25,000 to 30,000 dead for the whole conflict from 1947 to 1954, and 020.119 has about four fifths killed by the government forces."
-    propose: "Add the dead of the whole conflict to the card, as the Yeosu card does, or rule that the-burned-villages alone tells them."
-  - file: ".plan/030-border-and-decision/battles.yaml, ongjin-fighting-1949"
-    says: "No southern commander is given, though the card runs to November 1949 and 030.69 names Paik In-yup as the southern commander there from October. The 60 northern dead of 23 June 1949, a count of the southern newspaper alone (030.67), are left out, so only the south has losses."
-    propose: "Add Paik In-yup, and the 60 as the south's own count."
-  - file: ".plan/010-two-occupations/text.yaml, .plan/020-two-states/text.yaml, .plan/030-border-and-decision/text.yaml"
-    says: "The 'how' of 010.30, 020.4, 020.5, 020.109, 030.13, 030.24 and 030.37 puts one figure or day in the body and the others in a note. agents/evidence.md wants a wording true for each account, or a clause, for a disputed claim. For 030.13 'about half' is in no source, as the claim says."
-    propose: "Let the plans follow the bodies as they now stand."
-  - file: ".plan/030-border-and-decision/map.yaml, marker mungyeong"
-    says: "The note has 'Soldiers kill 86 villagers', the text now 'at least 86' (030.37)."
-    propose: "Say 'at least 86' in the plan, and run pages030.mjs."
-  - file: ".plan/030-border-and-decision/pages.yaml and the brief"
-    says: "war-in-the-mountains runs to the end of December 1949 before unpa-mountain tells 4 August. The reader reported it, and the overseer has ruled that it goes to the user."
+  - file: ".plan/030-border-and-decision/text.yaml"
+    says: "The 'how' of 030.11, 030.13, 030.24 and 030.37 and the account beside them still have '4 and 5 May', 'about half came back', 'about 7,500' and '86'. rules.md says that text.yaml follows the bodies put right: '4 or 5 May', 'about 300 are thought to come back', 'some 7,500 to 12,000' and 'at least 86'."
+    propose: "Let the four entries and the account follow the bodies. The pages need no change."
+  - file: ".plan/030-border-and-decision/pages.yaml and .plan/brief.md, point 1 of section 030"
+    says: "Both have about half of the men of the two battalions return. Claim 030.13 says that no source has this in these words. The JoongAng Ilbo has 700 to 800 led out and about 300 thought to have come back."
+    propose: "Say 'about 300 of some 700 to 800 are thought to come back'."
+  - file: ".plan/030-border-and-decision/pages.yaml and map.yaml, war-in-the-mountains"
+    says: "The 'tells' of the page and the 'what' of the marker mungyeong have 86 villagers. The marker's note and the page have 'at least 86' (030.37)."
+    propose: "Say 'at least 86' in both."
+  - file: ".plan/010-two-occupations/text.yaml"
+    says: "The 'how' of 010.30 has the body give 8 February 1946 as settled. The body has 'by most accounts', since Schnabel gives 12 February."
+    propose: "Let the entry follow the body."
+plan_faults_settled:
+  - "The card of Jeju has the three counts of 3 April 1948 and the dead of the whole conflict."
+  - "The card of Ongjin has Paik In-yup and the 60 northern dead by the southern count."
+  - "The note of the marker mungyeong has 'at least 86'."
+  - "unpa-mountain comes before war-in-the-mountains."
 unresolved:
   - { page: a-line-at-the-38th-parallel, question: "Whether American planners had such a line in mind at Potsdam in July 1945 (010.12)." }
   - { page: a-trusteeship-for-korea, question: "What each power wanted in Moscow (010.29)." }
@@ -41,7 +39,6 @@ unresolved:
 left_as_they_are:
   - "the-americans-land-at-inchon keeps 9 September for the entry into Seoul (010.50): Schnabel puts landing and entry in one sentence, and the plan gives the reason."
   - "the-risings-of-october keeps December for the last risings (010.41): only the lead of the Wikipedia article ends them in November, against its own text."
-build: "Built without --strict and without --no-store, since the images are found later: 43 images wait. The strict build was not run."
-captures: "Every page in the dark theme at 390 by 780. In the light theme the-risings-of-october, suncheon-retaken, the-burned-villages and unpa-mountain. They were taken before the text fixes, which change no map. They show the map view: the texts were read in their files, and the battle cards were not opened in a capture."
-unclear:
-  - "The task lets the auditor fix a doubt the text settled, and also passes a producer that follows a fault of the plan. Where the plan's 'how' puts the doubt in a note alone, both hold. The bodies were fixed, and the cards and marker notes left to the plan."
+build: "Built without --strict, since the images are found later. placeholders prints ok, 43 images wait, and the build warns of nothing else. The strict build was not run, so whether the store holds every object is not checked."
+captures: "Every page's map in the dark theme at 390 by 780. In the light theme the-americans-land-at-inchon, the-burned-villages and war-in-the-mountains. The text view, at 390 wide and 2,300 high in the dark theme, of the five pages with a battle card and of the-soviet-army-comes. The other texts were read in their files."
+unclear: []

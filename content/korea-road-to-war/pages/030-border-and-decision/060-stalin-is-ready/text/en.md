@@ -1,4 +1,4 @@
-Kim Il Sung, the leader of North Korea, needs the consent of the Soviet leader, Joseph Stalin, for an attack on the south. On 24 September 1949 the Soviet leadership refuses. It finds that the northern army is not ready, and that the work of rousing the people of the south has hardly begun. An attack would also give the Americans a reason to step in.
+Kim Il Sung, the leader of North Korea, needs the consent of the Soviet leader, Joseph Stalin, for an attack on the south. So far he does not have it. On 24 September 1949 the Soviet leadership refused. It found that the northern army was not ready, and that the work of rousing the people of the south had hardly begun. It also held that an attack would give the Americans a reason to step in.
 
 @image kim-il-sung-1950
 

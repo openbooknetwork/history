@@ -14,6 +14,6 @@ By 23 June the northern divisions are in place, just north of the line.
 
 ### Notes
 
-\* The Soviet ambassador's days; Appleman has 15 to 24 June. The counts of both armies are Appleman's. Other American histories have about 95,000 southern soldiers.
+\* The Soviet ambassador's days; Appleman has 15 to 24 June. The counts of both armies are Appleman's. Sawyer and Schnabel have about 95,000 southern soldiers.
 
 \*\* Weathersby sees little room for Mao to refuse; Kim Donggil holds that he would have opposed it. Wikipedia has 14,000 veterans.

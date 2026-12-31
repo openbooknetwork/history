@@ -1,0 +1,49 @@
+# battles.yaml of section 060: the battle agents and the fact checker read it.
+- id: hadong-1950
+  page: hadong
+  phases: false
+  name: "The Ambush at Hadong"
+  date: "27 July 1950"
+  site: "the Hadong pass"
+  sides:
+    - name: "Northern 6th Division"
+      family: north-korea
+      commanders: ["Pang Ho-san"]
+    - name: "American 3rd Battalion, 29th Infantry"
+      family: usa
+      commanders: ["Harold W. Mott", "George F. Sharra"]
+      casualties: "2 killed, 52 wounded and 349 missing as listed at the time; 313 American bodies found in September 1950 (Appleman)"
+      casualties_claims: ["060.17", "060.18"]
+  outcome: "Northern victory"
+- id: geochang-1950
+  page: geochang
+  phases: false
+  name: "Battle of Geochang"
+  date: "29 July 1950"
+  site: "Geochang"
+  sides:
+    - name: "Northern 4th Division"
+      family: north-korea
+      commanders: ["Lee Kwon-mu"]
+    - name: "American 34th Infantry"
+      family: usa
+      commanders: ["Charles E. Beauchamp"]
+      strength: "About 1,150 men (Appleman)"
+      strength_claims: ["060.24"]
+  outcome: "Northern victory"
+- id: jinju-1950
+  page: jinju
+  phases: false
+  name: "The Fall of Jinju"
+  date: "29 – 31 July 1950"
+  site: "Jinju"
+  sides:
+    - name: "Northern 6th Division"
+      family: north-korea
+      commanders: ["Pang Ho-san"]
+    - name: "American 19th Infantry"
+      family: usa
+      commanders: ["Ned D. Moore"]
+      strength: "1,544 men by its colonel, 1,895 by its own report (Appleman)"
+      strength_claims: ["060.35"]
+  outcome: "Northern victory"

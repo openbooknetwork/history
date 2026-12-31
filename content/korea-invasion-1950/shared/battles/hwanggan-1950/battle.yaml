@@ -1,0 +1,18 @@
+lnglat: [127.82, 36.3]
+name: "Battle of Hwanggan"
+date: "24 – 29 July 1950"
+result: "Northern victory; the Americans withdraw before dawn on 29 July"
+source: https://en.wikipedia.org/wiki/Battle_of_Hwanggan
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["John H. Michaelis"]
+    casualties: "323 of the 27th Infantry, with 53 killed, 221 wounded and 49 missing*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Choe Hyon"]
+    casualties: "Above 3,000, by some estimates*"

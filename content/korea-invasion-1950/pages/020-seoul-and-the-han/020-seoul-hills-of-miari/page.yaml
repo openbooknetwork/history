@@ -1,0 +1,37 @@
+# Written by content/korea-invasion-1950/.plans/seoul-1950.mjs. Change it there and run it again.
+title: "The Hills of Miari"
+date: "27–28 June 1950"
+when: { from: 1950-06-27, to: 1950-06-28 }
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu, chapter 3"
+  - "Encyclopedia of Korean Culture, \"한강철교\""
+  - "Wikipedia, \"First Battle of Seoul\""
+  - "Korean Wikipedia, \"미아리 전투\""
+bbox: [126.98669, 37.57317, 127.07852, 37.627]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[127.04886, 37.67], [127.04901, 37.66784], [127.05121, 37.66392], [127.0516, 37.66027], [127.05399, 37.65566], [127.05429, 37.65016], [127.05581, 37.64649], [127.05491, 37.64202], [127.05524, 37.64079], [127.06375, 37.63228], [127.06518, 37.62841], [127.06971, 37.62441], [127.07095, 37.62064], [127.07163, 37.60803], [127.07263, 37.60228], [127.0722, 37.60069], [127.06962, 37.59735], [127.06933, 37.59579], [127.07125, 37.58823], [127.07755, 37.58008], [127.07832, 37.57157], [127.0723, 37.56031], [127.06311, 37.5502], [127.06066, 37.54988], [127.0484, 37.55306], [127.043, 37.55273], [127.04064, 37.55215], [127.03791, 37.55089], [127.03188, 37.54581], [127.02653, 37.54266], [127.02516, 37.54147], [127.02298, 37.53749]], width: 100, id: jungnang, name: The Jungnang}
+    - {path: [[127.13, 37.56753], [127.12642, 37.56566], [127.12042, 37.55985], [127.11637, 37.55048], [127.11306, 37.54382], [127.11152, 37.5418], [127.0976, 37.52819], [127.08939, 37.52382], [127.07969, 37.52314], [127.06743, 37.52433], [127.05396, 37.53124], [127.02998, 37.53799], [127.02516, 37.53801], [127.02298, 37.53749], [127.0203, 37.53566], [127.01202, 37.52679], [127.00466, 37.52065], [126.99903, 37.51707], [126.99067, 37.51286], [126.98723, 37.5119], [126.98187, 37.51129], [126.97775, 37.51143], [126.97277, 37.51194], [126.9673, 37.51323], [126.95348, 37.51836], [126.94822, 37.52234], [126.93636, 37.53394], [126.93509, 37.53471], [126.93, 37.53604]], width: 900, id: han, name: The Han}
+  units:
+    - {side: south-korea, type: camp, at: [127.0071, 37.5985], width: 320, depth: 320, facing: 0, id: fifth-division-post, name: 'Command post of the southern 5th Division, on Hill 103'}
+    - {side: south-korea, type: infantry, at: [127.02603, 37.5985], width: 700, depth: 280, facing: 0, id: fifteenth-regiment-battalion, name: 'A battalion of the southern 15th Regiment, on Hill 132 at the Miari pass'}
+    - {side: south-korea, type: camp, at: [127.03601, 37.5985], width: 320, depth: 320, facing: 0, id: seventh-division-post, name: 'Command post of the southern 7th Division under Yu Jae-hung, on Hill 164'}
+    - {side: south-korea, type: infantry, at: [127.05199, 37.5985], width: 700, depth: 280, facing: 15, id: eighth-regiment-battalion, name: 'A battalion of the southern 8th Regiment, on Hill 154 at Hoegi-dong and a hill south of the Jungnang bridge'}
+    - {side: south-korea, type: infantry, at: [127.06299, 37.58493], width: 500, depth: 280, facing: 60, id: eighth-regiment-battalion, name: 'A battalion of the southern 8th Regiment, on Hill 154 at Hoegi-dong and a hill south of the Jungnang bridge'}
+    - {side: south-korea, type: infantry, at: [127.00766, 37.58991], width: 700, depth: 280, facing: 0, id: sixteenth-regiment, name: 'The southern 16th Regiment, in reserve at Donam'}
+    - {side: north-korea, type: armour, at: [127.01991, 37.58873], width: 500, depth: 280, facing: 200, id: miari-tanks, name: 'Northern tanks with infantry, over the Miari pass'}
+    - {side: north-korea, type: armour, at: [127.03431, 37.58719], width: 500, depth: 280, facing: 270, id: hongneung-tanks, name: Northern tanks that break in at Hongneung}
+    - {side: north-korea, type: infantry, at: [127.03204, 37.61569], width: 900, depth: 300, facing: 180, id: lead-troops, name: 'The first northern troops, with cavalry and 10 tanks by one account'}
+    - {side: north-korea, type: infantry, at: [127.01106, 37.62428], width: 1500, depth: 420, facing: 180, id: third-division, name: The northern 3rd Division under Lee Yong-ho}
+    - {side: north-korea, type: infantry, at: [127.04508, 37.62428], width: 1500, depth: 420, facing: 180, id: fourth-division, name: The northern 4th Division under Lee Kwon-mu}
+    - {side: north-korea, type: armour, at: [126.991, 37.58294], width: 280, depth: 280, facing: 180, id: palace-tank, name: 'One northern tank and a platoon of infantry, in the gardens of the Changdeok palace'}
+  arrows:
+    - {side: south-korea, path: [[127.02444, 37.60022], [127.02626, 37.60619]], width: 160, id: fifteenth-regiment-battalion, name: Heavy fire stops the first attack, style: fire}
+    - {side: north-korea, path: [[127.03034, 37.61388], [127.02988, 37.60755], [127.02784, 37.60149]], width: 110, id: lead-troops, name: 'The first attack, at about seven or half past seven in the evening'}
+    - {side: north-korea, path: [[127.03102, 37.60167], [127.03408, 37.60709], [127.03431, 37.61343]], width: 100, id: lead-troops, name: The first northern troops fall back, style: dashed}
+    - {side: north-korea, path: [[127.02297, 37.62112], [127.02274, 37.61117], [127.02104, 37.60302], [127.019, 37.5976], [127.01968, 37.59081]], width: 120, id: miari-tanks, name: Tanks with infantry cross the Miari pass at about one in the morning}
+    - {side: north-korea, path: [[127.07739, 37.59398], [127.07796, 37.58493], [127.06945, 37.57634], [127.04961, 37.57724], [127.03827, 37.57815], [127.03419, 37.58086], [127.03408, 37.58403]], width: 120, id: hongneung-tanks, name: 'Tanks go round by Cheongnyangni, at about two in the morning'}
+markers: [yu-jae-hung-0627, hongneung-0628, changdeok-palace-0627]

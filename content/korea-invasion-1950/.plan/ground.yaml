@@ -1,0 +1,951 @@
+story: korea-invasion-1950
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - gapcheon
+  - geum
+  - han
+  - imjin
+  - nakdong
+  - nam
+  - soyang
+standing: []
+lines:
+  - 'n': 1
+    kind: sourced
+    claim: '010.5'
+    from: [124.3, 38]
+    to: [131.5, 38]
+    points: 2
+    km: 630.7
+  - 'n': 2
+    kind: estimate
+    why: 'the open sea, and the far bank of the Yalu and the Tumen, which bound North Korea: the coast and the clip to the two Koreas cut it'
+    from: [131.5, 38]
+    to: [124.3, 38]
+    points: 25
+    km: 1816.7
+  - 'n': 3
+    kind: estimate
+    why: 'the open sea round South Korea and its islands, Baengnyeong, Heuksan, Jeju and Ulleung inside: the coast cuts it'
+    from: [131.5, 38]
+    to: [124.3, 38]
+    points: 16
+    km: 1629.6
+  - 'n': 4
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [129.25, 38]
+    to: [129.6, 36.93]
+    points: 4
+    km: 125
+  - 'n': 5
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [129.6, 36.93]
+    to: [129.6, 36.505]
+    points: 2
+    km: 47.3
+  - 'n': 6
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [129.6, 36.505]
+    to: [129.6, 36.45]
+    points: 2
+    km: 6.1
+  - 'n': 7
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [129.6, 36.45]
+    to: [129.6, 36.385]
+    points: 2
+    km: 7.2
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost; Ganghwa and Yeongjong
+      go with Incheon
+    from: [126.68, 37.31]
+    to: [126.13, 37.73]
+    points: 6
+    km: 75.2
+  - 'n': 9
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.13, 37.73]
+    to: [125.72, 38]
+    points: 4
+    km: 59.2
+  - 'n': 10
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.8, 36.99]
+    to: [126.33, 37.4]
+    points: 6
+    km: 66.2
+  - 'n': 11
+    kind: estimate
+    why: >-
+      the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost; Ganghwa and Yeongjong
+      go with Incheon
+    from: [126.33, 37.4]
+    to: [126.13, 37.73]
+    points: 3
+    km: 41
+  - 'n': 12
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.6, 35.985]
+    to: [126.42, 37.2]
+    points: 8
+    km: 175.3
+  - 'n': 13
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.42, 37.2]
+    to: [126.33, 37.4]
+    points: 3
+    km: 23.6
+  - 'n': 14
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.55, 35.715]
+    to: [126.22, 36.35]
+    points: 5
+    km: 91.8
+  - 'n': 15
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.22, 36.35]
+    to: [126.42, 37.2]
+    points: 5
+    km: 115.9
+  - 'n': 16
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.32, 35.21]
+    to: [126.28, 35.75]
+    points: 4
+    km: 68.6
+  - 'n': 17
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.28, 35.75]
+    to: [126.22, 36.35]
+    points: 3
+    km: 66.9
+  - 'n': 18
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [127.835, 34.5]
+    to: [126.21, 35.24]
+    points: 12
+    km: 328.2
+  - 'n': 19
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [126.21, 35.24]
+    to: [126.28, 35.75]
+    points: 3
+    km: 58
+  - 'n': 20
+    kind: estimate
+    why: 'the strait between Namhae and the land by Hadong and Yeosu: Namhae is left southern until the last stage, since no claim gives a day for it'
+    from: [127.905, 34.95]
+    to: [127.835, 34.5]
+    points: 7
+    km: 54.8
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost; Namhae, Changseon and
+      the land south of Goseong with Mireuk go with the coast behind them, and Geoje and Hansan stay southern
+    from: [128.46, 35.085]
+    to: [127.835, 34.5]
+    points: 12
+    km: 104.6
+  - 'n': 22
+    kind: sourced
+    claim: '010.5'
+    from: [125.72, 38]
+    to: [129.25, 38]
+    points: 2
+    km: 309.3
+  - 'n': 23
+    kind: sourced
+    claim: '010.5'
+    from: [124.9, 38]
+    to: [125.72, 38]
+    points: 2
+    km: 71.9
+  - 'n': 24
+    kind: estimate
+    why: >-
+      the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost; the islands off Ongjin
+      go with the peninsula, which is wholly northern by 17.30 on 26 June (010.15)
+    from: [125.72, 38]
+    to: [124.9, 38]
+    points: 7
+    km: 123.6
+  - 'n': 25
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [125.72, 38]
+    to: [125.72, 37.89]
+    points: 2
+    km: 12.2
+  - 'n': 26
+    kind: estimate
+    why: >-
+      the north of the Ongjin peninsula at the end of 25 June, inferred from the southern regiment that is broken and falls back towards the sea (010.12): Bupo
+      and the south of the peninsula left; no source gives a line
+    from: [125.72, 37.89]
+    to: [124.92, 37.89]
+    points: 4
+    km: 70.3
+  - 'n': 27
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [124.92, 37.89]
+    to: [124.9, 38]
+    points: 2
+    km: 12.4
+  - 'n': 28
+    kind: estimate
+    why: >-
+      from the Imjin to the parallel just west of Gorangpo, which the southern 1st Division holds (010.23, 010.27): the village lies on the north bank; no
+      source gives the line
+    from: [126.835, 38]
+    to: [126.832, 37.955]
+    points: 2
+    km: 5
+  - 'n': 29
+    kind: sourced
+    claim: '010.23'
+    feature: imjin
+    from: [126.8329, 37.9547]
+    to: [126.6552, 37.7828]
+    points: 18
+    km: 36.4
+  - 'n': 30
+    kind: sourced
+    claim: '010.21'
+    feature: han
+    from: [126.6603, 37.7753]
+    to: [126.5095, 37.7961]
+    points: 7
+    km: 15.5
+  - 'n': 31
+    kind: estimate
+    why: 'the mouth of the Han between Yonan and Kaesong and the islands of Ganghwa and Gyodong, which stay southern until Incheon falls: no claim names them'
+    from: [126.5095, 37.7961]
+    to: [126.13, 37.73]
+    points: 6
+    km: 39.1
+  - 'n': 32
+    kind: sourced
+    claim: '010.5'
+    from: [125.72, 38]
+    to: [126.835, 38]
+    points: 2
+    km: 97.7
+  - 'n': 33
+    kind: sourced
+    claim: '010.5'
+    from: [127, 38]
+    to: [127.11, 38]
+    points: 2
+    km: 9.6
+  - 'n': 34
+    kind: estimate
+    why: 'the road by Dongducheon, taken by the evening of 25 June (010.35), to just south of the town: its width is the drawer''s; no source gives a line'
+    from: [127.11, 38]
+    to: [127, 38]
+    points: 6
+    km: 33.9
+  - 'n': 35
+    kind: sourced
+    claim: '010.5'
+    from: [127.15, 38]
+    to: [127.27, 38]
+    points: 2
+    km: 10.5
+  - 'n': 36
+    kind: estimate
+    why: 'the road by Pocheon, lost on 25 June by one account (010.36), to just south of the town: its width is the drawer''s; no source gives a line'
+    from: [127.27, 38]
+    to: [127.15, 38]
+    points: 6
+    km: 36.6
+  - 'n': 37
+    kind: sourced
+    claim: '010.58'
+    feature: soyang
+    from: [127.9293, 37.9983]
+    to: [127.7459, 37.9099]
+    points: 19
+    km: 25.8
+  - 'n': 38
+    kind: estimate
+    why: 'from the parallel to the Soyang, where the river comes south of it for good: above that point it winds along the parallel and north of it'
+    from: [127.93, 38]
+    to: [127.9293, 37.9983]
+    points: 2
+    km: 0.2
+  - 'n': 39
+    kind: estimate
+    why: >-
+      round Bonguisan, the hill above Chuncheon that is taken on 27 June (010.60), the town below it left southern, and back to the mouth of the Soyang; no
+      source gives a line
+    from: [127.7459, 37.9099]
+    to: [127.705, 37.899]
+    points: 5
+    km: 7
+  - 'n': 40
+    kind: estimate
+    why: 'the mountains between Chuncheon and Uijeongbu, north of Gapyeong: Pocheon inside; no source gives a line'
+    from: [127.705, 37.899]
+    to: [127.17, 37.78]
+    points: 6
+    km: 54.2
+  - 'n': 41
+    kind: estimate
+    why: >-
+      north of the last southern line before Seoul, from Miari to Hwigyeong-dong (020.12): Uijeongbu and Changdong inside (010.42, 020.11), Miari and Taereung
+      outside; no source gives the northern edge
+    from: [127.17, 37.78]
+    to: [126.99, 37.635]
+    points: 6
+    km: 27.7
+  - 'n': 42
+    kind: estimate
+    why: the west side of the Uijeongbu corridor, short of the southern 1st Division on the Imjin and at Bongilcheon (010.27, 020.16); no source gives a line
+    from: [126.99, 37.635]
+    to: [126.955, 38]
+    points: 4
+    km: 40.7
+  - 'n': 43
+    kind: sourced
+    claim: '010.5'
+    from: [126.955, 38]
+    to: [127.93, 38]
+    points: 2
+    km: 85.4
+  - 'n': 44
+    kind: estimate
+    why: the inland edge of the coast road from the parallel to Gangneung, taken on 27 June (010.82); no source gives a line
+    from: [128.617, 37.85]
+    to: [128.45, 38]
+    points: 3
+    km: 22.3
+  - 'n': 45
+    kind: sourced
+    claim: '010.5'
+    from: [128.45, 38]
+    to: [129.25, 38]
+    points: 2
+    km: 70.1
+  - 'n': 46
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [129.25, 38]
+    to: [129.25, 37.71]
+    points: 2
+    km: 32.2
+  - 'n': 47
+    kind: estimate
+    why: just south of Gangneung, taken on 27 June (010.82), the pass of Daegwallyeong left southern (020.84); no source gives a line
+    from: [129.25, 37.71]
+    to: [128.617, 37.85]
+    points: 5
+    km: 60.6
+  - 'n': 48
+    kind: estimate
+    why: >-
+      Uljin, held from about midnight on 26 June by northern troops landed from the sea, by the South Korean official history (040.103): that no more than the
+      town is held is inferred (a circle of 5 km)
+    from: [129.4, 37.038]
+    to: [129.4, 37.038]
+    points: 25
+    km: 31.3
+  - 'n': 49
+    kind: sourced
+    claim: '020.84'
+    feature: han
+    from: [126.6603, 37.7753]
+    to: [126.868, 37.5648]
+    points: 11
+    km: 32.9
+  - 'n': 50
+    kind: sourced
+    claim: '020.84'
+    feature: han
+    from: [126.868, 37.5648]
+    to: [127.0348, 37.5366]
+    points: 9
+    km: 17.8
+  - 'n': 51
+    kind: sourced
+    claim: '020.84'
+    feature: han
+    from: [127.0348, 37.5366]
+    to: [127.0849, 37.5235]
+    points: 3
+    km: 4.7
+  - 'n': 52
+    kind: sourced
+    claim: '020.84'
+    feature: han
+    from: [127.0849, 37.5235]
+    to: [127.15, 37.573]
+    points: 6
+    km: 8.4
+  - 'n': 53
+    kind: estimate
+    why: >-
+      east of Seoul, taken on 28 June (020.24): Deokso and Yangsu-ri left, since the northern 2nd Division comes there on 29 or 30 June (010.90); no source
+      gives a line
+    from: [127.15, 37.573]
+    to: [127.17, 37.78]
+    points: 3
+    km: 23.1
+  - 'n': 54
+    kind: estimate
+    why: just south of Chuncheon, which the north enters on the morning of 28 June (010.62), the Wonchang pass left southern (010.63); no source gives a line
+    from: [127.7459, 37.9099]
+    to: [127.705, 37.899]
+    points: 6
+    km: 23.8
+  - 'n': 55
+    kind: sourced
+    claim: '010.5'
+    from: [125.72, 38]
+    to: [127.93, 38]
+    points: 2
+    km: 193.6
+  - 'n': 56
+    kind: sourced
+    claim: '010.5'
+    from: [125.72, 38]
+    to: [128.16, 38]
+    points: 2
+    km: 213.8
+  - 'n': 57
+    kind: estimate
+    why: 'the front in the mountains: Chuncheon, the Wonchang pass and Hongcheon inside (010.67, 010.69), Hoengseong outside; no source gives a line'
+    from: [128.16, 38]
+    to: [127.45, 37.63]
+    points: 8
+    km: 86.9
+  - 'n': 58
+    kind: estimate
+    why: >-
+      the bridgehead of the northern 2nd Division south of the Han, with Habeoncheon-ri and Gyeongan-ri, and the crossings by Deokso and Yangsu-ri (010.90):
+      Gimnyangjang outside; its depth is inferred
+    from: [127.45, 37.63]
+    to: [127.15, 37.573]
+    points: 8
+    km: 60.3
+  - 'n': 59
+    kind: estimate
+    why: 'the foothold on the south bank from the crossing of 30 June towards Sinsa-ri (020.69), the village left southern: its depth is inferred'
+    from: [127.0849, 37.5235]
+    to: [127.0348, 37.5366]
+    points: 4
+    km: 8
+  - 'n': 60
+    kind: estimate
+    why: 'south of the airfield of Gimpo, northern by 29 June (020.69): Yeongdeungpo and Incheon outside (020.73); no source gives a line'
+    from: [126.868, 37.5648]
+    to: [126.565, 37.6]
+    points: 6
+    km: 29.5
+  - 'n': 61
+    kind: estimate
+    why: the strait between the Gimpo peninsula and Ganghwa, which stays southern until Incheon falls
+    from: [126.565, 37.6]
+    to: [126.5095, 37.7961]
+    points: 5
+    km: 22.6
+  - 'n': 62
+    kind: sourced
+    claim: '010.5'
+    from: [128.45, 38]
+    to: [129.25, 38]
+    points: 2
+    km: 70.1
+  - 'n': 63
+    kind: estimate
+    why: 'the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost'
+    from: [129.25, 38]
+    to: [129.25, 37.68]
+    points: 2
+    km: 35.6
+  - 'n': 64
+    kind: estimate
+    why: 'the pass of Daegwallyeong and the road to Hajinbu, which the southern 8th Division leaves on 29 June (010.84): Samcheok outside; no source gives a line'
+    from: [129.25, 37.68]
+    to: [128.617, 37.85]
+    points: 8
+    km: 97.3
+  - 'n': 65
+    kind: estimate
+    why: behind Uljin and the coast road from Samcheok (010.86, 040.103), Pyeonghae outside (040.104); no source gives a line
+    from: [129.6, 36.93]
+    to: [129.15, 37.25]
+    points: 4
+    km: 64.1
+  - 'n': 66
+    kind: estimate
+    why: >-
+      Samcheok, Hoengseong and Wonju inside (010.86, 020.85), Gimnyangjang (010.91) and the ridge north of Osan (030.21), Osan outside, and Suwon and Incheon
+      (020.82, 020.83); no source gives a line
+    from: [129.15, 37.25]
+    to: [126.68, 37.31]
+    points: 17
+    km: 254.5
+  - 'n': 67
+    kind: estimate
+    why: >-
+      the mountains from the coast to south of Jecheon, since the northern history has its troops south-east of the town on 6 July (030.44); no source gives a
+      line
+    from: [129.15, 37.25]
+    to: [128.25, 37.08]
+    points: 4
+    km: 93.6
+  - 'n': 68
+    kind: estimate
+    why: >-
+      Dongnak-ri at the tip of its road (030.38), Eumseong and Chungju outside (030.43, 030.44), Anseong and Pyeongtaek inside (030.86, 030.24); no source gives
+      a line
+    from: [128.25, 37.08]
+    to: [126.8, 36.99]
+    points: 15
+    km: 138.9
+  - 'n': 69
+    kind: estimate
+    why: >-
+      Chungju, Jincheon and Cheonan inside (030.44, 030.48, 030.31), Eumseong, the hills south of Jincheon and Jeonui outside (030.43, 030.50, 030.65); no
+      source gives a line
+    from: [128.25, 37.08]
+    to: [126.95, 36.88]
+    points: 12
+    km: 137.5
+  - 'n': 70
+    kind: estimate
+    why: 'the bay of Asan, Asan and Yesan outside: the northern 6th Division turns that way only on 11 July (030.76); no source gives a line'
+    from: [126.95, 36.88]
+    to: [126.8, 36.99]
+    points: 3
+    km: 18.1
+  - 'n': 71
+    kind: estimate
+    why: >-
+      the mountains from the coast to Danyang, lost on 10 July by the South Korean official history (050.2), the pass above Punggi outside; no source gives a
+      line
+    from: [129.15, 37.25]
+    to: [128.4, 36.93]
+    points: 6
+    km: 87.5
+  - 'n': 72
+    kind: estimate
+    why: >-
+      Danyang, Eumseong, the hills south of Jincheon and Jeonui inside (050.2, 030.43, 030.46, 030.65), Goesan, Cheongju and Jochiwon outside (030.54, 030.64);
+      no source gives a line
+    from: [128.4, 36.93]
+    to: [126.95, 36.88]
+    points: 11
+    km: 150.8
+  - 'n': 73
+    kind: estimate
+    why: >-
+      Uljin, Pyeonghae and Yeonghae inside (040.103, 040.105, 040.106), the hills north of Yeongdeok outside: the depth of the strip is inferred; no source
+      gives a line
+    from: [129.6, 36.505]
+    to: [129.15, 37.25]
+    points: 4
+    km: 109.6
+  - 'n': 74
+    kind: estimate
+    why: from the hills south of Cheongju, lost on 13 July (030.54), to the Geum, Boeun outside; no source gives a line
+    from: [127.58, 36.62]
+    to: [127.402, 36.457]
+    points: 3
+    km: 24.1
+  - 'n': 75
+    kind: estimate
+    why: Goesan and Yeonpung inside (040.38), the passes of Joryeong and Ihwaryeong outside (040.39, 040.41); no source gives a line
+    from: [128.4, 36.93]
+    to: [127.58, 36.62]
+    points: 10
+    km: 89.6
+  - 'n': 76
+    kind: sourced
+    claim: '040.4'
+    feature: geum
+    from: [127.4018, 36.4569]
+    to: [127.1886, 36.4453]
+    points: 21
+    km: 32.1
+  - 'n': 77
+    kind: estimate
+    why: 'the south bank at Gongju, crossed on 14 July (040.6), as far as the guns at Samyo, three miles south of the river (040.8): its width is inferred'
+    from: [127.1886, 36.4453]
+    to: [127.055, 36.422]
+    points: 5
+    km: 21.6
+  - 'n': 78
+    kind: sourced
+    claim: '040.4'
+    feature: geum
+    from: [127.0532, 36.4225]
+    to: [127.004, 36.1693]
+    points: 16
+    km: 40.6
+  - 'n': 79
+    kind: sourced
+    claim: '030.78'
+    feature: geum
+    from: [127.004, 36.1693]
+    to: [126.6152, 35.9827]
+    points: 26
+    km: 48.9
+  - 'n': 80
+    kind: estimate
+    why: 'Yeongdeok inside, first lost on 16 or 17 July (040.58), Ganggu outside (040.68): the depth of the strip is inferred; no source gives a line'
+    from: [129.6, 36.385]
+    to: [129.15, 37.25]
+    points: 5
+    km: 122.4
+  - 'n': 81
+    kind: estimate
+    why: Mungyeong and its passes inside (040.41, 040.42), Namho-ri and Hamchang outside (040.43); no source gives a line
+    from: [128.25, 36.8]
+    to: [128.11, 36.69]
+    points: 3
+    km: 18.6
+  - 'n': 82
+    kind: estimate
+    why: from Danyang to the hills east of Mungyeong, Punggi outside; no source gives a line
+    from: [128.4, 36.93]
+    to: [128.25, 36.8]
+    points: 2
+    km: 19.7
+  - 'n': 83
+    kind: estimate
+    why: >-
+      the mountains north of the pass of Gallyeong, inferred from the northern 15th Division's march over it (040.51), the ambush ground at Hwaryeongjang and
+      Boeun outside; no source gives a line
+    from: [128.11, 36.69]
+    to: [127.58, 36.62]
+    points: 5
+    km: 52.1
+  - 'n': 84
+    kind: estimate
+    why: Daepyeong-ri, Duman-ri and Nonsan inside (040.10, 040.11, 040.13), Yuseong and the Gapcheon outside (040.75); no source gives a line
+    from: [127.402, 36.457]
+    to: [127.004, 36.1693]
+    points: 7
+    km: 54.7
+  - 'n': 85
+    kind: sourced
+    claim: '040.75'
+    feature: gapcheon
+    from: [127.4015, 36.4571]
+    to: [127.3377, 36.261]
+    points: 22
+    km: 30.7
+  - 'n': 86
+    kind: estimate
+    why: from the bridge on the Nonsan road (040.79) to south of Nonsan (040.10); no source gives a line
+    from: [127.3377, 36.261]
+    to: [127.004, 36.1693]
+    points: 4
+    km: 34.6
+  - 'n': 87
+    kind: estimate
+    why: 'the first miles of the roads from Daejeon to Okcheon and Geumsan (040.92, 040.93), Okcheon outside (040.95): the depth is inferred'
+    from: [127.402, 36.457]
+    to: [127.46, 36.23]
+    points: 5
+    km: 31.3
+  - 'n': 88
+    kind: estimate
+    why: 'Daejeon, Gunsan and Jeonju inside (040.99, 030.79, 030.80), Geumsan outside: the days of Gunsan and Jeonju are inferred; no source gives a line'
+    from: [127.46, 36.23]
+    to: [126.55, 35.715]
+    points: 7
+    km: 122.8
+  - 'n': 89
+    kind: estimate
+    why: Okcheon inside, left by the Americans on 21 July (040.98), Boeun and Yeongdong outside; no source gives a line
+    from: [127.402, 36.457]
+    to: [127.46, 36.23]
+    points: 4
+    km: 46.1
+  - 'n': 90
+    kind: estimate
+    why: 'Punggi and Yeongju inside: by Appleman the two divisions fight between Yeongju and Andong from 21 July (050.1, 050.3); no source gives a line'
+    from: [129.15, 37.25]
+    to: [128.4, 36.8]
+    points: 6
+    km: 100.8
+  - 'n': 91
+    kind: estimate
+    why: from the hills west of Yeongju to those east of Mungyeong; no source gives a line
+    from: [128.4, 36.8]
+    to: [128.25, 36.8]
+    points: 2
+    km: 13.4
+  - 'n': 92
+    kind: estimate
+    why: the mountains north of the pass of Gallyeong (040.51), Hwaryeongjang outside; no source gives a line
+    from: [128.11, 36.69]
+    to: [127.85, 36.585]
+    points: 3
+    km: 27.4
+  - 'n': 93
+    kind: estimate
+    why: >-
+      Boeun, the Okcheon road, Geumsan and Gwangju inside (050.40, 060.21, 030.81), Sangyong-ri, the Americans before Yeongdong, Mokpo, Boseong and Suncheon
+      outside (050.40, 050.30); no source gives a line
+    from: [127.85, 36.585]
+    to: [126.32, 35.21]
+    points: 16
+    km: 251.1
+  - 'n': 94
+    kind: estimate
+    why: the hills above Hamchang, where the southern 6th Division fights on 24 July (040.44); no source gives a line
+    from: [128.24, 36.64]
+    to: [128.05, 36.6]
+    points: 2
+    km: 17.5
+  - 'n': 95
+    kind: estimate
+    why: from the hills west of Yeongju to the divide of Mungyeong, wholly northern by 27 July (040.45); no source gives a line
+    from: [128.4, 36.8]
+    to: [128.24, 36.64]
+    points: 2
+    km: 22.8
+  - 'n': 96
+    kind: estimate
+    why: >-
+      ten miles west of Sangju (050.18), the hills north of Hwanggan (050.42), Yeongdong inside (050.34), No Gun Ri and Hwanggan outside, and the west side of
+      Anui (060.22), Hadong inside (060.3), Hoengcheon outside (060.6); no source gives a line
+    from: [128.05, 36.6]
+    to: [127.905, 34.95]
+    points: 14
+    km: 204.7
+  - 'n': 97
+    kind: estimate
+    why: between Yeongju and the north of Andong, where the northern history has its troops on 29 July (050.3); no source gives a line
+    from: [129.15, 37.25]
+    to: [128.24, 36.64]
+    points: 7
+    km: 126.2
+  - 'n': 98
+    kind: estimate
+    why: >-
+      eight miles west of Sangju (050.21), No Gun Ri, Hwanggan, Chirye, Geochang and Anui inside (050.58, 050.45, 050.66, 060.29, 060.22), Gimcheon and Sanje-ri
+      outside (060.28), and the road from Hadong to six miles south-west of Jinju (060.33); no source gives a line
+    from: [128.05, 36.6]
+    to: [127.905, 34.95]
+    points: 19
+    km: 218.9
+  - 'n': 99
+    kind: sourced
+    claim: '060.54'
+    feature: nakdong
+    from: [128.3064, 36.3606]
+    to: [128.4341, 35.3978]
+    points: 65
+    km: 149
+  - 'n': 100
+    kind: estimate
+    why: >-
+      Appleman, chapter 15: from the river about 10 miles north-east towards Uiseong, through that town and there east to Yeongdeok, with the southern corps at
+      Uiseong and Gunwi; another study has the line pass north of Uiseong. Yeongdeok is the corner (060.54), southern again from 2 August (040.71), and Andong
+      is inside (050.6); no source gives a line
+    from: [129.6, 36.45]
+    to: [128.3064, 36.3606]
+    points: 7
+    km: 118
+  - 'n': 101
+    kind: estimate
+    why: >-
+      the Nam of today from its mouth to just below Uiryeong, where Appleman, chapter 15, has the line from the coast meet the river, a few miles west of the
+      mouth: the 24th Division stands above the Nam (060.55)
+    from: [128.4341, 35.3978]
+    to: [128.297, 35.3138]
+    points: 53
+    km: 27.4
+  - 'n': 102
+    kind: estimate
+    why: >-
+      Appleman, chapter 15: from the Nam below Uiryeong to the coast just west of Jindong, Masan behind it (060.55). The Notch is outside (060.64), Jinju inside
+      (060.38): how far the line bends west round the Notch is inferred; no source gives a line
+    from: [128.297, 35.3138]
+    to: [128.46, 35.085]
+    points: 10
+    km: 35.1
+zones:
+  north-korea-1950:
+    lines: [1, 2]
+    edge_km: 2447
+    sourced_km: 631
+    estimated_km: 1817
+    other_km: 0
+    inside: {haeju: ok, cheorwon: ok, hwacheon: ok, inje: ok, pyongyang: ok}
+    outside: {kaesong: ok, ongjin: ok, chuncheon: ok, baengnyeong: ok}
+  south-korea-1950:
+    lines: [1, 3]
+    edge_km: 2260
+    sourced_km: 631
+    estimated_km: 1630
+    other_km: 0
+    inside: {kaesong: ok, ongjin: ok, yonan: ok, gorangpo: ok, chuncheon: ok, busan: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok}
+    outside: {haeju: ok, cheorwon: ok, hwacheon: ok, inje: ok}
+  north-occupied-1950-06-25:
+    lines: [9, 23, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+    cut_by: [25]
+    edge_km: 487
+    sourced_km: 242
+    estimated_km: 245
+    other_km: 0
+    inside: {yonan: ok, kaesong: ok, dongducheon: ok, pocheon: ok}
+    outside: {bupo: ok, munsan: ok, gorangpo: ok, uijeongbu: ok, chuncheon: ok, hongcheon: ok, gangneung: ok, uljin: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-06-27:
+    lines: [9, 23, 24, 28, 29, 30, 31, 32, 37, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+    cut_by: [38]
+    edge_km: 862
+    sourced_km: 403
+    estimated_km: 459
+    other_km: 0
+    inside: {ongjin: ok, bupo: ok, yonan: ok, kaesong: ok, dongducheon: ok, pocheon: ok, uijeongbu: ok, changdong: ok, bonguisan: ok, gangneung: ok, uljin: ok}
+    outside: {samcheok: ok, munsan: ok, gorangpo: ok, bongilcheon: ok, miari: ok, seoul: ok, chuncheon: ok, hongcheon: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-06-28:
+    lines: [9, 23, 24, 30, 31, 37, 40, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]
+    cut_by: [38]
+    edge_km: 866
+    sourced_km: 361
+    estimated_km: 426
+    other_km: 79
+    inside: {bupo: ok, kaesong: ok, seoul: ok, miari: ok, munsan: ok, gorangpo: ok, bongilcheon: ok, chuncheon: ok, gangneung: ok, uljin: ok}
+    outside: {gimpo: ok, gimpo-airfield: ok, yeongdeungpo: ok, gapyeong: ok, deokso: ok, yangsu-ri: ok, wonchang: ok, hongcheon: ok, daegwallyeong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-06-30:
+    lines: [9, 23, 24, 31, 44, 48, 50, 52, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+    edge_km: 953
+    sourced_km: 278
+    estimated_km: 572
+    other_km: 103
+    inside: {seoul: ok, gimpo: ok, gimpo-airfield: ok, gapyeong: ok, deokso: ok, yangsu-ri: ok, joan-ri: ok, gyeongan-ri: ok, habeoncheon-ri: ok, wonchang: ok, hongcheon: ok, daegwallyeong: ok, hajinbu: ok, uljin: ok}
+    outside: {yeongdeungpo: ok, noryangjin: ok, sinsa-ri: ok, incheon: ok, gimnyangjang: ok, hoengseong: ok, wonju: ok, samcheok: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-05:
+    lines: [4, 8, 9, 22, 23, 24, 65, 66]
+    edge_km: 1038
+    sourced_km: 168
+    estimated_km: 658
+    other_km: 212
+    inside: {yeongdeungpo: ok, noryangjin: ok, sinsa-ri: ok, siheung: ok, anyang: ok, incheon: ok, suwon: ok, osan-ridge: ok, gimnyangjang: ok, hoengseong: ok, wonju: ok, gangneung: ok, samcheok: ok, uljin: ok}
+    outside: {pyeonghae: ok, yeonghae: ok, osan: ok, anseong: ok, pyeongtaek: ok, eumseong: ok, chungju: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-06:
+    lines: [4, 9, 10, 11, 22, 23, 24, 65, 67, 68]
+    edge_km: 1048
+    sourced_km: 168
+    estimated_km: 668
+    other_km: 212
+    inside: {osan: ok, pyeongtaek: ok, anseong: ok, dongnak-ri: ok, jecheon: ok, uljin: ok}
+    outside: {pyeonghae: ok, cheonan: ok, jincheon: ok, eumseong: ok, chungju: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-08:
+    lines: [4, 9, 10, 11, 22, 23, 24, 65, 67, 69, 70]
+    edge_km: 1065
+    sourced_km: 168
+    estimated_km: 685
+    other_km: 212
+    inside: {cheonan: ok, jincheon: ok, chungju: ok}
+    outside: {jeonui: ok, jatgogae: ok, eumseong: ok, danyang: ok, pyeonghae: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-10:
+    lines: [4, 9, 10, 11, 22, 23, 24, 65, 70, 71, 72]
+    edge_km: 1072
+    sourced_km: 168
+    estimated_km: 692
+    other_km: 212
+    inside: {jeonui: ok, jatgogae: ok, eumseong: ok, danyang: ok}
+    outside: {jochiwon: ok, cheongju: ok, gongju: ok, yesan: ok, ihwaryeong: ok, punggi: ok, pyeonghae: ok, goesan: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-14:
+    lines: [4, 5, 9, 11, 12, 13, 22, 23, 24, 71, 73, 74, 75, 76, 77, 78, 79]
+    edge_km: 1387
+    sourced_km: 289
+    estimated_km: 884
+    other_km: 214
+    inside: {jochiwon: ok, cheongju: ok, yesan: ok, gongju: ok, samyo: ok, goesan: ok, yeonpung: ok, pyeonghae: ok, yeonghae: ok}
+    outside: {daepyeong-ri: ok, nonsan: ok, gunsan: ok, boeun: ok, ihwaryeong: ok, joryeong: ok, punggi: ok, yeongdeok: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-17:
+    lines: [4, 5, 6, 7, 9, 11, 12, 13, 22, 23, 24, 71, 74, 79, 80, 81, 82, 83, 84]
+    edge_km: 1374
+    sourced_km: 217
+    estimated_km: 944
+    other_km: 213
+    inside: {daepyeong-ri: ok, duman-ri: ok, nonsan: ok, ihwaryeong: ok, joryeong: ok, mungyeong: ok, yeongdeok: ok}
+    outside: {yuseong: ok, daejeon: ok, gunsan: ok, boeun: ok, hwaryeongjang: ok, hamchang: ok, ganggu: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-19:
+    lines: [4, 5, 6, 7, 9, 11, 12, 13, 22, 23, 24, 71, 74, 79, 80, 81, 82, 83, 85, 86]
+    edge_km: 1385
+    sourced_km: 247
+    estimated_km: 924
+    other_km: 214
+    inside: {yuseong: ok, nonsan: ok, yeongdeok: ok}
+    outside: {daejeon: ok, daejeon-airfield: ok, geumsan: ok, okcheon: ok, gunsan: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-20:
+    lines: [4, 5, 6, 7, 9, 11, 13, 14, 15, 22, 23, 24, 71, 74, 80, 81, 82, 83, 87, 88]
+    edge_km: 1456
+    sourced_km: 168
+    estimated_km: 1076
+    other_km: 212
+    inside: {daejeon: ok, daejeon-airfield: ok, gunsan: ok, jeonju: ok}
+    outside: {okcheon: ok, geumsan: ok, gwangju: ok, yeongdong: ok, boeun: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-21:
+    lines: [4, 5, 6, 7, 9, 11, 13, 14, 15, 22, 23, 24, 74, 80, 81, 83, 88, 89, 90, 91]
+    edge_km: 1478
+    sourced_km: 168
+    estimated_km: 1097
+    other_km: 213
+    inside: {okcheon: ok, punggi: ok, yeongju: ok}
+    outside: {yeongdong: ok, geumsan: ok, gwangju: ok, boeun: ok, hwaryeongjang: ok, sangju: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-23:
+    lines: [4, 5, 6, 7, 9, 11, 13, 15, 16, 17, 22, 23, 24, 80, 81, 90, 91, 92, 93]
+    edge_km: 1555
+    sourced_km: 168
+    estimated_km: 1174
+    other_km: 213
+    inside: {gwangju: ok, jeonju: ok, geumsan: ok, boeun: ok}
+    outside: {yeongdong: ok, americans-before-yeongdong: ok, sangyong-ri: ok, hwanggan: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hwaryeongjang: ok, sangju: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-26:
+    lines: [4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20, 22, 23, 24, 80, 90, 94, 95, 96]
+    edge_km: 1862
+    sourced_km: 168
+    estimated_km: 1481
+    other_km: 213
+    inside: {yeongdong: ok, sangyong-ri: ok, hwaryeongjang: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hadong: ok, mungyeong: ok}
+    outside: {no-gun-ri: ok, hwanggan: ok, sangju: ok, hamchang: ok, andong: ok, anui: ok, geochang: ok, jinju: ok, hoengcheon: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-07-29:
+    lines: [4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20, 22, 23, 24, 80, 94, 97, 98]
+    edge_km: 1878
+    sourced_km: 168
+    estimated_km: 1498
+    other_km: 212
+    inside: {anui: ok, geochang: ok, muju: ok, no-gun-ri: ok, hwanggan: ok, chirye: ok, hoengcheon: ok, hadong: ok}
+    outside: {jinju: ok, sanje-ri: ok, hapcheon: ok, gimcheon: ok, sangju: ok, hamchang: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+  north-occupied-1950-08-04:
+    lines: [4, 5, 6, 9, 11, 13, 15, 17, 18, 19, 21, 22, 23, 24, 99, 100, 101, 102]
+    edge_km: 1765
+    sourced_km: 317
+    estimated_km: 1236
+    other_km: 212
+    inside: {jinju: ok, hapcheon: ok, gimcheon: ok, hamchang: ok, sangju: ok, andong: ok, chirye: ok, geochang: ok, goseong: ok, uiryeong: ok}
+    outside: {masan: ok, notch: ok, jindong: ok, uiseong: ok, gunwi: ok, nakdong-east-bank: ok, daegu: ok, waegwan: ok, yeongdeok: ok, pohang: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+totals:
+  zones: 19
+  sourced_lines: 23
+  estimated_lines: 79
+  sourced_km: 2205
+  estimated_km: 8801

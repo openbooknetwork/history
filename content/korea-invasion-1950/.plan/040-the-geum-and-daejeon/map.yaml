@@ -1,0 +1,263 @@
+the-geum-line:
+  bbox: [126.95, 36.2, 127.6, 36.6]
+  zones: [south-korea-1950, north-occupied-1950-07-14]
+  routes:
+    - id: northern-4th-division-1950-geum
+      family: north-korea
+      stations: [Gongju, Samyo]
+      passage: "Appleman, South to the Naktong, North to the Yalu, ch. X, 'The N.K. 4th Division Crosses the Kum Below Kongju' and 'The 63d Field Artillery Battalion Overrun'"
+      basis: reconstruction
+      why: "Appleman has the crossing about two miles downstream of the American lookouts at Gongju and the guns near Samyo, three miles south of the river. The way between the two, round the west of the American infantry, is inferred from these ends."
+    - id: northern-3rd-division-1950-geum
+      family: north-korea
+      stations: [Daepyeong-ri, Duman-ri]
+      passage: "Appleman, South to the Naktong, North to the Yalu, ch. X, 'The N.K. 3d Division Crosses the Kum Against the 19th Infantry' and 'Roadblock Behind the 19th Infantry'"
+      basis: reconstruction
+      why: "Appleman has the troops of the road block cross below the bridge, west of the main road, pass south behind the American reserve and turn east to the road just south of Duman-ri. The line through the hills is inferred from this course."
+  markers:
+    gongju-crossing:
+      name: Gongju
+      what: "where the northern 4th Division crosses, about two miles downstream of the town's defenders; in the family north-korea"
+      note: "Northern troops cross in barges, morning of 14 July 1950"
+      basis: sourced
+    samyo-guns:
+      name: Samyo
+      what: "the guns of the 63rd Field Artillery Battalion, on a side road three miles south of the Geum; in the family usa"
+      note: "Ten American howitzers lost, afternoon of 14 July 1950"
+      basis: reconstruction
+      why: "Appleman gives the village and three miles south of the river. The point on the side road is inferred from that distance."
+    daepyeong-ri:
+      name: Daepyeong-ri
+      what: "the 19th Infantry's main position on the south bank, where the main road crosses; the road bridge is blown and shown cut. The battle card stands here, and this marker waits under it"
+      note: "Its road bridge is blown, 12 and 13 July 1950"
+      basis: sourced
+    geum-rail-bridge:
+      name: "Geum railway bridge"
+      what: "the bridge of the line from Seoul, eight miles due north of Daejeon and upstream of Daepyeong-ri; shown cut"
+      note: "Blown by American engineers, by 15 July 1950"
+      basis: sourced
+    hill-of-the-wounded:
+      name: "Duman-ri hill"
+      what: "where northern soldiers kill the wounded Americans and the chaplain Herman Felhoelter; east of the road, by the road block. The Wikipedia article on the killing gives 36.4285 N, 127.2950 E"
+      note: "Northern soldiers kill wounded men, night of 16 July 1950"
+      basis: reconstruction
+      why: "Appleman gives the mountain east of the road at the block. The point is that of the Wikipedia article, which adds that some local people place the killing above the next village."
+      rank: 2
+    daejeon-behind-the-geum:
+      name: Daejeon
+      what: "the city the river line covers, where the survivors gather; in the family usa"
+      note: "Survivors of the river line come in, 17 July 1950"
+      basis: sourced
+  unmarked:
+    Nonsan: "named in a clause for the northern troops who reach it on 15 July; the event turns on the two crossings"
+    Duman-ri: "the hill marker stands beside it and bears its name"
+    Korea: "the whole country, named only for the command"
+    "the Geum": "the river itself, seen on the map between the crossings; the bridges and crossings on it are marked"
+
+under-northern-rule:
+  bbox: [125.4, 34.2, 130.0, 38.6]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-07-14]
+  markers:
+    occupied-seoul:
+      name: Seoul
+      what: "the capital under northern rule; most of the people taken north lived in or around it; in the family north-korea"
+      note: "Under northern rule from 28 June 1950"
+      basis: sourced
+      rank: 2
+    yongsan-yard:
+      name: Yongsan
+      what: "the railway yard in Seoul that the B-29s bomb. It waits under the marker of Seoul at the opening view, so the text links it"
+      note: "American B-29s bomb the railway yard, 16 July 1950"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Korea: "part of the name of a history and an encyclopedia"
+    Inchon: "named only for the landing that ends northern rule, which belongs to a later story"
+
+the-passes-of-mungyeong:
+  bbox: [127.85, 36.5, 128.4, 36.9]
+  zones: [south-korea-1950, north-occupied-1950-07-14]
+  routes:
+    - id: northern-1st-division-1950-mungyeong
+      family: north-korea
+      stations: [Yeonpung, Ihwaryeong, Mungyeong, Hamchang]
+      passage: "Encyclopedia of Korean Culture, 'Battle of Ihwaryeong', the account of 13 to 16 July; Appleman, South to the Naktong, North to the Yalu, ch. XII, 'The U.S. 25th Division at Sangju'"
+      basis: reconstruction
+      why: "The encyclopedia gives the gathering at Yeonpung and the main attack on Mungyeong, and names the line by Mungyeong and Hamchang as the division's aim. Appleman has northern units come down near Hamchang by 27 July. The line follows the main road between them and ends short of Hamchang, which is still southern."
+  markers:
+    ihwaryeong:
+      name: Ihwaryeong
+      what: "the pass on the left of the southern line, held by the southern 2nd Regiment; the battle card stands here, and this marker waits under it; in the family south-korea"
+      note: "The first attack is thrown back, 14 July 1950"
+      basis: sourced
+    joryeong:
+      name: Joryeong
+      what: "the pass on the right of the southern line, held by the southern 19th Regiment and lost before the attack of 16 July; in the family south-korea"
+      note: "Lost before the full attack of 16 July 1950"
+      basis: sourced
+    yeonpung:
+      name: Yeonpung
+      what: "where the northern troops gather with their guns, below the passes on the north side; in the family north-korea"
+      note: "Northern troops gather here by 13 July 1950"
+      basis: sourced
+    mungyeong:
+      name: Mungyeong
+      what: "the town behind the passes, the aim of the full attack"
+      note: "Lost in the full attack of 16 July 1950"
+      basis: sourced
+    hamchang-road:
+      name: Hamchang
+      what: "the town where the road leaves the mountains for Sangju; the 6th Division fights in the hills above it"
+      note: "Seven northern tanks destroyed above it, 24 July 1950"
+      basis: sourced
+  unmarked:
+    Sangju: "the aim of the northern advance, south of the frame; the next page marks it"
+    Namho-ri: "the first stop of the southern retreat, a few kilometres south of Mungyeong; named in the text alone"
+    "the Sobaek mountains": "a range, seen in the relief"
+    Chuncheon: "named only for the division's earlier stand"
+    Chungju: "named only as the start of the road, north of the frame"
+    "the Nakdong": "named only as the valley beyond the mountains"
+
+the-ambushes-at-hwaryeongjang:
+  bbox: [127.7, 36.3, 128.25, 36.7]
+  zones: [south-korea-1950, north-occupied-1950-07-17]
+  routes:
+    - id: northern-15th-division-1950-hwaryeongjang
+      family: north-korea
+      stations: [the Gallyeong pass, Donggwan-ri, Sanggok-ri]
+      passage: "Encyclopedia of Korean Culture, 'Battle of Hwaryeongjang', the march of the 48th and 45th Regiments"
+      basis: reconstruction
+      why: "The encyclopedia has the first regiment stop at Sanggok-ri and the second struck at Donggwan-ri. The Korean Wikipedia article puts both on the road that comes over the Gallyeong pass from Goesan, which gives the order of the stations."
+    - id: southern-17th-regiment-1950-hwaryeongjang
+      family: south-korea
+      stations: [Hwaryeongjang, Bonghwangsan, Donggwan-ri]
+      passage: "Encyclopedia of Korean Culture, 'Battle of Hwaryeongjang', the march of the 2nd Battalion over the mountain"
+      basis: sourced
+    - id: southern-1st-division-1950-gallyeong
+      family: south-korea
+      stations: [Hwaryeongjang, the Gallyeong pass]
+      passage: "Encyclopedia of Korean Culture, 'Battle of Hwaryeongjang', the 1st Division from 22 July"
+      basis: reconstruction
+      why: "The encyclopedia has the division gather at Hwaryeongjang and one of its regiments attack near the pass. The way between is taken along the one road."
+  markers:
+    hwaryeongjang:
+      name: Hwaryeongjang
+      what: "the village where the roads from Boeun and Goesan to Sangju meet; the 17th Regiment gathers at its school; in the family south-korea"
+      note: "The 17th Regiment stops at its school, 17 July 1950"
+      basis: sourced
+    sanggok-ri:
+      name: Sanggok-ri
+      what: "the first ambush, of the northern 48th Regiment; the battle card stands here, and this marker waits under it; in the family south-korea"
+      note: "The first ambush, 17 and 18 July 1950"
+      basis: sourced
+    donggwan-ri:
+      name: Donggwan-ri
+      what: "the second ambush, of the northern 45th Regiment; in the family south-korea"
+      note: "The second ambush, 20 or 21 July 1950"
+      basis: sourced
+    gallyeong-pass:
+      name: "the Gallyeong pass"
+      what: "the pass north of the ambushes, where the southern 11th Regiment attacks"
+      note: "The southern 1st Division attacks, 23 and 24 July 1950"
+      basis: sourced
+    road-to-sangju:
+      name: Sangju
+      what: "the crossroads town the northern division is sent to take, still southern at the end of the page; in the family south-korea"
+      note: "The town the northern division was sent to take"
+      basis: sourced
+  unmarked:
+    Boeun: "named only for the road that comes from it"
+    Goesan: "named only for the road that comes from it, north of the frame"
+    Hamchang: "named only as where the 17th Regiment was going"
+    Bonghwangsan: "a station of the southern route; the text passes over it with the battalion"
+    Mungyeong: "named only for the southern troops who hold it, on the page before"
+    Jangja-dong: "the second place of the fighting of 23 to 25 July; the pass stands for it"
+
+the-coast-road-at-yeongdeok:
+  bbox: [129.0, 35.9, 129.85, 36.8]
+  zones: [south-korea-1950, north-occupied-1950-07-17]
+  routes:
+    - id: northern-5th-division-1950-yeongdeok
+      family: north-korea
+      stations: [Pyeonghae, Yeonghae, Yeongdeok]
+      passage: "Appleman, South to the Naktong, North to the Yalu, ch. VIII, the division at Pyeonghae, and ch. XII, 'Yongdok and the East Coastal Corridor'"
+      basis: sourced
+  markers:
+    yeongdeok-front:
+      name: Yeongdeok
+      what: "the town that changes hands; the battle card stands here, and this marker waits under it"
+      note: "Taken and retaken, 17 July to 2 August 1950"
+      basis: sourced
+    hill-181:
+      name: "Hill 181"
+      what: "the hill at the southern edge of the town"
+      note: "Often changed hands several times in one day"
+      basis: reconstruction
+      why: "Appleman puts it at the southern outskirts of Yeongdeok, north of the Osipcheon. The point is inferred from that."
+      rank: 1
+    ganggu:
+      name: Ganggu
+      what: "the harbour south of Yeongdeok where the southern 3rd Division has its command post; in the family south-korea"
+      note: "Command post of the southern 3rd Division"
+      basis: sourced
+    warships-off-yeongdeok:
+      name: "Yeongdeok warships"
+      what: "the American cruiser Juneau, four American destroyers and the British cruiser Belfast; in the family usa"
+      note: "American and British guns fire on the coast, July 1950"
+      basis: reconstruction
+      why: "Appleman names the ships and gives no station. The icon stands on the sea off the town, in range of the road, inferred from their fire on it."
+    yeonil-airfield:
+      name: "Ocheon airfield"
+      what: "the airfield south of Pohang from which American fighters fly in support; Yonil in Appleman; in the family usa"
+      note: "American fighters fly from here, July 1950"
+      basis: sourced
+  unmarked:
+    Pyeonghae: "a station of the northern route, passed before the page opens"
+    Yeonghae: "a station of the northern route, passed before the page opens"
+    Busan: "named only as the end of the road"
+    Pohang: "the port the road leads to; the airfield south of it is marked"
+    "the Osipcheon": "a small river, named for the road that starts south of it"
+
+one-more-day-at-daejeon:
+  bbox: [127.2, 36.03, 127.7, 36.45]
+  zones: [south-korea-1950, north-occupied-1950-07-17]
+  markers:
+    daejeon-city:
+      name: Daejeon
+      what: "the city Dean is asked to hold; the battle card stands here, and this marker waits under it; in the family usa"
+      note: "Walker asks Dean to hold it longer, 18 July 1950"
+      basis: sourced
+      rank: 2
+    yuseong:
+      name: Yuseong
+      what: "the village on the Seoul road beyond the Gapcheon, with one American company in front of the line; in the family usa"
+      note: "One American company stands here, 18 July 1950"
+      basis: sourced
+    daejeon-airstrip:
+      name: "Daejeon airfield"
+      what: "the airstrip two miles north-west of the city, with the command post and the guns of the 34th Infantry; in the family usa"
+      note: "Walker flies in before noon, 18 July 1950"
+      basis: sourced
+      rank: 1
+    gapcheon-bridge:
+      name: "Gapcheon bridge"
+      what: "the bridge on the Nonsan road, three miles south-west of the city, at the south end of the line; in the family usa"
+      note: "South end of the American line, 18 July 1950"
+      basis: sourced
+    okcheon-position:
+      name: Okcheon
+      what: "the 21st Infantry stands on the main road between here and Daejeon; in the family usa"
+      note: "The 21st Infantry guards the road behind the city"
+      basis: sourced
+    geumsan-road:
+      name: Geumsan
+      what: "where the division's scouts watched the road from the south until they were called away; in the family usa"
+      note: "The scouts who watched here are called away, 18 July 1950"
+      basis: sourced
+  unmarked:
+    Nonsan: "named only for the road that comes from it, west of the frame"
+    Seoul: "named only for the main road"
+    Busan: "named only for the main road"
+    "the Geum": "the line lost on the page of the river, north of the city"
+    "the Gapcheon": "a small river; its bridge is marked"
+    Pohang: "where the 1st Cavalry Division lands, far to the east of the frame"

@@ -1,0 +1,20 @@
+lnglat: [127.4414, 36.8548]
+name: "Battle of Jincheon"
+date: "8 – 11 July 1950"
+result: "Northern victory: the southern division withdraws towards Cheongju"
+source: https://ko.wikipedia.org/wiki/진천_전투
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Kim Seok-won"]
+    strength: "The Capital Division*"
+    casualties: "28 killed and 135 wounded, for the whole battle to 13 July*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Choe Hyon"]
+    strength: "The 2nd Division*"
+    casualties: "550 killed, by the southern division's claim, for the whole battle to 13 July*"

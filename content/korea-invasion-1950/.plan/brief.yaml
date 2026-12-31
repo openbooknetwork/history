@@ -1,0 +1,149 @@
+form: 2
+max_pages: 50
+sections:
+- number: "010"
+  id: across-the-parallel
+  years: "25 June 1950 – 30 June 1950"
+  first: "1950-06-25"
+  last: "1950-06-25"
+  pages: 8
+  battles:
+  - id: ongjin-1950
+    name: "The invasion begins on the Ongjin peninsula"
+    when: "1950-06-25"
+    phases: false
+  - id: kaesong-munsan-1950
+    name: "Kaesong falls and the Imjin is defended"
+    when: "1950-06-25"
+    phases: false
+  - id: uijeongbu-1950
+    name: "The Uijeongbu corridor"
+    when: "1950-06-25"
+    phases: false
+  - id: east-coast-1950
+    name: "Landings and retreat on the east coast"
+    when: "1950-06-25"
+    phases: false
+  - id: chuncheon-1950
+    name: "The defence of Chuncheon and Hongcheon"
+    when: "1950-06-25"
+    phases: true
+    phase_pages: 3
+    phase_days: ["1950-06-25", "1950-06-27", "1950-06-27"]
+- number: "020"
+  id: seoul-and-the-han
+  years: "27 June 1950 – 3 July 1950"
+  first: "1950-06-27"
+  last: "1950-07-01"
+  pages: 7
+  battles:
+  - id: seoul-1950
+    name: "The fall of Seoul"
+    when: "1950-06-27"
+    phases: true
+    phase_pages: 2
+    phase_days: ["1950-06-27", "1950-06-28"]
+  - id: han-river-line-1950
+    name: "The line on the Han"
+    when: "1950-07-01"
+    phases: false
+- number: "030"
+  id: the-first-americans
+  years: "5 July 1950 – 25 July 1950"
+  first: "1950-07-05"
+  last: "1950-07-11"
+  pages: 10
+  battles:
+  - id: osan-1950
+    name: "Task Force Smith at Osan"
+    when: "1950-07-05"
+    phases: true
+    phase_pages: 3
+    phase_days: ["1950-07-05", "1950-07-05", "1950-07-05"]
+  - id: cheonan-1950
+    name: "Pyeongtaek and Cheonan"
+    when: "1950-07-06"
+    phases: false
+  - id: dongnak-ri-1950
+    name: "The ambush at Dongnak-ri"
+    when: "1950-07-06"
+    phases: false
+  - id: jincheon-1950
+    name: "Jincheon"
+    when: "1950-07-08"
+    phases: false
+  - id: jochiwon-1950
+    name: "Jeonui and Jochiwon"
+    when: "1950-07-10"
+    phases: false
+- number: "040"
+  id: the-geum-and-daejeon
+  years: "14 July 1950 – 2 August 1950"
+  first: "1950-07-14"
+  last: "1950-07-18"
+  pages: 9
+  battles:
+  - id: geum-river-1950
+    name: "The Geum river line"
+    when: "1950-07-14"
+    phases: false
+  - id: mungyeong-1950
+    name: "The passes of Mungyeong"
+    when: "1950-07-14"
+    phases: false
+  - id: hwaryeongjang-1950
+    name: "The ambushes at Hwaryeongjang"
+    when: "1950-07-17"
+    phases: false
+  - id: yeongdeok-1950
+    name: "The battle for Yeongdeok"
+    when: "1950-07-17"
+    phases: false
+  - id: daejeon-1950
+    name: "The battle of Daejeon"
+    when: "1950-07-18"
+    phases: true
+    phase_pages: 3
+    phase_days: ["1950-07-19", "1950-07-20", "1950-07-20"]
+- number: "050"
+  id: the-mountain-roads
+  years: "21 July 1950 – 1 August 1950"
+  first: "1950-07-21"
+  last: "1950-07-26"
+  pages: 5
+  battles:
+  - id: andong-1950
+    name: "The road to Andong"
+    when: "1950-07-21"
+    phases: false
+  - id: sangju-1950
+    name: "The road to Sangju"
+    when: "1950-07-22"
+    phases: false
+  - id: yeongdong-1950
+    name: "Yeongdong"
+    when: "1950-07-23"
+    phases: false
+  - id: hwanggan-1950
+    name: "The road to Hwanggan"
+    when: "1950-07-24"
+    phases: false
+- number: "060"
+  id: behind-the-nakdong
+  years: "27 July 1950 – 4 August 1950"
+  first: "1950-07-27"
+  last: "1950-08-02"
+  pages: 4
+  battles:
+  - id: hadong-1950
+    name: "The ambush at Hadong"
+    when: "1950-07-27"
+    phases: false
+  - id: geochang-1950
+    name: "Geochang"
+    when: "1950-07-29"
+    phases: false
+  - id: jinju-1950
+    name: "The fall of Jinju"
+    when: "1950-07-29"
+    phases: false

@@ -1,0 +1,41 @@
+agent: story-auditor
+task: audit-story
+round: 2
+fixed: {}
+sent_back: {}
+read_this_round:
+  - "texts 020, seoul-in-danger: the changed sentences and the note agree with claim 020.11 and First_Battle_of_Seoul.wiki, lines 91 and 95. Changdong lies in the northern zone of the page's map, Miari in the southern."
+  - "texts 050, yeongdong, and texts 060, hadong and geochang: the wording changes of revise-wording-a92e70e3, round 1, made after round 1 of this audit, agree with Appleman, chapters 4 and 13."
+  - "Every other producer stands at the fingerprint round 1 left, and was not read again."
+earlier_rounds:
+  - "round 1 fixed one fault, in maps 030, task-force-smith: the note of the marker osan counted in miles. It now reads 'About 5 km behind the American ridge, 5 July 1950' (claim 030.6)."
+plan_faults_ruled:
+  - "seoul-in-danger, the northern army at the foot of the last hills: put right in claim 020.11, text.yaml and the page."
+  - "Rivers undrawn on the pages that are no battle plan, most of all han-bridges: left to the user by the overseer's ruling in decisions.md."
+  - "The card of Chuncheon names no northern commander: left open by the overseer's ruling in decisions.md."
+plan_faults: []
+unresolved:
+  - {page: war-at-ongjin, question: "The day of Kim Il Sung's broadcast, 25 or 26 June, and how many men left Ongjin by ship."}
+  - {page: kaesong-and-the-imjin, question: "Why the Imjin bridge was not blown, and how long the 1st Division held on the river."}
+  - {page: chuncheon-the-soyang-crossed, question: "The day Chuncheon was lost, 27 or 28 June."}
+  - {page: seoul-falls, question: "The hour the centre of Seoul fell, and the fate of the men on Namsan."}
+  - {page: han-bridges, question: "Who gave the order, how many died and how many of them were civilians."}
+  - {page: killings-behind-the-armies, question: "The dead of the hospital and of the Bodo League, and who ordered the killing of the league's members."}
+  - {page: dongnak-ri, question: "The day of the attack, and which battalion opened it."}
+  - {page: jincheon, question: "The day the town was lost, 8 or 11 July."}
+  - {page: jochiwon, question: "Whether the 21st Infantry won any time."}
+  - {page: sannae, question: "The days of the killings and the number of the dead."}
+  - {page: the-geum-line, question: "The night and the number of the wounded killed near Duman-ri."}
+  - {page: under-northern-rule, question: "How harsh northern rule was, and how many were taken north or forced into the northern army."}
+  - {page: the-ambushes-at-hwaryeongjang, question: "The day of the second ambush and the end of the battle."}
+  - {page: the-coast-road-at-yeongdeok, question: "The days on which the town changed hands, and who held it on 3 August."}
+  - {page: daejeon-the-road-to-okcheon, question: "The hour of the fall, and the losses of both sides."}
+  - {page: the-road-to-andong, question: "The day Yeongju was lost."}
+  - {page: the-road-to-sangju, question: "How well the 24th Infantry fought, and its losses."}
+  - {page: no-gun-ri, question: "Whether there was an order or an air attack, how long the firing lasted and how many died."}
+  - {page: behind-the-nakdong, question: "Whether the bridge at Tuksong-dong is the Goryeong bridge."}
+build: "The tool placeholders prints ok, with 64 image placeholders waiting. The story builds without --strict, as the dispatch asks. The strict build was not run."
+captures: "This round: seoul-in-danger, yeongdong, hadong and geochang at 390 by 780 in the dark theme, and seoul-in-danger, yeongdong and geochang in the light. All were opened. Each capture shows the opening view of the map; the texts were read in their files."
+unclear:
+  - "The dispatch says that one text changed. Winslow's context also lists changes on yeongdong, hadong and geochang since round 1: they were read too."
+  - "Port 8791 was held by the server of another agent, on .cache/audit/korea-invasion-1950-030/site. The first captures showed that older build and were thrown away. A fixed port gives no error in the capture: the tool or the task's file could say to compare the served page with the build."

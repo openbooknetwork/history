@@ -1,0 +1,19 @@
+agent: reader
+task: read-story
+round: 5
+read_again: [seoul-in-danger, seoul-hills-of-miari]
+settled:
+  - "texts 020, seoul-in-danger: the new last paragraph halts the northern army for a time at Changdong, which the page now places between Uijeongbu and Seoul. It gives nothing away and leads into the evening at Miari on the next page."
+fixed: {}
+sent_back: {}
+earlier_rounds:
+  fixed: {texts 010: 1, texts 030: 1, texts 040: 2, texts 050: 1, texts 060: 1}
+  sent_back: {maps 030: 1, battle 010 chuncheon-1950: 1, texts 030: 1}
+passed_on: []
+plan_faults: []
+plan_faults_ruled:
+  - "down-the-west-coast keeps its place and takes the stage of 10 July (decisions.md)."
+  - "han-bridges keeps its place after seoul-falls (decisions.md)."
+process_faults:
+  - "Met in round 2, for the second time: port 8791 was held by the server of another agent, and the first captures of that round came from it. Proposed: the task file has the reader ask the system for a free port, and an agent stops its server before it ends."
+  - "Met in round 2, for the second time: read_story.md allows the cut of a spoiler clause as a wording fix, but a cut that drops a name counts as a change of fact, so it goes back to the producer and costs a round."

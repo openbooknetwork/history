@@ -1,0 +1,76 @@
+- id: war-at-ongjin
+  title: "Guns at Ongjin"
+  date: "25–26 June 1950"
+  when: "1950-06-25"
+  until: "1950-06-26"
+  tells: "The northern divisions stand along the whole 38th parallel. Before dawn on 25 June their guns open fire on the Ongjin peninsula, and infantry breaks through the southern 17th Regiment. The sea cuts the peninsula off from the rest of the south, so ships take off what is left of the regiment the next day. The official North Korean history says that the south attacked first."
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.11", "010.12", "010.13", "010.14", "010.15", "010.16", "010.45"]
+  markers: [ongjin, bupo, haeju, cheorwon, hwacheon, inje]
+  battles:
+    - { id: ongjin-1950, phases: false }
+- id: kaesong-and-the-imjin
+  title: "Kaesong and the Imjin"
+  date: "25–28 June 1950"
+  when: "1950-06-25"
+  until: "1950-06-28"
+  tells: "Northern soldiers arrive by train inside Kaesong, behind its defenders, and the town is lost by mid-morning on 25 June. The southern 1st Division falls back on the Imjin near Munsan and fails to blow the bridge. It fights on near the river for nearly three days, until it is outflanked and has to withdraw towards the Han."
+  rests_on: ["010.1", "010.4", "010.5", "010.6", "010.17", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29"]
+  markers: [kaesong, songaksan, imjin-bridge, munsan, gorangpo]
+  battles:
+    - { id: kaesong-munsan-1950, phases: false }
+- id: uijeongbu-corridor
+  title: "The Roads to Uijeongbu"
+  date: "25–26 June 1950"
+  when: "1950-06-25"
+  until: "1950-06-26"
+  tells: "The main blow: two northern divisions, each with about forty tanks, come down the roads through Dongducheon and Pocheon, which meet at Uijeongbu. A southern counterattack on the morning of 26 June gains ground on the western road only. The tanks come through on the eastern one, and Uijeongbu is lost by evening."
+  rests_on: ["010.3", "010.4", "010.5", "010.6", "010.30", "010.31", "010.32", "010.33", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43"]
+  markers: [dongducheon, pocheon, uijeongbu]
+  battles:
+    - { id: uijeongbu-1950, phases: false }
+- id: east-coast-landings
+  title: "Landings on the East Coast"
+  date: "25–28 June 1950"
+  when: "1950-06-25"
+  until: "1950-06-28"
+  tells: "Guerrillas and troops land from small boats near Samcheok and Gangneung, behind the southern 8th Division, while a northern division comes down the coast road. The 8th Division withdraws inland over the mountains with its guns and lorries from 27 and 28 June. In a line: off Busan a southern patrol ship sinks a transport with some 600 armed men."
+  rests_on: ["010.4", "010.5", "010.6", "010.74", "010.75", "010.76", "010.77", "010.78", "010.79", "010.80", "010.81", "010.82", "010.83", "010.84", "010.85", "010.87", "010.88", "010.89"]
+  markers: [gangneung, samcheok, jeongdongjin, imwonjin, daegwallyeong]
+  battles:
+    - { id: east-coast-1950, phases: false }
+- id: chuncheon-and-hongcheon
+  title: "The Defence of Chuncheon"
+  date: "25 June 1950"
+  when: "1950-06-25"
+  tells: "The northern II Corps is to take Chuncheon and Hongcheon on the first day and then turn west towards Suwon, behind the southern army. In its way stands the southern 6th Division, with one regiment before Chuncheon, one before Hongcheon and one in reserve at Wonju. Its positions are fully manned on 25 June."
+  rests_on: ["010.4", "010.5", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50"]
+  markers: [chuncheon, hongcheon, wonju-reserve, hwacheon, inje]
+  battles:
+    - { id: chuncheon-1950, phases: true }
+- id: chuncheon-the-open-fields
+  title: "Chuncheon: The Open Fields"
+  date: "25–26 June 1950"
+  when: "1950-06-25"
+  until: "1950-06-26"
+  tells: "The northern 2nd Division attacks over open fields north of Chuncheon, with self-propelled guns in front. Southern artillery stops it short of the Soyang, and the 7th Regiment strikes back at Oksanpo. The northern corps turns part of its other division from the Hongcheon road to Chuncheon. On the second afternoon the southern troops go back behind the river."
+  phase_of: chuncheon-1950
+  markers: []
+  battles: []
+- id: chuncheon-the-soyang-crossed
+  title: "Chuncheon: The Soyang Crossed"
+  date: "27–28 June 1950"
+  when: "1950-06-27"
+  until: "1950-06-28"
+  tells: "At dawn on 27 June northern troops wade the Soyang and attack over its bridge. By noon they have Bonguisan, the hill above the town. The front near Seoul has broken, so the southern 6th Division gives up Chuncheon and moves its weight to Hongcheon. One battalion blocks the Wonchang pass on the road between the two towns. The day the town is lost is disputed: the southern regiment is ordered out on 27 June in one account, and the northern troops enter on the morning of 28 June in the other. The northern 2nd Division then turns west by Gapyeong."
+  phase_of: chuncheon-1950
+  markers: []
+  battles: []
+- id: chuncheon-the-passes-to-hongcheon
+  title: "Chuncheon: The Passes to Hongcheon"
+  date: "27–30 June 1950"
+  when: "1950-06-27"
+  until: "1950-06-30"
+  tells: "From the morning of 27 June the northern 12th Division presses the southern 2nd Regiment hard north of Hongcheon, and the 19th Regiment is moved from Chuncheon to help it. At the Malgogae pass their anti-tank parties destroy some ten self-propelled guns, on a day the sources do not give. The battalion at the Wonchang pass holds until about noon on 29 June. The northern troops take Hongcheon on 30 June, days late for their turn towards Suwon, and the southern 6th Division withdraws in good order. By reports the northern 2nd Division has lost more than 40 per cent of its men at Chuncheon."
+  phase_of: chuncheon-1950
+  markers: []
+  battles: []

@@ -1,0 +1,125 @@
+id: seoul-1950
+name: "Fall of Seoul"
+date: "27–28 June 1950"
+sources:
+  - file: ".references/koreanwaronline.com-history-Appleman-Chapter3.txt"
+    gives: "Appleman, chapter 3, \"The Fall of Seoul\": the first northern troops at the edge of the city and thrown back, the tank at the palace, the night in which the line holds, the attack of the morning, the street fighting, the company on Namsan, the hours of the 3rd and 4th Divisions, the northern losses"
+    claims: ["020.1", "020.14", "020.17", "020.19", "020.20", "020.21", "020.22", "020.23", "020.24", "020.25"]
+  - file: ".wikipedia/미아리_전투.wiki"
+    gives: "the southern order of battle from Miari to Hoegi-dong, hill by hill; it cites almost nothing"
+    claims: ["020.12", "020.18"]
+  - file: ".wikipedia/First_Battle_of_Seoul.wiki"
+    gives: "the line and its two halves, the attacks by the hour, the breakthrough at the Miari pass, the fighting in the city; its account of Miari cites the South Korean official history"
+    claims: ["020.12", "020.14", "020.17", "020.18", "020.19", "020.20", "020.21", "020.22"]
+  - file: ".references/encykorea.aks.ac.kr-Article-E0060951.txt"
+    gives: "the tanks that go round by Cheongnyangni and break in at Hongneung"
+    claims: ["020.19"]
+  - file: ".references/web.archive.org-120328-https-www.imhc.mil.kr-user-imhc-upload-pblictn-PBLICTNEBOOK-201401080329167360.txt"
+    gives: "South Korean official history, volume 3: the hour at which the centre falls, and full control only around midnight"
+    claims: ["020.23", "020.24"]
+  - file: ".references/archive.org-download-HistoryOfTheJustFatherlandLiberationWarOfHteKoreanPeople-KoreanWar-djvu.txt.txt"
+    gives: "the official North Korean history: the hour at which the city falls"
+    claims: ["020.23"]
+ground:
+  field: >-
+    The hills at the northern edge of Seoul. The last southern line runs from Miari in the west to Hoegi-dong in the
+    Korean article, or Hwigyeong-dong in the English one, in the east (020.12, 020.18). The main road from Uijeongbu
+    to Seoul comes over the Miari pass and is in the western half (020.12). Hill 132 stands at the pass, Hill 164 east
+    of it, Hill 154 at Hoegi-dong, and a hill without a name south of the Jungnang bridge (020.18). The eastern end
+    rests on the Jungnang, a stream that runs south to the Han (reconstruction, from the hill at its bridge and the
+    course of the stream today). Behind the line lie Donam, with the reserve (020.18), then the Changdeok palace and
+    the centre, and Namsan inside the city (020.19, 020.22). Cheongnyangni and Hongneung lie south of Hoegi-dong, on
+    the way into the city from the east (their places of today). The claims give heights and quarters and no
+    coordinates, so the place of each hill is a reconstruction from the quarter that names it, and Hill 103 has no
+    quarter at all: the post on it goes in the western half, which the commander of the 5th Division held (020.12), and
+    no file says more of its place. The story.tools.ground box 126.93,37.50,127.13,37.67 with --osm found the Jungnang (18.9 km) and
+    the Han (22.8 km); both are in battles/seoul-1950-ground.geojson, in their courses of today.
+  facing: >-
+    The southern line faces north, towards Uijeongbu, and at its eastern end north-east over the Jungnang
+    (reconstruction, from the road the attack comes down and the hill at the bridge). The northern army faces south,
+    towards the city.
+  front: >-
+    No source measures it. The places of today give about 3 km in a straight line from the Miari pass to Hoegi-dong,
+    the two ends that the Korean article names (020.12, 020.18)
+  water: true
+  basis: sourced
+sides:
+  # Each side from west to east; what stands behind the line or inside the city comes last.
+  - name: "North Korea"
+    family: north-korea
+    units:
+      - { id: lead-troops, type: "infantry, cavalry and tanks", strength: "10 tanks and a cavalry unit in the South Korean account; Appleman gives no number", claim: "020.17" }
+      - { id: miari-tanks, type: "tanks with infantry", strength: unknown, claim: "020.19" }
+      - { id: hongneung-tanks, type: tanks, strength: unknown, claim: "020.19" }
+      - { id: palace-tank, type: "a tank with infantry", strength: "one tank and a platoon (Appleman)", claim: "020.19" }
+      - { id: fourth-division, type: infantry, commander: "Lee Kwon-mu", strength: unknown, claim: "020.24" }
+      - { id: third-division, type: infantry, commander: "Lee Yong-ho", strength: unknown, claim: "020.24" }
+  - name: "South Korea"
+    family: south-korea
+    units:
+      - { id: fifth-division-post, type: "command post", strength: unknown, claim: "020.18" }
+      - { id: fifteenth-regiment-battalion, type: infantry, strength: "one battalion, its men not counted", claim: "020.18" }
+      - { id: seventh-division-post, type: "command post", commander: "Yu Jae-hung", strength: unknown, claim: "020.18" }
+      - { id: eighth-regiment-battalion, type: infantry, strength: "one battalion, its men not counted", claim: "020.18" }
+      - { id: sixteenth-regiment, type: "infantry, in reserve", strength: unknown, claim: "020.18" }
+      - { id: street-groups, type: "infantry, in small groups", strength: unknown, claim: "020.21" }
+      - { id: namsan-company, type: infantry, strength: "about a company (Appleman)", claim: "020.22" }
+phases:
+  - page: seoul-hills-of-miari
+    title: "The Hills of Miari"
+    opens: >-
+      The evening of 27 June, in heavy rain. The southern line is manned, by the two articles that place it (020.18):
+      the post of the 5th Division on Hill 103, a battalion of the 15th Regiment on Hill 132 at the Miari pass, the
+      post of the 7th Division on Hill 164 east of the pass, a battalion of the 8th Regiment on Hill 154 at Hoegi-dong
+      and on a hill south of the Jungnang bridge, and the 16th Regiment in reserve at Donam. The northern lead troops
+      come down the road from Uijeongbu and are north of the pass. The 3rd and 4th Divisions are behind them on that
+      road (reconstruction: both were in Uijeongbu the evening before, 020.1, and both are in Seoul the next day,
+      020.24); how they are placed beside each other is not given.
+    moves:
+      - { unit: lead-troops, does: "reach the edge of the city at Miari and attack, at about 19.00 in the South Korean account and about 19.30 in the American official history", basis: sourced, claim: "020.17" }
+      - { unit: fifteenth-regiment-battalion, does: "fires on them from the pass and holds its hill", basis: reconstruction, why: "020.17 has heavy fire stop the attack and names no unit; this battalion stands at the pass the road comes over (020.18)" }
+      - { unit: lead-troops, does: "fall back from the edge of the city", basis: sourced, claim: "020.17" }
+      - { unit: palace-tank, does: "is at the Changdeok palace, inside the city, at about 23.00, by the American official history; its way there is not given", basis: sourced, claim: "020.19" }
+      - { unit: miari-tanks, does: "come again with infantry around midnight and cross the Miari pass at about 1.00 on 28 June", basis: sourced, claim: "020.19" }
+      - { unit: hongneung-tanks, does: "go round by Cheongnyangni and break in at Hongneung at about 2.00, by the Encyclopedia of Korean Culture, which has no southern troops there", basis: sourced, claim: "020.19" }
+      - { unit: fifteenth-regiment-battalion, does: "still holds on the hills with the tanks past it", basis: reconstruction, why: "020.19 and 020.20 have troops on the hills hold through the night and name no unit; this one stands at the pass (020.18)" }
+    decides: >-
+      A few northern tanks are inside Seoul before the line is broken. The infantry is still held at the edge of the
+      city as the night ends (020.20). The sources do not agree on the way the first tanks took, by the pass or round
+      by Cheongnyangni, nor on the hour.
+  - page: seoul-falls
+    title: "Seoul Falls"
+    opens: >-
+      The morning of 28 June. The southern troops are still on the hills from Miari to Hoegi-dong, where the first phase
+      left them (020.18, 020.20), with the 16th Regiment behind them at Donam. The first northern tanks are in the city
+      (020.19). The 3rd and 4th Divisions stand north of the line (reconstruction: the morning's attack comes from
+      there, 020.21). About a company of southern soldiers is in the city, at Namsan (020.22).
+    moves:
+      - { unit: third-division, does: "attacks the line at the edge of the city", basis: reconstruction, why: "020.21 has the northern attack of the morning break the line and names no division; 020.23 has the 3rd enter the centre" }
+      - { unit: fourth-division, does: "attacks beside it", basis: reconstruction, why: "020.24 has both divisions complete the occupation that afternoon; which side of the road each took is not given" }
+      - { unit: fifteenth-regiment-battalion, does: "gives way and leaves the hills", basis: reconstruction, why: "020.21 has the whole line give way in the morning and names no unit" }
+      - { unit: eighth-regiment-battalion, does: "leaves the hills at Hoegi-dong", basis: reconstruction, why: "020.21 has the whole line give way in the morning; both articles have this battalion go back when its ammunition runs out, and no claim gives the hour" }
+      - { unit: street-groups, does: "fight in the streets, each on its own", basis: sourced, claim: "020.21" }
+      - { unit: third-division, does: "enters the centre: the city falls at 11.30 in the official North Korean history and the South Korean one, and the American official history has the division there in the early afternoon", basis: sourced, claim: "020.23" }
+      - { unit: namsan-company, does: "digs in on Namsan and holds out all day", basis: sourced, claim: "020.22" }
+      - { unit: fourth-division, does: "completes the occupation of the city with the 3rd in the afternoon; the South Korean official history has full control only around midnight", basis: sourced, claim: "020.24" }
+    decides: >-
+      Seoul is in northern hands from 28 June (020.24). The drive on the city since 25 June has cost the 3rd and 4th
+      Divisions about 1,500 men (020.25). What becomes of the company on Namsan is disputed: killed to the last man, or
+      survivors who go on as guerrillas (020.22).
+card:
+  site: "Miari, at the northern edge of Seoul"
+  sides:
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+      strength: "The 3rd and 4th Divisions, with tanks (Appleman)"
+      strength_claims: ["020.1", "020.24"]
+      casualties: "About 1,500 in the two divisions, 25 to 28 June (Appleman)"
+      casualties_claims: ["020.25"]
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Chae Byong-duk", "Yu Jae-hung"]
+      strength: "Parts of several broken divisions (Appleman)"
+      strength_claims: ["020.14"]
+  outcome: "Northern victory; Seoul falls on 28 June"

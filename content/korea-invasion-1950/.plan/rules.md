@@ -21,7 +21,8 @@ The rules every agent of this story follows, beyond `agents/`.
   - the days of the killings at Sannae: the page has July alone, and says that the days are not known;
   - the day of the ambush at Dongnak-ri: the page starts on 6 July, and says that the sources have 5 to 7 July;
   - the days of the fighting at Jincheon, and the end of the battle at Hwaryeongjang;
-  - the number of people taken north: tens of thousands, and North Korea says that they went of their own will.
+  - the number of people taken north: tens of thousands. No page gives North Korea's answer on them: no source read has it
+    for the people taken in 1950.
 - **The northern claim that the south attacked first is told once, on the first page,** as the claim of the official
   North Korean history. No page takes it for a fact.
 - **A side's claim of the other side's losses is told as a claim,** or left out. A northern loss that rests on what

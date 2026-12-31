@@ -1,1 +1,2 @@
 - No rule or check says how a page title is capitalised: two of six section coordinators wrote sentence case, and the editor passed both styles.
+- The first build of a cloud run, before `plan`, fails for a story with no `families` in `story.yaml` ("Cannot convert undefined or null to object"): `/build-story` asks for that build in every session, and it can only pass once the map design has written the families.

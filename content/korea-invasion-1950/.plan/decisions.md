@@ -21,3 +21,16 @@
 - 2026-12-31: step pre-plans: done. Six page lists, 32 pages.
 - 2026-12-31: step pre-plan-check: done. The editor passed them in two rounds, and the lists are agreed. Cost so far $15.77.
 - session pre-plan-20261231T132506-0c2ca83a: ended. The run stops here, as the user asked; next is the workflow `plan`.
+- cloud ruling: claim 020.13, drop — No strong source read gives the number, and the page tells the thin line at Miari without it.
+- cloud ruling: claim 020.31, drop — No strong source read gives the count of names. The page has the estimates of the dead and says that no full count exists.
+- cloud ruling: claim 020.53, drop — The day rests on one witness, told in Wikipedia alone. The page has the round-up from 25 June and the killings as the front moved south from stronger sources, so Hoengseong and its marker come out.
+- cloud ruling: claim 040.31, drop — No source read gives North Korea's words on the people taken in 1950, and the words on free will are reported for those taken after 1953. The page keeps the numbers taken.
+- cloud ruling: claim 040.49, drop — No strong source says how the battalion learned of the march. The page says that it learned northern troops were coming, which 040.48 carries, and names no messenger.
+- cloud ruling: claim 040.54, drop — No strong source read gives the southern loss, and the page can do without it.
+- cloud ruling: claim 060.16, drop — No strong source read gives the strength. The page has the 354 men fit for duty the next day and the 313 bodies found.
+- cloud ruling: claim 060.19, drop — The later count was read in Wikipedia alone. The page has the 313 bodies found, from Appleman.
+- cloud ruling: claim 020.11, doubt — It bears no mark `thin`, but Wikipedia alone tells the fight. rules.md allows it one line on the lead page, and that line shows the doubt.
+- cloud ruling: claim 020.12, doubt — It bears no mark `thin`, but the lead page's map turns on this line. The brief keeps Miari on the two articles that place it, so the page says that the line is placed by one account.
+- cloud ruling: claim 020.18, doubt — It bears no mark `thin`, but the first phase page turns on these positions. The brief keeps that page on the two articles that give them, and they differ on the eastern end, so the page shows the doubt.
+- I took North Korea's words on free will out of the line on people taken north in `rules.md`: they rest on claim 040.31, which is dropped. The brief still has them, and the messenger of Hwaryeongjang, in the tells of section 040. The section coordinator leaves both out of `tells`, and the Hoengseong line and marker out of section 020.
+- The claims 020.4, 020.65 and 040.34 rest on Wikipedia alone, bear no mark `thin` and get no ruling: no page turns on them.

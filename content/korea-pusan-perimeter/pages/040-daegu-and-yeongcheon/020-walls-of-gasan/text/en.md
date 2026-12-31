@@ -10,7 +10,7 @@ On 4 September a company of American engineers goes up to fight as infantry. A t
 
 On 5 September the attackers copy the coloured panels that the engineers lay out for their aircraft. American planes drop the engineers' ammunition and food to the enemy, then attack the engineers themselves. That afternoon the company is driven off. It has lost half its men: thirty are missing and eighteen wounded. One officer, hit in the leg, asks to be left in a Korean house and fetched later. He is killed there: it seems that he is tied hand and foot, tortured and burned.\*\*\*
 
-About 10 September some 1,200 northern soldiers reach [Palgong mountain](@palgongsan), east of Gasan. Newly arrived men among them charge the southern 1st Division of General Paik Sun-yup. The southern soldiers kill or wound about two thirds of the attackers, then attack along the mountains towards Gasan. About dark on 14 September they take Hill 755, and a few reach the walls. The northern army is still inside, but it has not broken through to Daegu.
+About 10 September some 1,200 northern soldiers reach [Palgong mountain](@palgongsan), east of Gasan. Newly arrived men among them charge the southern 1st Division of General Paik Sun-yup. The southern soldiers kill or wound about two thirds of the attackers, then attack along the mountains towards Gasan. About dark on 14 September they take Hill 755, and a few reach the walls. The northern army is still inside.
 
 ### Notes
 

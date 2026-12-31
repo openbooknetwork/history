@@ -1,4 +1,4 @@
-Round [Masan](@masan) Lieutenant General Walton Walker, commander of the American Eighth Army, has more troops than anywhere else. He uses them for the first American counterattack of the war. It is to win the pass before [Jinju](@jinju) and draw northern troops away from Daegu. The force, about 20,000 men, takes its name from its commander, Major General William Kean of the American 25th Division. Against him stand about 7,500, most of them from the northern 6th Division of Major General Pang Ho-san.
+As northern troops cross the Nakdong in early August, Lieutenant General Walton Walker of the American Eighth Army has more men round [Masan](@masan) than anywhere else. He uses them for the first American counterattack of the war, to win the pass before [Jinju](@jinju) and draw northern troops away from Daegu. The force, about 20,000 men, takes its name from its commander, Major General William Kean of the American 25th Division. Against him stand about 7,500, mostly from the northern 6th Division of Major General Pang Ho-san.
 
 On 7 August Kean's men set out west on three roads, and run head-on into a northern attack. Near [Jindong-ri](@jindong-ri) an American company is cut off on a hilltop, and northern troops hold a height above the road to Masan. Only the column on the northern road gets on. The other two are stuck until 9 August.
 
@@ -12,7 +12,7 @@ On the middle road two artillery battalions are left in the valley of [Bongam-ri
 
 @image field-guns-masan-front-1950
 
-Some of the gunners surrender. On their return the Americans find 55 of them in a house and on a hill near by, put to death with their hands tied behind their backs. Another 20 have been shot through the head.\*\*\*
+Some of the gunners surrender. In a house and on a hill near by, 55 men are put to death with their hands tied behind their backs. Another 20 are shot through the head.\*\*\*
 
 On the evening of 12 August the Marines are ordered back, for they are needed on the Nakdong. Other Americans look down on Jinju from the pass, but only patrols go further. The attack is called off at midnight on 13 August.
 

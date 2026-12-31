@@ -1,4 +1,4 @@
-On 24 August 1950 about 300,000 refugees, gathered near [Yeongsan](@yeongsan-september) and Changnyeong, begin to move away from the front. The southern police lead them. The refugees are warned to stay on the road they are given, because anyone who leaves it may be taken for a guerrilla and shot.
+On 24 August 1950, a week before the great northern attack, about 300,000 refugees begin to move away from the front. They have gathered near [Yeongsan](@yeongsan-september) and Changnyeong, and the southern police lead them. The refugees are warned to stay on the road they are given, because anyone who leaves it may be taken for a guerrilla and shot.
 
 @image refugees-yeongsan-1950
 

@@ -6,11 +6,11 @@ Daegu, a city of about 300,000 people, now holds about 700,000 with its refugees
 
 @image daegu-refugees-1950
 
-On 19 August [Suam mountain](@suam-mountain) (Hill 518) is lost again. The southern division is losing 600 to 700 men a day on average, and fills its ranks with recruits and student volunteers.
+On 19 August [Suam mountain](@suam-mountain) (Hill 518) is lost. The southern division is losing 600 to 700 men a day on average, and fills its ranks with recruits and student volunteers.
 
 @image student-volunteers-august-1950
 
-The same day more southern troops and the American 23rd Infantry come to help. About 20 August the northern command sends its 15th Division away to the east, towards Yeongcheon, and the pressure eases. In the night of 22 August a southern regiment retakes Yuhak mountain. The next day northern soldiers reach [Gasan](@gasan-august), but are driven off. By one account the division retakes Suam mountain on 28 August, and so holds, 16 days late, the whole line it was ordered to take. The way to Daegu is still closed to the north.
+The same day more southern troops and the American 23rd Infantry come to help. About 20 August the northern command sends its 15th Division away to the east, towards Yeongcheon, and the pressure eases. In the night of 22 August a southern regiment retakes Yuhak mountain. The next day northern soldiers reach [Gasan](@gasan-august), but are driven off. By one account the division retakes Suam mountain on 28 August, and so holds, 16 days late, the whole line it was ordered to take. In the mountains the way to Daegu is still closed to the north.
 
 ### Notes
 

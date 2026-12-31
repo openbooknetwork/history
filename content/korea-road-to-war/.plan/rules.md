@@ -1,0 +1,53 @@
+# Story rules
+
+The rules every agent of this story follows, beyond `agents/`.
+
+## Shape
+
+- **The story ends before the first attack of 25 June 1950.** No page tells a shot of that day. The last page leaves
+  the northern divisions just north of the 38th parallel.
+- **A battle of a later story of the collection `korean-war` gets a line at most.**
+- **One battle a page. A page is earned where the map changes.**
+- **Phase pages go only to a battle whose sources give the positions and movements of both sides.** Here that is the
+  Yeosu and Suncheon rising alone.
+- **The founding of the two states is told in full.** The southern election of May 1948, the founding of the Republic
+  of Korea and the founding of the Democratic People's Republic of Korea each have a page of their own.
+
+## Telling
+
+- **A thing the sources dispute is told as disputed:** results, losses, numbers and dates. The page takes no side.
+- **Kaesong, May 1949:** who began the fight is in doubt, and the page says so.
+- **Ongjin, May 1949:** fighting there began before the attack of 4 August. One account has it from 28 May, after a
+  northern battalion came over the line. Another has it begin on 4 May, probably by the south. Tell both. The 4 May
+  of Cumings is of Ongjin and is never used for Kaesong.
+- **The entry of the Soviet army:** the attack is dated 9 August 1945. The days of the ports, of Pyongyang and of the
+  arrival at the 38th parallel differ, so the page gives no day for them.
+- **Yeosu and Suncheon:** the phases follow 21 October 1948 for the fight at Hakgu-ri. Suncheon is retaken on 22 to
+  23 October. The dead and hurt are given as a range, with the higher count beside it.
+- **The march to the border, June 1950:** the page opens on 12 June. The days of the move differ between the sources.
+- **Crimes against civilians and prisoners, by either side, are told in plain words,** in the section where they
+  happened.
+- **South Korean, North Korean, Soviet, Chinese and American sources are each named for what they are** in the claims
+  and the notes.
+
+## Words
+
+- **The 38th parallel is a line of latitude,** and never a river or a ridge.
+- **The north and the south are the two parts of Korea.** Before August and September 1948 they are occupation zones
+  and not states.
+- **A trusteeship and a guerrilla are explained where they first come.**
+
+## Names of places
+
+- **In South Korea the modern spelling:** Daejeon, Daegu, Busan, Nakdong, Gimpo, Uijeongbu, Hwacheon.
+- **In North Korea the plain spelling, without marks:** Pyongyang, Wonsan, Hungnam, Sinuiju.
+- **A known name stays as readers know it:** Inchon.
+- **One place has one spelling in the whole story, titles too.** An older spelling stands inside a quote alone.
+- **Gimcheon is the town between Daegu and Daejeon. Kumchon is the one north-west of Kaesong.**
+
+## Map
+
+- **The two occupation zones of 1945 meet at the 38th parallel** and become the areas of the two states in 1948.
+- **The rebels' area around Yeosu and Suncheon** takes in only a part of Namwon county, and not its town. It is at its
+  widest on 21 and 22 October 1948.
+- **The burned uplands of Jeju** are the land more than five kilometres from the coast.

@@ -1,0 +1,9 @@
+asks:
+  - line: "N3 Uiseong"
+    to: names
+    file: names.yaml
+    entry: "the places: Uiseong is missing"
+    says: "The route northern-15th-division-1950-to-yeongcheon of the page yeongcheon passes Uiseong, and names.yaml has no entry for it. Yi Sang-ho has the northern 15th Division moved to Yeongcheon by way of 의성 (.references/encykorea.aks.ac.kr-Article-E0037758.txt, line 113). It is the town of Uiseong county, North Gyeongsang, South Korea; Appleman writes Uisong and puts its area 35 miles north of Daegu (the gpo93269 text, lines 9817 and 9818). Please add the place Uiseong with the other form Uisong. No claim of section 040 gives the road: 040.52 has the move alone."
+    answer:
+      ruling: changed
+      reason: "names.yaml now has the place Uiseong, with the other form Uisong. It stands under section 040, as no claim names it: Yi Sang-ho's entry gives the move by way of 의성. Write `Uiseong` in the route, as it is."

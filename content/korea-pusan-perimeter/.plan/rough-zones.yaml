@@ -1,0 +1,528 @@
+# The rough zones of the story, for the check of the plan alone: the map keeper draws the exact ones anew.
+lines:
+  yalu:
+    basis: "The Yalu, the border with China, from its mouth to the top of the box."
+    sure: sure
+    points: [[124.2, 39.9], [124.37, 40.08], [124.55, 40.17], [124.85, 40.31], [125.0, 40.5]]
+  box-top:
+    basis: "The top edge of the extent, from the Yalu to the east coast."
+    sure: sure
+    points: [[125.0, 40.5], [129.13, 40.5]]
+  coast-west:
+    basis: "The west and south coasts from the mouth of the Yalu to the neck of Tongyeong, a little offshore, with Ganghwa, Jindo and Namhae inside."
+    sure: fair
+    points: [[124.2, 39.9], [124.65, 39.6], [125.1, 39.57], [125.35, 39.35], [125.08, 38.75], [124.68, 38.12], [125.05, 37.9], [125.35, 37.66], [125.75, 37.68], [126.3, 37.6], [126.57, 37.45], [126.65, 37.22], [126.75, 37.02], [126.38, 36.98], [126.12, 36.75], [126.35, 36.48], [126.5, 36.15], [126.65, 35.98], [126.46, 35.62], [126.33, 35.32], [126.25, 35.02], [126.25, 34.62], [126.08, 34.38], [126.5, 34.28], [126.95, 34.38], [127.35, 34.44], [127.78, 34.6], [128.05, 34.7], [128.09, 34.88], [128.25, 34.86], [128.405, 34.89]]
+  coast-tongyeong-west:
+    basis: "The west shore of the peninsula of Tongyeong."
+    sure: fair
+    points: [[128.405, 34.89], [128.38, 34.87], [128.39, 34.83]]
+  coast-tongyeong-town:
+    basis: "The shore by the town of Tongyeong, with Mireuk island inside."
+    sure: fair
+    points: [[128.39, 34.83], [128.37, 34.79], [128.41, 34.765], [128.455, 34.79], [128.45, 34.835]]
+  coast-tongyeong-east:
+    basis: "The east shore of the peninsula, along the narrow water before Geoje."
+    sure: fair
+    points: [[128.45, 34.835], [128.472, 34.85], [128.475, 34.875], [128.47, 34.9]]
+  coast-goseong:
+    basis: "The coast from the neck of Tongyeong by the bays east of Goseong to the front west of Jindong-ri."
+    sure: fair
+    points: [[128.47, 34.9], [128.42, 34.94], [128.38, 34.96], [128.43, 34.99], [128.46, 35.03], [128.4, 35.06], [128.445, 35.085]]
+  coast-south-east:
+    basis: "The coast from west of Jindong-ri by Masan, Busan, Ulsan and Guryongpo to the mouth of the Hyeongsan river."
+    sure: sure
+    points: [[128.445, 35.085], [128.5, 35.1], [128.53, 35.05], [128.58, 35.18], [128.64, 35.1], [128.8, 35.07], [128.92, 35.05], [129.09, 35.05], [129.2, 35.15], [129.3, 35.28], [129.38, 35.37], [129.4, 35.5], [129.47, 35.62], [129.51, 35.8], [129.56, 35.93], [129.59, 36.02], [129.575, 36.085], [129.5, 36.04], [129.44, 36.012], [129.385, 36.02]]
+  coast-pohang:
+    basis: "The shore before Pohang, from the Hyeongsan river to just short of Hill 99."
+    sure: sure
+    points: [[129.385, 36.02], [129.39, 36.07]]
+  coast-hill-99:
+    basis: "The coast from Hill 99 to five and a half miles north of Pohang."
+    sure: sure
+    points: [[129.39, 36.07], [129.425, 36.085], [129.41, 36.125]]
+  coast-heunghae:
+    basis: "The coast from north of Heunghae to the southern edge of the pocket at Cheongha."
+    sure: sure
+    points: [[129.41, 36.125], [129.395, 36.165]]
+  coast-cheongha:
+    basis: "The shore of the pocket at Cheongha."
+    sure: sure
+    points: [[129.395, 36.165], [129.385, 36.235]]
+  coast-jangsa:
+    basis: "The coast from Cheongha by Jangsa-dong and Ganggu-dong to Hill 181."
+    sure: sure
+    points: [[129.385, 36.235], [129.385, 36.3], [129.395, 36.395]]
+  coast-hill-181:
+    basis: "The shore below Hill 181, at the southern edge of Yeongdeok."
+    sure: fair
+    points: [[129.395, 36.395], [129.4, 36.405]]
+  coast-east:
+    basis: "The east coast from Yeongdeok by Samcheok, Gangneung, Wonsan and Hungnam to the top of the box."
+    sure: sure
+    points: [[129.4, 36.405], [129.44, 36.6], [129.45, 36.9], [129.33, 37.3], [129.05, 37.7], [128.62, 38.2], [128.36, 38.64], [127.8, 38.95], [127.5, 39.15], [127.55, 39.45], [127.62, 39.8], [128.0, 39.9], [128.35, 40.02], [128.75, 40.32], [129.13, 40.5]]
+  geoje:
+    basis: "The coast of Geoje."
+    sure: fair
+    points: [[128.49, 34.88], [128.49, 34.83], [128.53, 34.77], [128.61, 34.7], [128.68, 34.73], [128.7, 34.79], [128.745, 34.83], [128.69, 34.95], [128.71, 35.02], [128.65, 35.02], [128.59, 34.94], [128.49, 34.88]]
+  jeju:
+    basis: "The coast of Jeju."
+    sure: sure
+    points: [[126.16, 33.3], [126.3, 33.2], [126.57, 33.23], [126.85, 33.3], [126.94, 33.45], [126.8, 33.56], [126.52, 33.53], [126.28, 33.45], [126.16, 33.3]]
+  ulleungdo:
+    basis: "The coast of Ulleungdo."
+    sure: sure
+    points: [[130.79, 37.5], [130.82, 37.46], [130.88, 37.46], [130.93, 37.5], [130.9, 37.55], [130.84, 37.55], [130.79, 37.5]]
+  inchon-beachhead:
+    basis: "Wolmido and the shore of the town of Inchon on the evening of 15 September; the size is inferred."
+    sure: guess
+    points: [[126.59, 37.48], [126.592, 37.466], [126.61, 37.462], [126.628, 37.46], [126.638, 37.47], [126.635, 37.484], [126.615, 37.49], [126.59, 37.48]]
+  jindong-west:
+    basis: "The front from the coast west of Jindong-ri into the mountains, 31 July to 8 August."
+    sure: guess
+    points: [[128.445, 35.085], [128.42, 35.11]]
+  seobuk-early-east:
+    basis: "31 July to 8 August: the near side of Seobuk mountain, which was the northern base, north-west of Jindong-ri."
+    sure: guess
+    points: [[128.42, 35.11], [128.425, 35.13], [128.428, 35.15], [128.424, 35.166]]
+  hill-255:
+    basis: "8 August: the northern hold on Hill 255 east of Jindong-ri, joined to Seobuk mountain by the hills north of the village."
+    sure: guess
+    points: [[128.42, 35.11], [128.46, 35.132], [128.495, 35.127], [128.515, 35.14], [128.495, 35.153], [128.455, 35.158], [128.424, 35.166]]
+  seobuk-early-north:
+    basis: "31 July to 8 August: round the north of Seobuk mountain and west to the pass called the Notch, with no place given between."
+    sure: guess
+    points: [[128.424, 35.166], [128.4, 35.178], [128.37, 35.185], [128.33, 35.195], [128.295, 35.205], [128.275, 35.222]]
+  notch:
+    basis: "Just west of the pass, held from the evening of 3 August."
+    sure: fair
+    points: [[128.275, 35.222], [128.275, 35.25]]
+  muchon-road:
+    basis: "8 August: a narrow strip along the road from the Notch to the high ground just short of Muchon-ri."
+    sure: guess
+    points: [[128.275, 35.222], [128.248, 35.196], [128.243, 35.208], [128.275, 35.25]]
+  notch-to-nam:
+    basis: "From the high ground north of the Notch to the Nam river."
+    sure: guess
+    points: [[128.275, 35.25], [128.268, 35.28], [128.275, 35.305]]
+  nam-upper:
+    basis: "The Nam river from north of the Notch to below Sibidang mountain."
+    sure: fair
+    points: [[128.275, 35.305], [128.3, 35.315], [128.325, 35.325]]
+  nam-lower:
+    basis: "The Nam river from Sibidang mountain to the Nakdong."
+    sure: fair
+    points: [[128.325, 35.325], [128.36, 35.317], [128.39, 35.335], [128.42, 35.355], [128.435, 35.378]]
+  seobuk-held:
+    basis: "23 to 31 August: the ridge line from the coast to below Pil peak, with the peak of Seobuk mountain southern and the ground south-west of it northern."
+    sure: fair
+    points: [[128.445, 35.085], [128.425, 35.115], [128.395, 35.145], [128.365, 35.17]]
+  seobuk-lost:
+    basis: "14 to 22 August and 2 to 11 September: the same line with the highest peak of Seobuk mountain northern, Pil peak southern."
+    sure: guess
+    points: [[128.445, 35.085], [128.425, 35.115], [128.415, 35.14], [128.425, 35.155], [128.41, 35.168], [128.38, 35.163], [128.365, 35.17]]
+  pil-lost:
+    basis: "15 September: Seobuk mountain and Pil peak northern."
+    sure: guess
+    points: [[128.445, 35.085], [128.425, 35.115], [128.415, 35.14], [128.427, 35.157], [128.405, 35.182], [128.38, 35.19]]
+  battle-mountain-held:
+    basis: "West of the peak of Battle Mountain."
+    sure: fair
+    points: [[128.365, 35.17], [128.353, 35.19], [128.355, 35.215]]
+  battle-mountain-south:
+    basis: "Between the lost crest of Battle Mountain and Pil peak."
+    sure: guess
+    points: [[128.365, 35.17], [128.375, 35.178], [128.38, 35.19]]
+  battle-mountain-east:
+    basis: "Between the lost crest of Battle Mountain and the lower hill east of it."
+    sure: fair
+    points: [[128.38, 35.19], [128.378, 35.203], [128.355, 35.215]]
+  haman-ridge:
+    basis: "From the ridge west of Haman by the west of Sibidang mountain to the Nam."
+    sure: fair
+    points: [[128.355, 35.215], [128.35, 35.24], [128.34, 35.27], [128.335, 35.3], [128.325, 35.325]]
+  west-bank-strip:
+    basis: "31 July: a strip of the far bank of the Nakdong, about three miles wide; its width is a guess."
+    sure: guess
+    points: [[128.275, 35.305], [128.305, 35.345], [128.325, 35.4], [128.305, 35.45], [128.3, 35.52], [128.295, 35.61], [128.295, 35.7], [128.325, 35.79], [128.34, 35.9], [128.33, 35.98], [128.335, 36.06], [128.4, 36.1]]
+  nakdong-namji:
+    basis: "The Nakdong from the mouth of the Nam to the south corner of the bend."
+    sure: fair
+    points: [[128.435, 35.378], [128.405, 35.395], [128.385, 35.42]]
+  bend-river:
+    basis: "The Nakdong round the bend west of Yeongsan."
+    sure: fair
+    points: [[128.385, 35.42], [128.363, 35.435], [128.366, 35.46], [128.375, 35.475], [128.36, 35.495]]
+  bend-lost:
+    basis: "8 and 14 August: the front east of the ridge of Obong-ri and of Cloverleaf Hill."
+    sure: fair
+    points: [[128.385, 35.42], [128.425, 35.425], [128.447, 35.442], [128.445, 35.472], [128.405, 35.49], [128.36, 35.495]]
+  bend-17-august:
+    basis: "17 August: Cloverleaf Hill and the northern knobs of Obong-ri southern, the rest of the ridge northern."
+    sure: fair
+    points: [[128.385, 35.42], [128.425, 35.425], [128.445, 35.441], [128.432, 35.451], [128.42, 35.47], [128.395, 35.488], [128.36, 35.495]]
+  bend-18-august:
+    basis: "18 August: a last northern strip by the river at Hill 311."
+    sure: guess
+    points: [[128.385, 35.42], [128.387, 35.437], [128.393, 35.458], [128.383, 35.48], [128.36, 35.495]]
+  bend-2-september:
+    basis: "2 September: from the bend to the hills half a mile west of Yeongsan, Namji-ri southern."
+    sure: fair
+    points: [[128.385, 35.42], [128.44, 35.413], [128.495, 35.432], [128.514, 35.452], [128.515, 35.475]]
+  bend-3-september:
+    basis: "3 September: about two miles west of Yeongsan."
+    sure: fair
+    points: [[128.385, 35.42], [128.44, 35.413], [128.48, 35.43], [128.49, 35.455], [128.515, 35.475]]
+  hole-to-changnyeong:
+    basis: "2 and 3 September: the hole north of the bend with the road and the town of Changnyeong, the posts of the 23rd Infantry by lake Upo left southern."
+    sure: guess
+    points: [[128.515, 35.475], [128.52, 35.51], [128.515, 35.55], [128.495, 35.56], [128.476, 35.548], [128.465, 35.522], [128.415, 35.528], [128.36, 35.525]]
+  obong-foot:
+    basis: "From 7 September: the foot of Obong-ri and Cloverleaf Hill, then west of the ring of the 23rd Infantry to the river."
+    sure: guess
+    points: [[128.385, 35.42], [128.42, 35.415], [128.45, 35.44], [128.45, 35.475], [128.44, 35.505], [128.42, 35.528], [128.39, 35.538], [128.36, 35.525]]
+  nakdong-ohang-north:
+    basis: "The Nakdong just above the bend."
+    sure: fair
+    points: [[128.36, 35.495], [128.36, 35.525]]
+  nakdong-changnyeong:
+    basis: "The Nakdong from west of lake Upo to below Hill 409."
+    sure: fair
+    points: [[128.36, 35.525], [128.353, 35.575], [128.365, 35.61], [128.348, 35.645], [128.355, 35.67]]
+  nakdong-hill-409:
+    basis: "The Nakdong round Hill 409."
+    sure: fair
+    points: [[128.355, 35.67], [128.358, 35.7], [128.39, 35.717], [128.42, 35.73]]
+  hill-409-lost:
+    basis: "The northern foothold on Hill 409, Hyeonpung southern."
+    sure: fair
+    points: [[128.355, 35.67], [128.39, 35.66], [128.42, 35.68], [128.427, 35.705], [128.42, 35.73]]
+  hyeonpung-lost:
+    basis: "From 3 September: Hill 409 and the town of Hyeonpung northern or no man's land."
+    sure: guess
+    points: [[128.355, 35.67], [128.4, 35.655], [128.452, 35.675], [128.468, 35.7], [128.45, 35.725], [128.42, 35.73]]
+  nakdong-daegu:
+    basis: "The Nakdong from Hyeonpung by Yongpo and west of Daegu to below Waegwan."
+    sure: fair
+    points: [[128.42, 35.73], [128.395, 35.752], [128.39, 35.79], [128.425, 35.81], [128.46, 35.82], [128.455, 35.85], [128.42, 35.885], [128.395, 35.92], [128.39, 35.965]]
+  nakdong-waegwan:
+    basis: "The Nakdong at Waegwan."
+    sure: sure
+    points: [[128.39, 35.965], [128.392, 36.003]]
+  nakdong-hill-303:
+    basis: "The Nakdong below Hill 303."
+    sure: sure
+    points: [[128.392, 36.003], [128.385, 36.035]]
+  nakdong-gumi-south:
+    basis: "The Nakdong from Hill 303 towards Gumi."
+    sure: fair
+    points: [[128.385, 36.035], [128.4, 36.1]]
+  nakdong-upper:
+    basis: "The Nakdong above Gumi to Nakdong-ri, the left of the southern 1st Division; that the front followed the river is inferred."
+    sure: guess
+    points: [[128.4, 36.1], [128.365, 36.17], [128.345, 36.24], [128.3, 36.3], [128.3, 36.36]]
+  mountains-early-august:
+    basis: "The mountains from the Nakdong to west of Yeongdeok, 31 July to 8 August; only the order of the divisions is given."
+    sure: guess
+    points: [[128.3, 36.36], [128.45, 36.39], [128.65, 36.42], [128.85, 36.44], [129.05, 36.46], [129.2, 36.43], [129.3, 36.41]]
+  yeongdeok-south:
+    basis: "Just south of the town of Yeongdeok, 31 July and 8 August."
+    sure: fair
+    points: [[129.3, 36.41], [129.4, 36.405]]
+  hill-181:
+    basis: "5 August: at Hill 181, at the southern edge of the town."
+    sure: fair
+    points: [[129.3, 36.41], [129.395, 36.395]]
+  suam-held-yuhak-lost:
+    basis: "14 to 18 August: Hill 328 and Suam mountain southern, Yuhak mountain northern."
+    sure: fair
+    points: [[128.385, 36.035], [128.41, 36.057], [128.455, 36.062], [128.475, 36.047], [128.5, 36.05], [128.52, 36.062]]
+  suam-yuhak-lost:
+    basis: "21 August: Suam and Yuhak mountains northern, Hill 328 southern."
+    sure: fair
+    points: [[128.385, 36.035], [128.41, 36.057], [128.437, 36.052], [128.445, 36.03], [128.475, 36.032], [128.5, 36.05], [128.52, 36.062]]
+  suam-lost-yuhak-held:
+    basis: "23 and 27 August and 2 September: Yuhak mountain southern, Suam mountain northern."
+    sure: fair
+    points: [[128.385, 36.035], [128.41, 36.057], [128.437, 36.052], [128.445, 36.03], [128.468, 36.032], [128.475, 36.07], [128.5, 36.082], [128.53, 36.078]]
+  suam-yuhak-held:
+    basis: "31 August: Hill 328, Suam and Yuhak mountains southern."
+    sure: fair
+    points: [[128.385, 36.035], [128.41, 36.06], [128.45, 36.065], [128.475, 36.075], [128.5, 36.083], [128.53, 36.078]]
+  road-above-dabu-dong:
+    basis: "17 August: across the road just above Dabu-dong."
+    sure: fair
+    points: [[128.52, 36.062], [128.55, 36.065]]
+  road-west-side:
+    basis: "14 August and from 18 to 22 August: the west side of the valley road, below Yuhak mountain, forward to Soi-ri."
+    sure: fair
+    points: [[128.52, 36.062], [128.53, 36.078]]
+  road-soi-ri:
+    basis: "Across the road just north of Soi-ri, two miles above Dabu-dong and short of Cheonpyeong."
+    sure: fair
+    points: [[128.53, 36.078], [128.545, 36.079], [128.55, 36.065]]
+  road-sinjumak:
+    basis: "14, 27 and 31 August and 2 September: up the road by the fork at Cheonpyeong to just north of Sinjumak and back down its east side; the width is a guess."
+    sure: guess
+    points: [[128.53, 36.078], [128.522, 36.097], [128.514, 36.11], [128.52, 36.118], [128.535, 36.115], [128.545, 36.097], [128.552, 36.08], [128.55, 36.065]]
+  gunwi-bohyeon:
+    basis: "From the heights east of the road by the hills south of Gunwi and the north of Bohyeon mountain to west of Gigye."
+    sure: guess
+    points: [[128.55, 36.065], [128.6, 36.1], [128.66, 36.16], [128.8, 36.19], [128.97, 36.187], [129.05, 36.14], [129.15, 36.05]]
+  gigye-pohang-lost:
+    basis: "14 and 17 August: south of Gigye and south of Pohang to the Hyeongsan river."
+    sure: fair
+    points: [[129.15, 36.05], [129.22, 36.037], [129.3, 36.02], [129.345, 36.015], [129.385, 36.02]]
+  gigye-pohang-held:
+    basis: "18 August: just north of Gigye and of Pohang."
+    sure: guess
+    points: [[129.15, 36.05], [129.17, 36.085], [129.225, 36.085], [129.3, 36.07], [129.39, 36.07]]
+  north-of-gigye:
+    basis: "21 to 25 August: two miles north of Gigye, five and a half miles north of Pohang."
+    sure: fair
+    points: [[129.15, 36.05], [129.165, 36.095], [129.23, 36.102], [129.3, 36.115], [129.41, 36.125]]
+  gigye-lost-27-august:
+    basis: "27 August: the hills south of the Gigye valley, then to the coast north of Pohang."
+    sure: guess
+    points: [[129.15, 36.05], [129.22, 36.037], [129.28, 36.05], [129.33, 36.1], [129.41, 36.125]]
+  gigye-hill-99:
+    basis: "31 August and 2 September: the hills south of the Gigye valley to before Hill 99."
+    sure: fair
+    points: [[129.15, 36.05], [129.22, 36.037], [129.3, 36.06], [129.39, 36.07]]
+  cheongha-pocket:
+    basis: "The land side of the pocket of the southern 3rd Division at Cheongha; its depth is a guess."
+    sure: guess
+    points: [[129.395, 36.165], [129.34, 36.165], [129.31, 36.2], [129.335, 36.235], [129.385, 36.235]]
+  dabu-dong-lost:
+    basis: "3 September: Hill 303, Hill 328, Hill 448, Dabu-dong and Gasan northern; Waegwan, Hill 464 and Hill 570 southern."
+    sure: fair
+    points: [[128.392, 36.003], [128.42, 36.005], [128.465, 36.013], [128.51, 36.03], [128.555, 36.027], [128.595, 36.022], [128.615, 36.04]]
+  gasan-to-sinnyeong:
+    basis: "From the walls of Gasan by the north of Palgong mountain to north-west of Sinnyeong."
+    sure: guess
+    points: [[128.615, 36.04], [128.64, 36.075], [128.75, 36.1]]
+  bohyeon-lost:
+    basis: "3 September: north of Sinnyeong, Jacheon and Giryong mountain, Bohyeon mountain northern."
+    sure: guess
+    points: [[128.75, 36.1], [128.85, 36.115], [128.93, 36.108], [129.0, 36.115], [129.06, 36.09], [129.15, 36.05]]
+  angang-hills-lost:
+    basis: "3 September: to the valley road three miles east of Angang, then north of Pohang."
+    sure: fair
+    points: [[129.15, 36.05], [129.21, 36.02], [129.27, 36.003], [129.32, 36.03], [129.39, 36.07]]
+  waegwan-lost:
+    basis: "From 7 September: below Waegwan and Hill 464 to the roadblock three miles below Dabu-dong."
+    sure: fair
+    points: [[128.39, 35.965], [128.43, 35.973], [128.47, 35.985], [128.51, 35.995], [128.545, 36.0]]
+  hill-570-lost:
+    basis: "7 and 9 September: south of Hill 570 and the walls of Gasan."
+    sure: fair
+    points: [[128.545, 36.0], [128.575, 36.003], [128.602, 36.013], [128.615, 36.04]]
+  hill-314-lost:
+    basis: "11 September: the same, with the crest of Hill 314 northern."
+    sure: fair
+    points: [[128.545, 36.0], [128.572, 35.987], [128.584, 35.977], [128.598, 35.984], [128.602, 36.013], [128.615, 36.04]]
+  hill-314-held:
+    basis: "15 September: Hill 314, a part of Hill 570 and Hill 755 southern, the walls of Gasan northern."
+    sure: fair
+    points: [[128.545, 36.0], [128.553, 36.015], [128.575, 36.023], [128.592, 36.034], [128.615, 36.04]]
+  sinnyeong:
+    basis: "North of Sinnyeong, which the southern 6th Division held."
+    sure: guess
+    points: [[128.75, 36.1], [128.83, 36.07]]
+  yeongcheon-7-september:
+    basis: "7 September: the town of Yeongcheon southern, the hills south and south-east of it northern, joined to the front by the broken line to the north."
+    sure: guess
+    points: [[128.83, 36.07], [128.88, 36.02], [128.92, 35.985], [128.95, 35.98], [128.952, 35.962], [128.925, 35.955], [128.93, 35.94], [128.985, 35.922], [129.01, 35.935], [129.0, 35.97], [129.05, 36.01]]
+  yeongcheon-9-september:
+    basis: "9 September: the same, with the ground along the Gyeongju road by the station and Impo to Ahwa; its width is inferred."
+    sure: guess
+    points: [[128.83, 36.07], [128.88, 36.02], [128.92, 35.985], [128.95, 35.98], [128.95, 35.963], [128.925, 35.953], [128.935, 35.935], [129.0, 35.895], [129.05, 35.86], [129.08, 35.865], [129.06, 35.905], [129.015, 35.94], [129.005, 35.97], [129.05, 36.01]]
+  yeongcheon-11-september:
+    basis: "11 September: a few miles north of Yeongcheon."
+    sure: guess
+    points: [[128.83, 36.07], [128.9, 36.035], [128.97, 36.03], [129.05, 36.01]]
+  yeongcheon-15-september:
+    basis: "15 September: eight miles north of Yeongcheon, Giryong mountain northern."
+    sure: fair
+    points: [[128.83, 36.07], [128.87, 36.09], [128.94, 36.087], [128.975, 36.065], [129.05, 36.01]]
+  west-of-angang:
+    basis: "The mountains between Yeongcheon and Angang from 7 September."
+    sure: guess
+    points: [[129.05, 36.01], [129.12, 35.99], [129.185, 35.965]]
+  angang-7-september:
+    basis: "7 September: Angang and its road to three miles from Gyeongju northern, Hill 300 southern, then the Hyeongsan river."
+    sure: fair
+    points: [[129.185, 35.965], [129.198, 35.895], [129.22, 35.892], [129.223, 35.95], [129.26, 35.972], [129.3, 35.995], [129.34, 36.01]]
+  angang-9-september:
+    basis: "9 September: Hill 300 and Hills 482 and 510 northern."
+    sure: guess
+    points: [[129.185, 35.965], [129.198, 35.895], [129.245, 35.895], [129.265, 35.93], [129.315, 35.91], [129.355, 35.93], [129.355, 35.965], [129.34, 36.01]]
+  angang-11-september:
+    basis: "11 September: Hill 300 southern again, Hills 482 and 510 still northern."
+    sure: guess
+    points: [[129.185, 35.965], [129.205, 35.945], [129.255, 35.955], [129.315, 35.91], [129.355, 35.93], [129.355, 35.965], [129.34, 36.01]]
+  angang-15-september:
+    basis: "15 September: the southern edge of Angang, then the Hyeongsan river."
+    sure: fair
+    points: [[129.185, 35.965], [129.225, 35.982], [129.26, 35.975], [129.3, 35.995], [129.34, 36.01]]
+  hyeongsan-mouth:
+    basis: "The last reach of the Hyeongsan river, south of Pohang."
+    sure: fair
+    points: [[129.34, 36.01], [129.385, 36.02]]
+  tongyeong-neck:
+    basis: "The neck of land just north of the Wonmun pass."
+    sure: fair
+    points: [[128.405, 34.89], [128.47, 34.9]]
+  tongyeong-town:
+    basis: "18 August: round the town of Tongyeong, Maeil hill southern."
+    sure: guess
+    points: [[128.39, 34.83], [128.41, 34.848], [128.425, 34.854], [128.44, 34.85], [128.45, 34.835]]
+zones:
+  north-korea-1950:
+    design: "388b1539"
+    parts:
+      - [yalu, box-top, coast-east, coast-hill-181, coast-jangsa, coast-cheongha, coast-heunghae, coast-hill-99, coast-pohang, coast-south-east, coast-goseong, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west, coast-west]
+  south-korea-1950-07-31:
+    design: "85b86927"
+    over: [north-korea-1950]
+    parts:
+      - [jindong-west, seobuk-early-east, seobuk-early-north, notch, notch-to-nam, west-bank-strip, nakdong-upper, mountains-early-august, yeongdeok-south, coast-hill-181, coast-jangsa, coast-cheongha, coast-heunghae, coast-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-05:
+    design: "54700673"
+    over: [north-korea-1950]
+    parts:
+      - [jindong-west, seobuk-early-east, seobuk-early-north, notch, notch-to-nam, nam-upper, nam-lower, nakdong-namji, bend-river, nakdong-ohang-north, nakdong-changnyeong, nakdong-hill-409, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, nakdong-gumi-south, nakdong-upper, mountains-early-august, hill-181, coast-jangsa, coast-cheongha, coast-heunghae, coast-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-08:
+    design: "b449a78a"
+    over: [north-korea-1950]
+    parts:
+      - [jindong-west, hill-255, seobuk-early-north, muchon-road, notch-to-nam, nam-upper, nam-lower, nakdong-namji, bend-lost, nakdong-ohang-north, nakdong-changnyeong, nakdong-hill-409, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, nakdong-gumi-south, nakdong-upper, mountains-early-august, yeongdeok-south, coast-hill-181, coast-jangsa, coast-cheongha, coast-heunghae, coast-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-14:
+    design: "c32bba8d"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-lost, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-held-yuhak-lost, road-west-side, road-sinjumak, gunwi-bohyeon, gigye-pohang-lost, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [cheongha-pocket, coast-cheongha]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-17:
+    design: "64d74cbb"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-17-august, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-held-yuhak-lost, road-above-dabu-dong, gunwi-bohyeon, gigye-pohang-lost, coast-south-east]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-18:
+    design: "934afeae"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-18-august, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-held-yuhak-lost, road-west-side, road-soi-ri, gunwi-bohyeon, gigye-pohang-held, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-21:
+    design: "ef8effd6"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-south, battle-mountain-east, haman-ridge, nam-lower, nakdong-namji, bend-river, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-yuhak-lost, road-west-side, road-soi-ri, gunwi-bohyeon, north-of-gigye, coast-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-23:
+    design: "80bf634c"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-held, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-river, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-lost-yuhak-held, road-soi-ri, gunwi-bohyeon, north-of-gigye, coast-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-27:
+    design: "52e40794"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-held, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-river, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-lost-yuhak-held, road-sinjumak, gunwi-bohyeon, gigye-lost-27-august, coast-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-08-31:
+    design: "c857cecd"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-held, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-river, nakdong-ohang-north, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-yuhak-held, road-sinjumak, gunwi-bohyeon, gigye-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-09-02:
+    design: "226bbb90"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-2-september, hole-to-changnyeong, nakdong-changnyeong, hill-409-lost, nakdong-daegu, nakdong-waegwan, nakdong-hill-303, suam-lost-yuhak-held, road-sinjumak, gunwi-bohyeon, gigye-hill-99, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-09-03:
+    design: "f30a7c8a"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-held, haman-ridge, nam-lower, nakdong-namji, bend-3-september, hole-to-changnyeong, nakdong-changnyeong, hyeonpung-lost, nakdong-daegu, nakdong-waegwan, dabu-dong-lost, gasan-to-sinnyeong, bohyeon-lost, angang-hills-lost, coast-pohang, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-09-07:
+    design: "d25f872d"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-south, battle-mountain-east, haman-ridge, nam-lower, nakdong-namji, obong-foot, nakdong-changnyeong, hyeonpung-lost, nakdong-daegu, waegwan-lost, hill-570-lost, gasan-to-sinnyeong, sinnyeong, yeongcheon-7-september, west-of-angang, angang-7-september, hyeongsan-mouth, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-09-09:
+    design: "e10be45e"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-south, battle-mountain-east, haman-ridge, nam-lower, nakdong-namji, obong-foot, nakdong-changnyeong, hyeonpung-lost, nakdong-daegu, waegwan-lost, hill-570-lost, gasan-to-sinnyeong, sinnyeong, yeongcheon-9-september, west-of-angang, angang-9-september, hyeongsan-mouth, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-09-11:
+    design: "8272c90f"
+    over: [north-korea-1950]
+    parts:
+      - [seobuk-lost, battle-mountain-south, battle-mountain-east, haman-ridge, nam-lower, nakdong-namji, obong-foot, nakdong-changnyeong, hyeonpung-lost, nakdong-daegu, waegwan-lost, hill-314-lost, gasan-to-sinnyeong, sinnyeong, yeongcheon-11-september, west-of-angang, angang-11-september, hyeongsan-mouth, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]
+  south-korea-1950-09-15:
+    design: "27a5fd18"
+    over: [north-korea-1950]
+    parts:
+      - [pil-lost, battle-mountain-east, haman-ridge, nam-lower, nakdong-namji, obong-foot, nakdong-changnyeong, hyeonpung-lost, nakdong-daegu, waegwan-lost, hill-314-held, gasan-to-sinnyeong, sinnyeong, yeongcheon-15-september, west-of-angang, angang-15-september, hyeongsan-mouth, coast-south-east]
+      - [tongyeong-neck, coast-tongyeong-east, coast-tongyeong-town, coast-tongyeong-west]
+      - [inchon-beachhead]
+      - [geoje]
+      - [jeju]
+      - [ulleungdo]

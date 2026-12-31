@@ -1,0 +1,27 @@
+lnglat: [128.938, 35.973]
+name: "Battle of Yeongcheon"
+date: "2 – 13 September 1950"
+result: "Southern victory: the town is kept and the northern 15th Division beaten"
+source: https://encykorea.aks.ac.kr/Article/E0037758
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "Southern army and the Americans"
+    color: south-korea
+    commanders: ["Walton Walker"]
+    forces:
+      - name: "Southern army"
+        color: south-korea
+        commanders: []
+      - name: "Americans"
+        color: usa
+        commanders: []
+        strength: "Five tanks*"
+  - name: "Northern 15th Division"
+    color: north-korea
+    commanders: []
+    strength: "About 3,600 in its three regiments, or about 4,200 with twelve tanks*"
+    casualties: "Most of the division: a few hundred scattered men were left by mid-September*"

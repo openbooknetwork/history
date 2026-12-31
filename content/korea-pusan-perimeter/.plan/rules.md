@@ -50,9 +50,19 @@ The rules every agent of this story follows, beyond `agents/`.
   - the first and the last day of the battle of Dabu-dong;
   - the days on which Yeongcheon was lost and won back, the day the attack on it began, and the strength of the
     northern 15th Division, about 3,600 or about 4,200 men;
-  - the day the commander of the northern 13th Division's artillery gave himself up, 21 or 22 August.
+  - the day the commander of the northern 13th Division's artillery gave himself up, 21 or 22 August;
+  - how many soldiers of the southern 3rd Division the ships took off in the night of 16 August: more than 9,000 in
+    Appleman, about 5,800 in the American naval histories;
+  - the highest peak of Seobuk mountain: Appleman has it taken on 22 August, and elsewhere writes that the same
+    battalion never won it. No text tells it as firmly held by one side. The map keeps to its design;
+  - how many refugees died when the destroyer De Haven fired on the beach at Pohang on 1 September: 100 to 200 by the
+    survivors, "very light casualties" in the ship's diary.
 - **No page looks past 15 September.** That no other fifteen days of the war cost the Americans more men goes to a
   note, never into the text of the last page.
 - **Sibidang is a mountain:** "Sibidang mountain" in every section.
 - **Task Force Kean ends on 14 August,** when the force is back about where it began. 13 August is the day of the
   order to stop.
+- **`bowling-alley`:** its page follows Dabu-dong's, which runs to 28 August. Its stake, "if they fall, the road cannot
+  be held", is told as the fear of 18 August.
+- **`yeongsan-the-marines-attack`:** from 4 September the 3rd Marine Battalion, which passed through the 2nd, attacks
+  beside the 1st. No text gives those attacks to the 2nd.

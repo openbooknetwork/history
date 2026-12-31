@@ -4,29 +4,60 @@
   when: "1950-09-03"
   until: "1950-09-08"
   tells: "To draw the enemy away from the south, the American 7th Cavalry attacks Hill 518 near Waegwan and fails for three days. The northern 3rd Division passes round it to Hill 464, and from the night of 5 September the American 1st Cavalry Division draws back towards Daegu and loses Waegwan. On 5 September two British battalions, landed at Busan on 29 August, go into the line west of Daegu."
-  markers: [daegu-september, waegwan-september, hill-518, hill-303, hill-464, dabu-dong, nakdong, busan-september]
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.16", "040.17", "040.18", "040.20", "040.21", "040.22", "040.23", "040.25", "040.26", "040.27"]
+  markers: [hill-518, waegwan-september, hill-303, hill-464, yongpo-british, daegu-september]
   battles: [{ id: hill-518-1950, phases: false }]
 - id: walls-of-gasan
   title: "The Walled Mountain of Gasan"
   date: "2 – 14 September 1950"
   when: "1950-09-03"
   until: "1950-09-14"
-  tells: "In the night of 2 September northern troops overrun a battalion of the American 8th Cavalry north of Dabu-dong. The next day they have Dabu-dong and the walled summit of Gasan, ten miles from Daegu. American engineers reach the southern end of the summit on 4 September and are driven off on the 5th; a wounded officer left in a house below is bound, tortured and killed. The southern 1st Division fights its way up from Palgongsan in the east and is at the walls on 14 September."
-  markers: [daegu-september, dabu-dong, hill-448, gasan, hill-755, hill-570, palgongsan]
+  tells: "In the night of 2 September northern troops overrun a battalion of the American 8th Cavalry north of Dabu-dong. The next day they have Dabu-dong and the walled summit of Gasan, ten miles from Daegu. American engineers reach the southern end of the summit on 4 September and are driven off on the 5th; a wounded officer left in a house below is bound, tortured and killed. The southern 1st Division fights its way up from Palgong mountain in the east and is at the walls on 14 September."
+  rests_on: ["040.5", "040.27", "040.28", "040.29", "040.30", "040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39", "040.40", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46", "040.48", "040.50"]
+  markers: [dabu-dong, hill-448, gasan, hill-755, palgongsan, daegu-september]
   battles: [{ id: ka-san-1950, phases: false }]
 - id: yeongcheon
   title: "The Battle of Yeongcheon"
   date: "2 September 1950"
   when: "1950-09-03"
-  tells: "Yeongcheon lies behind the front on the road that joins Daegu and Pohang: from it an attacker can turn west behind Daegu or south-east to Gyeongju. The northern 15th Division, moved here from Yuhak mountain and down to about 3,600 or 4,200 men, comes against the southern 8th Division in the mountains to the north. To the north-west the southern 6th Division stops the northern 8th at Sinnyeong and destroys most of it. The day the attack begins is in doubt: Park has the northern division attack Bohyeon mountain from 25 August."
-  markers: [yeongcheon, daegu-september, pohang-mid-september, gyeongju-mid-september, sinnyeong, bohyeon-mountain, yuhak-mountain-september]
+  tells: "Yeongcheon lies behind the front on the road that joins Daegu and Pohang: from it an attacker can turn west behind Daegu or south-east to Gyeongju. The northern 15th Division, moved here from Yuhak mountain and down to about 3,600 or 4,200 men, comes against the southern 8th Division in the mountains to the north. To the north-west the southern 6th Division stops the northern 8th at Sinnyeong and destroys most of it. The day the attack begins is in doubt: Park Dong-hwi has the northern division attack Bohyeon mountain from 25 August."
+  rests_on: ["040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58", "040.78", "040.79", "040.80"]
+  markers: [yeongcheon, daegu-september, pohang-mid-september, gyeongju-mid-september, sinnyeong, bohyeon-mountain]
   battles: [{ id: yeongcheon-1950, phases: true }]
+- id: yeongcheon-the-breakthrough
+  title: "The Breakthrough"
+  date: "2 – 6 September 1950"
+  when: "1950-09-03"
+  until: "1950-09-06"
+  tells: "From 2 September, by Appleman, the northern 15th Division attacks the southern 8th Division in the mountains north of Yeongcheon. The line on Bohyeon mountain gives way, and by 4 September a gap of eight miles lies open on the right of the southern division. On 5 September the northern troops attack in the rain from three directions. The thin line breaks up, and one regiment flees in panic when a tank gets behind it. That morning the southern army puts the whole front under its II Corps. On 6 September northern troops are in the town, and they go on to the hills south and south-east of it. Park Dong-hwi has southern troops with five American tanks win the town back that afternoon."
+  phase_of: yeongcheon-1950
+  markers: []
+  battles: []
+- id: yeongcheon-the-town
+  title: "The Town Lost and Won"
+  date: "7 – 8 September 1950"
+  when: "1950-09-07"
+  until: "1950-09-08"
+  tells: "Regiments are sent from other parts of the front. On 7 September northern troops block the road three and a half miles south-east of Yeongcheon, while the southern 5th Regiment clears the town from the east. Fresh northern troops take it again on 8 September. That afternoon the 11th Regiment of the southern 1st Division wins most of it back. So Appleman tells it: Park Dong-hwi has the town lost for the second time on 7 September, and names the southern 19th Regiment beside the 11th. The foremost northern troops have crossed the Geumho river and reached Impo and Ahwa on the way to Gyeongju. With the town lost behind them, their supplies and their way back are cut."
+  phase_of: yeongcheon-1950
+  markers: []
+  battles: []
+- id: yeongcheon-the-ring
+  title: "The Ring on the Gyeongju Road"
+  date: "9 – 13 September 1950"
+  when: "1950-09-09"
+  until: "1950-09-13"
+  tells: "On 9 and 10 September southern units surround the northern 15th Division on the hills beside the road to Gyeongju and destroy most of it. Its artillery, run ahead of the infantry, has spent its shells and is lost, and its chief of staff, Colonel Kim Yon, is killed. On 10 September two southern regiments overrun its headquarters in an orchard at Daeui-dong, and the southern 8th Division clears the road. The southern troops then go north almost without a fight, and on 12 September are eight miles beyond the town. The Korean accounts end the battle on 13 September. By the middle of the month, Appleman reckons, the northern division has a few hundred scattered men left. When the southern counterattack began is told differently, from 8 to 10 September."
+  phase_of: yeongcheon-1950
+  markers: []
+  battles: []
 - id: hill-314
   title: "Hill 314, in Sight of Daegu"
   date: "11 – 14 September 1950"
   when: "1950-09-11"
   until: "1950-09-14"
   tells: "Northern soldiers take Hill 314, a ridge from which they can see Daegu. The next day a battalion of the American 7th Cavalry storms it with two companies side by side, after an air strike and with no shells to spare for a bombardment. On the hill the Americans find five of their own men who had been bound and killed. The front north of Daegu grows easier, and on 14 September the Americans gain part of Hill 570 next to it."
+  rests_on: ["040.19", "040.27", "040.30", "040.42", "040.43", "040.83", "040.84", "040.85", "040.86", "040.87", "040.88", "040.89", "040.90", "040.91", "040.92", "040.93", "040.94", "040.95", "040.96", "040.97"]
   markers: [daegu-september, hill-314, hill-570, hill-660, gasan, dabu-dong]
   battles: [{ id: hill-314-1950, phases: false }]
 - id: the-line-still-stands
@@ -34,5 +65,6 @@
   date: "15 September 1950"
   when: "1950-09-15"
   tells: "Marines land at Inchon, and the front round Busan still stands. American battle casualties since the start of the war are 19,165, of them 4,280 killed in action. Recruits fill a large part of the southern and northern divisions. The Eighth Army is to attack out of the perimeter the next morning, and Dabu-dong is still in northern hands. A note, and never the text, says that no other fifteen days of the war cost the Americans more men than the first fifteen of September."
-  markers: [inchon, busan-september, daegu-september, dabu-dong, masan-mid-september, yeongsan-mid-september, yeongcheon, gyeongju-mid-september, pohang-mid-september]
+  rests_on: ["040.30", "040.95", "040.98", "040.99", "040.100", "040.101", "040.102", "040.103", "040.104", "040.105", "040.106", "040.107", "040.108", "040.109", "040.110", "040.111", "040.112", "040.113", "040.114", "040.115"]
+  markers: [inchon, busan-september, daegu-september, dabu-dong, masan-mid-september, yeongsan-mid-september, pohang-mid-september]
   battles: []

@@ -1,0 +1,174 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# Each page shows the front of its opening day, as the map design rules; what moved later is in the routes and the text.
+# A marker takes the colour of the side that holds the place on the opening day. The points are approximate.
+dabu-dong:
+  bbox: [128.33, 35.84, 128.68, 36.13]
+  zones: [north-korea-1950, south-korea-1950-08-14]
+  routes:
+    - id: 3rd-division-1950-hill-328
+      family: north-korea
+      stations: [Yakmok, Hill 328]
+      passage: "South Korean government page, the section on the line of Dabu-dong, 13 August"
+      basis: reconstruction
+      why: "The page has part of the northern 3rd Division cross the Nakdong at Yakmok on 13 August and attack Hill 328 (020.3). The two ends are given, and the line between them, straight over the river, is inferred."
+    - id: 13th-division-1950-dabu-dong
+      family: north-korea
+      stations: [Yuhak mountain, the road just north of Dabu-dong]
+      passage: "Appleman, chapter 19, Bowling Alley - the Sangju-Taegu Corridor"
+      basis: reconstruction
+      why: "Appleman has the northern 13th Division break through from Yuhak mountain to the road on 17 August and stand mostly west of it, just north of the village, on 18 August (020.10). The path down the mountain is inferred. The line stops short of the village, which stayed southern."
+    - id: 15th-division-1950-yeongcheon
+      family: north-korea
+      stations: [Yuhak mountain, Yeongcheon]
+      passage: "South Korean government page, the section on the weakening of the northern attack, 20 August; Appleman, chapter 19, Bowling Alley - the Sangju-Taegu Corridor"
+      basis: reconstruction
+      why: "Both sources have the northern 15th Division leave Yuhak mountain about 20 August for Yeongcheon (020.22). Neither gives its road. The line goes north of the front and leaves the frame to the east; it does not cross the southern zone."
+  markers:
+    dabu-dong-village: { name: Dabu-dong, what: "the village on the road to Daegu that the line covers; about 36.05 N 128.52 E. In the south-korea colour. No note", basis: sourced, why: "020.1, 020.9" }
+    hill-328: { name: Hill 328, what: "the hill by the Nakdong at the west end of the division's line, lost and retaken again and again from 15 August; about 36.05 N 128.41 E. In the south-korea colour", note: "Lost and retaken again and again from 15 August 1950", basis: sourced, why: "020.2, 020.7. The point is the cartographer's: by the Nakdong, north of Waegwan." }
+    suam-mountain: { name: Suam mountain, what: "the mountain lost again on 19 August and retaken on 28 August; about 36.05 N 128.45 E. In the south-korea colour, as it is held on the opening day", note: "Lost on 19 August 1950, retaken on 28 August", basis: sourced, why: "020.19, 020.25" }
+    yuhak-mountain: { name: Yuhak mountain, what: "the mountain the northern troops reach first and the southern 12th Regiment retakes by night; about 36.07 N 128.49 E. In the north-korea colour", note: "Retaken by a night attack, 22 August 1950", basis: sourced, why: "020.3, 020.23. Appleman puts it three miles north-west of Dabu-dong.", rank: 2 }
+    daegu-shelled: { name: Daegu, what: "the city, at its railway station, where the shells fall; about 35.88 N 128.60 E. In the south-korea colour", note: "Shells fall by the railway station, 18 August 1950", basis: sourced, why: "020.12, 020.14" }
+    gasan-august: { name: Gasan, what: "the walled mountain at the east end of the line, which northern troops reach; about 36.04 N 128.58 E. In the south-korea colour", note: "Northern troops slip through to it, 23 August 1950", basis: sourced, why: "020.20, 020.24. A marker id of its own, as section 040 marks Gasan in September." }
+  unmarked:
+    Nakdong: "the river of the base map, at the west edge of the frame"
+    Sinjumak: "the page of the Bowling Alley marks it; here it is where one regiment stood"
+    Bokgok: "where that regiment fell back to; no claim gives its site"
+    Hill 466: "just west of the village, under its icon"
+    Hill 741: "a hill by Gasan, whose marker stands for that side"
+    Hill 303: "the next page marks it; here it is the west end of the ordered line"
+    Waegwan: "named only to place the hills"
+    Yakmok: "the start of a route, which names it"
+    Gunwi: "north of the frame, a point of the ordered line"
+    Bohyeon mountain: "east of the frame, a point of the ordered line"
+    Yeongcheon: "east of the frame, where the route of the 15th Division goes"
+    Busan: "far south of the frame; the government goes there"
+    the Bowling Alley: "the page of that battle marks it"
+
+hill-303:
+  bbox: [128.29, 35.95, 128.48, 36.13]
+  zones: [north-korea-1950, south-korea-1950-08-14]
+  routes:
+    - id: 3rd-division-1950-hill-303
+      family: north-korea
+      stations: [the crossing six miles north of Waegwan, Hill 303]
+      passage: "Appleman, chapter 19, Hill 303 at Waegwan"
+      basis: reconstruction
+      why: "Appleman gives the crossing, six miles north of Waegwan by an underwater bridge, on 14 August, and has the force turn south for Waegwan (020.30), with troops and two tanks on the river road at the foot of the hill. The line follows the east bank; the point of the crossing is measured from Waegwan, about 36.08 N 128.39 E."
+    - id: 5th-cavalry-1950-hill-303
+      family: usa
+      stations: [Waegwan, Hill 303]
+      passage: "Appleman, chapter 19, Hill 303 at Waegwan"
+      basis: reconstruction
+      why: "On 17 August the infantry was stopped at the edge of Waegwan before dawn and went up the hill at 15:30 (020.33). Its path up the hill is inferred."
+  markers:
+    hill-303-summit: { name: Hill 303, what: "the hill where an American company is surrounded and where the prisoners are shot; about 36.01 N 128.41 E. In the south-korea colour. It waits under the card's swords, so the text links it", note: "Retaken by the 5th Cavalry, 17 August 1950", basis: sourced, why: "020.28, 020.31, 020.33. No source read gives the gully a site, so no marker shows it." }
+    waegwan-below-hill-303: { name: Waegwan, what: "the town with the bridges, below the hill; about 35.99 N 128.40 E. In the south-korea colour", note: "The attack is stopped here before dawn, 17 August 1950", basis: sourced, why: "020.29, 020.33", rank: 1 }
+    bombed-west-bank: { name: west bank of the Nakdong, what: "the middle of the area the bombers strike, across the river; about 36.06 N 128.35 E. In the north-korea colour", note: "98 bombers drop about 960 tons, 16 August 1950", basis: reconstruction, why: "Appleman gives a rectangle of 3 1/2 by 7 1/2 miles on the west side of the river, its south-east corner just north of Waegwan (020.37). The point is the middle of that rectangle." }
+  unmarked:
+    Nakdong: "the river of the base map, through the middle of the frame"
+
+tongyeong-landing:
+  bbox: [128.32, 34.76, 128.68, 34.99]
+  zones: [north-korea-1950, south-korea-1950-08-17]
+  routes:
+    - id: 7th-division-1950-tongyeong
+      family: north-korea
+      stations: [Goseong, Wonmun pass, Tongyeong]
+      passage: "Heo Yun-taek, The landing at Tongyeong, Encyclopedia of Korean Culture, 16 and 17 August; Appleman, chapter 20, The N.K. 6th Division Regroups West of Masan"
+      basis: reconstruction
+      why: "The encyclopedia has the northern force come from Goseong and enter the town at one in the morning of 17 August (020.45). The pass lies on the only neck of land between the two, so the line goes through it."
+    - id: southern-marines-1950-tongyeong
+      family: south-korea
+      stations: [the water off Geoje island, Jangpyeong, Maeil hill, Tongyeong]
+      passage: "Heo Yun-taek, The landing at Tongyeong, Encyclopedia of Korean Culture, 17 to 19 August"
+      basis: reconstruction
+      why: "The landing at Jangpyeong, the taking of Maeil hill at dawn on 18 August and the clearing of the town are given (020.49, 020.51). The way over the land is inferred. Appleman has the Marines come from Geoje; the line starts on the narrow water between the island and Jangpyeong."
+    - id: southern-marines-1950-wonmun-pass
+      family: south-korea
+      stations: [Jangpyeong, Wonmun pass]
+      passage: "Heo Yun-taek, The landing at Tongyeong, Encyclopedia of Korean Culture, 18 August"
+      basis: reconstruction
+      why: "One company digs in at the pass at dawn on 18 August (020.50). Its path from the landing place is inferred."
+  markers:
+    tongyeong-town: { name: Tongyeong, what: "the harbour town that is taken and cleared; about 34.84 N 128.42 E. In the north-korea colour, as it is held when the page opens. It waits under the card's swords, so the text links it", note: "Entered by northern troops, 17 August 1950", basis: sourced, why: "020.45, 020.51" }
+    jangpyeong-landing: { name: Jangpyeong, what: "the landing place on the north-east of the peninsula; about 34.88 N 128.46 E. In the south-korea colour", note: "The southern Marines land here without a fight", basis: sourced, why: "020.49. The note gives no day, since the day is in doubt." }
+    wonmun-pass: { name: Wonmun pass, what: "the neck of land that closes the road into the town; about 34.87 N 128.43 E. In the north-korea colour, as it is held when the page opens: the Marines reach it at dawn on 18 August", note: "The Marines dig in and close the road into the town", basis: sourced, why: "020.50" }
+    geoje-island: { name: Geoje island, what: "the island across the narrow water, which the northern army wants next; about 34.88 N 128.62 E. In the south-korea colour. No note", basis: sourced, why: "020.47, 020.50" }
+  unmarked:
+    Maeil hill: "above the town, under its icon; a route names it"
+    Nammang hill: "by the harbour, under the town's icon"
+    Goseong: "at the edge of the frame; a route starts there"
+    Masan: "north-east of the frame; named for its port"
+    Jinhae: "north-east of the frame; named for its bay"
+    Jinju: "north-west of the frame; where the survivors went, in one account"
+
+komam-ri:
+  bbox: [128.28, 35.17, 128.62, 35.36]
+  zones: [north-korea-1950, south-korea-1950-08-17]
+  routes:
+    - id: 6th-division-1950-sibidang
+      family: north-korea
+      stations: [Jungam-ri, Sibidang mountain]
+      passage: "Appleman, chapter 20, The Southern Anchor of the Army Line and Enemy Attacks at Koman-ni (Saga)"
+      basis: reconstruction
+      why: "Appleman has the northern 6th Division attack the southern spurs of Sibidang mountain, two miles west of Komam-ri (020.62), and has American tanks at Komam-ri fire on the road junction at Jungam-ri to keep it closed. That the attackers came by that road is inferred."
+  markers:
+    komam-ri-village: { name: Komam-ri, what: "the village at the road fork behind the American line; about 35.27 N 128.40 E. In the south-korea colour", note: "Behind the line of the American 35th Infantry", basis: sourced, why: "020.59", rank: 1 }
+    sibidang-mountain-august: { name: Sibidang mountain, what: "the mountain whose southern spurs are attacked; about 35.28 N 128.37 E. In the south-korea colour. It waits under the card's swords, so the text links it", note: "Attacked in the dark from 17 to 22 August 1950", basis: sourced, why: "020.59, 020.62, 020.65. Two miles west of Komam-ri." }
+    masan-road: { name: Masan road, what: "the main road from Jinju to Masan, with the railway beside it; on the road between Komam-ri and Masan, about 35.26 N 128.48 E. In the south-korea colour", note: "The main road and the railway from Jinju to Masan", basis: reconstruction, why: "020.59 gives the road and the railway. The point on it is chosen for the marker." }
+    masan-august: { name: Masan, what: "the port the road leads to; about 35.21 N 128.57 E. In the south-korea colour. No note", basis: sourced, why: "020.59. A marker id of its own, as other sections mark Masan." }
+  unmarked:
+    Nam: "the river of the base map, at the north of the frame"
+    Nakdong: "at the edge of the frame; the line of the 35th Infantry ends on it"
+    Jinju: "west of the frame; the other end of the road"
+    Seoul: "far off; where the recruits were taken"
+    Battle Mountain: "the next page marks it"
+
+battle-mountain:
+  bbox: [128.31, 35.14, 128.46, 35.26]
+  zones: [north-korea-1950, south-korea-1950-08-18]
+  routes:
+    - id: 6th-division-1950-battle-mountain
+      family: north-korea
+      stations: [Dundeok, Battle Mountain]
+      passage: "Appleman, chapter 20, Battle Mountain, the paragraphs on the ground and on 25 and 26 August"
+      basis: sourced
+      why: "Appleman gives the way up: the long finger ridge from the mines at Dundeok to the top."
+    - id: 24th-infantry-1950-battle-mountain
+      family: usa
+      stations: [Haman, Battle Mountain]
+      passage: "Appleman, chapter 20, Battle Mountain, the paragraphs on the ground"
+      basis: reconstruction
+      why: "Appleman has the Americans climb by foot trail from the edge of the Haman valley (020.69). The line of the trail is inferred."
+  markers:
+    battle-mountain-peak: { name: Battle Mountain, what: "the bald peak, Hill 665; about 35.19 N 128.37 E. In the south-korea colour, as it is held when the page opens. It waits under the card's swords, so the text links it", note: "Lost at night and retaken by day, 18 to 31 August 1950", basis: sourced, why: "020.68, 020.76" }
+    pil-peak: { name: Pil peak, what: "the higher peak, Hill 743, a mile to the south-east; about 35.18 N 128.38 E. In the south-korea colour", note: "Hill 743, the highest point of the ridge", basis: sourced, why: "020.68", rank: 1 }
+    haman-valley: { name: Haman, what: "the town in the valley behind the American line, in view from the peak; about 35.23 N 128.42 E. In the south-korea colour", note: "From the peak the whole valley here can be seen", basis: sourced, why: "020.68, 020.69" }
+    dundeok: { name: Dundeok, what: "the mining village at the western foot, the northern base with Ogok; about 35.18 N 128.34 E. In the north-korea colour", note: "Northern base, with old mines for cover", basis: sourced, why: "020.69. Appleman puts it one and a quarter miles from the crest." }
+  unmarked:
+    Ogok: "beside Dundeok, whose marker stands for both villages"
+    Masan: "east of the frame; the page before marks it"
+
+bowling-alley:
+  bbox: [128.46, 36.03, 128.62, 36.13]
+  zones: [north-korea-1950, south-korea-1950-08-18]
+  routes:
+    - id: 27th-infantry-1950-soi-ri
+      family: usa
+      stations: [Dabu-dong, Soi-ri]
+      passage: "Appleman, chapter 19, Bowling Alley - the Sangju-Taegu Corridor, 18 August"
+      basis: sourced
+      why: "Appleman gives the start, just north of Dabu-dong at 13:00, the road, and the halt just north of Soi-ri after about two miles (020.82, 020.83). The line follows the road."
+  markers:
+    bowling-alley-valley: { name: the Bowling Alley, what: "the straight road in the narrow valley between Soi-ri and the fork; about 36.085 N 128.54 E. In the usa colour, since the name is the American soldiers'", note: "The American soldiers' name for this straight road", basis: sourced, why: "020.84, 020.91" }
+    sinjumak: { name: Sinjumak, what: "the village just beyond the fork on the road to Sangju, where the northern tanks seem to hide by day; about 36.11 N 128.53 E. In the north-korea colour", note: "Northern tanks seem to hide here by day", basis: sourced, why: "020.84; Appleman puts it two miles in front of the American line." }
+    cheonpyeong-fork: { name: Cheonpyeong, what: "the fork of the roads to Sangju and Gunwi; about 36.10 N 128.55 E. In the north-korea colour", note: "The road forks: left to Sangju, right to Gunwi", basis: sourced, why: "020.84; a little over a mile in front of the American line." }
+    soi-ri: { name: Soi-ri, what: "the village where the 27th Infantry halts and digs in; about 36.07 N 128.54 E. In the south-korea colour", note: "The 27th Infantry digs in here, 18 August 1950", basis: sourced, why: "020.83", rank: 2 }
+    dabu-dong-start: { name: Dabu-dong, what: "the village the 27th Infantry sets out from; about 36.05 N 128.52 E. In the south-korea colour", note: "The 27th Infantry goes forward at 13:00, 18 August 1950", basis: sourced, why: "020.82. A marker id of its own, so that it can have this note." }
+  unmarked:
+    Daegu: "thirteen miles south of the northern division, outside the frame"
+    Sangju: "far to the north-west; the road is named for it"
+    Gunwi: "north-east of the frame; the other road is named for it"
+    Yuhak mountain: "the west wall of the valley; the page of Dabu-dong marks it"
+    Gasan: "the east wall of the valley; the page of Dabu-dong marks it"

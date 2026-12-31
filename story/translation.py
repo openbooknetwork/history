@@ -11,6 +11,7 @@ glossary's entries are read is sozluk's (sozluk.translation). This book's own:
 - two kinds of strings that no catalogue of the story's folder shows as empty: a marker's label and a battle's
   commander (story.tools.name_keys), counted for a language of another script alone, and the catalogue of each
   image of `content/shared/images/` the story shows;
+- a glossary term's status `decided`: a term the owner chose where no source of the language has one;
 - for an entry of the glossary: the same command, rules and name forms as for a page, and the entry's term beside
   them. A person's own names are given in the forms of the person's term alone.
 
@@ -154,6 +155,10 @@ class GlossaryEntries(glossary.GlossaryEntries):
     and names the same people and places: so each of them is asked of this book's unit of the story's pages."""
 
     what = "a glossary entry of a history book for school students"
+    # A term that no source of the language has, and that the owner chose: without it the entry stays in English for
+    # good. It takes no source, so it takes the line that says who chose it.
+    found = (*glossary.GlossaryEntries.found, "decided")
+    sources_of = {**glossary.GlossaryEntries.sources_of, "decided": 0}
 
     def __init__(self, root, story):
         super().__init__(root, story)
@@ -162,6 +167,17 @@ class GlossaryEntries(glossary.GlossaryEntries):
     @property
     def binary(self):
         return self.pages.binary
+
+    def term_faults(self, lang):
+        lines, forms = super().term_faults(lang), self.forms(lang) or {}
+        for id in dict.fromkeys(text.home.name for text in self.texts()):
+            term = forms.get(id)
+            if isinstance(term, dict) and term.get("status") == "decided":
+                decision = term.get("decision")
+                if not (isinstance(decision, str) and decision.strip()):
+                    lines.append(f"{id}: status decided is the owner's alone, and takes `decision`: who chose the "
+                                 "term, when and why. A term you looked up and did not find is unsourced")
+        return lines
 
     def rules(self, lang):
         return self.pages.rules(lang)

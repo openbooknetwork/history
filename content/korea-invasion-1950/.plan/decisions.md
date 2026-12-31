@@ -64,3 +64,8 @@
 - 2026-12-31: steps research, names, map-design, rough-zones, plans and plan-check: done. All 46 tasks of `plan` completed: six section plans, 24 battle cards, four battle plans with 11 phase pages. The sources match their packs by checksum. Cost so far $151.33.
 - `draft: true` is in `story.yaml`: the build finds its images later.
 - session build-20261231T175805-c1174722: ended. The map keeper drew the shared zones, and the user had the run stopped for Winslow 0.16.0.
+- 2026-12-31 ruling on a declined failure: read-story-acf4e7a7 on draw-maps-35b77b12, page down-the-west-coast: waits
+  for the plan — The fault is real and the plan's: 030-the-first-americans/map.yaml gives down-the-west-coast the zone
+  north-occupied-1950-07-23, and the check of draw-maps asks for exactly the zones of map.yaml. Proposed for the plan:
+  north-occupied-1950-07-10 in its place, which the notes of map-design.yaml allow and which stands on 11 July, the
+  page's first day. The page then keeps its place in the date order of the agreed brief.

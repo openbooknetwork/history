@@ -157,12 +157,12 @@ lines:
   - 'n': 21
     kind: estimate
     why: >-
-      the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost; Namhae and Changseon
-      go with Jinju
-    from: [128.12, 34.91]
+      the open sea, the islands close in shore inside and those farther out outside: the coast cuts it; no claim gives an island as lost; Namhae, Changseon and
+      the land south of Goseong with Mireuk go with the coast behind them, and Geoje and Hansan stay southern
+    from: [128.46, 35.085]
     to: [127.835, 34.5]
-    points: 5
-    km: 61
+    points: 12
+    km: 104.6
   - 'n': 22
     kind: sourced
     claim: '010.5'
@@ -505,7 +505,9 @@ lines:
     km: 254.5
   - 'n': 67
     kind: estimate
-    why: the mountains from the coast to south of Jecheon, where the northern history has its troops on 6 July (the design, after 030.44); no source gives a line
+    why: >-
+      the mountains from the coast to south of Jecheon, since the northern history has its troops south-east of the town on 6 July (030.44); no source gives a
+      line
     from: [129.15, 37.25]
     to: [128.25, 37.08]
     points: 4
@@ -753,34 +755,38 @@ lines:
     kind: sourced
     claim: '060.54'
     feature: nakdong
-    from: [128.3875, 36.0797]
+    from: [128.3064, 36.3606]
     to: [128.4341, 35.3978]
-    points: 47
-    km: 111.3
+    points: 65
+    km: 149
   - 'n': 100
     kind: estimate
     why: >-
-      the mountains above Waegwan on the north, and Yeongdeok at the north-east corner, southern again from 2 August by Appleman (060.54, 040.71): Andong inside
-      (050.6); no source gives a line
+      Appleman, chapter 15: from the river about 10 miles north-east towards Uiseong, through that town and there east to Yeongdeok, with the southern corps at
+      Uiseong and Gunwi; another study has the line pass north of Uiseong. Yeongdeok is the corner (060.54), southern again from 2 August (040.71), and Andong
+      is inside (050.6); no source gives a line
     from: [129.6, 36.45]
-    to: [128.3875, 36.0797]
-    points: 5
-    km: 119.4
+    to: [128.3064, 36.3606]
+    points: 7
+    km: 118
   - 'n': 101
-    kind: sourced
-    claim: '060.55'
-    feature: nam
-    from: [128.4353, 35.392]
-    to: [128.2478, 35.2538]
-    points: 26
-    km: 36.4
+    kind: estimate
+    why: >-
+      the Nam of today from its mouth to just below Uiryeong, where Appleman, chapter 15, has the line from the coast meet the river, a few miles west of the
+      mouth: the 24th Division stands above the Nam (060.55)
+    from: [128.4341, 35.3978]
+    to: [128.297, 35.3138]
+    points: 53
+    km: 27.4
   - 'n': 102
     kind: estimate
-    why: the line of the American 25th Division west of Masan (060.55), the Notch outside (060.64), Jinju inside (060.38); no source gives a line
-    from: [128.2478, 35.2538]
-    to: [128.12, 34.91]
-    points: 5
-    km: 42.2
+    why: >-
+      Appleman, chapter 15: from the Nam below Uiryeong to the coast just west of Jindong, Masan behind it (060.55). The Notch is outside (060.64), Jinju inside
+      (060.38): how far the line bends west round the Notch is inferred; no source gives a line
+    from: [128.297, 35.3138]
+    to: [128.46, 35.085]
+    points: 10
+    km: 35.1
 zones:
   north-korea-1950:
     lines: [1, 2]
@@ -831,7 +837,7 @@ zones:
     sourced_km: 278
     estimated_km: 572
     other_km: 103
-    inside: {seoul: ok, gimpo: ok, gimpo-airfield: ok, gapyeong: ok, deokso: ok, yangsu-ri: ok, gyeongan-ri: ok, wonchang: ok, hongcheon: ok, daegwallyeong: ok, hajinbu: ok, uljin: ok}
+    inside: {seoul: ok, gimpo: ok, gimpo-airfield: ok, gapyeong: ok, deokso: ok, yangsu-ri: ok, joan-ri: ok, gyeongan-ri: ok, habeoncheon-ri: ok, wonchang: ok, hongcheon: ok, daegwallyeong: ok, hajinbu: ok, uljin: ok}
     outside: {yeongdeungpo: ok, noryangjin: ok, sinsa-ri: ok, incheon: ok, gimnyangjang: ok, hoengseong: ok, wonju: ok, samcheok: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-05:
     lines: [4, 8, 9, 22, 23, 24, 65, 66]
@@ -871,7 +877,7 @@ zones:
     sourced_km: 289
     estimated_km: 884
     other_km: 214
-    inside: {jochiwon: ok, cheongju: ok, yesan: ok, gongju: ok, goesan: ok, yeonpung: ok, pyeonghae: ok, yeonghae: ok}
+    inside: {jochiwon: ok, cheongju: ok, yesan: ok, gongju: ok, samyo: ok, goesan: ok, yeonpung: ok, pyeonghae: ok, yeonghae: ok}
     outside: {daepyeong-ri: ok, nonsan: ok, gunsan: ok, boeun: ok, ihwaryeong: ok, joryeong: ok, punggi: ok, yeongdeok: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-17:
     lines: [4, 5, 6, 7, 9, 11, 12, 13, 22, 23, 24, 71, 74, 79, 80, 81, 82, 83, 84]
@@ -912,14 +918,14 @@ zones:
     estimated_km: 1174
     other_km: 213
     inside: {gwangju: ok, jeonju: ok, geumsan: ok, boeun: ok}
-    outside: {yeongdong: ok, americans-before-yeongdong: ok, hwanggan: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hwaryeongjang: ok, sangju: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+    outside: {yeongdong: ok, americans-before-yeongdong: ok, sangyong-ri: ok, hwanggan: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hwaryeongjang: ok, sangju: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-26:
     lines: [4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20, 22, 23, 24, 80, 90, 94, 95, 96]
     edge_km: 1862
     sourced_km: 168
     estimated_km: 1481
     other_km: 213
-    inside: {yeongdong: ok, hwaryeongjang: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hadong: ok, mungyeong: ok}
+    inside: {yeongdong: ok, sangyong-ri: ok, hwaryeongjang: ok, mokpo: ok, boseong: ok, suncheon: ok, yeosu: ok, hadong: ok, mungyeong: ok}
     outside: {no-gun-ri: ok, hwanggan: ok, sangju: ok, hamchang: ok, andong: ok, anui: ok, geochang: ok, jinju: ok, hoengcheon: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-07-29:
     lines: [4, 5, 6, 7, 9, 11, 13, 15, 17, 18, 19, 20, 22, 23, 24, 80, 94, 97, 98]
@@ -927,19 +933,19 @@ zones:
     sourced_km: 168
     estimated_km: 1498
     other_km: 212
-    inside: {anui: ok, geochang: ok, no-gun-ri: ok, hwanggan: ok, chirye: ok, hoengcheon: ok, hadong: ok}
+    inside: {anui: ok, geochang: ok, muju: ok, no-gun-ri: ok, hwanggan: ok, chirye: ok, hoengcheon: ok, hadong: ok}
     outside: {jinju: ok, sanje-ri: ok, hapcheon: ok, gimcheon: ok, sangju: ok, hamchang: ok, andong: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
   north-occupied-1950-08-04:
     lines: [4, 5, 6, 9, 11, 13, 15, 17, 18, 19, 21, 22, 23, 24, 99, 100, 101, 102]
-    edge_km: 1702
-    sourced_km: 315
-    estimated_km: 1174
-    other_km: 213
-    inside: {jinju: ok, hapcheon: ok, gimcheon: ok, hamchang: ok, sangju: ok, andong: ok, chirye: ok, geochang: ok}
-    outside: {masan: ok, daegu: ok, waegwan: ok, yeongdeok: ok, pohang: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
+    edge_km: 1765
+    sourced_km: 317
+    estimated_km: 1236
+    other_km: 212
+    inside: {jinju: ok, hapcheon: ok, gimcheon: ok, hamchang: ok, sangju: ok, andong: ok, chirye: ok, geochang: ok, goseong: ok, uiryeong: ok}
+    outside: {masan: ok, notch: ok, jindong: ok, uiseong: ok, gunwi: ok, nakdong-east-bank: ok, daegu: ok, waegwan: ok, yeongdeok: ok, pohang: ok, jeju: ok, baengnyeong: ok, yeonpyeong: ok, ulleung: ok, busan: ok}
 totals:
   zones: 19
-  sourced_lines: 24
-  estimated_lines: 78
-  sourced_km: 2204
-  estimated_km: 8738
+  sourced_lines: 23
+  estimated_lines: 79
+  sourced_km: 2205
+  estimated_km: 8801

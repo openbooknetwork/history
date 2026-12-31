@@ -10,7 +10,7 @@
 //
 // Every stage is a reconstruction: the sources give towns, rivers and roads by the day, and no line. A line is sourced
 // along the parallel and along a river that a claim makes the front: the Imjin, the Han, the Soyang, the Geum, the
-// Gapcheon, the Nam and the Nakdong, all from OpenStreetMap. The rivers are today's: the dams on the Han and the Soyang
+// Gapcheon and the Nakdong, all from OpenStreetMap, as is the short run of the Nam, which is an estimate. The rivers are today's: the dams on the Han and the Soyang
 // came later, and the line follows the middle of the water.
 //
 // The islands. No claim gives one as lost. Those close in shore go with the coast behind them, once a stage holds it;
@@ -53,7 +53,7 @@ const W3N = est(SEA, [end(W4), [126.25, 36.05], [126.22, 36.35]]);
 const W5 = est(SEA, [[127.835, 34.50], [127.70, 34.44], [127.40, 34.37], [127.20, 34.40], [127.13, 34.27], [127.00, 34.09], [126.45, 34.08], [125.97, 34.25], [125.85, 34.60], [125.85, 34.95], [126.02, 35.20], [126.21, 35.24]]);
 const W4N = est(SEA, [end(W5), [126.21, 35.62], [126.28, 35.75]]);
 const NORYANG = est('the strait between Namhae and the land by Hadong and Yeosu: Namhae is left southern until the last stage, since no claim gives a day for it', [[127.905, 34.950], [127.885, 34.941], [127.865, 34.933], [127.83, 34.92], [127.805, 34.86], [127.82, 34.74], [127.835, 34.50]]);
-const W6 = est(SEA + '; Namhae and Changseon go with Jinju', [[128.12, 34.91], [128.11, 34.75], [128.12, 34.66], [127.95, 34.62], [127.835, 34.50]]);
+const W6 = est(SEA + '; Namhae, Changseon and the land south of Goseong with Mireuk go with the coast behind them, and Geoje and Hansan stay southern', [[128.460, 35.085], [128.495, 35.056], [128.505, 35.02], [128.51, 34.95], [128.48, 34.89], [128.455, 34.83], [128.455, 34.78], [128.42, 34.74], [128.30, 34.74], [128.12, 34.66], [127.95, 34.62], [127.835, 34.50]]);
 const NW = [W00], N1 = [W0N, W00], N2 = [W1N, ...N1], N3 = [W2N, ...N2], N4 = [W3N, ...N3], N5 = [W4N, ...N4];   // what lies north of W0, W1, ...
 
 const P_ALL = parallel(125.72, 129.25);
@@ -119,7 +119,7 @@ const N = [129.15, 37.25];                                                     /
 const F05E = est('behind Uljin and the coast road from Samcheok (010.86, 040.103), Pyeonghae outside (040.104)' + LINE, [end(E0), [129.32, 36.93], [129.27, 37.10], N]);
 const F05 = est('Samcheok, Hoengseong and Wonju inside (010.86, 020.85), Gimnyangjang (010.91) and the ridge north of Osan (030.21), Osan outside, and Suwon and Incheon (020.82, 020.83)' + LINE, [N, [129.00, 37.38], [128.80, 37.48], [128.62, 37.56], [128.45, 37.58], [128.25, 37.58], [128.13, 37.48], [128.05, 37.34], [127.95, 37.30], [127.62, 37.33], [127.45, 37.31], [127.30, 37.22], [127.20, 37.195], [127.085, 37.170], [127.02, 37.171], [126.85, 37.25], start(W0)]);
 
-const F06E = est('the mountains from the coast to south of Jecheon, where the northern history has its troops on 6 July (the design, after 030.44)' + LINE, [N, [128.80, 37.36], [128.50, 37.30], [128.25, 37.08]]);
+const F06E = est('the mountains from the coast to south of Jecheon, since the northern history has its troops south-east of the town on 6 July (030.44)' + LINE, [N, [128.80, 37.36], [128.50, 37.30], [128.25, 37.08]]);
 const F06 = est('Dongnak-ri at the tip of its road (030.38), Eumseong and Chungju outside (030.43, 030.44), Anseong and Pyeongtaek inside (030.86, 030.24)' + LINE, [end(F06E), [127.95, 37.05], [127.82, 37.02], [127.71, 36.985], [127.67, 36.985], [127.55, 37.05], [127.44, 37.035], [127.36, 36.985], [127.28, 36.965], [127.17, 36.96], [127.08, 36.95], [127.00, 36.925], [126.90, 36.915], [126.84, 36.95], start(W1)]);
 
 const F08 = est('Chungju, Jincheon and Cheonan inside (030.44, 030.48, 030.31), Eumseong, the hills south of Jincheon and Jeonui outside (030.43, 030.50, 030.65)' + LINE, [end(F06E), [128.10, 36.95], [127.95, 36.92], [127.80, 36.965], [127.60, 36.975], [127.49, 36.865], [127.455, 36.846], [127.40, 36.846], [127.32, 36.83], [127.22, 36.765], [127.13, 36.76], [126.95, 36.88]]);
@@ -172,10 +172,12 @@ const F29N = est('between Yeongju and the north of Andong, where the northern hi
 const F29 = est('eight miles west of Sangju (050.21), No Gun Ri, Hwanggan, Chirye, Geochang and Anui inside (050.58, 050.45, 050.66, 060.29, 060.22), Gimcheon and Sanje-ri outside (060.28), and the road from Hadong to six miles south-west of Jinju (060.33)' + LINE, [H26, [128.01, 36.52], [128.015, 36.38], [127.96, 36.16], [127.98, 36.08], [128.07, 36.04], [128.08, 35.95], [127.95, 35.90], [127.94, 35.80], [127.99, 35.73], [127.99, 35.66], [127.82, 35.52], [127.80, 35.35], [127.88, 35.21], [127.99, 35.17], [128.035, 35.125], [127.96, 35.04], [127.945, 34.965], start(NORYANG)]);
 
 // 4 August: the rectangle round Busan
-const NAKD = src('060.54', NAKDONG, [128.387, 36.080], [128.440, 35.400]);     // "the Nakdong lay on the west"
-const F04N = est('the mountains above Waegwan on the north, and Yeongdeok at the north-east corner, southern again from 2 August by Appleman (060.54, 040.71): Andong inside (050.6)' + LINE, [end(E2N), [129.315, 36.45], [129.10, 36.42], [128.70, 36.25], start(NAKD)]);
-const NAMR = src('060.55', NAM, [128.436, 35.390], [128.245, 35.268]);         // the 24th Division on the Nakdong above the Nam, the 25th below it
-const F04S = est('the line of the American 25th Division west of Masan (060.55), the Notch outside (060.64), Jinju inside (060.38)' + LINE, [end(NAMR), [128.235, 35.20], [128.24, 35.05], [128.18, 34.95], start(W6)]);
+const NAKD = src('060.54', NAKDONG, [128.306, 36.361], [128.440, 35.400]);     // the river is the front from Nakdong-ri, "Naktong-ni in the north", to the mouth of the Nam
+const F04N = est('Appleman, chapter 15: from the river about 10 miles north-east towards Uiseong, through that town and there east to Yeongdeok, with the southern corps at Uiseong and Gunwi; another study has the line pass north of Uiseong. Yeongdeok is the corner (060.54), southern again from 2 August (040.71), and Andong is inside (050.6)' + LINE, [end(E2N), [129.315, 36.45], [129.10, 36.45], [128.85, 36.43], [128.70, 36.42], [128.45, 36.43], start(NAKD)]);
+// The Nam from its mouth up to just below Uiryeong, by the points of the fetched river
+const NAM_LOW = NAM.list.map(f => f.geometry.coordinates).filter(c => typeof c[0][0] === 'number').sort((a, b) => b.length - a.length)[0].filter(p => p[0] > 128.2965 && p[1] > 35.3125).reverse();
+const NAMR = est('the Nam of today from its mouth to just below Uiryeong, where Appleman, chapter 15, has the line from the coast meet the river, a few miles west of the mouth: the 24th Division stands above the Nam (060.55)', [end(NAKD), ...NAM_LOW]);
+const F04S = est('Appleman, chapter 15: from the Nam below Uiryeong to the coast just west of Jindong, Masan behind it (060.55). The Notch is outside (060.64), Jinju inside (060.38): how far the line bends west round the Notch is inferred' + LINE, [end(NAMR), [128.303, 35.305], [128.308, 35.285], [128.290, 35.262], [128.275, 35.245], [128.280, 35.215], [128.34, 35.175], [128.42, 35.145], [128.455, 35.115], start(W6)]);
 
 // ---------------------------------------------------------------------------------------------------------------
 // The zones, with the towns each stage's land names inside it and outside it
@@ -191,6 +193,8 @@ const T = {
   yuseong: [127.345, 36.36], daejeon: [127.43, 36.33], 'daejeon-airfield': [127.39, 36.35], geumsan: [127.488, 36.108], okcheon: [127.57, 36.306], jeonju: [127.15, 35.82], gwangju: [126.91, 35.15], yeongdong: [127.783, 36.175], yeongju: [128.624, 36.806], andong: [128.730, 36.568], sangju: [128.159, 36.411],
   'americans-before-yeongdong': [127.73, 36.21], hwanggan: [127.897, 36.236], 'no-gun-ri': [127.8803, 36.2153], mokpo: [126.39, 34.81], boseong: [127.08, 34.77], suncheon: [127.49, 34.95], yeosu: [127.66, 34.76], hadong: [127.751, 35.067], hoengcheon: [127.805, 35.105], anui: [127.81, 35.63], geochang: [127.91, 35.687], jinju: [128.108, 35.190],
   chirye: [128.05, 35.97], 'sanje-ri': [128.06, 35.63], hapcheon: [128.165, 35.566], gimcheon: [128.12, 36.12], waegwan: [128.42, 35.99], daegu: [128.60, 35.87], masan: [128.57, 35.21], pohang: [129.36, 36.03], busan: [129.04, 35.10], jeju: [126.53, 33.50],
+  'joan-ri': [127.2906, 37.5461], 'habeoncheon-ri': [127.2835, 37.4411], samyo: [127.10, 36.40], 'sangyong-ri': [127.8223, 36.2722], muju: [127.661, 36.007], uiseong: [128.697, 36.353], gunwi: [128.573, 36.243], 'nakdong-east-bank': [128.36, 36.33],
+  notch: [128.300, 35.240], jindong: [128.491, 35.114], goseong: [128.320, 34.978], uiryeong: [128.268, 35.308],   // samyo and the notch by the sources' distances, no map gives them
   baengnyeong: [124.68, 37.96], yeonpyeong: [125.695, 37.665], ulleung: [130.87, 37.50],
 };
 const at = names => Object.fromEntries(names.split(' ').map(n => { if (!T[n]) throw new Error(`no place ${n}`); return [n, T[n]]; }));
@@ -204,19 +208,19 @@ const whole = (front, west, east) => z.union(main(front, west, east), ONGJIN);
 stage('06-25', z.union(KAESONG, ONGJIN25, DDC, POCHEON), 'yonan kaesong dongducheon pocheon', 'bupo munsan gorangpo uijeongbu chuncheon hongcheon gangneung uljin');
 stage('06-27', z.union(KAESONG, ONGJIN, CORR27, COAST27, ULJIN), 'ongjin bupo yonan kaesong dongducheon pocheon uijeongbu changdong bonguisan gangneung uljin', 'samcheok munsan gorangpo bongilcheon miari seoul chuncheon hongcheon');
 stage('06-28', z.union(ALL28, ONGJIN, COAST27, ULJIN), 'bupo kaesong seoul miari munsan gorangpo bongilcheon chuncheon gangneung uljin', 'gimpo gimpo-airfield yeongdeungpo gapyeong deokso yangsu-ri wonchang hongcheon daegwallyeong');
-stage('06-30', z.union(ALL30, ONGJIN, COAST30, ULJIN), 'seoul gimpo gimpo-airfield gapyeong deokso yangsu-ri gyeongan-ri wonchang hongcheon daegwallyeong hajinbu uljin', 'yeongdeungpo noryangjin sinsa-ri incheon gimnyangjang hoengseong wonju samcheok');
+stage('06-30', z.union(ALL30, ONGJIN, COAST30, ULJIN), 'seoul gimpo gimpo-airfield gapyeong deokso yangsu-ri joan-ri gyeongan-ri habeoncheon-ri wonchang hongcheon daegwallyeong hajinbu uljin', 'yeongdeungpo noryangjin sinsa-ri incheon gimnyangjang hoengseong wonju samcheok');
 stage('07-05', whole([F05E, F05], [W0, ...NW]), 'yeongdeungpo noryangjin sinsa-ri siheung anyang incheon suwon osan-ridge gimnyangjang hoengseong wonju gangneung samcheok uljin', 'pyeonghae yeonghae osan anseong pyeongtaek eumseong chungju');
 stage('07-06', whole([F05E, F06E, F06], [W1, ...N1]), 'osan pyeongtaek anseong dongnak-ri jecheon uljin', 'pyeonghae cheonan jincheon eumseong chungju');
 stage('07-08', whole([F05E, F06E, F08, ASAN], [W1, ...N1]), 'cheonan jincheon chungju', 'jeonui jatgogae eumseong danyang pyeonghae');
 stage('07-10', whole([F05E, F10E, F10, ASAN], [W1, ...N1]), 'jeonui jatgogae eumseong danyang', 'jochiwon cheongju gongju yesan ihwaryeong punggi pyeonghae goesan');
-stage('07-14', whole([F14C, F10E, F14, F14N, GEUM_E, GONGJU, GEUM_M, GEUM_W], [W2, ...N2], [E0, E1]), 'jochiwon cheongju yesan gongju goesan yeonpung pyeonghae yeonghae', 'daepyeong-ri nonsan gunsan boeun ihwaryeong joryeong punggi yeongdeok');
+stage('07-14', whole([F14C, F10E, F14, F14N, GEUM_E, GONGJU, GEUM_M, GEUM_W], [W2, ...N2], [E0, E1]), 'jochiwon cheongju yesan gongju samyo goesan yeonpung pyeonghae yeonghae', 'daepyeong-ri nonsan gunsan boeun ihwaryeong joryeong punggi yeongdeok');
 const EAST17 = [E0, E1, E2N, E2S], F17X = [F17C, F10E, F17D, F17M, F17G, F14N];
 stage('07-17', whole([...F17X, F17, GEUM_W], [W2, ...N2], EAST17), 'daepyeong-ri duman-ri nonsan ihwaryeong joryeong mungyeong yeongdeok', 'yuseong daejeon gunsan boeun hwaryeongjang hamchang ganggu');
 stage('07-19', whole([...F17X, GAP, F19, GEUM_W], [W2, ...N2], EAST17), 'yuseong nonsan yeongdeok', 'daejeon daejeon-airfield geumsan okcheon gunsan');
 stage('07-20', whole([...F17X, F20E, F20], [W3, ...N3], EAST17), 'daejeon daejeon-airfield gunsan jeonju', 'okcheon geumsan gwangju yeongdong boeun');
 stage('07-21', whole([F17C, F21N, F21M, F17M, F17G, F14N, F21E, F20], [W3, ...N3], EAST17), 'okcheon punggi yeongju', 'yeongdong geumsan gwangju boeun hwaryeongjang sangju andong');
-stage('07-23', whole([F17C, F21N, F21M, F17M, F23G, F23], [W4, ...N4], EAST17), 'gwangju jeonju geumsan boeun', 'yeongdong americans-before-yeongdong hwanggan mokpo boseong suncheon yeosu hwaryeongjang sangju andong');
-stage('07-26', whole([F17C, F21N, F26N, F26H, F26, NORYANG], [W5, ...N5], EAST17), 'yeongdong hwaryeongjang mokpo boseong suncheon yeosu hadong mungyeong', 'no-gun-ri hwanggan sangju hamchang andong anui geochang jinju hoengcheon');
-stage('07-29', whole([F17C, F29N, F26H, F29, NORYANG], [W5, ...N5], EAST17), 'anui geochang no-gun-ri hwanggan chirye hoengcheon hadong', 'jinju sanje-ri hapcheon gimcheon sangju hamchang andong');
-stage('08-04', whole([F04N, NAKD, NAMR, F04S, W6], [W5, ...N5], [E0, E1, E2N]), 'jinju hapcheon gimcheon hamchang sangju andong chirye geochang', 'masan daegu waegwan yeongdeok pohang');
+stage('07-23', whole([F17C, F21N, F21M, F17M, F23G, F23], [W4, ...N4], EAST17), 'gwangju jeonju geumsan boeun', 'yeongdong americans-before-yeongdong sangyong-ri hwanggan mokpo boseong suncheon yeosu hwaryeongjang sangju andong');
+stage('07-26', whole([F17C, F21N, F26N, F26H, F26, NORYANG], [W5, ...N5], EAST17), 'yeongdong sangyong-ri hwaryeongjang mokpo boseong suncheon yeosu hadong mungyeong', 'no-gun-ri hwanggan sangju hamchang andong anui geochang jinju hoengcheon');
+stage('07-29', whole([F17C, F29N, F26H, F29, NORYANG], [W5, ...N5], EAST17), 'anui geochang muju no-gun-ri hwanggan chirye hoengcheon hadong', 'jinju sanje-ri hapcheon gimcheon sangju hamchang andong');
+stage('08-04', whole([F04N, NAKD, NAMR, F04S, W6], [W5, ...N5], [E0, E1, E2N]), 'jinju hapcheon gimcheon hamchang sangju andong chirye geochang goseong uiryeong', 'masan notch jindong uiseong gunwi nakdong-east-bank daegu waegwan yeongdeok pohang');
 z.write();

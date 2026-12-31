@@ -1,0 +1,15 @@
+agent: reader
+task: read-story
+round: 1
+fixed: {texts 010: 1, texts 030: 1, texts 040: 2, texts 050: 1, texts 060: 1}
+sent_back: {maps 030: 1, battle 010 chuncheon-1950: 1}
+plan_faults:
+  - page: down-the-west-coast
+    fault: "The page runs from 11 to 25 July and stands before the Geum (14 to 16 July) and Daejeon (18 to 20 July). Its last two paragraphs have Walker send the 24th Division south on 24 July, to a line south-east of Daejeon, before the reader knows that the city is lost. The next page then goes back to 14 July."
+    proposed: "Move the page after daejeon-the-road-to-okcheon, as the first page of section 050 or the last of 040. The stage of 23 July then fits it, and the failure sent to maps 030 falls away."
+  - page: han-bridges
+    fault: "It opens after midnight on 28 June with Miari and Seoul still southern, on text and map, right after seoul-falls has told the city lost that afternoon."
+    proposed: "Tell the bridges between seoul-hills-of-miari and seoul-falls, if a page may stand between two phase pages. Else keep the order and give the page an opening clause that says it goes back to the night before; the body has 348 words, so something must be cut for it."
+process_faults:
+  - "Port 8791 was held by the server of another agent (.cache/audit/korea-invasion-1950-030/site), left running since 18:44. The first captures of this round showed that older site of 35 pages. They were thrown away and taken again from this build on a free port. The server was left running, as it is not the reader's."
+  - "read_story.md allows the cut of a spoiler clause as a wording fix, but the fingerprint tool types a sentence that loses a name as a fact, so such a cut has to go back to the producer."

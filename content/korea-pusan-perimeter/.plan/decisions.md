@@ -92,3 +92,17 @@
 - step plans: done, 2026-12-31: four section plans, four battle plans, the cards.
 - step plan-check: done, 2026-12-31: every plan reviewed, `plan_check` prints ok. Cost so far: 118.35 usd.
 - session plan-20261231T182231-027d4ded: ended
+- 2026-12-31 the first run of `build` ended with every task completed; the story auditor left three faults of the plan.
+- 2026-12-31 cloud ruling: the losses of the American 24th Division in the first bulge battle go on the card and on
+  `nakdong-bulge-obong-ri`, as claim 010.114 — Robertson gives them from the division's records, and the Marines' losses
+  alone read as the whole American loss.
+- 2026-12-31 cloud ruling: Pohang has a marker of its own on `yeongcheon`, `pohang-early-september`, southern, and
+  `pohang-mid-september` is northern on the last page — one marker for both days could name no side.
+- 2026-12-31 cloud ruling: the card of Yeongcheon keeps Walker as its one commander — the only source that names the
+  Korean commanders is a newspaper article that cites nothing. The user decides whether a better source is looked for.
+- 2026-12-31 the overseer put three lines of the plan in step with the pages the reader had put right: the account of
+  `task-force-kean`, the account of `walls-of-gasan`, and the note of `bohyeon-mountain`.
+- step plan-check: done again, 2026-12-31: the three rulings above are in the plan, `plan_check` prints ok. Cost so far:
+  247.79 usd.
+- session pre-plan-20261231T233959-36c74267: ended
+- session plan-20261231T234601-7a4296a9: ended

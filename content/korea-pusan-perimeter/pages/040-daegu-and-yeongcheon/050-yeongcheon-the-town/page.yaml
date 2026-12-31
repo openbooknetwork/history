@@ -1,0 +1,36 @@
+# Written by content/korea-pusan-perimeter/.plans/yeongcheon-1950.mjs. Change it there and run it again.
+title: "The Town Lost and Won"
+date: "7 – 8 September 1950"
+when: 1950-09-07
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (Washington, 1961), chapter XXII."
+  - "Park Dong-hwi, on the political and military meaning of the battle of Yeongcheon, Korean Journal of Political Science 32-2 (2024), in Korean."
+  - "Yi Sang-ho, \"The battle of Yeongcheon\", Encyclopedia of Korean Culture, in Korean."
+bbox: [128.89127, 35.91963, 129.01337, 36.01461]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.96974, 35.96951], [128.96977, 35.96895], [128.96526, 35.96547], [128.9602, 35.96536], [128.95793, 35.96431], [128.95675, 35.96543], [128.94815, 35.97002], [128.94362, 35.96979], [128.93774, 35.96842], [128.93236, 35.96502], [128.92559, 35.96207], [128.92192, 35.95683], [128.92079, 35.95284], [128.92236, 35.94522], [128.92315, 35.94357], [128.92314, 35.93571], [128.92594, 35.9315], [128.92585, 35.92896], [128.92694, 35.9261], [128.92831, 35.92552], [128.92806, 35.92106], [128.92628, 35.91871], [128.92447, 35.91755], [128.92089, 35.91684], [128.9169, 35.9172], [128.91315, 35.91684], [128.91165, 35.91458], [128.91005, 35.91493], [128.90863, 35.91542], [128.90197, 35.92135], [128.89962, 35.9225], [128.89845, 35.92216], [128.89204, 35.92428], [128.8851, 35.92913], [128.87872, 35.93079], [128.8719, 35.92976], [128.85712, 35.92423], [128.85334, 35.9213], [128.8503, 35.91567], [128.84723, 35.91237]], width: 130, id: geumho, name: The Geumho river}
+    - {path: [[128.84055, 35.90921], [128.8425, 35.90862], [128.8461, 35.9108], [128.84723, 35.91237], [128.84247, 35.91045], [128.84055, 35.90921], [128.82763, 35.90917], [128.821, 35.90809], [128.81363, 35.90561], [128.80997, 35.90365], [128.80392, 35.89786], [128.8, 35.8968]], width: 130, id: geumho, name: The Geumho river}
+  units:
+    - {side: south-korea, type: infantry, at: [128.89793, 36.00919], width: 1700, depth: 650, facing: 45, id: southern-8th-division, name: What is left of the southern 8th Division}
+    - {side: south-korea, type: infantry, at: [128.99006, 36.00919], width: 1700, depth: 650, facing: 315, id: southern-8th-division, name: What is left of the southern 8th Division}
+    - {side: south-korea, type: infantry, at: [128.91347, 35.98657], width: 1000, depth: 550, facing: 130, id: southern-19th-regiment, name: The 19th Regiment of the southern 6th Division}
+    - {side: south-korea, type: infantry, at: [128.91347, 35.9721], width: 1000, depth: 550, facing: 90, id: southern-11th-regiment, name: 'The 11th Regiment of the southern 1st Division, from the Daegu front'}
+    - {side: south-korea, type: infantry, at: [128.92901, 35.95961], width: 900, depth: 550, facing: 150, id: southern-regiment-south-of-town, name: 'A southern regiment about 1.5 km south of the town, attacked on 7 September'}
+    - {side: south-korea, type: infantry, at: [128.97674, 35.97752], width: 1000, depth: 550, facing: 270, id: southern-5th-regiment, name: The 5th Regiment of the southern 7th Division}
+    - {side: north-korea, type: infantry, at: [128.94344, 36.00647], width: 2400, depth: 750, facing: 180, id: northern-15th-division, name: 'The northern 15th Division, its main body'}
+    - {side: north-korea, type: infantry, at: [128.94177, 35.95894], width: 900, depth: 500, facing: 270, id: northern-15th-division, name: Northern troops who keep the railway station}
+    - {side: north-korea, type: infantry, at: [128.94455, 35.94586], width: 1300, depth: 550, facing: 330, id: northern-foremost-troops, name: 'The foremost northern troops, on the hills south of the town'}
+    - {side: north-korea, type: infantry, at: [128.98318, 35.93699], width: 1300, depth: 550, facing: 135, id: northern-foremost-troops, name: 'The northern roadblock, about 5.5 km south-east of the town, 7 September'}
+  arrows:
+    - {side: south-korea, path: [[128.97119, 35.97752], [128.96009, 35.97662], [128.94732, 35.97436]], width: 200, id: southern-5th-regiment, name: 'The southern 5th Regiment clears the town from the east, 7 September'}
+    - {side: north-korea, path: [[128.94344, 36.00195], [128.94288, 35.992], [128.94066, 35.97933]], width: 240, id: northern-15th-division, name: 'Fresh northern troops take the town again, on 7 or 8 September'}
+    - {side: south-korea, path: [[128.91736, 35.9721], [128.92457, 35.97255], [128.93234, 35.973]], width: 200, id: southern-11th-regiment, name: 'The southern 11th Regiment attacks the town, 8 September'}
+    - {side: south-korea, path: [[128.91736, 35.98431], [128.92457, 35.98069], [128.93345, 35.97707]], width: 200, id: southern-19th-regiment, name: 'The southern 19th Regiment attacks the town, 8 September, by one account'}
+    - {side: north-korea, path: [[128.98728, 35.9341], [129.00227, 35.92777], [129.02114, 35.9142], [129.04611, 35.89475]], width: 240, id: northern-foremost-troops, name: The foremost northern troops come as far as Impo and Ahwa}
+  clashes:
+    - {at: [128.93401, 35.95174], size: 500}
+markers: [yeongcheon-the-town-town, yeongcheon-the-town-impo]

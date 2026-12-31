@@ -97,11 +97,14 @@
     - { file: "content/ww1-peace-1918-1923/.terms-zh-CN/zh.wikipedia.org-zh-cn-E6-96-B9-E9-9D-A2-E5-86-9B.txt", quote: "苏联军队之方面军，约有50万到100万人，大致相当于西方国家军队建制中的集团军群" }
   note: "The Western Front of the Red Army is 西方面军; the Western Front in France is 西线."
 "rifle-strength":
-  status: unsourced
+  name: "步枪兵人数"
+  status: decided
+  decision: "The owner, 2026-12-31: the number of riflemen. The count is of men and not of weapons, so no word for firepower."
   tried:
     - "Web searches for \"步枪兵力\", \"步枪数\" and \"支步枪的兵力\" with the First World War: no text writes a term for a force counted by its rifles"
     - "Web searches for \"刺刀数\", \"刺刀和马刀\" and \"万刺刀\" with the Red Army and Warsaw 1920: no readable source has a term for the count"
     - "The Chinese sources held for the First World War stories: Wikipedia on the battle of Kamianets counts \"700挺刺刀、150把军刀\" and on the Brusilov offensive \"38,000名刺刀兵\", both by bayonets with no name for the count; \"战斗兵员\" in the books means every fighting man"
+    - "Chinese Wikipedia for 步枪兵人数, 步枪兵数量 and 步枪手人数, in both scripts: no page has the phrase"
 "fortress":
   name: "要塞"
   status: sourced
@@ -400,12 +403,12 @@
     - { file: "content/ww1-ottoman-1914-1918/.names-zh-CN/m.aikan.qq.com-read-1026785350-10.txt", quote: "而是把掌管政府的任务交给了大维齐尔（首相）赛义德帕夏" }
     - { file: "content/ww1-ottoman-1914-1918/.terms-zh-CN/zh.wikipedia.org-zh-cn-E5-A4-A7-E7-B6-AD-E9-BD-8A-E7-88-BE.txt", quote: "是苏丹以下最高级的大臣，相当于宰相的职务，拥有绝对的代理权，原则上只有苏丹才能解除此权。大维齐尔持有帝国印章" }
 "plastun":
-  status: unsourced
-  tried:
-    - "Web searches for 普拉斯通, 普拉斯顿, 普拉斯图恩 and 普拉斯通营 with 哥萨克, 库班 and 萨勒卡默什: no Chinese text has the word for the troops"
-    - "Web searches for 哥萨克步兵, 徒步哥萨克 and 哥萨克侦察兵 with the Caucasus front: no readable source has a term"
-    - "Chinese Wikipedia, the articles 哥萨克, 哥萨克军团 and 库班哥萨克: none names the foot Cossacks"
-    - "The Chinese sources held for the First World War stories: 普拉斯通 stands once, as a town of the Russian Far East"
+  name: "哥萨克步兵"
+  status: sourced
+  sources:
+    - { file: "content/ww1-ottoman-1914-1918/.terms-zh-CN/zh.wiktionary.org-wiki-D0-BF-D0-BB-D0-B0-D1-81-D1-82-D1-83-D0-BD.txt", quote: "〔阳〕哥萨克步兵" }
+    - { file: "content/ww1-ottoman-1914-1918/.terms-zh-CN/zh.wikipedia.org-B4-E6-A2-AF-E5-BC-97-E9-87-8C-E6-96-AF-E9-93-B6-E8-A1-8C-E6-8A-A2-E5-8A-AB-E6-A1-88.txt", quote: "马车后面的是满是武装士兵的四轮马车和大量哥萨克步兵" }
+  note: "The dictionary gives it for the Russian word пластун itself. Wikipedia uses it of Cossack foot soldiers in general, which is what the entry says the name came to cover. No Chinese text was found that writes the sound of the word."
 "sloop":
   name: "轻型护卫舰"
   status: single

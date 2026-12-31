@@ -117,7 +117,8 @@ changes: [geometry]
 - **Families.** Each state has the family the map design gives it, and a page shows each family in one zone.
 - **A battle with phases.** The page that holds its card shows nothing of how the battle ends: a retreat, a flight or
   a zone the battle wins on it is a fault.
-- **Flags.** A page whose emblem draws a state's flag over its land has `lakes: false`, and no other page has it.
+- **Flags.** A page whose emblem draws a state's flag over its land has `lakes: false`. No other page has it, save
+  those that "Flags and lakes" names.
 - **From page to page.** A border that differs between two pages changed in an event the later page tells. The
   section's first page goes on from the last page of the section before it.
 - **Shared zones.** A state's lands that `harita zones --like` finds in another story are that shared zone.

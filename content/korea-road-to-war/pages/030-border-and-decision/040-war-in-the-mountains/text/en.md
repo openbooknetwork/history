@@ -4,7 +4,7 @@ Soldiers of the southern 14th Regiment, who rose at the port of Yeosu in October
 
 The north sends many hundreds of trained men over the 38th parallel, and bands attack villages. In the second half of 1949 the southern army fights them 542 times, almost three times a day on average. On 30 October it opens a winter campaign. Units move into the towns around the Jiri mountains and draw a net round them. The army also empties mountain villages, to part the people from the guerrillas. By one account several hundred thousand people have to leave their homes in the Jiri area alone.
 
-On 24 December 1949 about 70 soldiers of the southern 25th Regiment enter Seokdal, a village near [Mungyeong](@mungyeong). They set fire to the houses, drive the people into a rice field and shoot them. They also shoot children on their way home from school. They kill 86 people, about two thirds of the village, and 22 of the dead are ten years old or younger.\*\*\*
+On 24 December 1949 about 70 soldiers of the southern 25th Regiment enter Seokdal, a village near [Mungyeong](@mungyeong). They set fire to the houses, drive the people into a rice field and shoot them. They also shoot children on their way home from school. They kill at least 86 people, about two thirds of the village, and 22 of the dead are ten years old or younger.\*\*\*
 
 @image mungyeong-memorial
 

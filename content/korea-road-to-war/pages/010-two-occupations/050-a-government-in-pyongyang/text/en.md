@@ -1,6 +1,6 @@
 Since the start of the occupation the Soviet side has kept the 38th parallel closed. It has stopped the railways and most other traffic to the south, and there are roadblocks all along the line.
 
-On 8 February 1946 a meeting in [Pyongyang](@pyongyang-committee-1946) goes a step further. The parties, associations and local people's committees of the north have sent delegates, and together they found the Provisional People's Committee of North Korea. It is a central government for the whole Soviet zone.
+On 8 February 1946, by most accounts, a meeting in [Pyongyang](@pyongyang-committee-1946) goes a step further. The parties, associations and local people's committees of the north have sent delegates, and together they found the Provisional People's Committee of North Korea. It is a central government for the whole Soviet zone.
 
 @image provisional-peoples-committee-1946
 

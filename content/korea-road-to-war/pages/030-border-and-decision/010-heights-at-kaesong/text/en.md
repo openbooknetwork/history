@@ -8,7 +8,7 @@ By South Korean accounts northern troops take Hill 292, the UN hill and the Bidu
 
 @image parallel-post-1949
 
-Farther east, on 4 and 5 May, two majors of the southern 8th Regiment go over to the north and take their battalions with them. Pyo Mu-won sets out from [Chuncheon](@chuncheon-1949) and Kang Tae-mu from [Hongcheon](@hongcheon-1949). They tell the men that it is a night exercise or operation. Northern troops surround the first battalion near Hwacheon, but most of two companies break out. The second comes under fire near Inje, and part of it fights its way back. About half of some 700 to 800 men return.\*\*\*
+Farther east, on 4 or 5 May, two majors of the southern 8th Regiment go over to the north and take their battalions with them. Pyo Mu-won sets out from [Chuncheon](@chuncheon-1949) and Kang Tae-mu from [Hongcheon](@hongcheon-1949). They tell the men that it is a night exercise or operation. Northern troops surround the first battalion near Hwacheon, but most of two companies break out. The second comes under fire near Inje, and part of it fights its way back. Of some 700 to 800 men, about 300 are thought to come back.\*\*\*
 
 By 7 May Kaesong is quiet. In Seoul General William Roberts, head of the American advisers, tells President Syngman Rhee that a southern unit went 4 km over the parallel on 6 May. Rhee does not believe it. The American ambassador, John Muccio, warns him that the United States will not help an attack.
 
@@ -18,4 +18,4 @@ By 7 May Kaesong is quiet. In Seoul General William Roberts, head of the America
 
 \*\* Sawyer, the American embassy and the Encyclopedia of Korean Culture name the north; the official North Korean history of 1981 names the south.
 
-\*\*\* MS Today counts 504 and 276 men; an American record has about 300 gone over. Other accounts put both crossings on 5 May.
+\*\*\* The JoongAng Ilbo, from newspapers of the time. MS Today counts 504 and 276 men; an American record has about 300 gone over.

@@ -1,4 +1,4 @@
-From the middle of November 1948 until February 1949 government troops burn the upland villages on the island of Jeju
+From the middle of November 1948, or by one account from 17 October, until February 1949 government troops burn the upland villages on the island of Jeju
 and kill their people in large numbers. The new government in Seoul sees the rising there as a challenge to the state,
 and in October it sent more troops. On 17 October Song Yo-chan, the commander of the 9th Regiment, announced that anyone
 found more than five kilometres in from the coast would be taken for a rebel and shot. The people of the upland villages

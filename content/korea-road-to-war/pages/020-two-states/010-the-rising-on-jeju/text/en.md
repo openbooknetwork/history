@@ -8,9 +8,9 @@ the south, the American zone, will vote. The islanders now have a second cause o
 stands in the way of one government for all Korea.
 
 Before dawn on 3 April 1948 beacons burn on the hills around [Hallasan](@hallasan), the mountain in the middle of the
-island. About 350 armed men attack 12 police stations.\*\* They also attack the homes of leading men of right-wing
+island. About 350 to 500 armed men attack 11 or 12 police stations.\*\* They also attack the homes of leading men of right-wing
 groups such as the Northwest Youth League, whose members have been sent to the island to help the police. The Jeju
-branch of the South Korean Workers' Party, the party of the communists of the south, leads the rising. Kim Dal-sam leads
+branch of the South Korean Workers' Party, the party of the southern communists, leads the rising. Kim Dal-sam leads
 its fighters. They demand an end to the repression, and one government for all Korea instead of a separate election.
 
 The American military government sends more police and more men of the League. That is not enough, so it orders in the

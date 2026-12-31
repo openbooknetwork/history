@@ -75,3 +75,4 @@
 - cloud ruling: the-soviet-army-comes ends at Chongjin, and the arrival at Pyongyang and the 38th parallel is told on the-americans-land-at-inchon — the page on the line has the army still in the far north-east, and the reader went back in time.
 - cloud ruling: the decision for war of April and May 1950 gets no page of its own — march-to-the-parallel tells it, no map changes with it, and rules.md earns a page by a change of the map.
 - To do once the story auditor has ended: these two changes in the brief, with what the auditor finds in the plan, then outline, pre-plan, plan and build.
+- session build-20261231T174756-9f9f0b78: ended after the story audit, before its last checks. The user asked for a restart on Winslow 0.16.0, and the brief changes.

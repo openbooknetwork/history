@@ -1,26 +1,19 @@
 agent: story-auditor
 task: audit-story
-round: 1
-fixed: {maps 030: 1}
+round: 2
+fixed: {}
 sent_back: {}
-fixes:
-  - "maps 030, task-force-smith: the note of the marker osan counted in miles, the page's text in kilometres. It now reads 'About 5 km behind the American ridge, 5 July 1950' (claim 030.6). Changed in .plans/pages030.mjs."
-plan_faults:
-  - file: content/korea-invasion-1950/.plan/020-seoul-and-the-han/map.yaml
-    lines: [55, 90, 155, 217]
-    also: "content/korea-invasion-1950/.plan/060-behind-the-nakdong/map.yaml, lines 42, 89, 129 and 186"
-    pages: [seoul-in-danger, han-bridges, american-troops-allowed, line-on-the-han, hadong, geochang, jinju, behind-the-nakdong]
-    fault: "The plan leaves the Han, the Seomjin, the Nam and the Nakdong unmarked as 'the river the map shows'. The built maps show no river: only the battle plans draw water. It weighs most on han-bridges, where the blown bridges stand on plain land in the capture. the-geum-line has the same lack. The docs of harita name no way to draw a river on a page that is no battle plan."
-    proposed: "Give the river a label or a line on han-bridges, line-on-the-han, the-geum-line and behind-the-nakdong at least, if the format allows it; otherwise the user decides whether harita is to draw rivers. In both cases the words 'the river the map shows' go out of the plan."
-  - file: content/korea-invasion-1950/.plan/020-seoul-and-the-han/text.yaml
-    line: 56
-    page: seoul-in-danger
-    fault: "The account ends in the late afternoon of 27 June and has the northern army 'at the foot of the last hills before Seoul'. The text follows it. The one source for those hours has the northern troops halted at Changdong, with a lull at Miari (First_Battle_of_Seoul.wiki, 'North Korean forces that had occupied Chang-dong temporarily halted their advance, resulting in a lull on the Mia-ri front'). The next page has the first of them reach Miari at about seven or half past seven (020.17)."
-    proposed: "The last paragraph of the page: 'By the afternoon the line is manned. By the same account, the northern army has halted for a time at Changdong, between Uijeongbu and Seoul.'"
-  - file: content/korea-invasion-1950/.plan/010-across-the-parallel/battles.yaml
-    page: chuncheon-and-hongcheon
-    fault: "The card of Chuncheon names Kim Jong-oh for the south and no commander for the north. The South Korean official history, volume 3, names the commander of the northern 2nd Division until 28 June 1950, 이청송 (line 11885 of the text file; the quote stands in claim 030.52), the first commander of the 12th Division, 전우, and the first commander of the II Corps, 김광협 (lines 13808 to 13811). No claim of 010 and no entry of names.yaml has them."
-    proposed: "A claim in research/010.yaml, the three names in names.yaml, and the names on the card."
+read_this_round:
+  - "texts 020, seoul-in-danger: the changed sentences and the note agree with claim 020.11 and First_Battle_of_Seoul.wiki, lines 91 and 95. Changdong lies in the northern zone of the page's map, Miari in the southern."
+  - "texts 050, yeongdong, and texts 060, hadong and geochang: the wording changes of revise-wording-a92e70e3, round 1, made after round 1 of this audit, agree with Appleman, chapters 4 and 13."
+  - "Every other producer stands at the fingerprint round 1 left, and was not read again."
+earlier_rounds:
+  - "round 1 fixed one fault, in maps 030, task-force-smith: the note of the marker osan counted in miles. It now reads 'About 5 km behind the American ridge, 5 July 1950' (claim 030.6)."
+plan_faults_ruled:
+  - "seoul-in-danger, the northern army at the foot of the last hills: put right in claim 020.11, text.yaml and the page."
+  - "Rivers undrawn on the pages that are no battle plan, most of all han-bridges: left to the user by the overseer's ruling in decisions.md."
+  - "The card of Chuncheon names no northern commander: left open by the overseer's ruling in decisions.md."
+plan_faults: []
 unresolved:
   - {page: war-at-ongjin, question: "The day of Kim Il Sung's broadcast, 25 or 26 June, and how many men left Ongjin by ship."}
   - {page: kaesong-and-the-imjin, question: "Why the Imjin bridge was not blown, and how long the 1st Division held on the river."}
@@ -41,7 +34,8 @@ unresolved:
   - {page: the-road-to-sangju, question: "How well the 24th Infantry fought, and its losses."}
   - {page: no-gun-ri, question: "Whether there was an order or an air attack, how long the firing lasted and how many died."}
   - {page: behind-the-nakdong, question: "Whether the bridge at Tuksong-dong is the Goryeong bridge."}
-build: "harita check prints ok. The story builds without --strict, as the dispatch asks, and each warning is of an image that waits. The strict build was not run, so --no-store was not needed."
-captures: "All 43 pages at 390 by 780 in the dark theme, and nine in the light theme, with at least one of each section. The captures show the opening view of the map. The texts were read in their files, not in the captured text panel."
+build: "The tool placeholders prints ok, with 64 image placeholders waiting. The story builds without --strict, as the dispatch asks. The strict build was not run."
+captures: "This round: seoul-in-danger, yeongdong, hadong and geochang at 390 by 780 in the dark theme, and seoul-in-danger, yeongdong and geochang in the light. All were opened. Each capture shows the opening view of the map; the texts were read in their files."
 unclear:
-  - "audit_story.md has a producer pass where its work follows a fault of the plan, and also asks the auditor to fix what a source shows to be wrong. For the last sentence of seoul-in-danger I followed the first and left the text as it is."
+  - "The dispatch says that one text changed. Winslow's context also lists changes on yeongdong, hadong and geochang since round 1: they were read too."
+  - "Port 8791 was held by the server of another agent, on .cache/audit/korea-invasion-1950-030/site. The first captures showed that older build and were thrown away. A fixed port gives no error in the capture: the tool or the task's file could say to compare the served page with the build."

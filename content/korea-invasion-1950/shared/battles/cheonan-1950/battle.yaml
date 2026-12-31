@@ -1,0 +1,19 @@
+lnglat: [127.1475, 36.81]
+name: "Battle of Cheonan"
+date: "7 – 8 July 1950"
+result: "Northern victory: the town taken on 8 July"
+source: https://en.wikipedia.org/wiki/Battle_of_Chonan
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["William Dean", "Robert R. Martin"]
+    strength: "The 34th Infantry, with its 3rd Battalion in the town*"
+    casualties: "Of the 3rd Battalion 175 men got out*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu"]
+    strength: "The 16th and 18th Regiments of the 4th Division, with tanks*"

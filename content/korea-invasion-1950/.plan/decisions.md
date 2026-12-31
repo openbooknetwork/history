@@ -47,3 +47,10 @@
 - 2026-12-31: step pre-plan-check: done again, on the user's ruling for 010. Six page lists, 32 pages, all in time order with their phases. Cost so far $77.47, the research of the stopped `plan` run in it.
 - The transcripts of this run are not packed: the repo is public, and each transcript holds the user's email address. They stay in the container until the user rules.
 - 2026-12-31: the user's ruling: the transcripts stay out of the public branch, for the whole run. Step 2 of "Commits" in `agents/cloud.md` is left out at every save, and the pull request names no unpack of transcripts.
+- 2026-12-31 ruling on a declined failure: check-plan-0620363c on write-plan-ab8ee92c, page cheonan: dropped — The fault
+  is real and not the section plan's. The overseer put it right in research/030.yaml, with the new claim 030.86, and in
+  map-design.yaml, where Anseong is northern in the stages of 6 and 8 July. The rough zones are drawn again by the zone
+  planner.
+- I restored the text of the South Korean official history, volume 3, in `.references/` (the file whose name ends in `167360.txt`), from `.cache/researcher-010/restore-me.txt`. It had 0 bytes since 17:19:41 UTC on 31 December 2026, and 172 quotes in all six sections rest on it. The copy was made again from the PDF beside it, and the rebuilds of five researchers are identical, sha256 `61ca0cbc51d6…`.
+- I changed `research/030.yaml` and `map-design.yaml` myself: the new claim 030.86 has Anseong in northern hands on 6 July 1950, by the South Korean official history, volume 3, with Appleman, chapter 7, beside it. The stage `north-occupied-1950-07-06` now holds Anseong, and the words that it is inferred are out of that stage and of `north-occupied-1950-07-08`. I left `read` in the design as it was, so the map architect reads the claims of 030 again. Left to do: the zone planner draws both rough zones again.
+- session plan-20261231T163657-09f5a945: ended. The user had the run stopped for the book's version 1.42.0, which holds the page order in every workflow and has the brief give each battle's day and each phase's.

@@ -1,0 +1,17 @@
+lnglat: [127.91, 35.687]
+name: "Battle of Geochang"
+date: "29 July 1950"
+result: "Northern victory"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter13.htm
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Northern 4th Division"
+    color: north-korea
+    commanders: ["Lee Kwon-mu"]
+  - name: "American 34th Infantry"
+    color: usa
+    commanders: ["Charles E. Beauchamp"]
+    strength: "About 1,150 men*"

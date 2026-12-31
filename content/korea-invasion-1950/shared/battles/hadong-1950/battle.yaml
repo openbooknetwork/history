@@ -1,0 +1,18 @@
+lnglat: [127.778, 35.07]
+name: "The Ambush at Hadong"
+date: "27 July 1950"
+result: "Northern victory"
+source: https://en.wikipedia.org/wiki/Hadong_Ambush
+images: [hadong-pass-1950]
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Northern 6th Division"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+  - name: "American 3rd Battalion, 29th Infantry"
+    color: usa
+    commanders: ["Harold W. Mott", "George F. Sharra"]
+    casualties: "2 killed, 52 wounded and 349 missing as listed at the time; 313 American bodies found in September 1950*"

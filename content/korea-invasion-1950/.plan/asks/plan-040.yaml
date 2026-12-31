@@ -1,0 +1,9 @@
+asks:
+  - line: "N3 Hill 181"
+    to: names
+    file: names.yaml
+    entry: "places, and the rule on a hill known by its height"
+    says: "Claim 040.64 gives Hill 181, on the southern edge of Yeongdeok, as a name, and the rules of names.yaml write it with a capital. No entry under places has it, so the marker `hill-181` cannot bear it. An entry `Hill 181`, claim 040.64, settles it."
+    answer:
+      ruling: changed
+      reason: "names.yaml has an entry `Hill 181` under places, on claim 040.64. The marker `hill-181` keeps the name `Hill 181` as it is."

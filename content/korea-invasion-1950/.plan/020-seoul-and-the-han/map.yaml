@@ -1,0 +1,217 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id. The phase pages of seoul-1950
+# are drawn by the battle agents and have no entry here. A marker's point is the "about N E" of its `what`.
+seoul-in-danger:
+  bbox: [126.5, 36.25, 127.7, 37.85]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-27]
+  routes:
+    - id: government-1950-seoul-daejeon
+      family: south-korea
+      stations: [Seoul, Suwon, Daejeon]
+      passage: "South Korean official history, volume 3, chapter 1, section 2; Appleman, chapter 3, \"The Fall of Seoul\""
+      basis: sourced
+      why: "The South Korean official history has the ministries go by way of Suwon to Daejeon (020.3). The line of road or rail between the three towns is not given."
+  markers:
+    uijeongbu-0627:
+      name: Uijeongbu
+      what: "the town lost on 26 June, where the road to Seoul starts; about 37.738 N 127.034 E"
+      note: "Lost on 26 June; the road to Seoul is open"
+      basis: sourced
+    miari-0627:
+      name: Miari
+      what: "the pass at the north edge of Seoul, on the last southern line; about 37.602 N 127.021 E"
+      note: "The last southern line north of Seoul, 27 June"
+      basis: sourced
+      why: "020.12. The place of the line is by the two Wikipedia articles alone, a claim ruled `doubt`; the text shows the doubt and the map draws no line."
+      rank: 2
+    seoul-0627:
+      name: Seoul
+      what: "the capital the government leaves, full of refugees; about 37.566 N 126.978 E"
+      note: "Refugees fill the roads, 27 June"
+      basis: sourced
+      rank: 3
+    siheung-0627:
+      name: Siheung
+      what: "where the army command goes on 27 June and turns back; about 37.450 N 126.905 E. It is Siheung-dong in the south-west of Seoul today, five miles south of Yeongdeungpo in Appleman, and not the modern city of Siheung further south-west"
+      note: "The army command comes and turns back, 27 June"
+      basis: sourced
+    daejeon-0627:
+      name: Daejeon
+      what: "where the government goes; about 36.328 N 127.427 E"
+      note: "The government leaves Seoul for here, 27 June"
+      basis: sourced
+    gimpo-0627:
+      name: Gimpo
+      what: "the airfield west of Seoul from which foreigners are flown out; about 37.558 N 126.791 E"
+      note: "Foreigners are flown out under fighters, 27 June"
+      basis: sourced
+  unmarked:
+    Changdong: "one line of the text, by one account; 8 km from Miari and on the same road"
+    Suwon: "a station of the government's route; the page of 30 June marks it"
+    Incheon: "part of the air fight's one line"
+    Bongilcheon: "where the 1st Division still holds; one clause, and section 010 tells that fight"
+    Munsan: "names the road the 1st Division holds; section 010 marks it"
+    Tokyo: "where MacArthur's messages come from; far off the map"
+    Taereung: "one of the two places the troops from Changdong fall back to; named only"
+    the Han: "the river the map shows"
+han-bridges:
+  bbox: [126.88, 37.48, 127.14, 37.65]
+  zones: [south-korea-1950, north-occupied-1950-06-27]
+  markers:
+    seoul-0628:
+      name: Seoul
+      what: "the centre of the city, its avenue to the bridge packed with lorries, guns and people; about 37.566 N 126.978 E"
+      note: "Streets jammed with lorries, guns and people"
+      basis: sourced
+    miari-0628:
+      name: Miari
+      what: "where southern troops still hold as the bridges blow; about 37.602 N 127.021 E"
+      note: "Southern troops still hold as the bridges blow"
+      basis: sourced
+      why: "020.20 has southern troops hold the edge of Seoul through the night. That the line stood at Miari is 020.12."
+    han-road-bridge-0628:
+      name: "Han road bridge"
+      what: "the road bridge from Yongsan to Noryangjin, two spans down on the south side; about 37.5175 N 126.959 E"
+      note: "Blown without warning, crowded, 28 June"
+      basis: sourced
+      rank: 3
+    han-rail-bridges-0628:
+      name: "Han railway bridges"
+      what: "the three railway bridges just west of the road bridge, blown but not all broken; about 37.518 N 126.949 E"
+      note: "Three blown, not all of them broken, 28 June"
+      basis: sourced
+      rank: 2
+    gwangjin-bridge-0628:
+      name: "Gwangjin bridge"
+      what: "the road bridge east of the city, also blown; about 37.544 N 127.114 E"
+      note: "Blown too, 28 June"
+      basis: sourced
+      why: "The South Korean official history names it (020.29). Appleman, chapter 4, has a bridge east of the city blown the same night and gives it no name."
+  unmarked:
+    the Han: "the river the map shows"
+    Gimpo: "where the 1st Division crosses by boat on 29 June; west of the frame"
+    Siheung: "where men who crossed gather; south of the frame, and the page of 1 July marks it"
+killings-behind-the-armies:
+  bbox: [126.1, 35.1, 129.6, 37.9]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-28]
+  markers:
+    seoul-hospital-0628:
+      name: "Seoul university hospital"
+      what: "where northern soldiers kill wounded soldiers and patients on 28 and 29 June; about 37.580 N 126.999 E"
+      note: "Northern soldiers kill patients, 28 and 29 June"
+      basis: sourced
+    cheongwon-1950:
+      name: Cheongwon
+      what: "the country round Cheongju, where police and the Counter-Intelligence Corps kill at least 232 league members in early to mid July; about 36.642 N 127.489 E"
+      note: "Southern police and army kill at least 232, July"
+      basis: reconstruction
+      why: "The truth commission names the region and more than eight sites, with no place for any (020.57). The point is Cheongju, the town in the middle of the region."
+    ulsan-1950:
+      name: Ulsan
+      what: "where killings of league members go on through August; about 35.539 N 129.311 E"
+      note: "Southern police kill league members, August"
+      basis: sourced
+  unmarked:
+    Seoul: "the hospital's marker stands in the city"
+    Daejeon: "named only to say that section 030 tells its prisoners"
+    Sannae: "as Daejeon"
+    Gyeonggi: "a province, named for the league members the north reached first"
+    Gangwon: "as Gyeonggi"
+american-troops-allowed:
+  bbox: [126.3, 33.9, 140.1, 38.2]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-30]
+  routes:
+    - id: macarthur-1950-tokyo-han
+      family: usa
+      stations: [Tokyo, Suwon, the Han]
+      passage: "Appleman, chapter 4, \"MacArthur Flies to Korea\"; Schnabel, chapter 4, \"MacArthur Visits Korea\""
+      basis: sourced
+      why: "By air to Suwon and by car to the south bank of the Han on 29 June (020.58). The line of the flight is not given. The return the same day is not drawn."
+  markers:
+    suwon-0630:
+      name: Suwon
+      what: "the airfield and the American command post; about 37.266 N 127.000 E"
+      note: "MacArthur lands, 29 June; Americans leave, 30 June"
+      basis: sourced
+      rank: 2
+    han-front-0630:
+      name: "Han front"
+      what: "the south bank opposite Seoul, where MacArthur looks over the river; about 37.517 N 126.905 E, at Yeongdeungpo"
+      note: "MacArthur sees the front, 29 June"
+      basis: sourced
+      why: "The South Korean official history has him on a rise beside a brewery in Yeongdeungpo (volume 3, chapter 3, section 4)."
+      rank: 1
+    tokyo-0630:
+      name: Tokyo
+      what: "MacArthur's headquarters, which the orders from Washington reach; about 35.681 N 139.767 E"
+      note: "Orders from Washington reach MacArthur, 30 June"
+      basis: sourced
+    busan-0630:
+      name: Busan
+      what: "the port the first ground troops are sent to in place of Suwon; about 35.103 N 129.040 E"
+      note: "First ground troops are sent here, not to Suwon"
+      basis: sourced
+  unmarked:
+    the 38th parallel: "in the words of the vote of 25 June; the edge of the northern zone"
+    the Han: "the river the map shows; the marker of the front stands on it"
+    Washington: "where the decision is made; far off the map"
+    New York: "where the Security Council votes; far off the map"
+    Seoul: "in northern hands behind the front the marker shows"
+    Gimpo: "northern since 28 or 29 June; the zone shows it"
+line-on-the-han:
+  bbox: [126.72, 37.24, 127.15, 37.6]
+  zones: [south-korea-1950, north-occupied-1950-06-30]
+  routes:
+    - id: fourth-division-1950-han-yeongdeungpo
+      family: north-korea
+      stations: [Mapo, Yeouido, Yeongdeungpo]
+      passage: "South Korean official history, volume 3, chapter 3, section 4, the third and fourth days; Appleman, chapter 5, \"The River Crossing\""
+      basis: sourced
+      why: "The history has the 4th Division cross from the ferries at Mapo and beside it to Yeouido, and go from there against the dyke at Yeongdeungpo (020.75, 020.76)."
+    - id: northern-tanks-1950-han-yeongdeungpo
+      family: north-korea
+      stations: [Yongsan, Noryangjin, Yeongdeungpo]
+      passage: "South Korean official history, volume 3, chapter 3, section 4, the fifth day"
+      basis: reconstruction
+      why: "The history has four tanks come over the railway bridge on 3 July, land at Noryangjin and drive along the road to Yeongdeungpo. Yongsan is inferred: it lies at the north end of the bridge."
+    - id: southern-army-1950-yeongdeungpo-anyang
+      family: south-korea
+      stations: [Yeongdeungpo, Siheung, Anyang]
+      passage: "South Korean official history, volume 3, chapter 3, sections 4 and 5"
+      basis: sourced
+      why: "General Kim Hong-il orders both divisions back to Anyang on 3 July (020.81), and the Capital Division goes by Siheung."
+  markers:
+    seoul-0701:
+      name: Seoul
+      what: "northern since 28 June, where the attack is made ready; about 37.566 N 126.978 E"
+      note: "In northern hands since 28 June"
+      basis: sourced
+    yeongdeungpo-0701:
+      name: Yeongdeungpo
+      what: "the suburb on the south bank that the line defends; about 37.517 N 126.907 E"
+      note: "Held for two days, lost on the morning of 3 July"
+      basis: sourced
+    han-rail-bridge-0701:
+      name: "Han railway bridge"
+      what: "the bridge repaired for tanks; about 37.518 N 126.949 E"
+      note: "Four tanks cross after repairs, 3 July"
+      basis: sourced
+      why: "The South Korean official history has the tanks on the Busan line's bridge, and Appleman on one of the railway bridges (020.79). The bridges stand side by side."
+    siheung-0701:
+      name: Siheung
+      what: "General Kim Hong-il's headquarters, where broken units are put together; about 37.450 N 126.905 E, the Siheung-dong of today's Seoul"
+      note: "Broken units are put together for the river line"
+      basis: sourced
+    suwon-0701:
+      name: Suwon
+      what: "the next town on the road south; about 37.266 N 127.000 E"
+      note: "Next on the road south; lost on 4 July"
+      basis: sourced
+  unmarked:
+    Yeouido: "the island the attack crosses; a station of the 4th Division's route, under a kilometre and a half from Yeongdeungpo"
+    Noryangjin: "a station of the tanks' route, at the south end of the marked bridge"
+    Sinsa-ri: "where the 3rd Division has its foothold; the zone shows it"
+    Gimpo: "where the 6th Division comes from; the zone shows it"
+    Mapo: "a station of the 4th Division's route"
+    Anyang: "the end of the southern route"
+    Incheon: "one clause on the northern 6th Division; at the edge of the frame"
+    the Han: "the river the map shows"

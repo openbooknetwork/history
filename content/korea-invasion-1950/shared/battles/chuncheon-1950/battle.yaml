@@ -1,0 +1,19 @@
+lnglat: [127.73, 37.87]
+name: "Battle of Chuncheon"
+date: "25–30 June 1950"
+result: "Northern victory; the southern division delays the advance and withdraws whole"
+source: https://en.wikipedia.org/wiki/Battle_of_Chuncheon
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "About 36,900, reserves included*"
+    casualties: "More than 40 per cent of the 2nd Division, by reports*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Kim Jong-oh"]
+    strength: "The 6th Division, 9,112 men on 1 June*"

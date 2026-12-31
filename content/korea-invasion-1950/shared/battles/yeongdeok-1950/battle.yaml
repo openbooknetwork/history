@@ -1,0 +1,26 @@
+lnglat: [129.366, 36.415]
+name: "Battle of Yeongdeok"
+date: "17 July – 2 August 1950"
+result: "Southern troops hold the town on 2 August"
+source: https://encykorea.aks.ac.kr/Article/E0037293
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+images: [yeongdeok-southern-soldiers]
+sides:
+  - name: "South Korea and the United States"
+    color: south-korea
+    commanders: []
+    forces:
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Lee Jun-sik"]
+      - name: "United States"
+        color: usa
+        commanders: []
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    casualties: "About 40 per cent of the 5th Division in two weeks, by the accounts of prisoners*"

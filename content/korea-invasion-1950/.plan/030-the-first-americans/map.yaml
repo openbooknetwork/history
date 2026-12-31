@@ -1,0 +1,160 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+# Coordinates in a `what` are a help to find the place; the cartographer checks each.
+task-force-smith:
+  bbox: [126.85, 36.95, 127.3, 37.32]
+  zones: [south-korea-1950, north-occupied-1950-07-05]
+  routes:
+    - id: task-force-smith-1950-osan
+      family: usa
+      stations: [Pyeongtaek, Osan, the ridge north of Osan]
+      passage: "Appleman, chapter 6, \"Task Force Smith at Osan\", from \"A little after midnight\""
+      basis: sourced
+      why: "The task force leaves Pyeongtaek a little after midnight on 5 July and reaches the ridge at about 3.00 (030.2). The line follows the main road, which the source names; the road's exact course of 1950 is the cartographer's."
+    - id: northern-4th-division-1950-osan
+      family: north-korea
+      stations: [Suwon, the ridge north of Osan]
+      passage: "Appleman, chapter 6, \"Task Force Smith at Osan\", from \"In spite of the rain Smith could see almost to Suwon\""
+      basis: sourced
+      why: "The column comes down the road from Suwon (030.9, 030.13). The route stops in front of the ridge: what follows is the phase pages'."
+  markers:
+    osan: { name: Osan, what: "the town behind the American position; about 37.15 N 127.07 E. In the south-korea colour", note: "the town three miles behind the ridge", basis: sourced, why: "030.6 puts the ridge about three miles north of it." }
+    osan-ridge: { name: the ridge north of Osan, what: "where Task Force Smith digs in before daylight on 5 July 1950, across the road from Suwon; about 37.18 N 127.05 E. In the usa colour. It lies under the card's swords and waits there, so the text links it", note: "540 Americans dig in before daylight, 5 July 1950", basis: sourced, why: "030.4 and 030.6: about three miles north of Osan, where the road runs through a low saddle." }
+    suwon-july: { name: Suwon, what: "the town the northern column comes from; about 37.27 N 127.01 E. In the north-korea colour", note: "taken by the northern army on 4 July 1950", basis: sourced, why: "030.1." }
+  unmarked:
+    Pyeongtaek: "where the task force sets out; the route starts there, and the next page marks the town"
+    Busan: "where the men land; far outside the frame"
+
+cheonan:
+  bbox: [126.9, 36.7, 127.4, 37.12]
+  zones: [south-korea-1950, north-occupied-1950-07-06]
+  routes:
+    - id: american-34th-infantry-1950-cheonan
+      family: usa
+      stations: [Pyeongtaek, Seonghwan, Cheonan]
+      passage: "Appleman, chapter 7, \"The Retreat From P'yongt'aek\""
+      basis: reconstruction
+      why: "The 1st Battalion goes back from Pyeongtaek to Cheonan on 6 July (030.24). Seonghwan, the regiment's command post, stands six miles south of Pyeongtaek (030.22), and the line passes it because it lies on that road."
+    - id: northern-4th-division-1950-cheonan
+      family: north-korea
+      stations: [Osan, Pyeongtaek, Seonghwan, Cheonan]
+      passage: "Appleman, chapter 7, \"The Retreat From P'yongt'aek\" and \"Night Battle at Ch'onan\""
+      basis: reconstruction
+      why: "The sources give the division at Osan, Pyeongtaek and Cheonan (030.21, 030.23, 030.29) and have it follow the main road. Seonghwan is on that road. Part of the attack on Cheonan came by the road from Anseong, north-east of the town (030.29); the one line leaves that part out."
+  markers:
+    pyeongtaek: { name: Pyeongtaek, what: "where the 1st Battalion of the 34th Infantry gives up the river line north of the town on the morning of 6 July 1950; about 36.99 N 127.09 E. In the north-korea colour", note: "given up by the Americans on the morning of 6 July 1950", basis: sourced, why: "030.23 and 030.24." }
+    cheonan: { name: Cheonan, what: "the town of the night battle of 7 to 8 July 1950, where Colonel Martin is killed; about 36.81 N 127.15 E. In the usa colour. It waits under the card's swords, so the text links it", note: "Colonel Martin is killed here at about 8.00 on 8 July 1950", basis: sourced, why: "030.28, 030.30 and 030.31." }
+  unmarked:
+    Anseong: "a battalion stands there on 6 July and part of the attack comes by its road; the text passes through it"
+    Osan: "where the northern division comes from; the page before marks it, and the route starts there"
+    Europe: "where Dean and Martin had served together; far outside the frame"
+    Seonghwan: "the regiment's command post; both routes pass it"
+    Gongju: "where the 34th Infantry is sent after the battle; outside the frame, and the Geum pages mark it"
+    Jochiwon: "where the 21st Infantry is sent; the page of Jochiwon marks it"
+    Daejeon: "where the two roads meet; outside the frame"
+
+dongnak-ri:
+  bbox: [127.4, 36.85, 128.1, 37.15]
+  zones: [south-korea-1950, north-occupied-1950-07-06]
+  markers:
+    dongnak-ri: { name: Dongnak-ri, what: "the village whose school the northern regiment rests in, attacked at 17.00 on 6 July 1950 by the account the page follows; the school stands at about 37.00 N 127.69 E. In the south-korea colour. It waits under the card's swords, so the text links it", note: "a northern regiment is surprised here, 6 to 7 July 1950", basis: sourced, why: "030.34, 030.35 and 030.38." }
+    eumseong: { name: Eumseong, what: "the town south of the fight, which the southern army holds until 10 July 1950; about 36.94 N 127.69 E. In the south-korea colour", note: "in southern hands until 10 July 1950", basis: sourced, why: "030.43." }
+    chungju-july: { name: Chungju, what: "the town on the road from Dongnak-ri, lost on 8 July 1950; about 36.97 N 127.93 E. In the south-korea colour", note: "lost to the northern army on 8 July 1950", basis: sourced, why: "030.44; on the days of the page it is still southern." }
+
+jincheon:
+  bbox: [127.15, 36.58, 127.7, 36.97]
+  zones: [south-korea-1950, north-occupied-1950-07-08]
+  routes:
+    - id: northern-2nd-division-1950-jincheon
+      family: north-korea
+      stations: [Anseong, Jincheon, the Jatgogae pass]
+      passage: "6·25 War History, volume 3, chapter 6, section 4, part 1, \"Overview of the battle\", and part 2, \"The battle for the main line of resistance\""
+      basis: reconstruction
+      why: "The history has the division attack Jincheon after it has taken Gimnyangjang and Anseong, cross the stream on 8 July (030.47) and break the line on the hills south of the town at noon on 9 July (030.50). That it came from Anseong by the direct road is inferred."
+    - id: southern-capital-division-1950-miho
+      family: south-korea
+      stations: [Jincheon, the Jatgogae pass, the Miho]
+      passage: "6·25 War History, volume 3, chapter 6, section 4, part 2, with the order of 10 July to go back to the south bank of the Miho"
+      basis: sourced
+      why: "The 1st Regiment falls back from the town to the pass on 8 July, and the division is ordered behind the Miho at 16.00 on 10 July (030.46, 030.47, 030.54). The line reaches the Miho on the road to Cheongju."
+  markers:
+    jincheon: { name: Jincheon, what: "the town by the Baekgokcheon, where the northern division crosses on 8 July 1950; about 36.85 N 127.44 E. In the north-korea colour. It waits under the card's swords, so the text links it", note: "the northern troops cross the stream here, 8 July 1950", basis: sourced, why: "030.47 and 030.48." }
+    jatgogae: { name: the Jatgogae pass, what: "the pass on the road to Cheongju, between the hills Bonghwasan and Munansan, fought over on 9 and 10 July 1950; about 36.84 N 127.415 E. In the south-korea colour. It stands close to the town and may wait under the card", note: "fought over on 9 and 10 July 1950", basis: sourced, why: "030.50." }
+    cheongju-july: { name: Cheongju, what: "the seat of the southern I Corps, behind the fight; about 36.64 N 127.49 E. In the south-korea colour", note: "lost to the northern army on 13 July 1950", basis: sourced, why: "030.54; on the days of the page it is still southern." }
+  unmarked:
+    Bonghwasan: "the hill on one side of the pass; two kilometres from the town, so its icon would lie on the others"
+    Munansan: "the hill on the other side of the pass; as Bonghwasan"
+    Cheonan: "its loss opens the southern flank; the page of Cheonan marks it, and the zone shows it northern"
+    Jeonui: "as Cheonan; the page of Jochiwon marks it"
+    Eumseong: "the neighbour sector in the east; the page of Dongnak-ri marks it"
+    the Baekgokcheon: "the stream by the town; the marker of Jincheon tells the crossing"
+    the Miho: "the stream the division goes back behind; the route ends there"
+
+jochiwon:
+  bbox: [127.0, 36.4, 127.5, 36.85]
+  zones: [south-korea-1950, north-occupied-1950-07-10]
+  routes:
+    - id: northern-3rd-division-1950-jochiwon
+      family: north-korea
+      stations: [Cheonan, Jeonui, Jochiwon]
+      passage: "Appleman, chapter 7, \"The Fight at Chonui\" and \"Choch'iwon\""
+      basis: sourced
+      why: "The 3rd Division comes to Cheonan at the end of the battle there, passes the 4th on the main road at Jeonui and attacks north of Jochiwon on 11 and 12 July (030.29, 030.55, 030.61, 030.63)."
+    - id: american-21st-infantry-1950-geum
+      family: usa
+      stations: [Jeonui, Jochiwon, Daepyeong-ri]
+      passage: "Appleman, chapter 7, \"The Fight at Chonui\" and \"Choch'iwon\""
+      basis: sourced
+      why: "The regiment falls back from Jeonui to its lines north of Jochiwon, and on 12 July over the Geum to Daepyeong-ri (030.58, 030.59, 030.63)."
+  markers:
+    jeonui: { name: Jeonui, what: "the town of the fight of 10 July 1950, on the road and the railway; about 36.68 N 127.20 E. In the north-korea colour. It is near the card, so the text links it", note: "attacked out of the fog on 10 July 1950", basis: sourced, why: "030.56 and 030.58; northern troops are at the town from 9 July (030.65)." }
+    jochiwon: { name: Jochiwon, what: "the town on the road to the Geum, lost on 12 July 1950; about 36.60 N 127.30 E. In the usa colour", note: "given up by the Americans on 12 July 1950", basis: sourced, why: "030.63 and 030.64." }
+    geum-crossing-0712: { name: Daepyeong-ri, what: "where the highway crosses the Geum and the 1st Battalion of the 21st Infantry takes its new line on the south bank on 12 July 1950; about 36.47 N 127.28 E. In the usa colour", note: "the 21st Infantry is over the Geum on 12 July 1950", basis: sourced, why: "030.63; the id is this page's own, since section 040 marks the place for its fight of 16 July." }
+  unmarked:
+    Cheonan: "where the northern divisions come from; the route starts there, and its own page marks it"
+    Osan: "named for where the 1st Battalion fought before; the first page marks it"
+    the Geum: "the marker at Daepyeong-ri stands on the river and names it in its note"
+    Gongju: "the 4th Division turns to its road after Jeonui; the Geum pages mark the town"
+
+sannae:
+  bbox: [127.25, 36.15, 127.65, 36.45]
+  zones: [south-korea-1950]
+  routes:
+    - id: prisoners-1950-sannae
+      family: civilians
+      stations: [Daejeon, Sannae]
+      passage: "Hanley and Chang, Summer of Terror, the paragraph that begins with the \"narrow, peaceful valley of Sannae\""
+      basis: reconstruction
+      why: "The source gives the start and the end: lorries from the prison in Daejeon to the valley (030.69). It names no road, and the line between them is inferred."
+  markers:
+    sannae: { name: Sannae, what: "the valley south-east of Daejeon where southern military and civil police shoot the prisoners in July 1950; the commission's report has the graves at Golryeonggol in Nangwol-dong, Dong-gu, Daejeon. In the south-korea colour", note: "southern police shoot prisoners into trenches, July 1950", basis: sourced, why: "030.69; the days are not known, so the note has the month alone." }
+    daejeon-july: { name: Daejeon, what: "the city from whose prison the lorries come; about 36.33 N 127.43 E. In the south-korea colour", note: "the prisoners are brought from the prison here", basis: sourced, why: "030.69 and 030.75." }
+  unmarked:
+    Seoul: "where the moved inmates came from; far outside the frame"
+    Washington: "where the photographs went"
+
+down-the-west-coast:
+  bbox: [125.9, 34.5, 129.3, 37.0]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-07-23]
+  routes:
+    - id: northern-6th-division-1950-suncheon
+      family: north-korea
+      stations: [Cheonan, Yesan, Gunsan, Jeonju, Gwangju, Suncheon]
+      passage: "Appleman, chapter 13, the paragraphs before \"Walker Acts\""
+      basis: reconstruction
+      why: "The stations are the source's (030.76, 030.78 to 030.82). From Yesan the division goes in two columns: the line follows the larger one, by Gunsan, and the road of the other is not given. From Gwangju the regiments part for Mokpo, Boseong, and Suncheon and Yeosu; the line follows the one by Suncheon, where all meet again."
+  markers:
+    yesan: { name: Yesan, what: "where the division sets out south in two columns on 13 July 1950; about 36.68 N 126.85 E. In the north-korea colour", note: "the 6th Division sets out south, 13 July 1950", basis: sourced, why: "030.78." }
+    gunsan: { name: Gunsan, what: "the port that falls without resistance; about 35.98 N 126.71 E. In the north-korea colour", note: "falls without resistance, July 1950", basis: sourced, why: "030.79: about the time of the attack on Daejeon; no source gives the day." }
+    jeonju: { name: Jeonju, what: "the town held by police where the two columns meet; about 35.82 N 127.15 E. In the north-korea colour", note: "defended by police and quickly taken, July 1950", basis: sourced, why: "030.80; no source gives the day." }
+    gwangju: { name: Gwangju, what: "the city in northern hands by 23 July 1950, where the three regiments part; about 35.15 N 126.91 E. In the north-korea colour", note: "in northern hands by 23 July 1950", basis: sourced, why: "030.81." }
+    suncheon: { name: Suncheon, what: "where the division gathers about 25 July 1950 for its drive on Busan; about 34.95 N 127.49 E. In the north-korea colour", note: "the division gathers here about 25 July 1950", basis: sourced, why: "030.82." }
+    busan-july: { name: Busan, what: "the port the division makes for, still in southern hands; about 35.10 N 129.04 E. In the south-korea colour", note: "the port the division makes for, 90 miles from Suncheon", basis: sourced, why: "030.82 and 030.85." }
+  unmarked:
+    Cheonan: "where the division turns off the main road; the route starts there, and its own page marks it"
+    the Geum: "the division crosses its lower course on the way to Gunsan; the route shows the crossing"
+    Daejeon: "the page names it for the time alone; the pages that follow mark it"
+    Mokpo: "one regiment goes there and comes back; passed through"
+    Boseong: "as Mokpo"
+    Yeosu: "as Mokpo"
+    Jinju: "named for the order of 24 July; section 060 marks it"
+    Gimcheon: "named for the order of 24 July; section 050 marks it"

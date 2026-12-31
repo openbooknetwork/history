@@ -1,0 +1,26 @@
+lnglat: [128.0, 36.43]
+name: "Battle of Sangju"
+date: "22 – 31 July 1950"
+result: "Northern victory; the Americans leave Sangju in the night of 31 July"
+source: https://en.wikipedia.org/wiki/Battle_of_Sangju_(1950)
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+images: [sangju-24th-infantry]
+sides:
+  - name: "United States and South Korea"
+    color: usa
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Horton V. White"]
+        strength: "3,157 men of the 24th Infantry on 14 July*"
+        casualties: "323, with 27 killed, 293 wounded and 3 missing*"
+      - name: "South Korea"
+        color: south-korea
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Pak Song-chol"]
+    strength: "About 5,000 men left at the end of July, by prisoners' accounts*"

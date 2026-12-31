@@ -7,6 +7,7 @@
     Okinawa is sent from Jinju to take the town, runs into the division at the pass above it and is broken; the
     survivors get away east by road and south to the coast. General Chae, who led the southern army when Seoul fell
     and came along as a guide, is killed at the pass. In September 313 American bodies are found in the area.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11", "060.12", "060.13", "060.14", "060.15", "060.17", "060.18", "060.20"]
   markers: [hadong, hadong-pass, jinju]
   battles: [{ id: hadong-1950, phases: false }]
 - id: geochang
@@ -16,8 +17,9 @@
   tells: >-
     The northern 4th Division has come south from Daejeon by the inner road, while the 6th went round by the outer
     one. Before dawn it attacks the weak American 34th Infantry at Geochang from two sides and drives it fifteen
-    miles east towards the Nakdong; the Americans blow the bridges behind them. On the same day Walker tells his
-    commanders at Sangju that there will be no more retreat.
+    miles east towards the Nakdong; the Americans blow the bridges behind them. On the same day Walker tells
+    the staff of the 25th Division at Sangju that there will be no more retreat.
+  rests_on: ["060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27", "060.28", "060.29", "060.30", "060.31", "060.32"]
   markers: [geochang, daejeon, hapcheon, sangju]
   battles: [{ id: geochang-1950, phases: false }]
 - id: jinju
@@ -29,6 +31,7 @@
     From Hadong the northern 6th Division comes up the road to Jinju. It pushes the weak American 19th Infantry back
     over the Nam river on 30 July, attacks the hills west of the town in the night and takes Jinju on the morning of
     31 July. The road to Masan, and behind it Busan, lies ahead.
+  rests_on: ["060.2", "060.33", "060.34", "060.35", "060.36", "060.37", "060.38", "060.39", "060.40", "060.41"]
   markers: [jinju, hadong, masan, busan]
   battles: [{ id: jinju-1950, phases: false }]
 - id: behind-the-nakdong
@@ -43,5 +46,6 @@
     about 92,000 men at the front against about 70,000. The Americans have lost 6,003 men by the end of July, and the
     south many times more, an estimate of about 70,000 by early August. In a line each: the first troops from America
     have come ashore at Busan on 31 July, and the fight for the roads to Masan begins.
-  markers: [waegwan, daegu, busan, masan, yeongdeok]
+  rests_on: ["060.42", "060.43", "060.44", "060.45", "060.46", "060.47", "060.48", "060.49", "060.50", "060.51", "060.52", "060.53", "060.54", "060.55", "060.57", "060.58", "060.59", "060.60", "060.61", "060.63", "060.64"]
+  markers: [waegwan, goryeong-bridge, daegu, busan, masan, yeongdeok]
   battles: []

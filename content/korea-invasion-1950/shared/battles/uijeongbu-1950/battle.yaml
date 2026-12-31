@@ -1,0 +1,18 @@
+lnglat: [127.05, 37.74]
+name: "Battle of Uijeongbu"
+date: "25–26 June 1950"
+result: "Northern victory"
+source: https://ko.wikipedia.org/wiki/동두천·포천-의정부_전투
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+    strength: "The 3rd and 4th Divisions, each with about 40 tanks*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Chae Byong-duk", "Yu Jae-hung", "Lee Hyung-keun"]
+    strength: "The 7th Division and part of the 2nd Division*"

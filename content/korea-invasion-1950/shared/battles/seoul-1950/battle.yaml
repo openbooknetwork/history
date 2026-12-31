@@ -1,0 +1,19 @@
+lnglat: [127.021, 37.602]
+name: "Fall of Seoul"
+date: "27–28 June 1950"
+result: "Northern victory; Seoul falls on 28 June"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Seoul
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+    strength: "The 3rd and 4th Divisions, with tanks*"
+    casualties: "About 1,500 in the two divisions, 25 to 28 June*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Chae Byong-duk", "Yu Jae-hung"]
+    strength: "Parts of several broken divisions*"

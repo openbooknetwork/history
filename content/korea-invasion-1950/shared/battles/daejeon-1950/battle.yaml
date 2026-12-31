@@ -1,0 +1,19 @@
+lnglat: [127.43, 36.33]
+name: "Battle of Daejeon"
+date: "19–20 July 1950"
+result: "Northern victory"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter11.htm
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+    casualties: "Infantry losses apparently light; at least 15 tanks destroyed, possibly 20 or more*"
+  - name: "United States"
+    color: usa
+    commanders: ["William Dean", "Charles E. Beauchamp"]
+    strength: "3,933 engaged*"
+    casualties: "1,150 dead, wounded and missing, or 1,095 with those captured*"

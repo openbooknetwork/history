@@ -1,0 +1,183 @@
+the-road-to-andong:
+  bbox: [128.35, 36.45, 128.95, 36.95]
+  zones: [south-korea-1950, north-occupied-1950-07-21]
+  routes:
+    - id: northern-12th-1950-andong
+      family: north-korea
+      stations: ["Punggi", "Yeongju", "Andong"]
+      passage: "Appleman, South to the Naktong, North to the Yalu, ch. XII, \"Yongdok and the East Coastal Corridor\", last pages; ch. VIII for the pass above Punggi"
+      basis: sourced
+  markers:
+    yeongju:
+      name: "Yeongju"
+      what: "the town north of the fighting, where the road to Andong starts, about 36.806 N 128.624 E"
+      note: "The fighting starts south of here on 21 July 1950"
+      basis: sourced
+    andong:
+      name: "Andong"
+      what: "the town at the crossing of the upper Nakdong, about 36.568 N 128.730 E"
+      note: "Falls to the northern 12th Division, 1 August 1950"
+      basis: sourced
+      rank: 2
+    andong-bridges:
+      name: "the Nakdong at Andong"
+      what: "the road bridge and the railway bridge, drawn as cut, about 36.555 N 128.722 E"
+      note: "Two bridges blown with southern troops still across"
+      basis: reconstruction
+      why: "The newspaper account names the two bridges at Andong and gives no spot. The marker stands on the river just south of the town."
+      rank: 1
+  unmarked:
+    Punggi: "a station of the route"
+    Danyang: "the crossing taken before the page opens, outside the frame"
+    Pohang: "the goal of an order that the division could not meet, far outside the frame"
+the-road-to-sangju:
+  bbox: [127.82, 36.27, 128.28, 36.58]
+  zones: [south-korea-1950, north-occupied-1950-07-21]
+  routes:
+    - id: northern-15th-1950-sangju
+      family: north-korea
+      stations: ["the Gallyeong pass", "Hwaryeongjang", "ten miles west of Sangju"]
+      passage: "Appleman, ch. XII, \"The U.S. 25th Division at Sangju\": the division clears the mountain passes and closes with the regiment by 26 July"
+      basis: reconstruction
+      why: "Appleman names the road from the west and no village on it. The regiment's history has the American right on the road from the Gallyeong pass, and the ambushes of section 040 have the division come over that pass. The line stops where the regiment stood on 26 July."
+    - id: 24th-infantry-1950-sangju
+      family: usa
+      stations: ["ten miles west of Sangju", "Sangju"]
+      passage: "Appleman, ch. XII, \"The U.S. 25th Division at Sangju\"; Black Soldier, White Army, ch. 5: eight miles west on 29 July, three miles on 30 July, through the town in the night of 31 July"
+      basis: sourced
+  markers:
+    sangju-town:
+      name: "Sangju"
+      what: "the crossroads of the mountain roads, about 36.411 N 128.159 E"
+      note: "The Americans leave in the night of 31 July 1950"
+      basis: sourced
+    hills-west-of-sangju:
+      name: "hills west of Sangju"
+      what: "the last high ground that could be held, three miles west of the town, about 36.42 N 128.11 E"
+      note: "Last line of the 24th Infantry, 30 July 1950"
+      basis: reconstruction
+      why: "Appleman gives the distance, three miles, and the side of the town. The spot is set by that distance along the road."
+  unmarked:
+    Hwaryeongjang: "a station of the northern route; section 040 marks it"
+    Boeun: "the far end of the road, marked on the page of Hwanggan"
+    Korea: "the whole country"
+    the Nakdong: "the river behind the town, at the edge of the frame; the text only names its valley"
+yeongdong:
+  bbox: [127.36, 36.05, 127.94, 36.42]
+  zones: [south-korea-1950, north-occupied-1950-07-23]
+  routes:
+    - id: northern-3rd-1950-yeongdong
+      family: north-korea
+      stations: ["Daejeon", "Okcheon", "Yeongdong"]
+      passage: "Appleman, ch. XII, \"The 1st Cavalry Division Loses Yongdong\": down the main highway from 22 July"
+      basis: reconstruction
+      why: "Appleman gives Daejeon, the main highway and Yeongdong. Okcheon lies on that road between the two."
+  markers:
+    yeongdong-town:
+      name: "Yeongdong"
+      what: "the town on the main road, about 36.175 N 127.783 E; no note, since three pages show it"
+      basis: sourced
+    daejeon-late-july:
+      name: "Daejeon"
+      what: "the city behind the northern 3rd Division, about 36.33 N 127.43 E"
+      note: "In northern hands since 20 July 1950"
+      basis: sourced
+    battalion-north-west:
+      name: "hills north-west of Yeongdong"
+      what: "the American position on the Daejeon road, four miles north-west of Yeongdong and south of the Geum, about 36.21 N 127.73 E"
+      note: "1st Battalion, 8th Cavalry, attacked 23–24 July 1950"
+      basis: sourced
+    battalion-south-west:
+      name: "road south-west of Yeongdong"
+      what: "the American position two miles south-west of Yeongdong, about 36.155 N 127.755 E; the northern roadblock stood a mile and a half behind it"
+      note: "2nd Battalion, 8th Cavalry, cut off until 25 July 1950"
+      basis: sourced
+  unmarked:
+    Okcheon: "a station of the route"
+    Daegu: "the far end of the main road, outside the frame"
+    Pohang: "where the division landed, outside the frame"
+the-road-to-hwanggan:
+  bbox: [127.6, 35.93, 128.24, 36.54]
+  zones: [south-korea-1950, north-occupied-1950-07-23]
+  routes:
+    - id: northern-2nd-1950-hwanggan
+      family: north-korea
+      stations: ["Boeun", "Sangyong-ri", "high ground north of Hwanggan"]
+      passage: "Appleman, ch. XII, \"The 27th Infantry's Baptism of Fire\""
+      basis: reconstruction
+      why: "Appleman names Boeun, Sangyong-ri and the high ground near Hwanggan. The road between them is drawn by the road of today."
+    - id: northern-7th-regiment-1950-chirye
+      family: north-korea
+      stations: ["Yeongdong", "Chirye"]
+      passage: "Appleman, ch. XII, \"Retreat\": south-west from Yeongdong on the Muju road, then through Chirye against Gimcheon"
+      basis: reconstruction
+      why: "Appleman gives the start, the road and Chirye. The line first goes south-west along that road and then bends east; its course between is inferred from the roads of today."
+    - id: 27th-infantry-1950-gimcheon
+      family: usa
+      stations: ["Hwanggan", "Gimcheon"]
+      passage: "Appleman, ch. XII, \"The 27th Infantry's Baptism of Fire\": before dawn on 29 July, through the cavalry's lines to about a mile east of Gimcheon"
+      basis: sourced
+  markers:
+    boeun-town:
+      name: "Boeun"
+      what: "the town the northern 2nd Division comes through, about 36.483 N 127.717 E"
+      note: "A patrol meets the northern column, night of 23 July 1950"
+      basis: sourced
+    hwanggan:
+      name: "Hwanggan"
+      what: "where the Boeun road meets the main road, about 36.236 N 127.897 E; no note, since two pages show it"
+      basis: sourced
+    yeongdong-town:
+      name: "Yeongdong"
+      what: "the town lost on 25 July, about 36.175 N 127.783 E; no note, since three pages show it"
+      basis: sourced
+    gimcheon-town:
+      name: "Gimcheon"
+      what: "the town the cavalry falls back to, about 36.12 N 128.12 E"
+      note: "The cavalry falls back here from 29 July 1950"
+      basis: sourced
+    chirye:
+      name: "Chirye"
+      what: "the town on the cavalry's left flank, about 35.97 N 128.05 E"
+      note: "Northern troops begin to arrive, 29 July 1950"
+      basis: sourced
+  unmarked:
+    Sangyong-ri: "the battle card stands there, and a second icon would lie under it"
+    Daejeon: "the city lost before the page opens, outside the frame"
+    Waegwan: "where the 27th Infantry is sent as a reserve, outside the frame"
+no-gun-ri:
+  bbox: [127.74, 36.14, 127.94, 36.27]
+  zones: [south-korea-1950, north-occupied-1950-07-26]
+  routes:
+    - id: refugees-1950-no-gun-ri
+      family: civilians
+      stations: ["Imgye-ri", "Jugok-ri", "No Gun Ri"]
+      passage: "Joint statement of January 2001, 2.c.(2), and No Gun Ri Review, executive summary, \"Background - The Korean Account\""
+      basis: reconstruction
+      why: "The Korean witnesses give the villages and the main road, and the statement repeats them as testimony. The line between is drawn along the main road; it ends on the railway at No Gun Ri."
+  markers:
+    no-gun-ri-bridge:
+      name: "No Gun Ri"
+      what: "the double railway underpass, 36.2153 N 127.8803 E"
+      note: "Soldiers fire on refugees under it, between 26 and 29 July 1950"
+      basis: sourced
+    yeongdong-town:
+      name: "Yeongdong"
+      what: "the town in northern hands since the evening of 25 July, about 36.175 N 127.783 E; no note, since three pages show it"
+      basis: sourced
+    hwanggan:
+      name: "Hwanggan"
+      what: "the town the Americans hold until 29 July, about 36.236 N 127.897 E; no note, since two pages show it"
+      basis: sourced
+    jugok-ri:
+      name: "Jugok-ri"
+      what: "one of the two villages the refugees came from, on the main road east of Yeongdong"
+      note: "Village of many of the refugees"
+      basis: reconstruction
+      why: "The sources name the village and its road and give no coordinates. The cartographer places it by the village of today."
+    imgye-ri:
+      name: "Imgye-ri"
+      what: "the other village, in the hills beside the main road"
+      note: "Village of many of the refugees"
+      basis: reconstruction
+      why: "The sources name the village, in the mountains near Jugok-ri, and give no coordinates. The cartographer places it by the village of today."

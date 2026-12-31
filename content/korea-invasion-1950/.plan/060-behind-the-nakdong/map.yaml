@@ -1,0 +1,187 @@
+# map.yaml of section 060: the cartographer and the map auditor read it. By page id.
+hadong:
+  bbox: [127.4, 34.8, 128.3, 35.35]
+  zones: [south-korea-1950, north-occupied-1950-07-26]
+  routes:
+    - id: northern-sixth-1950-hadong
+      family: north-korea
+      stations: ["Suncheon", "Hadong", "the Hadong pass"]
+      passage: "Appleman, chapter 13, the opening pages and \"The Trap at Hadong\""
+      basis: reconstruction
+      why: "The division gathers at Suncheon about 25 July, takes Hadong and meets the Americans at the pass. No source read gives its road between Suncheon and Hadong: the line joins the towns."
+    - id: twenty-ninth-infantry-1950-hadong
+      family: usa
+      stations: ["Jinju", "Hoengcheon", "the Hadong pass"]
+      passage: "Appleman, chapter 13, \"The Trap at Hadong\""
+      basis: sourced
+      why: "The battalion left Jinju to the south, round an impassable ford, and came back to the main road from Jinju to Hadong before Hoengcheon, so the first part of the line may bend south."
+    - id: hadong-survivors-1950-coast
+      family: usa
+      stations: ["the Hadong pass", "the coast five miles south of Hadong"]
+      passage: "Appleman, chapter 13, \"The Trap at Hadong\""
+      basis: sourced
+      why: "The group of 97 men. The line ends at the coast, where the fishing boat took them on board: the voyage is not drawn."
+  markers:
+    hadong-pass:
+      name: "Hadong pass"
+      what: "the pass on the road to Jinju, a mile and a half east of Hadong, where the battalion was broken"
+      note: "General Chae is killed here, 27 July 1950"
+      basis: reconstruction
+      why: "Appleman puts the pass a mile and a half east of the town, on the southern shoulder of a high mountain north of the road. The point is measured from the town along the road."
+    hadong:
+      name: "Hadong"
+      what: "the town on the Seomjin that the battalion was sent to take, in northern hands"
+      basis: sourced
+    jinju:
+      name: "Jinju"
+      what: "the American base, from which the battalion set out and to which survivors came back by road"
+      basis: sourced
+  unmarked:
+    Suncheon: "where the northern division gathered: a station of its route"
+    Hoengcheon: "where the battalion spent the night, three miles from Hadong: a station of its route"
+    the Seomjin: "the river the map shows"
+    Busan: "far to the east, where the survivors were landed: named only"
+    Okinawa: "where the battalion came from: far off the frame"
+    Yeongnam: "Chae's district, the southeast: named only"
+    Seoul: "where Chae commanded in June: far off the frame"
+geochang:
+  bbox: [127.25, 35.35, 128.55, 36.55]
+  zones: [south-korea-1950, north-occupied-1950-07-29]
+  routes:
+    - id: northern-fourth-1950-geochang
+      family: north-korea
+      stations: ["Daejeon", "Geumsan", "Anui", "Geochang"]
+      passage: "Appleman, chapter 13, \"The N.K. 4th Divisions Joins the Enveloping Move\" and \"The N.K. 4th Division seizes the Koch'ang Approach to the Naktong\""
+      basis: reconstruction
+      why: "Appleman gives the four towns. He gives no road between Geumsan and Anui: the line joins them."
+    - id: thirty-fourth-infantry-1950-sanje-ri
+      family: usa
+      stations: ["Geochang", "Sanje-ri"]
+      passage: "Appleman, chapter 13, \"The N.K. 4th Division seizes the Koch'ang Approach to the Naktong\""
+      basis: reconstruction
+      why: "The regiment went back 15 miles on the road to Hapcheon, to hills near Sanje-ri. The end of the line is measured along that road and stops short of Hapcheon."
+  markers:
+    geochang:
+      name: "Geochang"
+      what: "the town in its basin, attacked before dawn from the north and across the road to the east"
+      note: "Attacked before dawn, 29 July 1950"
+      basis: sourced
+    daejeon:
+      name: "Daejeon"
+      what: "where the northern 4th Division rested and from which it set out"
+      note: "The northern 4th Division sets out, 23 July 1950"
+      basis: sourced
+    hapcheon:
+      name: "Hapcheon"
+      what: "the next town on the road to the Nakdong: the Americans stopped in the hills west of it"
+      note: "The Americans stop west of the town, 29 July 1950"
+      basis: sourced
+    sangju:
+      name: "Sangju"
+      what: "the command post of the American 25th Division, where Walker spoke"
+      note: "Walker: no more retreating, 29 July 1950"
+      basis: sourced
+  unmarked:
+    Geumsan: "a station of the northern route"
+    Anui: "a station of the northern route, where an American company was cut off on 27 July"
+    Sanje-ri: "the end of the American route"
+    Gimcheon: "the road north from Geochang leads there: named only"
+    the Nakdong: "the river the map shows"
+jinju:
+  bbox: [127.65, 34.8, 129.2, 35.55]
+  zones: [south-korea-1950, north-occupied-1950-07-29]
+  routes:
+    - id: northern-sixth-1950-jinju
+      family: north-korea
+      stations: ["Hadong", "Jinju"]
+      passage: "Appleman, chapter 13, \"Chinju Falls to the Enemy - 31 July\""
+      basis: sourced
+    - id: nineteenth-infantry-1950-uiryeong
+      family: usa
+      stations: ["Jinju", "Uiryeong"]
+      passage: "Appleman, chapter 13, \"Chinju Falls to the Enemy - 31 July\""
+      basis: sourced
+      why: "The 2nd Battalion, by the road north of the Nam."
+    - id: nineteenth-infantry-1950-jinju-pass
+      family: usa
+      stations: ["the hills four miles south of Jinju", "the Jinju pass on the Masan road"]
+      passage: "Appleman, chapter 13, \"Chinju Falls to the Enemy - 31 July\""
+      basis: reconstruction
+      why: "The 1st Battalion went ten miles east on the Masan road from its hills four miles south of the town. The point of the pass is measured from these two figures."
+  markers:
+    jinju:
+      name: "Jinju"
+      what: "the town on the Nam that fell on the morning of 31 July"
+      basis: sourced
+    hadong:
+      name: "Hadong"
+      what: "where the northern division started up the road to Jinju"
+      basis: sourced
+    masan:
+      name: "Masan"
+      what: "the next town on the road to Busan"
+      basis: sourced
+    busan:
+      name: "Busan"
+      what: "the port on which the defence rested"
+      basis: sourced
+  unmarked:
+    the Nam: "the river the map shows"
+    Korea: "the whole land: named only"
+    Uiryeong: "the end of the 2nd Battalion's route"
+behind-the-nakdong:
+  bbox: [127.95, 34.85, 129.65, 36.65]
+  zones: [south-korea-1950, north-occupied-1950-08-04]
+  routes:
+    - id: twenty-fifth-division-1950-masan
+      family: usa
+      stations: ["Sangju", "Gimcheon", "Waegwan", "Masan"]
+      passage: "Appleman, chapter 15, \"The 25th Division Moves South\""
+      basis: reconstruction
+      why: "Appleman gives the road by Gimcheon to Waegwan, and the railway from Waegwan to Masan with no station between: the last part joins the two towns east of the Nakdong. The 1st Cavalry Division also came from the Gimcheon area to Waegwan, and Appleman does not name its road, so it has no line of its own."
+    - id: twenty-fourth-division-1950-goryeong
+      family: usa
+      stations: ["Sanje-ri", "Hapcheon", "Goryeong", "the Goryeong bridge"]
+      passage: "Appleman, chapter 15, \"United Nations Forces Withdraw Behind the Naktong\""
+      basis: reconstruction
+      why: "Appleman gives the hills at Sanje-ri on the Hapcheon road and the crossing by the bridge between Goryeong and Daegu. The road between Hapcheon and Goryeong is inferred from the two."
+  markers:
+    waegwan:
+      name: "Waegwan"
+      what: "the railway and road bridges over the Nakdong, blown at dusk on 3 August; shown as cut"
+      note: "Bridge blown with refugees on it, dusk, 3 August 1950"
+      basis: sourced
+      rank: 2
+    goryeong-bridge:
+      name: "Goryeong bridge"
+      what: "the bridge over the Nakdong on the road from Goryeong to Daegu, blown on 3 August; shown as cut"
+      note: "Blown on 3 August 1950"
+      basis: reconstruction
+      why: "Appleman names the bridge by the two towns. The point is where the road between them meets the Nakdong."
+      rank: 1
+    daegu:
+      name: "Daegu"
+      what: "the headquarters of the Eighth Army, about 10 miles behind the river"
+      note: "Eighth Army headquarters, 4 August 1950"
+      basis: sourced
+    busan:
+      name: "Busan"
+      what: "the port at the south-east corner of the rectangle, where the troops from the United States landed"
+      basis: sourced
+    masan:
+      name: "Masan"
+      what: "the south-west corner of the rectangle"
+      basis: sourced
+    yeongdeok:
+      name: "Yeongdeok"
+      what: "the north-east corner of the rectangle, on the coast"
+      note: "North-east corner of the line, 4 August 1950"
+      basis: sourced
+  unmarked:
+    Tuksong-dong: "the veterans' name for the place of the second bridge: no source read puts it on a map"
+    the Notch: "the pass west of Masan: the fight there is one line, and the map would be crowded"
+    Sangju: "the start of the 25th Division's route"
+    Gimcheon: "a station of the 25th Division's route"
+    Jinju: "in northern hands since the page before: named only"
+    the Nakdong: "the river the map shows"
+    the Pusan Perimeter: "the name of the rectangle itself, which the zones show"

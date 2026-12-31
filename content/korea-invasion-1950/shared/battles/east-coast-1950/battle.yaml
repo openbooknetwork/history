@@ -1,0 +1,19 @@
+lnglat: [128.89, 37.75]
+name: "Battle of Gangneung"
+date: "25–28 June 1950"
+result: "Northern victory; the southern division withdraws whole"
+source: https://ko.wikipedia.org/wiki/강릉_전투
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "The 5th Division, the 766th Unit and guerrillas*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: []
+    strength: "The 8th Division, 6,866 men on 1 June*"
+    casualties: "6,135 men left on 29 June*"

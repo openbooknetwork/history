@@ -1,0 +1,87 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it.
+# "Institute for Military History" is the South Korean one, whose 6·25 War History the texts call the South Korean official history.
+- id: osan-1950
+  page: task-force-smith
+  phases: true
+- id: cheonan-1950
+  page: cheonan
+  phases: false
+  name: Battle of Cheonan
+  date: "7 – 8 July 1950"
+  site: Cheonan
+  sides:
+    - name: United States
+      family: usa
+      commanders: [William Dean, Robert R. Martin]
+      strength: "Appleman: the 34th Infantry, with its 3rd Battalion in the town"
+      strength_claims: ["030.22", "030.27"]
+      casualties: "Appleman: of the 3rd Battalion 175 men got out"
+      casualties_claims: ["030.32"]
+    - name: North Korea
+      family: north-korea
+      commanders: [Lee Kwon-mu]
+      strength: "Appleman: the 16th and 18th Regiments of the 4th Division, with tanks"
+      strength_claims: ["030.29"]
+  outcome: "Northern victory: the town taken on 8 July"
+- id: dongnak-ri-1950
+  page: dongnak-ri
+  phases: false
+  name: Battle of Dongnak-ri
+  date: "6 – 7 July 1950"
+  site: the school and the road at Dongnak-ri
+  sides:
+    - name: South Korea
+      family: south-korea
+      commanders: [Kim Jong-su]
+      strength: "Institute for Military History: the 2nd and 3rd Battalions of the 7th Regiment"
+      strength_claims: ["030.34", "030.38"]
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "Institute for Military History: over 2,000, the 48th Regiment and the units with it"
+      strength_claims: ["030.34", "030.41"]
+      casualties: "By the southern count about 1,000 dead (Institute for Military History); 97 prisoners (Institute for Military History) or 132 (Encyclopedia of Korean Culture)"
+      casualties_claims: ["030.40", "030.41"]
+  outcome: Southern victory
+- id: jincheon-1950
+  page: jincheon
+  phases: false
+  name: Battle of Jincheon
+  date: "8 – 11 July 1950"
+  site: Jincheon and the hills Bonghwasan and Munansan
+  sides:
+    - name: South Korea
+      family: south-korea
+      commanders: [Kim Seok-won]
+      strength: The Capital Division
+      strength_claims: ["030.45"]
+      casualties: "Institute for Military History: 28 killed and 135 wounded, for the whole battle to 13 July"
+      casualties_claims: ["030.46", "030.53"]
+    - name: North Korea
+      family: north-korea
+      commanders: [Choe Hyon]
+      strength: "Appleman: the 2nd Division"
+      strength_claims: ["030.45"]
+      casualties: "Institute for Military History: 550 killed, by the southern division's claim, for the whole battle to 13 July"
+      casualties_claims: ["030.46", "030.53"]
+  outcome: "Northern victory: the southern division withdraws towards Cheongju"
+- id: jochiwon-1950
+  page: jochiwon
+  phases: false
+  name: Battle of Jochiwon
+  date: "10 – 12 July 1950"
+  site: the road from Jeonui to Jochiwon
+  sides:
+    - name: United States
+      family: usa
+      commanders: [Richard W. Stephens, Carl C. Jensen, Charles B. Smith]
+      strength: "Appleman: about 500 men at Jeonui and 667 in the 3rd Battalion"
+      strength_claims: ["030.56", "030.62"]
+      casualties: "Appleman: nearly 60 per cent of the 3rd Battalion"
+      casualties_claims: ["030.62"]
+    - name: North Korea
+      family: north-korea
+      commanders: [Lee Kwon-mu, Lee Yong-ho]
+      strength: "Appleman: the 4th and 3rd Divisions, with tanks"
+      strength_claims: ["030.55"]
+  outcome: "Northern victory: the Americans fall back over the Geum"

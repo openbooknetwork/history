@@ -1,0 +1,20 @@
+lnglat: [127.686, 37.003]
+name: "Battle of Dongnak-ri"
+date: "6 – 7 July 1950"
+result: "Southern victory"
+source: https://ko.wikipedia.org/wiki/동락리_전투
+default_language: en
+images: [dongnak-ri-monument]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Kim Jong-su"]
+    strength: "The 2nd and 3rd Battalions of the 7th Regiment*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "Over 2,000, the 48th Regiment and the units with it*"
+    casualties: "By the southern count about 1,000 dead, and 97 or 132 prisoners*"

@@ -4,12 +4,39 @@
   when: "1950-06-27"
   tells: >-
     The road from Uijeongbu to Seoul is open. The government leaves for Daejeon, the army command goes south over the
-    Han in the morning and is back by evening, and refugees fill the streets. What is left of several southern
+    Han and is back by evening, and refugees fill the streets. What is left of several southern
     divisions gathers north of the city and falls back to its edge, at the Miari hills. In a line: American fighters
-    that cover the flight of foreigners shoot down seven northern aircraft over Gimpo and Seoul. The page stops
+    that cover the flight of foreigners shoot down seven northern aircraft over Gimpo, Seoul and Incheon. The page stops
     before the attack of the evening, which the phase pages tell.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.14", "020.15", "020.16"]
   markers: [uijeongbu-0627, miari-0627, seoul-0627, siheung-0627, daejeon-0627, gimpo-0627]
   battles: [{ id: seoul-1950, phases: true }]
+- id: seoul-hills-of-miari
+  title: "The Hills of Miari"
+  date: "27–28 June 1950"
+  when: "1950-06-27"
+  until: "1950-06-28"
+  tells: >-
+    On the evening of 27 June, in heavy rain, the first northern troops reach the hills of Miari at the edge of Seoul and
+    are thrown back. The places of the southern units on the hills rest on one account. Around midnight tanks and
+    infantry come again, and at about one in the morning tanks cross the Miari pass. Another account has tanks go round
+    by Cheongnyangni, and one has a tank at the Changdeok palace as early as eleven. A few tanks are in the city while
+    southern troops on the hills still hold.
+  phase_of: seoul-1950
+  markers: [miari-pass-0627, hoegi-dong-0627, hongneung-0628, changdeok-palace-0627]
+  battles: []
+- id: seoul-falls
+  title: "Seoul Falls"
+  date: "28 June 1950"
+  when: "1950-06-28"
+  tells: >-
+    In the morning the line on the hills gives way. Small groups fight in the streets, each on its own, and about a
+    company of southern soldiers holds out all day on Namsan, the hill inside the city. The northern 3rd and 4th
+    Divisions occupy Seoul. The hour at which the centre falls is disputed, from half past eleven to the early
+    afternoon. The drive on the city since 25 June has cost the two divisions about 1,500 men.
+  phase_of: seoul-1950
+  markers: [miari-pass-0628, namsan-0628, seoul-centre-0628]
+  battles: []
 - id: han-bridges
   title: "The Bridges over the Han"
   date: "28 June 1950"
@@ -18,8 +45,9 @@
     Between two and three in the morning, while the line north of Seoul still holds, southern engineers blow the road
     and rail bridges over the Han without warning. Soldiers and civilians crowd the road bridge, and 200 to 800 of them
     die. Much of the southern army is cut off north of the river with its guns and lorries, and men cross in small boats
-    and on rafts. One railway bridge is not fully broken. Who gave the order is disputed.
-  markers: [seoul-0628, han-road-bridge-0628, han-rail-bridges-0628]
+    and on rafts. The railway bridges are not all fully broken. Who gave the order is disputed.
+  rests_on: ["020.8", "020.20", "020.26", "020.27", "020.28", "020.29", "020.30", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.39", "020.40", "020.86"]
+  markers: [seoul-0628, miari-0628, han-road-bridge-0628, han-rail-bridges-0628, gwangjin-bridge-0628]
   battles: []
 - id: killings-behind-the-armies
   title: "Killings behind Both Armies"
@@ -27,11 +55,13 @@
   when: "1950-06-28"
   until: "1950-09"
   tells: >-
-    In Seoul northern soldiers kill wounded soldiers, patients and staff of the university hospital. In the south police
+    In Seoul northern soldiers kill wounded soldiers and patients of the university hospital; whether staff were among
+    the dead is disputed. In the south police
     and army units arrest members of the Bodo League, a body for former leftists that the state itself had set up, and
     shoot them as the front moves south, on into September. The number of dead is an estimate, from tens of thousands
     to about 200,000.
-  markers: [seoul-hospital-0628]
+  rests_on: ["020.24", "020.41", "020.42", "020.43", "020.44", "020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52", "020.54", "020.55", "020.56", "020.57"]
+  markers: [seoul-hospital-0628, cheongwon-1950, ulsan-1950]
   battles: []
 - id: american-troops-allowed
   title: "Truman Allows Ground Troops"
@@ -42,6 +72,7 @@
     troops from Japan to fight in Korea. Behind the decision stand the two votes of the Security Council, taken without
     the Soviet delegate. By now 2,001 foreigners have been taken to Japan by sea and air. In a line: Truman also allows
     the bombing of the north and orders a blockade.
+  rests_on: ["020.58", "020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.65", "020.66", "020.67", "020.68", "020.69", "020.70"]
   markers: [suwon-0630, han-front-0630, tokyo-0630, busan-0630]
   battles: []
 - id: line-on-the-han
@@ -53,5 +84,6 @@
     Southern troops gathered from broken divisions defend Yeongdeungpo, on the south bank of the Han, for two days
     against the northern 4th Division, which has no tanks over the river yet. The fight costs it 227 killed and 1,822
     wounded. Then a railway bridge is repaired for tanks, the first of them cross on 3 July, and the road south is open.
-  markers: [seoul-0701, yeongdeungpo-0701, han-rail-bridge-0701, suwon-0701]
+  rests_on: ["020.38", "020.69", "020.70", "020.71", "020.72", "020.73", "020.74", "020.75", "020.76", "020.77", "020.78", "020.79", "020.80", "020.81", "020.82", "020.83", "020.86", "020.87"]
+  markers: [seoul-0701, yeongdeungpo-0701, han-rail-bridge-0701, siheung-0701, suwon-0701]
   battles: [{ id: han-river-line-1950, phases: false }]

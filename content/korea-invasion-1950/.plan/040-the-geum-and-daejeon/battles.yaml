@@ -1,0 +1,72 @@
+- id: geum-river-1950
+  page: the-geum-line
+  phases: false
+  name: "Battle of the Geum River"
+  date: "14–16 July 1950"
+  site: "Daepyeong-ri and Gongju"
+  sides:
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+    - name: "United States"
+      family: usa
+      commanders: ["William Dean"]
+      strength: "Appleman: 3,401 in the 19th Infantry and the units beside it"
+      strength_claims: ["040.15"]
+      casualties: "Appleman: 650 in the 19th Infantry and the units beside it on 16 July; 136 missing from the guns at Samyo on 14 July"
+      casualties_claims: ["040.15", "040.9"]
+  outcome: "Northern victory"
+- id: mungyeong-1950
+  page: the-passes-of-mungyeong
+  phases: false
+  name: "Battle of the Mungyeong Passes"
+  date: "14–27 July 1950"
+  site: "Ihwaryeong and Joryeong"
+  sides:
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      casualties: "Appleman, from prisoners: 5,000"
+      casualties_claims: ["040.46"]
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Kim Jong-oh"]
+  outcome: "Northern victory after a long delay"
+- id: hwaryeongjang-1950
+  page: the-ambushes-at-hwaryeongjang
+  phases: false
+  name: "Battle of Hwaryeongjang"
+  date: "17–25 July 1950"
+  site: "Sanggok-ri and Donggwan-ri"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Paik Sun-yup"]
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Pak Song-chol"]
+      casualties: "Encyclopedia of Korean Culture: some 250 killed at Sanggok-ri and some 350 at Donggwan-ri, by the southern count"
+      casualties_claims: ["040.53"]
+  outcome: "Southern victory"
+- id: yeongdeok-1950
+  page: the-coast-road-at-yeongdeok
+  phases: false
+  name: "Battle of Yeongdeok"
+  date: "17 July – 2 August 1950"
+  site: Yeongdeok
+  sides:
+    - name: "South Korea and the United States"
+      family: south-korea
+      commanders: []
+      forces:
+        - { name: "South Korea", family: south-korea, commanders: ["Lee Jun-sik"] }
+        - { name: "United States", family: usa, commanders: [] }
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      casualties: "Appleman, from prisoners: about 40 per cent of the 5th Division in two weeks"
+      casualties_claims: ["040.72"]
+  outcome: "Southern troops hold the town on 2 August"
+- id: daejeon-1950
+  page: one-more-day-at-daejeon
+  phases: true

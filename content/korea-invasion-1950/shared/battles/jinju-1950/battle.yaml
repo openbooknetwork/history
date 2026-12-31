@@ -1,0 +1,18 @@
+lnglat: [128.085, 35.19]
+name: "The Fall of Jinju"
+date: "29 – 31 July 1950"
+result: "Northern victory"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter13.htm
+images: [jinju-1950-town]
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Northern 6th Division"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+  - name: "American 19th Infantry"
+    color: usa
+    commanders: ["Ned D. Moore"]
+    strength: "1,544 men by its colonel, 1,895 by its own report*"

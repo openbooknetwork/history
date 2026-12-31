@@ -1,13 +1,19 @@
 - id: dabu-dong
   title: "The Mountains North of Daegu"
-  date: "13 August 1950"
-  when: "1950-08-13"
+  date: "13 – 28 August 1950"
+  when: "1950-08-14"
+  until: "1950-08-28"
   tells: "The southern army draws its line in to the mountains north of Daegu. The southern 1st Division moves there in
-    the night of 12 August and gathers at Dabu-dong, with one regiment for Hill 328 near the river, one for the
-    mountains of Suam and Yuhak, and one for the road. Three northern divisions are over the Nakdong in front of it.
-    The first day of the battle is in doubt: Appleman has fighting on Yuhak mountain some days earlier."
-  markers: [dabu-dong-village, hill-328, suam-mountain, yuhak-mountain]
-  battles: [{ id: dabu-dong-1950, phases: true }]
+    the night of 12 August and finds northern troops on Yuhak mountain first; three northern divisions are over the
+    Nakdong in front of it. From 15 August the north attacks along the whole line: Hill 328 is lost and retaken, and on
+    17 August the northern 13th Division breaks through to the road above Dabu-dong. Shells fall on Daegu on 18 August,
+    the government leaves for Busan, and people ordered out of the city crowd the roads until the army stops the flight.
+    In the night of 20 August the north sends its 15th Division away to the east, towards Yeongcheon. The southern 12th
+    Regiment retakes Yuhak mountain by a night attack on 22 August, and on 28 August the division retakes Suam mountain
+    and holds its whole line. The first and the last day of the battle are in doubt. The page tells the mountains; the
+    road below is told on the page of the Bowling Alley."
+  markers: [dabu-dong-village, hill-328, suam-mountain, yuhak-mountain, daegu-shelled]
+  battles: [{ id: dabu-dong-1950, phases: false }]
 - id: hill-303
   title: "Hill 303"
   date: "15 – 17 August 1950"
@@ -36,10 +42,10 @@
   date: "17 – 23 August 1950"
   when: "1950-08-17"
   until: "1950-08-23"
-  tells: "The northern 6th Division, filled up with recruits from Seoul, attacks the American 35th Infantry on the hills
-    of Sibidang, above the road and railway to Masan. Posts are lost at night and retaken by day. On 23 August the
-    attackers break off."
-  markers: [komam-ri-village, sibidang-hill, masan-road]
+  tells: "The northern 6th Division, filled up with recruits from Seoul, attacks the American 35th Infantry on
+    Sibidang mountain and the hills beside it, above the road and railway to Masan. Posts are lost at night and retaken
+    by day. On 23 August the attackers break off."
+  markers: [komam-ri-village, sibidang-mountain-august, masan-road]
   battles: [{ id: komam-ni-1950, phases: false }]
 - id: battle-mountain
   title: "Battle Mountain"

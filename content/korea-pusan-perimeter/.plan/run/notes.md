@@ -7,3 +7,4 @@
   `write_page_list.md` asks for every fault to be fixed: three coordinators named it.
 - pre-plan, 2026-12-31: the counts of `agree-page-lists` leave the phase pages out and the brief's hold them.
 - pre-plan, 2026-12-31: no instruction says that a marker id stands in one section only: section 040 ran twice.
+- 2026-12-31: the five notes above are answered on the branch `phase-days-in-the-brief`, from `main`, not merged.

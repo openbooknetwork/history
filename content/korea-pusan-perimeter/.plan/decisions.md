@@ -26,9 +26,17 @@
   bulge, seven pages open on a later day of their own span, and the order of 20 August opens on 23 August: 35 pages.
   The comparison with the rest of the war goes to a note.
 - 2026-12-31 away ruling: both sections write "Sibidang mountain" — one place has one name.
-- 2026-12-31 cloud ruling: 030 keeps 23 August as its first day — the order of about 20 August stands in the date
+- 2026-12-31 away ruling: 030 keeps 23 August as its first day — the order of about 20 August stands in the date
   line, and the page follows the last phase page of the Bowling Alley.
-- 2026-12-31 cloud ruling: 040 keeps 3 September as its first day — the attack on Hill 518 from 2 September stands in
+- 2026-12-31 away ruling: 040 keeps 3 September as its first day — the attack on Hill 518 from 2 September stands in
   the date line, and the page follows the last phase page of the second bulge.
-- 2026-12-31 cloud ruling: the brief of 35 pages is agreed as it stands — the user approved it before going away.
+- 2026-12-31 away ruling: the brief of 35 pages is agreed as it stands — the user approved it before going away.
 - For the researcher of 020: the government page puts the southern 15th Regiment on Hill 328, Appleman the 13th.
+- 2026-12-31 away ruling: the page lists agreed at 23 pages (6, 6, 6, 5) — with the 12 phase pages of the four
+  battles they make the brief's 35, the battles stand in the brief's order, and no page starts before the last phase
+  of a battle ahead of it, by the days of `rules.md`.
+- step final-brief: done again, 2026-12-31: the brief agreed at 35 pages. Session outline-20261231T152341-737d5bb5: ended
+- step pre-plan-check: done again, 2026-12-31: 23 pages listed, 12 phase pages to come. Cost so far: 18.01 usd.
+- session pre-plan-20261231T152630-d082b21b: ended
+- For the writer of `bowling-alley`: the page follows Dabu-dong's, which runs to 28 August. Word its stake, "if they
+  fall, the road cannot be held", as the fear of 18 August.

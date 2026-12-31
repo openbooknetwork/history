@@ -1,7 +1,7 @@
 - id: one-attack-on-every-road
   title: "One Attack on Every Road"
   date: "About 20 August 1950"
-  when: "1950-08-20"
+  when: "1950-08-23"
   tells: "On or about 20 August the northern army orders one attack on the whole perimeter by five groups of divisions:
     to Masan, to Miryang, to Daegu, to Yeongcheon and to Gyeongju. The two groups in the south are to begin on 31
     August, the three in the north and east on 2 September. About 98,000 men are gathered for it by 1 September.
@@ -47,6 +47,20 @@
     northern raid into Haman fails on 5 September."
   markers: [haman-september, haman-pass, haman-ridge, masan-september]
   battles: [{ id: haman-1950, phases: false }]
+- id: the-division-cut-in-two
+  title: "Cut in Two at Changnyeong"
+  date: "31 August – 9 September 1950"
+  when: "1950-08-31"
+  until: "1950-09-09"
+  tells: "North of the bend of the Nakdong at Yeongsan, soldiers with torches come down to the river at dusk on 31
+    August, and in the night the northern 2nd Division crosses against the American 23rd Infantry. By the next morning
+    northern troops are on the road between Changnyeong and Yeongsan, and the 23rd's division, the American 2nd, is cut
+    in two. The 1st Battalion of the 23rd is cut off near lake Upo until help breaks through to it. Northern troops
+    enter Changnyeong on 2 September. The 23rd Infantry gathers in a ring west of the town and beats off the last great
+    attack on 8 and 9 September. A captured northern medical officer says that his division lost 1,300 killed there in
+    two weeks."
+  markers: [changnyeong-september, upo-lake, changnyeong-crossing, ring-of-the-23rd]
+  battles: [{ id: changnyeong-1950, phases: false }]
 - id: the-road-to-miryang
   title: "The Road to Miryang"
   date: "31 August 1950"
@@ -58,16 +72,3 @@
     Division still stands opposite."
   markers: [yeongsan-september, miryang-september, samnangjin, nakdong-bulge-september]
   battles: [{ id: second-nakdong-bulge-1950, phases: true }]
-- id: the-division-cut-in-two
-  title: "Cut in Two at Changnyeong"
-  date: "31 August – 9 September 1950"
-  when: "1950-08-31"
-  until: "1950-09-09"
-  tells: "North of the bend, soldiers with torches come down to the river at dusk on 31 August, and in the night the
-    northern 2nd Division crosses against the American 23rd Infantry. By the next morning northern troops are on the
-    road between Changnyeong and Yeongsan, and the American 2nd Division is cut in two. The 1st Battalion of the 23rd
-    is cut off near lake Upo until help breaks through to it. Northern troops enter Changnyeong on 2 September. The 23rd
-    Infantry gathers in a ring west of the town and beats off the last great attack on 8 and 9 September. A captured
-    northern medical officer says that his division lost 1,300 killed there in two weeks."
-  markers: [changnyeong-september, upo-lake, changnyeong-crossing, ring-of-the-23rd]
-  battles: [{ id: changnyeong-1950, phases: false }]

@@ -16,10 +16,10 @@ Foreigners are being flown out of the airfield at [Gimpo](@gimpo-0627). American
 
 North of the city parts of several broken divisions fight on: the 7th, with parts of the 2nd, the 5th and the Capital Division, and what is left of a regiment of the 3rd. By one account a northern attack with tanks breaks them at Changdong in the morning, and the survivors fall back to Taereung and to the hills of [Miari](@miari-0627).\*\* There, at the edge of Seoul, they form their last line north of the river. To the north-west the southern 1st Division still holds the road from Munsan.
 
-By late afternoon the line is manned. The northern army stands at the foot of the last hills before Seoul.
+By late afternoon the line is manned. By the same account the northern army has halted for a time at Changdong, between Uijeongbu and Seoul.
 
 ### Notes
 
 \* Figures: Appleman.
 
-\*\* Wikipedia, here and for the line at Miari.
+\*\* Wikipedia, here, for the line at Miari and for the halt at Changdong.

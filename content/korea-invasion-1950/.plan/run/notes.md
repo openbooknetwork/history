@@ -7,3 +7,4 @@
 - A page that runs over two weeks passed `plan` with a map stage of its last days, ahead of the pages after it: the plan's check does not compare a page's stage with its first day. The reader found it in `build`.
 - A failure that waits for the plan stays waiting after the plan is changed: the launcher starts nobody for it, and the overseer has to rule on it again with `--again` between two launcher runs of `build`.
 - `harita check` run beside `generated_check` printed 2 problems, an unfinished route file: the check of the generators writes the pages anew. Alone it printed `ok`. The two may not run at once, and no note says so.
+- A changed account in `text.yaml` starts no section-writer in `build`: the launcher said `done` with the old sentence still on the page. The overseer had to correct the text by hand.

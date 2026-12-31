@@ -6,7 +6,8 @@
   tells: >-
     Northern and southern troops fight for the heights at Kaesong, on the 38th parallel, and the sources differ on who
     began it. In the same days two southern battalion commanders lead their men over the border from Chuncheon and
-    Hongcheon, and about half of the men later return. More than 400 fights follow along the border in six months.
+    Hongcheon, and about half of the men later return.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.10", "030.11", "030.12", "030.13"]
   markers: [kaesong-heights, chuncheon-1949, hongcheon-1949]
   battles:
     - { id: kaesong-fighting-1949, phases: false }
@@ -19,15 +20,19 @@
     The last American combat troops sail from Inchon in four groups, the last of them on 29 June, and about 500
     military advisers stay. The Soviet Union said in December 1948 that its army had left the north, and the United
     Nations commission was not let in to verify it.
+  rests_on: ["030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.20", "030.21", "030.22"]
   markers: [inchon-1949, seoul-advisers, pyongyang-1949]
   battles: []
 - id: divisions-from-manchuria
   title: "Two Divisions from Manchuria"
-  date: "July 1949"
+  date: "July – August 1949"
   when: "1949-07"
+  until: "1949-08"
   tells: >-
     Two divisions of Koreans from the Chinese Communist army, the 164th and the 166th, move from Manchuria to North
-    Korea and become the 5th and 6th divisions of the northern army. About 7,500 men of the 164th come by rail.
+    Korea and become the 5th and 6th divisions of the northern army. About 7,500 men of the 164th come by rail. By a
+    prisoner's account the 166th reaches Sinuiju on 7 August.
+  rests_on: ["030.23", "030.24", "030.25", "030.26", "030.28", "030.29"]
   markers: [manchuria-1949, sinuiju-1949]
   battles: []
 - id: war-in-the-mountains
@@ -39,6 +44,7 @@
     The southern army fights guerrillas in the Jiri, Taebaek and Odae mountains, with 542 actions from July to
     December, and as winter comes it draws a net around the Jiri mountains. In December soldiers kill 86 villagers near
     Mungyeong, whom they suspect of helping communists.
+  rests_on: ["030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38"]
   markers: [jiri-mountains-1949, taebaek-mountains-1949, odae-mountains-1949, mungyeong]
   battles:
     - { id: guerrilla-campaign-1949, phases: false }
@@ -52,6 +58,7 @@
     line, as the American embassy reports, or on 4 May, probably by the south, in another account. After heavy shelling
     before dawn, 4,000 to 6,000 northern border guards rout the southern troops and destroy two companies. The American
     adviser and the ambassador hold President Rhee back from an attack to the north.
+  rests_on: ["030.39", "030.40", "030.41", "030.42", "030.43", "030.44", "030.45", "030.46", "030.67", "030.68", "030.71"]
   markers: [unpa-mountain, ongjin-peninsula, seoul-rhee]
   battles:
     - { id: ongjin-fighting-1949, phases: false }
@@ -63,6 +70,7 @@
     Stalin tells Kim Il Sung that he is ready to help him with an attack on the south, and will receive him in Moscow.
     In September 1949 Moscow had refused, since the northern army was not ready. On 12 January 1950 the American
     Secretary of State had named a defence line in the Pacific that leaves out Korea.
+  rests_on: ["030.48", "030.49", "030.50", "030.51", "030.52", "030.53", "030.54"]
   markers: [moscow-1950, pyongyang-1950, pacific-defence-line]
   battles: []
 - id: march-to-the-parallel
@@ -76,5 +84,6 @@
     when Kim Il Sung came to Beijing in secret. 12,000 more Korean veterans of the Chinese army came in April. South of
     the line stands an army of about 98,000 men without a tank, and the guerrilla war there had mostly died down by
     March. The page ends before the first attack, with the divisions just north of the line.
-  markers: [northern-main-force, uijeongbu-road, seoul-1950, moscow-1950, beijing-1950]
+  rests_on: ["030.55", "030.56", "030.57", "030.58", "030.59", "030.60", "030.61", "030.62", "030.63", "030.64", "030.65", "030.66"]
+  markers: [northern-main-force, uijeongbu-road, seoul-1950, kaesong-1950, cheorwon-1950]
   battles: []

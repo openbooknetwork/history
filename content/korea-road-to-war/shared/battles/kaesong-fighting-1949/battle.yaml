@@ -1,0 +1,19 @@
+lnglat: [126.555, 37.995]
+name: "The fighting at Kaesong"
+date: "3 – 6 May 1949"
+result: "The south has its positions back within a week*, and more than 400 fights follow along the border in six months*"
+default_language: en
+families:
+  north-korea: { color: "#c0392b", color_dark: "#ff7a6b" }
+  south-korea: { color: "#6a3fb5", color_dark: "#b79bff" }
+sides:
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "The 3rd Regiment of the 1st Division*"
+    casualties: "Heavy, with no count*"
+  - name: "Southern army"
+    color: south-korea
+    commanders: ["Choe Gyeong-rok"]
+    strength: "The 11th Regiment of the 1st Division*"
+    casualties: "Heavy, with no count*"

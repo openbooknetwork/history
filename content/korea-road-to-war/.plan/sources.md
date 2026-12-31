@@ -66,6 +66,7 @@
 | encykorea.aks.ac.kr-Article-E0052184.txt | Encyclopedia of Korean Culture: the People's Republic of Korea | scholarly | the congress of 6 September 1945: 010 |
 | encykorea.aks.ac.kr-Article-E0070131.txt | Encyclopedia of Korean Culture: the North Korean Provisional People's Committee | scholarly | the founding, 8 February 1946: 010 |
 | encykorea.aks.ac.kr-Article-E0014119.txt | Encyclopedia of Korean Culture: the Daegu rising | scholarly | the course of October 1946: 010 |
+| weekly.khan.co.kr-article-202301271437031.txt | Weekly Kyunghyang, January 2023, by a former official of the truth commission | institution | the Daegu rising of October 1946 and its spread: 010. A magazine, which rests on the commission's findings |
 | ndl.go.jp-constitution-e-shiryo-03-053-053tx.txt | The communique of the Moscow conference, December 1945 | primary | the part on Korea: 010 |
 | digitallibrary.un.org-record-703001-files-A-575-EN.txt | United Nations Temporary Commission on Korea, report, first part, volume I (1948) | primary | chapters I to III, the resolution and the political situation: 010; chapters V and VI, the election: 020 |
 | encykorea.aks.ac.kr-Article-E0068340.txt | Encyclopedia of Korean Culture: the United Nations Temporary Commission | scholarly | the whole entry: 010, 020 |
@@ -75,16 +76,22 @@
 | contents.history.go.kr-mobile-kc-view.do-levelId-kc-i502800-code-kc-age-50.txt | National Institute of Korean History: the Yeosu and Suncheon rising | institution | the course and the dead: 020 |
 | tongilnews.com-news-articleView-idxno-116968.txt | Lim Young-tae, Tongil News, with footnotes to the truth commission | scholarly | the rising at Yeosu and Suncheon by the day and the hour, both sides: 020 |
 | ueaeprints.uea.ac.uk-id-document-82906.txt | Park and Paik, the southern campaigns against guerrillas, 1948-53 | scholarly | Jeju Island uprising, Yeo-Soon rebellion: 020; Chiri Mountain operations: 030 |
+| snkh.org-include-download-files-v4-2-39-65.txt | Yang Jeong-sim, S/N Korean Humanities 4 (2018) | scholarly | the Jeju rising, the election of 10 May 1948 on the island, the burned villages and the American part: 020 |
 | digitallibrary.un.org-record-707128-files-A-936-5EVol-I-5E-EN.txt | United Nations Commission on Korea, report, volume I (1949) | primary | chapter II, the visits to the parallel and the withdrawal of troops; chapter IV: 030 |
 | encykorea.aks.ac.kr-Article-E0065088.txt | Encyclopedia of Korean Culture: the heights at Songak mountain | scholarly | the fight of May 1949 at Kaesong: 030 |
 | encykorea.aks.ac.kr-Article-E0042428.txt | Encyclopedia of Korean Culture: Yun Seung-won, of the attack of 4 May 1949 | scholarly | the fight of May 1949 at Kaesong: 030 |
 | history.state.gov-historicaldocuments-frus1949v07p2-d209.txt | Foreign Relations of the United States 1949, volume VII: NSC 8/2 | primary | the end of both occupations: 020, 030 |
 | history.state.gov-historicaldocuments-frus1949v07p2-d235.txt | US embassy in Seoul, telegram of 6 May 1949 | primary | Kaesong and the two battalions: 030 |
 | history.state.gov-historicaldocuments-frus1949v07p2-d242.txt | US embassy in Seoul, talk with President Rhee, 7 May 1949 | primary | who began the fight at Kaesong: 030 |
+| history.state.gov-historicaldocuments-frus1949v07p2-d249.txt | US embassy in Seoul, telegram of 17 May 1949 | primary | the talk with President Rhee on the American withdrawal: 030 |
 | history.state.gov-historicaldocuments-frus1949v07p2-d255.txt | US embassy in Seoul, telegram of 31 May 1949 | primary | the American withdrawal: 030 |
 | history.state.gov-historicaldocuments-frus1949v07p2-d262.txt | US embassy in Seoul, airgram of 11 June 1949 | primary | the incidents at Kaesong and Ongjin, the guerrillas: 030 |
+| history.state.gov-historicaldocuments-frus1949v07p2-d266.txt | US Department of the Army, study of 27 June 1949 on an invasion from the north | primary | the two battalions, the Soviet withdrawal, the strengths of both sides: 030 |
+| history.state.gov-historicaldocuments-frus1949v07p2-d286.txt | US embassy in Seoul, despatch of 13 October 1949 | primary | the guerrillas in the Jiri mountains, North Gyeongsang and Gangwon: 030 |
+| history.state.gov-historicaldocuments-frus1950v07-d25.txt | US embassy in Seoul, telegram of 25 April 1950 | primary | the guerrillas in the Odae mountains, March and April 1950: 030 |
 | mstoday.co.kr-news-articleView-idxno-94138.txt | MS Today, a newspaper of Chuncheon | institution | the two battalions led north, 4 and 5 May 1949: 030. A newspaper, which cites no sources |
 | v.daum.net-v-20250625050223540.txt | JoongAng Ilbo, June 2025, by Lee Keun-pyung and Lee Yu-jung | institution | the battalion of Kang Tae-mu: 030. A newspaper, which reports an inquiry of the defence ministry |
+| v.daum.net-v-20251213004047478.txt | Chosun Ilbo, December 2025, by Jeon Bong-gwan, professor at KAIST | institution | the guerrillas of the Jiri, Odae and Taebaek mountains, 1948 to 1950: 030. A newspaper, which lists the studies it used |
 | weekly.khan.co.kr-article-202310201044541.txt | Weekly Kyunghyang, October 2023, by a former official of the truth commission | institution | Mungyeong, 24 December 1949: 030. A magazine, which rests on the commission's findings |
 | journals.lib.unb.ca-index.php-JCS-article-download-366-578.txt | Matray, Journal of Conflict Studies 22 (2002) | scholarly | Acheson's speech and what Stalin made of it: 030 |
 | teachingamericanhistory.org-document-crisis-in-asia-an-examination-of-u-s-policy.txt | Dean Acheson, Crisis in Asia, 12 January 1950 | primary | the defence line in the Pacific: 030 |
@@ -93,6 +100,9 @@
 | fh.pku.edu.cn-docs-2018-11-20181111093439795232.txt | Kim Donggil, Seoul Journal of Korean Studies 24 (2011) | scholarly | Stalin's change of mind, 1949 and January 1950: 030 |
 | archive.org-download-HistoryOfTheJustFatherlandLiberationWarOfHteKoreanPeople-KoreanWar-djvu.txt.txt | The official North Korean history of the war (1981) | primary | its opening, the years 1945 to 1950 as the North tells them: 010, 030 |
 | gutenberg.org-cache-epub-65007-pg65007.txt.txt | Montross and Canzona, US Marine Corps official history, volume I | scholarly | the first chapters on the northern army before the war: 030. The rest is after the story |
+| db.history.go.kr-contemp-level.do-levelId-dh-012-1949-06-25-0060.txt | Yonhap Sinmun, 28 June 1949, in Materials on the History of Korea, volume 12, National Institute of Korean History | primary | the south takes Unpa mountain on 23 June 1949, as a South Korean reporter tells it: 030 |
+| db.history.go.kr-id-kn-028-0020-0050.txt | Yu Jae-gap, "A Study of the Korean War", Guksagwan Nonchong 28, National Institute of Korean History, section V | scholarly | the border fights of 1949, Unpa mountain in June and October: 030 |
+| memory.library.kr-files-original-340cae8d9bba660710e016f88f2549c7.txt | Kim Seon-ho, Park Dong-chan and Yang Yeong-jo, The Korean War in Gyeonggi, Gyeonggi Cultural Foundation (2020) | institution | part 1, the border fights at Kaesong and Ongjin, May to December 1949: 030 |
 
 ## 010 two-occupations
 

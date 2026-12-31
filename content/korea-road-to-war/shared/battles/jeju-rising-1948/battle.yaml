@@ -1,0 +1,19 @@
+lnglat: [126.55, 33.43]
+name: "The rising on Jeju"
+date: "3 April 1948 – June 1949"
+result: "The rising is put down in 1949"
+source: https://en.wikipedia.org/wiki/Jeju_uprising
+default_language: en
+images: [jeju-police-station-1948]
+families:
+  insurgents: { color: "#e07b24", color_dark: "#ffa149" }
+  south-korea: { color: "#6a3fb5", color_dark: "#b79bff" }
+sides:
+  - name: "Insurgents of Jeju"
+    color: insurgents
+    commanders: ["Kim Dal-sam", "Yi Deok-gu"]
+    strength: "350 armed men on 3 April 1948; never more than about 600 at one time*"
+  - name: "Police, constabulary and army of the south"
+    color: south-korea
+    commanders: ["Kim Ik-ryeol", "Song Yo-chan", "Yu Jae-heung"]
+    strength: "About 2,000 police at the height of the violence in 1948*"

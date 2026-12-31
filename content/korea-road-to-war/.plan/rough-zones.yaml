@@ -1,0 +1,179 @@
+lines:
+  # ---- the outline of Korea
+  yalu-tumen:
+    basis: "The northern border of today: up the Yalu from its mouth by Sinuiju, Supung, Manpo and Hyesan to Paektu mountain, and down the Tumen by Musan, Hoeryong and Onsong to the sea. No claim gives its course."
+    sure: fair
+    points: [[124.15, 39.85], [124.35, 40.02], [124.40, 40.12], [124.55, 40.24], [124.95, 40.45], [125.40, 40.65], [125.75, 40.87], [126.02, 40.91], [126.20, 41.12], [126.55, 41.36], [126.78, 41.68], [126.92, 41.80], [127.13, 41.60], [127.28, 41.49], [127.65, 41.41], [128.00, 41.41], [128.20, 41.41], [128.30, 41.58], [128.12, 41.80], [128.08, 41.99], [128.50, 42.00], [128.95, 42.05], [129.22, 42.23], [129.38, 42.43], [129.72, 42.45], [129.78, 42.72], [129.97, 43.00], [130.12, 42.95], [130.25, 42.88], [130.27, 42.70], [130.45, 42.60], [130.62, 42.42], [130.70, 42.27]]
+  coast-north-east:
+    basis: "The coast of the Sea of Japan, a little offshore, from the mouth of the Tumen to the 38th parallel south of Yangyang."
+    sure: fair
+    points: [[130.70, 42.27], [130.47, 42.14], [130.20, 42.04], [129.93, 41.80], [129.78, 41.60], [129.80, 41.35], [129.77, 41.05], [129.76, 40.82], [129.35, 40.63], [128.98, 40.40], [128.68, 40.24], [128.32, 39.95], [127.95, 39.80], [127.62, 39.72], [127.60, 39.32], [127.55, 39.20], [127.85, 39.10], [128.22, 38.80], [128.42, 38.58], [128.57, 38.35], [128.67, 38.18], [128.77, 38.00]]
+  coast-north-west:
+    basis: "The coast of the Yellow Sea, a little offshore, from the 38th parallel round Jangsan cape and past the mouth of the Taedong to the mouth of the Yalu, with the near islands."
+    sure: fair
+    points: [[124.50, 38.00], [124.60, 38.13], [124.66, 38.30], [124.72, 38.55], [124.90, 38.72], [125.05, 38.80], [125.02, 39.00], [125.15, 39.30], [125.10, 39.50], [124.85, 39.47], [124.60, 39.58], [124.30, 39.72], [124.13, 39.78], [124.15, 39.85]]
+  coast-south:
+    basis: "The coast of the south, a little offshore, from the 38th parallel by Baengnyeong, the Ongjin peninsula, Inchon, Jindo and Busan to the parallel south of Yangyang, with the near islands."
+    sure: fair
+    points: [[124.50, 38.00], [124.55, 37.85], [124.72, 37.74], [125.05, 37.74], [125.15, 37.65], [125.35, 37.59], [125.72, 37.60], [125.95, 37.64], [126.10, 37.58], [126.18, 37.42], [126.02, 37.22], [126.12, 37.05], [126.08, 36.90], [126.03, 36.68], [126.25, 36.40], [126.40, 36.15], [126.45, 35.95], [126.30, 35.80], [126.42, 35.62], [126.28, 35.40], [126.12, 35.20], [125.90, 35.05], [125.80, 34.70], [125.92, 34.40], [126.00, 34.18], [126.30, 34.18], [126.55, 34.10], [126.90, 34.12], [127.20, 34.25], [127.50, 34.35], [127.80, 34.40], [128.05, 34.62], [128.30, 34.56], [128.62, 34.66], [128.80, 34.85], [128.95, 35.00], [129.12, 35.05], [129.28, 35.20], [129.44, 35.45], [129.54, 35.70], [129.61, 36.00], [129.58, 36.12], [129.45, 36.25], [129.48, 36.60], [129.46, 37.00], [129.38, 37.25], [129.22, 37.43], [129.06, 37.63], [128.94, 37.80], [128.77, 38.00]]
+  jeju-coast:
+    basis: "The island of Jeju with Udo and Marado, a little offshore."
+    sure: sure
+    points: [[126.14, 33.30], [126.21, 33.42], [126.31, 33.49], [126.42, 33.51], [126.52, 33.54], [126.65, 33.57], [126.76, 33.58], [126.87, 33.56], [126.98, 33.52], [126.96, 33.45], [126.92, 33.38], [126.86, 33.30], [126.73, 33.25], [126.57, 33.21], [126.41, 33.21], [126.30, 33.17], [126.27, 33.10], [126.23, 33.15], [126.14, 33.30]]
+  ulleungdo-coast:
+    basis: "The island of Ulleungdo, south of the parallel."
+    sure: sure
+    points: [[130.78, 37.50], [130.80, 37.54], [130.86, 37.56], [130.93, 37.54], [130.94, 37.49], [130.87, 37.44], [130.80, 37.45], [130.78, 37.50]]
+  # ---- the 38th parallel, split at Unpa mountain and at Hill 292
+  parallel-west:
+    basis: "The 38th parallel from the Yellow Sea to Unpa mountain."
+    sure: sure
+    points: [[124.50, 38.00], [125.00, 38.00], [125.45, 38.00]]
+  parallel-unpa:
+    basis: "The 38th parallel under Unpa mountain."
+    sure: sure
+    points: [[125.45, 38.00], [125.49, 38.00]]
+  parallel-middle:
+    basis: "The 38th parallel from Unpa mountain to Kaesong."
+    sure: sure
+    points: [[125.49, 38.00], [126.00, 38.00], [126.545, 38.00]]
+  parallel-kaesong:
+    basis: "The 38th parallel over Hill 292, below the crest of Songak mountain."
+    sure: sure
+    points: [[126.545, 38.00], [126.565, 38.00]]
+  parallel-east:
+    basis: "The 38th parallel from Kaesong to the Sea of Japan south of Yangyang."
+    sure: sure
+    points: [[126.565, 38.00], [127.00, 38.00], [127.75, 38.00], [128.40, 38.00], [128.77, 38.00]]
+  unpa-salient:
+    basis: "Unpa mountain, a small height with its slopes just north of the parallel, between Ongjin and Haeju. No claim gives its place on the parallel or its size."
+    sure: guess
+    points: [[125.45, 38.00], [125.451, 38.012], [125.458, 38.021], [125.470, 38.025], [125.482, 38.021], [125.489, 38.012], [125.49, 38.00]]
+  hill-292:
+    basis: "Hill 292, a small height with its slopes just south of the parallel, below Songak mountain and north of Kaesong. No claim gives its size."
+    sure: guess
+    points: [[126.545, 38.00], [126.546, 37.995], [126.550, 37.991], [126.555, 37.990], [126.560, 37.991], [126.564, 37.995], [126.565, 38.00]]
+  # ---- the rising of Yeosu and Suncheon
+  yeosu-coast:
+    basis: "The coast of Yeosu county with Dolsan and the near islands, from Suncheon bay to Gwangyang bay."
+    sure: fair
+    points: [[127.50, 34.83], [127.55, 34.77], [127.56, 34.68], [127.57, 34.58], [127.68, 34.46], [127.80, 34.46], [127.84, 34.60], [127.81, 34.75], [127.79, 34.84], [127.70, 34.87], [127.62, 34.90]]
+  yeosu-suncheon:
+    basis: "The county line of Yeosu across the neck of its peninsula, south of Suncheon."
+    sure: fair
+    points: [[127.50, 34.83], [127.54, 34.86], [127.58, 34.88], [127.62, 34.90]]
+  gwangyang-coast:
+    basis: "The shore of Gwangyang bay to the mouth of the Seomjin."
+    sure: fair
+    points: [[127.62, 34.90], [127.70, 34.90], [127.77, 34.93]]
+  suncheon-coast:
+    basis: "The shore of Suncheon bay, from east of Beolgyo to the county line of Yeosu."
+    sure: fair
+    points: [[127.40, 34.83], [127.46, 34.82], [127.50, 34.83]]
+  beolgyo-coast:
+    basis: "The shore of Yeoja bay below Beolgyo, from the neck of the Goheung peninsula."
+    sure: fair
+    points: [[127.38, 34.79], [127.365, 34.815], [127.40, 34.83]]
+  goheung-neck:
+    basis: "The county line of Goheung across the neck of its peninsula, south of Beolgyo."
+    sure: fair
+    points: [[127.22, 34.76], [127.30, 34.79], [127.38, 34.79]]
+  goheung-coast:
+    basis: "The coast of the Goheung peninsula with its near islands. The source has the county taken on 22 October and gives no line: the whole of it is drawn."
+    sure: fair
+    points: [[127.22, 34.76], [127.18, 34.70], [127.12, 34.62], [127.08, 34.53], [127.06, 34.44], [127.20, 34.40], [127.35, 34.44], [127.45, 34.40], [127.54, 34.42], [127.53, 34.55], [127.52, 34.63], [127.45, 34.72], [127.38, 34.79]]
+  boseong-coast:
+    basis: "The shore of Boseong county on Deungnyang bay."
+    sure: fair
+    points: [[127.03, 34.65], [127.12, 34.69], [127.18, 34.73], [127.22, 34.76]]
+  boseong-suncheon-west:
+    basis: "The county lines of Boseong and then of Suncheon in the west and north-west, up to Gokseong."
+    sure: fair
+    points: [[127.03, 34.65], [126.99, 34.70], [126.97, 34.77], [127.00, 34.84], [127.06, 34.89], [127.08, 34.96], [127.15, 34.97], [127.18, 35.05], [127.22, 35.11]]
+  northern-edge:
+    basis: "The edge of the parts of Gokseong, Namwon, Gurye: round the towns of Gokseong and Gurye, south of the town of Namwon, to the ridge of the Jiri mountains. Lim gives parts of counties and no line."
+    sure: guess
+    points: [[127.22, 35.11], [127.19, 35.18], [127.19, 35.25], [127.23, 35.31], [127.30, 35.34], [127.35, 35.365], [127.42, 35.365], [127.46, 35.34], [127.53, 35.29], [127.60, 35.27]]
+  hadong-edge:
+    basis: "The edge of the part of Hadong: a strip along the left bank of the Seomjin, with the town of Hadong. Lim gives a part of the county and no line."
+    sure: guess
+    points: [[127.60, 35.27], [127.66, 35.25], [127.72, 35.19], [127.77, 35.12], [127.79, 35.05], [127.80, 34.98], [127.77, 34.93]]
+  suncheon-gwangyang-north:
+    basis: "The northern county lines of Suncheon and Gwangyang against Gokseong and Gurye, then down the Seomjin to its mouth: the edge once Suncheon and Gwangyang are retaken."
+    sure: fair
+    points: [[127.22, 35.11], [127.28, 35.12], [127.34, 35.11], [127.40, 35.14], [127.47, 35.13], [127.55, 35.15], [127.63, 35.17], [127.69, 35.11], [127.74, 35.06], [127.75, 34.99], [127.77, 34.93]]
+  beolgyo-land:
+    basis: "The ground round the town of Beolgyo, some six kilometres inland, short of the town of Boseong. No source gives a line."
+    sure: guess
+    points: [[127.40, 34.83], [127.39, 34.88], [127.36, 34.91], [127.30, 34.90], [127.26, 34.86], [127.24, 34.81], [127.22, 34.76]]
+  # ---- Jeju
+  jeju-five-km:
+    basis: "The line five kilometres in from the coast of Jeju, of the order of 17 October 1948."
+    sure: fair
+    points: [[126.220, 33.305], [126.235, 33.350], [126.280, 33.385], [126.340, 33.420], [126.420, 33.440], [126.500, 33.468], [126.580, 33.488], [126.660, 33.500], [126.740, 33.510], [126.820, 33.495], [126.870, 33.460], [126.855, 33.420], [126.820, 33.385], [126.770, 33.350], [126.700, 33.320], [126.620, 33.300], [126.540, 33.285], [126.460, 33.280], [126.380, 33.280], [126.300, 33.265], [126.250, 33.275], [126.220, 33.305]]
+zones:
+  japanese-korea-1910:
+    design: "97647282"
+    parts:
+      - [yalu-tumen, coast-north-east, coast-south, coast-north-west]
+      - [jeju-coast]
+      - [ulleungdo-coast]
+  soviet-zone-1945:
+    design: "6a03ea14"
+    parts:
+      - [yalu-tumen, coast-north-east, parallel-east, parallel-kaesong, parallel-middle, parallel-unpa, parallel-west, coast-north-west]
+  american-zone-1945:
+    design: "e68cfd5b"
+    parts:
+      - [coast-south, parallel-east, parallel-kaesong, parallel-middle, parallel-unpa, parallel-west]
+      - [jeju-coast]
+      - [ulleungdo-coast]
+  south-korea-1948:
+    design: "2f83b0c4"
+    parts:
+      - [coast-south, parallel-east, parallel-kaesong, parallel-middle, parallel-unpa, parallel-west]
+      - [jeju-coast]
+      - [ulleungdo-coast]
+  south-korea-1949-06-23:
+    design: "c802615c"
+    over: [north-korea-1948]
+    parts:
+      - [coast-south, parallel-east, parallel-kaesong, parallel-middle, unpa-salient, parallel-west]
+      - [jeju-coast]
+      - [ulleungdo-coast]
+  south-korea-1949-11-30:
+    design: "add4a794"
+    parts:
+      - [coast-south, parallel-east, hill-292, parallel-middle, parallel-unpa, parallel-west]
+      - [jeju-coast]
+      - [ulleungdo-coast]
+  north-korea-1948:
+    design: "aa15887a"
+    parts:
+      - [yalu-tumen, coast-north-east, parallel-east, parallel-kaesong, parallel-middle, parallel-unpa, parallel-west, coast-north-west]
+  north-korea-1949-11-30:
+    design: "a1837322"
+    parts:
+      - [yalu-tumen, coast-north-east, parallel-east, hill-292, parallel-middle, parallel-unpa, parallel-west, coast-north-west]
+  insurgents-1948-10-21:
+    design: "0fe383ea"
+    over: [south-korea-1948]
+    parts:
+      - [yeosu-coast, gwangyang-coast, hadong-edge, northern-edge, boseong-suncheon-west, boseong-coast, goheung-neck, beolgyo-coast, suncheon-coast]
+  insurgents-1948-10-22:
+    design: "b692c7b0"
+    over: [south-korea-1948]
+    parts:
+      - [yeosu-coast, gwangyang-coast, hadong-edge, northern-edge, boseong-suncheon-west, boseong-coast, goheung-coast, beolgyo-coast, suncheon-coast]
+  insurgents-1948-10-24:
+    design: "d354625f"
+    over: [south-korea-1948]
+    parts:
+      - [northern-edge, hadong-edge, suncheon-gwangyang-north]
+      - [goheung-coast, beolgyo-coast, beolgyo-land]
+      - [yeosu-coast, yeosu-suncheon]
+  jeju-uplands-1948:
+    design: "b9373e6f"
+    over: [south-korea-1948]
+    parts:
+      - [jeju-five-km]

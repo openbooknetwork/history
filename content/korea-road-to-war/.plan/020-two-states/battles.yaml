@@ -1,0 +1,24 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: jeju-rising-1948
+  page: the-rising-on-jeju
+  phases: false
+  name: "The rising on Jeju"
+  date: "3 April 1948 – June 1949"
+  site: Jeju
+  sides:
+    - name: "Insurgents of Jeju"
+      family: insurgents
+      commanders: ["Kim Dal-sam", "Yi Deok-gu"]
+      strength: "350 armed men on 3 April 1948 (Encyclopedia of Korean Culture); never more than about 600 at one time (Park and Paik)"
+      strength_claims: ["020.4", "020.16"]
+    # One side and one force: the police and the constabulary of the south, which became the police and the army of the
+    # Republic of Korea on 15 August 1948, with right-wing groups beside them (020.14).
+    - name: "Police, constabulary and army of the south"
+      family: south-korea
+      commanders: ["Kim Ik-ryeol", "Song Yo-chan", "Yu Jae-heung"]
+      strength: "About 2,000 police at the height of the violence in 1948 (Park and Paik)"
+      strength_claims: ["020.17"]
+  outcome: "The rising is put down in 1949"
+- id: yeosu-suncheon-rising-1948
+  page: the-regiment-at-yeosu
+  phases: true

@@ -16,3 +16,19 @@
 - step pre-plans: done. 2026-12-31. The page lists of the three sections. Cost so far $8.99.
 - session pre-plan-20261231T124601-00f9c3b8: ended.
 - session plan-20261231T134229-ba921126: started 2026-12-31, workflow plan, in the cloud. The rulings are the overseer's.
+- cloud ruling: claim 020.6, the 30 police officers killed on 3 April 1948 on Jeju, is dropped — Wikipedia alone gives the figure, the researcher found it in no other work, and the-rising-on-jeju has other claims to stand on.
+- cloud ruling: claim 030.26, the 166th Division at Sinuiju on 7 August 1949, is told with its doubt, as one prisoner's account — it bears no mark `thin`, but the marker sinuiju-1949 of the agreed page list rests on it and Wikipedia alone gives it.
+- cloud ruling: claim 030.27, the posts of Pang Ho-san and Kim Chang-deok, is dropped — Wikipedia alone gives them, its articles differ, and the section's plan leaves the claim out already.
+- cloud ruling: the rebels' area of October 1948 is at its widest on 22 October alone, changed in rules.md — the map design has Goheung taken that day, by the National Institute of Korean History.
+- cloud ruling: three `tells` of pages.yaml say more than the reviewed claims, on the regiment ordered to Jeju, the 12,000 veterans and the committee of February 1946; a rule in rules.md has the claims hold — the accounts of text.yaml follow the claims, and the agreed page lists stay as they are.
+- Corrected by the overseer in references.urls: the descriptions of five addresses, each read in its fetched file. plan_check had them as faults.
+- Left as it is: the notes of map-design.yaml say march-to-the-parallel marks Moscow and Beijing. The section's plan marks neither, and the plan holds.
+- step research: done. 2026-12-31. 243 claims of three sections, reviewed; 020.6 and 030.27 dropped, 030.26 told with its doubt.
+- step names: done. 2026-12-31. names.yaml, with the commanders of the battle plan.
+- step map-design: done. 2026-12-31. map-design.yaml, 12 zones, checked against the claims in three rounds.
+- step rough-zones: done. 2026-12-31. rough-zones.yaml.
+- step plans: done. 2026-12-31. The plans of the three sections, 23 pages with 3 phase pages, five battle cards and the plan of the Yeosu and Suncheon rising.
+- step plan-check: done. 2026-12-31. Each plan checked, plan_check ok. Cost so far $66.63.
+- session plan-20261231T134229-ba921126: ended.
+- cloud ruling: the transcripts of this session are not packed or pushed — the repository is public, and 38 of 39 hold the user's e-mail address and 35 read the sealed references. They stay in the container until the user rules.
+- `draft: true` written into story.yaml before the first run of build.

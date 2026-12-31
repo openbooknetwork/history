@@ -2,3 +2,17 @@ id: korea-road-to-war
 title: "Korea Divided: the Road to War"
 languages:
 - en
+extent: [30.0, 4.0, 180.0, 62.0]
+land: [North Korea, South Korea]
+countries: [Afghanistan, Akrotiri, Armenia, Azerbaijan, Bahrain, Bangladesh, Belarus, Bhutan, Brunei, Cambodia, China, Cyprus, Cyprus U.N. Buffer Zone, Dem. Rep. Congo, Dhekelia, Djibouti, Egypt, Eritrea, Ethiopia, Finland, Georgia, Guam, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kenya, Kuwait, Kyrgyzstan, Laos, Lebanon, Macao, Malaysia, Maldives, Marshall Is., Micronesia, Moldova, Mongolia, Myanmar, N. Cyprus, N. Mariana Is., Nepal, North Korea, Oman, Pakistan, Palau, Palestine, Philippines, Qatar, Russia, S. Sudan, Saudi Arabia, Scarborough Reef, Siachen Glacier, Somalia, Somaliland, South Korea, Spratly Is., Sri Lanka, Sudan, Syria, Taiwan, Tajikistan, Thailand, Turkey, Turkmenistan, U.S. Minor Outlying Is., Uganda, Ukraine, United Arab Emirates, United States of America, Uzbekistan, Vietnam, Yemen]
+max_zoom: 16
+families:
+  burned-uplands: {priority: 0, color: '#4a4a4a', color_dark: '#c9c9c9', pattern: cross, aliases: [uplands, jeju-uplands]}
+  insurgents: {priority: 1, color: '#e07b24', color_dark: '#ffa149', aliases: [rebels, guerrillas, 14th-regiment, jeju-insurgents]}
+  south-korea: {priority: 2, color: '#6a3fb5', color_dark: '#b79bff', aliases: [republic-of-korea, south-korean, rok, constabulary]}
+  usa: {priority: 3, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, united-states, american-zone]}
+  north-korea: {priority: 4, color: '#c0392b', color_dark: '#ff7a6b', aliases: [north-korean, dprk, korean-peoples-army]}
+  soviet: {priority: 5, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [soviet-union, soviet-army, soviet-zone]}
+  japan: {priority: 6, color: '#b03a7a', color_dark: '#e07ab0', aliases: [japanese]}
+  china: {priority: 7, color: '#a8322d', color_dark: '#e88a7d', pattern: dots, aliases: [chinese, chinese-communists]}
+draft: true

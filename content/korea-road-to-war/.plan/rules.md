@@ -21,7 +21,7 @@ The rules every agent of this story follows, beyond `agents/`.
   and not in the page's text, since it looks ahead of its moment.
 - **Ongjin, May 1949:** fighting there began before the attack of 4 August. One account has it from 28 May, after a
   northern battalion came over the line. Another has it begin on 4 May, probably by the south. Tell both. The 4 May
-  of Cumings is of Ongjin and is never used for Kaesong.
+  of Cumings is of Ongjin and is never used for Kaesong. A note adds the 21 May of two South Korean works.
 - **The entry of the Soviet army:** the attack is dated 9 August 1945. The days of the ports, of Pyongyang and of the
   arrival at the 38th parallel differ, so the page gives no day for them.
 - **Yeosu and Suncheon:** the phases follow 21 October 1948 for the fight at Hakgu-ri. Suncheon is retaken on 22 to
@@ -34,6 +34,10 @@ The rules every agent of this story follows, beyond `agents/`.
   happened.
 - **South Korean, North Korean, Soviet, Chinese and American sources are each named for what they are** in the claims
   and the notes.
+- **Where the `tells` of a page says more than its claims, the claims and the `account` of `text.yaml` hold.** A battalion of
+  the 14th Regiment, and not the whole regiment, was ordered to Jeju (020.56). About 12,000 more Korean veterans came in
+  April 1950, with the 14,000 of another account in a note (030.58). Who set up the committee of February 1946 in
+  Pyongyang is told as disputed (010.32).
 
 ## Words
 
@@ -54,5 +58,5 @@ The rules every agent of this story follows, beyond `agents/`.
 
 - **The two occupation zones of 1945 meet at the 38th parallel** and become the areas of the two states in 1948.
 - **The rebels' area around Yeosu and Suncheon** takes in only a part of Namwon county, and not its town. It is at its
-  widest on 21 and 22 October 1948.
+  widest on 22 October 1948, with Goheung. On 21 October it is the same land without Goheung.
 - **The burned uplands of Jeju** are the land more than five kilometres from the coast.

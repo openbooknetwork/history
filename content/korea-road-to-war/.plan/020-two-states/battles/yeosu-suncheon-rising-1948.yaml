@@ -1,0 +1,168 @@
+id: yeosu-suncheon-rising-1948
+name: "The Yeosu and Suncheon rising"
+date: "19–27 October 1948"
+sources:
+  - file: .references/tongilnews.com-news-articleView-idxno-116968.txt
+    gives: >-
+      Lim Young-tae, article of 2016: the hours of the night at Yeosu, the train to Suncheon, the police there, the
+      three groups that left Suncheon, the fight at Hakgu-ri with the numbers of the 4th Regiment, the four attacks on
+      Yeosu by land and sea from 23 to 27 October, and the counts of the losses
+    claims: ["020.55", "020.63", "020.66", "020.67", "020.68", "020.69", "020.71", "020.72", "020.73", "020.74", "020.76", "020.77", "020.83", "020.86", "020.87", "020.88", "020.89", "020.90", "020.91", "020.92", "020.94", "020.96", "020.97", "020.99", "020.102"]
+  - file: .references/ueaeprints.uea.ac.uk-id-document-82906.txt
+    gives: >-
+      Park and Paik, study of the southern army's war on insurgents: the two battalions of the 12th Regiment at
+      Suncheon, the night's withdrawal and the armoured cars, the ambush at Janggunbong, the 12th Regiment brought
+      from Gwangyang, the landing of the 5th Regiment, and the escape to the mountains
+    claims: ["020.64", "020.67", "020.68", "020.73", "020.76", "020.79", "020.81", "020.82", "020.85", "020.89", "020.90", "020.92", "020.93", "020.94", "020.95", "020.96"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0036410.txt
+    gives: >-
+      Encyclopedia of Korean Culture, article on the incident: the fall of Yeosu and Suncheon, Hakgu-ri on 22 October,
+      Suncheon retaken on 23 October, the ambush at Mipyeong-dong on 24 October, who still defended the two towns, and
+      the estimate of the dead and hurt
+    claims: ["020.55", "020.64", "020.67", "020.69", "020.70", "020.74", "020.76", "020.78", "020.81", "020.82", "020.86", "020.87", "020.90", "020.93", "020.95", "020.97", "020.98", "020.103"]
+  - file: .references/contents.history.go.kr-mobile-kc-view.do-levelId-kc-i502800-code-kc-age-50.txt
+    gives: >-
+      National Institute of Korean History, article on the incident: about 1,200 rebels at Yeosu and about 2,000 in the
+      end, the company of the 4th Regiment that went over, the towns taken on 21 and 22 October, and the province's
+      count of November 1949
+    claims: ["020.63", "020.64", "020.66", "020.68", "020.70", "020.72", "020.73", "020.81", "020.86", "020.97", "020.99"]
+  - file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt
+    gives: >-
+      Sawyer, Military Advisors in Korea, ch. II: the rebels halted on 21 October, Suncheon retaken on 22 October, and
+      troops in Gwangyang and Boseong on 24 and in Beolgyo on 25 October
+    claims: ["020.72", "020.76", "020.81", "020.86", "020.88", "020.93", "020.103"]
+ground:
+  field: >-
+    The peninsula of Yeosu and the land north of it, about 44 km in a straight line from the port of Yeosu in the south
+    to Hakgu-ri in the north, by the places below. The fighting follows the road and the railway between Yeosu and Suncheon (020.67, 020.90). The rebels start
+    from the camp at Sinwol-ri, just outside Yeosu (020.55). In the north the lines meet at Hakgu-ri, north of Suncheon
+    (020.76), and then in the town of Suncheon (020.85). In the south the road from Suncheon reaches Yeosu by
+    Janggunbong and Mipyeong-dong (020.90), heights stand outside the town (020.92), and the port is open to landings
+    from the sea (020.89, 020.91). The side towns are Gwangyang to the east of Suncheon and Beolgyo and Boseong to the
+    west (020.72, 020.73). Drawn at the places of today, by OpenStreetMap, a reconstruction: Yeosu [127.739, 34.738],
+    Sinwol-ri [127.698, 34.731], Mipyeong-dong [127.707, 34.773], Suncheon [127.485, 34.956], its station
+    [127.503, 34.945], Hakgu-ri [127.438, 35.046], Gwangyang [127.581, 34.973], Beolgyo [127.346, 34.842], Boseong
+    [127.080, 34.769], Gurye [127.463, 35.209]. OpenStreetMap search found no Janggunbong at Yeosu: it is drawn beside
+    the road at Mipyeong-dong, since both places are given for one ambush (020.90). The
+    field rests on the coast at Yeosu, and the map draws the coast itself. The ground file holds two rivers of today by
+    OpenStreetMap: the river through Suncheon (순천동천) and the stream through Yeosu (연등천). No claim names either, so they
+    are ground alone, and no move rests on them.
+  facing: >-
+    At Hakgu-ri and before Suncheon the rebels face north and the government troops south (020.76, 020.85). At Yeosu
+    the rebels face north-west along the road from Suncheon, and south and east to the sea, and the troops attack from
+    both (020.90, 020.91, 020.94).
+  front: "unknown: no source measures a line"
+  water: true
+  basis: sourced
+sides:
+  # The rebels from south to north, then the groups to the west and the east of Suncheon, then those who stayed to
+  # defend the two towns.
+  - name: "Rebels of the 14th Regiment and their helpers"
+    family: insurgents
+    units:
+      - { id: yeosu-rebels, type: infantry, commander: "Ji Chang-su", strength: unknown, claim: "020.63" }
+      - { id: rebel-main-force, type: infantry, commander: "Kim Ji-hoe", strength: "about 1,000 as it left Suncheon for the north (Lim)", claim: "020.71" }
+      - { id: suncheon-companies, type: infantry, commander: "Hong Sun-seok", strength: "two companies", claim: "020.68" }
+      - { id: company-gone-over, type: infantry, strength: "a company of the 4th Regiment", claim: "020.70" }
+      - { id: west-group, type: infantry, strength: unknown, claim: "020.71" }
+      - { id: east-group, type: infantry, strength: unknown, claim: "020.71" }
+      - { id: suncheon-defenders, type: irregulars, strength: "around a thousand rebels and young leftists in the line before Suncheon (Park and Paik)", claim: "020.85" }
+      - { id: yeosu-defenders, type: irregulars, strength: "unknown: a few soldiers and armed civilians", claim: "020.93" }
+  # The government side from north to south, the way it attacked, then the two bodies that
+  # close on Beolgyo and Boseong, inferred from Park and Paik and the days of 020.88, and those at sea.
+  - name: "Army and police of the Republic of Korea"
+    family: south-korea
+    units:
+      - { id: suncheon-police, type: police, strength: "about 500, with men from nearby counties (Lim)", claim: "020.69" }
+      - { id: 4th-regiment-battalion, type: infantry, commander: "Park Gi-byeong, major", strength: "about 470 (Lim)", claim: "020.76" }
+      - { id: 12th-regiment, type: infantry, strength: "two battalions (Park and Paik)", claim: "020.85" }
+      - { id: armoured-cars, type: armoured cars, strength: unknown, claim: "020.85" }
+      - { id: 3rd-regiment, type: infantry, strength: "one battalion in the attack of 24 October (Lim)", claim: "020.90" }
+      - { id: beolgyo-battalions, type: infantry, strength: "two battalions, their regiment unknown (Park and Paik)" }
+      - { id: gwangju-units, type: infantry, strength: unknown }
+      - { id: 5th-regiment-battalion, type: infantry, commander: "Kim Jong-won", strength: "one battalion", claim: "020.89" }
+      - { id: ships, type: warships, strength: "seven ships in the whole operation (Lim)", claim: "020.83" }
+phases:
+  - page: the-rising-spreads
+    title: "The Rising Spreads"
+    opens: >-
+      In the night of 19 October 1948 the rebels stand in their camp at Sinwol-ri, just outside Yeosu, and about 1,200
+      of them are ready to march (020.55, 020.64). Two companies of the regiment are at Suncheon (020.68). The police hold
+      Suncheon, and men from nearby counties join them before the fight (020.69). The 4th Regiment is at Gwangju, off the field (020.70).
+    moves:
+      - { unit: rebel-main-force, does: "marches from the camp into Yeosu in the night, is in the town by about one in the morning of 20 October and holds it that morning", basis: sourced, claim: "020.66" }
+      - { unit: yeosu-rebels, does: "march in with the others, and stay at Yeosu when the main force leaves", basis: sourced, claim: "020.63" }
+      - { unit: rebel-main-force, does: "goes north to Suncheon on the morning of 20 October, by train and by road", basis: sourced, claim: "020.67" }
+      - { unit: suncheon-companies, does: "join the rebels at Suncheon", basis: sourced, claim: "020.68" }
+      - { unit: suncheon-police, does: "fight the rebels and are beaten, and the town falls in the afternoon of 20 October", basis: sourced, claim: "020.69" }
+      - { unit: company-gone-over, does: "comes from Gwangju against the rebels and goes over to them at Suncheon", basis: sourced, claim: "020.70" }
+      - { unit: west-group, does: "goes west and holds Beolgyo and Boseong from 21 October", basis: sourced, claim: "020.72" }
+      - { unit: east-group, does: "goes east and takes Gwangyang, on 21 October in two accounts and on 22 October in a third", basis: sourced, claim: "020.73" }
+      - { unit: rebel-main-force, does: "leaves Suncheon for the north, towards Gurye, Gokseong and Namwon, to reach the Jiri mountains", basis: sourced, claim: "020.71" }
+      - { unit: 4th-regiment-battalion, does: "stands at Hakgu-ri, north of Suncheon, and stops the main force on 21 October", basis: sourced, claim: "020.76" }
+    decides: >-
+      The rebels hold Yeosu, Suncheon and the towns to the east and the west, but the way north to the mountains is
+      shut at Hakgu-ri.
+  - page: suncheon-retaken
+    title: "Suncheon Retaken"
+    opens: >-
+      The battalion of the 4th Regiment stands at Hakgu-ri, facing south, and two battalions of the 12th Regiment are
+      there to attack (020.76, 020.85). Between them and Suncheon about a thousand rebels and young leftists hold a line
+      (020.85). The main rebel force, stopped at Hakgu-ri the day before (020.76), stands in Suncheon again. That is a
+      reconstruction, and no source tells of its way back: it is inferred from two accounts, one that
+      has the main force flee from Suncheon and one that has the rebels gone from Suncheon to the Baekun and Jiri
+      mountains before the attack of 23 October (020.87). The rebels hold Gwangyang,
+      Beolgyo and Boseong (020.72, 020.73), and the men who stayed at Yeosu hold the port (020.63).
+    moves:
+      - { unit: rebel-main-force, does: "leaves Suncheon for the mountains before the attack", basis: sourced, claim: "020.87", why: "its place in Suncheon as the phase opens is inferred: the Encyclopedia of Korean Culture has the main force flee from Suncheon, and Lim has the rebels gone from Suncheon to the Baekun and Jiri mountains before the attack of 23 October. No source tells of a way back from Hakgu-ri" }
+      - { unit: 12th-regiment, does: "pushes south from Hakgu-ri through the rebel lines and into Suncheon", basis: sourced, claim: "020.85" }
+      - { unit: 12th-regiment, does: "falls back out of the town for the night", basis: sourced, claim: "020.85" }
+      - { unit: armoured-cars, does: "lead the troops into the town again in the morning", basis: sourced, claim: "020.85" }
+      - { unit: 12th-regiment, does: "comes in again behind the armoured cars", basis: sourced, claim: "020.85" }
+      - { unit: suncheon-defenders, does: "fight on in the town, a rest of the regiment with armed townspeople and school pupils, and are overcome", basis: sourced, claim: "020.87" }
+      - { unit: 5th-regiment-battalion, does: "comes by ship from Busan, tries to land at Yeosu on 23 October and fails", basis: sourced, claim: "020.89" }
+      - { unit: yeosu-rebels, does: "hold the port against the landing", basis: reconstruction, why: "020.89 has the landing fail and names no defender: the rebels under Ji Chang-su were the force left at Yeosu (020.63), and the main rebel force had gone north (020.67)" }
+    decides: >-
+      The government holds Suncheon again, on 22 October in one account and on 23 October in three others, and the road
+      to Yeosu is open. The main rebel force has got away.
+  - page: yeosu-retaken
+    title: "Yeosu Retaken"
+    opens: >-
+      On 24 October 1948 units of the 3rd Regiment come down the road from Suncheon towards Yeosu (020.90). The rebels
+      lie in wait beside it, at Janggunbong or at Mipyeong-dong (020.90). Troops on ships are off the port (020.91). To
+      the west rebels still hold Boseong and Beolgyo as the day begins (020.72, 020.88).
+    moves:
+      - { unit: yeosu-rebels, does: "ambush the troops on the road and throw them back", basis: sourced, claim: "020.90" }
+      - { unit: 3rd-regiment, does: "is hit on the road and falls back towards Suncheon", basis: sourced, claim: "020.90" }
+      - { unit: 5th-regiment-battalion, does: "tries to land a second time on 24 October and fails", basis: sourced, claim: "020.91" }
+      - { unit: gwangju-units, does: "come from the side of Gwangju and enter Boseong on 24 October", basis: reconstruction, why: "020.88 gives the town and the day and names no unit. Park and Paik have main units from Gwangju, whom the two battalions sent towards Beolgyo were to meet, and Boseong lies beyond Beolgyo from Suncheon and was entered a day before it. The Encyclopedia of Korean Culture differs: it has the force that took Suncheon go on to win back Boseong" }
+      - { unit: beolgyo-battalions, does: "go west from Suncheon towards Beolgyo to meet the units from Gwangju, and the town is entered on 25 October", basis: reconstruction, why: "Park and Paik (ueaeprints.uea.ac.uk-id-document-82906.txt, the paragraph 'By the evening the ROKA forces had regrouped') have two battalions move towards Beolgyo to link up with the main units from Gwangju, while armoured units push down from Suncheon. Their start at Suncheon is inferred from that, and 020.88 gives the day of Beolgyo and names no unit" }
+      - { unit: 12th-regiment, does: "goes from Suncheon to Gwangyang after the fight for Suncheon", basis: reconstruction, why: "the regiment fought at Suncheon (020.85) and was brought from Gwangyang on 26 October (020.94), and troops were in Gwangyang on 24 October (020.88): no source gives its march between" }
+      - { unit: yeosu-rebels, does: "leave Yeosu before the last attack and go to the Baekun and Jiri mountains", basis: sourced, claim: "020.93" }
+      - { unit: 3rd-regiment, does: "takes heights outside Yeosu on 25 October, fires mortars into the town and goes back to the outskirts for the night", basis: reconstruction, why: "020.92 gives the attack and names no unit: the 3rd Regiment was on this road the day before (020.90), and the 12th Regiment came on 26 October (020.94)" }
+      - { unit: 12th-regiment, does: "comes from Gwangyang and leads the attack by land on 26 and 27 October", basis: sourced, claim: "020.94" }
+      - { unit: armoured-cars, does: "go into the town with the attack by land", basis: sourced, claim: "020.94" }
+      - { unit: ships, does: "attack the town from the sea on the same days", basis: sourced, claim: "020.94" }
+      - { unit: yeosu-defenders, does: "a few soldiers and armed civilians defend the burning town, until the government holds all of it on 27 October", basis: sourced, claim: "020.95" }
+    decides: >-
+      The government holds every town again and the rising is over. The main rebel force has escaped to the mountains and
+      fights on there as guerrillas (020.93, 020.103).
+card:
+  site: "Yeosu and Suncheon"
+  sides:
+    - name: "Rebels of the 14th Regiment and their helpers"
+      family: insurgents
+      commanders: ["Ji Chang-su", "Kim Ji-hoe", "Hong Sun-seok"]
+      strength: "About 1,200 at Yeosu and about 2,000 in the end (National Institute of Korean History); 1,000 to 2,000 (Encyclopedia of Korean Culture); about 2,000 to 3,000 (Park and Paik)"
+      strength_claims: ["020.64"]
+      # No side of the card is the townspeople, so the figure for the whole rising stands here and says whom it counts.
+      casualties: "821 killed and 2,860 captured by the government's statistics (Lim). The whole rising and its suppression, with townspeople and troops: about 2,000 to 5,000 dead and hurt (Encyclopedia of Korean Culture), or 11,131 by a count of the province (National Institute of Korean History, Lim)"
+      casualties_claims: ["020.102", "020.98", "020.99"]
+    - name: "Army and police of the Republic of Korea"
+      family: south-korea
+      commanders: ["Song Ho-seong", "Kim Paik-il", "Paik Sun-yup"]
+      strength: "Eleven battalions (Encyclopedia of Korean Culture, Park and Paik); five regiments, seven ships and ten aircraft (Lim)"
+      strength_claims: ["020.82", "020.83"]
+      casualties: "141 soldiers killed, 263 missing and 391 gone over to the rebels by the government's statistics (Lim)"
+      casualties_claims: ["020.102"]
+  outcome: "The rising is put down: the government holds all of Yeosu again on 27 October 1948"

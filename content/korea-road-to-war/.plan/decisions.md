@@ -82,3 +82,6 @@
 - cloud ruling: the brief agreed again, 3 sections and 23 pages, 3 of them phase pages — it holds the two rulings on the order of the pages, `ongjin-fighting-1949` before `guerrilla-campaign-1949` and the Soviet army's arrival at Pyongyang and the parallel on the page of 8 September 1945. The order and the days are those of pages.yaml of sections 010 and 030, and 30 October 1949 is in claim 030.33. No count of pages changes.
 - session outline-20261231T181246-4615ee8e: ended.
 - session pre-plan-20261231T181407-c2df532a: started 2026-12-31, workflow pre-plan, with Winslow 0.16.0.
+- cloud ruling: the page lists agreed again as they stand, 7, 9 and 7 pages, 3 of the 9 phase pages — each count is the brief's and the order is the brief's, with unpa-mountain before war-in-the-mountains and the Soviet army's arrival at Pyongyang and the parallel on the-americans-land-at-inchon.
+- session pre-plan-20261231T181407-c2df532a: ended.
+- session plan-20261231T182121-cfa21044: started 2026-12-31, workflow plan, with Winslow 0.16.0.

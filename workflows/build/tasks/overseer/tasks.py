@@ -13,7 +13,7 @@ from story.strictbuild import strict_build
 from story.task import StoryTask
 from story.tasks.declined import RuleDeclinedTask
 
-from ...constraints import ImagesFound
+from ...constraints import ImagesFound, PagesInOrder
 
 
 class ExportPlan(StoryTask):
@@ -22,7 +22,7 @@ class ExportPlan(StoryTask):
 
     groups = "overseer"
     agent_name = "overseer"
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, PagesInOrder)
 
     def can_check(self):
         # The plan's reviews are records of the plan workflow, so the build rests on the files: whole claims, and

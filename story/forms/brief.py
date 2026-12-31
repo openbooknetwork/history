@@ -8,35 +8,38 @@
         id: tannenberg-and-rawa
         years: 26 August – September 1914
         first: "1914-08-26"        # the `when` of its first page, in quotes
-        last: "1914-09"            # the `when` of its last page: no section starts before the `last` of the one ahead
+        last: "1914-09-13"         # the `when` of its last page
         pages: 7                   # phase pages counted
         battles:
           - id: tannenberg-1914    # the id every later file uses
             name: Tannenberg
+            when: "1914-08-26"     # the `when` of the battle's own page
             phases: true           # the battle gets `phase_pages` phase pages
             phase_pages: 3         # with `phases: true`, from 1 to 5; left out with `phases: false`
             phase_days: ["1914-08-26", "1914-08-28", "1914-08-29"]   # the `when` of each phase page
 
-The time order of the sections (O9) is held here alone: story.brief.Brief.lacks does not ask for the two dates.
+The days are those of the pages, letter for letter (P6, P9), so their order is the order of the pages. A rule of
+story/rules/outline.py holds it (O9), and no form does: a draft is read as a brief too, and has an order of its own.
 """
 
 from typing import ClassVar, Literal
 
 from pydantic import Field, ValidationInfo, model_validator
 
-from story.brief import earlier, moment
 from story.forms.base import BattleId, Entries, Flag, Form, Number, Slug, Text, When, Whole, sink_of
 
 
 class Battle(Form):
     entry: ClassVar[str] = "the battle `{}`"
-    rule_of: ClassVar[dict] = {"id": "O4", "phase_pages": "O5", "phase_days": "O14"}
+    rule_of: ClassVar[dict] = {"id": "O4", "phase_pages": "O5", "when": "O14", "phase_days": "O14"}
 
     id: BattleId  # O4
     name: Text
     phases: Flag
     phase_pages: Whole | None = Field(None, ge=1, le=5)  # O5
-    phase_days: list[When] | None = None  # O14: who has to give them is a rule of story/rules/outline.py
+    # O14: who has to give the two is a rule of story/rules/outline.py
+    when: When | None = None
+    phase_days: list[When] | None = None
 
     @model_validator(mode="after")
     def phase_pages_follow_phases(self, info: ValidationInfo):
@@ -52,9 +55,6 @@ class Battle(Form):
         elif len(self.phase_days) != self.phase_pages:
             say(f"a day in `phase_days` for each of its {self.phase_pages} phase pages, and it has "
                 f"{len(self.phase_days)}", "O14")
-        days = [moment(day) for day in self.phase_days]
-        if any(earlier(after, before) for before, after in zip(days, days[1:])):
-            say("`phase_days` in the order of time", "O14")
         return self
 
 
@@ -78,18 +78,9 @@ class Section(Form):
     @model_validator(mode="after")
     def its_own_rules(self, info: ValidationInfo):
         say = sink_of(info).say
-        if earlier(moment(self.last), moment(self.first)):  # O9
-            say("a `last` that is not before its `first`", "O9")
         if self.pages - self.phase_pages > 8:  # O7
             say(f"eight pages at most beside its {self.phase_pages} phase pages, and `pages` is {self.pages}", "O7")
         return self
-
-
-def shares_a_month(last, first):
-    """True where the `last` of one section and the `first` of the next are of one month and one of them gives no
-    day: the two page lists could then not both keep to the brief."""
-    one, other = moment(last), moment(first)
-    return len(one) >= 2 and len(other) >= 2 and one[:2] == other[:2] and (len(one) < 3 or len(other) < 3)
 
 
 class Brief(Form):
@@ -116,18 +107,6 @@ class Brief(Form):
         say = sink_of(info).say
         if not self.sections.count:
             say("the list `sections`, with an entry for each section", entry="")
-        ahead = None  # the section before that stands: a fault breaks no chain (O9)
-        for section in self.sections:
-            name = f"the section {section.number}"
-            if ahead and earlier(moment(section.first), moment(ahead.last)):
-                say(f"a `first` that is not before the `last` of the section {ahead.number}", "O9", entry=name)
-            elif ahead and shares_a_month(ahead.last, section.first):  # P5
-                say(
-                    f"the day in its `first` and in the `last` of the section {ahead.number}, which are of one month,",
-                    "P5",
-                    entry=name,
-                )
-            ahead = section
         ids = [battle.id for section in self.sections for battle in section.battles]
         for name in dict.fromkeys(ids):  # O4
             if ids.count(name) > 1:

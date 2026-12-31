@@ -49,6 +49,7 @@ from story.forms.pages import PageList
 from story.forms.rough import FILE as ROUGH
 from story.forms.rough import Rough, area, digest
 from story.names import named, people_of
+from story.pageorder import ListOrder
 from story.rules import validation
 from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
 from story.validators.card_guard import authors, figure_text, places_of
@@ -1063,6 +1064,17 @@ def phase_pages_follow_their_page(files, section, battle):
         )
 
 
+def phase_pages_run_forward(files, section, battle):
+    """B9: the phase pages of the battle, as they are written, are in order with the pages beside them, the first page
+    of the next section too. P8 holds the brief's days of them; the battle coordinator may open a phase on another, and
+    it alone can move one, so the line is of the battle and never of the section."""
+    after = [number for number in files.sections() if number > section][:1]
+    order = ListOrder([(number, files.data(files.plan_file(number, "pages"))[0]) for number in (section, *after)])
+    for step, ahead in order.back():
+        if battle in (step.battle, ahead.battle):
+            yield Fault(order.line(step, ahead), "B9", OVERSEER, f"B9 {(step if step.battle else ahead).name[1:-1]}")
+
+
 def names_of(files):
     names = files.names_file().value
     return names.entries if names else []
@@ -1165,6 +1177,7 @@ validation(
         ground_is_there,
         phases_are_the_briefs,
         phase_pages_follow_their_page,
+        phase_pages_run_forward,
         commanders_take_the_name,
         card_figures,
         its_card_holds,

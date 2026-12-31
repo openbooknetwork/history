@@ -125,9 +125,10 @@ def articles_reviewed(story):
     return Path(story).name not in LISTED_BEFORE_REVIEW
 
 
-# The stories whose brief was agreed before a battle with phases gave its `phase_days`: a story that is built or on
-# its way is not opened again, so it is not asked for them. One of them that gives them is judged by them.
-PHASES_UNDATED = (
+# The stories whose brief or page lists were agreed before a battle gave its `when` and its `phase_days`: a story that
+# is built or on its way is not opened again, so it is not asked for them, nor for days that are the brief's to the
+# letter. The order of the days it does give is judged as any other story's.
+DAYS_UNGIVEN = (
     "korea-invasion-1950",
     "korea-pusan-perimeter",
     "korea-road-to-war",

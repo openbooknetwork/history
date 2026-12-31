@@ -11,7 +11,8 @@ of the claims, so that the research runs on a settled list. Every event of your 
 
 - `content/<story>/.plan/brief/<number>.md`, your slice of the brief: the story's strategy and your section's years,
   events and battles. Your section's lines are your limits. `<number>.yaml` beside it holds the count of pages the
-  brief expects, its two dates, and its battles, each with its `id`, its `phases` and its `phase_pages`.
+  brief expects, its two dates, and its battles, each with its `id`, its `when`, its `phases`, its
+  `phase_pages` and its `phase_days`.
 - `content/<story>/.plan/sources.md`, the source map: what covers your section, and which file gives the positions
   and movements of a battle. Each file it names is in `content/<story>/.wikipedia/` or `.references/`. Open one for
   the full account.
@@ -57,8 +58,8 @@ brief: "<the value of `brief` in the context>"
 - Two events that change the map in the same place within a few years share a page.
 - No page starts before the page ahead of it, the last page of the section before yours included.
 - Your first page has the `when` your `<number>.yaml` gives as `first`, and your last page the one it gives as
-  `last`: the sections were set in time order by these two. A `when` may say more than the brief's, a day where the
-  brief has a month. Where your section and its neighbour share a month in the two dates, both need the day.
+  `last`, and the page of each battle the `when` of that battle, letter for letter: the brief's order was held on
+  these days. Where the sources give the day and the brief a month, write an ask.
 - Your first and your last page carry the battles the source map names for them: `battle` under `dates` of your
   section in `content/<story>/.plan/sources.yaml`, a battle id or `none`. The brief's two dates were set for those
   pages. A battle with phases has its lead page alone in your list, so where the section ends with such a battle,

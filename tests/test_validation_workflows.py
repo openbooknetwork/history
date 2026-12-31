@@ -1521,7 +1521,8 @@ def test_a_changed_brief_that_adds_a_battle_asks_for_the_source_map_again(root, 
     research coordinator is asked, with an agent to start."""
 
     def rawa(files):
-        files[".plan/brief.yaml"]["sections"][1]["battles"].append({"id": "rawa-1914", "name": "Rawa", "phases": False})
+        files[".plan/brief.yaml"]["sections"][1]["battles"].append({"id": "rawa-1914", "name": "Rawa",
+                                                                   "when": "1914-09-10", "phases": False})
         files[".plan/brief.md"] = files[".plan/brief.md"].replace(
             "`lakes-1914` (card)", "`lakes-1914`, `rawa-1914` (card)"
         )

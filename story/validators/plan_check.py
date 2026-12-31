@@ -27,6 +27,7 @@ import regex
 from .. import rules, yamlread
 from ..forms.files import PLANNED_BEFORE_M7, old_form
 from ..leadpage import accounts_of, early, late
+from ..pageorder import Step, key, steps_back
 from ..rulings import Rulings
 from ..savedzones import BrokenZones
 from .common import say, story_dir
@@ -118,14 +119,6 @@ def pattern(source):
             i += 1
         _patterns[source] = re.compile("".join(out), re.ASCII)
     return _patterns[source]
-
-
-def order(when):
-    """A when as a number that sorts: a year BC counts backwards and its months forwards. None for no date."""
-    m = re.match(r"(-?)([0-9]{4})(?:-([0-9]{2}))?(?:-([0-9]{2}))?\Z", str(yamlread.text(when)))
-    if not m:
-        return None
-    return (-1 if m[1] else 1) * int(m[2]) * 10000 + int(m[3] or 0) * 100 + int(m[4] or 0)
 
 
 def escape(s):
@@ -302,14 +295,15 @@ class Checker:
 
         items = [p for p in pages if isinstance(p, (dict, list))] if isinstance(pages, list) else []
         ids = {hashable(get(p, "id")) for p in items}
-        for p in items:
-            pid, when = get(p, "id"), get(p, "when")
-            o = order(when)
-            if o is not None and last and o < last["o"]:
-                problems.append(f"{f('pages.yaml')}: {show(pid)} starts at {show(yamlread.text(when))}, before "
-                                f"{show(last['id'])} ahead of it at {show(yamlread.text(last['when']))}")
-            if o is not None:
-                last = {"o": o, "id": pid, "when": when}
+        steps = [Step(get(p, "id"), yamlread.text(get(p, "when"))) for p in items]
+        back = {id(step): ahead for step, ahead in steps_back(steps, last)}
+        last = next((step for step in reversed(steps) if key(step.when) is not None), last)
+        for p, step in zip(items, steps):
+            pid = step.name
+            if id(step) in back:
+                ahead = back[id(step)]
+                problems.append(f"{f('pages.yaml')}: {show(pid)} starts at {show(step.when)}, before "
+                                f"{show(ahead.name)} ahead of it at {show(ahead.when)}")
             if sum(1 for q in items if same(get(q, "id"), pid)) > 1:
                 problems.append(f"{f('pages.yaml')}: the id {show(pid)} stands twice")
             for m in listed(get(p, "markers")):

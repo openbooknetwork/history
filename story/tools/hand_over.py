@@ -1,18 +1,23 @@
 """Hands the brief of one story of a collection over to the story. Run from the repo root of the story's own checkout,
 on the story's branch:
 
-    uv run python -m story.tools.hand_over <checkout> <collection> <story>
+    uv run python -m story.tools.hand_over [--days] <checkout> <collection> <story>
 
 `<checkout>` is the folder of the checkout that holds the collection's plan. It writes, in `content/<story>/` here:
 
-- `.plan/brief.md` and `.plan/brief.yaml`, the brief as the owner agreed it, with the `phase_days` of its draft;
+- `.plan/brief.md` and `.plan/brief.yaml`, the brief as the owner agreed it, with the days of its
+  battles from the draft;
 - `story.yaml` with its `id`, `title` and `languages`;
 - `.plan/run/brief-sources.md`: the addresses the brief was written from, the proof of each day, and its notes. The
   research coordinator of `outline` starts from it.
 
 It refuses, with nothing written, where the owner has not agreed the brief as it is, where the lists changed since, and
 where the story has another brief or `story.yaml` already. From then on the brief is the story's: the collection does
-not follow it."""
+not follow it.
+
+`--days` writes the days of the battles into the `brief.yaml` of a story that was handed over before briefs gave them,
+and nothing else. It refuses a `brief.yaml` that is not the collection's any more. The brief changes with it, so
+the owner agrees it again in `outline`."""
 
 import sys
 from pathlib import Path
@@ -64,29 +69,52 @@ def sources_text(plan, name):
     return "\n".join(out) + "\n"
 
 
-def with_phase_days(data, draft):
-    """`brief.yaml` with the day each phase of the draft opens. The collection's own brief leaves them out: with them
-    its digest would change, and every brief the owner has agreed would have to be agreed again."""
-    days = {page.battle: [phase.first for phase in page.phases]
-            for section in draft.sections for page in section.pages if page.phases}
-    if not days:
+def with_days(data, draft):
+    """`brief.yaml` with the day the page of each battle opens and the day of each phase. The collection's own brief
+    leaves them out: with them its digest would change, and every brief the owner has agreed would have to be
+    agreed again."""
+    carried = {page.battle: page for section in draft.sections for page in section.pages if page.battle}
+    if not carried:
         return data
     brief = yaml.safe_load(data)
     for section in brief["sections"]:
         for battle in section["battles"]:
-            if battle["id"] in days:
-                battle["phase_days"] = days[battle["id"]]
+            page = carried[battle["id"]]
+            battle["when"] = page.when
+            if page.phases:
+                battle["phase_days"] = [phase.first for phase in page.phases]
     return collection.dump(brief)
 
 
-def hand_over(checkout, name, story, content=None):
-    """Writes the files and returns their paths. It raises Refused before anything is written."""
+def plan_of(checkout, name, story):
     folder = Path(checkout).expanduser() / "collections" / ".plan" / name
     if not folder.is_dir():
         raise Refused(f"no plan of the collection {name} in {folder}")
     plan = collection.Collection(folder)
     if story not in plan.members:
         raise Refused(f"no story {story} in the collection {name}")
+    return plan
+
+
+def fill_days(checkout, name, story, content=None):
+    """Writes the days into the story's `brief.yaml` and returns its path. It raises Refused before that."""
+    plan, content = plan_of(checkout, name, story), content or disk.CONTENT
+    file = (story_dir(story, content) or content / story) / ".plan" / "brief.yaml"
+    if not file.is_file():
+        raise Refused(f"the story has no {file}: it is not handed over")
+    if not plan.brief_current(story):
+        raise Refused(f"the brief of {story} is not the one its draft gives: run `briefs` again")
+    data = plan.brief_files(story)[1].read_text()
+    # by what it says: the file may have been written anew in another style
+    if yaml.safe_load(file.read_text()) != yaml.safe_load(data):
+        raise Refused(f"{file} has changed since the hand-over: write `when` and `phase_days` there by hand")
+    file.write_text(with_days(data, plan.draft(story).value))
+    return [file]
+
+
+def hand_over(checkout, name, story, content=None):
+    """Writes the files and returns their paths. It raises Refused before anything is written."""
+    plan = plan_of(checkout, name, story)
     if plan.agreed("briefs").get(story) != plan.brief_digest(story) or not plan.brief_current(story):
         raise Refused(f"the owner has not agreed the brief of {story} as it is")
     lines = unsettled(plan, story)
@@ -96,7 +124,7 @@ def hand_over(checkout, name, story, content=None):
     content = content or disk.CONTENT
     home = story_dir(story, content) or content / story
     text, data = (file.read_text() for file in plan.brief_files(story))
-    data = with_phase_days(data, plan.draft(story).value)
+    data = with_days(data, plan.draft(story).value)
     title = plan.stories().value.story(story).title
     brief = home / ".plan" / "brief.md"
     # the brief comes last: a hand-over that broke off has none, and a second call writes the same files again
@@ -114,10 +142,11 @@ def hand_over(checkout, name, story, content=None):
 
 
 def main(args):
+    days, args = "--days" in args, [arg for arg in args if arg != "--days"]
     if len(args) != 3:
         sys.exit(__doc__)
     try:
-        print("\n".join(f"wrote {file}" for file in hand_over(*args)))
+        print("\n".join(f"wrote {file}" for file in (fill_days if days else hand_over)(*args)))
     except Refused as error:
         sys.exit(f"refused, and nothing is written:\n{error}")
 

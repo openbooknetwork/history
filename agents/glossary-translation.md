@@ -18,7 +18,8 @@ entry back, and your signal names it under `held_back`.
 
 `decided` is this book's own status: no source of the language has the term, and the owner chose it. Its line
 `decision` says so. The translator uses it as any other term. The reviewer reads the title and the text with it, and
-never fails `find-entry-terms` for its missing sources.
+never fails `find-entry-terms` for it, whatever the reason: the finder may not change it. A doubt about the word goes
+into the report.
 
 A person, a place or a state that an entry names takes its form from `i18n/names/<lang>.yaml`, as in a page's text.
 

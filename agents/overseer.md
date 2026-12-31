@@ -441,15 +441,16 @@ More that holds:
 - **The reviewer reads each term,** and fails the finder for one that is wrong. The finder then runs again, and
   the glossary's translator writes the title and the text with the new term. None of that is yours to mend.
 - **A term that is not found** is written `unsourced`, and so its entry is held back, as is one with another
-  status than `sourced`, `single` or `decided`: nobody translates it, it stops nothing else, and the site shows that entry
-  in English in that language. `uv run python -m sozluk held <story> <lang>` lists the held entries, and your
-  report names them. That command counts a `decided` term as held too: the launcher's lines are the ones to trust.
-  An `unsourced` term is the user's decision. Where they choose a word, write it into the terms file with
-  `status: decided` and the line `decision`, who chose it, when and why, and keep `tried`. Never write it for a word
-  they did not choose. Then run the stories that bind the term again. The launcher names each held entry at its end, in
-  lines that begin with `held back in`. Where every entry of a story is held back, the glossary's translator
-  is not started, and its reviewer still reads the answers before the stamp. A term of the list with no
-  English entry refuses the run at its start: the workflow `glossary` is finished first.
+  status than `sourced`, `single` or `decided`: nobody translates it, it stops nothing else, and the site shows
+  that entry in English in that language. The launcher names each held entry at its end, in lines that begin with
+  `held back in`, and your report names them. (`uv run python -m sozluk held <story> <lang>` counts a `decided`
+  term as held too.) Where every entry of a story is held back, the glossary's translator is not started, and its
+  reviewer still reads the answers before the stamp. A term of the list with no English entry refuses the run at
+  its start: the workflow `glossary` is finished first.
+- **An `unsourced` term is the user's decision.** Where they choose a word, write it into the terms file with
+  `status: decided` and the line `decision`, who chose it, when and why, and keep `tried`. Never write it for a
+  word they did not choose. Then run the stories that bind the term again. The launcher names each such term at
+  its end, in lines that begin with `decided by the owner in`: your report names them too.
 - A story whose texts bind a glossary word and that has no list of terms is refused: the workflow `glossary`
   comes first.
 

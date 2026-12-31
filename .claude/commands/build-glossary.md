@@ -57,7 +57,7 @@ agents/glossary.md, and `glossary.md` in the folder `uv run python -m sozluk age
     of any kind, and you run that launcher no second time.
   - The run finds the terms itself: its task `find-entry-terms` asks a `glossary-name-finder` of each language,
     and you dispatch none by hand. An entry whose term it leaves `unsourced` is held back and stops nothing
-    else, and the site shows it in English: `uv run python -m sozluk held $story <lang>` lists them.
+    else, and the site shows it in English: the launcher's lines that begin with `held back in` name them.
 - Commits are the user's: when you are done, give one commit command that names the paths of what changed.
 
 End with the count of entries, new and reused, the people, new and reused, the pages that bind a word, each entry a

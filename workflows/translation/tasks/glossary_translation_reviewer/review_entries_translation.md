@@ -16,6 +16,9 @@ fix in a text goes into your report. A failure would send the text back to the m
 
 ## The terms are the finder's: a wrong one is a failure
 
+A term with `status: decided` is the owner's and not the finder's. Never write a failure for it: a doubt about the
+word goes into your report.
+
 That rule holds for the model's draft alone. The producer `find-entry-terms` is an agent, and a failure for it
 costs no call to a model. Before you read the entries, read each term of this story in `i18n/terms/<lang>.yaml`
 as "The review" in the file under `instructions` says: each quote in its file under

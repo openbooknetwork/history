@@ -168,15 +168,20 @@ class GlossaryEntries(glossary.GlossaryEntries):
     def binary(self):
         return self.pages.binary
 
+    def decided(self, lang):
+        """{id: its term} of each entry of the story whose term the owner chose."""
+        forms = self.forms(lang) or {}
+        mine = {text.home.name: forms.get(text.home.name) for text in self.texts()}
+        return {id: term for id, term in mine.items() if isinstance(term, dict) and term.get("status") == "decided"}
+
     def term_faults(self, lang):
-        lines, forms = super().term_faults(lang), self.forms(lang) or {}
-        for id in dict.fromkeys(text.home.name for text in self.texts()):
-            term = forms.get(id)
-            if isinstance(term, dict) and term.get("status") == "decided":
-                decision = term.get("decision")
-                if not (isinstance(decision, str) and decision.strip()):
-                    lines.append(f"{id}: status decided is the owner's alone, and takes `decision`: who chose the "
-                                 "term, when and why. A term you looked up and did not find is unsourced")
+        lines = super().term_faults(lang)
+        for id, term in self.decided(lang).items():
+            decision = term.get("decision")
+            told = isinstance(decision, str) and bool(decision.strip())
+            if not told or len(glossary.strings(term.get("tried"))) < self.tried:
+                lines.append(f"{id}: status decided is the owner's alone, and this term does not show their decision "
+                             f"and at least {self.tried} searches: a term you did not find is unsourced")
         return lines
 
     def rules(self, lang):

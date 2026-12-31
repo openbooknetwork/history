@@ -1,0 +1,337 @@
+story: korea-road-to-war
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features: []
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: >-
+      the northern border of Korea today along the Yalu and the Tumen, taken for 1910 to 1950: no claim gives its course. Drawn 2 km outside it, so that the
+      clip to North Korea cuts the zone along the border itself
+    from: [124.3003, 39.9206]
+    to: [130.7067, 42.274]
+    points: 207
+    km: 987.7
+  - 'n': 2
+    kind: estimate
+    why: 'the open sea east of the north: the coast cuts it'
+    from: [130.7067, 42.274]
+    to: [132.1, 38]
+    points: 3
+    km: 501.8
+  - 'n': 3
+    kind: estimate
+    why: 'the open sea west of the north: the coast cuts it'
+    from: [124.2, 38]
+    to: [124.3003, 39.9206]
+    points: 4
+    km: 227.1
+  - 'n': 4
+    kind: estimate
+    why: >-
+      the open sea round the south, with Jeju, Ulleungdo and the other islands inside, which are inferred from their place south of the parallel, and Tsushima
+      outside: the coast cuts it
+    from: [132.1, 38]
+    to: [124.2, 38]
+    points: 10
+    km: 1519.9
+  - 'n': 5
+    kind: sourced
+    claim: '010.10'
+    from: [124.2, 38]
+    to: [125.45, 38]
+    points: 2
+    km: 109.5
+  - 'n': 6
+    kind: sourced
+    claim: '010.10'
+    from: [125.45, 38]
+    to: [125.49, 38]
+    points: 2
+    km: 3.5
+  - 'n': 7
+    kind: sourced
+    claim: '010.10'
+    from: [125.49, 38]
+    to: [126.54, 38]
+    points: 2
+    km: 92
+  - 'n': 8
+    kind: sourced
+    claim: '010.10'
+    from: [126.54, 38]
+    to: [126.56, 38]
+    points: 2
+    km: 1.8
+  - 'n': 9
+    kind: sourced
+    claim: '010.10'
+    from: [126.56, 38]
+    to: [132.1, 38]
+    points: 2
+    km: 485.4
+  - 'n': 10
+    kind: estimate
+    why: >-
+      Unpa mountain, a salient above the parallel at Ongjin (030.41): a South Korean book has it east of Kuksa-bong, with the plain of Chwiya east of it
+      (030.72). No claim gives its place on the parallel or its size: a small height with its slopes, some 3.5 km wide
+    from: [125.45, 38]
+    to: [125.49, 38]
+    points: 7
+    km: 7
+  - 'n': 11
+    kind: estimate
+    why: >-
+      Hill 292, just below Songak mountain at Kaesong (030.5), on whose crest the parallel almost ran (030.1), so inferred to lie south of it. The South Korean
+      book on the war in Gyeonggi has it command the east side of Songak, and puts it north-west of Kaesong once and north of it once: drawn north of the town,
+      by the east side of the mountain. No claim gives its size: a small height with its slopes, some 1.7 km wide
+    from: [126.54, 38]
+    to: [126.56, 38]
+    points: 7
+    km: 3.2
+  - 'n': 12
+    kind: estimate
+    why: >-
+      the west edge of the counties of Boseong and Suncheon, both whole in Lim (020.74), read off the counties of today in OpenStreetMap, as no source draws a
+      line
+    from: [126.973, 34.708]
+    to: [127.194, 35.129]
+    points: 13
+    km: 57.7
+  - 'n': 13
+    kind: estimate
+    why: >-
+      how far the rebels reached in Gokseong, Namwon and Gurye: Lim gives a part of each county and no line (020.74). The towns of Gokseong and Gurye are
+      inside, as the main force made for them (020.71) and the police came back to Gurye on 27 October (020.88), and the town of Namwon is outside, some 5 km
+      north
+    from: [127.194, 35.129]
+    to: [127.6, 35.27]
+    points: 10
+    km: 60
+  - 'n': 14
+    kind: estimate
+    why: >-
+      how far the rebels reached in Hadong: Lim gives a part of the county and no line (020.74). A strip along the left bank of the Seomjin, facing Gwangyang,
+      from which a group moved towards Hadong (020.71). The town stands on that bank and is inside by inference: the report of the UN Commission on Korea names
+      Hadong among the counties the riots spread to, and no source has the town itself taken
+    from: [127.6, 35.27]
+    to: [127.8, 34.925]
+    points: 7
+    km: 45.7
+  - 'n': 15
+    kind: estimate
+    why: 'the water of Gwangyang bay: the coast cuts it'
+    from: [127.8, 34.925]
+    to: [127.788, 34.87]
+    points: 2
+    km: 6.2
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the sea east and south of Yeosu, with Dolsan and the near islands inside and Namhae outside: the coast cuts it. The far islands of the county, south of
+      34.36 north, are left out, as no source tells of rebels there
+    from: [127.788, 34.87]
+    to: [127.637, 34.36]
+    points: 7
+    km: 67
+  - 'n': 17
+    kind: estimate
+    why: 'the water of Yeoja bay between Yeosu and Goheung: the coast cuts it'
+    from: [127.637, 34.36]
+    to: [127.452, 34.75]
+    points: 5
+    km: 47.2
+  - 'n': 18
+    kind: estimate
+    why: >-
+      the county line of Goheung with Boseong across the neck of its peninsula, Goheung being taken on 22 October by the one source that names it (020.72), read
+      off the counties of today in OpenStreetMap, as no source draws a line
+    from: [127.452, 34.75]
+    to: [127.237, 34.747]
+    points: 12
+    km: 29.8
+  - 'n': 19
+    kind: estimate
+    why: 'the water of Deungnyang bay between Boseong and Goheung: the coast cuts it'
+    from: [127.237, 34.747]
+    to: [127.111, 34.644]
+    points: 4
+    km: 17.3
+  - 'n': 20
+    kind: estimate
+    why: 'the water off the south of Boseong: the coast cuts it'
+    from: [127.111, 34.644]
+    to: [126.973, 34.708]
+    points: 7
+    km: 20.3
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the sea round the Goheung peninsula and its near islands: the coast cuts it. The county is drawn whole: its one source has the area taken on 22 October
+      (020.72) and gives no line
+    from: [127.637, 34.36]
+    to: [127.111, 34.644]
+    points: 8
+    km: 83.1
+  - 'n': 22
+    kind: estimate
+    why: >-
+      the Seomjin between Gwangyang, retaken on 24 October by Sawyer (020.88), and Hadong, read off the counties of today in OpenStreetMap, as no source draws a
+      line
+    from: [127.8, 34.925]
+    to: [127.624, 35.184]
+    points: 11
+    km: 37.5
+  - 'n': 23
+    kind: estimate
+    why: >-
+      the north edge of Gwangyang and Suncheon with Gurye and Gokseong, once the government has retaken the two (020.86, 020.88), read off the counties of today
+      in OpenStreetMap, as no source draws a line
+    from: [127.624, 35.184]
+    to: [127.194, 35.129]
+    points: 21
+    km: 63.3
+  - 'n': 24
+    kind: estimate
+    why: 'the water of the head of Yeoja bay, between Beolgyo, Suncheon and Yeosu: the coast cuts it'
+    from: [127.452, 34.75]
+    to: [127.481, 34.812]
+    points: 3
+    km: 7.9
+  - 'n': 25
+    kind: estimate
+    why: >-
+      the edge of Beolgyo with Suncheon, retaken on 22 or 23 October (020.86): the county line, read off the counties of today in OpenStreetMap, as no source
+      draws a line
+    from: [127.481, 34.812]
+    to: [127.253, 34.886]
+    points: 10
+    km: 26.4
+  - 'n': 26
+    kind: estimate
+    why: >-
+      the west edge of the ground round Beolgyo, which fell on 25 October, a day after the town of Boseong (020.88): some 9 km west of Beolgyo, short of
+      Boseong. No source gives a line
+    from: [127.253, 34.886]
+    to: [127.237, 34.747]
+    points: 3
+    km: 15.6
+  - 'n': 27
+    kind: estimate
+    why: >-
+      the edge of Yeosu with Suncheon across the neck of its peninsula, and the water of Gwangyang bay, read off the counties of today in OpenStreetMap, as no
+      source draws a line
+    from: [127.481, 34.812]
+    to: [127.788, 34.87]
+    points: 11
+    km: 38.5
+  - 'n': 28
+    kind: sourced
+    claim: '020.107'
+    from: [126.2418, 33.3411]
+    to: [126.2418, 33.3411]
+    points: 42
+    km: 146.6
+zones:
+  japanese-korea-1910:
+    lines: [1, 2, 3, 4]
+    edge_km: 3237
+    sourced_km: 0
+    estimated_km: 3237
+    other_km: 0
+    inside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok}
+  soviet-zone-1945:
+    lines: [1, 2, 3, 5, 6, 7, 8, 9]
+    edge_km: 2409
+    sourced_km: 692
+    estimated_km: 1717
+    other_km: 0
+    inside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, unpa: ok}
+    outside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok, hill292: ok}
+  american-zone-1945:
+    lines: [4, 5, 6, 7, 8, 9]
+    edge_km: 2212
+    sourced_km: 692
+    estimated_km: 1520
+    other_km: 0
+    inside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok, hill292: ok}
+    outside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, unpa: ok}
+  south-korea-1948:
+    lines: [4, 5, 6, 7, 8, 9]
+    edge_km: 2212
+    sourced_km: 692
+    estimated_km: 1520
+    other_km: 0
+    inside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok, hill292: ok}
+    outside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, unpa: ok}
+  south-korea-1949-06-23:
+    lines: [4, 5, 7, 8, 9, 10]
+    edge_km: 2216
+    sourced_km: 689
+    estimated_km: 1527
+    other_km: 0
+    inside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok, hill292: ok, unpa: ok}
+    outside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok}
+  south-korea-1949-11-30:
+    lines: [4, 5, 6, 7, 9, 11]
+    edge_km: 2213
+    sourced_km: 690
+    estimated_km: 1523
+    other_km: 0
+    inside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok}
+    outside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, unpa: ok, hill292: ok}
+  north-korea-1948:
+    lines: [1, 2, 3, 5, 6, 7, 8, 9]
+    edge_km: 2409
+    sourced_km: 692
+    estimated_km: 1717
+    other_km: 0
+    inside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, unpa: ok}
+    outside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok, hill292: ok}
+  north-korea-1949-11-30:
+    lines: [1, 2, 3, 5, 6, 7, 9, 11]
+    edge_km: 2410
+    sourced_km: 690
+    estimated_km: 1720
+    other_km: 0
+    inside: {pyongyang: ok, sinuiju: ok, wonsan: ok, chongjin: ok, najin: ok, haeju: ok, yangyang: ok, songak: ok, kuksaBong: ok, unpa: ok, hill292: ok}
+    outside: {kaesong: ok, ongjin: ok, seoul: ok, inchon: ok, hallasan: ok, jejuTown: ok, ulleungdo: ok, yeosu: ok}
+  insurgents-1948-10-21:
+    lines: [12, 13, 14, 15, 16, 17, 18, 19, 20]
+    edge_km: 351
+    sourced_km: 0
+    estimated_km: 351
+    other_km: 0
+    inside: {yeosu: ok, beolgyo: ok, gurye: ok, gokseong: ok, hadong: ok, suncheon: ok, boseong: ok, gwangyang: ok}
+    outside: {namwon: ok, goheung: ok}
+  insurgents-1948-10-22:
+    lines: [12, 13, 14, 15, 16, 20, 21]
+    edge_km: 340
+    sourced_km: 0
+    estimated_km: 340
+    other_km: 0
+    inside: {yeosu: ok, beolgyo: ok, gurye: ok, gokseong: ok, hadong: ok, suncheon: ok, boseong: ok, gwangyang: ok, goheung: ok}
+    outside: {namwon: ok}
+  insurgents-1948-10-24:
+    lines: [13, 14, 16, 19, 21, 22, 23, 25, 26, 27]
+    cut_by: [17, 24]
+    edge_km: 454
+    sourced_km: 0
+    estimated_km: 454
+    other_km: 0
+    inside: {yeosu: ok, beolgyo: ok, gurye: ok, gokseong: ok, hadong: ok, goheung: ok}
+    outside: {namwon: ok, suncheon: ok, boseong: ok, gwangyang: ok}
+  jeju-uplands-1948:
+    lines: [28]
+    edge_km: 147
+    sourced_km: 147
+    estimated_km: 0
+    other_km: 0
+    inside: {hallasan: ok}
+    outside: {jejuTown: ok}
+totals:
+  zones: 12
+  sourced_lines: 6
+  estimated_lines: 22
+  sourced_km: 839
+  estimated_km: 3862

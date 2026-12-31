@@ -1,4 +1,4 @@
-[Daejeon](@daejeon-late-july) has been in northern hands since 20 July 1950. On 22 July the northern 3rd Division under Major General Lee Yong-ho leaves the city and comes down the main road towards Daegu, a city on the way to Busan. Its next goal is [Yeongdong](@yeongdong-town).
+[Daejeon](@daejeon-late-july) has been in northern hands since 20 July 1950. On 22 July the northern 3rd Division under Major General Lee Yong-ho leaves the city and comes down the main road towards Daegu, a city on the way to the port of Busan. Its next goal is [Yeongdong](@yeongdong-town).
 
 On the same day the fresh American 1st Cavalry Division under Major General Hobart R. Gay takes over the positions there. Its first troops landed at Pohang on 18 July.
 

@@ -1,0 +1,47 @@
+agent: story-auditor
+task: audit-story
+round: 1
+fixed: {maps 030: 1}
+sent_back: {}
+fixes:
+  - "maps 030, task-force-smith: the note of the marker osan counted in miles, the page's text in kilometres. It now reads 'About 5 km behind the American ridge, 5 July 1950' (claim 030.6). Changed in .plans/pages030.mjs."
+plan_faults:
+  - file: content/korea-invasion-1950/.plan/020-seoul-and-the-han/map.yaml
+    lines: [55, 90, 155, 217]
+    also: "content/korea-invasion-1950/.plan/060-behind-the-nakdong/map.yaml, lines 42, 89, 129 and 186"
+    pages: [seoul-in-danger, han-bridges, american-troops-allowed, line-on-the-han, hadong, geochang, jinju, behind-the-nakdong]
+    fault: "The plan leaves the Han, the Seomjin, the Nam and the Nakdong unmarked as 'the river the map shows'. The built maps show no river: only the battle plans draw water. It weighs most on han-bridges, where the blown bridges stand on plain land in the capture. the-geum-line has the same lack. The docs of harita name no way to draw a river on a page that is no battle plan."
+    proposed: "Give the river a label or a line on han-bridges, line-on-the-han, the-geum-line and behind-the-nakdong at least, if the format allows it; otherwise the user decides whether harita is to draw rivers. In both cases the words 'the river the map shows' go out of the plan."
+  - file: content/korea-invasion-1950/.plan/020-seoul-and-the-han/text.yaml
+    line: 56
+    page: seoul-in-danger
+    fault: "The account ends in the late afternoon of 27 June and has the northern army 'at the foot of the last hills before Seoul'. The text follows it. The one source for those hours has the northern troops halted at Changdong, with a lull at Miari (First_Battle_of_Seoul.wiki, 'North Korean forces that had occupied Chang-dong temporarily halted their advance, resulting in a lull on the Mia-ri front'). The next page has the first of them reach Miari at about seven or half past seven (020.17)."
+    proposed: "The last paragraph of the page: 'By the afternoon the line is manned. By the same account, the northern army has halted for a time at Changdong, between Uijeongbu and Seoul.'"
+  - file: content/korea-invasion-1950/.plan/010-across-the-parallel/battles.yaml
+    page: chuncheon-and-hongcheon
+    fault: "The card of Chuncheon names Kim Jong-oh for the south and no commander for the north. The South Korean official history, volume 3, names the commander of the northern 2nd Division until 28 June 1950, 이청송 (line 11885 of the text file; the quote stands in claim 030.52), the first commander of the 12th Division, 전우, and the first commander of the II Corps, 김광협 (lines 13808 to 13811). No claim of 010 and no entry of names.yaml has them."
+    proposed: "A claim in research/010.yaml, the three names in names.yaml, and the names on the card."
+unresolved:
+  - {page: war-at-ongjin, question: "The day of Kim Il Sung's broadcast, 25 or 26 June, and how many men left Ongjin by ship."}
+  - {page: kaesong-and-the-imjin, question: "Why the Imjin bridge was not blown, and how long the 1st Division held on the river."}
+  - {page: chuncheon-the-soyang-crossed, question: "The day Chuncheon was lost, 27 or 28 June."}
+  - {page: seoul-falls, question: "The hour the centre of Seoul fell, and the fate of the men on Namsan."}
+  - {page: han-bridges, question: "Who gave the order, how many died and how many of them were civilians."}
+  - {page: killings-behind-the-armies, question: "The dead of the hospital and of the Bodo League, and who ordered the killing of the league's members."}
+  - {page: dongnak-ri, question: "The day of the attack, and which battalion opened it."}
+  - {page: jincheon, question: "The day the town was lost, 8 or 11 July."}
+  - {page: jochiwon, question: "Whether the 21st Infantry won any time."}
+  - {page: sannae, question: "The days of the killings and the number of the dead."}
+  - {page: the-geum-line, question: "The night and the number of the wounded killed near Duman-ri."}
+  - {page: under-northern-rule, question: "How harsh northern rule was, and how many were taken north or forced into the northern army."}
+  - {page: the-ambushes-at-hwaryeongjang, question: "The day of the second ambush and the end of the battle."}
+  - {page: the-coast-road-at-yeongdeok, question: "The days on which the town changed hands, and who held it on 3 August."}
+  - {page: daejeon-the-road-to-okcheon, question: "The hour of the fall, and the losses of both sides."}
+  - {page: the-road-to-andong, question: "The day Yeongju was lost."}
+  - {page: the-road-to-sangju, question: "How well the 24th Infantry fought, and its losses."}
+  - {page: no-gun-ri, question: "Whether there was an order or an air attack, how long the firing lasted and how many died."}
+  - {page: behind-the-nakdong, question: "Whether the bridge at Tuksong-dong is the Goryeong bridge."}
+build: "harita check prints ok. The story builds without --strict, as the dispatch asks, and each warning is of an image that waits. The strict build was not run, so --no-store was not needed."
+captures: "All 43 pages at 390 by 780 in the dark theme, and nine in the light theme, with at least one of each section. The captures show the opening view of the map. The texts were read in their files, not in the captured text panel."
+unclear:
+  - "audit_story.md has a producer pass where its work follows a fault of the plan, and also asks the auditor to fix what a source shows to be wrong. For the last sentence of seoul-in-danger I followed the first and left the text as it is."

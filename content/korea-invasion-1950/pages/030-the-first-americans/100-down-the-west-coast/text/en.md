@@ -6,6 +6,6 @@ By 23 July the division is in [Gwangju](@gwangju). There its three regiments par
 
 For about two weeks the American command does not know where the division is. Troops have been seen south of the Geum, but they are taken for the 4th Division. On 21 and 22 July thick cloud keeps aircraft away from the roads. On 23 July the sky clears, and aircraft discover a northern force that has come south from the mouth of the Geum. It is turning east, to come in behind the left end of the American line.
 
-General Walton Walker commands the American Eighth Army. On 24 July he sends his worn-out 24th Division south to block the way, from Jinju in the south up to near Gimcheon, on the main road south-east of Daejeon. "The whole left flank is open," he says.
+General Walton Walker commands the American Eighth Army. On 24 July he sends his worn-out 24th Division south to block the way, from Jinju in the south up to near Gimcheon, a town about 105 km farther north. "The whole left flank is open," he says.
 
 About 25 July the 6th Division gathers again at Suncheon. It is getting ready to drive on [Busan](@busan-july), about 145 km away in a straight line. The men are short of supplies: they get half their rations, and on some days no food at all.

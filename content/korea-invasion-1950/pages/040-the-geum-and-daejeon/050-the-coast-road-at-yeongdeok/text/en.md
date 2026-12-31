@@ -1,4 +1,4 @@
-On the east coast a road runs south along the shore to Pohang and Busan, and the northern 5th Division is coming down it. The place to stop it is [Yeongdeok](@yeongdeok-front). Beyond the town there are ten miles where the road has steep mountains on one side and the sea on the other. Pohang, with its port and [the airfield of Ocheon](@yeonil-airfield), is only 25 miles away.
+On the east coast a road runs south along the shore to Pohang and Busan, and the northern 5th Division is coming down it. The place to stop it is [Yeongdeok](@yeongdeok-front). Beyond the town there are about 16 km where the road has steep mountains on one side and the sea on the other. Pohang, with its port and [the airfield of Ocheon](@yeonil-airfield), is only about 40 km away.
 
 On 17 July 1950 the northern division drives a southern regiment out of the town. The next morning the southern 3rd Division under Brigadier General Lee Jun-sik attacks behind an air strike and the guns of the American cruiser Juneau, and wins it back.\*\* A day later it is lost again.
 

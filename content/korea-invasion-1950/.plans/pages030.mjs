@@ -54,7 +54,7 @@ const pages = {
         [P.suwon, [127.0185, 37.250], [127.0175, 37.241], [127.041, 37.199]]),
     },
     markers: {
-      osan: { at: P.osan, icon: 'flag', color: 'south-korea', note: 'Three miles behind the American ridge, 5 July 1950' },
+      osan: { at: P.osan, icon: 'flag', color: 'south-korea', note: 'About 5 km behind the American ridge, 5 July 1950' },
       'osan-ridge': { at: P.ridge, icon: 'shield', color: 'usa', label: 'The ridge north of Osan', note: '540 Americans dig in before daylight, 5 July 1950' },
       'suwon-july': { at: P.suwon, icon: 'flag', color: 'north-korea', note: 'Taken by the northern army on 4 July 1950' },
     } },

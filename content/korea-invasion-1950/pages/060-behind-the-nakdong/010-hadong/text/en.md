@@ -1,4 +1,4 @@
-In late July 1950 the northern 6th Division turns east from Suncheon, about 145 km west of Busan. Few troops stand in its way. At [Jinju](@jinju) the American Colonel Ned D. Moore has a weak regiment and two battalions that have just come by sea from Okinawa. Their mortars have not been tested.
+In late July 1950 the northern 6th Division turns east from Suncheon, about 145 km west of Busan. Few troops stand in its way. At the town of [Jinju](@jinju) the American Colonel Ned D. Moore has a weak regiment and two battalions that have just come by sea from Okinawa. Their mortars have not been tested.
 
 On the evening of 25 July Moore sends one of these battalions, under Lieutenant Colonel Harold W. Mott, to take [Hadong](@hadong), a road junction to the west. General Chae Byong-duk goes along as guide and interpreter. He led the southern army when Seoul fell, and was dismissed. In the morning the Americans meet 15 to 20 wounded southern militiamen. They say they are all that is left of about 400 men, attacked at Hadong in the night. The battalion asks to dig in nearer Jinju, but Moore orders it on.
 

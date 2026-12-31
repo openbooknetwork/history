@@ -9,22 +9,14 @@ the-soviet-army-comes:
       passage: "Glantz, August Storm, the 25th Army, pages 135 to 136: the bridgehead at Kyonghung, then the 393d Rifle Division to Unggi, Najin and Chongjin"
       basis: reconstruction
       why: "Glantz gives the bridgehead over the Tumen at Kyonghung to advanced units of the 108th and 113th Fortified Regions, and has the 393d Rifle Division go through the lines of the 113th to Unggi, on to Najin and then to Chongjin (010.3 to 010.6). That the way by land starts at the bridgehead, and the road between the towns, are inferred. The landing from the sea at Chongjin has no route: no claim gives the port it sailed from."
-    - id: soviet-army-1945-kaesong
-      family: soviet
-      stations: [Chongjin, Pyongyang, Kaesong]
-      passage: "National Archives of Korea, the background of the war, section 1: Chongjin, then Pyongyang. Appleman, chapter 1: Soviet troops at the 38th parallel and in the area of Kaesong"
-      basis: reconstruction
-      why: "The National Archives of Korea has the Soviet army go on to Chongjin and then to Pyongyang, and Appleman has its troops at the 38th parallel and in Kaesong by early September (010.6, 010.7, 010.8, 010.16). The order of the places is theirs. The road between them, and one advance in the place of several units, are inferred. Kaesong is a station of the route and has no marker here."
   markers:
     kyonghung: { name: Kyonghung, what: "where the first Soviet troops hold a bridgehead over the Tumen river, in the soviet colour", note: "Soviet troops cross the Tumen river, 9 August 1945", basis: sourced, why: "010.3, from Glantz, who puts it on the Tumen north of Lake Khasan: the old town on the river. That the first day of the attack is 9 August is in 010.2." }
     unggi: { name: Unggi, what: "the first port the Soviet army takes, in the soviet colour", note: "The first port taken, August 1945", basis: sourced, why: "010.4. The day differs between the sources, so the note gives the month." }
     najin: { name: Najin, what: "the second port the Soviet army takes, in the soviet colour", note: "The Soviet army takes the port, August 1945", basis: sourced, why: "010.5. The day differs between the sources." }
     chongjin: { name: Chongjin, what: "the port taken from the sea and by land after a hard fight, in the soviet colour", note: "Taken from the sea and by land, August 1945", basis: sourced, why: "010.6. The day differs between the sources." }
-    pyongyang: { name: Pyongyang, what: "the city the Soviet army goes on to; a label with no note, since pages of other days share it", basis: sourced, why: "010.7" }
   unmarked:
     Tumen river: "the river the troops cross: Kyonghung marks the place of the crossing"
     Manchuria: "the Soviet attack there is told in a clause, and most of it lies outside the frame"
-    38th parallel: "a line of latitude and no place: the route ends at Kaesong, just south of it"
 
 a-line-at-the-38th-parallel:
   bbox: [124.2, 33.1, 131.0, 43.0]
@@ -53,6 +45,7 @@ the-americans-land-at-inchon:
     inchon: { name: Inchon, what: "the port where the US 7th Infantry Division lands, in the usa colour", note: "The 7th Infantry Division lands, 8 September 1945", basis: sourced, why: "010.19" }
     seoul-surrender-1945: { name: Seoul, what: "the capital, where the congress of 6 September meets and General Hodge takes the surrender, in the usa colour", note: "The Japanese in the south surrender, 9 September 1945", basis: sourced, why: "010.18 for the congress, 010.20 for the surrender. An id of its own, since the marker seoul has no note." }
   unmarked:
+    Pyongyang: "the city in the north that the Soviet army has come to, told in one clause; it lies outside the frame"
     Kaesong: "the Soviet troops leave it on 8 September: one clause of the text, and no part of the landing"
     38th parallel: "a line of latitude and no place: it is the edge between the two zones"
 

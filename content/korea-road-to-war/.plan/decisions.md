@@ -76,3 +76,6 @@
 - cloud ruling: the decision for war of April and May 1950 gets no page of its own — march-to-the-parallel tells it, no map changes with it, and rules.md earns a page by a change of the map.
 - To do once the story auditor has ended: these two changes in the brief, with what the auditor finds in the plan, then outline, pre-plan, plan and build.
 - session build-20261231T174756-9f9f0b78: ended after the story audit, before its last checks. The user asked for a restart on Winslow 0.16.0, and the brief changes.
+- Changed by the overseer for the two rulings: the brief, pages.yaml, map.yaml and text.yaml of sections 010 and 030, and three rules in rules.md. The section stays at its count of pages. guerrilla-campaign-1949 opens on 30 October 1949 (030.33).
+- Corrected by the overseer after the story audit and the read: the strength on the card of Jeju (020.4) and the dead of the whole conflict (020.116); Paik In-yup (030.69) and the 60 northern dead by the south's count (030.67) on the card of Ongjin; "at least 86" at Mungyeong (030.37); the titles The Fight for Suncheon and The Fight for Yeosu; and markers of their own, jeju-town-1949 and hallasan-1949, for the-burned-villages.
+- session outline-20261231T181246-4615ee8e: started 2026-12-31, workflow outline, on 1.42.1 with Winslow 0.16.0.

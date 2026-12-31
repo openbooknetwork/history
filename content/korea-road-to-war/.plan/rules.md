@@ -34,6 +34,12 @@ The rules every agent of this story follows, beyond `agents/`.
   happened.
 - **South Korean, North Korean, Soviet, Chinese and American sources are each named for what they are** in the claims
   and the notes.
+- **A disputed figure or day is told in the page's body in words that hold for each account,** such as "about 350 to 500
+  men", with the accounts in a note. The bodies the story auditor put right stand so, and `text.yaml` follows them.
+- **The Soviet army is told in two steps.** `the-soviet-army-comes` ends at Chongjin. `the-americans-land-at-inchon` tells
+  in a sentence or two that it has come to Pyongyang and, around the end of August, to the 38th parallel.
+- **`war-in-the-mountains` comes after `unpa-mountain`.** It opens on the winter campaign of 30 October 1949 and tells the
+  fights from July as what came before. Its date says July to December 1949.
 - **Where the `tells` of a page says more than its claims, the claims and the `account` of `text.yaml` hold.** A battalion of
   the 14th Regiment, and not the whole regiment, was ordered to Jeju (020.56). About 12,000 more Korean veterans came in
   April 1950, with the 14,000 of another account in a note (030.58). Who set up the committee of February 1946 in

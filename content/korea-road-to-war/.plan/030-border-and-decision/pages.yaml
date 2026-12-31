@@ -35,19 +35,6 @@
   rests_on: ["030.23", "030.24", "030.25", "030.26", "030.28", "030.29"]
   markers: [manchuria-1949, sinuiju-1949]
   battles: []
-- id: war-in-the-mountains
-  title: "War in the Southern Mountains"
-  date: "July – December 1949"
-  when: "1949-07"
-  until: "1949-12"
-  tells: >-
-    The southern army fights guerrillas in the Jiri, Taebaek and Odae mountains, with 542 actions from July to
-    December, and as winter comes it draws a net around the Jiri mountains. In December soldiers kill 86 villagers near
-    Mungyeong, whom they suspect of helping communists.
-  rests_on: ["030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38"]
-  markers: [jiri-mountains-1949, taebaek-mountains-1949, odae-mountains-1949, mungyeong]
-  battles:
-    - { id: guerrilla-campaign-1949, phases: false }
 - id: unpa-mountain
   title: "Unpa Mountain"
   date: "4 August 1949"
@@ -62,6 +49,19 @@
   markers: [unpa-mountain, ongjin-peninsula, seoul-rhee]
   battles:
     - { id: ongjin-fighting-1949, phases: false }
+- id: war-in-the-mountains
+  title: "War in the Southern Mountains"
+  date: "July – December 1949"
+  when: "1949-10-30"
+  until: "1949-12"
+  tells: >-
+    The southern army fights guerrillas in the Jiri, Taebaek and Odae mountains, with 542 actions from July to
+    December, and as winter comes it draws a net around the Jiri mountains. In December soldiers kill 86 villagers near
+    Mungyeong, whom they suspect of helping communists.
+  rests_on: ["030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38"]
+  markers: [jiri-mountains-1949, taebaek-mountains-1949, odae-mountains-1949, mungyeong]
+  battles:
+    - { id: guerrilla-campaign-1949, phases: false }
 - id: stalin-is-ready
   title: "Stalin Is Ready to Help"
   date: "30 January 1950"

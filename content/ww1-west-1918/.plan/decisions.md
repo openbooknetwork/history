@@ -88,3 +88,5 @@ away ruling: section-writer-060 leaves the montfaucon marker note (pages060.mjs)
 step glossary: done 2026-12-30, 19 terms and 5 people
 away ruling: the term list is agreed — the owner is away and asked for the run
 session glossary-20261230T041638-b96a22c8: ended
+- ru: 8 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-31, reviewed by an agent and stamped.
+- zh-CN: 8 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-31, reviewed by an agent and stamped.

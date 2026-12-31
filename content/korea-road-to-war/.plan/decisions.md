@@ -65,3 +65,5 @@
 - session pre-plan-20261231T174040-aa39d47c: ended.
 - session plan-20261231T174734-f8d53591: started 2026-12-31, workflow plan, on 1.42.0.
 - Corrected: the squash merge keeps the 13 commits off main, but GitHub may add a Co-authored-by line for their author to its message. Whoever merges deletes that line.
+- session plan-20261231T174734-f8d53591: ended. Nothing to do on 1.42.0, all 28 tasks completed.
+- session build-20261231T174756-9f9f0b78: started 2026-12-31, workflow build, on 1.42.0, with `--images later`.

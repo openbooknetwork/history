@@ -39,6 +39,7 @@ The rules every agent of this story follows, beyond `agents/`.
 - **Gimcheon is the town between Daegu and Daejeon.** Kumchon is the one north-west of Kaesong.
 - **One place has one spelling in every text, title, card and label.**
 - **A division, a regiment and a battalion are explained once,** at the first page that needs them.
+- **A page's title has its main words with a capital,** as in "The Line on the Han".
 
 ## Map
 - **The 38th parallel is drawn as a line on every page of the first section.**

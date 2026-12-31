@@ -1,0 +1,54 @@
+- id: task-force-smith
+  title: "Task Force Smith"
+  date: "5 July 1950"
+  when: "1950-07-05"
+  tells: "The first American ground force in the war, 540 men under Lieutenant Colonel Smith, reaches a ridge north of Osan at about three in the morning and digs in across the road from Suwon. Its guns stand about a mile behind, with only six shells made to pierce armour. The northern 4th Division comes down the road from Suwon with 33 tanks in front. The phase pages tell the fight."
+  markers: [osan, osan-ridge, suwon-july]
+  battles: [{ id: osan-1950, phases: true }]
+- id: cheonan
+  title: "Pyeongtaek and Cheonan"
+  date: "6 – 8 July 1950"
+  when: "1950-07-06"
+  until: "1950-07-08"
+  tells: "The American 34th Infantry gives up the line at Pyeongtaek on the morning of 6 July, soon after tanks come out of the fog, and goes back to Cheonan. General Dean sends it forward again on 7 July and gives it a new commander, Colonel Martin. The northern 4th Division attacks Cheonan that night. Tanks enter the town, and Martin is killed in the street fighting on the morning of 8 July. Of the battalion that held the town, 175 men get out."
+  markers: [pyeongtaek, cheonan]
+  battles: [{ id: cheonan-1950, phases: false }]
+- id: dongnak-ri
+  title: "The School at Dongnak-ri"
+  date: "6 – 7 July 1950"
+  when: "1950-07-06"
+  until: "1950-07-07"
+  tells: "Further east the southern army has a success. A regiment of the northern 15th Division rests at the village school of Dongnak-ri, and a teacher tells the southern 7th Regiment. It attacks by surprise on the evening of 6 July, takes guns and lorries, and counts them the next morning. The page says that the sources differ on the day, from 5 to 7 July."
+  markers: [dongnak-ri, eumseong, chungju-july]
+  battles: [{ id: dongnak-ri-1950, phases: false }]
+- id: jincheon
+  title: "The Road through Jincheon"
+  date: "8 – 11 July 1950"
+  when: "1950-07-08"
+  until: "1950-07-11"
+  tells: "The northern 2nd Division attacks the southern Capital Division at Jincheon on 8 July and crosses the stream by the town. On 9 July the southern troops ambush one of its battalions and take guns and lorries, and the two sides fight for the hills and the road south of the town. After about three days the southern troops have to leave towards Cheongju, because the American retreat to the west has opened their flank. The page says that the sources differ on the days."
+  markers: [jincheon, cheongju-july]
+  battles: [{ id: jincheon-1950, phases: false }]
+- id: jochiwon
+  title: "Jeonui and Jochiwon"
+  date: "10 – 12 July 1950"
+  when: "1950-07-10"
+  until: "1950-07-12"
+  tells: "The American 21st Infantry delays two northern divisions, the 4th and the 3rd, for three days on the road to the Geum. The northern troops attack out of the fog at Jeonui on 10 July, and north of Jochiwon on 11 and 12 July. Each time they hold the Americans in front and pass round their sides. On 12 July the regiment falls back over the Geum, with a third battalion that has lost more than half its men."
+  markers: [jeonui, jochiwon]
+  battles: [{ id: jochiwon-1950, phases: false }]
+- id: sannae
+  title: "The Valley of Sannae"
+  date: "July 1950"
+  when: "1950-07-10"  # sets the page's place in the order alone: no source settles the days, and no text gives this one
+  tells: "As the front comes nearer to Daejeon, southern military and civil police bring prisoners from the city by the truckload to the valley of Sannae and shoot them into trenches. The estimates run from 3,000 to 7,000 people. American officers photograph it, and the pictures stay secret for half a century. The page says that the days in July are not known."
+  markers: [sannae, daejeon-july]
+  battles: []
+- id: down-the-west-coast
+  title: "Down the West Coast"
+  date: "11 – 25 July 1950"
+  when: "1950-07-11"
+  until: "1950-07-25"
+  tells: "The northern 6th Division leaves the main road at Cheonan on 11 July and turns to the west coast. In two weeks it drives through Gunsan, Jeonju and Gwangju, against police and a few hundred soldiers. The American command does not know which division it is or where it is going. About 25 July it gathers at Suncheon for a drive on Busan."
+  markers: [yesan, gunsan, jeonju, gwangju, suncheon, busan-july]
+  battles: []

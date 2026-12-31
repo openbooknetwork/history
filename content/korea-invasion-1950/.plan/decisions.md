@@ -16,3 +16,8 @@
 - 2026-12-31: step survey: done. 139 sources fetched, 0 failed; the source map covers all six sections with more than Wikipedia.
 - 2026-12-31: step final-brief: done. Brief agreed at 43 pages, `rules.md` and the slices written. Cost so far $6.57.
 - session outline-20261231T122437-affb9ce9: ended
+- I changed the titles of the sections 020 and 040 to capitals on the main words, as the other four sections and the book have them, and made it a rule in `rules.md`: the coordinators had used two styles, and no rule or check said which.
+- away ruling: the page lists are agreed, 32 pages and 11 phase pages, 43 in all — each count is the brief's, the pages run in time order, and the editor passed them.
+- 2026-12-31: step pre-plans: done. Six page lists, 32 pages.
+- 2026-12-31: step pre-plan-check: done. The editor passed them in two rounds, and the lists are agreed. Cost so far $15.77.
+- session pre-plan-20261231T132506-0c2ca83a: ended. The run stops here, as the user asked; next is the workflow `plan`.

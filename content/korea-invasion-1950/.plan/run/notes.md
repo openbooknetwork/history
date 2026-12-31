@@ -1,0 +1,1 @@
+- No rule or check says how a page title is capitalised: two of six section coordinators wrote sentence case, and the editor passed both styles.

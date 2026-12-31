@@ -133,11 +133,13 @@ const shared = {
   'pohang-mid-september': [P.pohang, 'anchor', null],
 };
 
-// Notes of the plan that name no side: the note here says who.
+// Notes of the plan that name no side: the note here says who. The plan's note on Bohyeon mountain tells what the
+// next page tells, so the note here keeps to the eve of the battle.
 const NOTES = {
   'hill-518': 'The American 7th Cavalry attacks and fails, 2–4 September',
   'hill-303': 'The Americans take it on 4 September, leave on 6 September',
   'hill-314': 'The American 7th Cavalry storms the ridge on 12 September',
+  'bohyeon-mountain': 'The southern line north of Yeongcheon runs here',
 };
 
 const plan = load(`${PLAN}/pages.yaml`).filter(p => !p.phase_of);

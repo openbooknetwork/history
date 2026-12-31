@@ -8,11 +8,11 @@ In the night of 4 September the northern 3rd Division slips between two American
 
 About the same time Walker's staff works all night on orders for a retreat towards Busan. That night he decides to stay, and the orders are never given.
 
-On 5 September two British battalions under Brigadier Basil Coad take over the line on the Nakdong river at [Yongpo](@yongpo-british), south-west of Daegu. Sent from Hong Kong, they landed at Busan on 29 August. No other member of the United Nations, apart from the United States, has yet sent ground troops.
+Since 5 September two British battalions under Brigadier Basil Coad have held the line on the Nakdong river at [Yongpo](@yongpo-british), south-west of Daegu. Sent from Hong Kong, they landed at Busan on 29 August. No other member of the United Nations, apart from the United States, has yet sent ground troops.
 
 @image british-brigade-busan-1950
 
-On 4 September the American 5th Cavalry takes [Hill 303](@hill-303) once more, but gives it up on 6 September after heavy losses. In the night of 7 September it withdraws below Waegwan, and the next day the north claims to have taken the town.
+The American 5th Cavalry, back on [Hill 303](@hill-303) since 4 September, gives it up on 6 September after heavy losses. In the night of 7 September it withdraws below Waegwan, and the next day the north claims to have taken the town.
 
 ### Notes
 

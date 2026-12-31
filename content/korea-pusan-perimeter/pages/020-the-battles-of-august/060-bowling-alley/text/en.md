@@ -1,4 +1,4 @@
-On 18 August 1950 the northern 13th Division stands across the road from Sangju to Daegu, just above [Dabu-dong](@dabu-dong-start) and about 21 km from the city. It has new tanks. Some 21 have just arrived for the divisions attacking Daegu, and the tank regiment with the 13th is said to have 14.
+On 18 August 1950, while the fight for the mountains north of Daegu goes on, the northern 13th Division stands across the road from Sangju to Daegu, just above [Dabu-dong](@dabu-dong-start) and about 21 km from the city. It has new tanks. Some 21 have just arrived for the divisions attacking Daegu, and the tank regiment with the 13th is said to have 14.
 
 The American Eighth Army sends one of its reserves to meet it, the 27th Infantry of Colonel John Michaelis. The regiment is to attack north up the road. Two regiments of the southern 1st Division, under General Paik Sun-yup, are to advance beside it along the heights.
 

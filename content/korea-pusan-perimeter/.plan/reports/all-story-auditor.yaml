@@ -1,0 +1,39 @@
+agent: story-auditor
+task: audit-story-f7209041
+state: "Round 1 is written: every producer passes, with no fix and no failure. Three faults of the plan are below, for the overseer to rule on."
+counts: {fixed: 0, sent_back: 0}
+read: "All 35 texts, page files and markers, the 20 cards and the whole digest. The passages behind the main claims were read in the source files: Appleman 14 to 24 in part, Robertson, Bowers, Park, the government page and the Associated Press. The rest was held against the quotes of the digest."
+seen: "All 35 maps at phone size in the dark theme, one page of each section in the light theme, and the top of four cards in the Text view."
+plan_faults:
+  - file: "content/korea-pusan-perimeter/.plan/research/010.yaml and .plan/010-the-line-on-the-nakdong/battles/first-nakdong-bulge-1950.yaml, line 141"
+    pages: [behind-the-nakdong, nakdong-bulge-obong-ri]
+    wrong: "The first battle of the bulge gives the Marines' losses alone (010.60). The losses of the American 24th Division, which fought there from the first night, are in a source of the story and in no claim, so the card and the last phase page make the Marines' 345 look like the whole American loss."
+    source: "Robertson (archive.org-attack-20On-20The-20Naktong...), lines 7665 to 7672: division records for 5 to 19 August give 71 killed, 585 wounded and 563 missing, with 161 nonbattle casualties. He adds that the true number is virtually impossible to determine, since the fate of many of the missing became known only later."
+    proposed: "A claim in 010, 'single'. The card: 'The Marines lost 66 dead, 278 wounded and 1 missing; the 24th Division listed 71 killed, 585 wounded and 563 missing*'. One sentence with the same figures in the last paragraph of nakdong-bulge-obong-ri, and Robertson for them in the notes of both pages."
+  - file: "content/korea-pusan-perimeter/.plan/040-daegu-and-yeongcheon/pages.yaml, lines 25 and 69, and map.yaml, lines 157 and 259"
+    pages: [yeongcheon, the-line-still-stands]
+    wrong: "One marker id, pohang-mid-september, stands for a southern Pohang on 3 September and a northern one on 15 September. The generator .plans/pages040.mjs, line 133, therefore gives it no colour. It shows in the red of the battle cards, close to the red of Britain on the page hill-518, and on neither page says who holds the town."
+    source: "Claims 030.25 and 040.112: Pohang is northern from 6 September. agents/pages.md: a marker's colour names the family of the state that holds the place."
+    proposed: "An id of its own on yeongcheon, such as pohang-early-september, in south-korea; pohang-mid-september in north-korea on the last page. The link in the text of yeongcheon changes with it. The check of draw-maps holds each page to the ids of pages.yaml, so the plan changes first."
+  - file: "content/korea-pusan-perimeter/.plan/040-daegu-and-yeongcheon, the card of yeongcheon-1950"
+    pages: [yeongcheon]
+    wrong: "The card of the largest southern victory names one commander, the American Walton Walker, and none of either Korean army."
+    source: "imaeil.com-page-view-2023032222182831259.txt names Yu Jae-hung at the southern II Corps, and Park Seong-cheol, then Jo Gwang-ryeol, at the northern 15th Division. The newspaper cites no source, so it does not carry the names alone."
+    proposed: "A search for a scholarly source for these names. Without one the card stays as it is. This is the user's to decide if the search finds nothing."
+looked_at_and_left:
+  - page: nakdong-bulge-task-force-hill
+    says: "Cloverleaf Hill and Obong-ri ridge have no marker here, and Cloverleaf Hill has none on nakdong-bulge-obong-ri, though both pages turn on them. The battle auditor had the markers taken off in its first round, since they hid the units and the clash at phone size. The units' names give the hills. The removal stands."
+unresolved:   # open in the sources, and told as open
+  - {page: pohang-and-gigye, question: "the day Pohang was first entered, who held it in mid-August, and how many soldiers the ships took off"}
+  - {page: hill-303, question: "how many prisoners were shot, and the day they were captured"}
+  - {page: tongyeong-landing, question: "the day of the landing, the northern loss and what became of the survivors"}
+  - {page: dabu-dong, question: "the first and last day of the battle"}
+  - {page: battle-mountain, question: "who had the upper hand at the end of August"}
+  - {page: bowling-alley-great-night-battle, question: "the day the northern artillery commander gave himself up"}
+  - {page: the-way-to-gyeongju, question: "how many refugees the De Haven's shells killed"}
+  - {page: yeongcheon, question: "the day the attack began and the strength of the northern 15th Division"}
+  - {page: yeongcheon-the-town, question: "the days the town was lost and won back"}
+  - {page: the-line-still-stands, question: "the northern losses of September and the northern strength in mid-September"}
+builds: "The check prints ok, with 49 image placeholders that wait. The plain build is good. One build with --strict --no-store was run by mistake, against the dispatch, into .cache/story-auditor/strict: it stopped at the first placeholder and changed nothing. The store was not checked."
+files_changed: ["content/korea-pusan-perimeter/.plan/reports/all-story-auditor.yaml"]
+unclear: "audit_story.md asks for a fix of every fault a source shows, and also says that a fault of the plan never becomes a fix. The missing losses of the 24th Division are both. They are reported, since a change to the card or the text alone would part them from the plan."

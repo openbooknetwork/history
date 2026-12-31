@@ -137,7 +137,7 @@ const pages = [
       goseong: { lnglat: P.goseong, icon: 'flag', color: 'north-korea', label: 'Goseong',
         image: 'burnt-vehicles-goseong-1950', note: 'The Marines enter, 11 August 1950' },
       sacheon: { lnglat: P.sacheon, icon: 'landmark', color: 'north-korea', label: 'Sacheon',
-        note: 'The Marines are four miles away, noon, 12 August 1950' },
+        note: 'The Marines are about 6 km away, noon, 12 August 1950' },
     } },
   { dir: '080-crossings-below-waegwan', id: 'crossings-below-waegwan',
     title: 'Wading the Nakdong', date: '9 – 14 August 1950', when: '1950-08-14', bbox: [128.2, 35.6, 128.75, 36.08],

@@ -8,4 +8,4 @@ On 5 September, in heavy rain, the Marines take the two hills at the pass, Hill 
 
 Just after midnight the Marines begin to leave the line for Busan. General Walton Walker has protested in vain against losing them.
 
-The road to Miryang is safe. Northern prisoners describe the three days as one of the bloodiest defeats of the war for a northern division. What is left of the 9th Division, with the weak northern 4th Division, still holds Obong-ri ridge, Cloverleaf Hill and the ground back to the Nakdong. Neither division can attack again.
+The road to Miryang is safe. Northern prisoners describe the three days as one of the bloodiest defeats of the war for a northern division. What is left of the 9th Division, with the weak northern 4th Division, still holds Obong-ri ridge, Cloverleaf Hill and the ground back to the Nakdong. Neither division is able to attack.

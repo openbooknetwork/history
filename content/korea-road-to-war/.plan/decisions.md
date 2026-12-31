@@ -80,3 +80,5 @@
 - Corrected by the overseer after the story audit and the read: the strength on the card of Jeju (020.4) and the dead of the whole conflict (020.116); Paik In-yup (030.69) and the 60 northern dead by the south's count (030.67) on the card of Ongjin; "at least 86" at Mungyeong (030.37); the titles The Fight for Suncheon and The Fight for Yeosu; and markers of their own, jeju-town-1949 and hallasan-1949, for the-burned-villages.
 - session outline-20261231T181246-4615ee8e: started 2026-12-31, workflow outline, on 1.42.1 with Winslow 0.16.0.
 - cloud ruling: the brief agreed again, 3 sections and 23 pages, 3 of them phase pages — it holds the two rulings on the order of the pages, `ongjin-fighting-1949` before `guerrilla-campaign-1949` and the Soviet army's arrival at Pyongyang and the parallel on the page of 8 September 1945. The order and the days are those of pages.yaml of sections 010 and 030, and 30 October 1949 is in claim 030.33. No count of pages changes.
+- session outline-20261231T181246-4615ee8e: ended.
+- session pre-plan-20261231T181407-c2df532a: started 2026-12-31, workflow pre-plan, with Winslow 0.16.0.

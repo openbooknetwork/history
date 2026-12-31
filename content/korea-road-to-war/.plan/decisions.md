@@ -85,3 +85,5 @@
 - cloud ruling: the page lists agreed again as they stand, 7, 9 and 7 pages, 3 of the 9 phase pages — each count is the brief's and the order is the brief's, with unpa-mountain before war-in-the-mountains and the Soviet army's arrival at Pyongyang and the parallel on the-americans-land-at-inchon.
 - session pre-plan-20261231T181407-c2df532a: ended.
 - session plan-20261231T182121-cfa21044: started 2026-12-31, workflow plan, with Winslow 0.16.0.
+- session plan-20261231T182121-cfa21044: ended. The changed plan checked, plan_check ok.
+- session build-20261231T182905-f961d7dc: started 2026-12-31, workflow build, with Winslow 0.16.0.

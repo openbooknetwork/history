@@ -1,0 +1,40 @@
+number: '030'
+id: the-great-attack
+years: November 1950
+first: '1950-11-25'
+last: '1950-11-27'
+pages: 12
+battles:
+- id: tokchon-1950
+  name: Tokchon
+  phases: false
+  when: '1950-11-25'
+- id: chongchon-1950
+  name: Chongchon valley
+  phases: true
+  phase_pages: 3
+  when: '1950-11-25'
+  phase_days:
+  - '1950-11-25'
+  - '1950-11-26'
+  - '1950-11-27'
+- id: wawon-1950
+  name: Turkish brigade at Wawon
+  phases: false
+  when: '1950-11-27'
+- id: yudam-ni-1950
+  name: Yudam-ni
+  phases: true
+  phase_pages: 2
+  when: '1950-11-27'
+  phase_days:
+  - '1950-11-27'
+  - '1950-11-27'
+- id: east-of-chosin-1950
+  name: East of the Chosin Reservoir
+  phases: true
+  phase_pages: 2
+  when: '1950-11-27'
+  phase_days:
+  - '1950-11-27'
+  - '1950-11-28'

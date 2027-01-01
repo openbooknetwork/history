@@ -1,0 +1,137 @@
+form: 2
+max_pages: 50
+sections:
+- number: "010"
+  id: china-crosses-the-yalu
+  years: "October 1950"
+  first: "1950-10-08"
+  last: "1950-10-31"
+  pages: 5
+  battles:
+  - id: onjong-1950
+    name: "Onjong"
+    phases: false
+    when: "1950-10-25"
+  - id: unsan-roks-1950
+    name: "South Korean 1st Division at Unsan"
+    phases: false
+    when: "1950-10-25"
+- number: "020"
+  id: first-blow-and-pause
+  years: "November 1950"
+  first: "1950-11-01"
+  last: "1950-11-24"
+  pages: 9
+  battles:
+  - id: unsan-1950
+    name: "8th Cavalry at Unsan"
+    phases: true
+    phase_pages: 3
+    when: "1950-11-01"
+    phase_days:
+    - "1950-11-01"
+    - "1950-11-02"
+    - "1950-11-03"
+  - id: sudong-1950
+    name: "Sudong"
+    phases: false
+    when: "1950-11-03"
+  - id: chongchon-bridgehead-1950
+    name: "Chongchon bridgehead"
+    phases: false
+    when: "1950-11-03"
+  - id: pakchon-1950
+    name: "Pakchon"
+    phases: false
+    when: "1950-11-05"
+- number: "030"
+  id: the-great-attack
+  years: "November 1950"
+  first: "1950-11-25"
+  last: "1950-11-27"
+  pages: 12
+  battles:
+  - id: tokchon-1950
+    name: "Tokchon"
+    phases: false
+    when: "1950-11-25"
+  - id: chongchon-1950
+    name: "Chongchon valley"
+    phases: true
+    phase_pages: 3
+    when: "1950-11-25"
+    phase_days:
+    - "1950-11-25"
+    - "1950-11-26"
+    - "1950-11-27"
+  - id: wawon-1950
+    name: "Turkish brigade at Wawon"
+    phases: false
+    when: "1950-11-27"
+  - id: yudam-ni-1950
+    name: "Yudam-ni"
+    phases: true
+    phase_pages: 2
+    when: "1950-11-27"
+    phase_days:
+    - "1950-11-27"
+    - "1950-11-27"
+  - id: east-of-chosin-1950
+    name: "East of the Chosin Reservoir"
+    phases: true
+    phase_pages: 2
+    when: "1950-11-27"
+    phase_days:
+    - "1950-11-27"
+    - "1950-11-28"
+- number: "040"
+  id: roads-cut-behind
+  years: "November – December 1950"
+  first: "1950-11-28"
+  last: "1950-11-29"
+  pages: 8
+  battles:
+  - id: fox-hill-1950
+    name: "Fox Hill"
+    phases: false
+    when: "1950-11-28"
+  - id: hagaru-ri-1950
+    name: "Hagaru-ri"
+    phases: false
+    when: "1950-11-28"
+  - id: samso-ri-1950
+    name: "Chinese block at Samso-ri"
+    phases: false
+    when: "1950-11-28"
+  - id: task-force-drysdale-1950
+    name: "Task Force Drysdale"
+    phases: false
+    when: "1950-11-29"
+  - id: kunu-ri-1950
+    name: "2nd Division on the road from Kunu-ri"
+    phases: true
+    phase_pages: 3
+    when: "1950-11-29"
+    phase_days:
+    - "1950-11-29"
+    - "1950-11-30"
+    - "1950-11-30"
+- number: "050"
+  id: down-to-the-sea
+  years: "December 1950"
+  first: "1950-12-01"
+  last: "1950-12-11"
+  pages: 6
+  battles:
+  - id: yudam-ni-breakout-1950
+    name: "Breakout from Yudam-ni"
+    phases: false
+    when: "1950-12-01"
+  - id: koto-ri-1950
+    name: "Hagaru-ri to Koto-ri"
+    phases: false
+    when: "1950-12-06"
+  - id: funchilin-pass-1950
+    name: "Funchilin Pass"
+    phases: false
+    when: "1950-12-08"

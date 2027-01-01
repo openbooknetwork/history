@@ -1,0 +1,5 @@
+# Notes on the run
+
+- outline, 2027-01-01: `sources.md` lists the unread works under "Unread" without their addresses, and their lines are off `references.urls`, so `harita sources` names none of them as failed.
+- outline, 2027-01-01: the research coordinator found no source kind for a news site or an account with no named author, and marked three such Chinese accounts `institution`.
+- outline, 2027-01-01: `find_references.md` asks for the same least number of scholarly sources in each section, and gives no number.

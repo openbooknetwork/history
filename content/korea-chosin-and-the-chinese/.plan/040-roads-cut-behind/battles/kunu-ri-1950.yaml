@@ -4,7 +4,7 @@ date: "29 – 30 November 1950"
 sources:
   - file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
     gives: "Mossman, Ebb and Flow, chapters V and VI: the line north and east of Kunu-ri, the loss of the town, the attempts on the pass, the attack along the ridges, the run down the road, the western road and the losses"
-    claims: ["040.34", "040.55", "040.56", "040.57", "040.59", "040.60", "040.61", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.74"]
+    claims: ["040.34", "040.55", "040.56", "040.57", "040.59", "040.60", "040.61", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.74", "040.81"]
   - file: ".references/archive.org-download-combat-actions-in-korea-Combat-20Actions-20in-20Korea-djvu.txt.txt"
     gives: "Gugeler, Artillery at Kunu-ri: the 400 to 500 men of the 9th Infantry, the halt and the start again at dusk, the guns left at the ford and the dead by the road"
     claims: ["040.61", "040.64", "040.68", "040.69", "040.73"]
@@ -166,11 +166,11 @@ card:
           commanders: ["Laurence Keiser", "Paul Freeman", "George Peploe", "Charles Sloane"]
           strength: "The 2nd Division, with 400 to 500 men left in the regiment that attacks on 30 November (Gugeler)"
           strength_claims: ["040.64"]
-          casualties: "4,940 in the 2nd Division from 15 to 30 November, in the whole battle on the Chongchon and not on the road alone (Mossman); almost 4,500 for the same days (Stewart); 4,037 in a later count (Wikipedia)"
-          casualties_claims: ["040.71"]
+          casualties: "4,940 in the 2nd Division from 15 to 30 November, in the whole battle on the Chongchon and not on the road alone (Mossman); almost 4,500 for the same days (Stewart); 4,037 in a later count (Wikipedia); beside them 140 in three rifle companies of the 24th Infantry, cut off near Kunu-ri: 1 killed, 30 wounded and 109 missing (Mossman)"
+          casualties_claims: ["040.71", "040.81"]
           casualties_cover: ["US 2nd Division"]
           casualties_missing:
-            "3rd Battalion, 24th Infantry, of the US 25th Division": "The figure is the 2nd Division's alone. This battalion was attacked in and near Kunu-ri in the night of 29 November, and its rifle companies were cut off until the next afternoon. Mossman, chapter VI (archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt), gives its losses, and no claim holds the figure."
+            "3rd Battalion, 24th Infantry, of the US 25th Division": "The figure of 1 killed, 30 wounded and 109 missing is of its Companies I, K and L alone (040.81). It does not hold the battalion's headquarters group, which was attacked inside Kunu-ri and withdrew on its own, and no claim gives that group's losses."
         - name: "South Korea"
           family: south-korea
           commanders: []

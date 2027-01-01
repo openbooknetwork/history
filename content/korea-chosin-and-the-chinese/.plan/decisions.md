@@ -50,3 +50,28 @@
   of B Company, US 70th Tank Battalion, were casualties. Now the card follows, in the plan and under shared/battles: add
   the figure to casualties of the United States, named as B Company's, with 020.120 in casualties_claims. The battalion
   stays under casualties_missing, since the figure is of one company, and its reason now says what the figure holds.
+- cloud ruling: `research/040.yaml` has the new claim 040.81, 1 killed, 30 wounded and 109 missing in Companies I, K and
+  L of the 3rd Battalion, US 24th Infantry, at Kunu-ri — the fact checker quoted it from Mossman, and no claim held it.
+  It is a figure of the three rifle companies, and not of the battalion's headquarters group.
+- fault of the process: this is the third claim the overseer adds in `plan` for a figure or a fact that a fact checker
+  found in a source and no claim held (010.80, 020.120, 040.81). Proposed to the user: the fact checker of a plan adds
+  such a claim itself, from a quote it has read, and the research reviewer reads it.
+- 2027-01-01 ruling on a declined failure: check-plan-78c82ba9 on write-battle-plan-4f431a9e, page kunu-ri-the-town:
+  upheld — The overseer added the claim 040.81 to research/040.yaml, with Mossman's quotes: Companies I, K and L of the
+  3rd Battalion, 24th Infantry, had 1 killed, 30 wounded and 109 missing. Now the card follows, in the plan and in
+  battle.yaml where it exists: add the figure to casualties of the United States, named as the three rifle companies',
+  with 040.81 in casualties_claims. It does not cover the battalion's headquarters group, so the battalion stays under
+  casualties_missing, and its reason says what the figure holds and no longer that no claim holds it.
+- steps research, names, map-design, rough-zones, plans and plan-check: each done, 2027-01-01. The claims, the names, the
+  map design with its rough zones, and the plans of five sections and five battles with phases, checked against the
+  sources.
+- step research: done, 2027-01-01.
+- step names: done, 2027-01-01.
+- step map-design: done, 2027-01-01.
+- step rough-zones: done, 2027-01-01.
+- step plans: done, 2027-01-01.
+- step plan-check: done, 2027-01-01. Cost so far  dollars, without the four agents cut off at the time limit.
+- session plan-20270101T193402-b76833c4: ended. All 42 tasks of `plan` are completed.
+- cloud ruling: the brief is not mended before the build — `rules.md` overrides its two outdated points by name, and a
+  change of the brief would ask for every workflow again with no page changed.
+- `draft: true` is in `story.yaml`: the build finds its images later.

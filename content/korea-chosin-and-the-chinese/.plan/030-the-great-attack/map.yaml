@@ -1,0 +1,241 @@
+the-front-breaks-at-tokchon:
+  bbox: [125.75, 39.35, 126.85, 40.05]
+  zones: [un-held-1950-11-26, north-korea-1950]
+  routes:
+    - id: chinese-38th-army-1950-tokchon
+      family: china
+      stations: ["the front ten miles north of Tokchon", "Tokchon"]
+      passage: "Mossman, Ebb and Flow, ch. IV, The Chinese Attack (26 November); claims 030.5, 030.7, 030.9"
+      basis: reconstruction
+      why: "Mossman has the Chinese who came through the centre of the corps move ten miles south to Tokchon, and names no army. Wikipedia names divisions of the 38th Army, and the Chinese account has the 38th and 42nd Armies take the area. No file gives the track over the hills, so the line runs the ten miles straight to the town."
+    - id: chinese-42nd-army-1950-maengsan
+      family: china
+      stations: ["the hills east of Yongdong-ni", "Yongdong-ni", "Maengsan"]
+      passage: "Mossman, Ebb and Flow, ch. IV, The Chinese Attack (25 and 26 November); claims 030.5, 030.6, 030.11"
+      basis: reconstruction
+      why: "Mossman has a smaller group break in six miles east of Yongdong-ni, seize that village and go on four miles south to Maengsan by dark on the 26th, and names no army. That it was of the 42nd Army is from Wikipedia, and agrees with the Chinese account. The line joins the places straight, since no file gives the track."
+  markers:
+    tokchon:
+      name: "Tokchon"
+      what: "the town in the rear of the corps, cut off in the late morning and in Chinese hands by dark on 26 November"
+      note: "Cut off by late morning, taken by dark, 26 November 1950"
+      holder: contested
+      basis: reconstruction
+      why: "The sources name the town and give no coordinates. It is placed at the Tokchon of today, about 39.76 N 126.31 E, east of the front that the design draws for 26 November."
+      rank: 2
+    yongwon:
+      name: "Yongwon (Tokchon)"
+      what: "the town in the sector of the South Korean 8th Division that the Chinese account has taken on 26 November"
+      note: "Taken by the Chinese, 26 November 1950"
+      holder: contested
+      basis: reconstruction
+      why: "The Chinese account names the town and not its place. It lies in the same sector as Mossman's Yongdong-ni, which Wikipedia puts at 39.706 N 126.535 E, and no file says that the two are one place. It is placed near that village, as the map design does, and not on it."
+      rank: 1
+    maengsan:
+      name: "Maengsan"
+      what: "the village that the Chinese reach by dark on 26 November, where the deeper road into the rear begins"
+      note: "Reached by the Chinese by dark, 26 November 1950"
+      holder: contested
+      basis: reconstruction
+      why: "Mossman puts it four miles south of Yongdong-ni, and Wikipedia 20 km south of it with the coordinates 39.657 N 126.507 E, which fit the four miles. The marker takes those coordinates."
+    pukchang-ni:
+      name: "Pukchang-ni"
+      what: "the road junction where General Yu means to stand with what is left of the corps"
+      note: "Where the broken corps means to stand, 26 November 1950"
+      holder: un-held
+      basis: reconstruction
+      why: "Mossman puts it twelve miles south of Tokchon, where the roads from Tokchon and from Maengsan meet. The place follows from the distance and the junction."
+  unmarked:
+    Kunu-ri: "the end of the western road into the rear; in the frame as a place of the base map, and marked on the next page"
+    Sunchon: "the end of the deeper road; in the frame, and told in the text alone"
+    Yongdong-ni: "a station of the 42nd Army's route; too near to Yongwon and Maengsan for an icon of its own"
+    Paengnyong: "where the corps met the Americans on its left; a river the text passes"
+the-chongchon-valley:
+  bbox: [125.45, 39.6, 126.45, 40.15]
+  zones: [un-held-1950-11-25, north-korea-1950]
+  markers:
+    chongchon-valley:
+      name: "Chongchon"
+      what: "the river valley that the front of the US 2nd Division crosses, about twenty miles north of Kunu-ri; the marker stands on the river between the 9th Infantry's two parts"
+      note: "The US 2nd Division's front crosses it, 25 November 1950"
+      holder: un-held
+      basis: reconstruction
+      why: "Mossman centres the front of fifteen miles in the valley, twenty miles north of Kunu-ri, and has the 9th Infantry on both banks. The point on the river follows from that, a little above Kujang-dong."
+      rank: 2
+    kujang-dong:
+      name: "Kujang-dong"
+      what: "the town on the valley road behind the front, from which a side road runs east to the 38th Infantry; about 39.865 N 126.032 E"
+      note: "Road town just behind the US front, 25 November 1950"
+      holder: un-held
+      basis: sourced
+      rank: 1
+    somin-dong:
+      name: "Somin-dong"
+      what: "the village near the centre of the 38th Infantry's sector, on the road towards Tokchon; about 39.88 N 126.169 E"
+      note: "Near the centre of the 38th Infantry, 25 November 1950"
+      holder: un-held
+      basis: sourced
+    kuryong-river:
+      name: "Kuryong"
+      what: "the river that the US 25th Division stands astride, within a day's advance of Unsan"
+      note: "The US 25th Division stands astride it, 25 November 1950"
+      holder: un-held
+      basis: reconstruction
+      why: "Mossman has the division astride the river and a day's advance short of Unsan, and gives no village. The point is set on the river south of Unsan, behind the front the design draws for this day."
+    kunu-ri-25-november:
+      name: "Kunu-ri"
+      what: "the road junction and supply town behind the front, where the Turkish brigade waits in reserve"
+      note: "Supplies and the reserve behind the front, 25 November 1950"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Unsan: "the goal of the 25th Division, still in Chinese hands; a place of the base map, told in the text alone"
+    Chongju: "the left end of the army's line; outside the frame, told in a line"
+    Taechon: "told in a line on the left wing; an icon there would draw the eye from the valley"
+    Taeryong: "the river of the left wing, told in a line"
+    Paengnyong: "the river before the 38th Infantry; the valley marker and Somin-dong carry the front"
+    Tokchon: "the marker of the page before; here it is only the next sector to the right"
+the-turks-at-wawon:
+  bbox: [125.75, 39.5, 126.45, 39.95]
+  zones: [un-held-1950-11-27, north-korea-1950]
+  routes:
+    - id: turkish-brigade-1950-wawon
+      family: turkey
+      stations: ["Kunu-ri", "Kaechon", "Wawon"]
+      passage: "Mossman, Ebb and Flow, ch. IV, The Chinese Attack (26 November) and The Second Phase Offensive (27 November); claims 030.52, 030.53"
+      basis: reconstruction
+      why: "Mossman sends the brigade east over the Kunu-ri to Tokchon road and has its first battalion at Wawon before midnight on the 26th. Kaechon lies on that road by his account of the 29th. On the 27th the brigade went on towards Tokchon and came back to just east of Wawon: how far it got no file says, so that leg is not drawn."
+    - id: turkish-brigade-1950-sinnim-ni
+      family: turkey
+      stations: ["Wawon", "Sinnim-ni"]
+      passage: "Mossman, Ebb and Flow, ch. IV, The Second Phase Offensive (28 November); claim 030.56"
+      basis: reconstruction
+      why: "Mossman gives a withdrawal of three miles west, from dark to just before midnight on the 28th. That it went by the Kunu-ri road is inferred."
+    - id: chinese-38th-army-1950-wawon
+      family: china
+      stations: ["Tokchon", "Wawon", "Sinnim-ni"]
+      passage: "Mossman, Ebb and Flow, ch. IV, The Second Phase Offensive (27 and 28 November) and ch. VI (29 November); claims 030.53, 030.55, 030.57"
+      basis: reconstruction
+      why: "Mossman has a Chinese regiment come west from the direction of Tokchon on the 27th, and the 38th Army fight the Turks at Wawon on the 28th and at Sinnim-ni after midnight. The line follows the road between the places. The march round the Turkish left rests on Wikipedia, which gives no track, and is not drawn."
+  markers:
+    wawon:
+      name: "Wawon"
+      what: "the village east of Kunu-ri where the Turks stand until dark on 28 November; about 39.705 N 126.06 E"
+      note: "The Turks stand here until dark, 28 November 1950"
+      holder: contested
+      basis: sourced
+      rank: 2
+    sinnim-ni:
+      name: "Sinnim-ni"
+      what: "the village three miles west of Wawon where the three Turkish battalions are surrounded in the night"
+      note: "The Turks are surrounded in the night, 28 November 1950"
+      holder: contested
+      basis: reconstruction
+      why: "Mossman puts it three miles west of Wawon and three miles east of Kaechon. The place follows from the two distances along the road."
+      rank: 1
+    kunu-ri-27-november:
+      name: "Kunu-ri"
+      what: "the road junction behind the Eighth Army, which the brigade is to shield from the east"
+      note: "The junction the Turks are to shield, 27 November 1950"
+      holder: un-held
+      basis: sourced
+    tokchon-27-november:
+      name: "Tokchon"
+      what: "the town the brigade was sent to clear, in Chinese hands since the day before"
+      note: "In Chinese hands since 26 November 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "As on the page of Tokchon: at the town of today, about 39.76 N 126.31 E, since no file gives coordinates."
+  unmarked:
+    Kaechon: "the brigade's headquarters, a station of its route; three miles from Sinnim-ni, too near for another icon"
+    Pukchang-ni: "on the other road, which the Chinese pass on 28 November; told in one line"
+    Sunchon: "the end of the other road; told in one line, and marked in the next section"
+    Pugwon: "the other end of the 2nd Division's new line; told in one line"
+marines-at-yudam-ni:
+  bbox: [125.8, 39.6, 130.1, 42.0]
+  zones: [un-held-1950-11-27, north-korea-1950, china-1950, south-korea-1950]
+  routes:
+    - id: marines-1950-yudam-ni
+      family: usa
+      stations: ["Koto-ri", "Hagaru-ri", "Toktong Pass", "Yudam-ni"]
+      passage: "Montross and Canzona, The Chosin Reservoir Campaign, ch. VII and VIII (10 to 27 November); claims 020.98, 030.64, 030.65"
+      basis: reconstruction
+      why: "The Marine history has the 7th Marines at Koto-ri on 10 November and at Yudam-ni on the 25th, over Toktong Pass from Hagaru-ri, by the one road there was. The line follows that road as it can be traced between the places."
+    - id: capital-division-1950-chongjin
+      family: south-korea
+      stations: ["Songjin", "Kilchu", "Chongjin"]
+      passage: "Appleman, South to the Naktong, North to the Yalu, ch. XXXVIII (17 to 26 November); claims 010.77, 030.63"
+      basis: reconstruction
+      why: "Appleman has the Capital Division take Songjin in October, move up the coastal road and close round Chongjin on 25 November. The line follows the road by Kilchu, which he names behind the division."
+  markers:
+    yudam-ni-november:
+      name: "Yudam-ni"
+      what: "the village at the end of the marines' road, in a valley ringed by five ridges; about 40.48 N 127.112 E"
+      note: "Two marine regiments gather here, 27 November 1950"
+      holder: un-held
+      basis: sourced
+      rank: 3
+    chosin-reservoir-27-november:
+      name: "Chosin Reservoir"
+      what: "the frozen lake that parts Yudam-ni from the force on the east side, drawn with its inlet on the east"
+      note: "Frozen, with a force on each side, 27 November 1950"
+      holder: none
+      basis: sourced
+      rank: 1
+    hagaru-ri-27-november:
+      name: "Hagaru-ri"
+      what: "the marines' base at the south end of the reservoir, with their supplies and an airstrip being built; about 40.384 N 127.249 E"
+      note: "The marines' base and supplies, 27 November 1950"
+      holder: un-held
+      basis: sourced
+      rank: 2
+    chongjin:
+      name: "Chongjin"
+      what: "the port on the north-east coast that the South Korean Capital Division took the day before"
+      note: "Taken by South Korean troops, 26 November 1950"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Mupyong-ni: "the goal of the attack beyond the mountains, never reached; told in the text, and no file gives its place"
+    Toktong Pass: "a station of the marines' route, seven miles from Hagaru-ri; marked in the next section"
+east-of-the-reservoir:
+  bbox: [127.05, 40.33, 127.45, 40.62]
+  zones: [un-held-1950-11-27, north-korea-1950]
+  routes:
+    - id: faiths-battalion-1950-north
+      family: usa
+      stations: ["Hagaru-ri", "Hudong-ni", "the Pungnyuri inlet", "Faith's northern camp"]
+      passage: "Berquist, thesis of 2007, ch. 4, 1/32 IN Moves to the Reservoir (25 to 27 November); claims 030.93, 030.95"
+      basis: reconstruction
+      why: "Berquist has the battalion camp just south of Hill 1221, by Hudong-ni, on the 25th and move on the afternoon of the 27th to the northernmost position of the marines. The one road on the east side leads there round the inlet. The camp is placed four miles north of the inlet and ten miles from Hagaru-ri, as Mossman measures it."
+  markers:
+    faiths-battalion:
+      name: "Faith's battalion"
+      what: "the northern camp astride the road, ten miles north of Hagaru-ri"
+      note: "The northern camp, four miles from the guns, 27 November"
+      holder: un-held
+      basis: reconstruction
+      why: "Mossman gives the distances, ten miles north of Hagaru-ri and four north of the camp at the inlet, and no village. The place follows from them along the road."
+    pungnyuri-inlet:
+      name: "Pungnyuri inlet"
+      what: "the finger of the reservoir on its east side; the infantry battalion and the guns camp where the road turns round it"
+      note: "A second battalion and the guns camp here, 27 November"
+      holder: un-held
+      basis: reconstruction
+      why: "Mossman and Berquist put the camp at the hairpin turn of the road round the inlet, four miles south of Faith. The inlet is on the map, and the camp is set at its head by inference."
+    hudong-ni:
+      name: "Hudong-ni"
+      what: "the village with the tank company and the rear command post; about 40.43 N 127.28 E"
+      note: "The tanks and the rear command post, 27 November 1950"
+      holder: un-held
+      basis: sourced
+    hagaru-ri-27-november:
+      name: "Hagaru-ri"
+      what: "the marines' base at the south end of the reservoir, with their supplies and an airstrip being built; about 40.384 N 127.249 E"
+      note: "The marines' base and supplies, 27 November 1950"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Yudam-ni: "across the reservoir, in the frame; marked on the page before"
+    Chosin Reservoir: "the lake fills the middle of the frame and is drawn on the base map"
+    Hill 1221: "the empty hill just north of Hudong-ni; the battle's own plan marks it"

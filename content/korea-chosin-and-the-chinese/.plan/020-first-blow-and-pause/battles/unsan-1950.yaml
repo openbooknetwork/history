@@ -1,0 +1,179 @@
+# battles/unsan-1950.yaml: the 8th Cavalry at Unsan, 1 to 6 November 1950. The battle implementor and auditor read it.
+id: unsan-1950
+name: "8th Cavalry at Unsan"
+date: "1–6 November 1950"
+sources:
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt
+    gives: "the order of battle, the positions and the movements of every phase (Appleman, chapter XXXIV, Unsan)"
+    claims: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.10", "020.11", "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.31", "020.34", "020.38", "020.39", "020.40", "020.41", "020.120"]
+  - file: .references/archive.org-download-CMHPub19-8-CMHPub19-8-djvu.txt.txt
+    gives: "the same battle in short, and the other count of the losses (Stewart)"
+    claims: ["020.11", "020.15", "020.16", "020.19", "020.21", "020.26"]
+  - file: .wikipedia/Battle_of_Unsan.wiki
+    gives: "the directions of the three Chinese divisions and the regiment on the ridge, from a Chinese army history"
+    claims: ["020.3", "020.5", "020.6", "020.7", "020.14", "020.24", "020.25"]
+ground:
+  field: >-
+    Unsan lies west of the Samtan, a small river that comes down from the north-west, passes the town on its east
+    side, turns sharply east and flows into the Kuryong about a mile on. The South Koreans stand east of the Samtan
+    (020.5). A main ridge leads into the town from the north, between the two American battalions, and neither holds it
+    (020.3, 020.12). The road fork, the point all must pass, is south of the town: one road goes on south to the 3rd
+    Battalion, one goes east to the ford of the Kuryong and to Ipsok (020.13, 020.14). Three air miles south-west of
+    Unsan the small Nammyon flows from the west into the nose of the Camel's Head Bend; the 3rd Battalion is just
+    north of it, with the bridge behind it (020.4). Six air miles south of Unsan the main road crosses a ridge just
+    south of the Turtle Head Bend, and the Chinese block it there (020.2).
+    The courses of the Kuryong and the Samtan are in battles/unsan-1950-ground.geojson, as OpenStreetMap has them
+    today. Its Samtan has the bend and the mile to the Kuryong that Appleman describes. Two bends of its Kuryong fit
+    the distances of the claims from Unsan at 39.972 N 125.803 E, the point the Chinese Wikipedia article gives the
+    town: the nose at about 39.935 N 125.782 E is 3.0 miles away and is the Camel's Head Bend, and the west end of the
+    loop at about 39.907 N 125.751 E is 5.5 miles away and is the Turtle Head Bend. That these are the two bends is a
+    reconstruction. No file of the ground gives the Nammyon: draw it as a short line from the west into the nose, an
+    estimate. The road fork, at about 39.95 N 125.81 E, the ford, at about 39.94 N 125.85 E, and Ipsok, south of the
+    river, are reconstructions from the distances Appleman gives.
+  facing: >-
+    The Americans stand in a half circle: the 1st Battalion faces north, the 2nd west, the 3rd guards the rear to the
+    south-west. The South Koreans face north-east. The Chinese close in from the north-east, the north-west and the
+    south-west. On the ridge at the Turtle Head Bend the Chinese face south, towards the 5th Cavalry.
+  front: "unknown: no source gives the front of the regiment. The field is about six air miles from Unsan to the block at the Turtle Head Bend (020.2)"
+  water: true
+  basis: sourced
+sides:
+  # From the right flank, north-east of Unsan, round by the north and the west to the south.
+  - name: "United Nations command"
+    family: usa
+    units:
+      - { id: south-korean-15th, type: infantry, commander: unknown, strength: "1 regiment", claim: "020.5", formation: "South Korean 15th Regiment" }
+      - { id: us-1st-battalion, type: infantry, commander: "John Millikin, 1st Battalion, 8th Cavalry", strength: "1 battalion", claim: "020.3", formation: "US 8th Cavalry" }
+      - { id: us-2nd-battalion, type: infantry, commander: "William Walton, 2nd Battalion, 8th Cavalry", strength: "1 battalion", claim: "020.3", formation: "US 8th Cavalry" }
+      - { id: us-battery-west, type: artillery, commander: unknown, strength: "1 battery", claim: "020.39", formation: "US 99th Field Artillery Battalion" }
+      - { id: us-tanks-west, type: tanks, commander: unknown, strength: "1 platoon", claim: "020.39", formation: "US 70th Tank Battalion" }
+      - { id: us-3rd-battalion, type: infantry, commander: "Robert Ormond, 3rd Battalion, 8th Cavalry", strength: "1 battalion; on 2 November about 6 officers and 200 men able to fight", claim: "020.4", formation: "US 8th Cavalry" }
+      - { id: us-ring-tanks, type: tanks, commander: unknown, strength: "3 tanks on 2 November", claim: "020.17", formation: "US 70th Tank Battalion" }
+      - { id: us-3rd-battalion-group, type: infantry, commander: unknown, strength: "about 200 men", claim: "020.24", formation: "US 8th Cavalry" }
+      - { id: us-5th-cavalry-1st-battalion, type: infantry, commander: unknown, strength: "1 battalion; two of its companies on 1 November", claim: "020.19", formation: "US 5th Cavalry" }
+      - { id: us-5th-cavalry-2nd-battalion, type: infantry, commander: unknown, strength: "1 battalion", claim: "020.19", formation: "US 5th Cavalry" }
+      - { id: us-7th-cavalry-battalion, type: infantry, commander: unknown, strength: "1 battalion", claim: "020.19", formation: "US 7th Cavalry" }
+  # From the north-east round by the north-west to the south. All are of the 39th Army.
+  - name: "China"
+    family: china
+    units:
+      - { id: chinese-117th, type: infantry, commander: unknown, strength: "1 division", claim: "020.7", formation: "Chinese 117th Division" }
+      - { id: chinese-116th, type: infantry, commander: unknown, strength: "1 division", claim: "020.6", formation: "Chinese 116th Division" }
+      # Appleman has the 347th Regiment here, Wikipedia the 348th: both are of the 116th Division (020.6).
+      - { id: chinese-roadblock-east, type: infantry, commander: unknown, strength: "part of a regiment", claim: "020.6", formation: "Chinese 116th Division" }
+      - { id: chinese-roadblock-west, type: infantry, commander: unknown, strength: unknown, claim: "020.39", formation: unknown }
+      # The formations of the next two stand in the text of Battle_of_Unsan.wiki alone, and no claim holds them.
+      - { id: chinese-bridge-column, type: infantry, commander: unknown, strength: "about a company", claim: "020.16", formation: "Chinese 116th Division" }
+      - { id: chinese-round-the-ring, type: infantry, commander: unknown, strength: "about 400 men in each attack", claim: "020.22", formation: "Chinese 115th Division" }
+      - { id: chinese-343rd, type: infantry, commander: unknown, strength: "1 regiment", claim: "020.7", formation: "Chinese 115th Division" }
+      - { id: chinese-pursuers, type: infantry, commander: unknown, strength: unknown, claim: "020.41", formation: unknown }
+phases:
+  - page: unsan-the-night-attack
+    title: "Unsan: The Night Attack"
+    opens: >-
+      It is late afternoon on 1 November. south-korean-15th is dug in east of the Samtan, north-east of Unsan (020.5).
+      us-1st-battalion holds the river approaches north of the town, across the Samtan from it (020.3).
+      us-2nd-battalion is west of the town, with a gap between the two at the main ridge (020.3). us-3rd-battalion is
+      just north of the Nammyon at the Camel's Head Bend, and is not attacked in this phase (020.4). chinese-117th
+      stands north-east of the South Koreans, and chinese-116th north-west of the town, opposite the gap (020.7).
+      chinese-343rd holds the ridge just south of the Turtle Head Bend, with two companies of
+      us-5th-cavalry-1st-battalion south of it (020.2, 020.7). us-battery-west and us-tanks-west stand west of the town
+      behind us-2nd-battalion: a reconstruction, from the road on which they are stopped later (020.39).
+    moves:
+      - { unit: chinese-117th, does: "attacks the South Koreans from the north-east, and the attack grows through the afternoon and evening", basis: sourced, claim: "020.7" }
+      - { unit: chinese-116th, does: "17.00: probes the American 1st Battalion under mortar fire", basis: sourced, claim: "020.10" }
+      - { unit: chinese-116th, does: "19.30: strikes the American 1st Battalion along its whole line", basis: sourced, claim: "020.12" }
+      - { unit: chinese-116th, does: "about 21.00: finds the weak link on the ridge, comes down it behind the 2nd Battalion and carries the attack west", basis: sourced, claim: "020.12" }
+      - { unit: us-1st-battalion, does: "is forced back towards the town by 23.00", basis: sourced, claim: "020.12" }
+      - { unit: us-2nd-battalion, does: "is forced back by 23.00", basis: sourced, claim: "020.12" }
+      - { unit: south-korean-15th, does: "breaks up after about 23.00, and is no fighting force shortly after midnight; very few men escape", basis: sourced, claim: "020.11" }
+      - { unit: chinese-roadblock-east, does: "02.30 on 2 November: cuts the last road just east of the fork below the town", basis: sourced, claim: "020.14" }
+      - { unit: chinese-roadblock-west, does: "cuts the road half a mile west of the fork, at the edge of the town", basis: sourced, claim: "020.39" }
+      - { unit: us-battery-west, does: "is stopped at the block west of the fork", basis: sourced, claim: "020.39" }
+      - { unit: us-tanks-west, does: "are stopped at the block west of the fork", basis: sourced, claim: "020.39" }
+      - { unit: us-1st-battalion, does: "leaves guns and vehicles at the fork and goes over the hills in small groups to Ipsok", basis: sourced, claim: "020.15" }
+      - { unit: us-2nd-battalion, does: "scatters into the hills south of the road, and many men reach Ipsok", basis: sourced, claim: "020.15" }
+    decides: >-
+      The order to withdraw comes at midnight (020.13), and the last road is cut at 02.30 (020.14). Two American
+      battalions are broken and the South Korean regiment is gone (020.11, 020.15). The 3rd Battalion is left alone
+      south of the town.
+  - page: unsan-the-ring
+    title: "Unsan: The Ring at the Camel's Head Bend"
+    opens: >-
+      It is close to 03.00 on 2 November. us-3rd-battalion is round its command post just north of the Nammyon, and two
+      squads hold the bridge behind it (020.4). us-ring-tanks are by the command post, on
+      either side of the road north of the river, where the American official history has their platoon. chinese-bridge-column comes up the road from the
+      south (020.16), and chinese-round-the-ring closes in on all sides: a reconstruction, from the attack on the command
+      post from all sides (020.16). chinese-343rd is still dug in on the ridge south of the Turtle Head Bend (020.19).
+      By day us-5th-cavalry-1st-battalion is south of the ridge on the left of the road, which is the west, and
+      us-5th-cavalry-2nd-battalion on the right, with us-7th-cavalry-battalion on the far left (020.19).
+    moves:
+      - { unit: chinese-bridge-column, does: "walks over the bridge, taken for South Koreans, and at a bugle call attacks the command post", basis: sourced, claim: "020.16" }
+      - { unit: us-3rd-battalion, does: "drives the Chinese out of the command post after about half an hour, and by daylight holds a ring 200 yards wide round three tanks", basis: sourced, claim: "020.17" }
+      - { unit: us-5th-cavalry-1st-battalion, does: "attacks the ridge from the south on the left of the road and does not take it", basis: sourced, claim: "020.19" }
+      - { unit: us-5th-cavalry-2nd-battalion, does: "attacks the ridge from the south on the right of the road and does not take it", basis: sourced, claim: "020.19" }
+      - { unit: us-7th-cavalry-battalion, does: "goes round the flank on the left and never enters the fight", basis: sourced, claim: "020.19" }
+      - { unit: chinese-343rd, does: "holds the ridge: a clash and no arrow", basis: sourced, claim: "020.19" }
+      - { unit: us-5th-cavalry-1st-battalion, does: "goes back at dusk, by order", basis: sourced, claim: "020.21" }
+      - { unit: us-5th-cavalry-2nd-battalion, does: "goes back at dusk, by order", basis: sourced, claim: "020.21" }
+      - { unit: us-ring-tanks, does: "leave the ring to the south-west after dusk, and are abandoned three miles away in the valley of the Kuryong", basis: sourced, claim: "020.40" }
+      - { unit: chinese-round-the-ring, does: "attacks six times in the night of 2 to 3 November and is beaten back; takes the old command post dugout outside the ring", basis: sourced, claim: "020.22" }
+      - { unit: us-2nd-battalion, does: "about 50 of its men break through to the ring in the night", basis: sourced, claim: "020.40" }
+    decides: >-
+      The ring holds, but the relief from the south has failed, and General Gay leaves the battalion to its fate (020.21).
+      From dark on 2 November it has no hope of help.
+  - page: unsan-the-end-of-the-battalion
+    title: "Unsan: The End of the 3rd Battalion"
+    opens: >-
+      On the morning of 3 November us-3rd-battalion holds the same ring north of the Nammyon, with its wounded inside and
+      no tanks (020.22, 020.40). chinese-round-the-ring lies round it on all sides but the east, where an open field keeps
+      the Chinese from taking positions: that side is a reconstruction from the way the men leave by (020.24).
+    moves:
+      - { unit: chinese-round-the-ring, does: "keeps the ring under fire on 3 November, attacks through another night and works closer", basis: sourced, claim: "020.23" }
+      - { unit: us-3rd-battalion, does: "holds with no help from the air and its ammunition almost gone", basis: sourced, claim: "020.23" }
+      - { unit: chinese-round-the-ring, does: "4 November: covers the ring with the smoke of phosphorus shells", basis: sourced, claim: "020.24" }
+      - { unit: us-3rd-battalion-group, does: "leaves the ring on its east side under the smoke", basis: sourced, claim: "020.24" }
+      - { unit: us-3rd-battalion, does: "about 250 wounded stay in the ring with the surgeon, who is to surrender them", basis: sourced, claim: "020.24" }
+      - { unit: us-3rd-battalion-group, does: "goes east and north-east through the night, then south and south-west, and crosses the valley near Ipsok on 5 November", basis: sourced, claim: "020.41" }
+      - { unit: chinese-pursuers, does: "surround the group on 6 November, apparently near Yongbyon", basis: sourced, claim: "020.41" }
+      - { unit: us-3rd-battalion-group, does: "breaks up into small parties; about 16.00 on 6 November it ends as a force, and most men are killed or captured", basis: sourced, claim: "020.25" }
+    decides: >-
+      The battalion ends as a force on 6 November by the American official history; other accounts end the battle on
+      4 or 5 November (020.25). The Chinese hold Unsan, and the 8th Cavalry has lost about 600 men, or over 800 (020.26).
+card:
+  site: "Unsan, and the bends of the Kuryong south-west and south of the town"
+  sides:
+    - name: "United Nations command"
+      family: usa
+      commanders: ["Frank Milburn"]
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Hobart Gay", "Raymond Palmer"]
+          strength: "The three battalions of the 8th Cavalry, and two of the 5th Cavalry to the south (Appleman)"
+          strength_claims: ["020.3", "020.4", "020.19"]
+          casualties: "8th Cavalry: about 600 men (Appleman), or over 800 (Stewart); 5th Cavalry: about 350 (Appleman); about one-fourth of the men of B Company, 70th Tank Battalion (Appleman)"
+          casualties_claims: ["020.20", "020.26", "020.120"]
+          casualties_cover: ["US 8th Cavalry", "US 5th Cavalry"]
+          casualties_missing:
+            US 7th Cavalry: "Its one battalion never entered the fight, and no file read counts a loss."
+            US 70th Tank Battalion: "The figure holds the loss of its B Company alone, about one-fourth of the men (020.120). No file read counts the loss of the whole battalion."
+            US 99th Field Artillery Battalion: "The files read count the howitzers lost and not its men."
+            US 10th AAA Group: "Its guns supported the South Koreans and went back in the night of 1 November. No file read counts a loss."
+        - name: "South Korea"
+          family: south-korea
+          commanders: ["Paik Sun-yup"]
+          strength: "The 15th Regiment of the 1st Division (Appleman)"
+          strength_claims: ["020.5"]
+          casualties_missing:
+            South Korean 15th Regiment: "Appleman says that its losses were very heavy and gives no number."
+    - name: "China"
+      family: china
+      commanders: ["Peng Dehuai", "Wu Xinquan"]
+      strength: "The 115th and 116th Divisions of the 39th Army (Appleman)"
+      strength_claims: ["020.6"]
+      casualties_missing:
+        Chinese 115th Division: "Not known. The one guess of the dead round the ring is called excessive by Appleman, and the estimate Wikipedia gives is for the whole battle since 25 October, with no division named."
+        Chinese 116th Division: "Not known. The estimate Wikipedia gives is for the whole battle since 25 October, with no division named."
+        Chinese 117th Division: "Not known. The estimate Wikipedia gives is for the whole battle since 25 October, with no division named."
+  outcome: "Chinese victory: the 8th Cavalry is broken and its 3rd Battalion destroyed"

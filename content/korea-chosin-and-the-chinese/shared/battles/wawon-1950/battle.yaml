@@ -1,0 +1,19 @@
+lnglat: [126.06, 39.705]
+name: "Battle of Wawon"
+date: "27 – 29 November 1950"
+result: "Chinese victory; the Turks fall back towards Kunu-ri"
+source: https://en.wikipedia.org/wiki/Battle_of_Wawon
+default_language: en
+images: [turkish-brigade-kunu-ri-1950]
+families:
+  turkey: { color: "#d2691e", color_dark: "#ffa149" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Turkey"
+    color: turkey
+    commanders: ["Tahsin Yazıcı"]
+    strength: "5,051 in the brigade, or 5,090 who sailed in September*"
+    casualties: "218 dead, 455 wounded and 94 missing in all the fighting near Kunu-ri, 26 November to 1 December*"
+  - name: "China"
+    color: china
+    strength: "Forces of the 38th Army*"

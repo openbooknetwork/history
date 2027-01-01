@@ -1,0 +1,38 @@
+lnglat: [125.869, 39.589]
+name: "US 2nd Division on the road from Kunu-ri"
+date: "29 – 30 November 1950"
+result: "Chinese victory; the US 2nd Division gets out, broken"
+source: "https://en.wikipedia.org/wiki/Battle_of_the_Ch'ongch'on_River"
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  turkey: { color: "#d2691e", color_dark: "#ffa149" }
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations command"
+    color: usa
+    commanders: []
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Laurence Keiser", "Paul Freeman", "George Peploe", "Charles Sloane"]
+        strength: "The 2nd Division, with 400 to 500 men left in the regiment that attacks on 30 November*"
+        casualties: "4,940 in the 2nd Division from 15 to 30 November, in the whole battle on the Chongchon and not on the road alone; almost 4,500 for the same days, or 4,037, in other counts*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+        strength: "One regiment*"
+      - name: "Turkey"
+        color: turkey
+        commanders: ["Tahsin Yazıcı"]
+        casualties: "767 in the battles around Kunu-ri from 26 November: 218 dead, 94 missing and 455 wounded; 936 in another count*"
+      - name: "Britain"
+        color: britain
+        commanders: []
+        strength: "One battalion*"
+  - name: "China"
+    color: china
+    commanders: ["Wen Yucheng"]
+    strength: "Parts of the 40th and 38th Armies at Kunu-ri; two regiments of the 113th Division on the road, with perhaps 30 to 40 machine guns and ten mortars*"

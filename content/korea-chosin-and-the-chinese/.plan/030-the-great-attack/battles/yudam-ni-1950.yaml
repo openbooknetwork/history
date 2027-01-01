@@ -1,0 +1,137 @@
+id: yudam-ni-1950
+name: "Battle of Yudam-ni"
+date: "27 – 30 November 1950"
+sources:
+  - file: ".references/gutenberg.org-cache-epub-65009-pg65009.txt.txt"
+    gives: "Montross and Canzona, the US Marine history, chapters VIII and IX: the marine attack by day, the posts of each company at dusk, the Chinese attacks by regiment, the counter-attacks, the new ring, the losses by hill"
+    claims: ["030.65", "030.69", "030.71", "030.72", "030.73", "030.74", "030.75", "030.76", "030.77", "030.78", "030.79", "030.80", "030.81", "030.82", "030.83", "030.84", "030.85", "030.87", "030.88", "030.89", "030.90", "030.122"]
+  - file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+    gives: "Mossman, the American official history, chapter V: the ring on the morning of 27 November, the day's gain, the attacks of the three Chinese divisions, the new line of 28 November"
+    claims: ["030.66", "030.67", "030.68", "030.69", "030.71", "030.72", "030.74", "030.75", "030.76", "030.77", "030.78", "030.79", "030.81", "030.82"]
+ground:
+  field: >-
+    The valley of Yudam-ni, ringed by five ridges that are named for their side of the village (030.65). The village lies
+    at about 40.48 N 127.112 E, as map.yaml has it. The marine line rests on the ends of the ridges nearest the village.
+    North Ridge has four heights, from the reservoir westward Hill 1167, Hill 1240, Hill 1282 and Hill 1384. Hill 1403
+    is the end of Northwest Ridge. Hill 1426 and Hill 1294 are on Southwest Ridge, and Hill 1276 is the tip of South
+    Ridge (030.73), about 2,500 yards south of the village (030.122). The road west, the line of the marine attack, goes
+    out between Northwest Ridge and Southwest Ridge, towards the eastern slope of Sakkat Mountain (030.71, 030.72). The
+    road to Hagaru-ri goes out southward, and Hill 1419 stands on it (030.73, 030.79). An arm of the reservoir reaches
+    towards the village (030.65), between North Ridge and Southeast Ridge, and it is frozen. Its shape is in
+    yudam-ni-1950-ground.geojson, from today's shore. The exact places of the hills are a reconstruction, from the relief,
+    from the order above and from distances that only the US Marine history, the first file above, gives: Hill 1240 about
+    1,000 yards east of Hill 1282; Hill 1426 a mile and a half from the village; Hill 1294 about 2,000 yards to its left
+    rear; Hill 1419 about five miles from the village by the road. Toktong Pass lies farther on that road and outside
+    the field.
+  facing: >-
+    By day the marines face west, along the road. At night their ring faces outward: north and north-west on North
+    Ridge and Northwest Ridge, west and south on the others. The Chinese 79th Division comes from the north, the 89th
+    from the north-west and west, and the 59th round the south (030.69).
+  front: unknown
+  water: true
+  basis: reconstruction
+sides:
+  # From the reservoir counter-clockwise round the ring. What stands behind the line, or out on the road, is last.
+  - name: "United States"
+    family: usa
+    units:
+      - { id: d-company-7, type: "infantry, Company D, 7th Marines", strength: unknown, formation: "7th Marines", claim: "030.73" }
+      - { id: e-company-7, type: "infantry, Company E, 7th Marines", strength: unknown, formation: "7th Marines", claim: "030.73" }
+      - { id: h-company-7, type: "infantry, Company H, 7th Marines", strength: unknown, formation: "7th Marines", claim: "030.73" }
+      - { id: second-battalion-5, type: "infantry, 2nd Battalion, 5th Marines", commander: "Harold Roise", strength: unknown, formation: "5th Marines", claim: "030.73" }
+      - { id: third-battalion-7, type: "infantry, Companies G and I, 7th Marines", strength: unknown, formation: "7th Marines", claim: "030.73" }
+      - { id: first-battalion-7, type: "infantry, 1st Battalion, 7th Marines, without Company C", commander: "Raymond Davis", strength: unknown, formation: "7th Marines", claim: "030.73" }
+      - { id: third-battalion-5, type: "infantry, 3rd Battalion, 5th Marines", commander: "Robert Taplett", strength: unknown, formation: "5th Marines", claim: "030.73" }
+      - { id: first-battalion-5, type: "infantry, 1st Battalion, 5th Marines", strength: unknown, formation: "5th Marines", claim: "030.73" }
+      - { id: howitzers, type: artillery, strength: "48 howitzers, thirty of 105 mm and eighteen of 155 mm (Montross and Canzona)", formation: "11th Marines", claim: "030.85" }
+      - { id: c-company-7, type: "infantry, Company C, 7th Marines", strength: unknown, formation: "7th Marines", claim: "030.73" }
+  - name: "China"
+    family: china
+    units:
+      - { id: regiment-236, type: "infantry, 236th Regiment", strength: unknown, formation: "Chinese 79th Division", claim: "030.76" }
+      - { id: regiment-235, type: "infantry, 235th Regiment", strength: unknown, formation: "Chinese 79th Division", claim: "030.76" }
+      - { id: regiment-237, type: "infantry, 237th Regiment", strength: unknown, formation: "Chinese 79th Division", claim: "030.76" }
+      - { id: regiments-266-267, type: "infantry, 266th and 267th Regiments", strength: unknown, formation: "Chinese 89th Division", claim: "030.74" }
+      - { id: sakkat-trenches, type: "infantry in trenches, troops of the 89th Division", strength: unknown, formation: "Chinese 89th Division", claim: "030.72" }
+      - { id: division-59, type: "infantry, 59th Division", strength: unknown, formation: "Chinese 59th Division", claim: "030.79" }
+phases:
+  - page: yudam-ni-road-west
+    title: "The Road West"
+    opens: >-
+      27 November 1950, soon after 8.00. The 2nd Battalion, 5th Marines, is at the village, ready to go west along the
+      road through the 7th Marines (030.66). The 7th Marines hold the ends of the ridges round the valley: Companies D
+      and E on North Ridge, the 3rd Battalion on Southwest Ridge, the 1st Battalion to the south and south-east
+      (reconstruction: no claim gives the posts of the morning, and both files above have them so). The Chinese are in
+      trenches on the eastern slope of Sakkat Mountain, across the road (030.72), and on a spur of Northwest Ridge
+      beside it (030.71). The Chinese divisions are in the hills round the village (030.69). Where the 79th and the
+      59th stand by day no claim says, so they are not drawn.
+    moves:
+      - { unit: h-company-7, does: "takes Hill 1403 on Northwest Ridge by mid-morning and meets no one", basis: sourced, claim: "030.71" }
+      - { unit: third-battalion-7, does: "sends Company G along Southwest Ridge, which takes Hill 1426 at 8.45 and is then stopped", basis: sourced, claim: "030.71" }
+      - { unit: second-battalion-5, does: "goes west along the road and takes a spur of Northwest Ridge after air strikes", basis: sourced, claim: "030.71" }
+      - { unit: sakkat-trenches, does: "stop the attack from tiers of trenches on the eastern slope of Sakkat Mountain; it is broken off at 14.30", basis: sourced, claim: "030.72" }
+      - { unit: second-battalion-5, does: "digs in for the night, Companies E and F on Northwest Ridge and Company D across the road on Southwest Ridge", basis: sourced, claim: "030.73" }
+      - { unit: third-battalion-5, does: "comes to Yudam-ni and camps in the valley at the foot of North Ridge", basis: reconstruction, why: "030.73 has it in the valley at dusk, and no claim gives its coming. The US Marine history, in the first file above, has it arrive at noon from the east side of the reservoir, and gives the foot of North Ridge" }
+      - { unit: first-battalion-5, does: "comes to Yudam-ni and camps in the valley", basis: reconstruction, why: "030.73 has it in the valley on the night of the 27th, and no claim gives its coming. The US Marine history, in the first file above, has it arrive after dark" }
+    decides: >-
+      The marines have gained about 1,500 yards along the road by one history and a mile by two others, and the way west is
+      barred (030.72). At dusk ten companies are spread over the ridges, two battalions are in the valley, and Company C
+      and Company F of the 7th Marines stand alone on the road to Hagaru-ri (030.73).
+  - page: yudam-ni-night-on-the-ridges
+    title: "Night on the Ridges"
+    opens: >-
+      Dusk on 27 November, before a night of bitter cold (030.85). Company D is on Hill 1240 and
+      Company E on Hill 1282, with Hill 1167 and Hill 1384 empty beside them. Company H is on Hill 1403. Companies E and F
+      of the 5th Marines are on Northwest Ridge, and Company D of the 5th Marines is across the road on Southwest Ridge.
+      The 3rd Battalion, 7th Marines, is on Hill 1426, and the 1st Battalion has a company each on Hill 1294 and Hill
+      1276. The 1st and 3rd Battalions, 5th Marines, are in the valley, and Company C is near Hill 1419 on the road south
+      (030.73). The howitzers stand on the flats south of the village (reconstruction: 030.85 has them at Yudam-ni, and
+      the US Marine history, in the first file above, gives the place). In the dark the Chinese 79th Division comes
+      from the north, the 89th from the north-west and west, and the 59th goes round the south (030.69).
+    moves:
+      - { unit: regiments-266-267, does: "strike between 21.00 and 21.25 where Companies E and F of the 5th Marines meet, break in, and are cut down by midnight; they attack again at 3.00", basis: sourced, claim: "030.74" }
+      - { unit: regiments-266-267, does: "break the right flank of Company H on Hill 1403 in the evening and attack it again at 3.00", basis: sourced, claim: "030.75" }
+      - { unit: h-company-7, does: "is ordered off Hill 1403 at 4.00 on 28 November", basis: sourced, claim: "030.75" }
+      - { unit: regiment-237, does: "comes by the empty Hill 1384, pushes two outposts off its spur at about 2.20 and fires on the command post of the 3rd Battalion, 5th Marines", basis: sourced, claim: "030.76" }
+      - { unit: third-battalion-5, does: "takes the spur back before daylight", basis: sourced, claim: "030.76" }
+      - { unit: regiment-235, does: "strays west of its way to Hill 1240 and attacks Hill 1282 instead; by the US Marine history it is on the summit by 5.00", basis: sourced, claim: "030.77" }
+      - { unit: first-battalion-5, does: "sends Company C up Hill 1282, which by the US Marine history wins it back soon after daybreak; by the American official history the hill was never lost", basis: sourced, claim: "030.77" }
+      - { unit: regiment-236, does: "strays west of its way to Hill 1167, attacks Hill 1240 instead and overruns the post of Company D at about 3.00", basis: sourced, claim: "030.78" }
+      - { unit: d-company-7, does: "clears Hill 1240 after dawn with other marines, is pushed back about 150 yards at 11.00, and is relieved by a fresh company at 17.00", basis: sourced, claim: "030.78" }
+      - { unit: division-59, does: "comes round to the south-east, cuts the road to Hagaru-ri and attacks Company C near Hill 1419 at about 2.30", basis: sourced, claim: "030.79" }
+      - { unit: c-company-7, does: "holds near Hill 1419 and is surrounded", basis: sourced, claim: "030.79" }
+      - { unit: first-battalion-7, does: "attacks south down the road from 10.15 on 28 November, reaches Company C after dark and brings it back at 21.10 with 46 wounded", basis: sourced, claim: "030.81" }
+      - { unit: second-battalion-5, does: "goes back from Northwest Ridge to Southwest Ridge by 20.00 on 28 November", basis: sourced, claim: "030.80" }
+    decides: >-
+      The marines keep the village and give up Northwest Ridge and the attack to the west (030.80). The two regiments are cut
+      off from Hagaru-ri (030.79, 030.92). On 29 November a mixed battalion under Major Warren Morris goes south at 8.00 to open the road and is
+      called back at 13.15 as the Chinese begin to surround it (030.82). The Chinese do not attack Yudam-ni in strength
+      again to 30 November (030.83). On that day the marines give up Hill 1426 and draw in their ring to Hill 1294
+      (030.122), and in the evening Smith's order comes to break out to Hagaru-ri (030.84). Losses are known only by hill
+      (030.87, 030.89, 030.90).
+card:
+  site: "Yudam-ni, west of the Chosin Reservoir"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Homer Litzenberg", "Raymond Murray"]
+      strength: "Montross and Canzona: two regiments of marines, with 48 howitzers and no more than one tank"
+      strength_claims: ["030.69", "030.85"]
+      casualties: "Montross and Canzona: about 120 killed and wounded in one company on Hill 1282 in the first night, and 15 killed and 67 wounded in the two that came to its help; no total"
+      casualties_claims: ["030.87", "030.88"]
+      casualties_missing:
+        5th Marines: "No total for the regiment was found. The 15 killed and 67 wounded are of two companies on Hill 1282. The 2nd Battalion had 7 killed, 25 wounded and 60 cases of cold in the first night, and the rifle companies of the 3rd Battalion lost 144 men from 27 to 30 November (030.87, 030.88)."
+        7th Marines: "No total for the regiment was found. The 120 are of Company E alone. Company D had 16 men left who could fight, and Company H on Hill 1403 has no count (030.87, 030.88)."
+        11th Marines: "The artillery. No claim gives its losses at Yudam-ni."
+    - name: "China"
+      family: china
+      commanders: ["Song Shilun"]
+      strength: "Mossman: the 59th and 79th Divisions and all but one regiment of the 89th; Montross and Canzona: two regiments of the 89th"
+      strength_claims: ["030.69"]
+      casualties: "Montross and Canzona: roughly 500 dead on Northwest Ridge, by the marines' count, and about 400 men lost by one battalion on Hill 1282; no total"
+      casualties_claims: ["030.89", "030.90"]
+      casualties_missing:
+        Chinese 79th Division: "The 400 are of one battalion of its 235th Regiment on Hill 1282. No figure for the division was found (030.89)."
+        Chinese 89th Division: "The 500 are an American count before two companies on Northwest Ridge. None was made for Hill 1403 (030.90)."
+        Chinese 59th Division: "The one estimate, 1,750 in its 176th Regiment from 28 November to 5 December, is not for Yudam-ni (030.90)."
+  outcome: "The marines hold Yudam-ni but are cut off from Hagaru-ri"

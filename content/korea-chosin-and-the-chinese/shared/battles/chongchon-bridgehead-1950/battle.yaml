@@ -1,0 +1,35 @@
+lnglat: [125.72, 39.69]
+name: "Chongchon Bridgehead"
+date: "3–6 November 1950"
+result: "The bridgehead and Kunu-ri are held, and the Chinese break off on 6 November"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [mitchell-red-cloud]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United States and South Korea"
+    color: usa
+    commanders: ["Walton Walker"]
+    forces:
+      - name: "US 24th Division"
+        color: usa
+        commanders: []
+      - name: "South Korean 7th Division"
+        color: south-korea
+        commanders: []
+  - name: "China and North Korea"
+    color: china
+    casualties: "By American count, 474 dead near Hill 123 and more than 100 before the 3rd Battalion of the 19th Infantry, of both armies*"
+    forces:
+      - name: "China"
+        color: china
+        commanders: []
+        strength: "About a division against Hill 622*"
+      - name: "North Korea"
+        color: north-korea
+        commanders: []
+        strength: "One regiment, as prisoners said*"

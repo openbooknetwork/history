@@ -31,3 +31,22 @@
 - left to do: the brief still has both, the Unsan lines under "What could not be confirmed" and Mao's order in item 6 of
   section 050, and so does the page list of 050. `rules.md` overrides them. To mend the brief itself, run `outline`
   after the launcher has ended, then each workflow after it.
+- cloud ruling: `research/010.yaml` has the new claim 010.80, and the zone `un-held-1950-10-08` of `map-design.yaml` a
+  second piece in the centre, from the parallel to Hwacheon — the fact checker of section 010 found the centre shown as
+  all North Korean, and Appleman, chapter XXIX, has the South Korean 6th Division over the parallel on 6 October and in
+  Hwacheon on the 8th. The 8th Division crossed on the 7th, but no place is given, so its ground is not drawn. `read` of
+  the map design follows the new claim. The zone's rough shape is left to the zone planner, whom Winslow asks again.
+- 2027-01-01 ruling on a declined failure: check-plan-f3281408 on write-plan-fe0a0822, page mao-orders-the-volunteers:
+  upheld — The overseer added the claim 010.80 to research/010.yaml and a centre piece up to Hwacheon to the zone
+  un-held-1950-10-08 in map-design.yaml. Now text.yaml follows: `opens` and the page's `account` have the centre beside
+  the coast, and 010.80 goes under `rests_on` of the page. Appleman gives no place for the 8th Division, so say only
+  that it crossed on 7 October; its ground is not on the map. The zone planner redraws the rough shape, so leave
+  rough-zones.yaml alone.
+- cloud ruling: `research/020.yaml` has the new claim 020.120, about one-fourth of the men of B Company, US 70th Tank
+  Battalion, casualties at Unsan — the fact checker quoted it from Appleman, chapter XXXIV, and no claim held it. It is
+  a figure of one company, so the battalion stays under `casualties_missing` of the card.
+- 2027-01-01 ruling on a declined failure: check-plan-e32dbafd on write-battle-plan-629dad44, page unsan-surrounded:
+  upheld — The overseer added the claim 020.120 to research/020.yaml, with Appleman's quote: about one-fourth of the men
+  of B Company, US 70th Tank Battalion, were casualties. Now the card follows, in the plan and under shared/battles: add
+  the figure to casualties of the United States, named as B Company's, with 020.120 in casualties_claims. The battalion
+  stays under casualties_missing, since the figure is of one company, and its reason now says what the figure holds.

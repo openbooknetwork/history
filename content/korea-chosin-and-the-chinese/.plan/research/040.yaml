@@ -457,8 +457,8 @@ claims:
         quote: "centered in a pass four miles south just above the village and railroad station of Yongwon"
   - id: "040.35"
     type: Battle
-    says: "By the Chinese accounts the 113th Division held Samso-ri and Yongwon until 1 December against attacks from the north and the south. One of them says that it threw back the 1st Cavalry Division more than ten times at Samso-ri."
-    standing: single
+    says: "By the Chinese accounts the 113th Division held Samso-ri and Yongwon until 1 December against attacks from the north and the south. One of them says that it threw back the 1st Cavalry Division more than ten times at Samso-ri. The American history differs on Yongwon: by 10.30 in the morning of 30 November the British Middlesex Battalion had taken position near it, south of the pass that the Chinese held."
+    standing: disputed
     pages: [samso-ri]
     quotes:
       - file: "cssn.cn-jsx-deleted-2022.12.31-12.54.32-jsx-sxzl-202208-t20220803-5450926.shtml.txt"
@@ -470,6 +470,12 @@ claims:
       - file: "news.sina.com.cn-world-2000-06-20-99220.txt"
         kind: institution
         quote: "在三所里打退美军骑兵第1师10余次冲击"
+      - file: "news.sina.com.cn-world-2000-06-20-99220.txt"
+        kind: institution
+        quote: "12月1日，美军第9军从三所里、龙源里突围无望"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "had then taken position near Yongwon to cover 2d Division forces when they came through the pass"
   - id: "040.36"
     type: Figure
     says: "One Chinese account claims that the 113th Division killed, wounded or captured over 3,000 men and took over 500 vehicles at Samso-ri and Yongwon from 28 November to 1 December. It names no source, and no file gives the division's own losses."
@@ -877,7 +883,7 @@ claims:
         quote: "it had an attacking force of only four hundred or five hundred men"
   - id: "040.65"
     type: Event
-    says: "The British Middlesex Battalion came up to the pass from the south. The American history has it try to clear the pass and be stopped by mortars and machine guns before 10.30 in the morning of 30 November. The British history that Wikipedia cites has its attack halted on 29 November for lack of heavy weapons, and has it reach the south end of the valley on the 30th without attacking."
+    says: "The British Middlesex Battalion came up to the pass from the south. The American history has it try to clear the pass and be stopped by mortars and machine guns before 10.30 in the morning of 30 November, and then take position near Yongwon to cover the 2nd Division as it came through. The Chinese accounts have the 113th Division hold Yongwon until 1 December. The British history that Wikipedia cites has its attack halted on 29 November for lack of heavy weapons, and has it reach the south end of the valley on the 30th without attacking."
     standing: disputed
     pages: [road-from-kunu-ri]
     quotes:
@@ -890,6 +896,15 @@ claims:
       - file: "Battle_of_the_Ch'ongch'on_River.wiki"
         kind: wikipedia
         quote: "tried to clear the valley from the south, but the attack was halted due to the lack of heavy weapons"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "had then taken position near Yongwon to cover 2d Division forces when they came through the pass"
+      - file: "cssn.cn-jsx-deleted-2022.12.31-12.54.32-jsx-sxzl-202208-t20220803-5450926.shtml.txt"
+        kind: institution
+        quote: "顽强坚守三所里、龙源里"
+      - file: "cssn.cn-jsx-deleted-2022.12.31-12.54.32-jsx-sxzl-202208-t20220803-5450926.shtml.txt"
+        kind: institution
+        quote: "战斗持续至12月1日"
   - id: "040.66"
     type: Battle
     says: "By noon on 30 November the Chinese pressed the rear guard, the 23rd Infantry, just below Kunu-ri. Keiser believed the block was short and the British were attacking from the south, and he decided to run the division through. Mossman has him give the order at about 12.45, Wikipedia at 10."
@@ -1059,3 +1074,54 @@ claims:
       - file: "Battle_of_Chosin_Reservoir_order_of_battle.wiki"
         kind: wikipedia
         quote: "60th Division – Commander Chen Ting"
+  - id: "040.78"
+    type: Event
+    says: "Late in the afternoon of 29 November the US I Corps was ordered to give up its bridgehead north of the Chongchon in two steps. Before midnight the South Korean 1st Division and the US 25th Division were back on a first line, which began in the west three miles above the river, ran to the mouth of the Kuryong and then followed the lower bank. The Chinese account has the 50th Army close on the river from south-east of Pakchon on 29 and 30 November."
+    standing: single
+    pages: [road-from-kunu-ri]
+    quotes:
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "ordered the I Corps to abandon its bridgehead in a two-step withdrawal"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "three miles above the Ch’ongch’on northeast to the mouth of the Kuryong River"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "occupied the first phase line before midnight"
+      - file: "news.sina.com.cn-world-2000-06-20-99220.txt"
+        kind: institution
+        quote: "第50军从博川东南逼近清川江"
+  - id: "040.79"
+    type: Event
+    says: "The US I Corps left the north bank of the Chongchon on 30 November. The South Korean 1st Division started back at 6 in the morning and the US 25th Division an hour later, and by 2.30 in the afternoon all its troops were below the river. The US 5th Regimental Combat Team blew one bridge at Anju less than an hour later, and the other at about 6 in the evening."
+    standing: single
+    pages: [road-from-kunu-ri]
+    quotes:
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "ROK 1st Division started at 0600"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "25th Division began moving an hour later"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "By 1430 all I Corps troops who had been above the Ch’ongch’on were below the river"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "troops blew one Anju bridge and about 1800 destroyed the other"
+  - id: "040.80"
+    type: Event
+    says: "The US 5th Regimental Combat Team covered the crossings and the road at Anju until past midnight on 30 November, as troops were still coming in from Kunu-ri. It reached Yongyu, its place in reserve, on 1 December. No source read gives the hour at which the Chinese entered Anju."
+    standing: single
+    pages: [road-from-kunu-ri]
+    quotes:
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "was to remain in the Anju area to protect fords and two bridges"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "continued to man his covering position past midnight"
+      - file: "archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+        kind: scholarly
+        quote: "reached its corps reserve assembly at Yongyu on 1 December"

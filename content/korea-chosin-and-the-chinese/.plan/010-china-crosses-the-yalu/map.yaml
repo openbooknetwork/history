@@ -1,0 +1,255 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+mao-orders-the-volunteers:
+  bbox: [116.0, 37.4, 129.3, 41.6]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-10-08]
+  routes:
+    - id: rok-3rd-capital-divisions-1950-wonsan
+      family: south-korea
+      stations: [the 38th parallel, Yangyang, Wonsan]
+      passage: "Appleman, chapter XXIX, the South Korean 3rd and Capital Divisions on the east coast, 30 September to 9 October 1950"
+      basis: reconstruction
+      why: "Appleman has the patrols over the parallel on 30 September, both command posts at Yangyang on 2 October and the divisions at the south edge of Wonsan on 9 October, by the coast road. The page's day is the 8th, so the line stops short of the city. Where it stops, and the line of the road, are inferred."
+  markers:
+    beijing:
+      name: Beijing
+      what: "where the order is signed; its text has the older name Peking"
+      note: "Mao signs the order, 8 October 1950"
+      holder: china
+      basis: sourced
+    antung-october:
+      name: Antung
+      what: "the Chinese town on the Yalu with the troops most ready to move"
+      note: "Chinese divisions gather behind the Yalu"
+      holder: china
+      basis: sourced
+    kaesong-october:
+      name: Kaesong
+      what: "where two regiments of the American 1st Cavalry Division stand, close to the 38th parallel"
+      note: "Americans hold the town, 8 October 1950"
+      holder: south-korea
+      basis: sourced
+    wonsan-october:
+      name: Wonsan
+      what: "the port the South Korean divisions make for; still North Korean on this day"
+      note: "Still North Korean; southern troops come near"
+      holder: north-korea
+      basis: sourced
+    pyongyang-october:
+      name: Pyongyang
+      what: "the North Korean capital, still held on this day"
+      note: "The North Korean capital, not yet reached"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Yalu: "the river the map shows as the border"
+    the 38th parallel: "the edge of the zones"
+    Yangyang: "a station of the route"
+    Hwacheon: "told in a clause, and the ground held in the centre shows how far the South Koreans have come there"
+    Chuncheon: "named only as the place the division in the centre set out from, south of the parallel"
+    Korea: "the whole land the map shows"
+across-the-yalu-by-night:
+  bbox: [123.9, 38.8, 127.7, 41.5]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-10-19]
+  routes:
+    - id: cpv-39th-army-1950-unsan
+      family: china
+      stations: [Antung, Sinuiju, Unsan]
+      passage: "Appleman, chapter XXXIX, the crossing of the four Chinese armies; chapter XXXVI, their chosen positions"
+      basis: reconstruction
+      why: "Appleman gives the crossing from Antung to Sinuiju and the position above Unsan (010.14, 010.20), and no road between. The line ends in the hills north of the town, which the Chinese do not enter."
+    - id: cpv-40th-army-1950-onjong
+      family: china
+      stations: [Antung, Sinuiju, Onjong]
+      passage: "Appleman, chapter XXXIX, the crossing of the four Chinese armies; chapter XXXVI, their chosen positions"
+      basis: reconstruction
+      why: "Appleman gives the crossing from Antung to Sinuiju and the position in the Onjong area (010.14, 010.20), and no road between. The line ends in the hills near Onjong, short of the town. The Chinese chronology has a crossing at Changdian too and does not say which army used it, so no route starts there."
+    - id: cpv-38th-army-1950-huichon
+      family: china
+      stations: [Jian, Manpo, Kanggye, Huichon]
+      passage: "Appleman, chapter XXXIX, the 38th Army marching from Manpo through Kanggye"
+      basis: reconstruction
+      why: "The stations are Appleman's. The line of the road between them is not given, and it ends north-west of Huichon, short of the town (010.20)."
+    - id: cpv-42nd-army-1950-chosin-reservoir
+      family: china
+      stations: [Jian, Manpo, Kanggye, the Chosin Reservoir]
+      passage: "Appleman, chapter XXXIX, the 42nd Army moving from Manpo through Kanggye to the reservoir"
+      basis: reconstruction
+      why: "The stations are Appleman's (010.14, 010.21). The line of the road is not given, and no day for the arrival."
+  markers:
+    antung-crossing:
+      name: Antung
+      what: "where the first Chinese troops cross to Sinuiju, by train in one account"
+      note: "The first troops cross from here, 19 October 1950"
+      holder: china
+      basis: sourced
+      rank: 2
+    sinuiju-october:
+      name: Sinuiju
+      what: "the North Korean town opposite Antung, where the troops come over"
+      note: "The Korean end of the crossing from Antung"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    changdian:
+      name: Changdian
+      what: "the crossing on the Yalu above Antung that one Chinese chronology names, at the river mouth of the place"
+      note: "Another crossing place, from 19 October 1950"
+      holder: china
+      basis: sourced
+    jian-october:
+      name: Jian
+      what: "the Chinese town where the troops for the centre and the east cross to Manpo"
+      note: "Two armies cross from here to Manpo"
+      holder: china
+      basis: sourced
+      rank: 2
+    manpo:
+      name: Manpo
+      what: "the North Korean town opposite Jian, from which the roads lead south and east"
+      note: "The Korean end of the crossing from Jian"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    pyongyang-entered:
+      name: Pyongyang
+      what: "the North Korean capital, which American and South Korean troops enter on the day of the crossing"
+      note: "Americans and South Koreans enter, 19 October 1950"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    the Yalu: "the river the map shows as the border"
+    Unsan: "the end of a route; the page of the fight there marks it"
+    Onjong: "the end of a route; the page of the fight there marks it"
+    Huichon: "the end of a route; the next page marks it"
+    the Chosin Reservoir: "the end of a route; the next section marks it"
+    Kanggye: "a station of two routes"
+    Korea: "the whole land the map shows"
+    Pukchin: "in one clause, for the meeting of Peng Dehuai and Kim Il Sung"
+    Taedong: "the village of that meeting, in the same clause"
+onjong-and-chosan:
+  bbox: [125.2, 39.65, 126.7, 40.95]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-10-26]
+  routes:
+    - id: rok-7th-regiment-1950-chosan
+      family: south-korea
+      stations: [Huichon, Onjong, Kojang, Chosan]
+      passage: "Appleman, chapter XXXIII, \"ROK Troops Reach the Yalu\""
+      basis: reconstruction
+      why: "The stations and days are Appleman's: through Onjong in the night of 24 to 25 October, at Kojang late on the 25th, and a platoon at Chosan on the 26th. The line of the road is not given. Part of the regiment went north-west from Huichon by a cart track, which is not drawn."
+    - id: rok-10th-19th-regiments-1950-onjong
+      family: south-korea
+      stations: [Huichon, Onjong]
+      passage: "Appleman, chapter XXXIII, \"Chinese Strike the ROK II Corps\""
+      basis: reconstruction
+      why: "The two regiments went west from Huichon and came on 28 October to a point from which they could look down on Onjong, and no farther (010.34). The line stops short of the town, east of it; how far is inferred."
+    - id: rok-7th-regiment-1950-south-from-kojang
+      family: south-korea
+      stations: [Kojang, Onjong]
+      passage: "Appleman, chapter XXXIII, \"Chinese Strike the ROK II Corps\""
+      basis: reconstruction
+      why: "The regiment started south on 29 October and was stopped at a roadblock about twenty miles south of Kojang (010.37). The line goes down the road towards Onjong and stops at about that distance, short of the town."
+  markers:
+    onjong:
+      name: Onjong
+      what: "the crossroads village the Chinese take in the night of 25 to 26 October; 40.109 N 125.896 E, by the Wikipedia article on the battle"
+      note: "Lost to the Chinese before dawn, 26 October 1950"
+      holder: contested
+      basis: sourced
+    liangshuidong:
+      name: Liangshuidong
+      what: "the Chinese name of the place where the South Korean 3rd Battalion, 2nd Regiment, is destroyed on 25 October"
+      note: "A South Korean battalion destroyed, 25 October 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman has the fight eight miles west of Onjong on the road to Pukchin, and the Chinese chronology has Liangshuidong north-west of Onjong. The point is put on that road at that distance."
+    chosan:
+      name: Chosan
+      what: "the town on the Yalu that the South Korean platoon reaches on 26 October"
+      note: "A South Korean platoon reaches the Yalu, 26 October"
+      holder: un-held
+      basis: sourced
+    kojang:
+      name: Kojang
+      what: "where the South Korean 7th Regiment stops on 25 October, eighteen air miles south of Chosan, and is cut off"
+      note: "The 7th Regiment is cut off here, 26 to 29 October"
+      holder: un-held
+      basis: sourced
+    huichon-october:
+      name: Huichon
+      what: "the town the South Korean 6th Division enters in the night of 23 October, and from which two regiments go to win back Onjong"
+      note: "Two regiments go from here to win back Onjong"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    the Yalu: "the river the map shows as the border"
+    the Chongchon: "the river the map shows"
+    Kunu-ri: "where the survivors of the regiment come in, in one clause; the next section marks it"
+    Pukchin: "names the road west of Onjong"
+south-koreans-at-unsan:
+  bbox: [125.35, 39.55, 126.2, 40.15]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-10-25]
+  routes:
+    - id: rok-1st-division-1950-unsan
+      family: south-korea
+      stations: [the Chongchon, Yongbyon, Unsan]
+      passage: "Appleman, chapter XXXIII, \"Unsan—Prelude\", 25 October 1950"
+      basis: reconstruction
+      why: "Appleman has the division strung out on 25 October on the road from the Chongchon by Yongbyon to Unsan (010.43). The point where it left the river and the line of the road are not given. The line ends just north of Unsan, where the Chinese stop it."
+    - id: us-8th-cavalry-1950-unsan
+      family: usa
+      stations: [Anju, Yongsan-dong, Unsan]
+      passage: "Appleman, chapter XXXIII, \"Unsan—Prelude\", 29 to 31 October 1950"
+      basis: reconstruction
+      why: "Appleman has the regiment leave Pyongyang on 29 October, cross the Chongchon at Anju, stop at Yongsan-dong that evening and send its first battalion into Unsan on the 30th. Pyongyang lies south of the frame, so the line starts at Anju. The line of the road is not given."
+  markers:
+    unsan-october:
+      name: Unsan
+      what: "the town the South Korean 1st Division passes through on 25 October and holds under attack; 39.972 N 125.803 E, by the Chinese Wikipedia article on the battle"
+      note: "Nearly surrounded by the morning of 26 October 1950"
+      holder: un-held
+      basis: sourced
+    yongbyon-october:
+      name: Yongbyon
+      what: "the command post of General Paik, on the road to Unsan"
+      note: "General Paik's command post"
+      holder: un-held
+      basis: sourced
+    yongsan-dong-october:
+      name: Yongsan-dong
+      what: "where the American 8th Cavalry stops on the evening of 29 October on its way to Unsan"
+      note: "The American 8th Cavalry arrives, 29 October 1950"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    the Samtan: "the river east of Unsan that the map shows"
+    the Chongchon: "the river the map shows"
+    Onjong: "named only for what the page before has told"
+    Huichon: "in the words of a prisoner; the page before marks it"
+    Pyongyang: "where the cavalry comes from and the prisoners are questioned; south of the frame"
+    the Yalu: "the goal of the order, far north of the frame"
+    Manchuria: "where General Paik had served"
+the-march-under-the-tiger:
+  bbox: [125.9, 40.9, 127.3, 41.95]
+  zones: [china-1950, north-korea-1950, un-held-1950-10-31]
+  routes:
+    - id: prisoners-1950-manpo-chunggang-jin
+      family: civilians
+      stations: [Manpo, Chunggang-jin]
+      passage: "Estabrook, The Tiger Survivors Story, 31 October to 9 November 1950; the introduction to Zellers, In Enemy Hands"
+      basis: reconstruction
+      why: "Both give the start near Manpo and the end at Chunggang-jin, 120 miles in the introduction to Zellers. The Wikipedia article on death marches has the prisoners go upriver, so the line follows the Korean side of the Yalu. No file read gives the road, and no place of a death is known, so none is marked."
+  markers:
+    manpo-march:
+      name: Manpo
+      what: "the town near which the American soldiers are kept in a cornfield from 25 October, and where the march starts"
+      note: "The march starts near here, 31 October 1950"
+      holder: north-korea
+      basis: sourced
+    chunggang-jin:
+      name: Chunggang-jin
+      what: "where the march ends on 8 or 9 November"
+      note: "The march ends, 8 or 9 November 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Yalu: "the river the map shows as the border"

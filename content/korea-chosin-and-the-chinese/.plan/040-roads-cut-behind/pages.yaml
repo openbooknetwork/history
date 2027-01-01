@@ -4,6 +4,7 @@
   when: "1950-11-28"
   until: "1950-12-02"
   tells: "In the east the only road between Yudam-ni and Hagaru-ri climbs over Toktong Pass. A reinforced company of US marines, 240 men under Captain William Barber, holds a hill beside it, which the marines call Fox Hill after the company. At half past two in the morning of 28 November soldiers of the Chinese 59th Division attack it from three sides and take the top. The company holds the rest, is surrounded, and gets supplies from the air. It stays for five nights, until a marine battalion from Yudam-ni reaches it across the mountains on 2 December."
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.77"]
   markers: [toktong-pass-november, fox-hill, yudam-ni-late-november, hagaru-ri-toktong]
   battles: [{ id: fox-hill-1950, phases: false }]
 - id: hagaru-ri
@@ -12,6 +13,7 @@
   when: "1950-11-28"
   until: "1950-12-01"
   tells: "In the east Hagaru-ri, at the southern end of the Chosin Reservoir, has the headquarters of the US 1st Marine Division, its supplies and an unfinished airstrip. Part of a marine battalion and a mix of marine, American army and South Korean supply units hold a ring around it. In the night of 28 November the Chinese 58th Division attacks from the south-west and is thrown back, while engineers go on with the strip under floodlights. Before dawn it takes East Hill, the marines' name for the height above the village. Attacks on 29 November win back only part of the slope, and a second Chinese assault fails in the night of the 30th. On 1 December the first transport plane lands, and the wounded are flown out."
+  rests_on: ["040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21", "040.22", "040.23", "040.24", "040.25", "040.26", "040.76"]
   markers: [hagaru-ri-perimeter, hagaru-ri-airstrip, east-hill-november, chosin-reservoir-south]
   battles: [{ id: hagaru-ri-1950, phases: false }]
 - id: samso-ri
@@ -20,6 +22,7 @@
   when: "1950-11-28"
   until: "1950-12-01"
   tells: "In the west the Chinese 113th Division marches through the hills in the night of 27 November, over 70 kilometres in 14 hours by the Chinese account. On the morning of 28 November it is at Samso-ri, on a road that leads south from Kunu-ri to Sunchon. The 5th Cavalry of the US 1st Cavalry Division, on its way south, runs into the block, cannot clear it and goes round. Chinese accounts say the division then also takes a second Yongwon, a village on the other road to Sunchon and not the town near Tokchon, and holds both places until 1 December against troops from north and south. On 28 November MacArthur tells Washington that he faces an entirely new war. That night he meets Walker and Almond in Tokyo: Walker may draw the Eighth Army back as far as he must, and Almond is to gather X Corps around Hamhung and Hungnam."
+  rests_on: ["040.27", "040.28", "040.29", "040.30", "040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39"]
   markers: [samso-ri, yongwon-samso-ri, kunu-ri-samso-ri, sunchon-samso-ri, tokchon-late-november, tokyo-conference]
   battles: [{ id: samso-ri-1950, phases: false }]
 - id: hell-fire-valley
@@ -28,6 +31,7 @@
   when: "1950-11-29"
   until: "1950-11-30"
   tells: "In the east about 900 British marines, American marines and American soldiers under Lieutenant Colonel Douglas Drysdale leave Koto-ri on 29 November to open the road to Hagaru-ri. Chinese troops hold the heights beside it. Halfway a shell sets a truck on fire, and the column is cut in the valley that Drysdale names Hell Fire Valley. He goes on with the tanks at the front, and about 400 men reach Hagaru-ri after dark. The rear of the column turns back to Koto-ri. The men caught in the middle fight on through the night. Some slip away, and the last of them surrender before dawn."
+  rests_on: ["040.40", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46", "040.47", "040.48", "040.49", "040.50", "040.51", "040.52", "040.53", "040.77"]
   markers: [koto-ri-november, hell-fire-valley, hill-1236, hagaru-ri-drysdale]
   battles: [{ id: task-force-drysdale-1950, phases: false }]
 - id: road-from-kunu-ri
@@ -35,5 +39,30 @@
   date: "29 November 1950"
   when: "1950-11-29"
   tells: "In the west the US 2nd Division covers the retreat of the Eighth Army at Kunu-ri, while the Chinese 40th Army comes on from the north and the 38th from the east. Its own way out is the road south to Sunchon. Before daylight on 29 November Turkish soldiers of a supply convoy come to its command post, six miles below the town, and report that the Chinese hold that road. A second way, west by Anju, is still open, but it is the road of the neighbouring corps. Late that day Walker orders the whole army back to a line through Sunchon."
+  rests_on: ["040.34", "040.54", "040.55", "040.60", "040.62", "040.63", "040.78"]
   markers: [kunu-ri-late-november, sunchon-late-november, sunchon-road-pass, second-division-command-post, anju-late-november]
   battles: [{ id: kunu-ri-1950, phases: true }]
+- id: kunu-ri-the-town
+  title: "Kunu-ri Is Given Up"
+  date: "29 November 1950"
+  when: "1950-11-29"
+  tells: "In the west, on 29 November, the scouts of the US 2nd Division and then a weak rifle company with tanks try to clear the Chinese from the pass on the Sunchon road, four miles south of the division's command post. All fail. North and east of Kunu-ri American, South Korean and Turkish troops stand in an arc. The Chinese 40th Army comes down the Chongchon valley and the 38th Army along the Tokchon road. In the afternoon the Turkish brigade leaves Kaechon and breaks up on the way back. At about midnight the Chinese reach the edge of Kunu-ri. An American rear guard throws back four attacks and leaves the town, and two regiments stand on a low ridge south of it."
+  phase_of: kunu-ri-1950
+  markers: []
+  battles: []
+- id: kunu-ri-the-ridges
+  title: "The Ridges beside the Road"
+  date: "30 November 1950, morning"
+  when: "1950-11-30"
+  tells: "In the morning of 30 November the US 9th Infantry, 400 to 500 men, attacks south along the ridges on both sides of the road and is stopped half a mile below the command post. A South Korean regiment takes one hill and fails twice at the next. It wins just under three quarters of a mile. From the south the British Middlesex Battalion tries the pass and is stopped, by the American account; another says that it did not attack that day. By noon the Chinese press the rear guard below Kunu-ri. Major General Laurence Keiser believes that the block is short and that the British are attacking, and he orders the division to drive through."
+  phase_of: kunu-ri-1950
+  markers: []
+  battles: []
+- id: kunu-ri-the-pass
+  title: "The Run through the Pass"
+  date: "30 November 1950, afternoon and night"
+  when: "1950-11-30"
+  tells: "At about one in the afternoon the first trucks drive south. Two regiments of the Chinese 113th Division fire on them from the heights on both sides of the road. After about three o'clock wrecked trucks close the pass for over an hour, until air attacks beat down the fire and two light tanks push the wrecks aside. After dark the Chinese come down and cut off the last guns, the engineers and the rest of the 9th Infantry. The men leave their vehicles and make for Sunchon across the hills, and not all get there. Colonel Paul Freeman takes the 23rd Infantry out by the western road through Anju. The division counts 4,940 casualties for the last half of November, in the whole battle on the Chongchon and not on the road alone, and it has lost 64 guns."
+  phase_of: kunu-ri-1950
+  markers: []
+  battles: []

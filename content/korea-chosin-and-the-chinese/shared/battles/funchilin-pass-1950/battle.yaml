@@ -1,0 +1,28 @@
+lnglat: [127.295, 40.222]
+name: "Funchilin Pass"
+date: "8 – 11 December 1950"
+result: "The Americans and British cross the pass and reach the plain"
+source: https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir
+default_language: en
+images: [marines-snow-koto-ri-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Americans and British"
+    color: usa
+    commanders: []
+    strength: "About 14,000 gathered at Koto-ri*"
+    forces:
+      - name: "American marines and soldiers"
+        color: usa
+        commanders: ["Oliver Smith", "Homer Litzenberg", "Donald Schmuck", "Armistead Mead"]
+        casualties: "347 in the US 1st Marine Division: 75 dead, 16 missing and 256 wounded*"
+      - name: "41 Independent Commando of the Royal Marines"
+        color: britain
+        commanders: ["Douglas Drysdale"]
+  - name: "Chinese 9th Army Group"
+    color: china
+    commanders: ["Song Shilun"]
+    casualties: "530 dead counted on Hill 1081, by the American count*"

@@ -1,0 +1,63 @@
+- id: tokchon-1950
+  page: the-front-breaks-at-tokchon
+  phases: false
+  name: "Battle of Tokchon"
+  date: "25 – 26 November 1950"
+  site: "Tokchon"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Yu Jae-hung"]
+      strength: "Mossman: II Corps, with two divisions in the line and one in reserve"
+      strength_claims: ["030.4"]
+      casualties: "Most of the 7th and 8th Divisions, by a Chinese claim (Sina)"
+      casualties_claims: ["030.17"]
+      casualties_missing:
+        South Korean 7th Division: "The Chinese account claims most of the division wiped out and gives no number. No South Korean records of the time survive (030.17, 030.18)."
+        South Korean 8th Division: "The Chinese account claims most of the division wiped out and gives no number. No South Korean records of the time survive (030.17, 030.18)."
+        South Korean 6th Division: "Its 2nd Regiment was trapped at Tokchon, and no file read gives its losses or those of the division (030.7, 030.17)."
+    - name: "China"
+      family: china
+      commanders: ["Li Tianyou"]
+      strength: "Mossman: forces of the 38th and 42nd Armies"
+      strength_claims: ["030.2"]
+      casualties_missing:
+        Chinese 112th Division: "No file read gives the losses of a division or an army at Tokchon."
+        Chinese 113th Division: "No file read gives the losses of a division or an army at Tokchon."
+        Chinese 114th Division: "No file read gives the losses of a division or an army at Tokchon."
+        Chinese 124th Division: "No file read gives the losses of a division or an army at Tokchon."
+        Chinese 125th Division: "No file read gives the losses of a division or an army at Tokchon."
+        Chinese 126th Division: "No file read gives the losses of a division or an army at Tokchon."
+  outcome: "Chinese victory; the right wing of the Eighth Army is broken"
+- id: chongchon-1950
+  page: the-chongchon-valley
+  phases: true
+- id: wawon-1950
+  page: the-turks-at-wawon
+  phases: false
+  name: "Battle of Wawon"
+  date: "27 – 29 November 1950"
+  site: "Wawon"
+  sides:
+    - name: "Turkey"
+      family: turkey
+      commanders: ["Tahsin Yazıcı"]
+      strength: "Mossman: 5,051 in the brigade; Akça: 5,090 who sailed in September"
+      strength_claims: ["030.61"]
+      casualties: "Akça: 218 dead, 455 wounded and 94 missing in all the fighting near Kunu-ri, 26 November to 1 December"
+      casualties_claims: ["030.59"]
+      casualties_cover: ["Turkish brigade"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Mossman: forces of the 38th Army"
+      strength_claims: ["030.55"]
+      casualties_missing:
+        Chinese 114th Division: "No Chinese figure for the division was found, and the one American claim is ruled out (030.62)."
+  outcome: "Chinese victory; the Turks fall back towards Kunu-ri"
+- id: yudam-ni-1950
+  page: marines-at-yudam-ni
+  phases: true
+- id: east-of-chosin-1950
+  page: east-of-the-reservoir
+  phases: true

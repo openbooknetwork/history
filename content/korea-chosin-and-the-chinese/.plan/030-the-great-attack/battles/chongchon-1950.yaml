@@ -1,0 +1,211 @@
+# The battle of the Chongchon valley, its three phase pages. Each place and each movement cites its claim of
+# research/030.yaml; a reconstruction says what it rests on. The water is in chongchon-1950-ground.geojson, from
+# OpenStreetMap: the Chongchon, the Kuryong and the Taeryong in their courses of today.
+id: chongchon-1950
+name: "Battle of the Chongchon"
+date: "25 – 28 November 1950"
+sources:
+  - file: .references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt
+    gives: "the posts of both sides, and the movements of each night and day from 25 to 28 November"
+    claims: ["030.2", "030.12", "030.19", "030.21", "030.22", "030.23", "030.24", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38", "030.39", "030.40", "030.41", "030.42", "030.43", "030.45", "030.46", "030.48"]
+  - file: .references/archive.org-download-CMHPub19-8-CMHPub19-8-djvu.txt.txt
+    gives: "the losses of the US 2nd Division for the second half of November, and the place of the first attacks"
+    claims: ["030.21", "030.44"]
+  - file: .references/archive.org-download-combat-actions-in-korea-Combat-20Actions-20in-20Korea-djvu.txt.txt
+    gives: "the attack over the river on the guns in the first night, and the state of the 9th Infantry afterwards"
+    claims: ["030.27", "030.46"]
+  - file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt
+    gives: "the numbers of both sides on the whole western front"
+    claims: ["030.50"]
+  - file: .references/news.sina.com.cn-world-2000-06-20-99220.txt
+    gives: "the Chinese account: which army struck where, and how far each had come on 28 November"
+    claims: ["030.2", "030.38", "030.39"]
+  - file: ".wikipedia/Battle_of_the_Ch'ongch'on_River.wiki"
+    gives: "the Chinese divisions of the 40th Army, the coordinates of Chinaman's Hat and Somin-dong, and another account of the 9th Infantry in the second night"
+    claims: ["030.26", "030.29", "030.33"]
+ground:
+  field: >-
+    The valley of the Chongchon, which runs from the north-east to the south-west, with the valley road on its east
+    side through Kujang-dong and Pugwon to Kunu-ri. The US 9th Infantry rests on the first ridges west of the river and
+    on the east bank. The US 38th Infantry rests on the south bank of the Paengnyong, a side river from the east, and on
+    the road from Kujang-dong by Somin-dong to Tokchon (030.22, 030.30). Chinaman's Hat is a low, steep hill on the east
+    side, just north-east of the US 23rd Infantry (030.27); Wikipedia puts it at 39.9093 N 126.08 E and Somin-dong at
+    39.88 N 126.169 E. To the west the US 25th Division stands astride the Kuryong (030.23), and the South Korean 1st
+    Division on both banks of the Taeryong (030.24). The ground file holds the Chongchon, the Kuryong and the Taeryong as
+    they run today. The Paengnyong was found in no data: its line is an estimate. It is drawn to join the
+    Chongchon north of Chinaman's Hat, since the line of the 9th Infantry ran from the one river to the other (030.22).
+  facing: >-
+    The Americans and the South Koreans face north, and from the evening of 26 November the US 38th Infantry faces north
+    and east. The Chinese come from the north and the north-west, and from 26 November from the east as well.
+  front: "Fifteen miles for the US 2nd Division at dark on 25 November (030.21); unknown for the rest"
+  basis: sourced
+  water: true
+sides:                         # each side from west to east
+  - name: "United States"
+    family: usa
+    units:
+      - { id: us-24th-division, type: "infantry division", strength: unknown, claim: "030.24", formation: "US 24th Division" }
+      - { id: us-35th-infantry, type: "infantry regiment", strength: unknown, claim: "030.23", formation: "US 25th Division" }
+      - { id: task-force-wilson, type: "mixed force of infantry and tanks, Task Force Dolvin until 26 November", strength: unknown, claim: "030.35", formation: "US 25th Division" }
+      - { id: us-27th-infantry, type: "infantry regiment in reserve", strength: unknown, claim: "030.23", formation: "US 25th Division" }
+      - { id: us-24th-infantry, type: "infantry regiment", strength: unknown, claim: "030.23", formation: "US 25th Division" }
+      - { id: us-2nd-engineers, type: "engineer battalion fighting as infantry", strength: unknown, claim: "030.39", formation: "US 2nd Division" }
+      - { id: us-9th-2nd-battalion, type: "infantry battalion", commander: "Charles Sloane, 9th Infantry", strength: unknown, claim: "030.22", formation: "US 2nd Division" }
+      - { id: us-9th-3rd-battalion, type: "infantry battalion", commander: "Charles Sloane, 9th Infantry", strength: unknown, claim: "030.22", formation: "US 2nd Division" }
+      - { id: us-9th-1st-battalion, type: "infantry battalion", commander: "Charles Sloane, 9th Infantry", strength: unknown, claim: "030.28", formation: "US 2nd Division" }
+      - { id: us-61st-artillery, type: "field artillery battalion", strength: unknown, claim: "030.27", formation: "US 61st Field Artillery Battalion" }
+      - { id: us-23rd-infantry, type: "infantry regiment, one battalion of it forward on the first night", commander: "Paul Freeman", strength: unknown, claim: "030.22", formation: "US 2nd Division" }
+      - { id: us-38th-infantry, type: "infantry regiment", commander: "George Peploe", strength: unknown, claim: "030.22", formation: "US 2nd Division" }
+      - { id: us-38th-company-a, type: "infantry company", commander: "George Peploe, 38th Infantry", strength: unknown, claim: "030.22", formation: "US 2nd Division" }
+  - name: "South Korea"
+    family: south-korea
+    units:
+      - { id: south-korean-1st-division, type: "infantry division", commander: "Paik Sun-yup", strength: unknown, claim: "030.24", formation: "South Korean 1st Division" }
+      - { id: south-korean-3rd-regiment, type: "infantry regiment", commander: "George Peploe, from 26 November", strength: unknown, claim: "030.12", formation: "South Korean 7th Division" }
+  - name: "China"
+    family: china
+    units:
+      - { id: chinese-66th-army, type: "forces of an army", strength: unknown, claim: "030.37", formation: "Chinese 66th Army" }
+      - { id: chinese-117th-division, type: "infantry division of the 39th Army", strength: unknown, claim: "030.36", formation: "Chinese 117th Division" }
+      - { id: chinese-115th-division, type: "infantry division of the 39th Army", strength: unknown, claim: "030.36", formation: "Chinese 115th Division" }
+      - { id: chinese-116th-division, type: "infantry division of the 39th Army", strength: unknown, claim: "030.36", formation: "Chinese 116th Division" }
+      - { id: chinese-120th-west, type: "infantry of the 40th Army, one regiment on the first night, west of the river", strength: unknown, claim: "030.26", formation: "Chinese 120th Division" }
+      - { id: chinese-120th-east, type: "infantry of the 40th Army, one regiment on the first night, east of the river", strength: unknown, claim: "030.28", formation: "Chinese 120th Division" }
+      - { id: chinese-119th-division, type: "infantry of the 40th Army, one regiment on the first night", strength: unknown, claim: "030.29", formation: "Chinese 119th Division" }
+      - { id: chinese-38th-army, type: "forces of an army, from the second night", strength: unknown, claim: "030.34", formation: "Chinese 38th Army" }
+phases:
+  - page: chongchon-the-first-night
+    title: "The Chongchon: The First Night"
+    opens: >-
+      At dark on 25 November the US 2nd Division holds fifteen miles across the valley (030.21). Of the 9th Infantry, the
+      2nd Battalion, farthest north, and the 3rd Battalion stand in separate posts on the first ridges west of the river,
+      and the 1st Battalion stands east of it. After a gap of half a mile two battalions of the 38th Infantry lie along
+      the south bank of the Paengnyong, with Company A two miles north of it. One battalion of the 23rd Infantry stands
+      two miles behind the 9th across the valley road, among the guns, with the 61st Field Artillery Battalion just north
+      of it (030.22, 030.27). On the left the US 25th Division stands astride the Kuryong: the 35th Infantry west of it,
+      Task Force Dolvin on the east bank, the 24th Infantry on the right and the 27th Infantry in reserve (030.23). One
+      Chinese regiment comes from the north-west, one down the east bank and one against the Paengnyong (030.26, 030.28,
+      030.29).
+    moves:
+      - { unit: chinese-120th-west, does: "comes in from the north-west, misses the 2nd Battalion on its hilltops, finds the three separate companies of the 3rd Battalion and presses them towards the river through the night", basis: sourced, claim: "030.26" }
+      - { unit: us-9th-3rd-battalion, does: "is pressed back towards the river", basis: sourced, claim: "030.26" }
+      - { unit: chinese-120th-west, does: "part of it wades the cold river and hits the guns and the battalion of the 23rd Infantry, then draws away to Chinaman's Hat", basis: sourced, claim: "030.27" }
+      - { unit: us-61st-artillery, does: "is driven from its position, and one battery leaves its guns; they are got back next day", basis: sourced, claim: "030.27" }
+      - { unit: us-23rd-infantry, does: "its forward battalion beats the attack off", basis: sourced, claim: "030.27" }
+      - { unit: chinese-120th-east, does: "comes down the east bank, hurts the 1st Battalion of the 9th Infantry, passes through the half-mile gap to the rear and joins the others on Chinaman's Hat; together they strike the 23rd Infantry again and draw off near dawn", basis: sourced, claim: "030.28" }
+      - { unit: chinese-119th-division, does: "about 23.30 surrounds Company A north of the Paengnyong and crosses the river against the centre of the 38th Infantry, and in a second attack forces two companies back", basis: sourced, claim: "030.29" }
+      - { unit: us-38th-company-a, does: "fights its way out; only a handful of its men come back", basis: sourced, claim: "030.45" }
+      - { unit: us-38th-infantry, does: "near dawn its reserve battalion strikes the break-in from the west and restores the line", basis: sourced, claim: "030.29" }
+      - { unit: task-force-wilson, does: "as Task Force Dolvin, loses one of its two forward hills in the night; General Kean stops his advance", basis: sourced, claim: "030.35" }
+      - { unit: us-24th-infantry, does: "after noon on 26 November two of its companies are surrounded, and most of the men slip away east to the 2nd Division", basis: sourced, claim: "030.35" }
+      - { unit: south-korean-3rd-regiment, does: "gives up its position on the right, comes west and is taken under command by Colonel Peploe", basis: sourced, claim: "030.12" }
+      - { unit: us-9th-2nd-battalion, does: "is drawn in, so that the regiment stands in one tight position facing north-west", basis: sourced, claim: "030.31" }
+      - { unit: us-23rd-infantry, does: "puts two battalions below Chinaman's Hat and the last one a mile east of Kujang-dong, on the road to the 38th Infantry", basis: sourced, claim: "030.31" }
+      - { unit: us-38th-infantry, does: "by 18.00 swings its line back on Somin-dong in a horseshoe facing north and east, with its 2nd Battalion in the west above the road to Kujang-dong", basis: sourced, claim: "030.30" }
+    decides: >-
+      The valley is held, and by day the line is patched. But the South Korean corps on the right has gone, so the 38th
+      Infantry is the open end of the line, and the Chinese keep Chinaman's Hat behind the American front.
+  - page: chongchon-pressed-from-two-sides
+    title: "The Chongchon: Pressed from Two Sides"
+    opens: >-
+      After dark on 26 November the 9th Infantry stands in one position facing north-west, two battalions of the 23rd
+      Infantry stand below Chinaman's Hat and a third a mile east of Kujang-dong (030.31). The 38th Infantry holds the
+      horseshoe at Somin-dong (030.30), with the South Korean 3rd Regiment under its command (030.12). In the west Task
+      Force Wilson, the 35th Infantry and the 24th Infantry hold the line astride the Kuryong (030.23, 030.35). The
+      Chinese 40th Army is on Chinaman's Hat and to the north, and the 38th Army comes from the east (030.32, 030.34).
+    moves:
+      - { unit: chinese-120th-east, does: "comes off Chinaman's Hat in two prongs shortly after dark and takes the command post of the 23rd Infantry", basis: sourced, claim: "030.32", why: "The source names the 40th Army alone. The men are drawn as those who climbed the hill the night before." }
+      - { unit: us-23rd-infantry, does: "draws back a quarter of a mile, and at dawn gets the ground back after the Chinese have gone", basis: sourced, claim: "030.32" }
+      - { unit: chinese-120th-west, does: "an hour before midnight pushes the 2nd Battalion of the 9th Infantry against the west bank", basis: sourced, claim: "030.33", why: "The source says a strong Chinese force and names no unit. It is drawn as the force west of the river on the first night." }
+      - { unit: us-9th-2nd-battalion, does: "fords the river in disarray and loses weapons; by the evening of 27 November it is back on the west side, at the far left of the regiment", basis: sourced, claim: "030.33" }
+      - { unit: chinese-119th-division, does: "attacks the 38th Infantry from the north through the night and the day, and works troops in behind it", basis: sourced, claim: "030.34", why: "The source names the 40th Army alone. It is drawn as the division that struck this regiment the night before." }
+      - { unit: chinese-38th-army, does: "attacks the 38th Infantry from the east through the night and the day", basis: sourced, claim: "030.34" }
+      - { unit: us-38th-infantry, does: "withdraws on the afternoon of 27 November, and at dusk holds a ring two miles across, midway between Kujang-dong and Somin-dong", basis: sourced, claim: "030.34" }
+      - { unit: south-korean-3rd-regiment, does: "goes back with the 38th Infantry into the ring", basis: sourced, claim: "030.34" }
+      - { unit: chinese-117th-division, does: "early on 27 November attacks the 35th Infantry west of the Kuryong and is held", basis: sourced, claim: "030.36" }
+      - { unit: chinese-115th-division, does: "attacks Task Force Wilson east of the Kuryong", basis: sourced, claim: "030.36" }
+      - { unit: chinese-116th-division, does: "attacks Task Force Wilson beside the 115th Division", basis: sourced, claim: "030.36" }
+      - { unit: task-force-wilson, does: "is ordered back in the middle of the morning with the whole division, four miles to a line through Ipsok, which is manned by 18.30", basis: sourced, claim: "030.36" }
+      - { unit: us-35th-infantry, does: "holds its ground, then goes back with the division to the Ipsok line", basis: sourced, claim: "030.36" }
+      - { unit: us-24th-infantry, does: "goes back with the division to the Ipsok line", basis: sourced, claim: "030.36" }
+      - { unit: chinese-66th-army, does: "drives down the east side of the Taeryong in the night and the day", basis: sourced, claim: "030.37" }
+      - { unit: south-korean-1st-division, does: "is driven back about five miles, which bares the left of the 25th Division", basis: sourced, claim: "030.37" }
+      - { unit: us-24th-division, does: "is hardly attacked and draws back from Chongju", basis: sourced, claim: "030.37" }
+    decides: >-
+      The 38th Infantry has lost Somin-dong and stands in a ring on the road to Kujang-dong, and the 25th Division has
+      given up four miles. The front still holds, but the Chinese now press it from the east as well, and by nightfall the
+      American command has little doubt left that this is a great offensive (030.19).
+  - page: chongchon-back-down-the-valley
+    title: "The Chongchon: Back down the Valley"
+    opens: >-
+      Towards midnight on 27 November the South Korean 1st Division stands on the Taeryong about five miles back from its
+      old line (030.37), and the US 25th Division on the line through Ipsok (030.36). The 9th Infantry, with its 2nd
+      Battalion at the far left, and the 2nd Engineers are west of the Chongchon (030.31, 030.33, 030.39). The 23rd
+      Infantry is east of it, and the 38th Infantry with the South Korean 3rd Regiment holds the ring between Kujang-dong
+      and Somin-dong (030.32, 030.34). The Chinese 66th and 39th Armies face the western line, and the 40th and 38th Armies close on the 2nd Division from north and east
+      (030.38, 030.34).
+    moves:
+      - { unit: chinese-66th-army, does: "attacks around midnight between the Taeryong and the Kuryong, and has Yongsan-dong near dawn on 28 November", basis: sourced, claim: "030.38" }
+      - { unit: chinese-117th-division, does: "attacks with the 66th Army between the two rivers", basis: sourced, claim: "030.38", why: "The source names the 39th Army alone. It is drawn as the division that fought west of the Kuryong the day before." }
+      - { unit: us-35th-infantry, does: "goes back through Yongsan-dong without knowing that it is lost, fights its way out and gathers again at Yongbyon", basis: sourced, claim: "030.38" }
+      - { unit: south-korean-1st-division, does: "one of its regiments wins back the crossroads at Yongsan-dong by day and covers the withdrawal", basis: sourced, claim: "030.38" }
+      - { unit: chinese-120th-west, does: "two regiments push the Americans on the west bank back over the river", basis: sourced, claim: "030.39", why: "The source names no division. It is drawn as the force west of the river on the nights before." }
+      - { unit: us-9th-1st-battalion, does: "is pushed back over the river from the west bank", basis: sourced, claim: "030.39" }
+      - { unit: us-2nd-engineers, does: "are pushed back over the river with the 9th Infantry", basis: sourced, claim: "030.39" }
+      - { unit: chinese-119th-division, does: "takes turns in attacks on the 38th Infantry from the north", basis: sourced, claim: "030.39", why: "The source gives three regiments from north and east and names no division. It is drawn as on the nights before." }
+      - { unit: chinese-38th-army, does: "takes turns in attacks on the 38th Infantry from the east", basis: sourced, claim: "030.39", why: "The source gives three regiments from north and east. Those from the east are drawn as the army that came from there the day before." }
+      - { unit: us-38th-infantry, does: "is forced towards Kujang-dong, then leads the division down the valley road and gathers near Kunu-ri at 20.00", basis: sourced, claim: "030.42" }
+      - { unit: south-korean-3rd-regiment, does: "goes down the road with the 38th Infantry to Kunu-ri", basis: sourced, claim: "030.42" }
+      - { unit: us-9th-3rd-battalion, does: "comes down with its regiment and reaches Pugwon about 23.00", basis: sourced, claim: "030.42" }
+      - { unit: us-9th-1st-battalion, does: "comes down with its regiment and reaches Pugwon about 23.00", basis: sourced, claim: "030.42" }
+      - { unit: us-23rd-infantry, does: "is the rear guard with the tanks, and passes through the 9th Infantry at 23.30", basis: sourced, claim: "030.42" }
+      - { unit: chinese-120th-east, does: "follows the rear guard closely down the road, and around midnight begins to push the rear battalion of the 9th Infantry", basis: sourced, claim: "030.42", why: "The source names the 40th Army alone. It is drawn as the force east of the river on the nights before." }
+      - { unit: us-9th-2nd-battalion, does: "is the rear battalion, and is pushed behind Pugwon around midnight", basis: sourced, claim: "030.42" }
+      - { unit: task-force-wilson, does: "is broken up as its division goes back to the bridgehead", basis: sourced, claim: "030.41", why: "The claim has the division in the bridgehead. That General Kean dissolved the force is in the same passage of Mossman." }
+      - { unit: us-27th-infantry, does: "goes back to the bridgehead, on the left of the 24th Infantry", basis: sourced, claim: "030.41", why: "The claim has the division in the bridgehead. That its 27th and 24th Regiments hold the line from the Kuryong to opposite Pugwon is in the same passage of Mossman." }
+      - { unit: us-24th-infantry, does: "goes back to the bridgehead, whose line ends opposite Pugwon", basis: sourced, claim: "030.41" }
+      - { unit: us-24th-division, does: "goes back to the bridgehead, west of the Taeryong and by Pakchon", basis: sourced, claim: "030.41" }
+    decides: >-
+      In the middle of the morning on 28 November General Walker orders the withdrawal (030.40). By night the Chongchon
+      valley above Pugwon is lost, and the western corps holds a bridgehead by Pakchon to opposite Pugwon (030.41). The
+      2nd Division is round Kunu-ri, which is still held, and soon after midnight Pugwon is lost as well (030.43).
+card:
+  site: "the Chongchon valley, above Kujang-dong"
+  sides:
+    - name: "United Nations command"
+      family: usa
+      commanders: ["Walton Walker"]
+      strength: "Xiaobing Li: 130,000 on the whole western front"
+      strength_claims: ["030.50"]
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["John Coulter", "Laurence Keiser", "William Kean"]
+          casualties: "Mossman: 4,940 of the 2nd Division from 15 to 30 November, about 4,500 of them since the 25th; Stewart: almost 4,500 from 15 to 30 November; both with the road south of Kunu-ri"
+          casualties_claims: ["040.71", "030.44"]
+          casualties_cover: ["US 2nd Division"]
+          casualties_missing:
+            US 24th Division: "The division was hardly attacked, and no file read gives its losses (030.37)."
+            US 25th Division: "No history read gives the losses of the division. The one figure found stands in Wikipedia alone and is ruled out (030.47)."
+            US 61st Field Artillery Battalion: "The files read tell that one battery left its guns, and no claim gives a count of the men lost (030.27)."
+        - name: "South Korea"
+          family: south-korea
+          commanders: ["Paik Sun-yup"]
+          casualties_missing:
+            South Korean 1st Division: "No file read gives its losses, and no South Korean records of these days survive (030.18)."
+            South Korean 7th Division: "Its 3rd Regiment fought here under the US 38th Infantry. No file read gives the losses of the regiment or a number for the division (030.17, 030.18)."
+    - name: "China"
+      family: china
+      commanders: ["Li Tianyou"]
+      strength: "Xiaobing Li: 230,000 on the whole western front"
+      strength_claims: ["030.50"]
+      casualties_missing:
+        Chinese 115th Division: "No file read gives the losses of the division."
+        Chinese 116th Division: "No file read gives the losses of the division."
+        Chinese 117th Division: "The US 35th Infantry counted 374 bodies before its line on the morning of 27 November. That is an American count of one attack, and not the losses of the division (030.48)."
+        Chinese 118th Division: "No file read gives the losses of the division. Wikipedia alone has it here, across the road of the US 2nd Division on 28 November, so no unit of it is drawn (030.42)."
+        Chinese 119th Division: "No file read gives the losses of the division."
+        Chinese 120th Division: "No file read gives the losses of the division."
+        Chinese 66th Army: "No file read gives the losses of the army, or says which of its divisions made which attack (030.37, 030.38)."
+        Chinese 38th Army: "No file read gives its losses against the US 2nd Division, or says which of its divisions fought there (030.34)."
+  outcome: "Chinese victory; the Eighth Army falls back down the Chongchon"

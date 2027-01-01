@@ -1,0 +1,28 @@
+lnglat: [125.803, 39.972]
+name: "8th Cavalry at Unsan"
+date: "1–6 November 1950"
+result: "Chinese victory: the 8th Cavalry is broken and its 3rd Battalion destroyed"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations command"
+    color: usa
+    commanders: ["Frank Milburn"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Hobart Gay", "Raymond Palmer"]
+        strength: "The three battalions of the 8th Cavalry, and two of the 5th Cavalry to the south*"
+        casualties: "8th Cavalry: about 600 men, or over 800; 5th Cavalry: about 350; about one-fourth of the men of B Company, 70th Tank Battalion*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+        strength: "The 15th Regiment of the 1st Division*"
+  - name: "China"
+    color: china
+    commanders: ["Peng Dehuai", "Wu Xinquan"]
+    strength: "The 115th and 116th Divisions of the 39th Army*"

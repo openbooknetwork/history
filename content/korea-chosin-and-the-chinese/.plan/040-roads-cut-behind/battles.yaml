@@ -1,0 +1,138 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it. Four battles have a card alone. "US Marine
+# history" is Montross and Canzona, or Simmons where his name stands; "US Army history" is Mossman.
+- id: fox-hill-1950
+  page: fox-hill
+  phases: false
+  name: "Battle of Fox Hill"
+  date: "28 November – 2 December 1950"
+  site: "Fox Hill, Toktong Pass"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["William Barber", "Raymond Davis"]
+      strength: "240 officers and men in the company on the hill (US Marine history)"
+      strength_claims: ["040.2"]
+      casualties: "118 in the company: 26 killed, 3 missing and 89 wounded (US Marine history)"
+      casualties_claims: ["040.11"]
+      casualties_cover: ["Company F, 7th Marines"]
+      casualties_missing:
+        "1st Battalion, 7th Marines": "Montross and Canzona (gutenberg.org-cache-epub-65009-pg65009.txt.txt, lines 11913 to 11921) give 22 wounded men carried into the perimeter on 2 December, the regimental surgeon shot dead by a sniper, and two men who broke down under the strain and died before they could be evacuated. Simmons has the same. No claim of this section holds the figure, so it is not on the card. It is of the march over the mountains, with a company of the 3rd Battalion in the column, and not of the fight for the hill. The march is told in the next section, where claim 050.6 has the 22 wounded."
+    - name: "China"
+      family: china
+      commanders: ["Dai Kelin"]
+      strength: "About a company in the first attack, about three companies in the third night (US Marine history)"
+      strength_claims: ["040.3", "040.9"]
+      casualties: "About 450 dead in the first night, by an estimate of the marines (US Marine history); up to 500 by their guesses (Simmons)"
+      casualties_claims: ["040.5"]
+      casualties_missing:
+        "59th Division": "The figure is an American estimate of the dead of the first night alone. No Chinese count was found."
+  outcome: "The marines hold the hill until they are relieved"
+- id: hagaru-ri-1950
+  page: hagaru-ri
+  phases: false
+  name: "Battle of Hagaru-ri"
+  date: "28 November – 1 December 1950"
+  site: "Hagaru-ri"
+  sides:
+    - name: "United Nations command"
+      family: usa
+      commanders: []
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Thomas Ridge", "Reginald Myers"]
+          strength: "A marine battalion short of one company, and a mix of marine and army service units (US Army history)"
+          strength_claims: ["040.13"]
+          casualties: "315 in the battalion, 43 of them dead (US Marine history); 44 of 77 Americans in an engineer company on East Hill (US Army history)"
+          casualties_claims: ["040.23", "040.19"]
+          casualties_cover: ["3rd Battalion, 1st Marines", "Company D, 10th Engineer Battalion"]
+          casualties_missing:
+            "Service units of the marines and the army": "The US Marine history says that no full count exists, and that their losses were probably higher than those of the battalion."
+        - name: "South Korea"
+          family: south-korea
+          commanders: []
+          strength: "90 men with the engineer company on East Hill (US Marine history)"
+          strength_claims: ["040.14"]
+          casualties: "About 50, most of them missing (US Army history)"
+          casualties_claims: ["040.19"]
+          casualties_cover: ["South Koreans of the engineer company"]
+        - name: "Britain"
+          family: britain
+          commanders: ["Douglas Drysdale"]
+          casualties_missing:
+            "41 Independent Commando": "It helped on East Hill at daybreak on 1 December. No source read gives its losses there, apart from those on the road from Koto-ri."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "The 58th Division, with three regiments, and a regiment of the 59th (US Marine history)"
+      strength_claims: ["040.15", "040.24"]
+      casualties: "At least 1,500 dead in the two night battles; to 5 December about 3,300 in one regiment and about 1,750 in each of three others, by American estimates (US Marine history)"
+      casualties_claims: ["040.24"]
+      casualties_cover: ["58th Division", "176th Regiment, 59th Division"]
+  outcome: "The ring and the airstrip are held; the Chinese keep the crest of East Hill"
+- id: samso-ri-1950
+  page: samso-ri
+  phases: false
+  name: "Chinese block at Samso-ri"
+  date: "28 November – 1 December 1950"
+  site: "Samso-ri"
+  sides:
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Two regiments of the 113th Division (US Army history)"
+      strength_claims: ["040.32"]
+      casualties_missing:
+        "113th Division": "No file read gives the division's own losses."
+    - name: "United States"
+      family: usa
+      commanders: ["Hobart Gay"]
+      strength: "The 5th Cavalry, with one battalion in the attack (US Army history)"
+      strength_claims: ["040.30"]
+      casualties: "All but four men of the leading platoon (US Army history); over 3,000 men there and at Yongwon, by the Chinese claim (Liu Yuanyuan)"
+      casualties_claims: ["040.31", "040.36"]
+      casualties_missing:
+        "5th Cavalry": "No source read gives the regiment's losses at Samso-ri: one figure holds a platoon alone, and the Chinese claim counts all the United Nations troops at two places over four days."
+  outcome: "The Chinese hold the block"
+- id: task-force-drysdale-1950
+  page: hell-fire-valley
+  phases: false
+  name: "Task Force Drysdale"
+  date: "29 – 30 November 1950"
+  site: "Hell Fire Valley"
+  sides:
+    - name: "Task Force Drysdale"
+      family: britain
+      commanders: ["Douglas Drysdale"]
+      strength: "About 900 men and 29 tanks (US Marine history), or about 1,000 men (US Army history)"
+      strength_claims: ["040.42"]
+      casualties: "About 320: 162 killed or missing and 159 wounded (US Marine history)"
+      casualties_claims: ["040.51"]
+      casualties_cover: ["41 Independent Commando", "Company G, 1st Marines", "Company B, 31st Infantry", "Headquarters, truck and tank troops of the column"]
+      forces:
+        - name: "Britain"
+          family: britain
+          commanders: []
+          strength: "235 (US Marine history)"
+          strength_claims: ["040.42"]
+          casualties: "18 killed or missing and 43 wounded (US Marine history)"
+          casualties_claims: ["040.52"]
+        - name: "United States"
+          family: usa
+          commanders: ["John McLaughlin"]
+          strength: "205 marines in one company and 190 soldiers in another, with headquarters, truck and tank crews (US Marine history)"
+          strength_claims: ["040.42"]
+          casualties: "8 killed or missing and 40 wounded in the marine company, 100 and 19 in the army company (US Marine history)"
+          casualties_claims: ["040.52"]
+    - name: "China"
+      family: china
+      commanders: ["Chen Ting"]
+      strength: "Parts of the 58th and 60th Divisions (US Army history)"
+      strength_claims: ["040.44"]
+      casualties_missing:
+        "60th Division": "No source read gives its losses on the road."
+        "58th Division": "No source read gives the losses of its troops on this road."
+  outcome: "The column is cut: about 400 men get through"
+- id: kunu-ri-1950
+  page: road-from-kunu-ri
+  phases: true

@@ -9,6 +9,7 @@
     Chinese troops block the road north and south of Tokchon and trap a South Korean regiment in the town. Near noon
     the corps front folds, and by dark the Chinese hold the Tokchon area and have come south to Maengsan. Two roads
     into the rear of the Eighth Army lie open, one west to Kunu-ri and one by Pukchang-ni to Sunchon.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19"]
   markers: [tokchon, yongwon, maengsan, pukchang-ni]
   battles:
     - { id: tokchon-1950, phases: false }
@@ -21,9 +22,52 @@
     holds a front of fifteen miles across the Chongchon valley, twenty miles north of Kunu-ri. Its 9th Infantry stands
     on both sides of the river and its 38th Infantry to the east. The US 25th Division is on its left, astride the
     Kuryong river. Other Chinese armies are about to strike both divisions. The phase pages tell the fighting.
+  rests_on: ["030.1", "030.2", "030.3", "030.21", "030.22", "030.23", "030.24", "030.25", "030.50"]
   markers: [chongchon-valley, kujang-dong, somin-dong, kuryong-river, kunu-ri-25-november]
   battles:
     - { id: chongchon-1950, phases: true }
+- id: chongchon-the-first-night
+  title: "The Chongchon: The First Night"
+  date: "25 – 26 November 1950"
+  when: "1950-11-25"
+  until: "1950-11-26"
+  tells: >-
+    Between dark and midnight two Chinese regiments strike the US 9th Infantry, one on each side of the Chongchon, and a
+    third strikes the US 38th Infantry to the east. Some wade the cold river and reach the guns behind the front, then
+    gather on the hill the Americans call Chinaman's Hat. By day on 26 November the US 2nd Division patches its line. But
+    the South Korean corps on its right is gone, and by 18.00 the 38th Infantry has bent its line back on Somin-dong to
+    face north and east.
+  phase_of: chongchon-1950
+  markers: [chinamans-hat, kujang-dong, somin-dong]
+  battles: []
+- id: chongchon-pressed-from-two-sides
+  title: "The Chongchon: Pressed from Two Sides"
+  date: "26 – 27 November 1950"
+  when: "1950-11-26"
+  until: "1950-11-27"
+  tells: >-
+    After dark on 26 November the Chinese 40th Army comes off Chinaman's Hat and takes the command post of the US 23rd
+    Infantry, and a battalion of the 9th Infantry is pushed over the river. Through the night and the next day the 40th
+    Army attacks the US 38th Infantry from the north and the Chinese 38th Army from the east. At dusk on 27 November the
+    regiment holds a ring two miles across, midway between Somin-dong and Kujang-dong. In the west the US 25th Division
+    falls back four miles to Ipsok, and the South Korean 1st Division about five miles along the Taeryong.
+  phase_of: chongchon-1950
+  markers: [chinamans-hat-27-november, kujang-dong-27-november, somin-dong-27-november, ipsok-27-november]
+  battles: []
+- id: chongchon-back-down-the-valley
+  title: "The Chongchon: Back down the Valley"
+  date: "27 – 28 November 1950"
+  when: "1950-11-27"
+  until: "1950-11-28"
+  tells: >-
+    Around midnight on 27 November the Chinese attack again. Near dawn their 66th Army has Yongsan-dong, and a regiment of
+    the US 25th Division has to fight its way out through the village. In the valley the US 2nd Division is pressed from
+    both sides towards Kujang-dong. In the middle of the morning on 28 November General Walker orders a withdrawal. By
+    night the western corps holds a bridgehead over the Chongchon from Pakchon to opposite Pugwon. The 2nd Division has
+    come down the valley road to Pugwon and Kunu-ri, with the Chinese 40th Army close behind it.
+  phase_of: chongchon-1950
+  markers: [yongsan-dong-28-november, pakchon-28-november, kujang-dong-28-november, pugwon-28-november, kunu-ri-28-november]
+  battles: []
 - id: the-turks-at-wawon
   title: "The Turks at Wawon"
   date: "27 – 29 November 1950"
@@ -33,8 +77,10 @@
     In the west, the Turkish brigade under General Tahsin Yazıcı has been sent east from Kunu-ri to close the gap
     that the fall of Tokchon left. On 27 November its march is halted, and it takes up positions at Wawon, across the
     road to Kunu-ri. It fights the Chinese 38th Army there, falls back at dark on 28 November to Sinnim-ni, and is
-    surrounded in the night. The page ends before daylight on the 29th, with the Chinese close to Kunu-ri from the east.
-  markers: [wawon, sinnim-ni, kunu-ri-27-november, tokchon]
+    surrounded in the night. After daylight on the 29th its battalions come out to Kaechon, three miles farther west, and
+    the Chinese follow them towards Kunu-ri from the east.
+  rests_on: ["030.9", "030.14", "030.15", "030.20", "030.43", "030.51", "030.52", "030.53", "030.54", "030.55", "030.56", "030.57", "030.58", "030.59", "030.61"]
+  markers: [wawon, sinnim-ni, kunu-ri-27-november, tokchon-27-november]
   battles:
     - { id: wawon-1950, phases: false }
 - id: marines-at-yudam-ni
@@ -47,9 +93,39 @@
     Yudam-ni, at the end of one mountain road from Hagaru-ri. On the morning of 27 November they are to attack west, to
     help the Eighth Army beyond the mountains. Three Chinese divisions, the 59th, the 79th and the 89th, lie in the
     hills around them. The phase pages tell the fighting.
+  rests_on: ["030.63", "030.64", "030.65", "030.66", "030.67", "030.68", "030.69", "030.70", "030.85", "030.86", "030.91"]
   markers: [yudam-ni-november, chosin-reservoir-27-november, hagaru-ri-27-november, chongjin]
   battles:
     - { id: yudam-ni-1950, phases: true }
+- id: yudam-ni-road-west
+  title: "The Road West"
+  date: "27 November 1950"
+  when: "1950-11-27"
+  tells: >-
+    On the morning of 27 November the marines attack west from Yudam-ni. Company H of the 7th Marines takes Hill 1403 on
+    Northwest Ridge and meets no one. Company G takes Hill 1426 on Southwest Ridge and is then stopped. Between them the
+    2nd Battalion, 5th Marines, goes along the road and takes a spur of Northwest Ridge after air strikes. At 14.30 the
+    attack is broken off before tiers of Chinese trenches on Sakkat Mountain, after a gain of about a mile. At dusk the
+    marines dig in on the ridges round the village, with two battalions in the valley and two companies alone on the road
+    to Hagaru-ri.
+  phase_of: yudam-ni-1950
+  markers: []
+  battles: []
+- id: yudam-ni-night-on-the-ridges
+  title: "Night on the Ridges"
+  date: "27 – 30 November 1950"
+  when: "1950-11-27"
+  until: "1950-11-30"
+  tells: >-
+    From about 21.00 on 27 November the Chinese 89th Division attacks Northwest Ridge and the 79th attacks North Ridge.
+    Hill 1403 is lost, Hill 1282 is fought over until daybreak, and Hill 1240 ends in a stalemate. The 59th Division
+    comes round the south and cuts the road to Hagaru-ri. On 28 November the marines give up the attack west, draw back
+    to Southwest Ridge and bring in a company cut off on the road. A mixed battalion under Major Warren Morris fails to
+    open the road on the 29th. The Chinese do not attack in strength again, and on the evening of the 30th the order comes
+    to break out. The losses are known only by hill.
+  phase_of: yudam-ni-1950
+  markers: []
+  battles: []
 - id: east-of-the-reservoir
   title: "East of the Reservoir"
   date: "27 November 1950"
@@ -60,6 +136,40 @@
     infantry battalion and the guns about four miles south of it, at the Pungnyuri inlet. The tanks are farther south
     at Hudong-ni. MacLean means to attack north the next day, while the Chinese 80th Division comes down on his camps.
     The size of the force is in doubt: about 2,500 men, or 3,300. The phase pages tell the fighting.
+  rests_on: ["030.68", "030.91", "030.93", "030.94", "030.95", "030.96", "030.97", "030.98", "030.115"]
   markers: [faiths-battalion, pungnyuri-inlet, hudong-ni, hagaru-ri-27-november]
   battles:
     - { id: east-of-chosin-1950, phases: true }
+- id: the-night-east-of-the-reservoir
+  title: "The Night East of the Reservoir"
+  date: "27 – 28 November 1950"
+  when: "1950-11-27"
+  until: "1950-11-28"
+  tells: >-
+    About 22:00 Chinese patrols come up to the northern camp while Faith gives his officers the order for the morning.
+    Soon after midnight the Chinese 80th Division attacks it from the north and from the east, and takes a knob of high
+    ground between two companies. About 01:00 it breaks into the camp at the inlet from the east, overruns the command
+    post of the infantry battalion and the guns of a battery, and is stopped among the other battery. Both battalion
+    commanders there, Reilly and Embree, are badly wounded. In the same night the Chinese take the empty Hill 1221
+    north of Hudong-ni. At dawn both camps stand, and they are cut off from each other, from the tanks and from
+    Hagaru-ri.
+  phase_of: east-of-chosin-1950
+  markers: []
+  battles: []
+- id: the-road-back-to-hagaru-ri
+  title: "The Road Back to Hagaru-ri"
+  date: "28 November – 1 December 1950"
+  when: "1950-11-28"
+  until: "1950-12-01"
+  tells: >-
+    On 28 November the tanks from Hudong-ni are stopped at Hill 1221, and General Almond flies in and calls the Chinese
+    remnants fleeing north. After a second night of attacks Faith's battalion marches south before dawn on the 29th
+    and breaks through to the inlet. MacLean is hit on the ice and taken by the Chinese, and Faith leads what is left. On
+    the 30th the tanks are called back to Hagaru-ri, and that night more Chinese regiments attack. At 13:00 on
+    1 December Faith starts south with some 600 wounded in trucks. Napalm from an American aircraft falls on his leading
+    troops, a destroyed bridge holds the column for two hours, and he is mortally wounded breaking the roadblock under
+    Hill 1221. About 21:00 the column is wrecked at Hudong-ni. Survivors reach Hagaru-ri over the ice: a few more than
+    1,000 of about 2,500 by one count.
+  phase_of: east-of-chosin-1950
+  markers: []
+  battles: []

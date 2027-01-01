@@ -1,0 +1,261 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+breakout-from-yudam-ni:
+  bbox: [127.02, 40.34, 127.34, 40.53]
+  zones: [north-korea-1950, un-held-1950-12-01]
+  routes:
+    - id: marines-1950-over-toktong
+      family: usa
+      stations: ["Hill 1419", "Hill 1520", "Fox Hill", "Toktong Pass"]
+      passage: "Montross and Canzona, ch. XII, March of 1/7 Over the Mountains and The Ridgerunners of Toktong Pass (1 to 3 December 1950)"
+      basis: reconstruction
+      why: "Montross and Canzona give the start on Hill 1419 at 21.00 on 1 December, the fight on the eastern slope of Hill 1520, a ridge about 400 yards north of Fox Hill and the high ground over the pass. The line between them is inferred: it runs across country east of the road, and never on it."
+    - id: marines-1950-yudam-ni-road
+      family: usa
+      stations: ["Yudam-ni", "Toktong Pass", "Hagaru-ri"]
+      passage: "Montross and Canzona, ch. XII, Attack of 3/5 on 1–2 December to Entry into Hagaru Perimeter (1 to 4 December 1950)"
+      basis: sourced
+  markers:
+    yudam-ni-december:
+      name: Yudam-ni
+      what: "the village the two regiments give up on 1 December"
+      note: "The marines leave, 1 December"
+      holder: un-held
+      basis: sourced
+    hill-1520:
+      name: Hill 1520
+      what: "the mountain between the village and the pass: Davis's men take a position on its eastern slope in the night of 1 December, and the road column its western slope by noon on 2 December"
+      note: "Fought for from both sides, 1 to 2 December"
+      holder: north-korea
+      basis: reconstruction
+      why: "Montross and Canzona put it east of the road, which turns from south to east just beyond it, on the way from Hill 1419 to Hill 1653 north of Fox Hill. The place is inferred from these."
+    toktong-pass-december:
+      name: Toktong Pass
+      what: "where the battalion from the mountains and the column on the road meet, below Fox Hill"
+      note: "The two forces meet, 13.00 on 3 December"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    hagaru-ri-december:
+      name: Hagaru-ri
+      what: "the American base at the south end of the reservoir, where the column comes in. Two pages share it, so it has no note"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Fox Hill: "it stands over Toktong Pass, whose marker is beside it; the first route ends there"
+pyongyang-given-up:
+  bbox: [124.9, 38.45, 126.7, 39.35]
+  zones: [north-korea-1950, south-korea-1950, un-held-1950-12-05]
+  routes:
+    - id: eighth-army-1950-from-pyongyang
+      family: usa
+      stations: ["Pyongyang", "Kyomipo"]
+      passage: "Mossman, ch. VIII, The Eighth Army Leaves North Korea (3 to 5 December 1950)"
+      basis: reconstruction
+      why: "Mossman has the I Corps pass through Pyongyang on the main road south to the western part of a line that starts at Kyomipo on the lower bank of the Taedong. Where its units stood on that line he does not say, so the arrow ends on the line near Kyomipo."
+  markers:
+    pyongyang-december:
+      name: Pyongyang
+      what: "the North Korean capital, left burning on the morning of 5 December, with Chinese troops in it on the 6th"
+      note: "Left on 5 December, Chinese troops in it on the 6th"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    taedong-bridges:
+      name: the Taedong
+      what: "the last bridges at Pyongyang, blown up by the rearguard at about 7.30 on 5 December"
+      note: "The rearguard blows up the last bridges, 5 December"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    chinnampo:
+      name: Chinnampo
+      what: "the port down the river, where ships and sailing boats load from 2 to 5 December"
+      note: "The last three ships leave, evening of 5 December"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Kyomipo: "the end of the route, where the new line meets the river; nothing happens there on these days"
+    Koksan: "the eastern end of the line; the edge of the zone shows it"
+    Haeju: "a place of the next line, outside the frame"
+    Singye: "a place of the next line, for 8 December"
+    Ichon: "a place of the next line, outside the frame"
+hagaru-ri-to-koto-ri:
+  bbox: [127.12, 40.25, 127.44, 40.43]
+  zones: [north-korea-1950, un-held-1950-12-06]
+  routes:
+    - id: marines-1950-east-hill
+      family: usa
+      stations: ["Hagaru-ri", "East Hill"]
+      passage: "Montross and Canzona, ch. XIII, East Hill Retaken from Chinese (6 December 1950)"
+      basis: reconstruction
+      why: "Montross and Canzona have the battalion on the western slopes of East Hill, from where it attacks the Chinese on top. The line starts at the town and ends on the hill; its course up the slope is inferred."
+    - id: marines-1950-hagaru-ri-to-koto-ri
+      family: usa
+      stations: ["Hagaru-ri", "Hell Fire Valley", "Koto-ri"]
+      passage: "Montross and Canzona, ch. XIII, Attack of RCT-7 to the South and Advance of the Division Trains (6 to 7 December 1950)"
+      basis: sourced
+  markers:
+    hagaru-ri-december:
+      name: Hagaru-ri
+      what: "the American base the column leaves, given up shortly after noon on 7 December. Two pages share it, so it has no note"
+      holder: un-held
+      basis: sourced
+      rank: 2
+    east-hill-december:
+      name: East Hill
+      what: "the hill over the town and the road south, attacked on the morning of 6 December and fought for until near dawn on the 7th"
+      note: "Marines attack on 6 December and hold it overnight"
+      holder: contested
+      basis: sourced
+      rank: 1
+    hell-fire-valley-december:
+      name: Hell Fire Valley
+      what: "the valley on the road with the wrecks of 29 November, where a machine gun stops the column"
+      note: "A machine gun stops the column, 22.00 on 6 December"
+      holder: north-korea
+      basis: sourced
+    koto-ri-december:
+      name: Koto-ri
+      what: "the next American base down the road, where all are in before midnight on 7 December. Two pages share it, so it has no note"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Funchilin Pass: "where the relieved Chinese division goes, south of the frame; the next page marks it"
+funchilin-pass:
+  bbox: [127.14, 40.13, 127.46, 40.32]
+  zones: [north-korea-1950, un-held-1950-12-08]
+  routes:
+    - id: marines-1950-hill-1081
+      family: usa
+      stations: ["Chinhung-ni", "Hill 1081"]
+      passage: "Montross and Canzona, ch. XIV, Battle of 1/1 in the Snowstorm and Marine Operations of 9 and 10 December (8 to 9 December 1950)"
+      basis: reconstruction
+      why: "Montross and Canzona have the battalion march up the road from Chinhung-ni by night and climb Hill 1081 from its south-western nose. The line up the slope is inferred."
+    - id: marines-1950-koto-ri-to-the-plain
+      family: usa
+      stations: ["Koto-ri", "Funchilin Pass", "Chinhung-ni", "Sudong", "Hamhung"]
+      passage: "Montross and Canzona, ch. XIV, Advance of RCT-7 and RCT-5 to Completion of Division Breakout; Mossman, ch. VII (8 to 11 December 1950)"
+      basis: sourced
+  markers:
+    koto-ri-december:
+      name: Koto-ri
+      what: "the northern end of the attack, where some 14,000 men gathered. Two pages share it, so it has no note"
+      holder: un-held
+      basis: sourced
+    funchilin-bridge:
+      name: Funchilin Pass
+      what: "the gap in the road three and a half miles south of Koto-ri, over the pipes to a power station, and the bridge laid across it"
+      note: "A bridge dropped by parachute is laid, 9 December"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    hill-1081:
+      name: Hill 1081
+      what: "the height that commands the pass, held by the Chinese 60th Division and taken by the marines from the south"
+      note: "Marines take the top, about 15.00 on 9 December"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    chinhung-ni-december:
+      name: Chinhung-ni
+      what: "the village at the foot of the pass, from where the southern attack starts"
+      note: "The last of the division leaves it, 11 December"
+      holder: un-held
+      basis: sourced
+  unmarked:
+    Hagaru-ri: "named for where the march to the coast began; the page before marks it"
+    Sudong: "the village of the last fight, on the route south of Chinhung-ni and below the frame"
+    Hamhung: "the town in the plain where the route ends, south-east of the frame"
+    Hungnam: "the port beyond Hamhung, outside the frame"
+the-line-at-hungnam:
+  bbox: [126.9, 38.95, 129.7, 40.9]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-12-11]
+  routes:
+    - id: south-korean-3rd-division-1950-from-songjin
+      family: south-korea
+      stations: ["Songjin", "Busan"]
+      passage: "Mossman, ch. VIII, The X Corps Evacuates Hungnam (9 to 10 December 1950)"
+      basis: reconstruction
+      why: "Mossman has most of the troops taken off at Songjin go on to Busan, and some landed at Hungnam. He gives the two ports and no course, so the line keeps well out to sea."
+    - id: x-corps-1950-hungnam-to-busan
+      family: usa
+      stations: ["Hungnam", "Busan"]
+      passage: "Montross and Canzona, ch. XV, Embarkation of 1st Marine Division; Mossman, ch. VIII, The Outloading (15 to 24 December 1950)"
+      basis: reconstruction
+      why: "The histories have the American divisions sail from Hungnam to Busan and ports near it. They give no course, so the line keeps along the coast at sea."
+    - id: south-korean-i-corps-1950-to-samcheok
+      family: south-korea
+      stations: ["Hungnam", "Samcheok"]
+      passage: "Mossman, ch. VIII, The Outloading (17 to 20 December 1950)"
+      basis: reconstruction
+      why: "Mossman gives the two ends, with the landing at a small port just north of Samcheok. The course at sea is inferred."
+  markers:
+    wonsan-december:
+      name: Wonsan
+      what: "the port to the south, emptied by sea from 2 to 10 December; by a Chinese account the North Koreans are back in it on the 9th"
+      note: "Emptied by sea, 2 to 10 December"
+      holder: north-korea
+      basis: sourced
+    songjin:
+      name: Songjin
+      what: "the port up the coast where the South Korean 3rd Division is taken off"
+      note: "South Korean troops taken off by 9 or 10 December"
+      holder: north-korea
+      basis: sourced
+    hungnam-december:
+      name: Hungnam
+      what: "the port X Corps leaves by, inside lines that draw in to about a mile from the town"
+      note: "X Corps loads from 11 December"
+      holder: un-held
+      basis: sourced
+      rank: 2
+    yonpo-airfield:
+      name: Yonpo airfield
+      what: "the airfield south-west of the port, from where planes lift out 3,600 troops"
+      note: "Troops flown out until 17 December"
+      holder: un-held
+      basis: sourced
+      rank: 1
+  unmarked:
+    Korea: "the whole country, in the name South Korea"
+    the Yalu: "named for where the US 7th Division came back from, north of the frame"
+    Samcheok: "the end of a route, far south of the frame"
+    Hamhung: "eight miles inland of Hungnam and under its icon at this width"
+the-last-ships:
+  bbox: [126.4, 34.5, 130.4, 40.3]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-12-23]
+  routes:
+    - id: refugees-1950-hungnam-to-geoje
+      family: civilians
+      stations: ["Hungnam", "Busan", "Geoje island"]
+      passage: "Briscoe, The Refugee Evacuation from Hungnam, the voyage of the Meredith Victory (to 24 December 1950)"
+      basis: reconstruction
+      why: "Briscoe gives the three places of the voyage of the Meredith Victory and its length, about 450 sea miles to Busan, and no course. The line keeps at sea along the coast."
+  markers:
+    hungnam-port:
+      name: Hungnam
+      what: "where the last troops and civilians go aboard and the port is blown up behind them"
+      note: "The port is blown up as the last ships leave, 24 December"
+      holder: un-held
+      basis: sourced
+      rank: 2
+    sohojin:
+      name: Sohojin
+      what: "the suburb south-east of Hungnam where refugees are screened, fed and gathered until ships have room"
+      note: "Refugees wait here for ships"
+      holder: un-held
+      basis: sourced
+      rank: 1
+    busan-december:
+      name: Busan
+      what: "the southern port so full that the Meredith Victory is sent on to Geoje island"
+      note: "The Meredith Victory is sent on, 24 December"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Korea: "the whole country, named in passing"
+    the 38th parallel: "a line the map draws as the border of the zones"
+    Seoul: "named for where Walker died, with no event of the evacuation"
+    Geoje island: "the end of the route, a short way from Busan, whose note tells the sending on"
+    Hamhung: "where the last refugee train left from, a few miles inland of Hungnam"
+    the Imjin: "the river of the next story, named in the last sentence"

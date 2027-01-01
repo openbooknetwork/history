@@ -1,0 +1,20 @@
+lnglat: [125.8964, 40.1092]
+name: "Battle of Onjong"
+date: "25–30 October 1950"
+result: "Chinese victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Onjong
+default_language: en
+images: [chinese-volunteers-attack-1950]
+families:
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "China"
+    color: china
+    commanders: ["Peng Dehuai", "Wen Yucheng"]
+    strength: "The 40th Army, of three divisions*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Yu Jae-hung", "Lim Bu-taik"]
+    strength: "About 3,100 men in the 2nd Regiment and 3,552 in the 7th, with the 10th and 19th Regiments*"
+    casualties: "Of 3,552 men of the 7th Regiment about 875 escaped; of about 3,100 of the 2nd Regiment about 2,700*"

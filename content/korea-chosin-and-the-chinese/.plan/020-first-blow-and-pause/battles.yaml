@@ -1,0 +1,126 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: unsan-1950
+  page: unsan-surrounded
+  phases: true
+- id: sudong-1950
+  page: sudong
+  phases: false
+  name: "Battle of Sudong"
+  date: "3–7 November 1950"
+  site: "Sudong and the foot of Funchilin Pass"
+  sides:
+    - name: "US 7th Marines"
+      family: usa
+      commanders: ["Homer Litzenberg"]
+      casualties: "46 killed, 262 wounded and 6 missing in the regiment, 2 to 7 November (Appleman); 61 killed, 9 dead of wounds, 162 wounded and 1 missing in the whole 1st Marine Division, 2 to 4 November (Simmons)"
+      casualties_claims: ["020.53"]
+      casualties_cover: ["US 7th Marines"]
+    - name: "China and North Korea"
+      family: china
+      commanders: []
+      forces:
+        - name: "Chinese 124th Division"
+          family: china
+          commanders: []
+          strength: "Three regiments, the 370th, 371st and 372nd (Montross and Canzona)"
+          strength_claims: ["020.46"]
+          casualties: "By American count, about 700 killed on 3 November (Appleman), or 662 dead in one battalion's zone (Montross and Canzona)"
+          casualties_claims: ["020.54"]
+          casualties_missing:
+            Chinese 124th Division: "The American counts hold one day, one battalion's zone or one regiment. None holds the whole division from 3 to 7 November, and no Chinese count was read."
+        - name: "North Korean 344th Tank Regiment"
+          family: north-korea
+          commanders: []
+          strength: "Five tanks on 2 November (Montross and Canzona)"
+          strength_claims: ["020.46"]
+          casualties: "Its last four tanks, on 4 November (Appleman)"
+          casualties_claims: ["020.50"]
+          casualties_missing:
+            North Korean 344th Tank Regiment: "The sources count its tanks and not its men."
+  outcome: "American victory: the Chinese are gone on the morning of 7 November"
+- id: chongchon-bridgehead-1950
+  page: chongchon-bridgehead
+  phases: false
+  name: "Chongchon Bridgehead"
+  date: "3–6 November 1950"
+  site: "Hill 123, Hill 622 and Kunu-ri, on the Chongchon"
+  sides:
+    - name: "United States and South Korea"
+      family: usa
+      commanders: ["Walton Walker"]
+      forces:
+        - name: "US 24th Division"
+          family: usa
+          commanders: []
+          casualties_missing:
+            US 24th Division: "No file read gives the losses of its 19th and 21st Infantry north of the river, or of its 5th Regimental Combat Team at Kunu-ri."
+        - name: "South Korean 7th Division"
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 7th Division: "No file read gives its losses on Hill 622."
+    - name: "China and North Korea"
+      family: china
+      commanders: []
+      casualties: "By American count, 474 dead near Hill 123 and more than 100 before the 3rd Battalion of the 19th Infantry, of both armies (Appleman)"
+      casualties_claims: ["020.67"]
+      casualties_missing:
+        Chinese and North Korean regiments north of the river: "The count holds the dead found before two American battalions, and not the whole loss."
+      forces:
+        - name: "China"
+          family: china
+          commanders: []
+          strength: "About a division against Hill 622 (Appleman)"
+          strength_claims: ["020.61"]
+          casualties_missing:
+            Chinese 38th Army: "No file read gives the losses of its troops at Hill 622."
+            Chinese 119th Division: "One regiment fought at the bridgehead. The dead counted near Hill 123 are not told apart by unit."
+            Chinese 120th Division: "One regiment fought at the bridgehead. The dead counted near Hill 123 are not told apart by unit."
+        - name: "North Korea"
+          family: north-korea
+          commanders: []
+          strength: "One regiment, as prisoners said (Appleman)"
+          strength_claims: ["020.66"]
+          casualties_missing:
+            North Korean regiment at the bridgehead: "The dead counted near Hill 123 are not told apart by army."
+  outcome: "The bridgehead and Kunu-ri are held, and the Chinese break off on 6 November"
+- id: pakchon-1950
+  page: pakchon
+  phases: false
+  name: "Battle of Pakchon"
+  date: "5–6 November 1950"
+  site: "The road south of Pakchon"
+  sides:
+    - name: "British Commonwealth brigade and American guns"
+      family: britain
+      commanders: ["Basil Coad"]
+      forces:
+        - name: "Britain"
+          family: britain
+          commanders: []
+          casualties_missing:
+            Argylls: "No claim gives their losses alone. The Wikipedia article has a total for the whole brigade, most of it Australian."
+            Middlesex Battalion: "No claim gives its losses alone."
+        - name: "Australia"
+          family: britain
+          commanders: ["Floyd Walsh"]
+          casualties: "12 killed and 64 wounded (Appleman), or 12 killed and 70 wounded (Australian War Memorial)"
+          casualties_claims: ["020.80", "020.81"]
+          casualties_cover: ["Australian 3rd Battalion"]
+        - name: "United States"
+          family: usa
+          commanders: []
+          casualties: "2 killed and 18 wounded in Battery C, and 17 wounded in the rest of the battalion (Appleman)"
+          casualties_claims: ["020.82"]
+          casualties_cover: ["US 61st Field Artillery Battalion"]
+          casualties_missing:
+            American tanks at Pakchon: "The files read have tanks beside the Argylls and the Australians, and give neither their unit nor a loss."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "About a division passes round the town, by air reports (Appleman)"
+      strength_claims: ["020.78"]
+      casualties: "By a British estimate, 300 by ground fighting and 600 to 1,000 from the air (Appleman)"
+      casualties_claims: ["020.83"]
+      casualties_cover: ["Chinese 117th Division"]
+  outcome: "The brigade gets away to the south, and the Chinese withdraw in the night"

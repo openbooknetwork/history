@@ -1,0 +1,9 @@
+asks:
+  - line: "N3 Hill 1236"
+    to: names
+    file: names.yaml
+    entry: "`places`, which has no Hill 1236"
+    says: "The claim 040.44 gives Hill 1236 as the name of the hill the US marines took on the road from Koto-ri, and the rule on hills in names.yaml writes it with its capital. No entry of `places` has the name, so the marker `hill-1236` of the page `hell-fire-valley` has no form to stand in."
+    answer:
+      ruling: changed
+      reason: "`places` now has the entry Hill 1236, from the claim 040.44. The marker `hill-1236` keeps the name `Hill 1236` as it is written."

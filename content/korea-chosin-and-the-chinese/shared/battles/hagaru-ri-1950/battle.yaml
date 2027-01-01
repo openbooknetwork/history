@@ -1,0 +1,34 @@
+lnglat: [127.25, 40.381]
+name: "Battle of Hagaru-ri"
+date: "28 November – 1 December 1950"
+result: "The ring and the airstrip are held; the Chinese keep the crest of East Hill"
+source: "https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations command"
+    color: usa
+    commanders: []
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Thomas Ridge", "Reginald Myers"]
+        strength: "A marine battalion short of one company, and a mix of marine and army service units*"
+        casualties: "315 in the battalion, 43 of them dead; 44 of 77 Americans in an engineer company on East Hill*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+        strength: "90 men with the engineer company on East Hill*"
+        casualties: "About 50, most of them missing*"
+      - name: "Britain"
+        color: britain
+        commanders: ["Douglas Drysdale"]
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "The 58th Division, with three regiments, and a regiment of the 59th*"
+    casualties: "At least 1,500 dead in the two night battles; to 5 December about 3,300 in one regiment and about 1,750 in each of three others, by American estimates*"

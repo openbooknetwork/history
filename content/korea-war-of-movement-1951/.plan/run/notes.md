@@ -1,0 +1,1 @@
+- fetch-references: the fetcher's Python does not verify home.army.mil (missing issuer certificate), while curl with the system's trust store does; the overseer saved Landry.pdf with curl, verification on, and harita sources then made its text.

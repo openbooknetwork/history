@@ -63,10 +63,10 @@ PLANNER = "zone-planner"
 # M9: on a grid this fine over the smaller zone's box, the blind shapes of the South story overlap in no pair, and
 # shapes pushed outward by 0.01 degree overlap in some by more than this share (the spec's tests 6 and 8).
 APART, MOST_SHARED = 100, 0.01
-# The divisions and brigades a text names by number, "the 2nd and 24th Infantry Divisions" both of them.
+# The divisions and brigades a text names by number, "the 2nd and 24th Infantry Divisions" both of them. What stands
+# between is any words with a capital: each army has kinds of its own, "4th Panzer Division", "2nd U.S. Division".
 DIVISIONS = re.compile(
-    r"\b(\d+(?:st|nd|rd|th)(?:(?:, | and )\d+(?:st|nd|rd|th))*) "
-    r"(?:(?:Infantry|Cavalry|Armou?red|Marine|Provisional|Airborne|Tank) )*(Division|Brigade)s?\b"
+    r"\b(\d+(?:st|nd|rd|th)(?:(?:, and |, | and )\d+(?:st|nd|rd|th))*) (?:[A-Z][\w.]* ){0,3}(Division|Brigade)s?\b"
 )
 
 
@@ -883,7 +883,7 @@ def divisions(text):
     return [
         f"{number} {found[2]}"
         for found in DIVISIONS.finditer(text)
-        for number in found[1].replace(" and ", ", ").split(", ")
+        for number in re.findall(r"\d+\w+", found[1])
     ]
 
 

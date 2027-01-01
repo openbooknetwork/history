@@ -28,7 +28,7 @@ from story.forms.files import (
 )
 from story.forms.rough import Rough, closed
 from story.rules import plan as plan_rules
-from story.rules.plan import wikipedia_alone
+from story.rules.plan import divisions, wikipedia_alone
 from story.shapes import Shapes
 from tests.new_form_story import BATTLE as FOUGHT
 from tests.new_form_story import NO_PHASES, build, card_alone, dump, island, marked, unplanned, zone
@@ -2930,6 +2930,16 @@ def test_the_divisions_a_card_alone_leaves_out_are_a_note(tmp_path):
     some = {**MISSING, "German 24th Infantry Division": "No count.", "2nd Brigade": "No count."}
     assert notes("some", put(*LAKES, 0, "casualties_missing", some)) == (said.format("1st Division"),)
     assert notes("none", put(*LAKES, 0, "casualties_missing", {**some, "1st Division": "No count."})) == ()
+
+
+@pytest.mark.parametrize("text, named", [
+    ("the 2nd, 24th, and 25th Infantry Divisions", ["2nd Division", "24th Division", "25th Division"]),
+    ("the 4th Panzer and the 13th Guards Rifle Division's men", ["13th Division"]),
+    ("the 2nd U.S. Division and the 1st Provisional Marine Brigade", ["2nd Division", "1st Brigade"]),
+    ("the 5th Regiment held, and the Division left", []),
+])
+def test_a_division_of_any_army_is_read_by_its_number(text, named):
+    assert divisions(text) == named
 
 
 def test_a_story_planned_before_s10_gets_no_line_and_no_note_of_it(tmp_path):

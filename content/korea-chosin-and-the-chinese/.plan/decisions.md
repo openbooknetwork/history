@@ -11,3 +11,4 @@
 - ruling: the brief is agreed in the owner's place, with 40 pages of at most 50, 13 of them phase pages.
 - step final-brief: done, 2027-01-01. The brief is settled and agreed, and `rules.md` is written.
 - left to do: the workflows `pre-plan`, `plan` and `build`.
+- session outline-20270101T192436-18d0f454: ended. All 12 tasks of `outline` were completed already.

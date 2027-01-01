@@ -54,7 +54,7 @@
   when: "1950-09-16"
   until: "1950-09-19"
   tells: "One day after the landing the Eighth Army attacks out of the perimeter, where the first fifteen days of September have cost the Americans more men than any other fifteen days of the war. The American 5th Regimental Combat Team fights north along the Nakdong towards Waegwan against the North Korean 3rd Division. It wins most of Hill 268 on 18 September and the rest on the 19th, and enters Waegwan that afternoon. The North Korean division breaks apart and flees across the river. Farther south, patrols of the American 2nd Division cross the Nakdong on the 18th west of Changnyeong, find the far bank clear, and a battalion follows them the same day."
-  rests_on: ["010.3", "010.12", "010.13", "010.61", "010.62", "010.63", "010.64", "010.65", "010.66", "010.67", "010.68", "010.69", "010.70", "010.73", "010.74", "010.75", "010.91", "010.92"]
+  rests_on: ["010.3", "010.12", "010.13", "010.61", "010.62", "010.63", "010.64", "010.65", "010.66", "010.67", "010.68", "010.69", "010.70", "010.73", "010.74", "010.75", "010.91", "010.92", "010.95"]
   markers: [waegwan-breakout, hill-268-breakout, hill-121, daegu-breakout, changnyeong-breakout, hill-308]
   battles: [{ id: waegwan-1950, phases: false }]
 - id: gimpo-airfield
@@ -63,6 +63,6 @@
   when: "1950-09-17"
   until: "1950-09-18"
   tells: "At dawn six North Korean tanks with infantry come down the Seoul road and are destroyed near Ascom City within minutes. The American 5th Marines turn north-east to Gimpo airfield, reach its southern edge by six in the evening and dig in on the southern part of the runway. In the night a few hundred North Koreans attack in several places and are beaten off, and by ten in the morning of the 18th the airfield is secure. The American 1st Marines follow the main road towards Yeongdeungpo, and stubborn North Korean troops slow them before Sosa."
-  rests_on: ["010.59", "010.77", "010.78", "010.79", "010.80", "010.81", "010.82", "010.83", "010.84", "010.85", "010.86", "010.87", "010.88", "010.89", "010.90", "010.94"]
+  rests_on: ["010.59", "010.77", "010.78", "010.79", "010.80", "010.81", "010.82", "010.83", "010.84", "010.85", "010.86", "010.87", "010.88", "010.89", "010.90", "010.94", "010.96", "010.97", "010.98"]
   markers: [gimpo-airfield, ascom-city, inchon-beachhead, sosa, yeongdeungpo-ahead, seoul-ahead]
   battles: [{ id: gimpo-1950, phases: false }]

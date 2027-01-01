@@ -87,3 +87,9 @@
 - 2027-01-01 a fault of the process, met a second time: a fact checker finds a loss that no claim holds, and no task asks
   the researcher for it, so the overseer adds the claim through a declined failure, as with 020.111. Proposed: a failure
   of `check-plan` that needs a claim goes to the researcher of the section.
+- 2027-01-01 the overseer added a rule to `rules.md`: no text uses the six dropped claims — they still stand in
+  `research/` with no mark, and a writer reads that file.
+- steps research, names, map-design, rough-zones, plans and plan-check: done, 2027-01-01: the claims, the names, the map
+  design, the rough zones, five section plans and three battle plans, each with a passed review. session
+  plan-20270101T193306-fb9430ab: ended. Cost so far: 151.94 usd, without two agents that were cut off. `story.yaml` is a
+  draft. Left to do: `build`, with `--images later`.

@@ -91,7 +91,7 @@ lines:
   east-coast-north-3:
     basis: "The east coast from the 38th parallel to the mouth of the Tumen."
     sure: fair
-    points: [[127.5943, 39.1803], [127.62, 39.17], [127.95, 39.04], [128.38, 38.62], [128.63, 38.2], [128.651, 38.17]]
+    points: [[127.5943, 39.1803], [127.62, 39.17], [127.95, 39.04], [128.0811, 38.912]]
   east-coast-north-4:
     basis: "The east coast from the 38th parallel to the mouth of the Tumen."
     sure: fair
@@ -915,7 +915,7 @@ lines:
   taeryong-27-october-2:
     basis: "The ground to about three miles west of the Taeryong, where the Middlesex fought on 27 October."
     sure: guess
-    points: [[125.5048, 39.6319], [125.495, 39.72], [125.53, 39.76], [125.5613, 39.7725]]
+    points: [[125.5048, 39.6319], [125.495, 39.72], [125.53, 39.76]]
   taeryong-27-october-3:
     basis: "The ground to about three miles west of the Taeryong, where the Middlesex fought on 27 October."
     sure: guess
@@ -947,11 +947,11 @@ lines:
   ridges-before-chongju:
     basis: "The ground from the Taeryong to the ridges on the east bank of the Talchon before Chongju."
     sure: guess
-    points: [[125.2614, 39.5448], [125.245, 39.63], [125.245, 39.7], [125.3, 39.735], [125.5, 39.76], [125.56, 39.775], [125.5613, 39.7725]]
+    points: [[125.2614, 39.5448], [125.245, 39.63], [125.245, 39.7], [125.3, 39.735], [125.5, 39.76]]
   road-iwon-pungsan:
-    basis: "The first part of the road from Iwon toward Pungsan, as far as it was held on 29 October by inference."
+    basis: "The road from Iwon by Cho-ri to a point short of Pungsan, held on 28 and 29 October. Its width and where it ends are inferred."
     sure: guess
-    points: [[128.2921, 40.2955], [128.252, 40.4091], [128.1924, 40.5482], [128.2476, 40.5718], [128.308, 40.4309], [128.3475, 40.319]]
+    points: [[128.2921, 40.2955], [128.252, 40.4091], [128.19, 40.55], [128.145, 40.69], [128.2, 40.705], [128.2476, 40.5718], [128.308, 40.4309], [128.3475, 40.319]]
   front-12-november-1:
     basis: "The front of 12 November: the Chongchon with a shallow bridgehead north of Anju, Kunu-ri and Tokchon, north of Hamhung, the road by Pungsan to the Ungi, and the coast by Kilchu to the Orang. Between these places it is inferred."
     sure: guess
@@ -1092,11 +1092,39 @@ lines:
     basis: "No border: a cut from coast to coast, so that the land round the pockets of Cheorwon and Hwacheon closes in two loops."
     sure: sure
     points: [[128.0067, 38.17], [128.651, 38.17]]
+  east-coast-north-9:
+    basis: "The east coast from the 38th parallel to the mouth of the Tumen."
+    sure: fair
+    points: [[128.0811, 38.912], [128.1261, 38.868]]
+  east-coast-north-10:
+    basis: "The east coast from the 38th parallel to the mouth of the Tumen."
+    sure: fair
+    points: [[128.1261, 38.868], [128.38, 38.62], [128.63, 38.2], [128.651, 38.17]]
+  tongchon-left-out:
+    basis: "The ground close round Tongchon, south of Kojo and of the marines' hills, where northern troops were from 27 to 29 October. Its outline, and that it reaches the beach, are inferred."
+    sure: guess
+    points: [[128.0811, 38.912], [128.0, 38.912], [127.93, 38.914], [127.885, 38.91], [127.865, 38.893], [127.88, 38.874], [127.93, 38.866], [128.0, 38.866], [128.1261, 38.868]]
+  taeryong-27-october-4:
+    basis: "The ground to about three miles west of the Taeryong, where the Middlesex fought on 27 October."
+    sure: guess
+    points: [[125.53, 39.76], [125.5613, 39.7725]]
+  taechon-road-east-1:
+    basis: "The east side of the ground of the 5th Regimental Combat Team above Pakchon, toward Taechon, on 28 and 29 October. It is inferred."
+    sure: guess
+    points: [[125.595, 39.7688], [125.587, 39.798], [125.57, 39.825]]
+  taechon-road-28-october:
+    basis: "The first ground of the 5th Regimental Combat Team beyond the Taeryong above Pakchon on 28 October, well short of Taechon. Its depth is inferred."
+    sure: guess
+    points: [[125.57, 39.825], [125.535, 39.835], [125.498, 39.82], [125.502, 39.785], [125.53, 39.76]]
+  taechon-29-october:
+    basis: "The ground from Pakchon north to Taechon and the town itself, on the evening of 29 October. Its outline is inferred."
+    sure: guess
+    points: [[125.57, 39.825], [125.56, 39.88], [125.545, 39.935], [125.505, 39.955], [125.455, 39.95], [125.435, 39.915], [125.45, 39.86], [125.48, 39.8], [125.5, 39.76]]
 zones:
   north-korea-1950:
     design: "644f46d3"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-north-4, west-coast-north-5, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-5, east-coast-north-6, east-coast-north-7, east-coast-north-8, tumen, yalu-1, yalu-2, yalu-3, yalu-4]
+      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-north-4, west-coast-north-5, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-4, east-coast-north-5, east-coast-north-6, east-coast-north-7, east-coast-north-8, tumen, yalu-1, yalu-2, yalu-3, yalu-4]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1226,7 +1254,7 @@ zones:
   south-korea-1950-10-09:
     design: "fa585962"
     parts:
-      - [west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-3, east-coast-north-6, front-9-october-1, front-9-october-2, front-9-october-3, front-9-october-4, front-9-october-5, front-9-october-6, front-9-october-7, front-9-october-8, front-9-october-9, front-9-october-10, front-9-october-11]
+      - [west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-9-october-1, front-9-october-2, front-9-october-3, front-9-october-4, front-9-october-5, front-9-october-6, front-9-october-7, front-9-october-8, front-9-october-9, front-9-october-10, front-9-october-11]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1235,7 +1263,7 @@ zones:
   south-korea-1950-10-11:
     design: "cae9e9fa"
     parts:
-      - [west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-2, east-coast-north-3, east-coast-north-6, front-9-october-1, front-9-october-3, front-9-october-4, front-9-october-6, front-9-october-7, front-9-october-9, front-cheorwon-wonsan-1, front-cheorwon-wonsan-2, front-cheorwon-wonsan-3, front-cheorwon-wonsan-4, paekchon-1, paekchon-2, paekchon-3, road-kaesong-north-11-october-1, road-kaesong-north-11-october-2, road-kaesong-north-11-october-3, road-kaesong-north-11-october-5, front-before-the-ridge-1, front-before-the-ridge-2]
+      - [west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-9-october-1, front-9-october-3, front-9-october-4, front-9-october-6, front-9-october-7, front-9-october-9, front-cheorwon-wonsan-1, front-cheorwon-wonsan-2, front-cheorwon-wonsan-3, front-cheorwon-wonsan-4, paekchon-1, paekchon-2, paekchon-3, road-kaesong-north-11-october-1, road-kaesong-north-11-october-2, road-kaesong-north-11-october-3, road-kaesong-north-11-october-5, front-before-the-ridge-1, front-before-the-ridge-2]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1244,7 +1272,7 @@ zones:
   south-korea-1950-10-13:
     design: "41888964"
     parts:
-      - [west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-2, east-coast-north-3, east-coast-north-6, front-9-october-1, front-9-october-3, front-9-october-6, front-9-october-9, front-cheorwon-wonsan-1, front-cheorwon-wonsan-2, front-cheorwon-wonsan-3, front-cheorwon-wonsan-4, paekchon-1, paekchon-3, road-kaesong-north-11-october-1, road-kaesong-north-11-october-4, road-kaesong-north-11-october-5, front-before-the-ridge-2, front-east-of-kumchon-1, front-east-of-kumchon-2, front-east-of-kumchon-3, road-kaesong-north-13-october, road-paekchon-hanpo-ri-1, road-paekchon-hanpo-ri-2, road-paekchon-hanpo-ri-3]
+      - [west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-9-october-1, front-9-october-3, front-9-october-6, front-9-october-9, front-cheorwon-wonsan-1, front-cheorwon-wonsan-2, front-cheorwon-wonsan-3, front-cheorwon-wonsan-4, paekchon-1, paekchon-3, road-kaesong-north-11-october-1, road-kaesong-north-11-october-4, road-kaesong-north-11-october-5, front-before-the-ridge-2, front-east-of-kumchon-1, front-east-of-kumchon-2, front-east-of-kumchon-3, road-kaesong-north-13-october, road-paekchon-hanpo-ri-1, road-paekchon-hanpo-ri-2, road-paekchon-hanpo-ri-3]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1253,7 +1281,7 @@ zones:
   south-korea-1950-10-17:
     design: "20aa3f47"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-6, front-17-october-1, front-17-october-2, front-17-october-3, front-17-october-4]
+      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-17-october-1, front-17-october-2, front-17-october-3, front-17-october-4]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1262,7 +1290,7 @@ zones:
   south-korea-1950-10-19:
     design: "eed5fb94"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-6, front-17-october-1, front-17-october-3, front-17-october-4, front-pyongyang-19-october-1, front-pyongyang-19-october-2]
+      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-17-october-1, front-17-october-3, front-17-october-4, front-pyongyang-19-october-1, front-pyongyang-19-october-2]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1271,7 +1299,7 @@ zones:
   south-korea-1950-10-20:
     design: "7614c7b9"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-6, front-17-october-1, front-17-october-4, front-pyongyang-19-october-1, front-sunchon-1, front-sunchon-2, front-sunchon-3, front-sunchon-4, front-sunchon-5]
+      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-17-october-1, front-17-october-4, front-pyongyang-19-october-1, front-sunchon-1, front-sunchon-2, front-sunchon-3, front-sunchon-4, front-sunchon-5]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1281,7 +1309,7 @@ zones:
   south-korea-1950-10-21:
     design: "5ee1d74d"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-6, front-17-october-1, front-17-october-4, front-pyongyang-19-october-1, front-sunchon-1, front-sunchon-3, front-sunchon-5, road-pyongyang-yongyu, myongucham]
+      - [west-coast-north-1, west-coast-north-2, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-6, front-17-october-1, front-17-october-4, front-pyongyang-19-october-1, front-sunchon-1, front-sunchon-3, front-sunchon-5, road-pyongyang-yongyu, myongucham]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1291,7 +1319,7 @@ zones:
   south-korea-1950-10-25:
     design: "f5d943f7"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-4, front-25-october-5, front-25-october-6, front-25-october-7, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, front-25-october-14, road-onjong-kojang-1, road-onjong-kojang-2, road-onjong-kojang-3, road-onjong-kojang-4, road-onjong-kojang-5]
+      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-4, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-4, front-25-october-5, front-25-october-6, front-25-october-7, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, front-25-october-14, road-onjong-kojang-1, road-onjong-kojang-2, road-onjong-kojang-3, road-onjong-kojang-4, road-onjong-kojang-5]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1300,7 +1328,7 @@ zones:
   south-korea-1950-10-26:
     design: "e02a2ed6"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-4, front-25-october-7, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, front-25-october-14, onjong-lost-2, taeryong-26-october-1, taeryong-26-october-2]
+      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-4, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-4, front-25-october-7, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, front-25-october-14, onjong-lost-2, taeryong-26-october-1, taeryong-26-october-2]
       - [jeju]
       - [geoje]
       - [yalu-2, road-onjong-kojang-1, road-onjong-kojang-4, onjong-lost-1, road-kojang-chosan-1, road-kojang-chosan-2]
@@ -1308,9 +1336,9 @@ zones:
       - [ulleungdo]
     over: [north-korea-1950]
   south-korea-1950-10-27:
-    design: "52233947"
+    design: "3330b90c"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, front-25-october-14, onjong-lost-2, taeryong-27-october-1, taeryong-27-october-2, taeryong-27-october-3]
+      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, tongchon-left-out, east-coast-north-10, east-coast-north-4, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, front-25-october-14, onjong-lost-2, taeryong-27-october-1, taeryong-27-october-2, taeryong-27-october-4, taeryong-27-october-3]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1318,9 +1346,9 @@ zones:
       - [road-onjong-kojang-1, road-onjong-kojang-2, road-onjong-kojang-4, onjong-lost-1]
     over: [north-korea-1950]
   south-korea-1950-10-28:
-    design: "15e51441"
+    design: "87c77f9c"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-5, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, onjong-lost-2, taeryong-27-october-1, taeryong-27-october-2, taeryong-27-october-3, coast-iwon-songjin-1, coast-iwon-songjin-2, coast-iwon-songjin-3]
+      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, tongchon-left-out, east-coast-north-10, east-coast-north-4, east-coast-north-5, east-coast-north-6, front-25-october-1, front-25-october-2, front-25-october-3, front-25-october-8, front-25-october-9, front-25-october-10, front-25-october-11, front-25-october-12, front-25-october-13, onjong-lost-2, taeryong-27-october-1, taeryong-27-october-2, taechon-road-28-october, taechon-road-east-1, coast-iwon-songjin-1, road-iwon-pungsan, coast-iwon-songjin-3]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1328,19 +1356,19 @@ zones:
       - [road-onjong-kojang-1, road-onjong-kojang-2, road-onjong-kojang-4, onjong-lost-1]
     over: [north-korea-1950]
   south-korea-1950-10-29:
-    design: "59ee0c74"
+    design: "a4292230"
     parts:
-      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-north-5, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-5, east-coast-north-6, front-25-october-8, front-25-october-9, front-25-october-12, front-25-october-13, taeryong-27-october-3, coast-iwon-songjin-1, coast-iwon-songjin-3, huichon-lost-1, huichon-lost-2, huichon-lost-3, ridges-before-chongju, road-iwon-pungsan]
+      - [west-coast-north-1, west-coast-north-2, west-coast-north-3, west-coast-north-5, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, tongchon-left-out, east-coast-north-10, east-coast-north-4, east-coast-north-5, east-coast-north-6, front-25-october-8, front-25-october-9, front-25-october-12, front-25-october-13, taechon-29-october, taechon-road-east-1, coast-iwon-songjin-1, coast-iwon-songjin-3, huichon-lost-1, huichon-lost-2, huichon-lost-3, ridges-before-chongju, road-iwon-pungsan]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
       - [ulleungdo]
     over: [north-korea-1950]
   south-korea-1950-11-12:
-    design: "846e66e2"
+    design: "f0c04d5a"
     parts:
       - [west-coast-north-1, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-6, pocket-cheorwon-3, pocket-hwacheon-1, pocket-hwacheon-3, pocket-hwacheon-4, cut-across-the-pockets-1, cut-across-the-pockets-2, cut-across-the-pockets-3, cut-across-the-pockets-4, cut-across-the-pockets-5, cut-across-the-pockets-6, cut-across-the-pockets-7, cut-across-the-pockets-8, cut-across-the-pockets-9]
-      - [west-coast-north-2, west-coast-north-3, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-5, east-coast-north-7, front-25-october-1, front-12-november-1, front-12-november-2, front-12-november-3, front-12-november-4, front-12-november-5, front-12-november-6, front-12-november-7, front-12-november-8, front-12-november-9, front-12-november-10, pocket-cheorwon-1, pocket-cheorwon-2, pocket-cheorwon-4, pocket-hwacheon-2, cut-across-the-pockets-1, cut-across-the-pockets-2, cut-across-the-pockets-3, cut-across-the-pockets-4, cut-across-the-pockets-5, cut-across-the-pockets-6, cut-across-the-pockets-7, cut-across-the-pockets-8, cut-across-the-pockets-9]
+      - [west-coast-north-2, west-coast-north-3, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-4, east-coast-north-5, east-coast-north-7, front-25-october-1, front-12-november-1, front-12-november-2, front-12-november-3, front-12-november-4, front-12-november-5, front-12-november-6, front-12-november-7, front-12-november-8, front-12-november-9, front-12-november-10, pocket-cheorwon-1, pocket-cheorwon-2, pocket-cheorwon-4, pocket-hwacheon-2, cut-across-the-pockets-1, cut-across-the-pockets-2, cut-across-the-pockets-3, cut-across-the-pockets-4, cut-across-the-pockets-5, cut-across-the-pockets-6, cut-across-the-pockets-7, cut-across-the-pockets-8, cut-across-the-pockets-9]
       - [jeju]
       - [geoje]
       - [yeongjong-do]
@@ -1350,7 +1378,7 @@ zones:
     design: "4349df37"
     parts:
       - [west-coast-north-1, west-coast-south-1, west-coast-south-2, west-coast-south-3, west-coast-south-4, west-coast-south-5, west-coast-south-6, west-coast-south-7, west-coast-south-8, south-coast-1, south-coast-2, east-coast-south-1, east-coast-south-2, east-coast-south-3, east-coast-south-4, east-coast-south-5, east-coast-north-6, pocket-cheorwon-3, pocket-hwacheon-1, pocket-hwacheon-4, pocket-chuncheon, cut-across-the-pockets-1, cut-across-the-pockets-2, cut-across-the-pockets-3, cut-across-the-pockets-4, cut-across-the-pockets-5, cut-across-the-pockets-6, cut-across-the-pockets-7, cut-across-the-pockets-8, cut-across-the-pockets-9]
-      - [west-coast-north-2, west-coast-north-3, west-coast-north-4, west-coast-north-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-4, east-coast-north-5, east-coast-north-7, east-coast-north-8, yalu-4, front-12-november-6, front-12-november-7, front-12-november-9, pocket-cheorwon-1, pocket-cheorwon-2, pocket-cheorwon-4, pocket-hwacheon-2, front-west-25-november-1, front-west-25-november-2, front-west-25-november-3, front-west-25-november-4, road-to-hyesanjin-1, road-to-hyesanjin-2, front-chongjin, cut-across-the-pockets-1, cut-across-the-pockets-2, cut-across-the-pockets-3, cut-across-the-pockets-4, cut-across-the-pockets-5, cut-across-the-pockets-6, cut-across-the-pockets-7, cut-across-the-pockets-8, cut-across-the-pockets-9]
+      - [west-coast-north-2, west-coast-north-3, west-coast-north-4, west-coast-north-5, east-coast-north-1, east-coast-north-2, east-coast-north-3, east-coast-north-9, east-coast-north-10, east-coast-north-4, east-coast-north-5, east-coast-north-7, east-coast-north-8, yalu-4, front-12-november-6, front-12-november-7, front-12-november-9, pocket-cheorwon-1, pocket-cheorwon-2, pocket-cheorwon-4, pocket-hwacheon-2, front-west-25-november-1, front-west-25-november-2, front-west-25-november-3, front-west-25-november-4, road-to-hyesanjin-1, road-to-hyesanjin-2, front-chongjin, cut-across-the-pockets-1, cut-across-the-pockets-2, cut-across-the-pockets-3, cut-across-the-pockets-4, cut-across-the-pockets-5, cut-across-the-pockets-6, cut-across-the-pockets-7, cut-across-the-pockets-8, cut-across-the-pockets-9]
       - [jeju]
       - [geoje]
       - [yeongjong-do]

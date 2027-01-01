@@ -48,6 +48,8 @@ The rules every agent of this story follows, beyond `agents/`.
   - the day and the dead of the Sunchon tunnel: 20 October is the story's day, with 66 men shot, seven dead in the
     tunnel and 21 alive;
   - the day the first Chinese divisions crossed the Yalu: the evening of 19 October is the story's.
+- **Six claims of the research are dropped,** since Wikipedia alone gives them: 010.22, 040.141, 050.6, 050.10, 050.14 and
+  050.75. They still stand in `research/`, and no page, card, caption or note uses them.
 - **The North's account of Sinchon, 35,383 people killed by American troops, is told as its claim.** No page takes it
   for a fact.
 - **No page looks ahead to the outcome of the Chinese attack.** The Chinese army is unseen in the hills until the

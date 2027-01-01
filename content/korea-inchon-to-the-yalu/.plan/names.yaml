@@ -106,7 +106,7 @@ people:
     also: ["Major Kung Chan-so", "Kung", "Major Kung"]
     other_forms: ["Kung Chan So"]
   - name: "Bill Parrish"
-    who: "warrant officer of the American marines, killed by the command post of the 5th Marines in Ascom City on 17 September"
+    who: "warrant officer of the American marines, the ordnance officer of the 5th Marines, killed near the regiment's command post in Ascom City on 17 September"
     claim: "010.97"
     also: ["Parrish", "Warrant Officer Parrish", "Warrant Officer Bill Parrish"]
     other_forms: ["Bill E. Parrish"]
@@ -421,6 +421,11 @@ people:
     who: "commander of the 1st Battalion of the 1st Marines at Kojo"
     claim: "050.30"
     also: ["Hawkins", "Colonel Hawkins", "Colonel Jack Hawkins", "Lieutenant Colonel Hawkins", "Lieutenant Colonel Jack Hawkins"]
+  - name: "Wesley Noren"
+    who: "captain of the American marines, commanding B Company of the 1st Marines at Kojo"
+    claim: "050.34"
+    also: ["Noren", "Captain Noren", "Captain Wesley Noren"]
+    other_forms: ["Wesley B. Noren", "Wesley C. Noren", "W. C. Noren"]
   - name: "Cho Il-kwon"
     who: "colonel commanding the North Korean 10th Regiment at Kojo, by Montross and Canzona"
     claim: "050.31"
@@ -1459,6 +1464,11 @@ places:
     today: "a place inland from Iwon, on the road to Pungsan, North Korea"
     years: "whole story"
     claim: "050.125"
+  - name: "the 39th parallel"
+    today: "the line of latitude that bounded the zone of the South Korean marines from 2 November 1950, North Korea"
+    years: "whole story"
+    claim: "050.128"
+    also: ["39th parallel"]
 states:
   - name: "South Korea"
     adjective: "South Korean"
@@ -1525,7 +1535,7 @@ rules:
   - "American commands: the Eighth Army; the X Corps and the I Corps; the 1st Cavalry Division; the 2nd, 7th, 24th and 25th Infantry Divisions, or the 2nd Division; the 5th Regimental Combat Team; the 187th Airborne Regiment; the 70th Tank Battalion and the 6th Medium Tank Battalion; the 1st Engineer Battalion of the marines. An American regiment is named by its arm: the 32nd Infantry or the 32nd Infantry Regiment, the 7th Cavalry or the 7th Cavalry Regiment. A company is written A Company, as in the claims Company A, and two are A and B Companies; a platoon of a number is the 1st Platoon."
   - "The Marines of a numbered American regiment or division take a capital: the 1st Marine Division, the 1st Marines, the 5th Marines, the 7th Marines. The Marine Corps is their whole body. The men are marines, in lower case, and so are the South Korean marines."
   - "Task forces have the name of a man or a number: Task Force Lynch, Task Force 777, Task Force Dolvin, Task Force Matthews."
-  - "South Korean commands: the I Corps and the II Corps; the Capital Division, with its Cavalry Regiment; the numbered divisions and regiments; the Miryang Guerrilla Battalion, the battalion of Jangsa; the 1st Battalion and the 3rd Battalion of the South Korean marines. The battalion that attacked Hill 56 on 23 September is the 1st, by Daugherty, and by Montross and Canzona; Appleman calls it the 2nd Battalion."
+  - "South Korean commands: the I Corps and the II Corps; the Capital Division, with its Cavalry Regiment; the numbered divisions and regiments; the Miryang Guerrilla Battalion, the battalion of Jangsa; the 1st Battalion and the 3rd Battalion of the South Korean marines, and their regiment. The battalion that attacked Hill 56 on 23 September is the 1st, by Daugherty, and by Montross and Canzona; Appleman calls it the 2nd Battalion."
   - "North Korean commands: the II Corps; the numbered divisions; the 105th Armoured Division; the 1st Air Force Division and the 877th Air Force Unit; the 25th Brigade, the 507th Brigade and the 17th Tank Brigade; the 24th Mechanized Artillery Brigade; the 226th Marine Regiment, the 918th Artillery Regiment, the 42nd Mechanized Regiment, the 43rd Tank Regiment, the 513th Artillery Regiment, the 19th Anti-aircraft Regiment, the 849th Anti-tank Regiment, the 78th and the 76th Independent Regiments, the Seoul City Regiment and the 17th Rifle Division."
   - "The British brigade is the 27th Brigade, or the British 27th Brigade, in September 1950, and the 27th British Commonwealth Brigade in October and November, with the Australians in it. Its battalions are the Argylls, or the Argyll battalion, a Scottish regiment's; the Middlesex battalion; and the 3rd Battalion of the Royal Australian Regiment, or the Australian battalion."
   - "Chinese commands: the Chinese People's Volunteers, or the Chinese army; the 42nd Army."
@@ -1615,8 +1625,8 @@ checks:
     say: "say which army: the North Koreans and the South Koreans each have this corps"
 no_names: ["Wikipedia", "Fahrenheit", "Armored", "Center", "Anti-Tank", "Phase", "Smoke", "Airmen", "Paddy", "Snipers", "Scouts", "Neither", "Common", "Veterans"]
 read:
-  "010": "7ea39e6ff3784519d1f1800ec871f71aed6e29fb076897ad4fb42fe42e29e42f"
+  "010": "fa0591f53330747e8204efab271ffe098c51465b974503ab329b5dee9bdcfc9c"
   "020": "3465cbabd7884fb6bc10f2a55f2c24e68145273db635aac490cfc0ec35cfd23d"
   "030": "6349c94a3d554ab46711fa356b588442e861283fde6a94934ed65945f43169e6"
   "040": "02e28b01791c8b08673670445258a504b09cf05e7dc060b3a048b19128ba674a"
-  "050": "9b760ce639e6977326607052e733bc72e5a466d4e745ab20b6b9ff90c7105067"
+  "050": "29b6042404e6964cf3f8435d47fbb95884a028dc24400c0e2d54eb8298b4b358"

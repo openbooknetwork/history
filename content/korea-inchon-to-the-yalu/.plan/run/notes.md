@@ -6,3 +6,8 @@
 - cloud: the container's git identity is an AI's, so the first save, 88d977c7a, names one as its author, against `AGENTS.md`. The clone's own `user.name` and `user.email` are set to those of the earlier commits since. The squash at the merge drops that commit. `story.tools.save` could refuse such an identity.
 - pre-plan: `write_page_list.md` does not say that a lead page stops where its first phase page opens, which `agents/text.md` says: the list of 040 told the end of Kumchon on the lead page.
 - plan: the launcher outlives the two hours a background command of a cloud session may run. It was stopped at 21:33 UTC with `research-reviewer-010` and `research-reviewer-050` at work, whose work and cost records are lost, and was run again with `--session`. `agents/cloud.md` names the limit for the dev server alone.
+- plan: a fact checker finds a loss that no claim holds, and no task asks the researcher for it: the overseer added eleven claims through declined failures, and five later failures came from those additions.
+- plan: `story.validators.passages` reports good quotes as "Not placed" where a word is split by a hyphen at a line's end, and shows the wrong passage for some others.
+- plan: the names, the map design and its check are started while the claims they rest on are still in review, so each was done several times.
+- plan: a dropped claim stays in `research/` with no mark.
+- plan: an agent's result file is empty where the agent was cut off, so a sum of the costs has to pass over it.

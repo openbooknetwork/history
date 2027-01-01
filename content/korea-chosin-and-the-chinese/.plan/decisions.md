@@ -12,3 +12,8 @@
 - step final-brief: done, 2027-01-01. The brief is settled and agreed, and `rules.md` is written.
 - left to do: the workflows `pre-plan`, `plan` and `build`.
 - session outline-20270101T192436-18d0f454: ended. All 12 tasks of `outline` were completed already.
+- cloud ruling: the page lists are agreed as they stand — each section has the brief's count (5, 9, 12, 8 and 6, 40 in
+  all, 13 of them phase pages), its battles and its days in order, and the editor's review left no failure open.
+- step pre-plans: done, 2027-01-01. The five page lists, 27 pages and 13 phase pages.
+- step pre-plan-check: done, 2027-01-01. The editor passed the lists and they are agreed. Cost so far 13.34 dollars.
+- session pre-plan-20270101T192454-1d761ce9: ended.

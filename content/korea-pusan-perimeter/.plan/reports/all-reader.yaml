@@ -1,0 +1,54 @@
+agent: reader
+task: read-story-acf4e7a7
+state: "Round 4 is written, 2027-01-01: no failures and no fixes. Section 010 was read again whole and its pages built and captured at phone size. Changed since round 3: the losses of the American 24th Division on nakdong-bulge-obong-ri, the note on figures of behind-the-nakdong, and the northern route from Dundeok on task-force-kean. Sections 020 to 040 are unchanged and stand as rounds 1 to 3 read them."
+counts_round_4: {fixed: 0, sent_back: 0}
+counts_round_3: {fixed: 0, sent_back: 0}
+counts_round_2: {fixed: 0, sent_back: 0}
+counts_round_1:
+  fixed: {texts 020: 1, texts 030: 1}
+  sent_back: {maps 010: 1, texts 010: 2, texts 040: 1}
+fixed:
+  texts 020:
+    - page: bowling-alley
+      did: "Opened on 18 August, after a page that ends on 31 August, with no link: now \"while the fight for the mountains goes on\"."
+  texts 030:
+    - page: the-road-to-miryang
+      did: "Opened on 24 August, after a page that ends on 9 September, with no link: now \"a week before the great attack\"."
+sent_back:   # in round 1, all put right since
+  maps 010:
+    - page: task-force-kean
+      says: "The note on Sacheon has \"four miles away\", the text \"about 6 km\"."
+  texts 010:
+    - page: task-force-kean
+      says: "The finding of the shot prisoners lies five weeks ahead, past 15 September (claims 010.77, 010.78)."
+    - page: task-force-kean
+      says: "The page steps back from 19 to 7 August with no link."
+  texts 040:
+    - page: walls-of-gasan
+      says: "The last sentence tells that Daegu is not reached by 14 September, before the page on Hill 314. (The round says \"four pages later\"; it is five.)"
+fixed_before_round_1:
+  texts 020:
+    - page: dabu-dong
+      did: "\"Suam mountain (Hill 518) is lost again\" told a second loss of a hill the reader had not met: \"again\" is out. \"The way to Daegu is still closed to the north\" on 28 August gave away the Bowling Alley, the pages after it: it now says \"In the mountains the way to Daegu is still closed\"."
+  texts 030:
+    - page: the-division-cut-in-two
+      did: "Hyeonpung stood with no word on what it is: now \"the town of Hyeonpung\" (claim 030.80). A trim by the section writer had left \"It makes for the two roads\" after a sentence on Jeokpo: \"The division\" is back."
+  battle 030 second-nakdong-bulge-1950:
+    - page: yeongsan-the-marines-attack
+      did: "\"Neither division can attack again\" looked ahead: now \"Neither division is able to attack\" (030, the claim that both could not attack again after 5 September)."
+  texts 040:
+    - page: hill-518
+      did: "The last two paragraphs stepped back from 6 September to the 5th and then the 4th: now \"Since 5 September two British battalions ... have held\" and \"The American 5th Cavalry, back on Hill 303 since 4 September, gives it up on 6 September\"."
+  maps 040:
+    - page: yeongcheon
+      did: "The note on Bohyeon mountain said that the southern line \"gives way here\", which the next page tells: now \"The southern line north of Yeongcheon runs here\". Set under NOTES in .plans/pages040.mjs, since the script reads the plan's note."
+plan:
+  - "Pages step back in time from one part of the front to the next, as the page order sets: task-force-kean, hill-303, bowling-alley, the-road-to-miryang, yeongcheon, hill-314. Proposed: leave the order, with a linking clause where the step is unprepared. task-force-kean, bowling-alley and the-road-to-miryang have one now."
+  - "The note in .plan/040-daegu-and-yeongcheon/map.yaml for bohyeon-mountain still tells the next page's event. The page itself is right, by NOTES in .plans/pages040.mjs."
+  - "yeongsan-the-marines-attack does not say why the Marines are taken away. The reader can guess it on the last page."
+small_points_not_sent:
+  - "the-way-to-gyeongju: \"The rest of the American 24th Division arrives\" supposes that the reader knows the 21st Infantry to be part of it. The body stands at 349 words."
+  - "yeongsan-across-the-river: the note on Agok names the ferry of Gihang, which no text names."
+process:
+  - "The fixes under fixed_before_round_1 were made in an earlier session, which could write no round. They are inside the fingerprints of round 1, so no round of the reader names them. \"The town of\" before Hyeonpung has since been taken out again by another hand."
+  - "The tool types a linking clause as story-fact on one page and as story-wording on two others, and miles turned into km as fact. The reader may not make such a fix, and each costs its producer a round."

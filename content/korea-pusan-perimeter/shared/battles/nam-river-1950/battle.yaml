@@ -1,0 +1,27 @@
+lnglat: [128.455, 35.325]
+name: "Battle of the Nam river"
+date: "31 August – 7 September 1950"
+result: "The American 35th Infantry holds its hills, and its rear is cleared"
+source: https://en.wikipedia.org/wiki/Battle_of_Nam_River
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+images: [captured-flag-nam-1950]
+sides:
+  - name: "United States and South Korea"
+    color: usa
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["William Kean", "Henry Fisher"]
+      - name: "South Korean police"
+        color: south-korea
+        commanders: []
+        strength: "About 300 men*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+    strength: "7th Division about 9,000 men*"
+    casualties: "More than 2,000 dead buried behind the American lines*"

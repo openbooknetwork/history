@@ -1,0 +1,29 @@
+lnglat: [128.583, 36.042]
+name: "Battle of Gasan"
+date: "2 – 14 September 1950"
+result: "The northern army takes and keeps the walls, but does not reach Daegu"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter22.htm
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [gasan-fortress-wall]
+sides:
+  - name: "Americans and the southern army"
+    color: usa
+    commanders: []
+    forces:
+      - name: "American 1st Cavalry Division"
+        color: usa
+        commanders: ["Hobart Gay"]
+        strength: "About 90 engineers at Hill 755 on 4 September*"
+        casualties: "18 wounded and 30 missing in the engineer company*"
+      - name: "Southern 1st Division"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "About 1,500 on Gasan on the evening of 5 September*"
+    casualties: "About two thirds of the attackers at Palgong mountain*"

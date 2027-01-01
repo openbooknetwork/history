@@ -1,0 +1,34 @@
+# Written by content/korea-pusan-perimeter/.plans/first-nakdong-bulge-1950.mjs. Change it there and run it again.
+title: "Between the Posts"
+date: "5 – 7 August 1950"
+when: 1950-08-05
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army Center of Military History), chapter 17"
+  - "William Glenn Robertson, Counterattack on the Naktong, 1950 (Leavenworth Papers 13)"
+  - "Jang Seong-jin, on the northern river crossings in the battle of Yeongsan, Gunsa 78 (2011), in Korean"
+bbox: [128.355, 35.4, 128.54, 35.525]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.35322, 35.6], [128.36069, 35.57638], [128.35933, 35.56834], [128.35692, 35.56377], [128.35027, 35.55343], [128.34989, 35.5521], [128.34941, 35.54892], [128.34959, 35.54636], [128.35063, 35.54058], [128.35184, 35.53695], [128.361, 35.52688], [128.37158, 35.51797], [128.39124, 35.50957], [128.40392, 35.50258], [128.41825, 35.4956], [128.42344, 35.49188], [128.42478, 35.48973], [128.42524, 35.48804], [128.42487, 35.48356], [128.42158, 35.47731], [128.41998, 35.47552], [128.41503, 35.4718], [128.41025, 35.46909], [128.39478, 35.46322], [128.38279, 35.45807], [128.3801, 35.45628], [128.37695, 35.45322], [128.37569, 35.45051], [128.37482, 35.44691], [128.37563, 35.44223], [128.37724, 35.43896], [128.38528, 35.42836], [128.38874, 35.42593], [128.39549, 35.42286], [128.40596, 35.4198], [128.4188, 35.4173], [128.42191, 35.41601], [128.424, 35.41442], [128.42652, 35.41147], [128.43835, 35.39094], [128.44111, 35.38846], [128.44457, 35.38647], [128.45258, 35.38357], [128.46781, 35.38061], [128.47459, 35.38076], [128.47854, 35.38139], [128.48093, 35.38239], [128.48727, 35.38794], [128.498, 35.39575], [128.50163, 35.39697], [128.50676, 35.39731], [128.51472, 35.39599], [128.53283, 35.38743], [128.54772, 35.38135], [128.55339, 35.3795], [128.56, 35.3783], [128.565, 35.37803], [128.57388, 35.37857], [128.58047, 35.37973], [128.58504, 35.38296], [128.59365, 35.39217], [128.59774, 35.3936], [128.60338, 35.39133], [128.61768, 35.37757], [128.62797, 35.37252], [128.64532, 35.37276]], width: 260, id: nakdong, name: The Nakdong}
+  units:
+    - {side: usa, type: infantry, at: [128.4302, 35.485], width: 750, depth: 400, facing: 290, id: us-34th-river-companies, name: 'I Company of the American 34th Infantry, on the river hills'}
+    - {side: usa, type: infantry, at: [128.394, 35.452], width: 750, depth: 400, facing: 270, id: us-34th-river-companies, name: 'L Company of the American 34th Infantry, on the river hills'}
+    - {side: usa, type: infantry, at: [128.437, 35.414], width: 750, depth: 400, facing: 250, id: us-34th-river-companies, name: 'K Company of the American 34th Infantry, on the river hills'}
+    - {side: usa, type: infantry, at: [128.508, 35.449], width: 1000, depth: 400, facing: 270, id: us-34th-1st-battalion, name: '1st Battalion of the American 34th Infantry, in reserve near Yeongsan'}
+    - {side: usa, type: infantry, at: [128.464, 35.476], width: 1300, depth: 400, facing: 260, id: us-19th-infantry, name: 'American 19th Infantry under Ned Moore, sent in on 6 August'}
+    - {side: north-korea, type: infantry, at: [128.411, 35.4835], width: 1100, depth: 400, facing: 135, id: north-16th-regiment, name: 'Northern 16th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men, its 3rd Battalion in front'}
+    - {side: north-korea, type: infantry, at: [128.396, 35.496], width: 1100, depth: 400, facing: 135, id: north-18th-regiment, name: 'Northern 18th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men, still over the river'}
+    - {side: north-korea, type: infantry, at: [128.373, 35.509], width: 900, depth: 400, facing: 40, id: north-second-crossing, name: The northern force that tries to cross further north}
+  arrows:
+    - {side: north-korea, path: [[128.415, 35.48], [128.4235, 35.47], [128.4272, 35.4585]], width: 170, id: north-16th-regiment, name: 800 men of the 3rd Battalion wade and raft over at the Ohang ferry and go between the posts}
+    - {side: north-korea, path: [[128.4268, 35.4555], [128.428, 35.45], [128.433, 35.4445], [128.443, 35.4378]], width: 170, id: north-16th-regiment, name: 'The 16th Regiment takes the greater part of Cloverleaf Hill and of Obong-ri ridge, 7 August'}
+    - {side: north-korea, path: [[128.3765, 35.512], [128.383, 35.517], [128.39, 35.5195]], width: 130, id: north-second-crossing, name: The second crossing runs into mines and gunfire and is driven back, style: dashed}
+    - {side: north-korea, path: [[128.3985, 35.4915], [128.403, 35.476], [128.408, 35.463]], width: 130, id: north-18th-regiment, name: About two more northern battalions cross in the night of 7 to 8 August}
+    - {side: usa, path: [[128.501, 35.447], [128.47, 35.446], [128.444, 35.445], [128.425, 35.439], [128.402, 35.447]], width: 150, id: us-34th-1st-battalion, name: 'The 1st Battalion strikes back down the road, and A Company reaches the river, 6 August'}
+    - {side: usa, path: [[128.46, 35.475], [128.448, 35.4745], [128.436, 35.4735]], width: 170, id: us-19th-infantry, name: 'The 19th Infantry attacks west along the northern side, 6 and 7 August'}
+  clashes:
+    - {at: [128.427, 35.4405], size: 500}
+markers: [nakdong-bulge-the-crossing-ohang-ferry, nakdong-bulge-the-crossing-cloverleaf-hill, nakdong-bulge-the-crossing-obong-ri-ridge, nakdong-bulge-the-crossing-yeongsan, nakdong-bulge-the-crossing-ned-moore, nakdong-bulge-the-crossing-lee-kwon-mu]

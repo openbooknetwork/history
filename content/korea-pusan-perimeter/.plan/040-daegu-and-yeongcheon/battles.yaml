@@ -1,0 +1,78 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it.
+- id: hill-518-1950
+  page: hill-518
+  phases: false
+  name: "Battle of Hill 518 and Waegwan"
+  date: "2 – 8 September 1950"
+  site: "Hill 518"
+  sides:
+    - name: "American 1st Cavalry Division"
+      family: usa
+      commanders: ["Hobart Gay", "Cecil Nist", "Marcel Crombez"]
+    - name: "Northern 3rd Division"
+      family: north-korea
+      commanders: []
+      strength: "1,200 on Hill 518, by a prisoner's account (Appleman)"
+      strength_claims: ["040.9"]
+  outcome: "Northern victory: the hill is held, and the Americans leave Waegwan"
+- id: ka-san-1950
+  page: walls-of-gasan
+  phases: false
+  name: "Battle of Gasan"
+  date: "2 – 14 September 1950"
+  site: "Gasan"
+  sides:
+    - name: "Americans and the southern army"
+      family: usa
+      commanders: []
+      forces:
+        - name: "American 1st Cavalry Division"
+          family: usa
+          commanders: ["Hobart Gay"]
+          strength: "About 90 engineers at Hill 755 on 4 September (Appleman)"
+          strength_claims: ["040.35"]
+          casualties: "18 wounded and 30 missing in the engineer company (Appleman)"
+          casualties_claims: ["040.39"]
+        - name: "Southern 1st Division"
+          family: south-korea
+          commanders: ["Paik Sun-yup"]
+    - name: "Northern army"
+      family: north-korea
+      commanders: []
+      strength: "About 1,500 on Gasan on the evening of 5 September (Appleman)"
+      strength_claims: ["040.41"]
+      casualties: "About two thirds of the attackers at Palgong mountain (Appleman)"
+      casualties_claims: ["040.45"]
+  outcome: "The northern army takes and keeps the walls, but does not reach Daegu"
+- id: yeongcheon-1950
+  page: yeongcheon
+  phases: true
+- id: hill-314-1950
+  page: hill-314
+  phases: false
+  name: "Battle of Hill 314"
+  date: "11 – 12 September 1950"
+  site: "Hill 314"
+  sides:
+    - name: "Americans and the southern army"
+      family: usa
+      commanders: []
+      forces:
+        - name: "3rd Battalion of the American 7th Cavalry"
+          family: usa
+          commanders: ["James Lynch", "Robert Walker"]
+          strength: "535 (Appleman)"
+          strength_claims: ["040.87"]
+          casualties: "229 in two hours: 38 Americans killed and 167 wounded, the rest attached South Koreans (Appleman)"
+          casualties_claims: ["040.91"]
+        - name: "Southern 5th Training Battalion"
+          family: south-korea
+          commanders: []
+    - name: "Northern 13th Division"
+      family: north-korea
+      commanders: []
+      strength: "About 700 (Appleman)"
+      strength_claims: ["040.86"]
+      casualties: "200 dead on the hill, by the American count (Appleman)"
+      casualties_claims: ["040.92"]
+  outcome: "American victory"

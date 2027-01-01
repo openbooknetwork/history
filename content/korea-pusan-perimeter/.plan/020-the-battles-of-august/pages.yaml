@@ -1,0 +1,125 @@
+- id: dabu-dong
+  title: "The Mountains North of Daegu"
+  date: "13 – 28 August 1950"
+  when: "1950-08-14"
+  until: "1950-08-28"
+  tells: "The southern army draws its line in to the mountains north of Daegu. The southern 1st Division moves there in
+    the night of 12 August and finds northern troops on Yuhak mountain first; three northern divisions are over the
+    Nakdong in front of it. From 15 August the north attacks along the whole line: Hill 328 is lost and retaken, and on
+    17 August the northern 13th Division breaks through to the road above Dabu-dong. Shells fall on Daegu on 18 August,
+    the government leaves for Busan, and people ordered out of the city crowd the roads until the army stops the flight.
+    In the night of 20 August the north sends its 15th Division away to the east, towards Yeongcheon. The southern 12th
+    Regiment retakes Yuhak mountain by a night attack on 22 August, and on 28 August the division retakes Suam mountain
+    and holds its whole line. The first and the last day of the battle are in doubt. The page tells the mountains; the
+    road below is told on the page of the Bowling Alley."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11",
+    "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.19", "020.20", "020.21", "020.22", "020.23",
+    "020.24", "020.25", "020.26", "020.27"]
+  markers: [dabu-dong-village, hill-328, suam-mountain, yuhak-mountain, daegu-shelled, gasan-august]
+  battles: [{ id: dabu-dong-1950, phases: false }]
+- id: hill-303
+  title: "Hill 303"
+  date: "15 – 17 August 1950"
+  when: "1950-08-15"
+  until: "1950-08-17"
+  tells: "Northern troops who crossed the Nakdong above Waegwan surround an American company on Hill 303, the northern
+    end of the American line. On 16 August 98 bombers drop their load across the river, to little known effect. The
+    American 5th Cavalry retakes the hill on 17 August after an air strike, and in a gully comes upon the bodies of 26
+    American prisoners, shot with their hands tied. The count of the prisoners shot is in doubt: others give about 45
+    or 46, with four or six who lived."
+  rests_on: ["020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37",
+    "020.38", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.103"]
+  markers: [hill-303-summit, waegwan-below-hill-303, bombed-west-bank]
+  battles: [{ id: hill-303-1950, phases: false }]
+- id: tongyeong-landing
+  title: "The Landing at Tongyeong"
+  date: "17 – 19 August 1950"
+  when: "1950-08-17"
+  until: "1950-08-19"
+  tells: "Northern troops have taken Tongyeong, across a narrow water from Geoje island. Southern Marines land on the
+    peninsula north-east of the town, take it and close the road into it at the Wonmun pass. The day is in doubt:
+    Appleman puts the landing on 19 August. So is the northern loss: about 350 men in Appleman, 469 killed in the
+    Encyclopedia of Korean Culture, a count that may take in later fighting."
+  rests_on: ["020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52", "020.53", "020.54",
+    "020.55", "020.56", "020.57", "020.58"]
+  markers: [tongyeong-town, jangpyeong-landing, wonmun-pass, geoje-island]
+  battles: [{ id: tongyeong-1950, phases: false }]
+- id: komam-ri
+  title: "Komam-ri and the Road to Masan"
+  date: "17 – 23 August 1950"
+  when: "1950-08-17"
+  until: "1950-08-23"
+  tells: "The northern 6th Division, filled up with recruits from Seoul, attacks the American 35th Infantry on
+    Sibidang mountain and the hills beside it, above the road and railway to Masan. Posts are lost at night and retaken
+    by day. On 23 August the attackers break off."
+  rests_on: ["020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.65", "020.66", "020.67"]
+  markers: [komam-ri-village, sibidang-mountain-august, masan-road, masan-august]
+  battles: [{ id: komam-ni-1950, phases: false }]
+- id: battle-mountain
+  title: "Battle Mountain"
+  date: "18 – 31 August 1950"
+  when: "1950-08-18"
+  until: "1950-08-31"
+  tells: "South of the road to Masan, northern troops and the American 24th Infantry fight for a bare peak west of
+    Haman. The north mostly takes it at night and the Americans retake it the next day. One American sergeant counts 19
+    changes of hands by the end of August, and neither side has won the mountains."
+  rests_on: ["020.60", "020.61", "020.67", "020.68", "020.69", "020.70", "020.71", "020.72", "020.73", "020.74",
+    "020.75", "020.76", "020.77", "020.78", "020.79"]
+  markers: [battle-mountain-peak, pil-peak, haman-valley, dundeok]
+  battles: [{ id: battle-mountain-1950, phases: false }]
+- id: bowling-alley
+  title: "The Bowling Alley"
+  date: "18 August 1950"
+  when: "1950-08-18"
+  tells: "The northern 13th Division, with new tanks, stands on the road from Sangju to Daegu, thirteen miles from the
+    city. The American 27th Infantry moves up the narrow valley to meet it, the valley the American soldiers call the
+    Bowling Alley. The southern 1st Division fights on the mountains on both sides: if they fall, the road cannot be
+    held."
+  rests_on: ["020.10", "020.27", "020.80", "020.81", "020.82", "020.83", "020.84", "020.91", "020.95", "020.102"]
+  markers: [bowling-alley-valley, sinjumak, cheonpyeong-fork, soi-ri, dabu-dong-start]
+  battles: [{ id: bowling-alley-1950, phases: true }]
+- id: bowling-alley-first-nights
+  title: "The First Night Attacks"
+  date: "18 – 20 August 1950"
+  when: "1950-08-18"
+  until: "1950-08-20"
+  phase_of: bowling-alley-1950
+  tells: "Shortly after dark on 18 August the first of seven night attacks in a row comes down the road from Sinjumak, two
+    tanks and a self-propelled gun with infantry behind. Bazooka teams stop both tanks, the guns destroy the
+    self-propelled gun, and three more tanks turn back. A second, much weaker try is broken up by shelling. The next
+    morning the southern regiments gain some ground along the ridges, and the American 23rd Infantry comes up behind the
+    27th to guard the guns and the road. The day of 20 August is fairly quiet. That night tanks and infantry come down
+    the valley again, under a bright moon, and are driven back at 150 to 200 yards."
+  markers: []
+  battles: []
+- id: bowling-alley-great-night-battle
+  title: "The Great Night Battle"
+  date: "21 – 22 August 1950"
+  when: "1950-08-21"
+  until: "1950-08-22"
+  phase_of: bowling-alley-1950
+  tells: "In the night of 21 to 22 August the northern 13th Division attacks down the road and on the ridges at the same
+    time, with nine tanks and several self-propelled guns. Tanks fire at each other down the dark valley for about five
+    hours, and the soldiers seem to have named the Bowling Alley for it. The column is destroyed. The northern loss is
+    about 1,300 men by an American estimate, or over 1,300 dead on the South Korean government page. About noon on
+    22 August a northern regiment that went round by the eastern ridges fires on the road six miles behind the American
+    27th Infantry, nine miles from Daegu; the government page has it advance on 23 August. Colonel Michaelis reports that
+    the southern troops beside him have given way: an American inquiry finds them in place, while General Paik himself
+    tells of a battalion that fell back on 21 August and that he led up again. The commander of the northern division's
+    artillery gives himself up, on 21 or 22 August, and tells where his guns stand; aircraft and guns strike them."
+  markers: []
+  battles: []
+- id: bowling-alley-the-rear-cleared
+  title: "The Rear Cleared"
+  date: "23 – 26 August 1950"
+  when: "1950-08-23"
+  until: "1950-08-26"
+  phase_of: bowling-alley-1950
+  tells: "From dawn on 23 August the American 23rd Infantry clears most of the high ground east of the road behind the 27th.
+    The northern 13th Division blows up the road in front of the Americans, mines it and draws back. Shortly after midnight
+    in the night of 24 August a last attack of about two companies and a few tanks fails, with two more tanks lost. From
+    18:00 on 25 August to 03:45 on 26 August the southern 1st Division takes the valley over from the American 27th
+    Infantry. From 18 to 25 August the north has lost 13 tanks, 5 self-propelled guns and 23 vehicles, as the Americans
+    confirmed. The attack down the road has failed, and the way to Daegu is held."
+  markers: []
+  battles: []

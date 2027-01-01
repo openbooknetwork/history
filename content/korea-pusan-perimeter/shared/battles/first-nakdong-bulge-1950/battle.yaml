@@ -1,0 +1,19 @@
+lnglat: [128.44, 35.442]
+name: "The first battle of the Nakdong bulge"
+date: "5 – 19 August 1950"
+result: "The northern foothold east of the river destroyed"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Naktong_Bulge
+default_language: en
+families:
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "American army and Marines"
+    color: usa
+    commanders: ["John Church", "John Hill", "Edward Craig"]
+    casualties: "The Marines lost 66 dead, 278 wounded and 1 missing; the 24th Division listed 71 killed, 585 wounded and 563 missing*"
+  - name: "Northern army"
+    color: north-korea
+    commanders: ["Lee Kwon-mu"]
+    strength: "About 7,000, no more than 8,000, or 1,500*"
+    casualties: "More than 1,200 dead buried by the American 24th Division; about 3,500 men left in the northern 4th Division on 19 August, by prisoners' accounts*"

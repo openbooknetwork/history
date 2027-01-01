@@ -1,0 +1,102 @@
+- id: chindong-ni-1950
+  page: the-notch-and-jindong-ri
+  phases: false
+  name: "The Notch and Jindong-ri"
+  date: "2 – 3 August 1950"
+  site: "the Notch and Jindong-ri, on the two roads west of Masan"
+  sides:
+    - name: "Americans and southern army"
+      family: usa
+      commanders: []
+      forces:
+        - name: "American army"
+          family: usa
+          commanders: ["Ned Moore", "Gilbert Check"]
+          casualties: "Appleman: about 90 at the Notch, about 30 on the southern road and 60 at Jindong-ri"
+          casualties_claims: ["010.12", "010.14", "010.17"]
+        - name: "Southern army"        # troops beside the 19th Infantry at the Notch: Appleman, chapter 14, "The Battle at the Notch"
+          family: south-korea
+          commanders: []
+    - name: "Northern army"
+      family: north-korea
+      commanders: ["Pang Ho-san"]
+      casualties: "Not known at the Notch. At Jindong-ri 400 dead counted by the Americans, who estimated 600 killed and wounded (Appleman)"
+      casualties_claims: ["010.12", "010.17"]
+  outcome: "Both roads to Masan held"
+- id: first-nakdong-bulge-1950
+  page: behind-the-nakdong
+  phases: true
+- id: task-force-kean-1950
+  page: task-force-kean
+  phases: false
+  name: "Task Force Kean"
+  date: "7 – 14 August 1950"
+  site: "the roads from Masan to Jinju"
+  sides:
+    - name: "Americans and southern army"
+      family: usa
+      commanders: []
+      forces:
+        - name: "American army and Marines"
+          family: usa
+          commanders: ["William Kean", "Edward Craig"]
+          strength: "About 20,000 (Appleman), or about 23,080 (Kang)"
+          strength_claims: ["010.65"]
+          casualties: "No total is given. The Marines lost 66 killed, 240 wounded and 9 missing (Chapin). At Bongam-ri the 555th Field Artillery Battalion lost 75 to 100 killed and 80 wounded, the 90th lost 10 killed, 60 wounded and about 30 missing (Appleman)"
+          casualties_claims: ["010.76", "010.82"]
+        - name: "Southern army"        # a regiment attached to the task force: Appleman, chapter 16; Kang, part 1
+          family: south-korea
+          commanders: []
+    - name: "Northern army"
+      family: north-korea
+      commanders: ["Pang Ho-san"]
+      strength: "About 7,500 (Appleman, Kang)"
+      strength_claims: ["010.66"]
+      casualties: "4,000 to 5,000 men and 13 tanks, a South Korean estimate (Kang)"
+      casualties_claims: ["010.110"]
+  outcome: "Jinju not reached; both sides back about where they began, and Masan safe for the time"
+- id: daegu-river-crossings-1950
+  page: crossings-below-waegwan
+  phases: false
+  name: "The crossings of the Nakdong below Waegwan"
+  date: "9 – 14 August 1950"
+  site: "the Nakdong between Waegwan and Yongpo"
+  sides:
+    - name: "American army"
+      family: usa
+      commanders: ["Hobart Gay"]
+      casualties: "14 killed and 48 wounded at Hill 268 (Appleman)"
+      casualties_claims: ["010.87"]
+    - name: "Northern army"
+      family: north-korea
+      commanders: []
+      strength: "About 1,000 men reached Hill 268, by prisoners' accounts, and 1,700 crossed at Yongpo on 14 August, by American estimate (Appleman)"
+      strength_claims: ["010.87", "010.92"]
+      casualties: "About 700 at Hill 268, and 2,500 in the 10th Division from 12 to 14 August, by prisoners' accounts (Appleman)"
+      casualties_claims: ["010.87", "010.91"]
+  outcome: "The crossings beaten back, all but a northern foothold on Hill 409"
+- id: pohang-1950
+  page: pohang-and-gigye
+  phases: false
+  name: "Pohang and Gigye in August"
+  date: "10 – 20 August 1950"
+  site: "Pohang and Gigye"
+  sides:
+    - name: "Southern army and Americans"
+      family: south-korea
+      commanders: []
+      forces:
+        - name: "Southern army"
+          family: south-korea
+          commanders: ["Kim Suk-won"]
+        - name: "American army"
+          family: usa
+          commanders: ["Joseph Bradley"]
+    - name: "Northern army"
+      family: north-korea
+      commanders: []
+      strength: "The 12th Division had 6,000 men on 5 August (Appleman)"
+      strength_claims: ["010.109"]
+      casualties: "3,800 killed and 181 captured from 17 August, a claim of the southern army (Appleman)"
+      casualties_claims: ["010.108"]
+  outcome: "The northern attack thrown back beyond Gigye and Pohang"

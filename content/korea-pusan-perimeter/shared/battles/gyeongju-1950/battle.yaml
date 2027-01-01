@@ -1,0 +1,27 @@
+lnglat: [129.245, 35.925]
+name: "Battle of Gyeongju"
+date: "27 August – 12 September 1950"
+result: "The northern attack is stopped short of Gyeongju"
+source: https://en.wikipedia.org/wiki/Battle_of_Kyongju
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+images: [hill-99-attack-1950]
+sides:
+  - name: "South Korea and the United States"
+    color: south-korea
+    forces:
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Kim Suk-won"]
+      - name: "United States"
+        color: usa
+        commanders: ["John Coulter", "John Church"]
+        casualties: "37 killed on Hill 300*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Mu Chong"]
+    strength: "12th Division about 5,000 men, 5th Division about 7,000*"
+    casualties: "257 dead counted on Hill 300*"

@@ -1,0 +1,344 @@
+# map.yaml of 030 the-great-offensive: the cartographer and the map auditor read it. By page id.
+one-attack-on-every-road:
+  bbox: [128.0, 35.0, 129.6, 36.35]
+  zones: [north-korea-1950, south-korea-1950-08-23]
+  routes:
+    - id: northern-plan-1950-masan
+      family: north-korea
+      stations: [Jungam-ri, Komam-ri, Masan]
+      passage: "Appleman, ch. 21, The North Korean Plan; ch. 24, the section on the Nam"
+      basis: reconstruction
+      why: "An arrow of the plan, not of a march. The goal of the 6th and 7th Divisions is given (030.2). Appleman infers the road by Komam-ri from what the 6th Division did, and the start at Jungam-ri is inferred from the front."
+    - id: northern-plan-1950-miryang
+      family: north-korea
+      stations: [the Nakdong bulge, Yeongsan, Miryang]
+      passage: "Appleman, ch. 21, The North Korean Plan"
+      basis: reconstruction
+      why: "An arrow of the plan. The goal and the way by Changnyeong and Yeongsan are given (030.2). One arrow stands for four divisions and takes the southern of the two towns; its start on the river is inferred."
+    - id: northern-plan-1950-daegu
+      family: north-korea
+      stations: [Cheonpyeong, Dabu-dong, Daegu]
+      passage: "Appleman, ch. 21, The North Korean Plan"
+      basis: reconstruction
+      why: "An arrow of the plan. The goal of the 3rd, 13th and 1st Divisions is given (030.2). The road is inferred from the 13th, which stood on it in August; one arrow stands for the three."
+    - id: northern-plan-1950-yeongcheon
+      family: north-korea
+      stations: [Bohyeon mountain, Yeongcheon, Hayang]
+      passage: "Appleman, ch. 21, The North Korean Plan"
+      basis: reconstruction
+      why: "An arrow of the plan. The goals of the 8th and 15th Divisions are given (030.2). The start is inferred from the front in the mountains north of Yeongcheon."
+    - id: northern-plan-1950-gyeongju
+      family: north-korea
+      stations: [Bihak mountain, Gigye, Angang, Gyeongju]
+      passage: "Appleman, ch. 21, The North Korean Plan"
+      basis: reconstruction
+      why: "An arrow of the plan. The way through Gyeongju to Busan is the goal of the 12th and 5th Divisions (030.2). The start is inferred from the order of 17 August that sent the 12th back to Bihak mountain (010.104)."
+  markers:
+    masan-plan:
+      name: Masan
+      what: "the goal of the northern 6th and 7th Divisions"
+      note: "Goal of two northern divisions, from 31 August 1950"
+      basis: sourced
+      why: "030.2, 030.3"
+    miryang-plan:
+      name: Miryang
+      what: "the goal of the northern 9th, 4th, 2nd and 10th Divisions"
+      note: "Goal of four northern divisions, from 31 August 1950"
+      basis: sourced
+      why: "030.2, 030.3"
+    daegu-plan:
+      name: Daegu
+      what: "the goal of the northern 3rd, 13th and 1st Divisions"
+      note: "Goal of three northern divisions, from 2 September 1950"
+      basis: sourced
+      why: "030.2, 030.3"
+    yeongcheon-plan:
+      name: Yeongcheon
+      what: "the goal of the northern 8th and 15th Divisions, with Hayang to the west of it"
+      note: "Goal of two northern divisions, from 2 September 1950"
+      basis: sourced
+      why: "030.2, 030.3"
+    gyeongju-plan:
+      name: Gyeongju
+      what: "on the way of the northern 12th and 5th Divisions to Busan"
+      note: "Way to Busan for two northern divisions, from 2 September"
+      basis: sourced
+      why: "030.2, 030.3"
+    busan-plan:
+      name: Busan
+      what: "the port behind the whole line"
+      note: "The port behind the whole southern line"
+      basis: sourced
+      why: "030.2 has the way through Gyeongju lead to Busan."
+  unmarked:
+    Pohang: "a goal of the fifth group on the way to Gyeongju; the next page marks it."
+    Changnyeong: "on the way of the second group; the-division-cut-in-two marks it."
+    Yeongsan: "on the way of the second group; the-road-to-miryang marks it."
+    Hayang: "beside Yeongcheon, the goal the page marks."
+    Yeonil airfield: "beside Pohang, a goal of the fifth group; the next page marks it."
+
+the-way-to-gyeongju:
+  bbox: [129.08, 35.8, 129.52, 36.14]
+  zones: [north-korea-1950, south-korea-1950-08-27]
+  routes:
+    - id: twelfth-division-1950-gyeongju
+      family: north-korea
+      stations: [Gigye, Angang, Hill 300, Hill 482]
+      passage: "Appleman, ch. 22, Action in the East; Encyclopedia of Korean Culture, the battle of the Angang area"
+      basis: reconstruction
+      why: "Gigye and Angang are given (030.13, 030.22). From Angang the troops came within three miles of Gyeongju and turned east a few miles north of the town towards Yeonil airfield (030.23, 030.24): the bend is drawn near Hill 300, midway on that road. The encyclopedia has the 12th Division reach Hill 482, where Appleman has the 5th (030.32); the line follows the encyclopedia, and no text says so."
+    - id: fifth-division-1950-pohang
+      family: north-korea
+      stations: [Hill 99, Pohang, the Hyeongsan river]
+      passage: "Appleman, ch. 22, Action in the East; Field, the ships off Pohang in September"
+      basis: sourced
+      why: "030.20, 030.25, 030.26"
+    - id: twenty-first-infantry-1950-gyeongju
+      family: usa
+      stations: [Daegu, Gyeongju]
+      passage: "Appleman, ch. 22, Action in the East"
+      basis: reconstruction
+      why: "The regiment left Daegu at 10:00 on 27 August and was in Gyeongju that afternoon (030.16). No source gives its road: the line enters from the west edge of the frame."
+    - id: task-force-davidson-1950-hill-482
+      family: usa
+      stations: [Gyeongju, Yeonil airfield, Hill 482]
+      passage: "Appleman, ch. 22, Action in the East"
+      basis: reconstruction
+      why: "On 10 September it went round by the south to a place a mile south of the airfield, and on 11 September it attacked west (030.34). No source names a place on the way round: the line swings south of the hills between the two."
+  markers:
+    gigye-september:
+      name: Gigye
+      what: "where the northern 12th Division struck first"
+      note: "Taken by the north before dawn, 27 August 1950"
+      basis: sourced
+      why: "030.13. It changed hands again on 29 and 30 August (030.17), which the text tells."
+    angang-september:
+      name: Angang
+      what: "the town whose fall opened the road to Gyeongju"
+      note: "Taken by the north in the night of 3 to 4 September 1950"
+      basis: sourced
+      why: "030.22"
+    pohang-september:
+      name: Pohang
+      what: "the port the southern 3rd Division left; refugees were shelled on a beach here on 1 September"
+      note: "In northern hands again on 6 September 1950"
+      basis: sourced
+      why: "030.25; for the refugees 030.18"
+    gyeongju-september:
+      name: Gyeongju
+      what: "the headquarters of General Coulter, never attacked"
+      note: "Coulter refuses to give it up, 4 September 1950"
+      basis: sourced
+      why: "030.24"
+    yeonil-airfield-september:
+      name: Yeonil airfield
+      what: "the airfield the northern troops did not reach"
+      note: "Never reached by the north, September 1950"
+      basis: sourced
+      why: "030.26"
+    hill-482:
+      name: Hill 482
+      what: "the mountain Unje, taken by the Americans and handed to southern troops"
+      note: "Taken by the Americans about noon, 12 September 1950"
+      basis: sourced
+      why: "030.34"
+  unmarked:
+    Hill 300: "midway between Angang and Gyeongju, under the battle's card: with it the page would show eight icons."
+    Hill 99: "the start of a route; the text names it once."
+    Gongyebong: "a hill south of Angang, named once in the text; the page has its seven icons."
+    Daegu: "where the American regiment came from, west of the frame."
+
+across-the-nam:
+  bbox: [128.27, 35.18, 128.68, 35.43]
+  zones: [north-korea-1950, south-korea-1950-08-31]
+  routes:
+    - id: seventh-division-1950-nam
+      family: north-korea
+      stations: [the Nam river, Chirwon]
+      passage: "Appleman, ch. 23, Midnight Near Masan"
+      basis: reconstruction
+      why: "It crossed north of Komam-ri and by the ferry, turned east into the hills behind the American 2nd Battalion, and its foremost men reached the high ground just south of Chirwon (030.39, 030.40, 030.43). The line through the hills is inferred."
+    - id: thirteenth-regiment-1950-sibidang
+      family: north-korea
+      stations: [Jungam-ri, Sibidang mountain]
+      passage: "Appleman, ch. 23, Midnight Near Masan"
+      basis: reconstruction
+      why: "The attack on the mountain by two battalions of the regiment is given (030.41). That it came by the Masan road from Jungam-ri is inferred from the tanks that moved on that road at the same time."
+    - id: murch-1950-nam
+      family: usa
+      stations: [Jung-ri, the Nam river]
+      passage: "Appleman, ch. 24, the section on the 35th Infantry at the Nam"
+      basis: sourced
+      why: "The 2nd Battalion of the 27th Infantry, north-west from Jung-ri on 2 September to the river line of G Company on 3 September (030.45)."
+    - id: third-battalion-27th-1950-komam-ri
+      family: usa
+      stations: [the Horseshoe, Komam-ri]
+      passage: "Appleman, ch. 24, the section on the 35th Infantry at the Nam"
+      basis: sourced
+      why: "030.46, 3 and 4 September"
+  markers:
+    nam-crossing:
+      name: the Nam river
+      what: "the ferry in the low ground north of Komam-ri, where the police were driven off"
+      note: "Northern troops cross in the night of 31 August 1950"
+      basis: reconstruction
+      why: "The ferry lay between the 2nd Battalion on the river and the 1st on the hills, north of Komam-ri (030.38 to 030.40). No source gives its exact place."
+    sibidang-mountain:
+      name: Sibidang mountain
+      what: "the height above the Masan road that an American company held"
+      note: "Held through attacks on 1 and 3 September 1950"
+      basis: sourced
+      why: "030.41, 030.47"
+    komam-ri-september:
+      name: Komam-ri
+      what: "the crossroads on the Masan road"
+      note: "Americans win the heights above it, 4 September 1950"
+      basis: sourced
+      why: "030.46"
+    namji-bridge:
+      name: the Namji bridge
+      what: "the link between the American 25th and 2nd Divisions"
+      note: "Held by one platoon through the whole attack"
+      basis: sourced
+      why: "030.48"
+    chirwon:
+      name: Chirwon
+      what: "the farthest point of the northern troops, on the high ground just south of it"
+      note: "Northern troops reach the heights south of it, 1 September"
+      basis: sourced
+      why: "030.43"
+    changwon-radio-station:
+      name: "radio station near Changwon"
+      what: "where guerrillas shot bound prisoners"
+      note: "Guerrillas shoot bound prisoners, night of 3 September"
+      basis: reconstruction
+      why: "030.50 gives a relay station on a hilltop near Changwon, four miles from Masan. The hill has no name: the point is set by that distance."
+  unmarked:
+    Masan: "the goal behind the front; the-pass-at-haman marks it."
+    Jung-ri: "the start of a route; the text need not name it."
+
+the-pass-at-haman:
+  bbox: [128.29, 35.16, 128.62, 35.32]
+  zones: [north-korea-1950, south-korea-1950-08-31]
+  routes:
+    - id: sixth-division-1950-haman
+      family: north-korea
+      stations: [Jungam-ri, Haman]
+      passage: "Appleman, ch. 23, Midnight Near Masan"
+      basis: sourced
+      why: "The attack struck at the pass on the road from Jungam-ri to Haman, a little more than a mile west of the town, and the troops entered the town at dawn (030.54, 030.55, 030.59)."
+    - id: check-1950-haman
+      family: usa
+      stations: [Masan, Haman]
+      passage: "Appleman, ch. 24, Counterattack at Haman"
+      basis: sourced
+      why: "Check's battalion came from near Masan to a point two miles east of Haman and attacked west through the town. The line runs on from Haman to the ridge about a mile west of it (030.62)."
+  markers:
+    haman-september:
+      name: Haman
+      what: "the town, lost by the morning of 1 September and bombed that afternoon"
+      note: "Lost by the morning and burning by evening, 1 September 1950"
+      basis: sourced
+      why: "030.59, 030.61, 030.62"
+    haman-pass:
+      name: "the pass west of Haman"
+      what: "the pass and the ridge on both sides of it, lost in the night and won back"
+      note: "Lost in the night of 31 August, won back on 2 September"
+      basis: sourced
+      why: "030.54, 030.55, 030.62. The pass is a little more than a mile west of the town."
+    masan-september:
+      name: Masan
+      what: "the northern division's goal and the American division's headquarters"
+      note: "Goal of the northern 6th Division"
+      basis: sourced
+      why: "030.106, 030.107"
+  unmarked:
+    Busan: "only in the words of the northern commander; far east of the frame."
+    Jungam-ri: "the start of a route; the text names it for the road through the pass."
+
+the-division-cut-in-two:
+  bbox: [128.29, 35.42, 128.58, 35.64]
+  zones: [north-korea-1950, south-korea-1950-08-31]
+  routes:
+    - id: second-division-1950-upo
+      family: north-korea
+      stations: [the Nakdong river, lake Upo, Changnyeong]
+      passage: "Appleman, ch. 23, The North Koreans Split the U.S. 2d Division; ch. 24, The 23d Infantry in Front of Changnyong"
+      basis: reconstruction
+      why: "The northern of the two ways to Changnyeong, which passes above lake Upo (030.68). The start on the river west of the lake is inferred, and so is the last stretch into the town, which two groups entered from the north-west and the south-west (030.74)."
+    - id: second-division-1950-boncho-ri
+      family: north-korea
+      stations: [Jeokpo, Boncho-ri, Changnyeong]
+      passage: "Appleman, ch. 23, The North Koreans Split the U.S. 2d Division; Park Hui-seong, part 4"
+      basis: reconstruction
+      why: "The southern way, the main road below lake Upo (030.68, 030.76). Jeokpo is one of the three crossings Park Hui-seong names (030.69). Which regiment used it is not given."
+    - id: hutchin-1950-boncho-ri
+      family: usa
+      stations: [lake Upo, Boncho-ri]
+      passage: "Appleman, ch. 24, The 23d Infantry in Front of Changnyong"
+      basis: reconstruction
+      why: "From 4 September the 1st Battalion moved south from its place north of the lake to the ring at Boncho-ri (030.73, 030.76). Its road is not given."
+  markers:
+    changnyeong-crossing:
+      name: Jeokpo
+      what: "one of the crossings of the northern 2nd Division"
+      note: "The northern 2nd Division crosses, night of 31 August"
+      basis: sourced
+      why: "030.68, 030.69"
+    upo-lake:
+      name: lake Upo
+      what: "where the 1st Battalion of the 23rd Infantry was cut off, just north of the lake"
+      note: "A cut-off American battalion is reached, 2 September 1950"
+      basis: sourced
+      why: "030.73"
+    ring-of-the-23rd:
+      name: "ring near Boncho-ri"
+      what: "the ring of the American 23rd Infantry on the road west of Changnyeong"
+      note: "The 23rd Infantry holds, 8 and 9 September 1950"
+      basis: sourced
+      why: "030.76, 030.77"
+    changnyeong-september:
+      name: Changnyeong
+      what: "the town the northern division made for"
+      note: "Northern troops in the town, evening of 2 September 1950"
+      basis: sourced
+      why: "030.74"
+  unmarked:
+    Yeongsan: "the southern end of the road that was cut; the-road-to-miryang marks it."
+    Hyeonpung: "north of the frame, one line of the text."
+    Nakdong: "the river itself, on the map as water; the crossing at Jeokpo is marked on it."
+
+the-road-to-miryang:
+  bbox: [128.31, 35.34, 128.92, 35.58]
+  zones: [north-korea-1950, south-korea-1950-08-31]
+  markers:
+    nakdong-bulge-september:
+      name: the Nakdong bulge
+      what: "the bend of the river, held by the American 9th Infantry in posts far apart"
+      note: "Thinly held by the American 9th Infantry, 31 August 1950"
+      basis: sourced
+      why: "030.83"
+    yeongsan-september:
+      name: Yeongsan
+      what: "the town on the road from the bend to Miryang"
+      note: "Refugees are led away from here, from 24 August 1950"
+      basis: sourced
+      why: "030.81"
+    miryang-september:
+      name: Miryang
+      what: "one of the two goals of the northern 9th Division"
+      note: "Goal of the northern 9th Division, with Samnangjin"
+      basis: sourced
+      why: "030.84"
+    samnangjin:
+      name: Samnangjin
+      what: "the other goal, on the way between Daegu and Busan"
+      note: "Goal with Miryang, on the way from Daegu to Busan"
+      basis: sourced
+      why: "030.84"
+  unmarked:
+    Changnyeong: "the-division-cut-in-two marks it; here it is only the other place the refugees left."
+    Daegu: "north of the frame."
+    Busan: "south of the frame."
+    Seoul: "where the northern division came from, far off the frame."
+    Inchon: "where one of its regiments stayed, far off the frame."

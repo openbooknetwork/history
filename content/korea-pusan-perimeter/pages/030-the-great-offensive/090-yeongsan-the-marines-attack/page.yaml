@@ -1,0 +1,40 @@
+# Written by content/korea-pusan-perimeter/.plans/second-nakdong-bulge-1950.mjs. Change it there and run it again.
+title: "The Marines Attack West"
+date: "3 – 5 September 1950"
+when: { from: 1950-09-03, to: 1950-09-05 }
+zones: []
+routes: []
+sources:
+  - "R. E. Appleman, South to the Naktong, North to the Yalu, US Army official history, ch. 24"
+  - "L. Montross and N. A. Canzona, U.S. Marine Operations in Korea, vol. 1, The Pusan Perimeter"
+  - "J. C. Chapin, Fire Brigade: U.S. Marines in the Pusan Perimeter"
+map_sources:
+  - text: "River, road and places: © OpenStreetMap contributors, ODbL"
+    url: https://www.openstreetmap.org/copyright
+bbox: [128.426, 35.428, 128.535, 35.482]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.35968, 35.58], [128.36069, 35.57638], [128.3596, 35.56896], [128.35692, 35.56377], [128.35027, 35.55343], [128.34959, 35.55057], [128.34981, 35.54497], [128.35184, 35.53695], [128.361, 35.52688], [128.37158, 35.51797], [128.39124, 35.50957], [128.40392, 35.50258], [128.41825, 35.4956], [128.42344, 35.49188], [128.42478, 35.48973], [128.42524, 35.48804], [128.42487, 35.48356], [128.42158, 35.47731], [128.41998, 35.47552], [128.41503, 35.4718], [128.41025, 35.46909], [128.39478, 35.46322], [128.38279, 35.45807], [128.3801, 35.45628], [128.37695, 35.45322], [128.37569, 35.45051], [128.37482, 35.44691], [128.37595, 35.4413], [128.37724, 35.43896], [128.38597, 35.4277], [128.38874, 35.42593], [128.39549, 35.42286], [128.40596, 35.4198], [128.4188, 35.4173], [128.42191, 35.41601], [128.424, 35.41442], [128.42652, 35.41147], [128.43686, 35.39295], [128.44007, 35.38929], [128.44457, 35.38647], [128.44999, 35.38438], [128.46367, 35.38111], [128.47193, 35.3806], [128.47679, 35.38103], [128.47995, 35.38188], [128.49677, 35.39501], [128.49952, 35.3964], [128.50393, 35.39732], [128.50925, 35.39711], [128.51472, 35.39599], [128.53283, 35.38743], [128.5519, 35.37991], [128.55848, 35.37837], [128.56499, 35.37803], [128.57388, 35.37857], [128.58047, 35.37973], [128.58504, 35.38296], [128.59365, 35.39217], [128.59653, 35.3936], [128.6, 35.39317]], width: 280, id: nakdong, name: The Nakdong}
+  works:
+    - {side: neutral, width: 45, id: road, name: The road from the river by Yeongsan to Miryang, path: [[128.383, 35.44], [128.3884, 35.4354], [128.3985, 35.4271], [128.4107, 35.424], [128.4188, 35.4316], [128.4203, 35.4359], [128.4302, 35.4418], [128.4355, 35.4454], [128.4407, 35.4448], [128.4489, 35.4492], [128.4495, 35.4584], [128.4594, 35.4578], [128.4701, 35.4571], [128.4811, 35.4587], [128.4891, 35.4605], [128.4983, 35.4573], [128.5089, 35.4589], [128.5189, 35.4595], [128.5265, 35.4567], [128.5272, 35.4523], [128.5277, 35.4508], [128.5326, 35.4483], [128.5372, 35.4456], [128.5493, 35.4447], [128.5577, 35.4436]]}
+  units:
+    - {side: usa, type: infantry, at: [128.5085, 35.466], width: 600, depth: 300, facing: 270, id: ninth-infantry, name: '9th Infantry under John Hill, on the right of the Marines'}
+    - {side: usa, type: infantry, at: [128.51, 35.4535], width: 500, depth: 280, facing: 265, id: engineers, name: 'American engineers, on the ridge west of the town'}
+    - {side: usa, type: infantry, at: [128.5195, 35.459], width: 600, depth: 300, facing: 275, id: marines-second-battalion, name: '2nd Battalion, 5th Marines, under Raymond Murray, coming through the town'}
+    - {side: usa, type: infantry, at: [128.5205, 35.4445], width: 600, depth: 300, facing: 280, id: marines-first-battalion, name: '1st Battalion, 5th Marines, under Raymond Murray, south of the town'}
+    - {side: north-korea, type: infantry, at: [128.4955, 35.4665], width: 700, depth: 300, facing: 95, id: first-regiment, name: '1st Regiment, northern 9th Division, under Pak Kyo-sam'}
+    - {side: north-korea, type: infantry, at: [128.4965, 35.453], width: 700, depth: 300, facing: 85, id: second-regiment, name: '2nd Regiment, northern 9th Division, under Pak Kyo-sam'}
+    - {side: north-korea, type: infantry, at: [128.4395, 35.4405], width: 900, depth: 300, facing: 65, id: northern-fourth-division, name: 'Part of the northern 4th Division, about 5,500 men in all, on Obong-ri ridge'}
+    - {side: north-korea, type: infantry, at: [128.4335, 35.4635], width: 700, depth: 300, facing: 95, id: northern-fourth-division, name: 'Part of the northern 4th Division, about 5,500 men in all, on Cloverleaf Hill'}
+    - {side: north-korea, type: armour, at: [128.4425, 35.4478], width: 350, depth: 260, facing: 60, id: northern-tanks, name: 'Two northern tanks at Dugok, 5 September'}
+  arrows:
+    - {side: north-korea, path: [[128.4995, 35.4532], [128.5025, 35.4533], [128.5055, 35.4534]], width: 110, id: second-regiment, name: 'The northern 9th Division strikes first, at dawn on 3 September'}
+    - {side: usa, path: [[128.504, 35.4695], [128.488, 35.4725], [128.46, 35.4675], [128.4455, 35.463]], width: 110, id: ninth-infantry, name: The 9th Infantry nears Cloverleaf Hill by 5 September}
+    - {side: usa, path: [[128.5155, 35.4598], [128.503, 35.4605], [128.489, 35.4625]], width: 110, id: marines-second-battalion, name: The 2nd Battalion attacks north of the road on 3 September}
+    - {side: usa, path: [[128.5165, 35.4448], [128.503, 35.4455], [128.49, 35.4475], [128.47, 35.4525], [128.4515, 35.4495]], width: 110, id: marines-first-battalion, name: 'The 1st Battalion attacks south of the road, and takes the hills at the pass on 5 September'}
+    - {side: usa, path: [[128.5105, 35.4498], [128.5135, 35.4508], [128.517, 35.4522]], width: 80, id: ninth-infantry, name: American troops are driven off the ridge at dawn, style: dashed}
+    - {side: north-korea, path: [[128.444, 35.4488], [128.4455, 35.4505], [128.447, 35.4525]], width: 80, id: northern-tanks, name: Northern infantry and two tanks attack from Dugok on 5 September}
+  clashes:
+    - {at: [128.4483, 35.4535], size: 220}
+markers: [yeongsan-the-marines-attack-yeongsan, yeongsan-the-marines-attack-murray, yeongsan-the-marines-attack-hill, yeongsan-the-marines-attack-pak, yeongsan-the-marines-attack-cloverleaf-hill, yeongsan-the-marines-attack-obong-ri-ridge]

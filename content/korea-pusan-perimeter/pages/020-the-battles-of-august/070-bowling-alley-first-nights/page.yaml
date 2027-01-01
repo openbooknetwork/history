@@ -1,0 +1,43 @@
+# Written by content/korea-pusan-perimeter/.plans/bowling-alley-1950.mjs. Change it there and run it again.
+title: "The First Night Attacks"
+date: "18 – 20 August 1950"
+when: 1950-08-18
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu, US Army official history, chapter 19."
+  - "Yang Yeong-jo, \"The battle of Dabu-dong\", South Korean government site, from the army newspaper, 8 June 2010 (in Korean)."
+  - "John D. Dill, Fire Support in the Pusan Perimeter, US Army Command and General Staff College."
+map_sources:
+  - text: "Stream and places: © OpenStreetMap contributors, ODbL"
+    url: https://www.openstreetmap.org/copyright
+bbox: [128.49, 35.982, 128.6, 36.11]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.53746, 36.06672], [128.5366, 36.06792], [128.53638, 36.06933], [128.53788, 36.07136], [128.53909, 36.07446], [128.53647, 36.08054], [128.5358, 36.08608], [128.53497, 36.08823], [128.53492, 36.09102], [128.53557, 36.09315], [128.53478, 36.09592], [128.53025, 36.10249], [128.52514, 36.10467], [128.52385, 36.10695], [128.51975, 36.10945], [128.5163, 36.10954], [128.51258, 36.1086], [128.50782, 36.10978], [128.50528, 36.1123], [128.49716, 36.11524], [128.49648, 36.11681], [128.49642, 36.11999], [128.49484, 36.12379], [128.49239, 36.12609], [128.49096, 36.12934], [128.48937, 36.13146], [128.48591, 36.13262], [128.4836, 36.13217], [128.48323, 36.13117], [128.48023, 36.12926], [128.46945, 36.12874], [128.46817, 36.12994], [128.46451, 36.13135], [128.46, 36.1311]], width: 50, id: stream, name: The stream beside the road}
+  works:
+    - {side: neutral, width: 60, id: road, name: The road from Sangju to Daegu, path: [[128.526, 36.1005], [128.5325, 36.0975], [128.5355, 36.093], [128.538, 36.087], [128.537, 36.08], [128.539, 36.073], [128.5375, 36.066], [128.536, 36.058], [128.529, 36.054], [128.523, 36.045], [128.539, 36.037], [128.546, 36.027], [128.5505, 36.012], [128.552, 36.004], [128.556, 35.99]]}
+  units:
+    - {side: usa, type: infantry, at: [128.53022, 36.075], width: 700, depth: 340, facing: 0, id: us-27th-1st-battalion, name: '1st Battalion of the American 27th Infantry under Michaelis, left of the road'}
+    - {side: usa, type: infantry, at: [128.52789, 36.08007], width: 420, depth: 340, facing: 0, id: us-27th-1st-battalion, name: 'C Company of the 1st Battalion, furthest forward, on high ground'}
+    - {side: usa, type: infantry, at: [128.54722, 36.075], width: 700, depth: 340, facing: 0, id: us-27th-2nd-battalion, name: '2nd Battalion of the American 27th Infantry under Michaelis, on the road and east of it'}
+    - {side: usa, type: armour, at: [128.53872, 36.075], width: 340, depth: 340, facing: 0, id: us-tanks, name: 'American tanks, on the road and in the stream bed'}
+    - {side: usa, type: artillery, at: [128.556, 35.9896], width: 700, depth: 340, facing: 0, id: us-guns, name: 'American guns, behind the infantry'}
+    - {side: south-korea, type: infantry, at: [128.51344, 36.06957], width: 1100, depth: 340, facing: 0, id: south-west-heights, name: 'Troops of the southern 1st Division under Paik, on the heights west of the road'}
+    - {side: south-korea, type: infantry, at: [128.56345, 36.06957], width: 1100, depth: 340, facing: 0, id: south-east-heights, name: 'Troops of the southern 1st Division under Paik, on the heights east of the road'}
+    - {side: south-korea, type: infantry, at: [128.58235, 36.04877], width: 800, depth: 340, facing: 0, id: south-10th-regiment, name: 'Troops of the southern 10th Regiment, on the Gasan side'}
+    - {side: usa, type: infantry, at: [128.55067, 35.99421], width: 700, depth: 340, facing: 0, id: us-23rd, name: 'American 23rd Infantry under Freeman, guarding the guns'}
+    - {side: usa, type: infantry, at: [128.546, 36.02678], width: 800, depth: 340, facing: 330, id: us-23rd, name: 'American 23rd Infantry under Freeman, on the road behind the 27th'}
+    - {side: north-korea, type: armour, at: [128.51955, 36.10286], width: 500, depth: 340, facing: 110, id: north-tanks, name: 'Northern tanks, reported to be 14, and self-propelled guns, back by Sinjumak'}
+    - {side: north-korea, type: infantry, at: [128.54267, 36.08993], width: 700, depth: 340, facing: 180, id: north-valley-infantry, name: 'Infantry of the northern 13th Division, on the road'}
+  arrows:
+    - {side: north-korea, path: [[128.52844, 36.09897], [128.5355, 36.09309], [128.53778, 36.08703], [128.53711, 36.08314], [128.538, 36.07799]], width: 130, id: north-tanks, name: 'Northern tanks come down the road by night, on 18 and 20 August'}
+    - {side: north-korea, path: [[128.54322, 36.08812], [128.54367, 36.08314], [128.544, 36.07753]], width: 130, id: north-valley-infantry, name: Northern infantry attacks with the tanks and is driven back}
+    - {side: south-korea, path: [[128.51344, 36.07138], [128.5131, 36.0759], [128.51255, 36.07998]], width: 130, id: south-west-heights, name: 'The southern troops attack along the ridge, 19 August'}
+    - {side: south-korea, path: [[128.56345, 36.07138], [128.56378, 36.0759], [128.56434, 36.07998]], width: 130, id: south-east-heights, name: 'The southern troops attack along the ridge, 19 August'}
+    - {side: south-korea, path: [[128.57568, 36.02705], [128.57401, 36.0352], [128.58012, 36.04605]], width: 130, id: south-10th-regiment, name: 'Troops of the southern 10th Regiment come to the Gasan side, 19 August'}
+    - {side: usa, path: [[128.55378, 35.9963], [128.552, 36.00371], [128.55051, 36.01167], [128.54722, 36.02434]], width: 130, id: us-23rd, name: 'The American 23rd Infantry comes up the road, 19 August'}
+  clashes:
+    - {at: [128.54044, 36.07708], size: 260}
+markers: [bowling-alley-first-nights-soi-ri, bowling-alley-first-nights-sinjumak, bowling-alley-first-nights-michaelis, bowling-alley-first-nights-paik, bowling-alley-first-nights-gasan, bowling-alley-first-nights-freeman]

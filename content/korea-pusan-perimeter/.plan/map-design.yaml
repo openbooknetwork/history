@@ -1,0 +1,196 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+extent: [123.5, 32.8, 132.0, 40.5]
+land: ["North Korea", "South Korea"]
+countries: ["North Korea", "South Korea", "Japan", "China"]
+max_zoom: 15
+families:
+  - id: south-korea
+    state: "The Republic of Korea, its army, police and Marines, and the land that its army and its American and British allies hold together: the Pusan Perimeter."
+    priority: 0
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["southern", "rok", "perimeter"]
+    sections: ["010", "020", "030", "040"]
+  - id: north-korea
+    state: "The Democratic People's Republic of Korea, its army, and the land it holds north and south of the old border."
+    priority: 1
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["northern", "dprk", "nkpa"]
+    sections: ["010", "020", "030", "040"]
+  - id: usa
+    state: "The United States: the divisions of the Eighth Army, the Marines and the aircraft that fight for the perimeter. It holds no land of its own, and has routes and units alone."
+    priority: 0
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "united-states"]
+    sections: ["010", "020", "030", "040"]
+  - id: britain
+    state: "The United Kingdom: the two battalions of the 27th Brigade that go into the line south-west of Daegu on 5 September. It has routes and units alone."
+    priority: 0
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british"]
+    sections: ["040"]
+zones:
+  - id: north-korea-1950
+    family: north-korea
+    land: "All of Korea on the mainland, north and south of the old border, with Jinju. What the south holds on the day of a page, the zone of south-korea of that day, lies over it, and that land is not the north's."
+    years: "31 July to 15 September 1950"
+    stands: [{ from: "1950-07-31", to: "1950-09-15" }]
+    basis: "Its edge on each day is the front, which is the edge of the zone of south-korea of that day. That the rest of Korea behind the front is northern is inferred from the claims that put the northern divisions all along that front, from the coast west of Masan to the coast north of Pohang; no claim lists the land behind them. Jinju fell on 31 July."
+    claims: ["010.9", "010.24", "010.80", "030.9"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+
+  # The land the south and its allies hold, one zone for each stage of the front, whole and right on its days.
+  - id: south-korea-1950-07-31
+    family: south-korea
+    land: "The south-east of Korea: Busan, Gyeongsan, Daegu, Masan, Changwon, Miryang, Yeongsan, Changnyeong, Hyeonpung, Waegwan, Yeongcheon, Gyeongju, Angang, Gigye and Pohang; in the south the roads west of Masan by Jindong-ri, and by Komam-ri and Chungam-ni to the pass called the Notch, with the peninsula of Tongyeong; in the west the Nakdong with a narrow strip of its far bank; in the north the mountains to the east coast just south of the town of Yeongdeok, which is not in it. The islands of Geoje, Jeju and Ulleungdo. Not in it: Seobuk mountain, north of Jindong-ri."
+    years: "31 July to 3 August 1950"
+    stands: [{ from: "1950-07-31", to: "1950-08-03" }]
+    basis: "No claim gives the line of these days. The west is inferred from the claims that have the Americans draw back over the Nakdong, all but a rear guard by nightfall of 3 August, and stand on its east bank by the morning of 4 August: so a strip of the west bank, its width a guess, was still theirs. On the roads to Masan the edge is at the Notch and west of Jindong-ri, where the Americans fought on 2 and 3 August; Jinju was lost on 31 July. Seobuk mountain, between the two roads, was the base of the northern troops who attacked Jindong-ri on 3 August, so it is left out. Appleman has northern troops there as early as the first week of August; that it was northern from the first day of the stage is inferred, since no claim gives the day they came. The north is inferred from the order of the southern divisions on 4 August. That line ended on the coast at Yeongdeok. The town changed hands for two weeks, and the southern 3rd Division won it back only at 18:00 on 2 August and lost it again on 5 August: the zone shows the days on which its pages open, 31 July and 2 August, so it leaves the town out, and that it was northern on 31 July is inferred. No claim has northern troops at Tongyeong before 17 August or on Geoje at all; Jeju and Ulleungdo are inferred, since no claim has northern troops there."
+    claims: ["010.1", "010.2", "010.3", "010.5", "010.9", "010.11", "010.15", "010.16", "010.18", "010.19", "010.22", "010.24", "010.69", "010.112", "020.45", "020.50", "020.106"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-08-05
+    family: south-korea
+    land: "The land behind the Nakdong: Busan, Gyeongsan, Daegu, Masan, Changwon, Jindong-ri, Komam-ri, Chungam-ni and the pass called the Notch, Haman, Miryang, Yeongsan with the whole bend of the river west of it, Changnyeong, Hyeonpung, Yongpo, Waegwan, Yeongcheon, Gyeongju, Angang, Gigye and Pohang. The edge runs from the coast west of Jindong-ri north, on the near side of Seobuk mountain, then by the Notch to the Nam, down the Nam to the Nakdong, up the east bank of the Nakdong to above Waegwan, and through the mountains to the east coast at Hill 181, at the southern edge of Yeongdeok. The town of Yeongdeok and Seobuk mountain are not in it. The peninsula of Tongyeong, and the islands of Geoje, Jeju and Ulleungdo."
+    years: "5 August 1950"
+    stands: [{ from: "1950-08-05", to: "1950-08-05" }]
+    basis: "The river is the edge by the claims: by the morning of 4 August the troops stood on the east bank with the bridges destroyed, and the 34th Infantry held the bend. In the south the 35th Infantry stood at the Notch from the evening of 3 August, and won back on 6 August the ground a company had lost there, so the pass is southern; the edge between it and the coast is inferred, since both sides regrouped west of Masan. Seobuk mountain, the northern base in the attack on Jindong-ri, is left out as in the stage before: Appleman has northern troops there from the first week of August, never driven out, and no claim has it won before 21 August. The mountains in the north are inferred from the order of the southern divisions; on the coast the southern troops were driven out of Yeongdeok to Hill 181 on 5 August, the day a page opens. The northern crossing into the bend began at midnight of 5 August, after this stage. Tongyeong and the islands as in the stage before."
+    claims: ["010.16", "010.18", "010.19", "010.22", "010.24", "010.30", "010.33", "010.69", "010.112", "020.45", "020.50", "020.106"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-08-08
+    family: south-korea
+    land: "As south-korea-1950-08-05, less the greater part of Cloverleaf Hill, the ridge of Obong-ri and the ground of the bend behind them to the Nakdong, and less Hill 255 east of Jindong-ri; with the northern road west of Masan from the Notch to the high ground just short of Muchon-ri, and with Hill 181 on the east coast to a point just south of Yeongdeok. The town of Yeongdeok and Seobuk mountain are still not in it."
+    years: "8 August 1950"
+    stands: [{ from: "1950-08-08", to: "1950-08-08" }]
+    basis: "The day the second phase of the battle in the bend opens. The two heights were lost on 7 August; the attack late on 8 August won a part of them, and the north had the ridge back that night. Robertson has the Americans on Ohang Hill by the river, which is left out, as the zone follows Appleman. The 35th Infantry reached the high ground before Muchon-ri on 8 August, after it secured the pass at the Notch and the high ground north of it on 7 August; its road is drawn as a narrow strip. On the coast the southern troops took Hill 181 and on 7 August pushed the north back to a point just south of Yeongdeok; the bridge at Ganggu-dong below the town was blown on 9 August, after this stage. The rest of the front of the southern army in the north is inferred as unchanged: its line was under attack from 5 August, and no claim gives a new line before 9 August. Seobuk mountain stays northern: Appleman has it in northern hands all through the attack of Task Force Kean. The rest rests on the stage before."
+    claims: ["010.16", "010.19", "010.24", "010.37", "010.38", "010.68", "010.69", "010.94", "010.95", "010.112", "010.113", "020.106"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-08-14
+    family: south-korea
+    land: "Busan, Gyeongsan, Daegu, Masan, Changwon, Jindong-ri, Haman and the ridge west of it with Battle Mountain and Pil peak, Komam-ri and Sibidang mountain, Namji-ri, Miryang, Yeongsan, Changnyeong, Hyeonpung, Yongpo, Hill 268, Waegwan, Hill 303, Hill 328, Suam mountain, Dabu-dong and the road north of it to Sinjumak, Gasan, Bohyeon mountain, Yeongcheon, Gyeongju, Angang, Yeonil airfield and Guryongpo; a pocket on the coast at Cheongha, ten miles north of Pohang; the peninsula of Tongyeong, and the islands of Geoje, Jeju and Ulleungdo. The edge runs from the coast west of Jindong-ri on the near side of the highest peak of Seobuk mountain, by the ridge west of Haman and Sibidang mountain to the Nam, down the Nam and up the Nakdong to above Hill 303, then by Suam mountain, the road just north of Sinjumak, the hills south of Gunwi and Bohyeon mountain to south of Gigye and south of Pohang. Not in it: the bend of the Nakdong west of Yeongsan with Cloverleaf Hill and the ridge of Obong-ri, Hill 409 near Hyeonpung, Yuhak mountain, the highest peak of Seobuk mountain, Gigye, Heunghae and Pohang."
+    years: "14 to 16 August 1950"
+    stands: [{ from: "1950-08-14", to: "1950-08-16" }]
+    basis: "By places, with no drawn line. In the south Task Force Kean was back about where it had started on 14 August, so the ground it won to Muchon-ri and Goseong is out; the line of the 35th and 24th Infantry from 15 August gives the edge. The northern 6th Division held the mountains west of Masan. Who held Seobuk mountain is told in two ways: Appleman has the north control its area all through the attack of Task Force Kean and never driven out, though he gives an American company a position and southern police a post on the mountain; the later army history has an American battalion take over the high ground from Pil peak to Seobuk mountain on 15 August. The zone follows Appleman and leaves the highest peak to the north, and that the posts did not reach the peak is inferred. In the bend the northern 16th Regiment stood on the two heights; the parts of Cloverleaf Hill won on 14 August are too small to draw. The bridgehead at Yongpo was gone by dusk of 14 August. The bridge at Namji-ri was lost before this stage, on 11 August in Appleman, and Robertson has northern troops in the place from the evening of 9 August; the American 27th Infantry won it back in the night of 11 August in Appleman, a night earlier in Robertson, so it is southern here. A company held Hill 303, surrounded from 15 August, until the night of 16 August. North of Daegu the southern army was ordered to the line Hill 303, Dabu-dong, Gunwi, Bohyeon mountain; Gunwi itself is left out by inference, since a northern regiment came from there on 22 August. Hill 328 changed hands: the southern 15th Regiment was sent there on 13 August, and lost and retook it again and again in the northern attack that began on 15 August. No claim gives a day on which it stayed northern, and the southern division had it in its line at the end of August, so it is drawn as held, by inference, here and in the stages after. The 12th Regiment was sent to Suam mountain, and a later claim has it lost again on 19 August, so it is drawn as held. The 11th Regiment was sent to Sinjumak on the road on 13 August and was pushed back to Bokgok in the attack that began on 15 August. No claim gives the day it left Sinjumak, so the place is drawn as held through this stage, by the front of 14 August, the day the pages open. Gigye was lost by 9 August. Who held Pohang is disputed: neither side in Appleman, the north until 18 August in Field; the zone follows Field and leaves it out. The southern 3rd Division held out at Cheongha until its ships took it off from the night of 16 August. That these changes began before 14 August is left undrawn, since no page opens between 8 and 14 August."
+    claims: ["010.16", "010.42", "010.43", "010.49", "010.61", "010.69", "010.71", "010.80", "010.86", "010.90", "010.94", "010.95", "010.96", "010.97", "010.98", "010.99", "010.100", "010.103", "010.47", "020.1", "020.2", "020.3", "020.4", "020.7", "020.8", "020.19", "020.25", "020.28", "020.31", "020.32", "020.45", "020.50", "020.59", "020.70", "020.92", "020.106"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: south-korea-1950-08-17
+    family: south-korea
+    land: "As south-korea-1950-08-14, less Tongyeong with its peninsula and the pocket at Cheongha, and less Sinjumak, so that the edge on the road is just above Dabu-dong; with Cloverleaf Hill and the northern knobs of the ridge of Obong-ri, Hills 102 and 109. Hill 303 is in it."
+    years: "17 August 1950"
+    stands: [{ from: "1950-08-17", to: "1950-08-17" }]
+    basis: "Northern troops came into Tongyeong at one in the morning of 17 August, in the Encyclopedia of Korean Culture; the southern Marines landed at 18:00 that day, or on 19 August in Appleman, and their first ground is left to the next stage. Hill 303 was lost in the night of 16 August and retaken by 16:30 on 17 August, and is drawn as retaken. The Americans took Cloverleaf Hill and the two knobs that afternoon. The southern 3rd Division had left the coast at Cheongha in the night. The northern 13th Division broke through that day to the road above Dabu-dong, and the village stayed southern. The southern 11th Regiment had been pushed back from Sinjumak to Bokgok in the attack that began on 15 August; that Sinjumak was northern by 17 August is inferred from the two. The highest peak of Seobuk mountain stays northern by Appleman, as in the stage before, where the later army history differs. Gigye was still northern: the order to leave it was given at 20:00. Pohang as in the stage before."
+    claims: ["010.52", "010.98", "010.100", "010.104", "020.7", "020.10", "020.32", "020.33", "020.45", "020.48", "020.62", "020.106"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-08-18
+    family: south-korea
+    land: "As south-korea-1950-08-17, with the ridge of Obong-ri and the bend of the Nakdong behind it, all but a last strip by the river at Hill 311; the peninsula of Tongyeong with Jangpyeong, the Wonmun pass and Maeil hill, but not the town; Gigye; Pohang; and the road north of Dabu-dong for about two miles, to just north of Soi-ri and short of the fork at Cheonpyeong. Sinjumak and the highest peak of Seobuk mountain are still not in it."
+    years: "18 August 1950"
+    stands: [{ from: "1950-08-18", to: "1950-08-18" }]
+    basis: "The Marines took the ridge of Obong-ri and most of Hill 311 on 18 August, and the last of the hill on 19 August. The southern Marines had the Wonmun pass and Maeil hill at dawn of 18 August and cleared Tongyeong from noon to ten the next morning, in the Encyclopedia of Korean Culture; Appleman has the landing on 19 August, and the zone follows the first, the story's day. Gigye was retaken that afternoon, in the Encyclopedia of Korean Culture. Pohang is southern again on 18 August in Field, and by 19 August in Appleman. The 27th Infantry went about two miles up the road and dug in. Battle Mountain was attacked that day and is drawn as held. The highest peak of Seobuk mountain stays northern by Appleman, who has it won first on 21 August; the later army history has Americans on the high ground there from 15 August."
+    claims: ["010.55", "010.57", "010.104", "010.106", "020.48", "020.49", "020.50", "020.51", "020.71", "020.72", "020.82", "020.83", "020.84", "020.105", "020.106"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-08-21
+    family: south-korea
+    land: "As south-korea-1950-08-18, with the whole bend of the Nakdong west of Yeongsan, the town of Tongyeong, and the ground to two miles north of Gigye and five and a half miles north of Pohang; less Suam mountain and the peak of Battle Mountain. Yuhak mountain, Hill 409 and the highest peak of Seobuk mountain are still not in it."
+    years: "21 and 22 August 1950"
+    stands: [{ from: "1950-08-21", to: "1950-08-22" }]
+    basis: "The bend was empty of northern troops on 19 August, Tongyeong was cleared by ten that morning, and the lines north of Gigye and Pohang were reached by 20 August. Suam mountain was lost again on 19 August. The peak of Battle Mountain fell on 20 August, was won and lost again on 21 August, and was held only from 23 August. Yuhak mountain was retaken in the night of 22 August by the government page, and is left to the next stage; the Korean Wikipedia article has 21 August. The Americans took Seobuk mountain on the morning of 21 August, were driven off that evening, and seized the peak again only about five hours after noon on 22 August, in Appleman: so it is still drawn as northern, and is left to the next stage. The northern regiment that went round behind the 27th Infantry on 22 August held no ground that a claim gives, and is not drawn. The stage begins on 21 August, the day a page opens, and not on the days of the changes."
+    claims: ["010.57", "010.61", "010.107", "020.19", "020.23", "020.51", "020.73", "020.74", "020.92", "020.105"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-08-23
+    family: south-korea
+    land: "As south-korea-1950-08-21, with Yuhak mountain, the peak of Battle Mountain and the highest peak of Seobuk mountain. Suam mountain, Hill 409 and Sinjumak are still not in it."
+    years: "23 August 1950"
+    stands: [{ from: "1950-08-23", to: "1950-08-23" }]
+    basis: "Yuhak mountain was retaken in the night of 22 August by the government page, a day earlier in the Korean Wikipedia article. The Americans and southern police held the peak of Battle Mountain on 23 August. An American company seized the peak of Seobuk mountain late on 22 August, in Appleman. Northern counterattacks in the night kept its battalion from making the place firm, and on 23 August the high ground 1,000 yards south-west of the peak could not be taken: the peak is drawn as southern, and that ground is not. The later army history has the mountain under American control at the end of August. Appleman writes of the September offensive that the same battalion never won the highest peak, and does not explain how the two fit: that the peak was held from this stage to the end of August is inferred. Suam mountain was retaken only on 28 August. Hill 741 was lost on 23 August and won back on a day that no claim gives, so it is drawn as southern. The northern 13th Division blew up the road that day and drew back, how far is not given. The southern 1st Division occupied Sinjumak on a day that its one source, the government page, does not give, told after the northern advance of 23 August and before the relief of the 27th Infantry, which began on the evening of 25 August. That it was still northern on 23 August is inferred, so the edge stays short of Cheonpyeong, and the stage stands on that day alone."
+    claims: ["010.61", "010.107", "020.23", "020.24", "020.25", "020.74", "020.78", "020.98", "020.100", "020.105", "020.107", "040.119"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: south-korea-1950-08-27
+    family: south-korea
+    land: "As south-korea-1950-08-23, less Gigye and its valley, to a front on the hills of the south side of the valley; with the fork at Cheonpyeong and Sinjumak, so that the edge on the road is just north of Sinjumak. Angang and Pohang are in it."
+    years: "27 August 1950"
+    stands: [{ from: "1950-08-27", to: "1950-08-27" }]
+    basis: "The northern 12th Division took Gigye before dawn on 27 August, and the Capital Division fell back three miles to the south side of the valley. The edge between there and the coast north of Pohang is inferred. Suam mountain was retaken a day later, on 28 August. The southern 1st Division occupied Sinjumak before the 27th Infantry was released, by the government page alone, which gives no day; that it was done by 27 August is inferred from the relief of that regiment, which was complete on 26 August. Cheonpyeong, on the road to it, is inferred with it. The peak of Seobuk mountain as in the stage before."
+    claims: ["010.107", "020.25", "020.84", "020.100", "020.105", "020.107", "030.13"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-08-31
+    family: south-korea
+    land: "Busan, Gyeongsan, Daegu, Masan, Changwon, Jindong-ri, Haman and the ridge west of it with Battle Mountain and Pil peak, Seobuk mountain, Komam-ri and Sibidang mountain, Chirwon, Namji-ri, Miryang, Samnangjin, Yeongsan with the whole bend of the Nakdong, Cloverleaf Hill and the ridge of Obong-ri, Changnyeong, lake Upo, Hyeonpung, Yongpo, Waegwan, Hill 303, Hill 328, Suam mountain, Yuhak mountain, Dabu-dong and the road north of it by Cheonpyeong to Sinjumak, Gasan, Sinnyeong, Bohyeon mountain, Yeongcheon, Gyeongju, Angang, Yeonil airfield and Pohang; Tongyeong, and the islands of Geoje, Jeju and Ulleungdo. The edge runs from the coast west of Jindong-ri by the ridge west of Haman to the Nam, down the Nam and up the east bank of the Nakdong to above Hill 303, then by Suam mountain, Yuhak mountain, the road just north of Sinjumak and Bohyeon mountain to the hills south of the Gigye valley and to Hill 99 north of Pohang. Not in it: Hill 409 west of Hyeonpung, Gigye and Hill 99."
+    years: "31 August 1950, before the attack of that night"
+    stands: [{ from: "1950-08-31", to: "1950-08-31" }]
+    basis: "The front before the northern attack late that evening. By places, with no drawn line: the 35th Infantry from the Namji bridge along the Nam to the Masan road, the 24th on the ridge west of Haman, the 2nd Division on the river, the northern 10th Division on Hill 409. Battle Mountain was retaken on 30 August. The later army history has Battle Mountain, Pil peak and Seobuk mountain still under American control at the end of August, where Appleman has a stalemate; the zone follows the first. Appleman has the peak of Seobuk mountain seized on 22 August, and writes later that the same battalion never won the highest peak. Sinjumak was occupied by the southern 1st Division before the end of the relief of 26 August, by the government page alone; no claim has it lost by this day, and that it was still held is inferred. Who held Suam mountain, which the Americans call Hill 518, is disputed: the government page has the southern 1st Division retake it on 28 August and hold it, and Appleman has it thought to be a northern assembly point two days before 1 September; the zone follows the government page. Gigye was won on 29 August and lost for good at dawn of 30 August. Hill 99 is known as northern from the attack of 2 September. Sinnyeong and Bohyeon mountain are inferred from the southern 6th and 8th Divisions in the mountains north of Yeongcheon at the start of September. The stage begins on the day the pages open."
+    claims: ["010.61", "020.23", "020.25", "020.51", "020.75", "020.78", "020.84", "020.100", "020.105", "020.107", "030.17", "030.20", "030.38", "030.54", "030.66", "030.80", "030.82", "030.83", "040.3", "040.53", "040.57", "040.78", "040.119"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-09-02
+    family: south-korea
+    land: "As south-korea-1950-08-31, less the bend of the Nakdong with Cloverleaf Hill and the ridge of Obong-ri to the hills half a mile west of Yeongsan, less the ground north of it from the river to the road between Yeongsan and Changnyeong with the town of Changnyeong, and less Suam mountain, which the Americans call Hill 518, and less the highest peak of Seobuk mountain. Yeongsan, Haman with the ridge west of it, Sibidang mountain, Komam-ri, Chirwon, Namji-ri, Battle Mountain, Pil peak, Sinjumak, Bohyeon mountain, and the posts of the 23rd Infantry north of lake Upo and west of Changnyeong are in it."
+    years: "2 September 1950"
+    stands: [{ from: "1950-09-02", to: "1950-09-02" }]
+    basis: "The front as it stood in the evening. The northern attack made a hole six miles wide and eight miles deep in the 2nd Division and cut the road between Changnyeong and Yeongsan; its outline is inferred. Yeongsan, entered in the night, was retaken at 15:00, and the Americans held the first low hills half a mile beyond it. Northern troops were in Changnyeong that evening. Haman was lost on 1 September, and the old line west of it was won back at noon on 2 September. About 3,000 northern soldiers were behind the 35th Infantry, which kept its positions, so its ground stays southern and theirs is not drawn. An order of 1 September calls Hill 518 enemy-held; no claim gives the day it was lost after 28 August, and Appleman has it thought to be a northern assembly point before the end of the month. The highest peak of Seobuk mountain is inferred as northern: the 5th Infantry seized the peak on 22 August, and in Appleman the same battalion never won the highest peak during the offensive of September. He does not explain how the two fit, and no claim gives a day on which it was lost. Bohyeon mountain was attacked in the night of 2 September and given up the next day, in a South Korean newspaper. Yuhak mountain and Hill 328, in the southern line on 28 August, are still drawn as southern, since Dabu-dong and Hill 303 beside them are. No claim gives the day Sinjumak was lost after the southern army occupied it in August: it is drawn as southern by inference, since Hill 448, nearer to Dabu-dong on the same road, was not yet overrun. Hill 448, Dabu-dong, Gasan and Hyeonpung were lost only in the night that followed or on the next day."
+    claims: ["020.25", "020.105", "020.107", "030.42", "030.43", "030.48", "030.59", "030.62", "030.71", "030.72", "030.73", "030.74", "030.76", "030.80", "030.90", "030.91", "030.92", "030.94", "040.2", "040.3", "040.29", "040.30", "040.57", "040.119"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-09-03
+    family: south-korea
+    land: "As south-korea-1950-09-02, with the ground west of Yeongsan to about two miles from the town; less Hyeonpung, Hill 303, Hill 328, Yuhak mountain, Hill 448, Sinjumak, Cheonpyeong, Dabu-dong and Gasan, less Bohyeon mountain, and less the hills south of the Gigye valley to the valley road three miles east of Angang. Waegwan, Hill 464, Hill 570, Palgong mountain, Angang, Pohang, Yeongcheon, Sinnyeong, Jacheon and Giryong mountain are in it. Changnyeong is still not in it."
+    years: "3 September 1950"
+    stands: [{ from: "1950-09-03", to: "1950-09-03" }]
+    basis: "The Marines dug in about two miles west of Yeongsan that night. Dabu-dong and Gasan were lost on 3 September, and Hill 448 in the night before. Sinjumak and Cheonpyeong, farther north on the same road, are inferred as lost with them, since no claim gives the day. Hyeonpung was given up in the night of 2 September, and was then northern or no man's land. That Hill 303 was northern is inferred: the 5th Cavalry had to take it on 4 September, and no claim gives the day it was lost. Yuhak mountain and Hill 328 were in the southern line on 28 August, and no claim gives the day of either loss. Both are inferred as northern from this stage on: Yuhak mountain since Dabu-dong to the east of it and Hill 518, which is Suam mountain, to the west were both lost by now, and Hill 328, on the side of the river, since Hill 518 and Hill 303 were. The northern 12th Division was on the valley road three miles east of Angang by dawn; Angang fell in the night that followed. No claim gives the day Changnyeong was cleared, so it stays out. The southern 8th Division gave up Bohyeon mountain on 3 September and withdrew to the area of Giryong mountain, in a South Korean newspaper that cites no source; Park has its line north of Jacheon and near Seoncheon-dong from 4 September. The zone follows the newspaper for the day, and the edge between these places is inferred."
+    claims: ["020.8", "020.25", "020.84", "020.107", "030.21", "030.22", "030.74", "030.75", "030.80", "030.97", "040.3", "040.4", "040.8", "040.10", "040.11", "040.29", "040.30", "040.31", "040.53", "040.55", "040.57"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: south-korea-1950-09-07
+    family: south-korea
+    land: "As south-korea-1950-09-03, with Changnyeong, and the ground west of Yeongsan to the foot of the ridge of Obong-ri and of Cloverleaf Hill; less Waegwan, Hill 464, Hill 570 with the Daegu road to three miles below Dabu-dong, Giryong mountain and the ground from Bohyeon mountain by Jacheon to Yeongcheon, the crest of Battle Mountain, the hills south and south-east of Yeongcheon, Angang with the Gyeongju road to three miles from Gyeongju, and Pohang to the Hyeongsan river. The town of Yeongcheon, Sinnyeong, Palgong mountain, Hill 300, Gyeongju, Yeonil airfield, Daegu, Yongpo, Haman, Pil peak and Masan are in it."
+    years: "7 September 1950"
+    stands: [{ from: "1950-09-07", to: "1950-09-07" }]
+    basis: "By places, with no drawn line. Angang fell on 4 September, Pohang by 6 September, and the northern troops stood at the Hyeongsan river by 7 September. The 1st Cavalry Division drew back from the night of 5 September; Waegwan was a no man's land then, and the 5th Cavalry stood below it, so it is left out. Hill 303, taken on 4 September, was given up on 6 September, and Yuhak mountain and Hill 328 stay northern by the inference of the stage before. Hill 570 and the roadblock are of 6 September. Who held Yeongcheon that day is disputed: Appleman has a southern regiment clear the town on 7 September, Park has the north take it again; the zone follows Appleman, and leaves the hills south and south-east of it to the north. The ground that joins those hills to the northern front, with Giryong mountain and Jacheon, is inferred: the southern line there broke up on 5 September. The north took Battle Mountain on 7 September and kept its crest. The Marines stood before the ridge of Obong-ri on 5 September, and the north held it and Cloverleaf Hill on 6 September. That Changnyeong is southern is inferred: patrols of the 23rd Infantry cleared it, on a day no claim gives, and the regiment held its ring west of the town."
+    claims: ["030.22", "030.23", "030.25", "030.26", "030.29", "030.52", "030.63", "030.75", "030.76", "030.101", "030.102", "040.10", "040.11", "040.13", "040.17", "040.21", "040.42", "040.57", "040.59", "040.62", "040.63", "040.64", "040.78", "040.116"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-09-09
+    family: south-korea
+    land: "As south-korea-1950-09-07, less Hill 300 between Angang and Gyeongju, less Hills 482 and 510 south-west of Yeonil airfield, and less the ground from the railway station south-east of Yeongcheon along the Gyeongju road by Impo to Ahwa. The town of Yeongcheon, Gyeongju, Yeonil airfield, Pil peak and the lower hill east of Battle Mountain are in it. The crest of Battle Mountain is still not in it."
+    years: "9 September 1950"
+    stands: [{ from: "1950-09-09", to: "1950-09-09" }]
+    basis: "Southern troops won back most of Yeongcheon on 8 September; the north kept the station and the hills by the Gyeongju road, where its 15th Division was surrounded on 9 and 10 September. Impo and Ahwa are the farthest places its foremost troops reached, and the width of their ground is inferred. Yi has the southern counterattack begin on 10 September. Hill 300 was lost in the night of 8 to 9 September. Hills 482 and 510 were reached in the second week of September, on a day no claim gives: that they were northern on 9 September is inferred from the American attack that was launched against them on 11 September. The 27th Infantry attacked Battle Mountain on 7, 8 and 9 September, reached the top on the last day and was driven off; that evening the Americans dug in on the lower hill east of it. Waegwan stays northern: the northern communiqué claimed it on 8 September."
+    claims: ["030.29", "030.32", "030.34", "040.17", "040.64", "040.65", "040.66", "040.67", "040.69", "040.70", "040.116", "040.117"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-09-11
+    family: south-korea
+    land: "As south-korea-1950-09-09, with Hill 300, and with the hills south and south-east of Yeongcheon, the station, Impo, Ahwa and the whole road from Yeongcheon to Gyeongju, and the ground a few miles north of Yeongcheon; less the crest of Hill 314 north of Daegu. The lower southern slopes of Hill 314, Hill 660 and Palgong mountain are in it. Pil peak and the lower hill east of Battle Mountain are in it. Hills 482 and 510 and the crest of Battle Mountain are still not in it."
+    years: "11 September 1950"
+    stands: [{ from: "1950-09-11", to: "1950-09-11" }]
+    basis: "Northern soldiers took the crest of Hill 314 on 11 September, and a southern training battalion kept the lower southern slopes. The southern 8th Division cleared the road from Yeongcheon to Gyeongju on 10 September and was eight miles north of the town on 12 September: how far it was on 11 September is inferred. A regiment of the southern 3rd Division took Hill 300 on 11 September. Hill 482 fell about noon on 12 September. The north kept the crest of Battle Mountain from 7 September, with the Americans on the lower hill east of it, and attacked Pil peak only on 14 September. The southern 1st Division threw back the attack on Palgong mountain about 10 September."
+    claims: ["030.29", "030.32", "030.34", "040.45", "040.69", "040.73", "040.74", "040.83", "040.96", "040.116", "040.117", "040.118"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-09-15
+    family: south-korea
+    land: "Busan, Gyeongsan, Daegu, Masan, Changwon, Jindong-ri, Haman, the lower hill east of Battle Mountain, Komam-ri and Sibidang mountain, Namji-ri, Miryang, Samnangjin, Yeongsan and the ground west of it to the foot of the ridge of Obong-ri and of Cloverleaf Hill, Changnyeong and the ring west of it, Yongpo, Hill 314, Hill 660, a part of Hill 570, Palgong mountain and Hill 755 at the edge of the walls of Gasan, Sinnyeong, Yeongcheon and the ground to eight miles north of it, Gyeongju, Hill 300, the southern edge of Angang, Hills 482 and 510 and Yeonil airfield; Tongyeong, and the islands of Geoje, Jeju and Ulleungdo. Apart from it, the island of Wolmido and the landing places on the shore of Inchon. Not in it: the crest of Battle Mountain, Pil peak and the heights of Seobuk mountain, the bend of the Nakdong, Hyeonpung, Waegwan, Hill 303, Hill 328, Hill 464, Suam mountain, Yuhak mountain, Hill 448, Sinjumak, Cheonpyeong, Dabu-dong, the walls and summit of Gasan, Bohyeon mountain, Giryong mountain, the town of Angang, Gigye and Pohang."
+    years: "15 September 1950"
+    stands: [{ from: "1950-09-15", to: "1950-09-15" }]
+    basis: "By places, with no drawn line. Dabu-dong, Waegwan and Pohang were northern until 21, 19 and 20 September. The north held the heights of Battle Mountain, Pil peak and Seobuk mountain in mid-September. It took the first on 7 September and kept it. It won Pil peak on 14 September in Appleman; the later army history has the Americans leave the high ground there at 07:00 on 15 September, so it is northern on this day in both. In Appleman the 5th Infantry never won the highest peak of Seobuk mountain during the offensive of September, though he has it seize the peak on 22 August. Hill 314 was won on 12 September, a part of Hill 570 and Hill 755 on 14 September, Hill 482 on 12 September. No claim gives the taking of Hill 510: it is inferred as southern, since one northern force had reached the two hills together, southern troops took over the hill mass on the day Hill 482 fell, and the northern offensive in the east ended that day. Troops of the Capital Division reached the southern edge of Angang on 15 September. The 2nd Division stood west of Yeongsan and Changnyeong; that the bend was still northern is inferred from 6 September, and Hyeonpung was northern or no man's land for two weeks. Hill 303 was given up on 6 September and Hill 464 was occupied in force by the north in the night of 4 September; no claim has either won back, and Waegwan beside them was still northern. Yuhak mountain is inferred as northern, since Dabu-dong to the east of it and Hill 518 to the west were lost, and Hill 328 since Hill 518 and Hill 303 were; no claim gives the day of either loss. Hill 448, two miles north of Dabu-dong, was overrun in the night of 2 September. Sinjumak and Cheonpyeong, beyond it on the road, are inferred as northern with Dabu-dong. No claim has Bohyeon mountain or Giryong mountain won back by this day, so both are inferred as northern. At Inchon the first Marines were ashore on Wolmido at 06:33 and over the sea wall at 17:33: the size of the beachhead is inferred."
+    claims: ["010.24", "020.8", "020.25", "020.51", "020.84", "020.105", "020.107", "030.29", "030.32", "030.34", "030.35", "030.36", "030.76", "030.80", "030.102", "040.3", "040.10", "040.11", "040.18", "040.29", "040.30", "040.46", "040.57", "040.74", "040.78", "040.94", "040.95", "040.96", "040.98", "040.99", "040.100", "040.110", "040.111", "040.112", "040.113", "040.114", "040.115", "040.116", "040.117", "040.118", "040.119"]
+    reconstruction: true
+    sections: ["040"]
+notes: "The box holds all of South Korea with Inchon, and enough of North Korea for a phone held upright on the last page. Two sides hold land. The north is one outline, all of mainland Korea, and the south lies over it in stages, so the front is one line on every page and no land is bare. The south and its allies are one zone, since the land is the Republic of Korea's whoever stands on it: the Americans and the British are families for routes, units and markers alone. A stage stands only on the days that a page or a phase opens on and those for which its land holds: the days between two stages have none, since the front moved on them and no page opens on them. A page that tells many days shows the front of its opening day, and its routes tell the rest. Japan and China have no zone: no claim speaks of their land. The usa and britain colours are those of the other stories; both Koreas are new, and later stories of the war take their colours from here."
+read:
+  "010": "6e658f698d773a940c1c81b8f567d74cc7a3262b61ec906d37233b97f8820975"
+  "020": "20d3c735622cbb2fbe286c66dec50787c51cd298b8e02f223b5fef6bf0543fa6"
+  "030": "d3fba86dd98d09c5e26dd06ba8d2132594f768866d9c9f023461c9c58ce18f01"
+  "040": "ff87d1951aca8e6fefe6022df9ce0e10d4ef50270f91149a6b2337c57c629a5b"

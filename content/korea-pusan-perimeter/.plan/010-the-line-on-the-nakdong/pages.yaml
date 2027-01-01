@@ -1,0 +1,80 @@
+- id: troops-land-at-busan
+  title: "Fresh Troops at Busan"
+  date: "31 July – 3 August 1950"
+  when: "1950-07-31"
+  until: "1950-08-03"
+  tells: "The first ground troops from the United States land at Busan: the 9th Infantry Regiment on 31 July, and a brigade of Marines, whose ships arrive on 2 August. The infantry goes into reserve at Gyeongsan near Daegu, and the Marines go to Changwon, close to Masan."
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8"]
+  markers: [busan-landing, gyeongsan, daegu, masan, changwon]
+  battles: []
+- id: the-notch-and-jindong-ri
+  title: "Two Roads to Masan"
+  date: "2 – 3 August 1950"
+  when: "1950-08-02"
+  until: "1950-08-03"
+  tells: "Two American columns probe west from Masan towards Jinju, and run into the northern 6th Division coming the other way on both roads. One is stopped at the pass called the Notch. The other gets back to Jindong-ri at midnight and beats off an attack there the next morning. Both roads to Masan are held."
+  rests_on: ["010.3", "010.8", "010.9", "010.10", "010.11", "010.12", "010.13", "010.14", "010.15", "010.16", "010.17", "010.18"]
+  markers: [masan, jinju, the-notch, jindong-ri]
+  battles: [{ id: chindong-ni-1950, phases: false }]
+- id: behind-the-nakdong
+  title: "Behind the Nakdong"
+  date: "5 August 1950"
+  when: "1950-08-05"
+  tells: "By 4 August the divisions are behind the Nakdong and the bridges are blown. At Waegwan hundreds of refugees are lost when the bridge goes up. The line round Busan is about 100 miles by 50, with about 92,000 men at the front against about 70,000. The northern 4th Division, about 7,000 strong, stands across the river from the bend west of Yeongsan, the Nakdong bulge, which the American 24th Division holds thinly."
+  rests_on: ["010.19", "010.20", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29", "010.30", "010.31", "010.32"]
+  markers: [busan, daegu, waegwan-bridge, masan, yeongsan, nakdong-bulge]
+  battles: [{ id: first-nakdong-bulge-1950, phases: true }]
+- id: nakdong-bulge-the-crossing
+  title: "Between the Posts"
+  date: "5 – 7 August 1950"
+  when: "1950-08-05"
+  until: "1950-08-07"
+  phase_of: first-nakdong-bulge-1950
+  tells: "At midnight on 5 August 800 men of the northern 16th Regiment wade and raft over the Nakdong at the Ohang ferry and go between the American posts on the river hills. A second crossing further north is driven back. The next day the American 34th and 19th Infantry strike back: one company is cut to pieces, another reaches the river. In the American army's history the northern troops hold most of Cloverleaf Hill and Obong-ri ridge by 7 August, the two heights on the road to Yeongsan. That night about two more battalions cross."
+  markers: []
+  battles: []
+- id: nakdong-bulge-task-force-hill
+  title: "Task Force Hill"
+  date: "8 – 13 August 1950"
+  when: "1950-08-08"
+  until: "1950-08-13"
+  phase_of: first-nakdong-bulge-1950
+  tells: "The American 9th Infantry, fresh from the United States, attacks the two heights on 8 August and does not win them. From 10 August its commander, Colonel John Hill, leads all the troops in the bulge as Task Force Hill. That night the northern 4th Division brings about 12 guns over on rafts and a bridge hidden under the water. Northern troops come round the south, Yeongsan is shelled, and the road to Miryang is cut. Among the men sent out to stop them are clerks and bakers. By the evening of 13 August the American 27th Infantry from the south and a battalion of the 23rd from the east have cleared the road."
+  markers: []
+  battles: []
+- id: nakdong-bulge-obong-ri
+  title: "Obong-ri Ridge"
+  date: "14 – 19 August 1950"
+  when: "1950-08-14"
+  until: "1950-08-19"
+  phase_of: first-nakdong-bulge-1950
+  tells: "Task Force Hill attacks again on 14 and 15 August and fails, and General Walker sends in the Marine brigade. On the morning of 17 August a battalion of the 5th Marines attacks Obong-ri ridge alone and is thrown back with 23 killed and 119 wounded. In the afternoon the American 9th Infantry takes Cloverleaf Hill and the Marines get on to the ridge. Four northern T-34 tanks are destroyed on the road below. On 18 August the ridge falls and the northern troops flee over the river. By the afternoon of 19 August none are left in the bulge."
+  markers: []
+  battles: []
+- id: task-force-kean
+  title: "Task Force Kean"
+  date: "7 – 14 August 1950"
+  when: "1950-08-14"
+  until: "1950-08-14"
+  tells: "The first American counterattack of the war goes west from Masan on three roads, with Army troops and Marines, and meets an attack of the northern 6th Division head-on. The Marines come within reach of Sacheon, but on 12 August two American artillery battalions are overrun at Bongam-ri and lose 14 howitzers. The bodies of 55 gunners are left in and near a house there, and 20 more gunners are shot through the head. By 14 August both sides are about where they began."
+  rests_on: ["010.7", "010.9", "010.10", "010.25", "010.63", "010.64", "010.65", "010.66", "010.67", "010.68", "010.69", "010.70", "010.71", "010.72", "010.73", "010.74", "010.75", "010.76", "010.77", "010.78", "010.79", "010.80", "010.81", "010.82", "010.110"]
+  markers: [masan, jindong-ri, bongam-ri, goseong, sacheon, jinju]
+  battles: [{ id: task-force-kean-1950, phases: false }]
+- id: crossings-below-waegwan
+  title: "Wading the Nakdong"
+  date: "9 – 14 August 1950"
+  when: "1950-08-14"
+  until: "1950-08-14"
+  tells: "The northern 3rd Division wades the Nakdong below Waegwan before dawn on 9 August. One regiment gets across and is broken on Hill 268, and the other two are caught in the water under flares. The 10th Division tries further south from 12 August and is thrown back at Yongpo on 14 August. Prisoners put the losses of the 10th Division at 2,500."
+  rests_on: ["010.24", "010.61", "010.83", "010.84", "010.85", "010.86", "010.87", "010.88", "010.89", "010.90", "010.91", "010.92", "010.93"]
+  markers: [daegu, waegwan, hill-268, yongpo, hill-409]
+  battles: [{ id: daegu-river-crossings-1950, phases: false }]
+- id: pohang-and-gigye
+  title: "Pohang and Gigye"
+  date: "10 – 20 August 1950"
+  when: "1950-08-14"
+  until: "1950-08-20"
+  tells: "The northern 12th Division comes out of the mountains at Gigye, and the 5th cuts the coast road north of Pohang. Northern troops enter the town; the sources differ on the day, from 10 to 13 August. The southern 3rd Division, cut off on the coast, is taken off by ship in the night of 16 August: more than 9,000 men in the American army's history, 5,800 in the navy's. The southern Capital Division, with American tanks and guns, drives the attackers back beyond Gigye by 20 August."
+  rests_on: ["010.24", "010.94", "010.95", "010.96", "010.97", "010.98", "010.99", "010.100", "010.101", "010.102", "010.103", "010.104", "010.105", "010.106", "010.107", "010.108", "010.109", "010.112", "010.113"]
+  markers: [pohang, gigye, angang, gyeongju, yeonil-airfield, evacuation-beach]
+  battles: [{ id: pohang-1950, phases: false }]

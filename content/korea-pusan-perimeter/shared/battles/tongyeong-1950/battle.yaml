@@ -1,0 +1,21 @@
+lnglat: [128.425, 34.845]
+name: "Landing at Tongyeong"
+date: "17 to 19 August 1950"
+result: "Southern victory: the northern troops are driven out of the town"
+source: https://encykorea.aks.ac.kr/Article/E0059368
+default_language: en
+images: [kim-seong-eun]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "Southern Marines"
+    color: south-korea
+    commanders: ["Kim Seong-eun"]
+    strength: "600, or three companies*"
+    casualties: "19 killed and 47 wounded, perhaps with later fighting*"
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "650, or a reinforced battalion*"
+    casualties: "About 350, or 469 killed and 83 captured, perhaps with later fighting*"

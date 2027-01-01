@@ -1,0 +1,869 @@
+story: korea-pusan-perimeter
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - hyeongsan
+  - nakdong
+  - nam
+standing: []
+lines:
+  - 'n': 1
+    kind: sourced
+    claim: '020.59'
+    feature: nam
+    from: [128.3504, 35.3442]
+    to: [128.4369, 35.3924]
+    points: 13
+    km: 15.5
+  - 'n': 2
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.4374, 35.3922]
+    to: [128.42, 35.417]
+    points: 3
+    km: 3.2
+  - 'n': 3
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.42, 35.417]
+    to: [128.4253, 35.4867]
+    points: 7
+    km: 12.4
+  - 'n': 4
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.4253, 35.4867]
+    to: [128.3599, 35.5282]
+    points: 4
+    km: 7.6
+  - 'n': 5
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.3599, 35.5282]
+    to: [128.3973, 35.6462]
+    points: 10
+    km: 16.5
+  - 'n': 6
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.3973, 35.6462]
+    to: [128.424, 35.697]
+    points: 8
+    km: 14.8
+  - 'n': 7
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.424, 35.697]
+    to: [128.432, 35.7228]
+    points: 3
+    km: 3.2
+  - 'n': 8
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.432, 35.7228]
+    to: [128.3936, 35.957]
+    points: 18
+    km: 39.9
+  - 'n': 9
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.3936, 35.957]
+    to: [128.3956, 36.0041]
+    points: 3
+    km: 5.3
+  - 'n': 10
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.3956, 36.0041]
+    to: [128.3894, 36.0662]
+    points: 3
+    km: 7.3
+  - 'n': 11
+    kind: sourced
+    claim: '030.26'
+    feature: hyeongsan
+    from: [129.262, 35.9835]
+    to: [129.3837, 36.0293]
+    points: 9
+    km: 13.5
+  - 'n': 12
+    kind: sourced
+    claim: '030.26'
+    feature: hyeongsan
+    from: [129.342, 36.0029]
+    to: [129.3837, 36.0293]
+    points: 4
+    km: 5.4
+  - 'n': 13
+    kind: estimate
+    why: >-
+      the open sea: the coast cuts it. It runs between Geoje with its small islands and the peninsula of Tongyeong, since no claim has northern troops on Geoje
+      (020.50)
+    from: [129.56, 36.12]
+    to: [128.495, 35.067]
+    points: 14
+    km: 309.7
+  - 'n': 14
+    kind: estimate
+    why: 'the open sea: the coast cuts it south of Yeongdeok'
+    from: [129.5, 36.405]
+    to: [129.56, 36.12]
+    points: 3
+    km: 32.3
+  - 'n': 15
+    kind: estimate
+    why: 'the bay of Yeongil off the mouth of the Hyeongsan river: the coast cuts it'
+    from: [129.3837, 36.0293]
+    to: [129.56, 36.12]
+    points: 4
+    km: 18.9
+  - 'n': 16
+    kind: estimate
+    why: >-
+      from the coast west of Jindong-ri into the hills: the Americans held Jindong-ri (010.15) and both sides stood west of Masan (010.18, 010.80), and no claim
+      gives the line
+    from: [128.495, 35.067]
+    to: [128.437, 35.12]
+    points: 4
+    km: 8.3
+  - 'n': 17
+    kind: estimate
+    why: 'the near side of Seobuk mountain, the northern base north of Jindong-ri (010.16, 020.106): the edge stands a mile east of the peak, and no claim gives it'
+    from: [128.437, 35.12]
+    to: [128.437, 35.172]
+    points: 3
+    km: 5.8
+  - 'n': 18
+    kind: estimate
+    why: >-
+      the northern hold on Hill 255 east of Jindong-ri (010.68), joined to Seobuk mountain by the hills north of the village; the village itself southern; its
+      outline is inferred
+    from: [128.437, 35.12]
+    to: [128.437, 35.172]
+    points: 7
+    km: 17.6
+  - 'n': 19
+    kind: estimate
+    why: >-
+      round the north of Seobuk mountain and of the mining villages of Dundeok and Ogok on its western slope, the northern base (020.69), then west to the pass
+      called the Notch: Haman and Chungam-ni inside (010.69). Appleman, chapter 20, has northern troops in these mines as early as the first week of August and
+      never driven out; that they held them on 31 July is inferred, as for the mountain. No claim gives the line
+    from: [128.437, 35.172]
+    to: [128.285, 35.213]
+    points: 9
+    km: 16.5
+  - 'n': 20
+    kind: estimate
+    why: >-
+      just west of the Notch, three miles west of Chungam-ni, which the Americans held (010.11, 010.69), and on to the Nam below Uiryeong, where Appleman,
+      chapter 15, has the line of early August meet the river; the line between is inferred
+    from: [128.285, 35.213]
+    to: [128.3177, 35.3271]
+    points: 7
+    km: 14.9
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the northern road from the Notch to the high ground just short of Muchon-ri, which the 35th Infantry reached on 8 August (010.69), a narrow strip whose
+      width is a guess, then from the Notch to the Nam as on 5 August
+    from: [128.285, 35.213]
+    to: [128.3177, 35.3271]
+    points: 10
+    km: 21
+  - 'n': 22
+    kind: estimate
+    why: >-
+      the highest peak of Seobuk mountain northern (020.106, 040.119) and Pil peak southern (020.105, 040.118): from the hills west of Jindong-ri east and north
+      of the one and south of the other, to the head of the valley below Dundeok, by which the northern trail comes down to Bongam-ri (Appleman, chapter 16):
+      the valley is northern; no claim gives the line
+    from: [128.437, 35.12]
+    to: [128.387, 35.183]
+    points: 7
+    km: 10.4
+  - 'n': 23
+    kind: estimate
+    why: the peak of Seobuk mountain southern, and the high ground 1,000 yards south-west of it northern (020.105); no claim gives the line
+    from: [128.437, 35.12]
+    to: [128.387, 35.183]
+    points: 5
+    km: 8.8
+  - 'n': 24
+    kind: estimate
+    why: >-
+      west of the ridge west of Haman, Battle Mountain southern (020.70, 020.74), between its crest and the villages of Dundeok and Ogok at its western foot,
+      the northern base (020.69), and north of them back to the west; how far down the west slope is a guess
+    from: [128.387, 35.183]
+    to: [128.36, 35.218]
+    points: 5
+    km: 5.1
+  - 'n': 25
+    kind: estimate
+    why: >-
+      Battle Mountain northern, with Pil peak to the south-east and the lower hill to the east of it southern (020.74, 040.116, 040.117); no claim gives the
+      line
+    from: [128.387, 35.183]
+    to: [128.36, 35.218]
+    points: 6
+    km: 6.9
+  - 'n': 26
+    kind: estimate
+    why: >-
+      Seobuk mountain, Pil peak and Battle Mountain northern, the lower hill east of Battle Mountain southern (040.114, 040.117, 040.118); no claim gives the
+      line
+    from: [128.437, 35.12]
+    to: [128.36, 35.218]
+    points: 8
+    km: 15
+  - 'n': 27
+    kind: estimate
+    why: >-
+      the ridge west of Haman and the west foot of Sibidang mountain, two miles west of Komam-ri, to the Nam (020.59, 020.70, 030.54); no claim gives the line
+      between
+    from: [128.36, 35.218]
+    to: [128.3504, 35.3442]
+    points: 5
+    km: 14.3
+  - 'n': 28
+    kind: estimate
+    why: >-
+      east of the ridge of Obong-ri and of the greater part of Cloverleaf Hill, both northern (010.37, 010.38), the villages at their eastern foot southern; no
+      claim gives the line
+    from: [128.42, 35.417]
+    to: [128.4253, 35.4867]
+    points: 6
+    km: 10.3
+  - 'n': 29
+    kind: estimate
+    why: >-
+      Cloverleaf Hill and the northern knobs of the ridge of Obong-ri, Hills 102 and 109, southern, the rest of the ridge northern (010.52); no claim gives the
+      line
+    from: [128.42, 35.417]
+    to: [128.4253, 35.4867]
+    points: 7
+    km: 10.3
+  - 'n': 30
+    kind: estimate
+    why: the last northern strip by the river at Hill 311, of which the Marines had most by the evening of 18 August (010.55); its width is a guess
+    from: [128.4, 35.421]
+    to: [128.395, 35.463]
+    points: 3
+    km: 4.7
+  - 'n': 31
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.42, 35.417]
+    to: [128.4002, 35.4214]
+    points: 2
+    km: 1.9
+  - 'n': 32
+    kind: sourced
+    claim: '010.19'
+    feature: nakdong
+    from: [128.395, 35.4631]
+    to: [128.4253, 35.4867]
+    points: 3
+    km: 4
+  - 'n': 33
+    kind: estimate
+    why: from the bend to the hills half a mile west of Yeongsan, Namji-ri southern (030.48, 030.94); no claim gives the line between
+    from: [128.42, 35.417]
+    to: [128.515, 35.475]
+    points: 5
+    km: 13.1
+  - 'n': 34
+    kind: estimate
+    why: about two miles west of Yeongsan, where the Marines dug in, with the 9th Infantry beside them to the north (030.97); Namji-ri southern
+    from: [128.42, 35.417]
+    to: [128.515, 35.475]
+    points: 5
+    km: 12.6
+  - 'n': 35
+    kind: estimate
+    why: >-
+      the north side of the hole of six miles in the 2nd Division, with the road from Yeongsan to Changnyeong and the town in it (030.71, 030.72, 030.74), and
+      the posts of the 23rd Infantry at Boncho-ri and by lake Upo outside it (030.73, 030.76); its outline is inferred
+    from: [128.515, 35.475]
+    to: [128.3599, 35.5282]
+    points: 8
+    km: 23.8
+  - 'n': 36
+    kind: estimate
+    why: >-
+      the foot of the ridge of Obong-ri and of Cloverleaf Hill, both northern (030.101, 030.102), then west of the ring of the 23rd Infantry at Boncho-ri
+      (030.76) to the river; the line between is inferred
+    from: [128.42, 35.417]
+    to: [128.3599, 35.5282]
+    points: 8
+    km: 20.1
+  - 'n': 37
+    kind: estimate
+    why: the northern foothold on Hill 409 in the fold of the river, Hyeonpung to the east of it southern (010.61); its edge is a guess
+    from: [128.3973, 35.6462]
+    to: [128.424, 35.697]
+    points: 4
+    km: 6.5
+  - 'n': 38
+    kind: estimate
+    why: the town of Hyeonpung given up in the night of 2 September, and northern or no man's land for two weeks (030.80); how far round the town is a guess
+    from: [128.3973, 35.6462]
+    to: [128.432, 35.7228]
+    points: 5
+    km: 14
+  - 'n': 39
+    kind: estimate
+    why: >-
+      a strip of the far bank of the Nakdong, still held until nightfall of 3 August, when all but a rear guard were over the river at Waegwan (010.22, 010.19);
+      its width, some three miles, is a guess
+    from: [128.3177, 35.3271]
+    to: [128.376, 36.138]
+    points: 13
+    km: 93.3
+  - 'n': 40
+    kind: estimate
+    why: >-
+      the Nam from below Uiryeong down to the line of the 35th Infantry: Appleman, chapter 15, has the line of early August reach the river below Uiryeong, and
+      chapter 20 gives the position at the Notch a 15-mile stretch of the Nam to its mouth, about 24 km, by which its upper end is set. No claim names this
+      reach
+    from: [128.3177, 35.3271]
+    to: [128.3504, 35.3442]
+    points: 6
+    km: 8
+  - 'n': 41
+    kind: estimate
+    why: >-
+      the Nakdong above Waegwan, on the left of the southern 1st Division: Appleman, chapter 15, has the southern 1st and 6th Divisions carry the line of 4
+      August (010.24) north along the river for 20 air miles from Waegwan; how far each stage follows it is inferred
+    from: [128.3894, 36.0662]
+    to: [128.3761, 36.138]
+    points: 7
+    km: 9.2
+  - 'n': 42
+    kind: estimate
+    why: >-
+      the Nakdong above Waegwan, on the left of the southern 1st Division: Appleman, chapter 15, has the southern 1st and 6th Divisions carry the line of 4
+      August (010.24) north along the river for 20 air miles from Waegwan; how far each stage follows it is inferred
+    from: [128.3761, 36.138]
+    to: [128.3, 36.3091]
+    points: 11
+    km: 22.6
+  - 'n': 43
+    kind: estimate
+    why: >-
+      the irregular curve through the mountains to Yeongdeok (010.24): the claim gives its two ends and the order of the divisions. Appleman, chapter 15, has it
+      leave the river north-east for about ten miles toward Uiseong, go through Uiseong and turn east there toward Yeongdeok, with the headquarters of the
+      southern I Corps in the town: it is drawn just north of Uiseong, and the line between the three places is inferred
+    from: [128.3, 36.3091]
+    to: [129.3, 36.408]
+    points: 8
+    km: 90.5
+  - 'n': 44
+    kind: estimate
+    why: just south of the town of Yeongdeok (010.112)
+    from: [129.3, 36.408]
+    to: [129.5, 36.405]
+    points: 4
+    km: 17.9
+  - 'n': 45
+    kind: estimate
+    why: at Hill 181, below the southern edge of Yeongdeok, where the 3rd Division was driven on 5 August (010.112); the site of the hill is inferred
+    from: [129.3, 36.408]
+    to: [129.5, 36.405]
+    points: 4
+    km: 18.1
+  - 'n': 46
+    kind: estimate
+    why: >-
+      Hill 328 and Suam mountain southern, Yuhak mountain northern. Hill 328, Suam mountain, Yuhak mountain and the road by Dabu-dong are the places the claims
+      give (020.2, 020.3, 040.2), and no claim gives the line between them
+    from: [128.3894, 36.0662]
+    to: [128.518, 36.06]
+    points: 7
+    km: 12.3
+  - 'n': 47
+    kind: estimate
+    why: >-
+      Suam mountain lost again on 19 August (020.19) and Yuhak mountain northern, Hill 328 southern. Hill 328, Suam mountain, Yuhak mountain and the road by
+      Dabu-dong are the places the claims give (020.2, 020.3, 040.2), and no claim gives the line between them
+    from: [128.3894, 36.0662]
+    to: [128.518, 36.06]
+    points: 8
+    km: 15.2
+  - 'n': 48
+    kind: estimate
+    why: the west side of the valley road above Dabu-dong, below Yuhak mountain, which was northern (020.10); no claim gives the line
+    from: [128.518, 36.06]
+    to: [128.53, 36.0775]
+    points: 3
+    km: 2.3
+  - 'n': 49
+    kind: estimate
+    why: >-
+      Yuhak mountain retaken in the night of 22 August (020.23), Suam mountain northern, Hill 328 southern. Hill 328, Suam mountain, Yuhak mountain and the road
+      by Dabu-dong are the places the claims give (020.2, 020.3, 040.2), and no claim gives the line between them
+    from: [128.3894, 36.0662]
+    to: [128.53, 36.0775]
+    points: 8
+    km: 18.9
+  - 'n': 50
+    kind: estimate
+    why: >-
+      Hill 328, Suam mountain and Yuhak mountain southern, the whole line of 28 August (020.25, 040.3). Hill 328, Suam mountain, Yuhak mountain and the road by
+      Dabu-dong are the places the claims give (020.2, 020.3, 040.2), and no claim gives the line between them
+    from: [128.3894, 36.0662]
+    to: [128.53, 36.0775]
+    points: 5
+    km: 12.8
+  - 'n': 51
+    kind: estimate
+    why: across the road just above Dabu-dong, to which the northern 13th Division broke through on 17 August (020.10)
+    from: [128.518, 36.06]
+    to: [128.555, 36.062]
+    points: 3
+    km: 3.3
+  - 'n': 52
+    kind: estimate
+    why: across the road just north of Soi-ri, about two miles above Dabu-dong, where the 27th Infantry dug in (020.82, 020.83), short of the fork at Cheonpyeong
+    from: [128.53, 36.0775]
+    to: [128.555, 36.062]
+    points: 3
+    km: 3.6
+  - 'n': 53
+    kind: estimate
+    why: >-
+      up the road by the fork at Cheonpyeong to just north of Sinjumak, which the southern 11th Regiment (020.3) and later its division (020.107) held, and back
+      down the east side; the width is a guess
+    from: [128.53, 36.0775]
+    to: [128.555, 36.062]
+    points: 7
+    km: 13
+  - 'n': 54
+    kind: estimate
+    why: >-
+      Hill 303, Hill 328, Suam mountain, Hill 448, Dabu-dong and Gasan northern (040.29, 040.30, 040.10), Waegwan, Hill 464 and Hill 570 southern; no claim
+      gives the line
+    from: [128.3956, 36.0041]
+    to: [128.62, 36.035]
+    points: 9
+    km: 23.1
+  - 'n': 55
+    kind: estimate
+    why: below Waegwan and Hill 464 to the roadblock three miles below Dabu-dong (040.11, 040.17, 040.42); how far below Waegwan the 5th Cavalry stood is not given
+    from: [128.3936, 35.957]
+    to: [128.545, 36]
+    points: 4
+    km: 14.7
+  - 'n': 56
+    kind: estimate
+    why: south of Hill 570, two miles south-west of the walls of Gasan and over the road (040.42)
+    from: [128.545, 36]
+    to: [128.62, 36.035]
+    points: 4
+    km: 8.4
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the crest of Hill 314, two miles south-east of Hill 570, northern, its lower southern slopes and Hill 660 to the east southern (040.83, 040.96); no claim
+      gives the line
+    from: [128.545, 36]
+    to: [128.62, 36.035]
+    points: 7
+    km: 11.7
+  - 'n': 58
+    kind: estimate
+    why: >-
+      Hill 314, a part of Hill 570 and Hill 755 at the edge of the walls of Gasan southern, the walls and the summit northern (040.46, 040.94, 040.95); no claim
+      gives the line
+    from: [128.545, 36]
+    to: [128.62, 36.035]
+    points: 6
+    km: 8.2
+  - 'n': 59
+    kind: estimate
+    why: >-
+      from the heights east of the road by the hills south of Gunwi and the north side of Bohyeon mountain, the line the southern army was ordered to (020.1),
+      to west of Gigye; Gunwi left out by inference
+    from: [128.555, 36.062]
+    to: [129.15, 36.05]
+    points: 8
+    km: 65.3
+  - 'n': 60
+    kind: estimate
+    why: >-
+      from the walls of Gasan by the north side of Palgong mountain, which the southern 1st Division held (040.45), to north-west of Sinnyeong; no claim gives
+      the line
+    from: [128.62, 36.035]
+    to: [128.75, 36.1]
+    points: 3
+    km: 14.5
+  - 'n': 61
+    kind: estimate
+    why: >-
+      Bohyeon mountain given up on 3 September, Jacheon and Giryong mountain, to which the 8th Division withdrew, southern (040.57); the line between is
+      inferred
+    from: [128.75, 36.1]
+    to: [129.15, 36.05]
+    points: 6
+    km: 40.2
+  - 'n': 62
+    kind: estimate
+    why: north of Sinnyeong, which the southern 6th Division held (040.53); no claim gives the line
+    from: [128.75, 36.1]
+    to: [128.83, 36.07]
+    points: 2
+    km: 7.9
+  - 'n': 63
+    kind: estimate
+    why: >-
+      the town of Yeongcheon southern on 7 September, by Appleman (040.64), the hills south and south-east of it northern (040.63), joined to the front by the
+      line that broke up to the north on 5 September (040.59); how far they reached is a guess
+    from: [128.83, 36.07]
+    to: [129.05, 36.01]
+    points: 13
+    km: 41.4
+  - 'n': 64
+    kind: estimate
+    why: >-
+      the town of Yeongcheon southern, the station and the ground along the Gyeongju road by Impo to Ahwa northern (040.65, 040.66, 040.67); its width is
+      inferred
+    from: [128.83, 36.07]
+    to: [129.05, 36.01]
+    points: 16
+    km: 55.5
+  - 'n': 65
+    kind: estimate
+    why: a few miles north of Yeongcheon, between the road cleared on 10 September and eight miles north of the town on 12 September (040.73, 040.74)
+    from: [128.83, 36.07]
+    to: [129.05, 36.01]
+    points: 4
+    km: 21.2
+  - 'n': 66
+    kind: estimate
+    why: eight miles north of Yeongcheon (040.74), Giryong mountain northern by inference
+    from: [128.83, 36.07]
+    to: [129.05, 36.01]
+    points: 5
+    km: 24.3
+  - 'n': 67
+    kind: estimate
+    why: the mountains between Yeongcheon and Angang; no claim gives a place there
+    from: [129.05, 36.01]
+    to: [129.185, 35.965]
+    points: 3
+    km: 13.2
+  - 'n': 68
+    kind: estimate
+    why: >-
+      south of Gigye (010.94, 010.104) and of Pohang (010.98), both northern, Angang and Yeonil airfield southern (010.99, 010.103): along the last reach of the
+      Hyeongsan river, by inference from the front of September
+    from: [129.15, 36.05]
+    to: [129.3837, 36.0293]
+    points: 7
+    km: 23.5
+  - 'n': 69
+    kind: estimate
+    why: just north of Gigye, retaken on 18 August (010.104), and a mile and a half north of Pohang (010.106); no claim gives the line between
+    from: [129.15, 36.05]
+    to: [129.56, 36.12]
+    points: 7
+    km: 41.8
+  - 'n': 70
+    kind: estimate
+    why: two miles north of Gigye and five and a half miles north of Pohang (010.107); no claim gives the line between
+    from: [129.15, 36.05]
+    to: [129.56, 36.12]
+    points: 6
+    km: 41.3
+  - 'n': 71
+    kind: estimate
+    why: >-
+      the hills on the south side of the Gigye valley, three miles behind the town (030.13), then to the front of 20 August on the coast north of Pohang
+      (010.107), by inference
+    from: [129.15, 36.05]
+    to: [129.56, 36.12]
+    points: 6
+    km: 40.2
+  - 'n': 72
+    kind: estimate
+    why: >-
+      the hills south of the Gigye valley (030.17, 030.21) to before Hill 99 north of Pohang, northern and in front of the southern 23rd Regiment (030.20); the
+      hill is set by Heunghae, at the site the Wikipedia articles give, and the line between and on to the coast is inferred
+    from: [129.15, 36.05]
+    to: [129.56, 36.12]
+    points: 8
+    km: 39.4
+  - 'n': 73
+    kind: estimate
+    why: down to the valley road three miles east of Angang (030.21), then to north of Pohang; the line between is inferred
+    from: [129.15, 36.05]
+    to: [129.56, 36.12]
+    points: 9
+    km: 43.5
+  - 'n': 74
+    kind: estimate
+    why: >-
+      Angang and its road to three miles from Gyeongju northern (030.22, 030.23), Hill 300 between the two towns southern (030.29): the hill is set at the site
+      the Wikipedia article gives, where the map of today has a peak of 305 m, west of the road, so the north has a narrow strip along the road and the river
+      below it; no claim gives the line or the width
+    from: [129.185, 35.965]
+    to: [129.262, 35.9835]
+    points: 10
+    km: 21.1
+  - 'n': 75
+    kind: estimate
+    why: Hill 300 lost in the night of 8 September (030.29), and Hills 482 and 510 south-west of Yeonil airfield northern (030.32); no claim gives the line
+    from: [129.185, 35.965]
+    to: [129.342, 36.0029]
+    points: 9
+    km: 36.3
+  - 'n': 76
+    kind: estimate
+    why: Hill 300 won back on 11 September (030.29), Hills 482 and 510 still northern (030.34); no claim gives the line
+    from: [129.185, 35.965]
+    to: [129.342, 36.0029]
+    points: 9
+    km: 30.3
+  - 'n': 77
+    kind: estimate
+    why: the southern edge of Angang, which the Capital Division reached on 15 September (030.36), then to the river
+    from: [129.185, 35.965]
+    to: [129.262, 35.9835]
+    points: 4
+    km: 7.5
+  - 'n': 78
+    kind: estimate
+    why: the neck of land just north of the pass of Wonmun, which closes the road into Tongyeong (020.50)
+    from: [128.395, 34.858]
+    to: [128.437, 34.9]
+    points: 4
+    km: 6.1
+  - 'n': 79
+    kind: estimate
+    why: 'the open sea: the coast cuts it between the peninsula of Tongyeong and Geoje'
+    from: [128.437, 34.9]
+    to: [128.47, 34.855]
+    points: 5
+    km: 10.5
+  - 'n': 80
+    kind: estimate
+    why: 'the open sea: the coast cuts it round the south of Tongyeong and the island of Mireuk'
+    from: [128.47, 34.855]
+    to: [128.395, 34.858]
+    points: 7
+    km: 44.4
+  - 'n': 81
+    kind: estimate
+    why: round the north of the town of Tongyeong, still northern on 18 August, Maeil hill above it southern (020.49, 020.51); no claim gives the line
+    from: [128.47, 34.855]
+    to: [128.395, 34.858]
+    points: 6
+    km: 11
+  - 'n': 82
+    kind: estimate
+    why: 'the open sea round Jeju: the coast cuts it. No claim has northern troops there'
+    from: [126, 33.35]
+    to: [126, 33.35]
+    points: 7
+    km: 265.6
+  - 'n': 83
+    kind: estimate
+    why: 'the open sea round Ulleungdo: the coast cuts it. No claim has northern troops there'
+    from: [130.7, 37.5]
+    to: [130.7, 37.5]
+    points: 5
+    km: 75.2
+  - 'n': 84
+    kind: estimate
+    why: the pocket of the southern 3rd Division at Cheongha, ten miles north of Pohang (010.96, 010.100); its depth is a guess
+    from: [129.46, 36.165]
+    to: [129.46, 36.235]
+    points: 5
+    km: 31.2
+  - 'n': 85
+    kind: estimate
+    why: 'the open sea: the coast cuts it off Cheongha'
+    from: [129.46, 36.235]
+    to: [129.46, 36.165]
+    points: 2
+    km: 7.8
+  - 'n': 86
+    kind: estimate
+    why: Wolmido and the shore of Inchon on the evening of 15 September (040.98, 040.99); the size of the beachhead is inferred
+    from: [126.58, 37.49]
+    to: [126.58, 37.49]
+    points: 7
+    km: 17.2
+  - 'n': 87
+    kind: estimate
+    why: >-
+      the sea west and south of mainland Korea with the small islands off it, Jeju, Baengnyeong and Ulleungdo left out: the coast cuts it. That the rest of
+      Korea behind the front was northern is inferred, since the northern divisions stood all along it (010.24, 010.80, 030.9)
+    from: [124, 39.7]
+    to: [129.7, 35.4]
+    points: 16
+    km: 1182.9
+  - 'n': 88
+    kind: estimate
+    why: 'the sea east of Korea: the coast cuts it'
+    from: [129.7, 35.4]
+    to: [130.9, 42.1]
+    points: 9
+    km: 909.8
+  - 'n': 89
+    kind: estimate
+    why: 'beyond the Yalu and the Tumen, the border with China and Russia: the clip to Korea cuts it'
+    from: [130.9, 42.1]
+    to: [124, 39.7]
+    points: 6
+    km: 843.4
+zones:
+  north-korea-1950:
+    lines: [87, 88, 89]
+    edge_km: 2936
+    sourced_km: 0
+    estimated_km: 2936
+    other_km: 0
+    inside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobuk: ok, dundeok: ok, ogok: ok, gigye: ok, pyongyang: ok, seoul: ok, wonsan: ok, mokpo: ok}
+    outside: {jeju: ok, ulleungdo: ok}
+  south-korea-1950-07-31:
+    lines: [13, 14, 16, 17, 19, 20, 39, 42, 43, 44, 78, 79, 80, 82, 83]
+    edge_km: 974
+    sourced_km: 0
+    estimated_km: 975
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, uiseong: ok, chungamRi: ok, notch: ok, hill181: ok, bend: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, dabuDong: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, seobuk: ok, muchonRi: ok}
+  south-korea-1950-08-05:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 17, 19, 20, 40, 41, 42, 43, 45, 78, 79, 80, 82, 83]
+    edge_km: 1023
+    sourced_km: 126
+    estimated_km: 899
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, uiseong: ok, chungamRi: ok, notch: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hill409: ok, hyeonpung: ok, waegwan: ok, hill303: ok, dabuDong: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, seobuk: ok, muchonRi: ok, hill181: ok}
+  south-korea-1950-08-08:
+    lines: [1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 18, 19, 21, 28, 40, 41, 42, 43, 44, 78, 79, 80, 82, 83]
+    edge_km: 1039
+    sourced_km: 113
+    estimated_km: 927
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, uiseong: ok, chungamRi: ok, notch: ok, hill181: ok, changnyeong: ok, hill409: ok, hyeonpung: ok, waegwan: ok, hill303: ok, dabuDong: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, seobuk: ok, hill255: ok, muchonRi: ok, bend: ok, obong: ok, cloverleaf: ok}
+  south-korea-1950-08-14:
+    lines: [1, 2, 4, 5, 7, 8, 9, 10, 13, 15, 16, 22, 24, 27, 28, 37, 46, 48, 53, 59, 68, 78, 79, 80, 82, 83, 84, 85]
+    edge_km: 999
+    sourced_km: 99
+    estimated_km: 902
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, changnyeong: ok, hyeonpung: ok, hill268: ok, waegwan: ok, hill303: ok, hill328: ok, suam: ok, dabuDong: ok, cheonpyeong: ok, sinjumak: ok, gasan: ok, bohyeon: ok, angang: ok, cheongha: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, hill409: ok, yuhak: ok, gigye: ok, heunghae: ok, pohang: ok, notch: ok}
+  south-korea-1950-08-17:
+    lines: [1, 2, 4, 5, 7, 8, 9, 10, 13, 15, 16, 22, 24, 27, 29, 37, 46, 51, 59, 68, 82, 83]
+    edge_km: 927
+    sourced_km: 99
+    estimated_km: 829
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, battle: ok, pil: ok, cloverleaf: ok, hill109: ok, changnyeong: ok, hyeonpung: ok, hill268: ok, waegwan: ok, hill303: ok, hill328: ok, suam: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, cheongha: ok, sinjumak: ok, cheonpyeong: ok, seobuk: ok, bend: ok, obong: ok, hill409: ok, yuhak: ok, gigye: ok, pohang: ok}
+  south-korea-1950-08-18:
+    lines: [1, 2, 4, 5, 7, 8, 9, 10, 13, 16, 22, 24, 27, 30, 31, 32, 37, 46, 48, 52, 59, 69, 78, 79, 81, 82, 83]
+    edge_km: 946
+    sourced_km: 104
+    estimated_km: 843
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, suam: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, tongyeong: ok, hill311: ok, cheonpyeong: ok, sinjumak: ok, seobuk: ok, hill409: ok, yuhak: ok}
+  south-korea-1950-08-21:
+    lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 22, 25, 27, 37, 47, 48, 52, 59, 70, 78, 79, 80, 82, 83]
+    edge_km: 957
+    sourced_km: 111
+    estimated_km: 847
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, bend: ok, hill311: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, battle: ok, suam: ok, yuhak: ok, hill409: ok, seobuk: ok, cheonpyeong: ok, sinjumak: ok}
+  south-korea-1950-08-23:
+    lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 49, 52, 59, 70, 78, 79, 80, 82, 83]
+    edge_km: 954
+    sourced_km: 111
+    estimated_km: 845
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, seobuk: ok, yuhak: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobukSouthWest: ok, suam: ok, hill409: ok, sinjumak: ok, cheonpyeong: ok}
+  south-korea-1950-08-27:
+    lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 49, 53, 59, 71, 78, 79, 80, 82, 83]
+    edge_km: 963
+    sourced_km: 111
+    estimated_km: 853
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, seobuk: ok, yuhak: ok, cheonpyeong: ok, sinjumak: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobukSouthWest: ok, suam: ok, hill409: ok, gigye: ok}
+  south-korea-1950-08-31:
+    lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 50, 53, 59, 72, 78, 79, 80, 82, 83]
+    edge_km: 956
+    sourced_km: 111
+    estimated_km: 846
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, seobuk: ok, yuhak: ok, suam: ok, cheonpyeong: ok, sinjumak: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, northOfUpo: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, hill409: ok, gigye: ok, hill99: ok}
+  south-korea-1950-09-02:
+    lines: [1, 2, 5, 7, 8, 9, 10, 13, 16, 22, 24, 27, 33, 35, 37, 49, 53, 59, 72, 78, 79, 80, 82, 83]
+    edge_km: 980
+    sourced_km: 91
+    estimated_km: 891
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, yuhak: ok, cheonpyeong: ok, sinjumak: ok, boncho: ok, northOfUpo: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, westOfYeongsan: ok, changnyeong: ok, suam: ok, hill409: ok, gigye: ok, hill99: ok}
+  south-korea-1950-09-03:
+    lines: [1, 2, 5, 8, 9, 13, 16, 22, 24, 27, 34, 35, 38, 54, 60, 61, 73, 78, 79, 80, 82, 83]
+    edge_km: 962
+    sourced_km: 80
+    estimated_km: 883
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, westOfYeongsan: ok, boncho: ok, northOfUpo: ok, waegwan: ok, hill464: ok, hill570: ok, angang: ok, pohang: ok, jacheon: ok, giryong: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, hill409: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, bohyeon: ok, valleyRoad: ok, gigye: ok}
+  south-korea-1950-09-07:
+    lines: [1, 2, 5, 8, 11, 13, 15, 16, 22, 25, 27, 36, 38, 55, 56, 60, 62, 63, 67, 74, 78, 79, 80, 82, 83]
+    edge_km: 974
+    sourced_km: 89
+    estimated_km: 887
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314: ok, hill660: ok, hill300: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, bohyeon: ok, giryong: ok, jacheon: ok, southHills: ok, angang: ok, angangRoad: ok, gigye: ok, pohang: ok}
+  south-korea-1950-09-09:
+    lines: [1, 2, 5, 8, 12, 13, 15, 16, 22, 25, 27, 36, 38, 55, 56, 60, 62, 64, 67, 75, 78, 79, 80, 82, 83]
+    edge_km: 996
+    sourced_km: 81
+    estimated_km: 916
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314: ok, hill660: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, bohyeon: ok, giryong: ok, jacheon: ok, station: ok, impo: ok, ahwa: ok, hill300: ok, hill482: ok, hill510: ok, angang: ok, gigye: ok, pohang: ok}
+  south-korea-1950-09-11:
+    lines: [1, 2, 5, 8, 12, 13, 15, 16, 22, 25, 27, 36, 38, 55, 57, 60, 62, 65, 67, 76, 78, 79, 80, 82, 83]
+    edge_km: 958
+    sourced_km: 81
+    estimated_km: 879
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314south: ok, hill660: ok, station: ok, southHills: ok, impo: ok, ahwa: ok, hill300: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, hill314: ok, bohyeon: ok, giryong: ok, jacheon: ok, hill482: ok, hill510: ok, angang: ok, gigye: ok, pohang: ok}
+  south-korea-1950-09-15:
+    lines: [1, 2, 5, 8, 11, 13, 15, 16, 26, 27, 36, 38, 55, 58, 60, 62, 66, 67, 77, 78, 79, 80, 82, 83, 86]
+    edge_km: 958
+    sourced_km: 89
+    estimated_km: 871
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314: ok, hill660: ok, hill570part: ok, hill755: ok, station: ok, impo: ok, ahwa: ok, hill300: ok, hill482: ok, hill510: ok, wolmido: ok, inchonShore: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, pil: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, bohyeon: ok, giryong: ok, angang: ok, gigye: ok, pohang: ok}
+totals:
+  zones: 17
+  sourced_lines: 14
+  estimated_lines: 75
+  sourced_km: 151
+  estimated_km: 5041

@@ -1,0 +1,39 @@
+# Written by content/korea-pusan-perimeter/.plans/first-nakdong-bulge-1950.mjs. Change it there and run it again.
+title: "Task Force Hill"
+date: "8 – 13 August 1950"
+when: 1950-08-08
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army Center of Military History), chapter 17"
+  - "William Glenn Robertson, Counterattack on the Naktong, 1950 (Leavenworth Papers 13)"
+  - "Jang Seong-jin, on the northern river crossings in the battle of Yeongsan, Gunsa 78 (2011), in Korean"
+bbox: [128.368, 35.365, 128.607, 35.49]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.35322, 35.6], [128.36069, 35.57638], [128.35933, 35.56834], [128.35692, 35.56377], [128.35027, 35.55343], [128.34989, 35.5521], [128.34941, 35.54892], [128.34959, 35.54636], [128.35063, 35.54058], [128.35184, 35.53695], [128.361, 35.52688], [128.37158, 35.51797], [128.39124, 35.50957], [128.40392, 35.50258], [128.41825, 35.4956], [128.42344, 35.49188], [128.42478, 35.48973], [128.42524, 35.48804], [128.42487, 35.48356], [128.42158, 35.47731], [128.41998, 35.47552], [128.41503, 35.4718], [128.41025, 35.46909], [128.39478, 35.46322], [128.38279, 35.45807], [128.3801, 35.45628], [128.37695, 35.45322], [128.37569, 35.45051], [128.37482, 35.44691], [128.37563, 35.44223], [128.37724, 35.43896], [128.38528, 35.42836], [128.38874, 35.42593], [128.39549, 35.42286], [128.40596, 35.4198], [128.4188, 35.4173], [128.42191, 35.41601], [128.424, 35.41442], [128.42652, 35.41147], [128.43835, 35.39094], [128.44111, 35.38846], [128.44457, 35.38647], [128.45258, 35.38357], [128.46781, 35.38061], [128.47459, 35.38076], [128.47854, 35.38139], [128.48093, 35.38239], [128.48727, 35.38794], [128.498, 35.39575], [128.50163, 35.39697], [128.50676, 35.39731], [128.51472, 35.39599], [128.53283, 35.38743], [128.54772, 35.38135], [128.55339, 35.3795], [128.56, 35.3783], [128.565, 35.37803], [128.57388, 35.37857], [128.58047, 35.37973], [128.58504, 35.38296], [128.59365, 35.39217], [128.59774, 35.3936], [128.60338, 35.39133], [128.61768, 35.37757], [128.62797, 35.37252], [128.64532, 35.37276]], width: 260, id: nakdong, name: The Nakdong}
+  units:
+    - {side: north-korea, type: infantry, at: [128.439, 35.4595], width: 800, depth: 540, facing: 90, id: north-16th-regiment, name: 'Northern 16th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men at the start, on Cloverleaf Hill'}
+    - {side: north-korea, type: infantry, at: [128.441, 35.4375], width: 1200, depth: 540, facing: 55, id: north-16th-regiment, name: 'Northern 16th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men at the start, on Obong-ri ridge'}
+    - {side: north-korea, type: infantry, at: [128.408, 35.456], width: 1100, depth: 540, facing: 90, id: north-18th-regiment, name: 'Northern 18th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men at the start, coming up behind the 16th'}
+    - {side: north-korea, type: artillery, at: [128.418, 35.446], width: 1000, depth: 540, facing: 90, id: north-guns, name: 'About 12 northern guns, over the river from the night of 10 August'}
+    - {side: north-korea, type: infantry, at: [128.508, 35.417], width: 1000, depth: 540, facing: 200, id: north-southern-group, name: Northern troops who have come round the south of the bulge}
+    - {side: north-korea, type: infantry, at: [128.556, 35.443], width: 1000, depth: 540, facing: 90, id: north-southern-group, name: Northern troops across the road to Miryang}
+    - {side: usa, type: infantry, at: [128.457, 35.446], width: 2000, depth: 540, facing: 270, id: us-9th-infantry, name: 'American 9th Infantry under John Hill, two battalions, astride the road'}
+    - {side: usa, type: infantry, at: [128.451, 35.472], width: 1300, depth: 540, facing: 260, id: us-19th-infantry, name: 'American 19th Infantry under Ned Moore, on the right of the line'}
+    - {side: usa, type: infantry, at: [128.4635, 35.4285], width: 800, depth: 540, facing: 270, id: us-34th-1st-battalion, name: '1st Battalion of the American 34th Infantry, what is left of it'}
+    - {side: usa, type: infantry, at: [128.437, 35.413], width: 700, depth: 540, facing: 250, id: us-34th-river-companies, name: 'K Company of the American 34th Infantry, still on the river hills'}
+    - {side: usa, type: infantry, at: [128.49, 35.401], width: 900, depth: 540, facing: 30, id: us-27th-infantry, name: 'American 27th Infantry, its 2nd Battalion under Gordon Murch in front, north of the bridge at Namji'}
+    - {side: usa, type: irregular, at: [128.58, 35.443], width: 900, depth: 540, facing: 270, id: us-rear-troops, name: 'About 135 clerks, bakers, military police and others of the American 24th Division'}
+    - {side: usa, type: infantry, at: [128.597, 35.443], width: 1000, depth: 540, facing: 270, id: us-23rd-1st-battalion, name: '1st Battalion of the American 23rd Infantry, coming from Miryang, 13 August'}
+  arrows:
+    - {side: usa, path: [[128.4535, 35.455], [128.449, 35.4575], [128.4435, 35.459]], width: 200, id: us-9th-infantry, name: 'The 9th Infantry attacks Cloverleaf Hill, 8 August'}
+    - {side: usa, path: [[128.4535, 35.4415], [128.4495, 35.4408], [128.4445, 35.4393]], width: 200, id: us-9th-infantry, name: 'The 9th Infantry attacks Obong-ri ridge, 8 August'}
+    - {side: north-korea, path: [[128.368, 35.45], [128.385, 35.444], [128.409, 35.445]], width: 200, id: north-guns, name: 'The guns cross on rafts and by a bridge hidden under the water, night of 10 August'}
+    - {side: north-korea, path: [[128.43, 35.43], [128.448, 35.421], [128.475, 35.411], [128.499, 35.416]], width: 200, id: north-southern-group, name: Northern troops come round behind Task Force Hill}
+    - {side: usa, path: [[128.469, 35.364], [128.4745, 35.378], [128.492, 35.4], [128.519, 35.425], [128.523, 35.442]], width: 200, id: us-27th-infantry, name: 'The 27th Infantry fights its way up the road to Yeongsan, reached on 13 August'}
+    - {side: usa, path: [[128.596, 35.449], [128.575, 35.4505], [128.54, 35.4485]], width: 200, id: us-23rd-1st-battalion, name: 'The battalion of the 23rd Infantry clears the road from the east, 13 August'}
+  clashes:
+    - {at: [128.502, 35.4085], size: 600}
+markers: [nakdong-bulge-task-force-hill-yeongsan, nakdong-bulge-task-force-hill-namji, nakdong-bulge-task-force-hill-john-hill, nakdong-bulge-task-force-hill-gordon-murch]

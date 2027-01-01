@@ -1,0 +1,14 @@
+id: korea-pusan-perimeter
+title: "The Pusan Perimeter"
+draft: true
+languages:
+- en
+extent: [123.5, 32.8, 132.0, 40.5]
+land: [North Korea, South Korea]
+countries: [North Korea, South Korea, Japan, China]
+max_zoom: 15
+families:
+  south-korea: {priority: 0, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [southern, rok, perimeter]}
+  north-korea: {priority: 1, color: '#7b3fa0', color_dark: '#bd8fe0', aliases: [northern, dprk, nkpa]}
+  usa: {priority: 0, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, united-states]}
+  britain: {priority: 0, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british]}

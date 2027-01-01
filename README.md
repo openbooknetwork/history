@@ -21,7 +21,15 @@ zip archives under GitHub's 50 MB a file:
 ```
 uv run python -m story.tools.pack pack all --story <story>     # on the branch, then commit packs/
 uv run python -m story.tools.pack unpack all --story <story>   # on the other machine, after pulling
-uv run python -m story.tools.pack drop                         # before the merge, then commit the removal
+```
+
+The cleanup runs on `main` alone, between the squash and its commit. It clears the packs, the transcripts and the
+records of the agents' runs:
+
+```
+git merge --squash <branch>
+uv run python -m story.tools.pack drop
+git commit
 ```
 
 Books and papers may not be published, and a pushed pack is. So the references travel sealed, encrypted with a key

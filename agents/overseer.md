@@ -354,11 +354,12 @@ work as it stood at the last pack: pack again after the last launcher run, or th
     command, `uv run python -m story.tools.save <story> --shared --also packs --push`. On `main`, stop and say that a
     pack needs a branch.
 - **See what a pack would add:** `uv run python -m story.tools.pack status all --story <story>`.
-- **Before the merge**, by the user or whoever reviews the pull request, never by you in a run:
-  `uv run python -m story.tools.pack drop` deletes `packs/` from disk and prints the save that commits it, with
-  `<story>` to fill in. It refuses while `packs/` holds a file that is not committed. `packs/` is for transport
-  alone: `scripts/no-packs.sh` fails the pull request's check `packs`, a build of `main` and a release while git
-  tracks a pack. The pull request is merged by squash after the drop.
+- **At the merge**, by the user or whoever reviews the pull request, never by you in a run: on `main`,
+  `git merge --squash <branch>`, then `uv run python -m story.tools.pack drop`, then `git commit`. The drop clears
+  `packs/`, `transcripts-pack/`, `images-pack/` and the agents' records in each story's `.plan/run/`, and refuses on
+  any other branch. It refuses too where one of the files is on no branch. `packs/` is for transport alone:
+  `scripts/no-packs.sh` fails the pull request's check `packs`, a build of `main` and a release while git tracks a
+  pack.
 - What is packed and pushed is published: a drop takes nothing back. A kind is a line of `story/tools/pack.py`
   that a person reviews. You pack nothing but a kind, and you add no kind yourself.
 

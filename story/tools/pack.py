@@ -3,7 +3,7 @@
     uv run python -m story.tools.pack pack <kind> [--story <story>] [--prune] [--fresh]
     uv run python -m story.tools.pack unpack <kind> [--story <story>] [--to <folder>] [--force | --keep]
     uv run python -m story.tools.pack status <kind> [--story <story>]
-    uv run python -m story.tools.pack drop [<kind>] [--story <story>] [--force]
+    uv run python -m story.tools.pack drop [--force]
     uv run python -m story.tools.pack key
 
 `all` in the place of a kind is every kind of a story, one after the other: `pack all --story <story>`. An
@@ -24,8 +24,12 @@ files, `--keep` leaves them. It never deletes a file.
 
 `packs/` is for transport alone. It lives on a branch while work moves between machines, and never on `main`:
 `pack` refuses there, and `scripts/no-packs.sh` fails a pull request, a build of `main` and a release while git
-tracks a pack. `drop` deletes a pack's folder from disk, or all of `packs/`, and prints the save that commits it.
-What was pushed stays fetchable through its pull request, so a drop takes nothing back.
+tracks a pack. What was pushed stays fetchable through its pull request, so a drop takes nothing back.
+
+`drop` is the cleanup of a merge, and runs on `main` alone: after `git merge --squash <branch>` and before the
+commit, so that `main` never holds what it clears. It deletes `packs/`, `transcripts-pack/` and `images-pack/`, and
+in each story's `.plan/run/` the agents' records, `<agent>-<time>.json` and `costs.jsonl`, and it stages the
+removal. It refuses where one of the files is on no branch: `--force` deletes it all the same.
 
 A sealed kind is encrypted with a key that is on the machine and never in the repo: the kind `references`, whose
 books and papers may not be published. The key is the text of the environment variable STORY_PACK_KEY, or of the
@@ -48,16 +52,20 @@ import sys
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
+from pathlib import Path
 
 from story import pack as engine
 from story.validators.common import CONTENT, story_dir
 
 PACKS = "packs"
+PACK_FOLDERS = (PACKS, "transcripts-pack", "images-pack")
+# an agent's record of one run, <agent>-<time>.json, and the list of what the runs cost
+RECORD_RE = re.compile(r"(-\d{8}T\d{6}Z\.json|^costs\.jsonl)$")
 FRESH = 10.0
 FINGERPRINT_RE = re.compile(r"(?<![0-9a-f])[0-9a-f]{64}(?![0-9a-f])")
 USAGE = ("usage: uv run python -m story.tools.pack pack <kind> [--story <story>] [--prune] [--fresh] | "
          "unpack <kind> [--story <story>] [--to <folder>] [--force | --keep] | status <kind> [--story <story>] | "
-         "drop [<kind>] [--story <story>] [--force] | key, from the repo root")
+         "drop [--force] | key, from the repo root")
 KEY_ENV, KEY_FILE_ENV = "STORY_PACK_KEY", "STORY_PACK_KEY_FILE"
 KEY_FILE = os.path.join("~", ".config", "story-pack", "key")
 KEY_MIN = 32
@@ -244,12 +252,12 @@ def branch():
     return r.stdout.decode("utf-8", "replace").strip() or None
 
 
-def uncommitted(folder):
-    """The files of a folder that are on disk and that git has not committed as they are, or None where git
+def uncommitted(*folders):
+    """The files of the folders that are on disk and that git has not committed as they are, or None where git
     cannot say. A file that was deleted is none of them: its last content is in a commit."""
     try:
         r = subprocess.run(["git", "--no-optional-locks", "status", "--porcelain", "-z", "--untracked-files=all",
-                            "--", folder], capture_output=True, timeout=30)
+                            "--", *folders], capture_output=True, timeout=30)
     except (OSError, subprocess.TimeoutExpired):
         return None
     if r.returncode != 0:
@@ -306,7 +314,7 @@ def parse(argv):
     """(mode, kind or None, options), or None for wrong arguments."""
     flags = {"--prune": "prune", "--fresh": "fresh", "--force": "force", "--keep": "keep"}
     allowed = {"pack": {"story", "prune", "fresh"}, "unpack": {"story", "to", "force", "keep"},
-               "status": {"story"}, "drop": {"story", "force"}, "key": set()}
+               "status": {"story"}, "drop": {"force"}, "key": set()}
     a, words, i = {}, [], 0
     while i < len(argv):
         w = argv[i]
@@ -325,9 +333,9 @@ def parse(argv):
     mode = words[0] if words else None
     if mode not in allowed or set(a) - allowed[mode] or len(words) > 2 or ("force" in a and "keep" in a):
         return None
-    if mode == "key":
+    if mode in ("key", "drop"):
         return (mode, None, a) if len(words) == 1 else None
-    if len(words) < 2 and mode != "drop":
+    if len(words) < 2:
         return None
     return mode, (words[1] if len(words) == 2 else None), a
 
@@ -341,11 +349,8 @@ def main(argv=None):
     story = a.get("story")
     if mode == "key":
         return make_key()
-    if name is None:
-        if story:
-            err(USAGE)
-            return 2
-        return drop(PACKS, a, "<story>")
+    if mode == "drop":
+        return drop(a)
     if name == "all":
         if not story or "to" in a:
             err("all is every kind of a story: it takes a --story, and no --to")
@@ -430,8 +435,6 @@ def one(mode, name, a, dry=False):
     folder = os.path.join(PACKS, name, story) if story else os.path.join(PACKS, name)
     root = str(story_dir(story)) if kind.root == "{folder}" else kind.root
     try:
-        if mode == "drop":
-            return drop(folder, a, story or "<story>")
         if mode == "status":
             return engine.status(root, pattern, folder, name, story, say=out,
                                  only=kind.only(story) if kind.only else None, sealed=kind.sealed)
@@ -465,24 +468,72 @@ def one(mode, name, a, dry=False):
         return 1
 
 
-def drop(folder, a, story):
-    if not os.path.isdir(folder) or os.path.islink(folder):
-        out(f"no folder {folder}: nothing to drop")
-        return 0
-    loose = uncommitted(folder)
-    if not a.get("force") and (loose is None or loose):
-        why = "git cannot say what of it is committed" if loose is None else (
-            f"{len(loose)} of its files are not committed and exist nowhere else: {', '.join(loose[:5])}")
-        err(f"{folder} is kept: {why}. --force drops it all the same.")
+def transport():
+    """What `drop` clears: each pack folder that is there, and each record of an agent's run in a story's
+    `.plan/run/`. A story's own notes there stay."""
+    records = []
+    for run in Path(CONTENT).glob("**/.plan/run"):
+        records += [p.as_posix() for p in run.rglob("*") if p.is_file() and RECORD_RE.search(p.name)]
+    return [f for f in PACK_FOLDERS if os.path.isdir(f) and not os.path.islink(f)], sorted(records)
+
+
+def loose(paths):
+    """The files of the paths that no commit holds as they are on disk, or None where git cannot say. After a
+    `git merge --squash` they are staged and not committed, and the merged branch holds them: those are not loose."""
+    left = uncommitted(*paths)
+    if not left:
+        return left
+    changed = git_lines("diff", "--name-only", "-z", "--", *paths)
+    staged = git_lines("ls-files", "-s", "-z", "--", *paths)
+    refs = git_lines("for-each-ref", "--format=%(refname)%00", "refs/heads", "refs/remotes")
+    if changed is None or staged is None or refs is None:
+        return None
+    blobs = {line.split("\t", 1)[1]: line.split()[1] for line in staged}
+    held = set()
+    for ref in refs:
+        for line in git_lines("ls-tree", "-r", "-z", ref.strip(), "--", *paths) or []:
+            held.add((line.split("\t", 1)[1], line.split()[2]))
+    return [p for p in left if p in changed or (p, blobs.get(p)) not in held]
+
+
+def git_lines(*args):
+    """What a git command that only reads prints, cut at each NUL, or None where it fails."""
+    try:
+        r = subprocess.run(["git", "--no-optional-locks", *args], capture_output=True, timeout=60)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return [e for e in os.fsdecode(r.stdout).split("\0") if e.strip()] if r.returncode == 0 else None
+
+
+def drop(a):
+    if branch() != "main":
+        err(f"this is the branch {branch() or '(none)'}: drop runs on main alone, after git merge --squash <branch>")
         return 1
-    count = sum(len(files) for _dir, _dirs, files in os.walk(folder))
-    shutil.rmtree(folder)
-    parent = os.path.dirname(folder)
-    while parent and os.path.isdir(parent) and not os.listdir(parent):
-        os.rmdir(parent)
-        parent = os.path.dirname(parent)
-    out(f"{folder} dropped, {count} files. Commit it: "
-        f"uv run python -m story.tools.save {story} --message \"packs dropped\" --also {PACKS}")
+    folders, records = transport()
+    if not folders and not records:
+        out("no pack and no record of a run: nothing to drop")
+        return 0
+    # one path for each run folder: a story has hundreds of records
+    paths = folders + sorted({p[:p.index("/.plan/run/")] + "/.plan/run" for p in records})
+    only = set(records)
+    left = loose(paths)
+    if left is not None:
+        left = [p for p in left if p in only or p.split("/")[0] in folders]
+    if not a.get("force") and (left is None or left):
+        why = "git cannot say what is committed" if left is None else (
+            f"{len(left)} files are on no branch and exist nowhere else: {', '.join(left[:5])}")
+        err(f"nothing is dropped: {why}. --force drops them all the same.")
+        return 1
+    count = sum(len(files) for folder in folders for _dir, _dirs, files in os.walk(folder))
+    for folder in folders:
+        shutil.rmtree(folder)
+    for record in records:
+        os.remove(record)
+    gone = "\0".join(folders + records)
+    subprocess.run(["git", "rm", "-r", "-q", "--cached", "--ignore-unmatch", "--pathspec-from-file=-",
+                    "--pathspec-file-nul"], input=os.fsencode(gone), capture_output=True, timeout=60)
+    out(f"dropped: {count} files of {', '.join(folders) or 'no pack'}, and {len(records)} records of agents' runs. "
+        "The removal is staged: commit it with git commit")
     return 0
 
 

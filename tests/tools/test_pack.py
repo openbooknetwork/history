@@ -612,7 +612,7 @@ def test_unpack_without_a_folder_writes_into_the_root_of_the_kind(repo):
     ([], 2), (["pack"], 2), (["pack", "nothing"], 2), (["pack", "rounds"], 2), (["pack", "plain", "--story", STORY], 2),
     (["pack", "rounds", "--story", "no-such-story"], 2), (["pack", "plain", "--root", "x"], 2),
     (["unpack", "plain", "--force", "--keep"], 2), (["unpack", "plain", "--prune"], 2), (["unpack", "plain"], 1),
-    (["status", "plain", "extra"], 2), (["drop", "--story", STORY], 2),
+    (["status", "plain", "extra"], 2), (["drop", "--story", STORY], 2), (["drop", "plain"], 2),
 ])
 def test_the_status_codes_of_wrong_arguments_and_of_a_pack_that_is_not_there(repo, argv, code):
     assert tool.main(argv) == code
@@ -666,33 +666,71 @@ def init(cwd):
     put(cwd, ".gitignore", "ignored/\n.cache/\n")
 
 
-def test_drop_keeps_a_pack_that_is_not_committed_and_drops_one_that_is(repo, capsys):
+RECORD = f"content/{STORY}/.plan/run/a-story-reader-20261231T152631Z.json"
+
+
+def test_drop_refuses_on_any_branch_but_main(repo, capsys):
     init(repo)
     assert tool.main(["pack", "plain"]) == 0
-    assert tool.main(["pack", "rounds", "--story", STORY]) == 0
-    assert tool.main(["drop", "plain"]) == 1
-    assert "not committed and exist nowhere else" in capsys.readouterr().err
     git(repo, "add", "-A")
     git(repo, "commit", "-q", "-m", "packed")
-    assert tool.main(["drop", "rounds", "--story", STORY]) == 0
-    assert f"story.tools.save {STORY} " in capsys.readouterr().out
-    assert not (repo / "packs/rounds").exists() and (repo / "packs/plain/manifest.json").exists()
-    put(repo, "packs/plain/nöte.txt", "not committed")
-    assert tool.main(["drop"]) == 1
-    assert "nöte.txt" in capsys.readouterr().err and (repo / "packs/plain/nöte.txt").exists()
-    assert tool.main(["drop", "--force"]) == 0
-    assert not (repo / "packs").exists()
-    assert tool.main(["drop"]) == 0
+    assert tool.main(["drop"]) == 1 and tool.main(["drop", "--force"]) == 1
+    assert "drop runs on main alone" in capsys.readouterr().err
+    assert (repo / "packs/plain/manifest.json").exists()
 
 
-def test_drop_keeps_a_pack_where_git_cannot_say_what_is_committed(repo, capsys):
+def test_drop_clears_the_packs_and_the_run_records_of_a_squash(repo, monkeypatch, capsys):
+    init(repo)
+    git(repo, "add", "-A")
+    git(repo, "commit", "-q", "-m", "start")
+    git(repo, "branch", "main")
     assert tool.main(["pack", "plain"]) == 0
-    assert tool.main(["drop", "plain"]) == 1
+    notes, other = f"content/{STORY}/.plan/run/notes.md", f"content/{STORY}/.plan/run/b2454564-72e1.json"
+    gone = [RECORD, f"content/{STORY}/.plan/run/agents/costs.jsonl", "transcripts-pack/pack-001.tar.gz",
+            "images-pack/manifest.json"]
+    for path in [*gone, notes, other]:
+        put(repo, path)
+    git(repo, "add", "-A")
+    git(repo, "commit", "-q", "-m", "packed")
+    git(repo, "checkout", "-q", "main")
+    git(repo, "merge", "-q", "--squash", "work")
+    monkeypatch.setattr(tool, "branch", lambda: "main")
+    assert tool.main(["drop"]) == 0
+    assert "2 records" in capsys.readouterr().out
+    git(repo, "commit", "-q", "-m", "merged")
+    tracked = git(repo, "ls-files").split()
+    assert notes in tracked and other in tracked
+    assert not [p for p in tracked if p in gone or p.startswith("packs/")]
+    assert not any((repo / p).exists() for p in [*gone, "packs", "transcripts-pack"])
+    assert git(repo, "status", "--porcelain") == "" and tool.main(["drop"]) == 0
+
+
+def test_drop_keeps_everything_where_a_file_is_on_no_branch(repo, monkeypatch, capsys):
+    init(repo)
+    git(repo, "checkout", "-q", "-b", "main")
+    monkeypatch.setattr(tool, "branch", lambda: "main")
+    put(repo, RECORD, "committed")
+    put(repo, "packs/plain/manifest.json", "{}")
+    git(repo, "add", "-A")
+    git(repo, "commit", "-q", "-m", "packed")
+    put(repo, "packs/plain/n\u00f6te.txt", "not committed")
+    assert tool.main(["drop"]) == 1
+    assert "n\u00f6te.txt" in capsys.readouterr().err and (repo / RECORD).exists()
+    git(repo, "add", "-A")   # staged, and still on no branch
+    assert tool.main(["drop"]) == 1 and (repo / "packs/plain/n\u00f6te.txt").exists()
+    assert tool.main(["drop", "--force"]) == 0
+    assert not (repo / "packs").exists() and not (repo / RECORD).exists()
+
+
+def test_drop_keeps_a_pack_where_git_cannot_say_what_is_committed(repo, monkeypatch, capsys):
+    assert tool.main(["pack", "plain"]) == 0
+    monkeypatch.setattr(tool, "branch", lambda: "main")
+    assert tool.main(["drop"]) == 1
     assert "git cannot say" in capsys.readouterr().err and (repo / "packs/plain/manifest.json").exists()
-    assert tool.main(["drop", "plain", "--force"]) == 0 and not (repo / "packs").exists()
+    assert tool.main(["drop", "--force"]) == 0 and not (repo / "packs").exists()
 
 
-def test_the_guard_fails_while_git_tracks_a_pack(repo):
+def test_the_guard_fails_while_git_tracks_a_pack(repo, monkeypatch):
     init(repo)
     script = Path(__file__).resolve().parents[2] / "scripts" / "no-packs.sh"
     assert tool.main(["pack", "plain"]) == 0
@@ -702,7 +740,9 @@ def test_the_guard_fails_while_git_tracks_a_pack(repo):
     git(repo, "commit", "-q", "-m", "packed")
     r = subprocess.run(["sh", str(script)], cwd=repo, capture_output=True, text=True)
     assert r.returncode == 1 and "  packs/" in r.stdout
-    tool.main(["drop"])
+    git(repo, "checkout", "-q", "-b", "main")
+    monkeypatch.setattr(tool, "branch", lambda: "main")
+    assert tool.main(["drop"]) == 0
     git(repo, "add", "-A")
     assert subprocess.run(["sh", str(script)], cwd=repo).returncode == 0
 

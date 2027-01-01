@@ -90,10 +90,11 @@ Where the story's branch holds a folder `packs/<kind>/<story>/`, of any kind, un
 there to ask.
 
 The reviewer runs `uv run python -m story.tools.transcripts_pack unpack` and
-`uv run python -m story.tools.pack unpack all --story <story>` after pulling the branch, and removes both
-folders before the merge by squash: `git rm -r transcripts-pack`, and `uv run python -m story.tools.pack drop`
-with the save it prints. The pull request's check `packs` is red until then: a pack is for
-transport, and `scripts/no-packs.sh` keeps it off `main` and out of a release.
+`uv run python -m story.tools.pack unpack all --story <story>` after pulling the branch. The merge is made on a
+machine and not with GitHub's button: on `main`, `git merge --squash <branch>`, then
+`uv run python -m story.tools.pack drop`, then `git commit`. The drop clears both folders and the records of step 1.
+The pull request's check `packs` stays red: a pack is for transport, and `scripts/no-packs.sh` keeps it off `main`
+and out of a release.
 
 ## Images
 

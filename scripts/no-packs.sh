@@ -6,7 +6,8 @@ files=$(git ls-files packs transcripts-pack images-pack) || exit 1
 [ -z "$files" ] && exit 0
 echo "git tracks $(echo "$files" | wc -l | tr -d ' ') files of a pack, which is for transport alone:"
 echo "$files" | sed 's|/.*||' | sort -u | sed 's|^|  |; s|$|/|'
-echo "Remove them before the merge, and merge by squash:"
-echo "  packs/: uv run python -m story.tools.pack drop, then commit the removal"
-echo "  transcripts-pack/, images-pack/: git rm -r <folder>, then commit"
+echo "Merge by squash on a machine, and not with GitHub's button. On main:"
+echo "  git merge --squash <branch>"
+echo "  uv run python -m story.tools.pack drop"
+echo "  git commit"
 exit 1

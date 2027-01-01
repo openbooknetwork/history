@@ -1,0 +1,19 @@
+lnglat: [128.25, 38.37]
+name: "Battle for the J Ridge"
+date: "18 – 29 August 1951"
+result: "South Korean victory: the ridge is cleared by 29 August"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [j-ridge-south-korean-soldiers]
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Paik Sun-yup", "Choi Yong-hee"]
+    strength: "Men of three divisions, the 11th, the Capital and the 8th*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "Parts of three divisions, the 45th, 13th and 2nd*"

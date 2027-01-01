@@ -1,0 +1,212 @@
+# The maps of section 030, for the cartographer and the map auditor. By page id.
+tents-at-panmunjom:
+  bbox: [125.9, 37.3, 129.0, 38.9]
+  zones: [un-side-1951-10-25, communist-side-1951]
+  routes: []
+  markers:
+    panmunjom-october-1951:
+      name: "Panmunjom"
+      what: "the village between the lines where the delegates meet again, in tents"
+      note: "the talks begin again in tents, 25 October 1951"
+      holder: none
+      basis: sourced
+      why: "A circle of 1,000 yards round the village is neutral by the agreement of 22 October 1951 (030.3)."
+      rank: 5
+    kaesong-october-1951:
+      name: "Kaesong"
+      what: "the first place of the talks, a few miles west of Panmunjom"
+      note: "the talks were held here until August; Communist-held"
+      holder: communist-side
+      basis: sourced
+      rank: 4
+    hill-355-october-1951:
+      name: "Hill 355"
+      what: "a hill beyond the Imjin that the UN side has won since July"
+      note: "taken by the Commonwealth Division, 4 October 1951"
+      holder: un-side
+      basis: sourced
+      rank: 3
+    heartbreak-ridge-october-1951:
+      name: "Heartbreak Ridge"
+      what: "a ridge that the UN side has won since July"
+      note: "its last peak is stormed, 13 October 1951"
+      holder: un-side
+      basis: sourced
+      rank: 2
+    punchbowl-october-1951:
+      name: "the Punchbowl"
+      what: "the valley whose northern rim the UN side has won since July"
+      note: "held by the US 1st Marine Division, autumn of 1951"
+      holder: un-side
+      basis: sourced
+      rank: 1
+  unmarked:
+    the Imjin: "passed through: Hill 355 marks the ground beyond it"
+    the Jamestown line: "it is the edge of the UN side's land here, which the zones draw"
+
+maryang-san-is-lost:
+  bbox: [126.84, 38.04, 127.02, 38.15]
+  zones: [un-side-1951-10-25, communist-side-1951]
+  routes: []
+  markers:
+    hill-317-november-1951:
+      name: "Maryang-san"
+      what: "Hill 317, which a Scottish battalion loses to the Chinese"
+      note: "Hill 317, lost in the evening or night of 4 November 1951"
+      holder: contested
+      basis: sourced
+      why: "It changes hands on the day the page opens. The hour is in doubt (030.11). The battle card stands here."
+      rank: 4
+    hill-217-november-1951:
+      name: "Hill 217"
+      what: "the hill west of Maryang-san that falls the same evening and is attacked in vain the next day"
+      note: "falls on 4 November; a counter-attack fails on 5 November"
+      holder: contested
+      basis: sourced
+      why: "It changes hands on the day the page opens (030.10, 030.17)."
+      rank: 3
+    hill-355-early-november-1951:
+      name: "Hill 355"
+      what: "the high hill to the south, which the Commonwealth Division keeps"
+      note: "stays with the Commonwealth Division"
+      holder: un-side
+      basis: sourced
+      rank: 2
+    imjin-november-1951:
+      name: "the Imjin"
+      what: "the river behind the Commonwealth Division"
+      holder: none
+      basis: sourced
+      rank: 1
+  unmarked:
+    Hill 159: "the Canadians' hill at the edge of the 28th Brigade's sector: another fight of the same days, told in a line"
+
+hills-355-and-227:
+  bbox: [126.86, 38.05, 126.98, 38.12]
+  zones: [un-side-1951-11-23, communist-side-1951]
+  routes: []
+  markers:
+    hill-355-november-1951:
+      name: "Hill 355"
+      what: "the highest hill of the line here, lost by the Americans and won back"
+      note: "lost on 23 November, all American again on 25 November"
+      holder: contested
+      basis: sourced
+      why: "It changes hands on the day the page opens (030.31). The battle card stands here."
+      rank: 3
+    hill-227-november-1951:
+      name: "Hill 227"
+      what: "the hill between the lines over which the Chinese come"
+      note: "between the lines; the Chinese come over it, 23 November"
+      holder: contested
+      basis: sourced
+      why: "No man's land on 22 November after changing hands three times (030.27)."
+      rank: 1
+    hill-355-saddle-november-1951:
+      name: "the saddle by Hill 355"
+      what: "the low ground between Hills 355 and 227, which a company of French Canadians holds"
+      note: "French Canadians hold it for three nights, 23–26 November"
+      holder: un-side
+      basis: sourced
+      rank: 2
+  unmarked:
+    Wolbisan: "near the east coast, over 100 km from the page's event, and told in a line alone"
+    Hill 351: "beside Wolbisan, and told in the same line"
+    the Imjin: "named only to say where the hills lie"
+
+a-line-agreed:
+  bbox: [125.9, 37.3, 129.0, 38.9]
+  zones: [agreed-line-1951-11-27, un-side-1951-11-23, communist-side-1951]
+  routes: []
+  markers:
+    panmunjom-november-1951:
+      name: "Panmunjom"
+      what: "where the two sides ratify the agreement on the line"
+      note: "the two sides agree on the line, 27 November 1951"
+      holder: none
+      basis: sourced
+      rank: 2
+    kaesong-november-1951:
+      name: "Kaesong"
+      what: "the town the UN Command asked for in vain"
+      note: "stays on the Communist side of the line"
+      holder: communist-side
+      basis: sourced
+      rank: 1
+  unmarked:
+    Maryang-san: "named in a line as ground that stays Chinese"
+    Washington: "outside the frame: the American government"
+    the Yellow Sea: "the western end of the line, a sea that needs no icon"
+    the Sea of Japan: "the eastern end of the line, a sea that needs no icon"
+
+war-in-the-jiri-mountains:
+  bbox: [126.6, 34.7, 128.5, 36.1]
+  zones: [guerrillas-1951-12-02, un-side-1951-11-23, communist-side-1951]
+  routes:
+    - id: south-korean-8th-division-1951-jiri
+      family: south-korea
+      stations: ["Namwon", "the Jiri mountains"]
+      passage: "Hermes, chapter IX, RATKILLER; Go Ji-su, Digital Hamyang Encyclopedia, the first phase"
+      basis: reconstruction
+      why: "Hermes has the 8th Division push southward to the crest of the mountains. Go Ji-su has it come by land to Namwon, Unbong and Hamyang, along the north side, and attack from there. One arrow from Namwon stands for that whole line; its course up to the crest is inferred."
+    - id: south-korean-capital-division-1951-jiri
+      family: south-korea
+      stations: ["Hadong", "the Jiri mountains"]
+      passage: "Hermes, chapter IX, RATKILLER; Go Ji-su, Digital Hamyang Encyclopedia, the first phase"
+      basis: reconstruction
+      why: "Hermes has the Capital Division edge northward to meet the 8th. Go Ji-su has it land at Yeosu and move to Gwangyang, Hadong and Wonji-dong, along the south side, and attack from there. One arrow from Hadong stands for that whole line; its course up to the crest is inferred."
+  markers:
+    jirisan-december-1951:
+      name: "the Jiri mountains"
+      what: "the core of the guerrillas, which two divisions close in on"
+      note: "two divisions close in on the guerrillas, 2 December 1951"
+      holder: guerrillas
+      basis: sourced
+      rank: 5
+    jeonju-december-1951:
+      name: "Jeonju"
+      what: "the town whose mountains are the goal of the second phase"
+      note: "the hunt moves to the mountains round it, December 1951"
+      holder: un-side
+      basis: sourced
+      rank: 4
+    namwon-december-1951:
+      name: "Namwon"
+      what: "one of the two places with a detention camp for civilians from the mountains"
+      note: "civilians from the mountains are held in a camp here"
+      holder: un-side
+      basis: sourced
+      rank: 3
+    gwangju-december-1951:
+      name: "Gwangju"
+      what: "the other place with a detention camp for civilians from the mountains"
+      note: "civilians from the mountains are held in a camp here"
+      holder: un-side
+      basis: sourced
+      rank: 2
+    jinju-december-1951:
+      name: "Jinju"
+      what: "the town about twenty miles southeast of the mountains, by which the sources place them"
+      holder: un-side
+      basis: sourced
+      rank: 1
+
+the-question-of-the-prisoners:
+  bbox: [125.6, 34.3, 129.8, 38.5]
+  zones: [un-side-1951-11-23, communist-side-1951]
+  routes: []
+  markers:
+    panmunjom-january-1952:
+      name: "Panmunjom"
+      what: "where the UN Command proposes that a prisoner may choose, and the Communist side refuses"
+      note: "the UN Command proposes a free choice, 2 January 1952"
+      holder: none
+      basis: sourced
+      rank: 2
+    geoje-january-1952:
+      name: "Geoje"
+      what: "the island where the UN Command holds its prisoners"
+      note: "the prison island; a fight and riots leave 14 dead, December"
+      holder: un-side
+      basis: sourced
+      rank: 1

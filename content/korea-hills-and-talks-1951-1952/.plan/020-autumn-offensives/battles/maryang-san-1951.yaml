@@ -1,0 +1,179 @@
+id: maryang-san-1951
+name: "First Battle of Maryang-san"
+date: "3 – 8 October 1951"
+prelude: "In September 1951 the Commonwealth Division crossed the Imjin and lay on the Wyoming line, a few miles short of the hills, and that month holds no fighting of this battle (020.108, 020.109)."
+sources:
+  - file: ".references/web.archive.org-web-2020id-http-publications.gc.ca-collections-collection-2009-forces-DA3-4965E.txt"
+    gives: "Wood, the Canadian official history, ch. IX: the plan in three steps, each battalion's goal and its place from left to right, the gains of each day, Hill 187, Hill 217 and the losses of the division"
+    claims: ["020.56", "020.70", "020.71", "020.73", "020.74", "020.75", "020.78", "020.79", "020.81", "020.82", "020.86", "020.93", "020.108", "020.109", "020.111", "020.112"]
+  - file: ".references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch10.txt"
+    gives: "Breen: the Chinese regiment, the two attacks on Hill 355, the companies on the ridge of Maryang-san, Sierra, the Hinge, the night of 7 October and the Australian losses"
+    claims: ["020.69", "020.70", "020.72", "020.73", "020.75", "020.76", "020.77", "020.80", "020.81", "020.82", "020.83", "020.84", "020.85", "020.87", "020.88", "020.89", "020.92"]
+  - file: ".references/awm.gov.au-visit-exhibitions-korea-operations-maryang-san.txt"
+    gives: "the Australian War Memorial: the ridges that run east and west from the summit, the side each company came from, the empty summit, and the Hinge west of it"
+    claims: ["020.69", "020.76", "020.80", "020.81", "020.84", "020.85", "020.88"]
+  - file: ".wikipedia/First_Battle_of_Maryang-san.wiki"
+    gives: "the English Wikipedia article, from Breen's book of 1994 and O'Neill: where the Chinese battalions stood, the distance between the two great hills, Sierra halfway along the ridge, and the relief on 8 October"
+    claims: ["020.72", "020.74", "020.77", "020.83", "020.86", "020.87"]
+ground:
+  field: >-
+    Steep hills beyond the Imjin, northwest of the Wyoming line (020.109, 020.111). Two stand out: Hill 355 in the south
+    and, across a valley to the north of it, Maryang-san, Hill 317 (020.69). The article in .wikipedia has about 2,500
+    metres between them, which no claim holds. From the summit of Maryang-san ridges run east and west (the Australian
+    War Memorial). On the western ridge lie first the knoll Sierra and then the Hinge (020.83, 020.84), with Sierra
+    halfway between by the article, and Hill 217 is on the ridge south of the Hinge (020.82). Hill 199 is on the right of
+    the attack, in the east, Hills 208 and 210 on the left of the 28th Brigade (020.71), Hill 227 west of Hill 355
+    (020.75), and Hill 187 on the left again, in the sector of the Canadians (020.78). No source gives a unit by
+    coordinates: the hills stand where map.yaml has them on the page maryang-san, and the units are placed by the hills.
+    Sierra and the Hinge have no point there, and their places on the ridge are a reconstruction from the order above.
+    The ground tool finds no river or lake in Natural Earth in the box of the field, and its OpenStreetMap servers gave
+    no answer. No source rests a line of this fight on water.
+  facing: >-
+    In the first phase the Chinese face south and southeast, and the British and Australian battalions come from there
+    against them, with the Canadians on the left. In the second the Australians come along the ridge from the east
+    (020.80), while the Fusiliers attack Hill 217 from the south. In the third the Australians go west along the ridge
+    from Sierra (020.84), and the Chinese strike back at the Hinge.
+  front: "unknown"
+  water: false
+  basis: sourced
+sides:
+  # The British, Australian and Canadian battalions are one division and one side, and the card has them so. They stand
+  # apart here because each has its own family of colour. All but the Canadians fight under the 28th Brigade.
+  - name: "Britain"
+    family: britain
+    units:   # from left to right, facing north
+      - { id: shropshires, type: "infantry, a battalion of the King's Shropshire Light Infantry", strength: unknown, claim: "020.71", formation: "Commonwealth Division" }
+      - { id: fusiliers, type: "infantry, a battalion of the Royal Northumberland Fusiliers", strength: unknown, claim: "020.82", formation: "Commonwealth Division" }
+      - { id: borderers, type: "infantry, a battalion of the King's Own Scottish Borderers", strength: unknown, claim: "020.71", formation: "Commonwealth Division" }
+  - name: "Australia"
+    family: australia
+    units:   # first the battalion whole, for the first phase, then its parts
+      - { id: australians, type: "infantry, the 3rd Battalion, Royal Australian Regiment", commander: "Francis Hassett", strength: "about 320 men in its four companies on 5 October (Breen, 020.89)", claim: "020.70", formation: "Commonwealth Division" }
+      - { id: australian-a-company, type: "infantry, A Company of the 3rd Battalion", strength: unknown, claim: "020.80", formation: "Commonwealth Division" }
+      - { id: australian-b-company, type: "infantry, B Company of the 3rd Battalion", strength: unknown, claim: "020.80", formation: "Commonwealth Division" }
+      - { id: australian-c-company, type: "infantry, C Company of the 3rd Battalion", strength: unknown, claim: "020.81", formation: "Commonwealth Division" }
+      - { id: australian-d-company, type: "infantry, D Company of the 3rd Battalion", strength: unknown, claim: "020.80", formation: "Commonwealth Division" }
+      - { id: australian-platoon, type: "infantry, one platoon of the 3rd Battalion", strength: unknown, claim: "020.83", formation: "Commonwealth Division" }
+  - name: "Canada"
+    family: canada
+    units:   # on the left of the 28th Brigade
+      - { id: patricias, type: "infantry, a battalion of Princess Patricia's Canadian Light Infantry", strength: unknown, claim: "020.78", formation: "Commonwealth Division" }
+  - name: "China"
+    family: china
+    # One regiment of three battalions faces the 28th Brigade (020.72). No claim shares its battalions among the hills,
+    # so a unit is named for the hill it holds. The division is from the article in .wikipedia, which has the 191st
+    # Division before the whole Commonwealth Division, and from 030.13, which gives it the same regiment in November.
+    units:   # from west to east, the southern hills first
+      - { id: chinese-on-hill-187, type: infantry, strength: unknown, claim: "020.78", formation: "Chinese 191st Division" }
+      - { id: chinese-on-hill-210, type: infantry, strength: unknown, formation: "Chinese 191st Division" }
+      - { id: chinese-on-hill-355, type: infantry, strength: unknown, claim: "020.77", formation: "Chinese 191st Division" }
+      - { id: chinese-on-hill-199, type: infantry, strength: unknown, formation: "Chinese 191st Division" }
+      - { id: chinese-on-hill-217, type: infantry, strength: unknown, claim: "020.82", formation: "Chinese 191st Division" }
+      - { id: chinese-on-the-hinge, type: infantry, strength: unknown, claim: "020.72", formation: "Chinese 191st Division" }
+      - { id: chinese-on-sierra, type: infantry, strength: "one company on 6 October (Breen, 020.83)", claim: "020.83", formation: "Chinese 191st Division" }
+      - { id: chinese-on-maryang-san, type: infantry, strength: "disputed for 5 October: one battalion of at least 600 or 700 men, the Hinge included (Breen), or two of about 1,200 men (the Wikipedia article, from his book of 1994)", claim: "020.72", formation: "Chinese 191st Division" }
+      - { id: chinese-counterattack, type: infantry, strength: unknown, claim: "020.85", formation: "Chinese 191st Division" }
+phases:
+  - page: maryang-san-the-first-hills
+    title: "Maryang-san: The First Hills"
+    opens: >-
+      At first light on 3 October the 28th Brigade stands before the hills: the Shropshires on the left, before Hills 208
+      and 210, the Borderers in the centre, before Hill 355, and the Australians on the right, before Hill 199 (020.71).
+      How far off each starts is a reconstruction from the Wyoming line behind them. The Patricias are on the left of the
+      brigade, before Hill 187, and wait for the next day (020.71, 020.78). The Chinese hold Hills 355, 187 and
+      Maryang-san (020.72, 020.77, 020.78). That they also have men on Hill 210 and Hill 199 is a reconstruction: both
+      are goals to be taken, one history has Chinese on three hills south of Hill 355, and the article in .wikipedia has an
+      outpost on Hill 199. The Fusiliers, lent to the brigade, have no known place yet and are not drawn.
+    moves:
+      - { unit: australians, does: "take Hill 199 on 3 October", basis: sourced, claim: "020.74" }
+      - { unit: chinese-on-hill-199, does: "lose the hill on 3 October", basis: reconstruction, why: "020.74 has the Australians take the hill and names no defender. The article in .wikipedia has a small outpost there." }
+      - { unit: shropshires, does: "are still 1,000 yards short of Hill 210 at last light on 3 October", basis: sourced, claim: "020.74" }
+      - { unit: borderers, does: "are still 1,000 yards short of Hill 355 at last light on 3 October", basis: sourced, claim: "020.74" }
+      - { unit: borderers, does: "attack again on 4 October and are on Hill 355 by 13:00", basis: sourced, claim: "020.75" }
+      - { unit: australian-c-company, does: "attacks the spur on the northeast of Hill 355 on 4 October, beside the Borderers", basis: sourced, claim: "020.75" }
+      - { unit: chinese-on-hill-355, does: "fear an attack from two sides and fall back north to Maryang-san on 4 October", basis: sourced, claim: "020.77" }
+      - { unit: shropshires, does: "take Hill 210 on 4 October and go on to Hill 227", basis: sourced, claim: "020.75" }
+      - { unit: chinese-on-hill-210, does: "lose the hill on 4 October", basis: reconstruction, why: "020.75 has the Shropshires take the hill and names no defender. Breen has them drive Chinese defenders from the hills south of Hill 355." }
+      - { unit: patricias, does: "attack at 11:00 on 4 October and take Hill 187 after two hours of fighting", basis: sourced, claim: "020.78" }
+      - { unit: chinese-on-hill-187, does: "lose the hill on 4 October, with 28 killed and 4 taken prisoner", basis: sourced, claim: "020.79" }
+    decides: >-
+      The division has Hill 355 and the hills beside it after two days, and the Chinese have drawn back to Maryang-san
+      (020.75, 020.77, 020.78).
+  - page: maryang-san-along-the-ridge
+    title: "Maryang-san: Along the Ridge"
+    opens: >-
+      Before first light on 5 October the Chinese hold Maryang-san and the Hinge (020.72), Sierra between the two, where
+      a company is found the next day (020.83), and Hill 217 (020.82). B and D Companies of the Australians are east of
+      the summit at the foot of the ridge, and A Company is south of it (020.80). C Company is behind them, a
+      reconstruction from 020.81, where it passes through them later. The Fusiliers are south of Hill 217, a
+      reconstruction from the article in .wikipedia. The Borderers are on Hill 355 and the Shropshires on Hill 227, where
+      they ended the day before (020.75).
+    moves:
+      - { unit: australian-a-company, does: "makes a separate attack up a spur to draw the Chinese fire; the accounts differ on its side, southeast or southwest of the summit, and it is drawn on the southeast, the side nearer to the Australians on Hill 199", basis: sourced, claim: "020.80" }
+      - { unit: australian-b-company, does: "sets out up the ridge from the east in the mist and loses its way", basis: sourced, claim: "020.80" }
+      - { unit: australian-d-company, does: "goes up the ridge from the east and takes the knolls along it, one after another", basis: sourced, claim: "020.80" }
+      - { unit: australian-c-company, does: "passes through and climbs to the summit in the afternoon", basis: sourced, claim: "020.81" }
+      - { unit: chinese-on-maryang-san, does: "leave the summit before C Company reaches it; no source read says by which way", basis: sourced, claim: "020.81" }
+      - { unit: fusiliers, does: "get onto Hill 217 on 5 October and are thrown off before last light", basis: sourced, claim: "020.82" }
+      - { unit: chinese-on-hill-217, does: "counter-attack and throw the Fusiliers off the hill", basis: sourced, claim: "020.82" }
+      - { unit: patricias, does: "dig in on Hill 159 on 5 October, when the Canadians reach the Jamestown line", basis: sourced, claim: "020.112" }
+      - { unit: australian-platoon, does: "goes west along the ridge on the morning of 6 October and takes Sierra", basis: sourced, claim: "020.83" }
+      - { unit: chinese-on-sierra, does: "are driven off the knoll", basis: sourced, claim: "020.83" }
+      - { unit: fusiliers, does: "get onto Hill 217 again on 6 October and have to withdraw", basis: sourced, claim: "020.82" }
+    decides: >-
+      The Australians have Maryang-san and the ridge as far as Sierra (020.81, 020.83). The Chinese keep the Hinge and
+      Hill 217, and two attacks from the south have not moved them from Hill 217 (020.82).
+  - page: maryang-san-the-hinge
+    title: "Maryang-san: The Hinge"
+    opens: >-
+      Early on 7 October B Company of the Australians is behind the platoon on Sierra, a reconstruction from one history, which
+      has it form up there. C Company is on the summit, a reconstruction from 020.81 and from the article in .wikipedia. The
+      Chinese hold the Hinge, west of Sierra, and Hill 217, south of it (020.82, 020.84). The Fusiliers are south of Hill
+      217, where they fell back to, and the Borderers on Hill 355 (020.75, 020.82).
+    moves:
+      - { unit: australian-b-company, does: "goes west along the ridge early on 7 October and takes the Hinge", basis: sourced, claim: "020.84" }
+      - { unit: chinese-on-the-hinge, does: "are driven off it", basis: sourced, claim: "020.84" }
+      - { unit: chinese-counterattack, does: "attacks the Hinge three times in the night of 7 to 8 October, after guns and mortars have shelled it and the summit for 45 minutes from 20:00; it is drawn from the west, by inference", basis: sourced, claim: "020.85" }
+      - { unit: australian-b-company, does: "beats the three attacks back hand to hand", basis: reconstruction, why: "020.85 gives the defence to the Australians and names no company. This one had taken the Hinge that morning (020.84), and the article in .wikipedia has it hold the place through the night." }
+      - { unit: australian-c-company, does: "holds the summit under the shelling", basis: reconstruction, why: "020.85 has the summit shelled. This company had taken it on 5 October (020.81), and the article in .wikipedia has it there still." }
+      - { unit: chinese-on-hill-217, does: "leave the hill in the night of 7 to 8 October", basis: sourced, claim: "020.86" }
+      - { unit: fusiliers, does: "occupy Hill 217 on 8 October without contact", basis: sourced, claim: "020.86" }
+      - { unit: borderers, does: "relieve the Australians on 8 October", basis: sourced, claim: "020.87" }
+    decides: >-
+      The Hinge is held, Hill 217 is taken without a fight, and the division's part in Operation Commando is done (020.85,
+      020.86).
+card:
+  site: "Maryang-san, Hill 317, and the hills round it beyond the Imjin"
+  sides:
+    - name: "Commonwealth Division"
+      family: britain
+      commanders: ["James Cassels"]
+      casualties: "Wood: 58 killed and 262 wounded, 3 to 8 October"
+      casualties_claims: ["020.93"]
+      casualties_cover: ["Commonwealth Division"]
+      forces:
+        - name: "Britain"
+          family: britain
+          commanders: ["George Taylor"]
+        - name: "Australia"
+          family: australia
+          commanders: ["Francis Hassett"]
+          strength: "Breen: about 320 men in four companies on 5 October"
+          strength_claims: ["020.89"]
+          casualties: "Breen: 20 killed and 89 wounded"
+          casualties_claims: ["020.88"]
+        - name: "Canada"
+          family: canada
+          commanders: []
+          casualties: "Wood: 4 killed and 28 wounded"
+          casualties_claims: ["020.93"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Breen: one regiment of about 2,000 men before the 28th Brigade"
+      strength_claims: ["020.72"]
+      casualties: "Wood: 28 killed and 4 prisoners at Hill 187; Breen: more than 120 dead left before the Australians on the morning of 8 October, by the Australian side's count"
+      casualties_claims: ["020.79", "020.92"]
+      casualties_missing:
+        "Chinese 191st Division": "The counts are of one hill and of one night, and are the other side's own. No Chinese file read gives the division's losses."
+  outcome: "The Commonwealth Division takes Hill 355, Maryang-san and Hill 217"

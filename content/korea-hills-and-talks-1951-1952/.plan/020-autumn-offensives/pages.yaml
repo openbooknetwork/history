@@ -4,10 +4,12 @@
   when: "1951-09-11"
   until: "1951-09-20"
   tells: "From the northern rim of the Punchbowl the US marines go on to the next ridge, Kanmubong, held by the North
-    Koreans. They are stopped on the first day, and in the night a battalion slips up the valley and comes behind Hill
+    Koreans. They are stopped on the first day, and in the night marines slip up the valley unseen and come behind Hill
     673, which falls on 12 September. Hill 749 alone takes four days, one hidden bunker after another, and costs the
     marines 90 killed, 714 wounded and 1 missing. Hill 812 is taken on 17 September. There the attack is stopped by
     order, and the marines beat off a last North Korean attack on the hill on 20 September."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11",
+    "020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.113"]
   markers: [punchbowl-september, kanmubong-ridge, hill-673, hill-749, hill-812]
   battles: [{ id: kanmubong-1951, phases: false }]
 - id: heartbreak-ridge
@@ -19,20 +21,62 @@
     2nd Division sends one regiment, the 23rd, to come from the east and cut the ridge in the middle, between Hills 931
     and 851. The US 9th Regiment waits for its turn, and the French battalion stands ready on Hill 868 to the east. The
     North Korean 6th Division holds the ridge. The phase pages tell the attacks."
-  markers: [bloody-ridge-september, hill-894, hill-931, hill-851, hill-868, mundeung-ri, satae-ri]
+  rests_on: ["020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26"]
+  markers: [hill-894, hill-931, hill-851, hill-868, mundeung-ri, satae-ri]
   battles: [{ id: heartbreak-ridge-first-1951, phases: true }]
+- id: heartbreak-ridge-foot-of-the-ridge
+  title: "Heartbreak Ridge: Stopped at the Foot"
+  date: "13 – 15 September 1951"
+  when: "1951-09-13"
+  until: "1951-09-15"
+  tells: "On 13 September, after 30 minutes of shelling, two battalions of the US 23rd Regiment go up the valley of
+    Satae-ri from the south under heavy fire. At the foot of the spur that leads to the crest the bunkers of the North
+    Korean 1st Regiment stop them, and they dig in. On 14 September a battalion of the US 9th Regiment climbs Hill 894
+    from the southwest, and by the afternoon of 15 September it has the top, with only eleven casualties."
+  phase_of: heartbreak-ridge-first-1951
+  markers: []
+  battles: []
+- id: heartbreak-ridge-three-sides
+  title: "Heartbreak Ridge: From Three Sides"
+  date: "16 – 22 September 1951"
+  when: "1951-09-16"
+  until: "1951-09-22"
+  tells: "On 16 September the US 23rd Regiment attacks from the east, along a second spur and from Hill 894 in the
+    south, and gains little. The same day a fresh North Korean regiment, the 13th, replaces the 1st on the ridge, for the
+    valley of Mundeung-ri behind it is open to the North Koreans. Two days of counter-attacks on Hill 894 cost the
+    American battalion there over two hundred casualties, and it keeps the hill. On 20 September General Young takes
+    over the US 2nd Division. Attacks on Hill 931 from north and south on 21 and 22 September fail too."
+  phase_of: heartbreak-ridge-first-1951
+  markers: []
+  battles: []
+- id: heartbreak-ridge-called-off
+  title: "Heartbreak Ridge: Called Off"
+  date: "23 – 27 September 1951"
+  when: "1951-09-23"
+  until: "1951-09-27"
+  tells: "On 23 September Americans reach the top of Hill 931, run out of ammunition and are thrown off. West of the
+    valley of Mundeung-ri the US 9th Regiment clears Hill 1024 on 25 September, and the South Korean 7th Division takes
+    Hill 1142 the next day. On 26 September the French battalion attacks Hill 931 from the north and Americans attack it
+    from the south, and the North Korean 15th Regiment throws both back. Colonel Adams tells General Young that it is
+    suicide to go on, and by 27 September the attacks are called off; one account has 24 September. By then the US 2nd
+    Division has lost over 1,670 men, over 950 of them in the 23rd Regiment. The North Koreans keep Hills 931 and 851."
+  phase_of: heartbreak-ridge-first-1951
+  markers: []
+  battles: []
 - id: operation-commando
   title: "Five Divisions Go Forward"
   date: "3 – 19 October 1951"
   when: "1951-10-03"
   until: "1951-10-19"
   tells: "On 3 October five divisions of the UN Command attack between the Imjin and Cheorwon, to push the line
-    forward a few miles: one South Korean, the Commonwealth Division and three American. Four of them meet light or
-    moderate resistance. In the centre the US 1st Cavalry Division pays most, hill by hill against the bunkers of the
+    forward a few miles: one South Korean, the Commonwealth Division and three American. Most of them meet light or
+    moderate resistance, though the US 3rd Division has to fight for Hill 477 until 5 October. In the centre the US 1st Cavalry Division pays most, hill by hill against the bunkers of the
     Chinese 47th Army. Hill 418 is found empty on 5 October and Hill 272 on 13 October, and Hill 346 falls on 18
     October. By 19 October the cavalry has the last of its objectives. The Commonwealth Division's part, west of the
     cavalry, has the next page."
-  markers: [cheorwon-october, hill-418, hill-272, hill-346]
+  rests_on: ["020.56", "020.57", "020.58", "020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.65",
+    "020.66", "020.67", "020.68", "020.93", "020.114", "020.115", "020.116", "020.117", "020.118", "020.119"]
+  markers: [cheorwon-october, hill-418, hill-272, hill-346, hill-477]
   battles: [{ id: operation-commando-1951, phases: false }]
 - id: maryang-san
   title: "The Hills beyond the Imjin"
@@ -42,8 +86,50 @@
     the Chinese look down on its line: Hill 355 first, then Hill 317, Maryang-san, with Hill 217 to the west of it. The
     British and Australian battalions of the 28th Brigade are to open the attack, and the Canadians to follow on their
     left. The Chinese 64th Army holds the hills. The phase pages tell the fighting."
+  rests_on: ["020.56", "020.69", "020.70", "020.71", "020.72", "020.108", "020.109", "020.111"]
   markers: [hill-355-october, maryang-san-october, hill-217-october, hill-199, hill-187-october]
   battles: [{ id: maryang-san-1951, phases: true }]
+- id: maryang-san-the-first-hills
+  title: "Maryang-san: The First Hills"
+  date: "3 – 4 October 1951"
+  when: "1951-10-03"
+  until: "1951-10-04"
+  tells: "At first light on 3 October the 28th Brigade attacks. The Australians on the right take Hill 199, but at last
+    light the Shropshires are still 1,000 yards short of Hill 210 and the Borderers as far short of Hill 355. On 4
+    October the Borderers attack Hill 355 again, with an Australian company on the spur to the northeast. The Chinese
+    fear an attack from two sides and fall back north to Maryang-san. British and Australian troops both claim the hill,
+    and both had a part in it. The Shropshires take Hill 210 and go on to Hill 227, and on their left the Canadians of
+    the Patricias take Hill 187 after two hours of fighting."
+  phase_of: maryang-san-1951
+  markers: []
+  battles: []
+- id: maryang-san-along-the-ridge
+  title: "Maryang-san: Along the Ridge"
+  date: "5 – 6 October 1951"
+  when: "1951-10-05"
+  until: "1951-10-06"
+  tells: "On 5 October two Australian companies go up the ridge to Maryang-san from the east in a thick mist, while a
+    third makes a separate attack to draw the Chinese fire. B Company loses its way, and D Company takes the knolls
+    along the ridge. In the afternoon C Company passes through and climbs to the summit, which the Chinese have left. To
+    the west the Fusiliers get onto Hill 217 and are thrown off before last light. On 6 October an Australian platoon
+    takes Sierra, the next knoll on the ridge, and the Fusiliers get onto Hill 217 again and have to withdraw."
+  phase_of: maryang-san-1951
+  markers: []
+  battles: []
+- id: maryang-san-the-hinge
+  title: "Maryang-san: The Hinge"
+  date: "7 – 8 October 1951"
+  when: "1951-10-07"
+  until: "1951-10-08"
+  tells: "Early on 7 October the Australian B Company takes the Hinge, the high point on the ridge west of the summit. At
+    20:00 the Chinese begin to shell the Hinge and Maryang-san, for 45 minutes, and in the night they attack the Hinge
+    three times and are beaten back hand to hand. In the morning of 8 October the Australians let Chinese stretcher
+    parties collect their wounded. Hill 217 is empty, and the Fusiliers occupy it. The Borderers relieve the
+    Australians, who have lost 20 killed and 89 wounded. The whole division has lost 58 killed and 262 wounded since 3
+    October. The Australian side counts more than 120 Chinese dead before its positions after the last night."
+  phase_of: maryang-san-1951
+  markers: []
+  battles: []
 - id: tanks-in-the-valley
   title: "Tanks behind Heartbreak Ridge"
   date: "5 – 15 October 1951"
@@ -55,7 +141,9 @@
     behind the ridge and catch the first troops of the Chinese 204th Division on the road, on their way to relieve the
     North Koreans. French troops storm the last peak, Hill 851, at daybreak on 13 October, and the last hill beyond,
     Hill 1220, falls on 15 October. Since 13 September the division has lost over 3,700 men."
-  markers: [hill-931, hill-851, mundeung-ri, satae-ri, hill-1220]
+  rests_on: ["020.20", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.45", "020.46", "020.47",
+    "020.48", "020.49", "020.50", "020.51", "020.52", "020.53", "020.54", "020.55"]
+  markers: [hill-931-october, hill-851-october, mundeung-ri-october, hill-1220]
   battles: [{ id: heartbreak-ridge-touchdown-1951, phases: false }]
 - id: wolbisan
   title: "The Mountain by the East Sea"
@@ -66,6 +154,7 @@
     Koreans on 10 October, as a foothold for the mountain of Wolbisan. From 12 October one regiment attacks the
     mountain for three days and gets only as far as the hills in front of it. On 15 October UN planes bomb one of its
     battalions by mistake, and the mountain is taken the same afternoon, hand to hand."
+  rests_on: ["020.95", "020.96", "020.97", "020.98"]
   markers: [wolbisan-october, hill-351-october, kosong]
   battles: [{ id: wolbisan-1951, phases: false }]
 - id: toward-kumsong
@@ -77,5 +166,6 @@
     Kumsong. It gains almost two miles on the first day, beats off Chinese counterattacks in the night, and goes on
     slowly under heavy shelling. By 17 October the three divisions are on their line, about four miles south of the
     town. The advance makes a bulge in the front."
+  rests_on: ["020.100", "020.101", "020.102", "020.103", "020.104", "020.105", "020.106", "020.107"]
   markers: [kumsong-october, cheorwon-october]
   battles: [{ id: kumsong-advance-1951, phases: false }]

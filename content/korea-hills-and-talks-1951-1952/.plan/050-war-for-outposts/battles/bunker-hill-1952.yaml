@@ -1,0 +1,118 @@
+# The plan of the battle of Bunker Hill: the battle implementor lays it out, and the battle auditor judges by it.
+id: bunker-hill-1952
+name: "Battle of Bunker Hill"
+date: "11 – 17 August 1952"
+prelude: "On 9 and 10 August the marines and the Chinese fought for Siberia, Hill 58A, another hill east of Bunker Hill; the marines lost it under shellfire and chose Bunker Hill as their goal instead (050.25, 050.26, 050.29)."
+sources:
+  - file: .references/gutenberg.org-cache-epub-65011-pg65011.txt.txt
+    gives: "Meid and Yingling, chapter III: the hills and the lines, the units of both sides, the course of each attack from 11 to 17 August with its hours, and the losses"
+    claims: ["050.21", "050.22", "050.23", "050.24", "050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42", "050.43", "050.44", "050.45", "050.92", "050.93", "050.94", "050.95"]
+  - file: .references/archive.org-download-Stalemate-Stalemate-djvu.txt.txt
+    gives: "Nalty: the same days more shortly, the distance from Stromboli to Bunker Hill, the platoon on Hill 124, and the losses"
+    claims: ["050.30", "050.32", "050.34", "050.35", "050.36", "050.39", "050.42", "050.43", "050.44", "050.92", "050.93", "050.94", "050.95"]
+  - file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt
+    gives: "Hermes, page 297: the place east of Panmunjom, the surprise, and the attacks of 12 to 14 and of 16 August"
+    claims: ["050.25", "050.31", "050.38", "050.41", "050.42"]
+ground:
+  field: "A ridge in front of the marines' main line, about four miles east of Panmunjom (050.25, which measures it to Siberia). Hill 124 is its southwest end, a little more than 200 yards from the main line, and Bunker Hill, Hill 122, stands northeast of it (050.35). The crest of Bunker Hill is about 350 yards long and runs beside the main line, some 700 yards from it (050.35). Hill 123 lies west of Bunker Hill, with low ground between them (050.34). Hill 120 lies northeast of Bunker Hill on the same line of heights, past a wide saddle (the passage of 050.35). Siberia, Hill 58A, lies east of Bunker Hill, halfway between the lines and a little over a quarter of a mile from the marines' line, with Hill 120 to its north, Hill 110 to its northeast and Hill 56A to its east (050.21, 050.22, 050.30). A long draw runs down between Siberia and the east sides of Hills 122 and 120 (the passage of 050.30), and the Chinese come by it on 13 August (050.39). Stromboli, Hill 48A, lies apart, some 4,500 yards northeast of Bunker Hill and 250 yards before the main line, with Hill 104 half a mile to its north (050.36, 050.37). The place is a reconstruction. The one point a file gives for the battle, 37.965 N 126.721 E in the Wikipedia article, is some three miles from Panmunjom (37.960 N 126.665 E), and Hermes has about four to Siberia. The distances above and the line of `rough-zones.yaml` put the crest at about 37.967 N 126.738 E, four miles from Panmunjom, and the card stands there. No line rests on water, so there is no ground file."
+  facing: "The main line and the crest run from southwest to northeast (the passage of 050.35). The marines face northwest and the Chinese southeast. The marines' near slope is the eastern one in Meid and Yingling (050.34), who call it the southern one too (050.92), as Nalty does: it is the slope to the southeast, towards the main line. The far slope, the northern one, is the Chinese side (050.34). On 12 August the Chinese attack from the west (050.34)."
+  front: "The crest of Bunker Hill is about 350 yards long (050.35). With Stromboli the field is some 4,500 yards wide (050.36)."
+  water: false
+  basis: sourced
+sides:
+  # From the marines' left, in the southwest, to their right, in the northeast. The companies on Bunker Hill follow
+  # each other there, and stand in the order of time. The quotes of 050.94 and 050.95 name the captains of H, B and
+  # C Companies, whom names.yaml does not hold, so no company has a commander.
+  - name: "United States"
+    family: usa
+    units:
+      - { id: hill-124-platoon, type: infantry, strength: "a platoon", claim: "050.35", formation: "US 1st Marine Division" }
+      - { id: b-company, type: infantry, strength: unknown, claim: "050.31", formation: "US 1st Marine Division" }
+      - { id: i-company, type: infantry, strength: unknown, claim: "050.34", formation: "US 1st Marine Division" }
+      - { id: h-company-7th-marines, type: infantry, strength: unknown, claim: "050.39", formation: "US 1st Marine Division" }
+      - { id: c-company, type: infantry, strength: unknown, claim: "050.95", formation: "US 1st Marine Division" }
+      - { id: main-line-tank, type: tanks, strength: "a tank with a searchlight", claim: "050.40", formation: "US 1st Marine Division" }
+      - { id: feint-tanks, type: tanks, strength: "eight tanks, four with searchlights and four with flamethrowers", claim: "050.30", formation: "US 1st Marine Division" }
+      - { id: feint-platoon, type: infantry, strength: "a platoon of D Company; Nalty has the whole company", claim: "050.30", formation: "US 1st Marine Division" }
+      - { id: stromboli-outpost, type: infantry, strength: unknown, claim: "050.36", formation: "US 1st Marine Division" }
+      - { id: stromboli-relief, type: infantry, strength: "a platoon", claim: "050.36", formation: "US 1st Marine Division" }
+  # From the Chinese right, in the southwest, to their left, in the northeast. The 352nd Regiment of the 118th Division
+  # held most of the ground (050.23), and no file says which regiment made which attack: each formation is unknown.
+  - name: "China"
+    family: china
+    units:
+      - { id: attack-of-12-august, type: infantry, strength: "more than 350", claim: "050.34", formation: unknown }
+      - { id: bunker-hill-garrison, type: infantry, strength: unknown, claim: "050.22", formation: unknown }
+      - { id: night-attack-of-13-august, type: infantry, strength: "about a reinforced battalion", claim: "050.38", formation: unknown }
+      - { id: evening-attack-of-13-august, type: infantry, strength: "a reinforced company", claim: "050.39", formation: unknown }
+      - { id: night-attack-of-15-august, type: infantry, strength: unknown, claim: "050.40", formation: unknown }
+      - { id: storm-attack-of-15-august, type: infantry, strength: "a company", claim: "050.40", formation: unknown }
+      - { id: attack-of-16-august, type: infantry, strength: "a battalion", claim: "050.41", formation: unknown }
+      - { id: hill-120-outpost, type: infantry, strength: unknown, claim: "050.22", formation: unknown }
+      - { id: siberia-garrison, type: infantry, strength: unknown, claim: "050.26", formation: unknown }
+      - { id: hill-110-outpost, type: infantry, strength: unknown, claim: "050.22", formation: unknown }
+      - { id: stromboli-attack, type: infantry, strength: unknown, claim: "050.36", formation: unknown }
+phases:
+  - page: bunker-hill-the-night-climb
+    title: "Bunker Hill: the Night Climb"
+    opens: "The evening of 11 August. The marines stand on their main line: B Company opposite Bunker Hill, and the eight tanks and the platoon of D Company further east, opposite Siberia (reconstruction, from the ways they take in 050.30 and 050.31). The Chinese hold Bunker Hill, Siberia, and Hills 120 and 110 behind them (050.22, 050.26). By day planes, guns and tanks have fired on Bunker Hill and on Siberia, and by the plan no artillery prepares the attack (050.31)."
+    moves:
+      - { unit: feint-tanks, does: "attack Siberia first, to draw the eyes of the Chinese away from Bunker Hill", basis: sourced, claim: "050.30" }
+      - { unit: feint-platoon, does: "comes over Hill 56A from the east, takes Siberia, fights off a Chinese platoon, and goes back before midnight as planned", basis: sourced, claim: "050.30" }
+      - { unit: siberia-garrison, does: "loses the hill, and strikes back with a platoon half an hour before midnight", basis: sourced, claim: "050.30" }
+      - { unit: b-company, does: "climbs Bunker Hill in the dark and takes it by surprise; by 03:00 on 12 August the hill is quiet", basis: sourced, claim: "050.31" }
+      - { unit: bunker-hill-garrison, does: "is surprised and driven off the hill", basis: sourced, claim: "050.31" }
+      - { unit: hill-124-platoon, does: "digs in on Hill 124 on 12 August and links Bunker Hill to the main line", basis: sourced, claim: "050.35" }
+      - { unit: b-company, does: "is shelled from about 15:00 on 12 August and falls back from the ridge to the near slope", basis: sourced, claim: "050.34" }
+      - { unit: i-company, does: "comes up from the main line to join B Company", basis: sourced, claim: "050.34" }
+      - { unit: attack-of-12-august, does: "attacks from Hill 123 in the west shortly before 16:00, is stopped at 17:15, and stays on the far slope, the northern one", basis: sourced, claim: "050.34" }
+    decides: "The marines have Bunker Hill at small cost, 1 killed and 22 wounded by dawn on 12 August (050.33), but by that evening they hold only its near slope and the Chinese the far one (050.34)."
+  - page: bunker-hill-the-attack-on-stromboli
+    title: "Bunker Hill: the Attack on Stromboli"
+    opens: "Midnight, as 13 August begins. B Company and I Company hold the near slope of Bunker Hill, and the Chinese the far slope, the northern one (050.34). A platoon stands on Hill 124 (050.35). Some 4,500 yards to the northeast the marines hold Stromboli, before their main line, and the Chinese Hill 104, half a mile north of it (050.36, 050.37). The Chinese still hold Siberia and Hill 120 (reconstruction: no claim has either change hands after 11 August)."
+    moves:
+      - { unit: stromboli-attack, does: "attacks Stromboli and the main line behind it a few minutes after midnight, to draw the marines away, and surrounds the outpost", basis: sourced, claim: "050.36" }
+      - { unit: stromboli-outpost, does: "holds the hill, surrounded", basis: sourced, claim: "050.36" }
+      - { unit: stromboli-relief, does: "breaks through from the main line to the outpost before dawn", basis: sourced, claim: "050.36" }
+      - { unit: stromboli-attack, does: "withdraws to the north", basis: sourced, claim: "050.36" }
+      - { unit: night-attack-of-13-august, does: "attacks Bunker Hill from about 01:00 for nearly four hours, in front and then from the rear, and is thrown back", basis: sourced, claim: "050.38" }
+      - { unit: i-company, does: "is on the near slope, the southern one, under mortar fire from shortly before 01:00; shortly after 01:30 the Chinese come at its centre and right", basis: sourced, claim: "050.92" }
+      - { unit: night-attack-of-13-august, does: "leaves the hill by noon, all but a few who are killed", basis: sourced, claim: "050.39" }
+      - { unit: h-company-7th-marines, does: "takes over the hill before noon", basis: sourced, claim: "050.39" }
+      - { unit: evening-attack-of-13-august, does: "comes by the draw east of Siberia at 21:00, strikes the centre and the right of H Company, and withdraws at 22:15", basis: sourced, claim: "050.39" }
+      - { unit: evening-attack-of-13-august, does: "sends a small band of its battalion at the hill again at 02:25 on 14 August, for a fire fight of four minutes", basis: sourced, claim: "050.93" }
+    decides: "The marines keep Stromboli and now hold the whole of Bunker Hill (050.36, 050.39). The two days to the afternoon of 13 August cost them 24 killed and 214 wounded at Bunker Hill (050.45)."
+  - page: bunker-hill-the-searchlight
+    title: "Bunker Hill: the Searchlight"
+    opens: "The first hours of 15 August. H Company of the 7th Marines holds the whole of Bunker Hill (050.39), with a platoon on Hill 124 (reconstruction: 050.35 puts it there on 12 August, and no claim has it leave). Tanks stand on the main line behind them (the passage of 050.40). The Chinese are west and north of the hill (050.41) and on Siberia and Hill 120 (reconstruction: no claim has either change hands)."
+    moves:
+      - { unit: night-attack-of-15-august, does: "attacks from 01:18 and masses in the draw to the northeast", basis: sourced, claim: "050.40" }
+      - { unit: main-line-tank, does: "finds the Chinese in the draw with its searchlight, and shellfire scatters them", basis: sourced, claim: "050.40" }
+      - { unit: night-attack-of-15-august, does: "comes on again until about 04:00 and fails", basis: sourced, claim: "050.40" }
+      - { unit: b-company, does: "takes over the hill from H Company of the 7th Marines after the night attack has died down, about 04:00", basis: sourced, claim: "050.94" }
+      - { unit: h-company-7th-marines, does: "goes back to the main line", basis: sourced, claim: "050.94" }
+      - { unit: storm-attack-of-15-august, does: "attacks at 16:40 in a thunderstorm and fails", basis: sourced, claim: "050.40" }
+      - { unit: attack-of-16-august, does: "comes from the west and the north at 00:40 on 16 August; some men reach the crest, and they are withdrawing by 03:15", basis: sourced, claim: "050.41" }
+      - { unit: b-company, does: "is relieved on the hill early on 17 August, by sunrise", basis: sourced, claim: "050.95" }
+      - { unit: c-company, does: "takes over the hill from B Company", basis: sourced, claim: "050.95" }
+    decides: "The marines keep Bunker Hill, and beat off seven more attacks in the rest of August (050.42). The battle costs them 48 killed and 313 seriously wounded; their guess of the Chinese losses is about 3,200 (050.43, 050.44)."
+card:
+  site: "Bunker Hill, Hill 122, about four miles east of Panmunjom"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Walter Layer", "John Selden"]
+      strength: "3,603 men in the US 1st Marines, the regiment that held this part of the line (Meid and Yingling)"
+      strength_claims: ["050.23"]
+      casualties: "48 killed and 313 seriously wounded, and several hundred with light wounds (Meid and Yingling)"
+      casualties_claims: ["050.43"]
+      casualties_cover: ["US 1st Marine Division"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Parts of two divisions; up to about a reinforced battalion in one attack (Meid and Yingling)"
+      strength_claims: ["050.23", "050.38"]
+      casualties: "About 3,200, with more than 400 known dead, a guess of the US 1st Marine Division (Meid and Yingling)"
+      casualties_claims: ["050.44"]
+      casualties_cover: ["Chinese troops at Bunker Hill"]
+  outcome: "The US marines take Bunker Hill and keep it"

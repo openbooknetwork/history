@@ -1,0 +1,56 @@
+# The battles of section 030, for the battle agents and the fact checker.
+# The fight of the Canadians on Hill 159, 5 and 6 November 1951 (030.21, 030.83), is another fight of the same days: the
+# page tells it in a line, and the card of Maryang-san leaves it out.
+- id: maryang-san-november-1951
+  page: maryang-san-is-lost
+  phases: false
+  name: "Second Battle of Maryang-san"
+  date: "4 – 7 November 1951"
+  site: "Maryang-san"
+  sides:
+    - name: "China"
+      family: china
+      commanders: ["Zeng Siyu"]
+      strength: "Three battalions, 57 guns and rocket launchers and 10 tanks (Wang Huifang)"
+      strength_claims: ["030.14"]
+      casualties_missing:
+        191st Division: "No file read gives its dead or wounded."
+    - name: "Britain"
+      family: britain
+      commanders: []
+      casualties: "Over 1,740 killed, wounded and captured, by the Chinese side's own claim (Wang Huifang)"
+      casualties_claims: ["030.20"]
+      casualties_cover: ["28th Commonwealth Brigade", "Royal Leicestershire Regiment", "8th Hussars"]
+  outcome: "Chinese victory: Maryang-san and Hill 217 stay in Chinese hands"
+- id: hill-355-1951
+  page: hills-355-and-227
+  phases: false
+  name: "Battle of Hill 355"
+  date: "23 – 26 November 1951"
+  site: "Hill 355"
+  sides:
+    - name: "UN Command"
+      family: usa
+      commanders: []
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Thomas Cross"]
+          casualties_missing:
+            US 3rd Division: "No file read gives its losses on Hill 355. Villahermosa's 446 battle losses are those of the whole division in all of November 1951 (history.army.mil-portals-143-Images-Publications-catalog-70-116-1.txt)."
+        - name: "Canada"
+          family: canada
+          commanders: ["Jacques Dextraze", "Réal Liboiron"]
+          casualties: "16 killed, 44 wounded and 3 missing or captured, from 22 to 26 November (Veterans Affairs Canada, Bercuson)"
+          casualties_claims: ["030.38"]
+          casualties_cover: ["2nd Battalion of the Royal 22e Régiment"]
+    - name: "China"
+      family: china
+      commanders: []
+      casualties: "742 dead counted (Wood, Bercuson); by estimates of the UN side 1,500 killed on Hill 355 (Wood) and 2,000 dead round Hills 227 and 355 (the Commonwealth Division, in Bercuson)"
+      casualties_claims: ["030.40"]
+      casualties_missing:
+        190th Division: "The figures count the dead alone and do not part the divisions: 742 is the count of bodies, which Wood gives for 17 to 24 November, and the higher figures are estimates of the other side."
+        191st Division: "The same figures, for the dead of all three divisions together."
+        192nd Division: "The same figures, for the dead of all three divisions together."
+  outcome: "The UN Command keeps Hill 355 and the saddle"

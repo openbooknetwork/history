@@ -1,0 +1,21 @@
+lnglat: [127.0036, 38.2286]
+name: "Old Baldy: July and August"
+date: "17 July – 4 August 1952"
+result: "The Americans win the hill back"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+images: [old-baldy-barbed-wire-1952]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["James Fry"]
+    strength: "Two companies on the hill on 17 July, two reinforced companies in the attack of 1 August*"
+    casualties: "39 killed, 234 wounded and 84 missing in July, up to 21 July*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "More than a reinforced battalion in each attack of 17 July*"
+    casualties: "1,093 killed and wounded in July, up to 21 July, a guess of the UN Command*"

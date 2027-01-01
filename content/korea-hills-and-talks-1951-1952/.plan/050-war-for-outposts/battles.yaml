@@ -1,0 +1,131 @@
+# battles.yaml of 050 war-for-outposts: the battle agents and the fact checker read it.
+- id: old-baldy-july-1952
+  page: old-baldy-in-the-rains
+  phases: false
+  name: "Old Baldy: July and August"
+  date: "17 July – 4 August 1952"
+  site: "Old Baldy, Hill 266, west of Cheorwon"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["James Fry"]
+      strength: "Two companies on the hill on 17 July, two reinforced companies in the attack of 1 August (Hermes)"
+      strength_claims: ["050.5", "050.10"]
+      casualties: "39 killed, 234 wounded and 84 missing in July, up to 21 July (Hermes)"
+      casualties_claims: ["050.7"]
+      casualties_missing:
+        US 2nd Division: "The count of Hermes is of the UN Command on Old Baldy in the month of July up to the 21st. It leaves out the fight of 1 to 4 August, and by its words it takes in the first days of July, when the US 45th Division held the hill."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "More than a reinforced battalion in each attack of 17 July (Hermes)"
+      strength_claims: ["050.5"]
+      casualties: "1,093 killed and wounded in July, up to 21 July, a guess of the UN Command (Hermes)"
+      casualties_claims: ["050.8"]
+      casualties_missing:
+        Chinese troops on Old Baldy: "The figure is the other side's guess, and stops on 21 July. No file read gives the losses of 1 to 4 August, and none names the Chinese division."
+  outcome: "The Americans win the hill back"
+- id: capitol-hill-august-1952
+  page: capitol-hill-the-outposts
+  phases: false
+  name: "Capitol Hill: the outposts"
+  date: "5 – 10 August 1952"
+  site: "Capitol Hill, about seven miles east of Kumsong"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: []
+      casualties: "48 killed and 150 wounded (Hermes)"
+      casualties_claims: ["050.19"]
+      casualties_cover: ["South Korean 26th Regiment"]
+    - name: "Communist side"
+      family: communist-side
+      commanders: []
+      strength: "From a reinforced platoon up to two companies at a time (Hermes)"
+      strength_claims: ["050.18"]
+      casualties: "369 dead, 450 more thought dead and 190 wounded, the UN side's count (Hermes)"
+      casualties_claims: ["050.20"]
+      casualties_cover: ["Communist troops on Capitol Hill"]
+  outcome: "The South Koreans keep the two outposts"
+- id: bunker-hill-1952
+  page: bunker-hill
+  phases: true
+- id: capitol-hill-september-1952
+  page: capitol-hill-lost-and-won
+  phases: false
+  name: "Capitol Hill: lost and won back"
+  date: "6 – 13 September 1952"
+  site: "Capitol Hill, about seven miles east of Kumsong"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: []
+      casualties_missing:
+        South Korean Capital Division: "No file read gives the losses of its 26th and 1st Regiments or of its 21st Reconnaissance Company in September."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Up to three companies at a time after 9 September (Hermes); five forces of company size on 13 September (Encyclopedia of Korean Culture)"
+      strength_claims: ["050.50", "050.51"]
+      casualties_missing:
+        Chinese troops on Capitol Hill: "No file read gives their losses, and none names their division."
+  outcome: "The South Koreans win the hill back and keep it"
+- id: finger-ridge-1952
+  page: finger-ridge
+  phases: false
+  name: "Finger Ridge"
+  date: "6 September – mid-October 1952"
+  site: "Finger Ridge, two miles west of Capitol Hill"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: []
+      casualties_missing:
+        South Korean Cavalry Regiment: "No file read gives its losses on the ridge."
+    - name: "China"
+      family: china
+      commanders: []
+      casualties_missing:
+        Chinese troops on Finger Ridge: "No file read gives their losses, and none names their division."
+  outcome: "The South Koreans have the ridge again by the middle of October"
+- id: outpost-kelly-1952
+  page: outpost-kelly
+  phases: false
+  name: "Outpost Kelly"
+  date: "17 – 24 September 1952"
+  site: "Outpost Kelly, a mile west of the double bend of the Imjin"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Juan Cordero", "Robert Dulaney"]
+      casualties: "About 350 men, with the outposts round the hill (Hermes)"
+      casualties_claims: ["050.70"]
+      casualties_cover: ["US 65th Regiment"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Two battalions of the 348th Regiment (Hermes)"
+      strength_claims: ["050.62"]
+      casualties_missing:
+        Chinese 348th Regiment: "No file read gives its losses of the week. .references/history.army.mil-portals-143-Images-Publications-catalog-70-116-1.txt, chapter 9, has American counts of the first two nights alone: four dead and a dozen wounded left behind on 17 September (page 218), and 52 killed and 114 wounded on 18 September, as the survivors of B Company claimed, which the book thinks somewhat inflated (page 222). No claim holds these figures."
+  outcome: "The Chinese take the hill and keep it"
+- id: old-baldy-september-1952
+  page: old-baldy-september
+  phases: false
+  name: "Old Baldy: September"
+  date: "18 – 21 September 1952"
+  site: "Old Baldy, Hill 266, west of Cheorwon"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["James Fry"]
+      casualties_missing:
+        US 2nd Division: "No file read gives its losses of these four days."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Two reinforced companies and two tanks (Hermes)"
+      strength_claims: ["050.76"]
+      casualties_missing:
+        Chinese troops on Old Baldy: "No file read gives their losses of these four days, and none names their division."
+  outcome: "The Americans win the hill back"

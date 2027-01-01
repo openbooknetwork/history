@@ -29,3 +29,32 @@
 - cloud ruling: the lower counts of the guerrillas that the brief asks for are those of Hermes's own note, over 9,000, and
   of Yang Yeong-jo, over 16,000 — claims 030.61 and 030.62 carry them, so the brief stays and `rules.md` names them.
 - 2027-01-01 ruling of the user: the saves of this run may be committed and pushed with the author "Claude", which git in the container sets. It stands over the rule of `AGENTS.md` on authors for this run; the messages still carry no line of attribution.
+- 2027-01-01 the overseer changed `research/020.yaml`: claim 020.93 now gives the Canadians' 28 wounded beside their 4 killed, with Wood's
+  words — a declined failure on the card of Maryang-san needed it. The scan of Wood prints "2.8"; 28 is the reading, as a note of the English Wikipedia article has it.
+- 2027-01-01 the overseer added the claims 050.92 to 050.95 to `research/050.yaml`: I Company on Bunker Hill on 13 August, the attack of 02:25 on
+  14 August, and the reliefs of 15 and 17 August — two declined failures on the battle plan needed them. Meid and Yingling, and Nalty, give each.
+- 2027-01-01 ruling on a declined failure: check-plan-e32dbafd on write-battle-plan-dee41dbc, page maryang-san: upheld —
+  Claim 020.93 of research/020.yaml now holds the 4 killed and 28 wounded of the Canadians, with Wood's words. Write
+  both on the card, in the plan and in battle.yaml.
+- 2027-01-01 ruling on a declined failure: check-plan-f749b9fb on write-battle-plan-9c67d879, page
+  bunker-hill-the-attack-on-stromboli: upheld — research/050.yaml now has the two claims: 050.92 for I Company on the
+  near slope on 13 August, which does not name B Company, and 050.93 for the attack at 02:25 on 14 August. Set both
+  moves to sourced with these ids, and keep to what each claim says.
+- 2027-01-01 ruling on a declined failure: check-plan-f749b9fb on write-battle-plan-9c67d879, page
+  bunker-hill-the-searchlight: upheld — research/050.yaml now has the two claims: 050.94 for the relief of H Company by
+  B Company on 15 August, and 050.95 for the relief of B Company by C Company early on 17 August. Set both moves to
+  sourced with these ids.
+- 2027-01-01 the overseer added claim 020.120 to `research/020.yaml`: 30 North Korean dead counted and 22 prisoners on 11 and 12 September,
+  by Montross — a declined failure on the card of Kanmubong Ridge needed it.
+- 2027-01-01 the overseer added claims 050.96 and 050.97 to `research/050.yaml`: the 352 casualties of the US 65th Regiment at Outpost Kelly, with
+  45 killed and 97 missing, and the American counts of the Chinese losses on the first two nights — a declined failure on the card needed them.
+  Villahermosa's book of 2009 gives each.
+- 2027-01-01 ruling on a declined failure: check-plan-e32dbafd on write-plan-c772edfe, page kanmubong-ridge: upheld —
+  research/020.yaml now has claim 020.120: 30 North Korean dead counted and 22 prisoners on 11 and 12 September, by
+  Montross. Add the figure and the claim to the card in battles.yaml, the figure to battle.yaml, and the claim to
+  rests_on, and make the reason under casualties_missing say three parts.
+- 2027-01-01 ruling on a declined failure: check-plan-f749b9fb on write-plan-7691afd0, page outpost-kelly: upheld —
+  research/050.yaml now has both claims: 050.96 for the 352 casualties at Outpost Kelly with 45 killed and 97 missing,
+  and 050.97 for the American counts of the Chinese losses on the first two nights. Put the dead and the missing on the
+  card, in battles.yaml and battle.yaml, and in the account, disputes and rests_on. The Chinese losses stay under
+  casualties_missing, with a reason that names 050.97.

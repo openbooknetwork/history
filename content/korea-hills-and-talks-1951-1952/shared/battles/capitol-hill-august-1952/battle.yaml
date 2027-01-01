@@ -1,0 +1,20 @@
+lnglat: [127.736, 38.402]
+name: "Capitol Hill: the outposts"
+date: "5 – 10 August 1952"
+result: "The South Koreans keep the two outposts"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+images: [south-korean-mortar-capitol-hill-1952]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  communist-side: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: []
+    casualties: "48 killed and 150 wounded*"
+  - name: "Communist side"
+    color: communist-side
+    commanders: []
+    strength: "From a reinforced platoon up to two companies at a time*"
+    casualties: "369 dead, 450 more thought dead and 190 wounded, the UN side's count*"

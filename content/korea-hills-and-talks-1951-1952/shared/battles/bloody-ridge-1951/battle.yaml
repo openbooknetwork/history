@@ -1,0 +1,30 @@
+lnglat: [128.038, 38.255]
+name: "Battle of Bloody Ridge"
+date: "18 August – 5 September 1951"
+result: "US and South Korean victory: the North Koreans give up the ridge"
+source: https://koreanwaronline.com/history/CombatActions/BloodyRidge.htm
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United States and South Korea"
+    color: usa
+    commanders: ["Clovis Byers"]
+    casualties: "2,772, of them 326 killed, 2,032 wounded and 414 missing*"
+    forces:
+      - name: "US 2nd Division"
+        color: usa
+        commanders: ["Clark Ruffner", "Thomas DeShazo"]
+        strength: "Three regiments, the 9th, 23rd and 38th*"
+      - name: "South Korean 36th Regiment"
+        color: south-korea
+        commanders: []
+        strength: "One regiment*"
+        casualties: "Over 1,000 in ten days, about a quarter of them killed or missing*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "Two regiments from two divisions*"
+    casualties: "Over 15,000, a guess of the US 2nd Division, with 1,389 dead counted and 264 prisoners*"

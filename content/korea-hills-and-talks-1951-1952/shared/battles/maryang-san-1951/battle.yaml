@@ -1,0 +1,34 @@
+lnglat: [126.92, 38.108]
+name: "First Battle of Maryang-san"
+date: "3 – 8 October 1951"
+result: "The Commonwealth Division takes Hill 355, Maryang-san and Hill 217"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Maryang-san
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  canada: { color: "#c2187a", color_dark: "#f06bb0" }
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+sides:
+  - name: "Commonwealth Division"
+    color: britain
+    commanders: ["James Cassels"]
+    casualties: "58 killed and 262 wounded, 3 to 8 October*"
+    forces:
+      - name: "Britain"
+        color: britain
+        commanders: ["George Taylor"]
+      - name: "Australia"
+        color: australia
+        commanders: ["Francis Hassett"]
+        strength: "About 320 men in four companies on 5 October*"
+        casualties: "20 killed and 89 wounded*"
+      - name: "Canada"
+        color: canada
+        commanders: []
+        casualties: "4 killed and 28 wounded*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "One regiment of about 2,000 men before the 28th Brigade*"
+    casualties: "28 killed and 4 prisoners at Hill 187; more than 120 dead left before the Australians on the morning of 8 October, by the Australian side's count*"

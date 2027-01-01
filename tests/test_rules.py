@@ -1204,6 +1204,14 @@ CASES = [
     ),
     (
         "S10",
+        "battle-plan",
+        B020,
+        put(BATTLE, "card", "sides", 1, "casualties_missing", {"Russian Second Army": "No count."}),
+        "battles/tannenberg-1914.yaml: the formation `Russian Second Army` under `casualties_cover` or under "
+        "`casualties_missing`, and not under both, for the casualties of `Russia` in the battle `tannenberg-1914`",
+    ),
+    (
+        "S10",
         "plan",
         S020,
         put(*LAKES, 1, "casualties_cover", DROP),

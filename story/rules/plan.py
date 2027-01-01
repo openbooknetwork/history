@@ -876,6 +876,13 @@ def losses_are_accounted(files, file, battle, sides, armies=Entries()):
                 f"reason, {where}",
                 "S10",
             )
+        for name in dict.fromkeys(party.casualties_cover or ()):
+            if name in (party.casualties_missing or ()):
+                yield Fault(
+                    f"{file}: the formation `{name}` under `casualties_cover` or under `casualties_missing`, and not "
+                    f"under both, {where}",
+                    "S10",
+                )
 
 
 def divisions(text):

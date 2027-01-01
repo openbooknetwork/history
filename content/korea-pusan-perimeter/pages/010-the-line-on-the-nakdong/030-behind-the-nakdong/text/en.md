@@ -14,6 +14,6 @@ Across the water stands the northern 4th Division of Major General Lee Kwon-mu, 
 
 ### Notes
 
-\* Figures: Montross and Canzona for the Marines' losses; Appleman for the 7,000 men and the northern losses; Robertson for the 8,000; Jang for the 1,500.
+\* Figures: Montross and Canzona for the Marines' losses; Appleman for the 7,000 men and the northern losses; Robertson for the 8,000 and the losses of the 24th Division; Jang for the 1,500.
 
 \*\* Appleman, here and below. Montross and Canzona have about 145 km by 95.

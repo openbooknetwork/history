@@ -15,3 +15,4 @@
   Taehwa-do. Field does, in The Sea Services in the Korean War, with the quarter that got out ("some  1 ,200
   guerrillas", so a plain search misses it). The Chinese account has 1,200 men in the garrison.
 - step final-brief: done. 2027-01-01. The brief settled and agreed, `rules.md` written, the brief cut into slices.
+- session outline-20270101T193027-79c51d61: ended. 2027-01-01. Every task of `outline` was completed already; the run started no agent. Cost so far: 9.70 dollars.

@@ -15,3 +15,5 @@
 - 2027-01-01 away ruling: `references.urls` takes in The Sea Services in the Korean War, which holds Cagle and Manson —
   no fetched source told of the warships in the mouth of the Han in July 1951, a line the agreed brief asks for. The
   source map has to cover it. The line of the brief stays as it is.
+- 2027-01-01 session outline-20270101T192752-acf15427: ended. `outline` checked again in the cloud, all 12 tasks done; the source map
+  covers The Sea Services in the Korean War. 93 sources kept, 0 failed. Cost so far $11.73.

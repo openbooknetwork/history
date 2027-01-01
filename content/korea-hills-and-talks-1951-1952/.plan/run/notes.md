@@ -7,3 +7,4 @@
 - outline: a change of the article list while the source reviewer answers undoes the review, and nothing warns of it.
 - outline: `write_source_map.md` does not say that the "Battles:" list must start right under its heading.
 - outline: `settle_brief.md` does not say which ruling fits a day that stays while another day goes under "could not be confirmed".
+- cloud: the first build of the story, before `map-design`, ends with "Cannot convert undefined or null to object": `story.yaml` has no map yet, and `/build-story` asks for that build all the same.

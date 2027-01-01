@@ -1,0 +1,9 @@
+Germany has not been consulted on the Anglo-French bargain over Morocco, though it has interests there, and the French foreign minister, Théophile Delcassé, has left [Berlin](@berlin-1907) out of his plans for nearly a year. The German chancellor, Bernhard von Bülow, presses Wilhelm II, against the Kaiser's own wishes, to make a show of it. On 31 March 1905 the Kaiser lands at [Tangier](@tangier), rides through the town on a white horse and meets the envoys of Sultan Abdelaziz. In a speech at the German legation he declares that he has come to support the sultan's sovereignty, a direct challenge to France. It is disputed whether Germany means to test the new Entente of [Paris](@paris-1907) and [London](@london-1907), or only to warn Delcassé.
+
+Germany demands a conference of the powers on Morocco, and Bülow threatens war, though it is a bluff. The prime minister, Maurice Rouvier, will not risk a war for Morocco. Delcassé resigns on 6 June, and on 1 July France accepts the conference.
+
+In January 1906, during a British general election, the new Foreign Secretary, Sir Edward Grey, and the War Secretary, Richard Haldane, allow the British and French general staffs to talk directly. General James Grierson meets Victor Huguet, the French military attaché. The two navies' staffs are already talking. The talks are to bind neither government, and neither they nor Grey's word to the French ambassador, Paul Cambon, go before the cabinet.
+
+The conference meets at [Algeciras](@algeciras), in southern Spain, from January to April 1906. Of the thirteen states there, only Austria-Hungary stands by Germany, and Germany's ally Italy votes with France and Britain. Germany wins its point in principle, but France gets what it wanted in practice. The German challenge has not split Britain from France. It has bound London and Paris closer together.
+
+@image algeciras-conference-1906

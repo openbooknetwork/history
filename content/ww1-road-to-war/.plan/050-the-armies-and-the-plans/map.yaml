@@ -1,0 +1,54 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+# Every page lies between December 1913 and June 1914: the map is Europe after the Treaty of Bucharest and the
+# Treaty of Constantinople of 1913, as on the last page of 040. No page changes a border, and no page has a
+# route: no source read gives a journey or a movement in these months.
+# berlin-early-1914, st-petersburg-early-1914, warsaw and belgrade-early-1914 stand on pages of different `when`,
+# so each is a label with no note.
+liman-von-sanders:
+  bbox: [11.0, 38.5, 32.0, 60.5]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, russia-1878, italy-1912, ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, romania-1913, greece-1913, albania-1913, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    constantinople-early-1914: { name: Istanbul, what: "Liman arrives to command the First Army Corps, 14 Dec 1913", basis: sourced, rank: 2 }
+    the-straits: { name: the Straits, what: "Russia fears a German hand on the Straits, Dec 1913", basis: sourced, why: "The Bosporus and the Dardanelles (050.7): the icon stands on the Bosporus north of the city, clear of the Istanbul icon." }
+    st-petersburg-early-1914: { name: St Petersburg, basis: sourced }
+    berlin-early-1914: { name: Berlin, basis: sourced }
+  unmarked:
+    Paris: "Kokovtsov arranged the railway loan there (050.8); the page turns on St Petersburg, Berlin and Istanbul."
+    Trabzon: "Trabzon (then Trebizond) and Bayazid were only weighed for an occupation on 13 January 1914 and never taken (050.10): names in the text."
+    Bayazid: "only weighed on 13 January 1914 (050.10), with Trebizond: a name in the text."
+the-armies-of-1914:
+  bbox: [-3.0, 45.0, 32.0, 61.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, russia-1878, italy-1912, ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, romania-1913, greece-1913, albania-1913, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    berlin-early-1914: { name: Berlin, basis: sourced }
+    paris-early-1914: { name: Paris, what: "the law for three years of service, 1913", basis: sourced }
+    st-petersburg-early-1914: { name: St Petersburg, basis: sourced }
+    warsaw: { name: Warsaw, basis: reconstruction, why: "The sources give railway building in Russian Poland (050.19) and name no town; Warsaw, the capital of Russian Poland, stands for it." }
+  unmarked:
+    Russian Poland: "the land of the new railways (050.19): the Warsaw marker stands for it, and the russia-1878 zone draws it."
+    the Straits: "a Russian conference only studied seizing them, Feb 1914 (050.26): a clause, marked on liman-von-sanders."
+    Black Sea: "the fleet the Duma voted money for (050.26), a clause: the sea shows on the map without a marker."
+the-plans-for-war:
+  bbox: [1.0, 42.5, 27.5, 55.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, russia-1878, italy-1912, ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, romania-1913, greece-1913, albania-1913, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    liege: { name: Liège, what: "the German plan: take its forts by surprise, 5th day", basis: sourced, rank: 2 }
+    metz-early-1914: { name: Metz, what: "Plan XVII: attack either side of Metz–Thionville, 1914", basis: sourced }
+    warsaw: { name: Warsaw, basis: reconstruction, why: "Stands for Russian Poland and its new railways (050.19), as on the-armies-of-1914; no source names the town." }
+    galicia: { name: Galicia, what: "Russia's planned attack on Austria-Hungary", basis: sourced, why: "A region (050.40): the icon stands near Lviv (then Lemberg), its chief town, which no claim names." }
+    belgrade-early-1914: { name: Belgrade, basis: sourced }
+  unmarked:
+    Russian Poland: "its new railways (050.19) are carried by the Warsaw marker, and the russia-1878 zone draws it."
+    Thionville: "Plan XVII names Metz and Thionville together (050.34); the Metz marker carries both."
+    East Prussia: "Fay names it only for the Russian advance of August 1914 (050.40), after this story; the plan page marks the attack Russia planned, in Galicia."
+    the Netherlands: "a zone on the map, which the German plan avoided (050.30)."
+    London: "the British staff talks are a line (050.44, 050.45) and turn on no place."
+spring-1914:
+  bbox: [-3.0, 43.0, 32.0, 61.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, russia-1878, italy-1912, ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, romania-1913, greece-1913, albania-1913, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    london: { name: London, what: "naval talks with Russia, spring 1914; Grey denies them in Parliament", basis: sourced }
+    berlin-early-1914: { name: Berlin, basis: sourced }
+    st-petersburg-early-1914: { name: St Petersburg, basis: sourced }
+    belgrade-early-1914: { name: Belgrade, basis: sourced }
+    kiel: { name: Kiel, what: "a British fleet visits the German navy, June 1914", basis: sourced }

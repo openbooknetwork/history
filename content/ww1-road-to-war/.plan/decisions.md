@@ -1,0 +1,54 @@
+# Decisions: ww1-road-to-war
+
+- cloud ruling: 010-league-date, change-brief — Fay and Wikipedia give 22 October 1873; the brief now says so, with the Berlin meeting of September 1872.
+- cloud ruling: 040-battle-movements, change-brief — the brief now says only Wikipedia gives movements, for Kumanovo and Lule Burgas; phase pages stay out, since they would rest on one encyclopedia.
+- cloud ruling: 040-kirk-kilisse, change-brief — Kirk Kilisse's card dropped; no source read tells a battle there, and the town was abandoned; told in a line.
+- cloud ruling: 050-plans-thin, change-brief — section 050 cut from 5 to 4 pages; the sourced plans share one page, and the Austro-Hungarian and British plans get a line or two each; the story is now 38 pages.
+- cloud ruling: brief agreed — read once more against the four change-brief rulings, and each is in it; 38 pages in 7 sections.
+- step final-brief: done, 2026-12-08 — four points settled (all change-brief), brief agreed at 38 pages, sliced into 7 sections, rules.md written.
+- cloud ruling: the twenty articles of encyclopedia.1914-1918-online.net stay unread — the site answers a cloud container with a bot check, and nobody is there to save them from a browser; each section goes on with Fay, the Carnegie report, the treaty texts and Wikipedia, as sources.md says under "Unread".
+- cloud ruling: coverage — no section rests on wikipedia alone (Fay covers every section), so no coverage ruling was needed.
+- step brief: done, 2026-12-08 — the brief came with the branch.
+- step survey: done, 2026-12-08 — sources.md and sources.yaml: 30 Wikipedia articles and 8 references read, 20 unread.
+- session outline-20261208T230016-a98a1283: ended
+- cost so far: 2.03 usd (outline)
+- cloud ruling: page lists agreed — every section's count is the brief's (4, 6, 5, 7, 4, 5, 7: 38 pages), the editor's review passed all seven with its fixes made, and no battle has phase pages, as the 040 ruling asks.
+- step pre-plans: done, 2026-12-08 — seven page lists, 38 pages.
+- step pre-plan-check: done, 2026-12-08 — the editor passed the lists and they are agreed.
+- session pre-plan-20261208T230801-8bd535d4: ended
+- cost so far: 6.49 usd (outline, pre-plan)
+- overseer's repair, 2026-12-09: map-design.yaml — `greece-1881` and `ottoman-1881` now list section 010 and the page `reinsurance-and-the-fall`, and `greece-1864` and `ottoman-1878` no longer list that page. The page is dated 1884, and the fact checker of 010 showed from Congress_of_Berlin.wiki that Thessaly and Arta went to Greece in 1881; the section's coordinator could not take the 1881 zones while the design kept them from 010, and no task sends a plan's failure to the map architect.
+- overseer's repair, 2026-12-09: 010-bismarcks-europe/map.yaml — the page `reinsurance-and-the-fall` takes `greece-1881` and `ottoman-1881` in place of `greece-1864` and `ottoman-1878`, and the Thessaly note is gone: the second half of the repair above, which the coordinator and the fact checker both asked for. The launcher started no agent for it, since the task stood BLOCKED on an answered failure.
+- cloud ruling: thin claim 010.17, dropped — that the Congress of Berlin made Serbia, Romania and Montenegro independent rests on two unfootnoted passages of Wikipedia; Fay and the Carnegie report do not say it. The text names the three as states and the map draws them; 010's pages.yaml and text.yaml changed by the overseer, and rules.md holds it. The user may restore the clause from the treaty's text.
+- cloud ruling: thin claims 040.14 and 040.33, the superlatives dropped — "the largest battle in Europe between 1871 and 1914" and "the largest battle of the war" rest on Wikipedia alone; the plans already leave them out. The Bregalnica's days stay on its card: a battle's days are no claim the story turns on.
+- cloud ruling: thin claim 040.23, kept as an open question — the readings of the meeting of 8 December 1912 rest on Wikipedia's account of the historians; the brief asks for the dispute, so it is told in one or two sentences, each reading with its historian and none as the page's own.
+- cloud ruling: no name of names.yaml is `unsourced`.
+- step research: done, 2026-12-09 — 319 claims in seven files, reviewed; the thin claims ruled on above.
+- step names: done, 2026-12-09 — names.yaml.
+- step map-design: done, 2026-12-09 — map-design.yaml, with the overseer's repair for section 010.
+- step plans: done, 2026-12-09 — seven section plans; no battle has phase pages.
+- step plan-check: done, 2026-12-09 — every plan passed its fact checker.
+- session plan-20261208T231257-a74b215e: ended
+- cost so far: 88.22 usd (outline, pre-plan, plan)
+- session build-20261209T000359-bb7def88: ended, 2026-12-09, with its work undone — the map design could not be built on the cloud machine. Its box ran from the Americas to Japan (`extent: [-72, -6, 142, 62]`, 95 countries of land, 56 zones of 6.7 MB). One `harita check` or build took 20 to 40 minutes and 1.3 to 4.7 GB, each section's check overwrote the one zone cache of the story, Winslow's checks stopped at their 15-minute limit, a dozen ran at once, and the container ran out of memory and was restarted twice. A build of `napoleonic-wars`, on a box of Europe, takes 5 minutes cold on the same machine.
+- cloud ruling: the map's box is the brief's first one, `[-11, 29, 46, 62]` — the careful side is the map the owner wrote into `story.yaml` with the brief, which the engine builds in minutes. Places outside it (Fashoda, the Congo, Persia and India, Manchuria and Japan) are told in the text and not drawn. It is a rule in rules.md, written with the build ended, as "Your tasks" in agents/overseer.md asks. The owner may widen the box on a machine that carries it.
+- overseer's change, 2026-12-09: map-design.yaml — the line `extent` taken out, so that the task `design-map` asks the map architect for the design again under the new rule; the plans and their checks follow from the design. The old design is in the commit `plan, the claims, names, map design and section plans`.
+- left to do: `plan` again from the map design, then `build` from its start. The zones and page files of the first build are on the branch and are redrawn; the texts of 050 and 070 that two writers wrote stand until their plans change.
+- overseer's change, 2026-12-09: the first build's files removed — `pages/`, `shared/zones/`, `shared/zones.yaml`, `.plans/zones.mjs` and `.plan/ground*` — so the second build starts from the new design and no zone of the old box stays on disk. They are in the commits `build, ...` of this branch.
+- step map-design: done again, 2026-12-09 — the design on the box [-11, 29, 46, 62]; the plans of 020 to 070 brought to it and checked.
+- session plan-20261209T072211-7c80ed91: ended
+- cost so far: 108.91 usd in the agents' records (11 agents were stopped and left no record)
+- overseer's repair, 2026-12-09: map-design.yaml — new colours for italy, belgium, ottoman (and eastern-rumelia, its hatch), romania, bulgaria, greece and other-states. The finished build printed seven warnings of two families that look alike on a page (colour distance under 30 with one pattern), and the story passes only with no warning but those of images. The colours were searched with the engine's own measure, each near its family's old hue, against every family of the same pattern on a shared page. No check of the plan workflow asks the map architect for this.
+- session plan-20261209T145234-d58cfa27: ended — the colours applied to story.yaml; 040's plan checked again.
+- step maps: done, 2026-12-09 — 43 shared zones on the brief's box, audited; the maps of seven sections, audited.
+- step texts: done, 2026-12-09 — 38 texts.
+- step phases: none — no battle has phase pages.
+- step images: left for a machine that reaches Wikimedia Commons — the build ran with `--images later`, and 76 placeholders wait.
+- step facts: done, 2026-12-09 — every section fact-checked and reviewed.
+- step edit: done, 2026-12-09 — the editor passed, five rounds.
+- step read: done, 2026-12-09 — the reader passed in its third round; its report names two faults of the plan it left: pages that step back in time (britain-and-japan to tangier-and-algeciras, italy-in-libya to the-balkan-league) and the Black Hand's founding inside the-panther-at-agadir. Its note that section 070's titles are in sentence case is left too.
+- step story: done, 2026-12-09 — the story auditor passed in its third round; `harita check` prints ok; `harita build --story ww1-road-to-war` ends well with no warning but 76 of images that wait; rules_lint, names_check and generated_check print ok.
+- step revise: done, 2026-12-09 — revise-facts and revise-wording passed, two rounds each.
+- session build-20261209T072839-78d41055: ended
+- cost: 225.72 usd in the agents' records (10 agents were stopped and left no record)
+- left to do: the images (`uv run python launcher.py build ww1-road-to-war --alone image-finder` on a machine that reaches Commons), then `draft: true` out of story.yaml, then the translations.

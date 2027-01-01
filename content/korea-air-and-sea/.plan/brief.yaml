@@ -1,0 +1,138 @@
+form: 2
+max_pages: 50
+sections:
+- number: "010"
+  id: the-first-week
+  years: "June – July 1950"
+  first: "1950-06-25"
+  last: "1950-07-02"
+  pages: 4
+  battles:
+  - id: korea-strait-1950
+    name: "The Korea Strait"
+    phases: false
+    when: "1950-06-25"
+  - id: kimpo-air-1950
+    name: "The first air battles, over Gimpo"
+    phases: false
+    when: "1950-06-27"
+  - id: chumunjin-1950
+    name: "Jumunjin"
+    phases: false
+    when: "1950-07-02"
+- number: "020"
+  id: bombs-on-both-koreas
+  years: "July – September 1950"
+  first: "1950-07-16"
+  last: "1950-09-10"
+  pages: 4
+  battles: []
+- number: "030"
+  id: mines-fire-and-jets
+  years: "October – December 1950"
+  first: "1950-10-10"
+  last: "1950-12-17"
+  pages: 10
+  battles:
+  - id: wonsan-mines-1950
+    name: "The mines of Wonsan"
+    phases: true
+    phase_pages: 3
+    when: "1950-10-10"
+    phase_days:
+    - "1950-10-10"
+    - "1950-10-12"
+    - "1950-10-13"
+  - id: first-jet-battle-1950
+    name: "Jets fight jets"
+    phases: false
+    when: "1950-11-08"
+  - id: first-sabre-battle-1950
+    name: "The first Sabres"
+    phases: false
+    when: "1950-12-17"
+- number: "040"
+  id: the-northwest-and-the-coasts
+  years: "January – May 1951"
+  first: "1951-01-03"
+  last: "1951-04-30"
+  pages: 7
+  battles:
+  - id: chinese-air-force-1951
+    name: "The Chinese air force enters the war"
+    phases: false
+    when: "1951-01-21"
+  - id: wonsan-siege-opens-1951
+    name: "The siege of Wonsan opens"
+    phases: false
+    when: "1951-02-16"
+  - id: sinuiju-bridge-1951
+    name: "The bombers over the Sinuiju bridge"
+    phases: false
+    when: "1951-04-12"
+- number: "050"
+  id: roads-rails-and-the-talks
+  years: "May – October 1951"
+  first: "1951-05-31"
+  last: "1951-10-23"
+  pages: 9
+  battles:
+  - id: wonsan-july-1951
+    name: "The guns of Wonsan"
+    phases: false
+    when: "1951-07-17"
+  - id: han-river-1951
+    name: "Frigates in the Han estuary"
+    phases: false
+    when: "1951-07-25"
+  - id: mig-offensive-1951
+    name: "The MiG offensive of September"
+    phases: false
+    when: "1951-09-01"
+  - id: namsi-1951
+    name: "Namsi"
+    phases: true
+    phase_pages: 3
+    when: "1951-10-23"
+    phase_days:
+    - "1951-10-23"
+    - "1951-10-23"
+    - "1951-10-23"
+- number: "060"
+  id: islands-and-night-skies
+  years: "November 1951 – June 1952"
+  first: "1951-11-30"
+  last: "1952-06-10"
+  pages: 5
+  battles:
+  - id: taehwa-do-1951
+    name: "The fall of Taehwa-do"
+    phases: false
+    when: "1951-11-30"
+  - id: sunchon-meteors-1951
+    name: "The Australian Meteors over Sunchon"
+    phases: false
+    when: "1951-12-01"
+  - id: davis-killed-1952
+    name: "The death of George Davis"
+    phases: false
+    when: "1952-02-10"
+  - id: yang-do-1952
+    name: "Yang-do"
+    phases: false
+    when: "1952-02-20"
+  - id: kwaksan-1952
+    name: "Night fighters over Kwaksan"
+    phases: false
+    when: "1952-06-10"
+- number: "070"
+  id: power-dams-and-the-end
+  years: "June 1952 – July 1953"
+  first: "1952-06-23"
+  last: "1953-07-27"
+  pages: 6
+  battles:
+  - id: wonsan-siege-ends-1953
+    name: "The siege of Wonsan ends"
+    phases: false
+    when: "1953-07-27"

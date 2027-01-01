@@ -1,0 +1,311 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+extent: [122.5, 32.6, 132.5, 43.8]
+land: ["North Korea", "South Korea"]
+countries: ["China", "Japan", "North Korea", "Russia", "South Korea"]
+max_zoom: 16
+families:
+  - id: south-korea
+    state: "The Republic of Korea, its army, police and marines, and the land that they and their American, British and Australian allies hold together, south and north of the 38th parallel."
+    priority: 0
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["southern", "rok", "perimeter"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: north-korea
+    state: "The Democratic People's Republic of Korea, its army, and the land not yet taken from it. Ground in the north that Chinese troops take from 26 October 1950 is drawn with it."
+    priority: 1
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["northern", "dprk", "nkpa"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: usa
+    state: "The United States: the Eighth Army, the X Corps with its marines, the aircraft and the ships. It holds no land of its own, and has routes, units and markers alone."
+    priority: 0
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "united-states"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: britain
+    state: "The United Kingdom: the Argyll and Middlesex battalions of the 27th Brigade. It has routes, units and markers alone."
+    priority: 0
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british"]
+    sections: ["010", "020", "040", "050"]
+  - id: australia
+    state: "Australia: the 3rd Battalion, Royal Australian Regiment, in the 27th British Commonwealth Brigade. It has routes, units and markers alone."
+    priority: 0
+    color: "#2e7d32"
+    color_dark: "#66bb6a"
+    aliases: ["australian"]
+    sections: ["040", "050"]
+  - id: china
+    state: "China: the army that crosses the Yalu from October 1950. It has routes and markers alone, since no claim gives the outline of the land it holds."
+    priority: 0
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    pattern: dots
+    aliases: ["chinese"]
+    sections: ["040", "050"]
+zones:
+  - id: north-korea-1950
+    family: north-korea
+    land: "All of Korea, the mainland and its islands, north and south of the 38th parallel. What the south and its allies hold on the day of a page, the zone of south-korea of that day, lies over it, and that land is not the north's."
+    years: "28 August to 26 November 1950"
+    stands: [{ from: "1950-08-28", to: "1950-11-26" }]
+    basis: "Its edge on each day is the front, which is the edge of the zone of south-korea of that day. At the start the Americans and the South Koreans held only the Pusan Perimeter; Inchon was northern from July, and Seoul from 28 June, until each was taken. That the rest of the country behind the front was northern is inferred from this. Chinese troops attacked Onjong on 26 October and struck in the valley of the Chongchon on 25 November. No claim gives the outline of their ground, so what they took is drawn in this zone by inference. Of the towns that North Korean troops took behind the front in November, Cheorwon, Hwacheon, Yanggu and Chuncheon are northern on the days that the stages of 12 and 25 November give."
+    claims: ["010.1", "010.4", "030.66", "030.67", "050.23", "050.44", "050.104", "050.114", "050.116", "050.117"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+
+  # The land the south and its allies hold, one zone for each stage of the front, whole and right on its days.
+  - id: south-korea-1950-08-28
+    family: south-korea
+    land: "The Pusan Perimeter: Busan, Masan, Miryang, Changnyeong, Daegu, Waegwan, Dabu-dong, Yeongcheon, Gyeongju and Pohang, with the islands of Geoje, Jeju and Ulleungdo. The edge runs from the coast west of Masan north to the Nakdong, up its east bank to above Waegwan, and through the mountains to the east coast north of Pohang."
+    years: "28 to 31 August 1950"
+    stands: [{ from: "1950-08-28", to: "1950-08-31" }]
+    basis: "The sources give the sides of the perimeter and no exact line: the Nakdong in the west except for the southernmost 15 miles, and the mountains from above Waegwan to the east coast in the north. Pohang was southern from 19 August to 6 September, and the 5th Cavalry drew back below Waegwan only in the night of 7 September. The southernmost 15 miles, the line through the mountains, Dabu-dong and the towns behind the front are inferred, after the zones of the same days in the map design of korea-pusan-perimeter. The islands are inferred, since no claim has northern troops there. The stage ends before the northern attack of early September, whose ground no claim of this story gives."
+    claims: ["010.1", "010.2", "010.3", "010.9"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-09-15
+    family: south-korea
+    land: "Busan, Masan, Miryang, Changnyeong, Daegu, Yeongcheon and Gyeongju, with the ground to about six miles below Waegwan and to the Hyeongsan river just below Pohang; the islands of Geoje, Jeju and Ulleungdo. Apart from it, Wolmi-do and Sowolmi-do in the harbour of Inchon, and the beach at Jangsa. Not in it: the east bank of the Nakdong west of Changnyeong, which was northern, Waegwan, Dabu-dong, Pohang and the city of Inchon."
+    years: "15 September 1950, by day"
+    stands: [{ from: "1950-09-15", to: "1950-09-15" }]
+    basis: "The day of the landing at Inchon, before the evening tide. Wolmi-do was secured by about eight in the morning and Sowolmi-do by 11:15. Waegwan was northern until 19 September and Pohang from 6 to 20 September. The 5th Regimental Combat Team began its attack of 16 September six miles below Waegwan. West of Changnyeong the North Korean 2nd Division went back across the Nakdong only from the night of 16 September: that it held the east bank there on this day is inferred from that, and so is the depth of its ground, which stops short of Changnyeong. The line of the perimeter between these places is inferred, after the zone of the same day in the map design of korea-pusan-perimeter; that Dabu-dong was northern is inferred from its capture on 21 September. At Jangsa the battalion landed in the night, in Appleman; 14 September is the other day given. By the evening it was back on the beach, which is drawn as a point: its size is inferred. The islands as in the stage before."
+    claims: ["010.1", "010.2", "010.3", "010.4", "010.14", "010.18", "010.19", "010.24", "010.37", "010.40", "010.42", "010.65", "010.74", "020.38"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-09-15-evening
+    family: south-korea
+    land: "As south-korea-1950-09-15, with Red Beach, Cemetery Hill, Observatory Hill, the British consulate and the causeway from Wolmi-do; and with Blue Beach, the road junction behind it, Hill 117, the west end of Hill 233 and Hill 94. The rest of the city of Inchon and the east bank of the Nakdong west of Changnyeong are not in it."
+    years: "15 September 1950, in the evening"
+    stands: [{ from: "1950-09-15", to: "1950-09-15" }]
+    basis: "The ground of the evening landings. The 5th Marines reached the sea wall at Red Beach at 17:33, had Cemetery Hill at 17:55 and the whole of Observatory Hill by midnight. The 1st Marines landed at Blue Beach about 17:30, held the road junction at 20:00 and stood on Hill 117 by about 22:00. The two landings were nearly three miles apart and met only the next morning, so they are two pieces; the outline of each between its places is inferred. The rest is as in the stage of the day, with the east bank of the Nakdong west of Changnyeong still northern, by the same inference."
+    claims: ["010.1", "010.2", "010.3", "010.18", "010.37", "010.40", "010.42", "010.45", "010.46", "010.47", "010.49", "010.50", "010.54", "010.74"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-09-16
+    family: south-korea
+    land: "As south-korea-1950-09-15, with the city of Inchon and the ground to about six miles inland, just short of Ascom City, with Hill 117 and Kansong-ni; and with the first ground north along the Nakdong toward Waegwan. Ascom City, the east bank of the Nakdong west of Changnyeong, which was northern, Waegwan, Hill 268, Dabu-dong and Pohang are not in it."
+    years: "16 September 1950"
+    stands: [{ from: "1950-09-16", to: "1950-09-16" }]
+    basis: "The evening of 16 September. The two marine regiments met that morning, a closed line ran round Inchon, and by evening they stood on the beachhead line six miles from the landing area, before Ascom City. That Kansong-ni lies inside this line is inferred from the tank fight there. The Eighth Army began its attack at 09:00 and gained little at first, so the line of the perimeter is that of the day before; the strip the 5th Regimental Combat Team won by the river is inferred. West of Changnyeong the North Korean 2nd Division began to go back across the Nakdong only in the night that followed: that the east bank there was still northern this evening is inferred from that, and so is the depth of its ground. Appleman has the South Korean 3rd Division on the north bank of the Hyeongsan just below Pohang. The battalion was still on the beach at Jangsa, which it left on 18 September in Appleman."
+    claims: ["010.1", "010.2", "010.3", "010.18", "010.19", "010.20", "010.24", "010.54", "010.56", "010.57", "010.62", "010.65", "010.66", "010.74"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-09-17
+    family: south-korea
+    land: "As south-korea-1950-09-16, with Ascom City, Hill 208, Mahang-ri, the Seoul road to about a mile short of Sosa, and the ground north-east to the southern part of Gimpo airfield; and with the east bank of the Nakdong west of Changnyeong. Apart from it, the village of Soryu-li north of the airfield, as a small piece of its own. Sosa, the northern part of Gimpo airfield, Waegwan, Hill 268, Dabu-dong and Pohang are not in it."
+    years: "17 September 1950"
+    stands: [{ from: "1950-09-17", to: "1950-09-17" }]
+    basis: "The evening of 17 September. The 5th Marines held only the southern part of the runway at Gimpo at nightfall, and the 1st Marines dug in a mile from Sosa. A platoon of marines had gone north just before dark to hold Soryu-li as an outpost, several hundred yards beyond its company's lines, and was there until the attacks of the night: the village is drawn as a small piece with northern ground round it, and its size is inferred. Gimpo and the villages round it were secured only the next morning. The outline between these places is inferred. West of Changnyeong the North Korean 2nd Division began to go back over the Nakdong in the night of 16 September: that the east bank there was southern on 17 September is inferred, since patrols crossed on the morning of 18 September and found the far bank clear. Field has the Hyeongsan crossed and Pohang taken on this day; the zone follows Appleman, who has the town taken on 20 September. Jangsa as in the stage before."
+    claims: ["010.2", "010.3", "010.18", "010.19", "010.20", "010.24", "010.66", "010.74", "010.75", "010.77", "010.80", "010.81", "010.83", "010.84", "010.86"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-09-21
+    family: south-korea
+    land: "In the south-east the old perimeter with Waegwan, Hill 268, Hill 303, a bridgehead over the Nakdong by Waegwan, Dabu-dong, Pohang, and both banks of the Nakdong west of Changnyeong with Hill 308; the islands of Geoje, Jeju and Ulleungdo. In the west the ground of south-korea-1950-09-17, with Inchon, Ascom City, Gimpo, its airfield and the villages round it, Soryu-li among them, Sosa, Hill 123, Hills 80 and 85 to the Galcheon, Haengju and the north bank of the Han to the foot of the hills at the western edge of Seoul, and a strip south to Suwon. Not in it: Yeongdeungpo, Hill 296, Seoul, Suwon airfield and Jangsa."
+    years: "21 September 1950"
+    stands: [{ from: "1950-09-21", to: "1950-09-21" }]
+    basis: "The evening of 21 September. Waegwan fell on 19 September, Hill 303 on 20 September, and the 24th Division was across the river there by that day. Pohang was taken on 20 September, in Appleman. Dabu-dong was cleared that afternoon. Hill 308 was held from 18 September. The platoon at Soryu-li drew back before dawn on 18 September, and Gimpo and the villages round it were secured that morning; Sosa was passed the same day. The marines crossed the Han at Haengju on 20 September and faced the hills west of Seoul the next evening. The Americans came into Suwon that evening, and the airfield is left to the next stage; the strip that joins Suwon to the beachhead is inferred. Yeongdeungpo was occupied on 22 September, in Appleman, where Kim Dae-seong has 21 September. The dike that one company held behind the defenders in the night is not drawn. The battalion at Jangsa had been taken off, on 18 September or after. The front west of Masan is inferred as unchanged."
+    claims: ["010.1", "010.2", "010.20", "010.67", "010.68", "010.72", "010.75", "010.83", "010.84", "010.88", "020.1", "020.2", "020.3", "020.4", "020.5", "020.7", "020.11", "020.38", "020.50", "020.99"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-09-22
+    family: south-korea
+    land: "As south-korea-1950-09-21, with Yeongdeungpo, the top of Hill 296, Hill 105 South, Suwon airfield, the road from Dabu-dong to the east bank of the Nakdong at Nakdong-ri, and two hills north of the road to Seongju, Plum Pudding Hill about three miles short of the town and Middlesex Hill to the north-east of it. Not in it: the southern slopes and spurs of Hill 296, Hills 105 North and 105 Centre, Smith's Ridge, Hill 88, Seoul, Seongju and Sangju."
+    years: "22 September 1950"
+    stands: [{ from: "1950-09-22", to: "1950-09-22" }]
+    basis: "The evening of 22 September. The marines occupied Yeongdeungpo that morning, seized the crest of Hill 296 without its southern slopes, and took Hill 105 South late in the day. Suwon airfield was secured. Task Force Lynch set out from Dabu-dong in the morning and reached the Nakdong at Nakdong-ri about 22:30; its road is drawn as a strip, whose width is inferred. The Middlesex battalion took two hills north of the road to Seongju that day, the second, Middlesex Hill, before dark. The name and the place of the first, Plum Pudding Hill, are from Appleman's passage behind the claim, and the claim's quotes do not give them. The ground between Hill 308 and the road to Seongju, and the line in the east between Dabu-dong and Pohang, are inferred."
+    claims: ["010.2", "010.75", "020.3", "020.20", "020.25", "020.26", "020.27", "020.28", "020.38", "020.40", "020.42", "020.50", "020.54", "020.99"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-09-23
+    family: south-korea
+    land: "As south-korea-1950-09-22, with the far bank of the Nakdong at Nakdong-ri, the road to Sangju and the town, the peak and the north-eastern slopes of Hill 56 west of Seoul with a hold on its eastern slopes south of the railway tunnel, and some ground beyond the old perimeter on every side: along the road from Waegwan toward Gimcheon, west of the Nakdong, and on the coast north of Pohang. Not in it: the finger of high ground east of the tunnel at Hill 56, Hill 282, Hill 388, Seongju, Gimcheon, Andong, Yeongdeok, Jinju, Daejeon, Smith's Ridge and Seoul."
+    years: "23 September 1950"
+    stands: [{ from: "1950-09-23", to: "1950-09-23" }]
+    basis: "The evening of 23 September, when the northern line round the perimeter had broken and its army was in retreat. Two companies waded the Nakdong before dawn, and the 7th Cavalry found Sangju abandoned. Hill 56 was held only in part that evening, in Montross and Canzona: one company had the peak and the north-eastern slopes, and another was south of the tunnel on the eastern slopes, out of contact with it. The high ground east of the tunnel was still northern. Alexander has the battalion hold the hill, but barely, and Daugherty names no northern part: the zone follows the first, and the line across the hill is inferred. The Argylls held Hill 282 from about 08:00 and were at its foot by 15:00, so the hill is left out. How far the front had moved elsewhere is inferred from the towns taken next: Seongju and Boeun on 24 September, Gimcheon, Jinju and Yeongdeok on 25 September. The bands of northern soldiers behind the front held no ground that a claim outlines, and are not drawn, here or in the stages up to 29 October."
+    claims: ["020.28", "020.30", "020.42", "020.43", "020.44", "020.55", "020.56", "020.57", "020.64", "020.66", "020.70", "020.72", "020.98", "020.102", "020.110", "030.77", "030.84"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-09-24
+    family: south-korea
+    land: "As south-korea-1950-09-23, with Seongju, Hill 282 and Hill 388, the road from Waegwan to about three miles east of Gimcheon, Boeun with the road from Sangju, and all of Hill 56, with the high ground east of its tunnel, and Smith's Ridge west of Seoul. Not in it: Hill 140, Gimcheon, Andong, Yeongdeok, Jinju, Daejeon, Hill 88, Hills 105 North and 105 Centre, and Seoul."
+    years: "24 September 1950"
+    stands: [{ from: "1950-09-24", to: "1950-09-24" }]
+    basis: "Seongju was taken at 02:00 and Boeun by 17:30. That Hills 282 and 388 were southern after Seongju fell is inferred, since the northern 10th Division withdrew on 24 and 25 September. The attack on Gimcheon stopped before Hill 140, about three miles east of the town. The high ground east of the tunnel at Hill 56 was taken that day, and the seizure of the hill completed. A company won Smith's Ridge, which Appleman calls Hill 66, in the afternoon. Scouts of the South Korean 8th Division entered Andong before midnight, while two northern divisions were still going through it: the town was secured on 26 September and is left to that stage. The rest of the edge is inferred as in the stage before."
+    claims: ["020.29", "020.30", "020.32", "020.44", "020.64", "020.65", "020.74", "020.98", "020.103", "020.110", "030.77", "030.84"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-09-25
+    family: south-korea
+    land: "As south-korea-1950-09-24, with Gimcheon and Hill 140, Jinju, and the coast to Yeongdeok. At Seoul, with Hills 88, 72, 105 North and 105 Centre, the spurs of Hill 296 they reached, Hills 97 and 82 and the streets west of them along Mapo Boulevard, the crossing at Sinsa-ri, Namsan and Hill 120. Not in it: the main railway station, Gwanghwamun, Government House, Sodaemun Prison, Hill 348, Andong, Okcheon and Daejeon."
+    years: "25 September 1950"
+    stands: [{ from: "1950-09-25", to: "1950-09-25" }]
+    basis: "The evening of 25 September. The western defences of Seoul fell, the 1st Marines went about 2,000 yards into the city to the slopes of Hill 97 and to Hill 82, and the 32nd Infantry had the top of Namsan by 15:00 and then Hill 120. The North Korean history has Namsan retaken that evening; the zone follows the American accounts, where an attack before dawn was beaten off. Gimcheon was clear by 14:45, Jinju was seized and Yeongdeok captured that day. The ground between Masan and Jinju and between the other towns is inferred."
+    claims: ["020.32", "020.98", "020.103", "020.105", "030.1", "030.2", "030.5", "030.6", "030.8", "030.9", "030.10", "030.16", "030.17", "030.18", "030.77", "030.84"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-09-26
+    family: south-korea
+    land: "As south-korea-1950-09-25, with about half of Seoul: Mapo Boulevard for about 1,200 yards more and the main railway station; with Hills 348 and 292 east of the city, and with Andong. Apart from it, the road cut between Hills 296 and 338, as a small piece of its own. Not in it: the tip of the spur of Hill 296, Sodaemun Prison, Hill 338, Gwanghwamun, Government House, the north-east of Seoul, Osan, Okcheon and Daejeon."
+    years: "26 September 1950"
+    stands: [{ from: "1950-09-26", to: "1950-09-26" }]
+    basis: "Dusk of 26 September, when the American and South Korean troops held about half the city. The line through the streets is inferred from the places each regiment reached. Montross has the railway station held by dark, and Appleman has it captured the next morning: the zone follows the first. Company D of the 7th Marines drew back from Sodaemun Prison to a road cut between Hills 296 and 338, with northern soldiers on both hills, and was relieved the next morning: the cut is drawn as a small piece with northern ground round it, and its size is inferred. The South Korean 17th Regiment had Hills 348 and 292 by mid-afternoon, and the 8th Division secured Andong. Task Force Lynch left Boeun that day and ran through Cheonan, full of northern soldiers, after dark: its road is left to the next stage, when the two armies met. Task Force Dolvin set out north from Jinju that morning, and how far it came is not given, so its road is not drawn."
+    claims: ["020.45", "020.46", "020.49", "020.74", "030.14", "030.30", "030.31", "030.33", "030.34", "030.36", "030.38", "030.78"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-09-27
+    family: south-korea
+    land: "As south-korea-1950-09-26, with Gwanghwamun, Government House, the consulates, the spur of Hill 296, Sodaemun Prison and Hill 338 in Seoul; with the road from Boeun by Cheongju and Cheonan to Osan and Suwon, so that the two parts are one; with the road from Gimcheon to Okcheon; and with the road from Jinju to Hadong. Not in it: the north-east of Seoul with Hills 132 and 133, Uijeongbu, Hills 113 and 92 between Osan and Suwon, the heights west of Okcheon, Daejeon, Jeonju, Nonsan, Jeongeup, Namwon and Gunsan."
+    years: "27 September 1950"
+    stands: [{ from: "1950-09-27", to: "1950-09-27" }]
+    basis: "The evening of 27 September. The marines took Government House at 15:08 and Hill 338 about 19:00; the last defenders left in the night, and the north-east of the city was swept on 28 September. Sodaemun Prison is inferred with the hills beside it. The Eighth Army and the X Corps met north of Osan at 08:26, and the road the column had come is drawn as a strip whose width is inferred; the hills between Osan and Suwon were taken on 28 September. The 19th Infantry reached Okcheon at 02:00 and was held before the heights west of it. Task Force Matthews reached Hadong at 17:30. Daejeon and Jeonju were entered on 28 September and Nonsan on 29 September. Yeongdeok is the last place on the coast that a claim gives before Samcheok, secured on 29 September, so the coast between them is inferred as not yet southern."
+    claims: ["020.44", "020.45", "020.49", "020.51", "020.96", "020.97", "030.34", "030.37", "030.38", "030.40", "030.41", "030.68", "030.69", "030.71", "030.72", "030.78", "030.79", "030.80", "030.84", "030.86"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-09-30
+    family: south-korea
+    land: "The south of Korea, with all the land of south-korea-1950-09-27: Busan, Daegu, Andong, Sangju, Gimcheon, Boeun, Okcheon, Daejeon, Nonsan, Jeonju, Iri, Gunsan, Jeongeup, Namwon, Hadong, Jinju, Gwangju and Mokpo, Cheongju, Cheonan, Osan, Suwon, Inchon, Gimpo and all of Seoul with Hills 132, 133 and 338, and Hills 348 and 292 east of the city; the east coast by Yeongdeok, Samcheok and Gangneung to the 38th parallel; the islands of Geoje, Jeju and Ulleungdo. Not in it: Wonju, Yangpyeong, Uijeongbu, Chuncheon, Kaesong, and the land south of the parallel west of the Imjin."
+    years: "30 September 1950"
+    stands: [{ from: "1950-09-30", to: "1950-09-30" }]
+    basis: "Daejeon and Jeonju were entered on 28 September, and Namwon the same day. Nonsan, Jeongeup and Iri were reached on 29 September, and Gunsan fell on 30 September. Seoul was cleared on 28 September, or on the 29th in the North Korean history. Hills 348 and 292 were taken on 26 September, and no claim has them lost. On the coast Samcheok was secured on 29 September and the South Korean 3rd Division was at Gangneung that afternoon. Appleman has it five miles below the parallel on 30 September at one place and its patrols over the line at another: the edge is drawn at the parallel, and the ground the patrols crossed is not. Gwangju, Mokpo and the rest of the south-west are inferred from the collapse of northern resistance in the south. In the centre the edge is inferred: the 6th Division was only coming near Wonju on this day, prisoners were killed at Yangpyeong up to 30 September, Uijeongbu was entered on 3 October and Kaesong on 7 October, and the 6th Division crossed the parallel near Chuncheon on 6 October. The men who hid in the Jiri mountains are not drawn."
+    claims: ["020.70", "020.74", "020.75", "020.95", "020.96", "020.97", "030.14", "030.40", "030.41", "030.66", "030.72", "030.79", "030.80", "030.81", "030.84", "030.86", "030.89", "040.18", "040.27", "040.33"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-10-09
+    family: south-korea
+    land: "All of Korea south of the 38th parallel but the land west of the Yesong with Paekchon and Ongjin: with Seoul, Uijeongbu, Wonju, Yangpyeong, Chuncheon, Kaesong, Goyang and Namyangju. North of the parallel Hwacheon, a first hold on the far bank of the Yesong at the bridge, and the east coast by Yangyang, Tongchon and Kojo to the south edge of Wonsan, with the road by which the Capital Division came. The islands of Geoje, Jeju and Ulleungdo. Not in it: Wonsan, Cheorwon, Kumchon, Paekchon and Haeju."
+    years: "9 October 1950"
+    stands: [{ from: "1950-10-09", to: "1950-10-09" }]
+    basis: "The evening of 9 October. The 7th Marines entered Uijeongbu on 3 October. Kaesong was entered on 7 October, and the 7th and 8th Cavalry held the ground round it by the evening of 8 October. The attack over the parallel began on 9 October. The first troops crossed the Yesong bridge at 15:00, and the 5th Cavalry reached the parallel in the evening without crossing. Hwacheon was entered on 8 October. The two South Korean divisions had their posts at Yangyang on 2 October and stood at the south edge of Wonsan on 9 October; Tongchon and Kojo, on that coast, are inferred with them. That Wonju was southern is inferred: a South Korean headquarters was there on the night of 1 to 2 October, when northern troops broke in on their way north. Chuncheon and Yangpyeong are inferred from Hwacheon, and the front between Kaesong, Hwacheon and the coast is inferred. Paekchon was taken on 10 October and Cheorwon the same day; that Ongjin was still northern is inferred from them and from Haeju, taken on 17 October."
+    claims: ["030.91", "040.1", "040.11", "040.18", "040.19", "040.20", "040.27", "040.33", "040.34", "040.36", "040.41", "040.44", "040.45", "040.87"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-11
+    family: south-korea
+    land: "As south-korea-1950-10-09, with Wonsan, its airfield on the Kalma peninsula and the ground to one mile north of the city; with Cheorwon; with Paekchon and the high ground north of it; with the road from Kaesong toward Kumchon as far as the 8th Cavalry had come; with the ground north-east of Kaesong to the foot of the ridge of Hills 179, 175 and 174; and with the north bank of the Imjin at Gorangpo. Not in it: that ridge, Kumchon, Hanpo-ri, Sibyon-ni, Haeju and Ongjin."
+    years: "11 October 1950"
+    stands: [{ from: "1950-10-11", to: "1950-10-11" }]
+    basis: "The evening of 11 October. Wonsan was entered on 10 October and secured on 11 October, in Appleman; the North Korean history has its defence go on to the 14th. Cheorwon was reached on 10 October, and Paekchon was seized that afternoon. The 5th Cavalry was stopped at the ridge, which it took on 12 October, and the 8th Cavalry was halfway to Kumchon when it was stopped on 12 October: how far it was on 11 October is inferred. The South Korean 1st Division crossed at Gorangpo at dawn. The ground between Cheorwon and Wonsan is inferred from the two."
+    claims: ["040.2", "040.3", "040.6", "040.19", "040.40", "040.44", "040.45", "040.46", "040.47", "040.48", "040.51", "040.87"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-13
+    family: south-korea
+    land: "As south-korea-1950-10-11, with the ridge of Hills 179, 175 and 174, the road from Kaesong to halfway to Kumchon, the country from the ridge to near Kumchon in the east, Sibyon-ni, and Hanpo-ri with its bridges and the road from Paekchon to it. Not in it: Kumchon and the road for some miles south of it, Namchonjom, Haeju and Ongjin."
+    years: "13 October 1950"
+    stands: [{ from: "1950-10-13", to: "1950-10-13" }]
+    basis: "The day before Kumchon fell. The 7th Cavalry took the bridges at Hanpo-ri on the morning of 12 October, the 5th Cavalry took the ridge that afternoon and came on the town from the east on 13 October, and the 8th Cavalry was still held south of it. The South Korean 1st Division entered Sibyon-ni on 13 October. The 5th Cavalry attacked the town at midnight, and its fall is left to 14 October, the day Appleman gives. The pocket round Kumchon is so northern ground; its outline, and the width of the road to Hanpo-ri, are inferred. That men of the northern 43rd Division, cut off below Paekchon, struck the road behind is not drawn."
+    claims: ["040.44", "040.46", "040.47", "040.48", "040.51", "040.52", "040.54", "040.56", "040.57", "040.58", "040.81", "040.87"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-17
+    family: south-korea
+    land: "All of Korea south of a line from the west coast by Sinchon, Sariwon and Hwangju to north of Wonsan, and the east coast to Hamhung and Hungnam: with Haeju, Ongjin, Paekchon, Kumchon, Hanpo-ri, Namchonjom, Sibyon-ni, Chaeryong, Cheorwon, Hwacheon, Majon-ni and Wonsan. The islands of Geoje, Jeju and Ulleungdo. Not in it: Hukkyo-ri and Pyongyang."
+    years: "17 October 1950"
+    stands: [{ from: "1950-10-17", to: "1950-10-17" }]
+    basis: "The evening of 17 October. Kumchon fell on 14 October and Namchonjom on 15 October. Sariwon, Hwangju, Haeju, Hamhung and Hungnam were all taken or reached on 17 October. Yea has the Americans enter Sinchon on 17 October and Han on 19 October: the zone follows the first. Neither army had full control of the area of Sinchon, where armed youths had risen against the North some days before. Chaeryong is inferred from Sinchon and Sariwon, and Ongjin from Haeju. Majon-ni and the line across the middle of the country from Hwangju to Wonsan and on to Hamhung are inferred from the towns at both ends."
+    claims: ["040.3", "040.19", "040.58", "040.63", "040.64", "040.68", "040.81", "040.82", "040.86", "040.87", "040.88", "040.91"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-19
+    family: south-korea
+    land: "As south-korea-1950-10-17, with Hukkyo-ri, Kojo-dong, the country south-east of Pyongyang, and the city of Pyongyang on both banks of the Taedong with Kim Il Sung University. Not in it: the government centre of Pyongyang, Yongyu, Sukchon and Sunchon."
+    years: "19 October 1950"
+    stands: [{ from: "1950-10-19", to: "1950-10-19" }]
+    basis: "The dark of 19 October. The Americans found the positions at Hukkyo-ri abandoned that morning. American and South Korean troops entered Pyongyang during the day, and most of the South Korean 1st Division was in the main city north of the river by dark, in Appleman; the 8th Regiment of the South Korean 7th Division held the university by 17:00. Veterans put that regiment there on the evening of 18 October, which the zone does not follow. The government centre was taken only on the morning of 20 October, when the city was reported secured. The line east of the city is inferred."
+    claims: ["040.91", "040.92", "040.93", "040.94", "040.95", "040.97", "040.98", "040.99", "040.100"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-20
+    family: south-korea
+    land: "As south-korea-1950-10-19, with all of Pyongyang, and with Sunchon and the country between it and the land south-east of it. Apart from it, Sukchon with the road and the railway to two miles south of the town. Not in it: Yongyu, Opa-ri, Myongucham with the tunnel, and the Chongchon."
+    years: "20 October 1950"
+    stands: [{ from: "1950-10-20", to: "1950-10-20" }]
+    basis: "The evening of 20 October. Pyongyang was reported secured at 10:00. The airborne troops cleared Sukchon and blocked the road and railway two miles south of it by 17:00. At Sunchon they met troops of the South Korean 6th Division, who had come from the south-east, so the town is joined to the land behind by inference, and Sukchon is drawn as an island. Yongyu and Opa-ri lay between the airborne troops and Pyongyang, and the northern 239th Regiment held the hills there. Northern guards shot prisoners at the tunnel near Myongucham that day, in Appleman, and it is inferred as northern until it was reached on 21 October."
+    claims: ["040.100", "040.104", "040.108", "040.109", "040.115", "040.116", "040.117", "040.123"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-21
+    family: south-korea
+    land: "As south-korea-1950-10-20, with the road from Sukchon to Yongyu, the town and Hill 163 just north of it, Hill 281 by the railway, Myongucham with the tunnel, and the road from Pyongyang to the high ground south of Yongyu, with that ground. Not in it: Opa-ri, the hills east of Yongyu, and the strip between the town and the high ground south of it."
+    years: "21 October 1950"
+    stands: [{ from: "1950-10-21", to: "1950-10-21" }]
+    basis: "The evening of 21 October, before the northern regiment tried to break out about midnight. An American company went on into Yongyu and to Hill 163; another fell back from Opa-ri to Hill 281. The British brigade halted for the night near Yongyu, within hearing of the fight, in Appleman. In Kelly its Argylls met part of the northern 239th Regiment on the hills outside the town, and held the high ground south of it by nightfall: the zone follows Kelly, and Appleman leaves this fight out. The northern troops that an American company met had withdrawn to high ground south and east of the town, and no source says whether the ground to the south is the same. So their pocket is drawn on the hills east of the town and toward Opa-ri, and its outline is inferred. Since two Argyll companies went into the town only at first light on 22 October, the strip between them and the town is inferred as not yet southern. General Allen reached the tunnel at 15:00, in Appleman; that the ground round it was held is inferred."
+    claims: ["040.108", "040.117", "040.123", "040.125", "040.126", "040.128", "040.129", "040.130"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1950-10-25
+    family: south-korea
+    land: "All of Korea south of a line from the west coast at the Chongchon to Hungnam, with Pyongyang, Yongyu, Opa-ri, Sukchon, Sunchon, Anju, Kunu-ri, Hamhung, Hungnam, Wonsan, Majon-ni, Kojo, Tongchon, Cheorwon, and Hwacheon with its dam; beyond the Chongchon Pakchon, Kujin and a first hold on the west bank of the Taeryong; the valley of the Chongchon to Huichon, Onjong, and the road north from Onjong to Kojang; the coast for some way north-east of Hungnam. The islands of Geoje, Jeju and Ulleungdo. Not in it: Chongju, Chosan, Iwon and Songjin."
+    years: "25 October 1950"
+    stands: [{ from: "1950-10-25", to: "1950-10-25" }]
+    basis: "The evening of 25 October. The northern regiment at Yongyu was destroyed on 22 October. The Australians came from the Chongchon to Kujin, and two companies dug in 400 metres beyond the Taeryong; Pakchon was cleared that day. The South Korean 6th Division reached Huichon on the night of 23 October, and its 7th Regiment went through Onjong in the night of 24 to 25 October and took Kojang at the end of the day. The North Korean history has Onjong lost by nightfall on 25 October; the zone follows Appleman, who has it attacked at 03:30 on 26 October. A northern force had scattered the guards of the Hwacheon dam on 22 October, and South Korean police were back in the town and at the dam on 25 October. Anju and Kunu-ri, by the Chongchon, the line from Huichon to Hamhung, and the coast north-east of Hungnam, short of Songjin, are inferred."
+    claims: ["040.88", "040.137", "050.3", "050.4", "050.5", "050.16", "050.17", "050.23", "050.24", "050.42", "050.43", "050.45", "050.83", "050.88"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1950-10-26
+    family: south-korea
+    land: "As south-korea-1950-10-25, less Onjong; with more ground on the west bank of the Taeryong; and with the road from Kojang to Chosan on the Yalu. Kojang, Chosan and the road between them stand apart from the rest. Not in it: Onjong, Chongju, Iwon and Songjin."
+    years: "26 October 1950"
+    stands: [{ from: "1950-10-26", to: "1950-10-26" }]
+    basis: "Troops of the South Korean 7th Regiment entered Chosan on 26 October and left a small party there, and the main body went back to Kojang. The Chinese attacked Onjong at 03:30 that day and drove the South Korean 2nd Regiment out, which cut off the 7th Regiment to the north: so its road is drawn as an island, whose width is inferred. In the west the rest of the Australian battalion, the Argylls and the Middlesex crossed the Taeryong; how far they came that day is inferred. Huichon is inferred as still southern, since the North Korean history has it lost on 29 October and Appleman gives no day."
+    claims: ["050.11", "050.16", "050.17", "050.18", "050.19", "050.22", "050.23", "050.114"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1950-10-27
+    family: south-korea
+    land: "As south-korea-1950-10-26, less Chosan and the road to it from Kojang, and less Tongchon with the ground close round it; with the ground to about three miles west of the Taeryong. Kojang stands apart from the rest. Kojo, Wonsan and Majon-ni are in it. Not in it: Tongchon, Onjong, Chongju, Iwon and Songjin."
+    years: "27 October 1950"
+    stands: [{ from: "1950-10-27", to: "1950-10-27" }]
+    basis: "The Middlesex fought three miles west of the Taeryong on 27 October. The South Korean 7th Regiment was ordered south on the evening of 26 October, and no claim gives the day its small party left Chosan: that the town was no longer held on 27 October is inferred, and that the regiment was still at Kojang is inferred too, from the roadblock it met about twenty miles south of it on 29 October. At Kojo the northern attack began about 22:00 and overran some of the marines' positions for the night, with no ground kept. The South Koreans had left that afternoon and the marines held the hills round the town, so Kojo is southern. Montross and Canzona think that the attackers had their command post in Tongchon, and no claim has southern troops in the town on this day, so it is left out. The outline of the ground round it is inferred."
+    claims: ["050.12", "050.22", "050.23", "050.24", "050.29", "050.30", "050.31", "050.33", "050.35"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1950-10-28
+    family: south-korea
+    land: "As south-korea-1950-10-27, with the coast north-east of Hungnam by Iwon to Songjin. Majon-ni, the road from it to Wonsan, Hwacheon with its dam, and Kojo are in it. Not in it: Tongchon, Onjong, Chongju and Kilchu."
+    years: "28 October 1950"
+    stands: [{ from: "1950-10-28", to: "1950-10-28" }]
+    basis: "The South Korean Capital Division took Songjin on 28 October. The coast behind it, with Iwon, is inferred from this and from the landing there without a fight the next day. The marines took over Majon-ni from South Korean troops at 16:00, so the village was southern before and after. Northern troops held the upper valley of the Imjin near Majon-ni and struck at the road to Wonsan, and no claim gives the outline of their ground, so it is not drawn. At Kojo the northern troops had gone into the hills before noon. Tongchon, where their command post was thought to be, was struck from the air and the sea that day, and is left out as on the day before. The west, and Kojang, are inferred as on the day before."
+    claims: ["050.24", "050.31", "050.35", "050.39", "050.43", "050.45", "050.46", "050.48", "050.61", "050.88"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1950-10-29
+    family: south-korea
+    land: "As south-korea-1950-10-28, less Kojang, and less Huichon with the upper valley of the Chongchon; with the ground from the Taeryong to the ridges on the east bank of the Talchon before Chongju, with the ground from Pakchon north to Taechon and the town itself, and with the road from Iwon by Cho-ri to a point short of Pungsan. Not in it: Tongchon, Chongju, Onjong, Huichon, Pungsan and Kilchu."
+    years: "29 October 1950"
+    stands: [{ from: "1950-10-29", to: "1950-10-29" }]
+    basis: "The evening of 29 October. The Australians took the ridges on both sides of the road before Chongju that afternoon and held them in the night; the Argylls entered the town on 30 October. The 17th Infantry landed at Iwon without a fight. Its 1st Battalion moved 50 miles inland to Cho-ri the same day. A regiment of the South Korean Capital Division had approached Pungsan on 28 October, and a battalion of the 17th Infantry reached the town on 31 October on the road the South Koreans had cleared: so the road is held to a point short of the town, and where that point lay is inferred. The American 5th Regimental Combat Team had crossed the Taeryong above Pakchon on 28 October, fought a heavy battle on the 29th and then entered Taechon. Appleman gives no day for the entry: that the town was held on the evening of the 29th is inferred. The South Korean 7th Regiment ran into a roadblock about twenty miles south of Kojang on 29 October, so Kojang is inferred as left. The North Korean history has Huichon lost on 29 October. Appleman gives no day, and has the two regiments sent out from it heavily defeated that day: the zone follows the first. How far down the valley the edge lay that evening is inferred."
+    claims: ["050.24", "050.61", "050.62", "050.74", "050.76", "050.77", "050.81", "050.88", "050.114", "050.124", "050.125", "050.126"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1950-11-12
+    family: south-korea
+    land: "All of Korea south of a line from the west coast along the Chongchon by Anju, Kunu-ri and Tokchon to north of Hamhung, but for two pockets behind the front: with Pyongyang, Sukchon, Sunchon, Wonsan, Majon-ni, Kojo, Tongchon, Pyonggang, Ichon, Kumhwa, Yonchon, Chuncheon, Hamhung and Hungnam. Beyond the Chongchon a shallow bridgehead north of Anju, to the first hills on the road to Pakchon and to just north of the river north-east of Anju. In the north-east Iwon, the road by Pungsan to the south bank of the Ungi, and the coast by Songjin and Kilchu to the south bank of the Orang. The islands of Geoje, Jeju and Ulleungdo. Not in it: the pocket of Cheorwon, the pocket of Hwacheon with its dam and Yanggu, Chongju, Chonggo-dong, Taechon, Pakchon, Kujin, Huichon, Onjong, Chosan, Kapsan, Hyesanjin, and the north bank of the Orang."
+    years: "12 November 1950"
+    stands: [{ from: "1950-11-12", to: "1950-11-12" }]
+    basis: "In the west the Americans were ordered back from Chonggo-dong toward the Chongchon on 1 November. Chongju was given up in the retreat of the first days of November, and Huichon on 29 October, in the North Korean history. The army kept a bridgehead north of the river. On 5 November the British brigade gave up Pakchon for the first hills across its road, 4,000 to 6,000 yards north of the Chongchon, and the American 19th Infantry had stood just north of the river, north-east of Anju, since 3 November. The Chinese drew away on 6 November, and the army made limited attacks on 7 November and short advances later. No source draws the line of 12 November or gives the day Pakchon was taken back: the bridgehead is drawn as it was on 5 November by inference, with Pakchon and Kujin outside it. The North Korean history has its enemies driven south of the river by 5 November, which the zone does not follow. A Chinese attack on Kunu-ri was thrown back on 4 November, and Tokchon is inferred from the attack on the right of the army there on 25 November. In the north-east Pungsan was reached on 31 October, the 17th Infantry went on to the Ungi after 4 November and crossed it on 14 and 15 November, and Kilchu was taken on 5 November. On 12 November the northern troops forced the 18th Regiment back south of the Orang. The marines and South Korean marines threw back the last attack on Majon-ni that morning. Who held the towns of the centre is disputed, and no source says who held Cheorwon on this day. The North Korean history has its troops behind the front take Pyonggang, Ichon, Cheorwon, Kumhwa, Hwacheon and Yanggu by 11 November. The zone gives the north those of them where a second account points the same way. At Cheorwon Appleman has an attack drive the South Korean police away on 9 November, and no claim has the town won back by this day. Hwacheon and Yanggu were attacked before Chuncheon, which was attacked on 14 November, in a Gangwon newspaper; Appleman has South Korean battalions in action round Hwacheon all month and tells of no fall. So both pockets are inferred, with their outlines and the dam. Pyonggang is southern after Appleman, who has the northern regiment draw off from round it in the night of 11 to 12 November, and Ichon too, where he has a South Korean battalion on 11 November. Yonchon was retaken on 11 November. Kumhwa, which the North's history alone names, and Chuncheon, attacked two days later, are inferred as southern."
+    claims: ["050.24", "050.43", "050.44", "050.57", "050.62", "050.63", "050.65", "050.81", "050.85", "050.87", "050.88", "050.89", "050.91", "050.92", "050.104", "050.106", "050.107", "050.108", "050.109", "050.110", "050.114", "050.115", "050.116", "050.117", "050.118", "050.119", "050.120"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1950-11-25
+    family: south-korea
+    land: "As south-korea-1950-11-12, less Chuncheon, which is in one pocket with Hwacheon and Yanggu; in the west with the ground beyond the Chongchon to a line from the coast by Chongju to three miles short of Taechon, short of Unsan, and across the valley of the Chongchon twenty miles north of Kunu-ri, with Pakchon and Kujin; with the north bank of the Ungi, Kapsan and the road to Hyesanjin on the Yalu; and with the coast from the Orang by Nanam to the southern outskirts of Chongjin, the airfield on its western edge, and the ground round the city to a point five miles north of it. Not in it: the city of Chongjin, Hoeryong, Chosan, Taechon, Unsan, Huichon, Onjong, and the pockets of Cheorwon and of Hwacheon, Yanggu and Chuncheon."
+    years: "25 November 1950"
+    stands: [{ from: "1950-11-25", to: "1950-11-25" }]
+    basis: "The evening of 25 November. The 17th Infantry took Kapsan on 19 November and held Hyesanjin and the bank of the Yalu on 21 November. The South Korean Capital Division crossed the Orang on 20 November and went round Chongjin on 25 November: one regiment stood five miles north of the city, one on the airfield and one on the southern outskirts. The city fell the next day, so it is left out. Nanam, by the city, is inferred with the ground south of it. Field has the division near the outskirts on 30 November and does not say that the city had fallen; the zone follows Appleman. In the west strong Chinese forces struck along the valley of the Chongchon after dark. The line there is the one at dark, before the attack. The American 21st Infantry entered Chongju, which was empty, in mid-afternoon, in Mossman; the North Korean history has its own units take the town that day, which the zone does not follow. The South Korean 1st Division was three miles short of Taechon, the American 25th Division within a day's advance of Unsan, and the American 2nd Division across the valley twenty miles north of Kunu-ri. Pakchon and Kujin lie behind this line, and that they were southern is inferred; the line between these places, and east to Tokchon, is inferred. Behind the front Cheorwon fell to the north on 23 November, in the North Korean history. Appleman has the North Koreans hold Chuncheon at one time. A Gangwon newspaper has it attacked on 14 November, its people flee on the 18th and the town won back on 2 December: that it was northern on this day is inferred, and so is the same of Hwacheon and Yanggu, which no claim has won back. Pyonggang was cleared of northern troops on 14 November. The outlines of the pockets are inferred."
+    claims: ["050.44", "050.65", "050.66", "050.67", "050.91", "050.97", "050.99", "050.100", "050.101", "050.102", "050.104", "050.111", "050.112", "050.113", "050.114", "050.116", "050.117", "050.118"]
+    reconstruction: true
+    sections: ["050"]
+notes: "The box holds all of Korea with the Yalu and the Tumen, and room in the north for a phone held upright on the pages of Chosan, Hyesanjin and Chongjin. Tokyo, Washington and Wake Island are named in the text and marked on no page, so they stay out. Two sides hold land. The north is one outline, all of Korea, and the south with its allies lies over it in stages, so the front is one line on every page and no land is bare. The Americans, the British and the Australians hold ground beside the South Koreans with no border between them, so they are families for routes, units and markers alone. China has a family for the same use and no zone: no claim outlines its ground, and the rules keep its army unseen until the sources have it seen. What the Chinese took at Onjong, at Huichon and beyond the Chongchon lies in the northern zone. The towns that North Korean troops took behind the front in November are pockets of it in the stages of 12 and 25 November, where a second account supports the North's history. A stage stands on the days that a page or a phase opens on. The days between two stages have none, since the front moved on them and no page opens on them. A page that tells many days shows the front of its opening day, and its routes tell the rest. Two stages stand on 15 September: the page of the landing, its morning phase and the page of Jangsa take south-korea-1950-09-15, and the evening phase takes south-korea-1950-09-15-evening. The phases of Seoul take the stages of 25, 26 and 27 September, and those of Kumchon the stages of 9, 11 and 13 October. The 38th parallel is a line of latitude, and not the border between the two Koreas of today, which the map engine draws: it needs a line of its own. The colours of the two Koreas are those of korea-pusan-perimeter, the story before this one, whose design asks the later stories of the war to keep them; korea-invasion-1950 and korea-road-to-war have other colours for them. The United States and Britain keep the colours of the other stories, Australia that of ww1-west-1918, and China that of korea-road-to-war. No folder of content/shared/zones covers Korea. No tally: the story counts nothing page by page."
+read:
+  "010": "7ea39e6ff3784519d1f1800ec871f71aed6e29fb076897ad4fb42fe42e29e42f"
+  "020": "3465cbabd7884fb6bc10f2a55f2c24e68145273db635aac490cfc0ec35cfd23d"
+  "030": "6349c94a3d554ab46711fa356b588442e861283fde6a94934ed65945f43169e6"
+  "040": "02e28b01791c8b08673670445258a504b09cf05e7dc060b3a048b19128ba674a"
+  "050": "9b760ce639e6977326607052e733bc72e5a466d4e745ab20b6b9ff90c7105067"

@@ -1,0 +1,18 @@
+lnglat: [127.44, 39.155]
+name: "Battle of Wonsan"
+date: "10 and 11 October 1950"
+result: "South Korean victory"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [wonsan-south-korean-troops]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "South Korean I Corps"
+    color: south-korea
+    commanders: ["Kim Paik-il", "Song Yo-chan"]
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    strength: "At least 20,000 men with 12 tanks, re-formed round the city*"

@@ -1,0 +1,368 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+# "Appleman" is govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt under .references/,
+# and "Pittman" is archive.org-download-DTIC-ADA149118-DTIC-ADA149118-djvu.txt.txt.
+wonsan-taken:
+  bbox: [126.6, 37.1, 129.0, 39.5]
+  zones: [north-korea-1950, south-korea-1950-10-09]
+  routes:
+    - id: south-korean-3rd-division-1950-wonsan
+      family: south-korea
+      stations: ["Yangyang", "Tongchon", "Kojo", "Wonsan"]
+      passage: "Appleman, ch. XXIX, the crossing of the parallel on the coast (2 to 9 October 1950); claims 030.91, 040.1, 040.11"
+      basis: reconstruction
+      why: "Appleman has the division's post at Yangyang on 2 October and the bulk of it before Wonsan by the coastal road on 9 October. The official North Korean history has the enemy on the east coast take Tongchon on 5 October. Kojo is the next town of that road, and no source read names it as a station."
+    - id: south-korean-capital-division-1950-wonsan
+      family: south-korea
+      stations: ["the Iron Triangle road south of Wonsan", "Wonsan"]
+      passage: "Appleman, ch. XXIX, the last pages on the South Korean advance (9 October 1950); claims 040.1, 040.10"
+      basis: reconstruction
+      why: "Appleman has the division on the road from the Iron Triangle, south of the city, on 9 October. He has it follow the 3rd Division up the coast and send units inland, and does not say where it left the coast, so the line shows its last stretch alone."
+    - id: south-korean-6th-division-1950-hwacheon
+      family: south-korea
+      stations: ["Chuncheon", "Hwacheon"]
+      passage: "Appleman, ch. XXIX, the crossing in central Korea (6 to 8 October 1950); claim 040.18"
+      basis: reconstruction
+      why: "Appleman gives both ends: the division crossed the parallel from near Chuncheon on 6 October and entered Hwacheon on 8 October. The line between follows the valley road by inference."
+  markers:
+    wonsan-october:
+      name: Wonsan
+      what: "the chief port of the east coast. Still northern on 9 October, with two South Korean divisions at its south edge. It waits under the battle card"
+      note: "South Korean troops enter on 10 October 1950"
+      holder: north-korea
+      basis: sourced
+    wonsan-airfield-october:
+      name: Wonsan airfield
+      what: "the airfield on the Kalma peninsula, east of the city; northern on 9 October"
+      note: "Reached on the afternoon of 10 October 1950"
+      holder: north-korea
+      basis: sourced
+    hwacheon-october:
+      name: Hwacheon
+      what: "the town north of the 38th parallel that the South Korean 6th Division entered on 8 October"
+      note: "Taken by the South Koreans, 8 October 1950"
+      holder: south-korea
+      basis: sourced
+    wonju-october:
+      name: Wonju
+      what: "the town far behind the front where a bypassed North Korean force broke in and killed civilians. Southern on this day"
+      note: "North Koreans break in, night of 1 October 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Yowangsan: "the hill west of Wonsan, inside the city at this scale; the marker of Wonsan stands for it"
+    Kojo: "a station of the coastal road; nothing of this page happens there"
+    Cheorwon: "it falls on 10 October and gets one sentence; it would crowd the centre"
+    the Iron Triangle: "it only names the road by which the Capital Division came"
+    Tanchon: "where the destroyer Brush hit a mine, far north of the frame"
+    Yeongdeok: "where two ships were mined, south of the frame"
+    Changjon: "where the destroyer Mansfield was mined; the five ships get one sentence and no marker"
+    the Kalma peninsula: "the marker of the airfield stands on it"
+    Korea: "the whole country, named in passing"
+    Mokpo: "where YMS 504 was mined, in the far south-west, outside the frame"
+kumchon-pocket:
+  bbox: [125.9, 37.5, 127.3, 38.5]
+  zones: [north-korea-1950, south-korea-1950-10-09]
+  routes:
+    - id: 7th-marines-1950-uijeongbu
+      family: usa
+      stations: ["Seoul", "Uijeongbu"]
+      passage: "Montross and Canzona, The Inchon-Seoul Operation, ch. XIV; Appleman, ch. XXVI (1 to 3 October 1950); claims 040.27, 040.28"
+      basis: sourced
+  markers:
+    kumchon:
+      name: Kumchon
+      what: "the town on the main road to Pyongyang, held by the North Korean 19th and 27th Divisions. Phase pages may show it on other days, so it has no note"
+      holder: north-korea
+      basis: sourced
+    kaesong-october:
+      name: Kaesong
+      what: "the town just south of the 38th parallel where the American 1st Cavalry Division stands. No note: phase pages may share it"
+      holder: south-korea
+      basis: sourced
+    paekchon:
+      name: Paekchon
+      what: "the town west of the Yesong through which the left arm is to go; northern until 10 October. No note: phase pages may share it"
+      holder: north-korea
+      basis: sourced
+    hanpo-ri:
+      name: Hanpo-ri
+      what: "six miles north of Kumchon, where the main road crosses the Yesong: the place the 7th Cavalry is to block. No note: phase pages may share it"
+      holder: north-korea
+      basis: sourced
+    yesong-bridge:
+      name: Yesong bridge
+      what: "the damaged road and railway bridge between Kaesong and Paekchon. Each side stands at one end, and Americans cross it that afternoon. No note: phase pages may share it"
+      holder: contested
+      basis: sourced
+    uijeongbu-october:
+      name: Uijeongbu
+      what: "the town north of Seoul where the 1st Marine Division ended its campaign on 3 October"
+      note: "The 7th Marines enter, 3 October 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Seoul: "the start of the marines' route, known from the section before; it would be the eighth icon"
+    the 38th parallel: "a line of its own on the map, and no place for an icon"
+    the Yesong: "the river the map draws; the marker of its bridge stands on it"
+    Pyongyang: "where the main road leads; north of the frame"
+    Inchon: "it only names the campaign that ended"
+    Namchonjom: "the north end of the country the two divisions hold; the page of Pyongyang tells its fall"
+    Haeju: "it only says where a second account puts the force beyond the Yesong"
+killings-of-october:
+  bbox: [124.9, 37.4, 128.1, 40.2]
+  zones: [north-korea-1950, south-korea-1950-10-17]
+  routes: []
+  markers:
+    sinchon:
+      name: Sinchon
+      what: "the place in Hwanghae where a great number of civilians were killed. American troops enter on this day, in Yea"
+      note: "Civilians are killed here, October to December 1950"
+      holder: contested
+      basis: sourced
+    goyang-mine:
+      name: Geumjeong mine
+      what: "the mine shaft at Goyang where South Korean police shot people and let them fall in"
+      note: "Police shoot at least 153 people, October 1950"
+      holder: south-korea
+      basis: sourced
+    namyangju:
+      name: Namyangju
+      what: "the district east of Seoul where police and local security men killed families; the cases are those of the township of Jinjeop"
+      note: "Over 460 people are killed by December 1950, by estimate"
+      holder: south-korea
+      basis: sourced
+    haeju-prison:
+      name: Haeju
+      what: "the prison whose political prisoners were killed on six dates to 17 October. The town is taken that afternoon"
+      note: "Prisoners are killed, 26 September to 17 October 1950"
+      holder: contested
+      basis: sourced
+    hamhung-prison:
+      name: Hamhung
+      what: "the prison whose political prisoners were killed on 15 and 16 October. South Korean troops take the town on 17 October"
+      note: "About 365 prisoners are killed, 15 to 16 October 1950"
+      holder: contested
+      basis: sourced
+    pyongyang-prison:
+      name: Pyongyang
+      what: "the prison whose prisoners were killed on 16 October, in shelters at the airfield. Northern on this day"
+      note: "About 400 prisoners are killed, 16 October 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Hwanghae Province: "the province of Sinchon and Haeju, whose markers stand in it"
+    Goyang: "its marker has the name of the mine"
+    Korea: "the whole country, named in passing"
+    Wonsan: "its prisoners are told on the first page of the section"
+    Chaeryong: "beside Sinchon, whose marker stands for the rising in both"
+    Mount Kuwol: "where the men who took the police station came from, close to Sinchon"
+    Seoul: "it only says where Goyang and Namyangju lie"
+    the Taedong: "the river the map draws; the killings by it are told with Pyongyang"
+pyongyang-taken:
+  bbox: [125.0, 38.15, 128.1, 40.15]
+  zones: [north-korea-1950, south-korea-1950-10-19]
+  routes:
+    - id: 7th-cavalry-1950-hukkyo-ri
+      family: usa
+      stations: ["Hanpo-ri", "Namchonjom", "Hwangju", "Hukkyo-ri"]
+      passage: "Appleman, ch. XXXI, Sariwon Scramble and Into P'yongyang (15 to 18 October 1950); claims 040.81, 040.86, 040.91"
+      basis: reconstruction
+      why: "Appleman gives each station with its day. Between Namchonjom and Hwangju the regiment left the main road for a track through the hills by way of Sohung, which keeps east of Sariwon; the line of the track is inferred."
+    - id: 5th-cavalry-1950-pyongyang
+      family: usa
+      stations: ["Hwangju", "Hukkyo-ri", "Pyongyang"]
+      passage: "Appleman, ch. XXXI, Into P'yongyang (19 October 1950); claim 040.94"
+      basis: sourced
+    - id: 27th-brigade-1950-sariwon
+      family: britain
+      stations: ["Namchonjom", "Sariwon"]
+      passage: "Appleman, ch. XXXI, Sariwon Scramble (16 and 17 October 1950); claim 040.82"
+      basis: reconstruction
+      why: "Appleman has the brigade on the road up to Namchonjom on 16 October and has it pass through the 7th Cavalry at Sohung and follow the main highway to Sariwon on 17 October. The line follows the highway."
+    - id: south-korean-1st-division-1950-pyongyang
+      family: south-korea
+      stations: ["Sibyon-ni", "Kojo-dong", "Pyongyang"]
+      passage: "Appleman, ch. XXXI, Sariwon Scramble and Into P'yongyang (13 to 19 October 1950); the article of the South Korean Institute for Military History, korea.kr; claims 040.51, 040.92, 040.93"
+      basis: reconstruction
+      why: "Both sources bring the division from Sibyon-ni by Suan to the south-east of the city. Kojo-dong lies six miles from Pyongyang on that road. The line between the stations is inferred. It ends south of the Taedong: the regiment that crossed by the ford is told in the text."
+    - id: south-korean-capital-division-1950-hamhung
+      family: south-korea
+      stations: ["Wonsan", "Hamhung", "Hungnam"]
+      passage: "Appleman, ch. XXIX, the week after the capture of Wonsan (to 17 October 1950); claim 040.88"
+      basis: reconstruction
+      why: "Appleman has the division move north up the coast from Wonsan and secure Hamhung and its port on 17 October. The coast road is inferred, and so is the order of the two towns."
+  markers:
+    pyongyang-october:
+      name: Pyongyang
+      what: "the North Korean capital, on both banks of the Taedong. Entered on 19 October, with its government centre still northern at dark. It waits under the battle card"
+      note: "Entered on 19 October 1950, secured the next morning"
+      holder: contested
+      basis: sourced
+    sariwon:
+      name: Sariwon
+      what: "the town on the main road that the Argylls entered; the Australians blocked the road north of it"
+      note: "The Argylls enter on 17 October 1950"
+      holder: south-korea
+      basis: sourced
+    hwangju:
+      name: Hwangju
+      what: "the town on the main road north of Sariwon, reached by the American 7th Cavalry on 17 October"
+      note: "The 7th Cavalry arrives on 17 October 1950"
+      holder: south-korea
+      basis: sourced
+    hamhung-october:
+      name: Hamhung
+      what: "the town in the east that the South Korean Capital Division took on 17 October"
+      note: "Taken by the South Koreans, 17 October 1950"
+      holder: south-korea
+      basis: sourced
+    hungnam-october:
+      name: Hungnam
+      what: "the port of Hamhung, taken with it"
+      note: "The port falls with Hamhung, 17 October 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Namchonjom: "taken on 15 October, in one sentence; the start of two routes"
+    Haeju: "taken on 17 October, in one sentence, and marked on the page before for its prison"
+    Hukkyo-ri: "where the 7th Cavalry is held on 18 October; the routes pass it"
+    Kojo-dong: "six miles from the city, under the icons of Pyongyang at this scale"
+    the Taedong: "the river the map draws"
+    the Mujin: "the small river at the south edge of Pyongyang, too small for this frame"
+    Kim Il Sung University: "inside Pyongyang, whose marker stands for it"
+    Sibyon-ni: "where the route of the South Korean 1st Division starts; the text only passes it"
+    Korea: "the whole country, named in passing"
+    Wake Island: "in the Pacific, outside the map"
+    Kanggye: "where the government went, by the South Korean account; north of the frame"
+sukchon-and-sunchon:
+  bbox: [124.0, 38.8, 127.0, 41.4]
+  zones: [north-korea-1950, south-korea-1950-10-20]
+  routes:
+    - id: 187th-airborne-1950-sukchon
+      family: usa
+      stations: ["Gimpo", "the west coast", "the drop zone south-east of Sukchon"]
+      passage: "Appleman, ch. XXXII, Airborne Attack: Sukch'on and Sunch'on (20 October 1950); Pittman, the flight and the drop; claims 040.104, 040.106"
+      basis: reconstruction
+      why: "Appleman has the planes leave Gimpo, gather over the mouth of the Han and turn north along the west coast. Pittman has them turn east for the drop zones at 13.55. How far off the coast they flew is inferred. The drop zone is south-east of the town, by Appleman. This is a flight and may cross the sea."
+    - id: 187th-airborne-1950-sunchon
+      family: usa
+      stations: ["Gimpo", "the west coast", "the drop zone south-west of Sunchon"]
+      passage: "Appleman, ch. XXXII, Airborne Attack: Sukch'on and Sunch'on (20 October 1950); claim 040.104"
+      basis: reconstruction
+      why: "The same flight, with the 2nd Battalion, which jumped two miles south-west of Sunchon at 14.20, by Appleman. That it took the same way up the coast is inferred."
+    - id: chinese-39th-and-40th-armies-1950-sinuiju
+      family: china
+      stations: ["Dandong", "Sinuiju"]
+      passage: "Appleman, ch. XXXIX, the first Chinese armies to cross the Yalu; claims 040.121, 040.122"
+      basis: sourced
+    - id: chinese-38th-and-42nd-armies-1950-manpojin
+      family: china
+      stations: ["Ji'an", "Manpojin"]
+      passage: "Appleman, ch. XXXIX, the first Chinese armies to cross the Yalu; claims 040.121, 040.122"
+      basis: sourced
+  markers:
+    sukchon:
+      name: Sukchon
+      what: "the town on the main road north, taken that afternoon. The drop zone, just south-east of it, is the end of the first flight"
+      note: "1,470 men jump first, about 14.00 on 20 October 1950"
+      holder: contested
+      basis: sourced
+    sunchon:
+      name: Sunchon
+      what: "the town on the eastern road, where the airborne troops meet the South Korean 6th Division. The drop zone, two miles south-west of it, is the end of the second flight"
+      note: "Airborne troops meet South Koreans, 20 October 1950"
+      holder: contested
+      basis: sourced
+    sunchon-tunnel:
+      name: Myongucham
+      what: "the railway tunnel north-west of Sunchon where the train of prisoners was hidden and its men shot; northern until it is reached on 21 October"
+      note: "Guards shoot American prisoners, 20 October 1950"
+      holder: north-korea
+      basis: sourced
+    yalu-crossing-october:
+      name: Sinuiju
+      what: "the western of the two crossings of the Yalu by the first Chinese divisions"
+      note: "Chinese divisions cross the Yalu, 19 October 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Pyongyang: "it only says how far south of the drop it lies; the page before marks it"
+    Manpojin: "the eastern crossing of the Yalu, shown by its route"
+    Dandong: "the Chinese bank across from Sinuiju, shown by its route"
+    Ji'an: "the Chinese bank across from Manpojin, shown by its route"
+    Kanggye: "where the government went, by the South Korean account; named in passing"
+    Seoul: "where the march of the prisoners began, far south of the frame"
+    the Yalu: "the river the map draws; Sinuiju and the two routes stand on it"
+    Gimpo: "the airfield the planes left, south of the frame"
+yongyu-apple-orchard:
+  bbox: [125.42, 39.17, 125.85, 39.46]
+  zones: [north-korea-1950, south-korea-1950-10-21]
+  routes:
+    - id: 187th-airborne-i-company-1950-opa-ri
+      family: usa
+      stations: ["the roadblock on the railway south of Sukchon", "Opa-ri", "Hill 281"]
+      passage: "Appleman, ch. XXXII, The Enemy Blocking Force Destroyed; Pittman, 21 October; claims 040.125, 040.126"
+      basis: sourced
+    - id: 187th-airborne-k-company-1950-yongyu
+      family: usa
+      stations: ["the roadblock on the road south of Sukchon", "Yongyu", "Hill 163"]
+      passage: "Appleman, ch. XXXII, The Enemy Blocking Force Destroyed; Pittman, 21 October; claims 040.125, 040.128"
+      basis: reconstruction
+      why: "Both authors have the company come down the road, go on into Yongyu and take its position on the hill just north of the town. Hill 163 is so drawn as a step back from the town."
+    - id: 239th-regiment-1950-break-out
+      family: north-korea
+      stations: ["the hills east of Yongyu", "Yongyu", "the road south of Sukchon"]
+      passage: "Appleman, ch. XXXII, The Enemy Blocking Force Destroyed; Pittman, 22 October; claims 040.128, 040.129"
+      basis: reconstruction
+      why: "Appleman has the regiment on high ground south and east of the town and Pittman has it gather at Yongyu in the night, pass the roadblock by Hill 163 and go up the road until it met the 3rd Battalion's command post, in Pittman's grid by Hill 287, next to Hill 281. The start is inferred, and the line ends short of Sukchon."
+    - id: argylls-1950-yongyu
+      family: britain
+      stations: ["the Pyongyang road", "the high ground south of Yongyu", "Yongyu"]
+      passage: "Appleman, ch. XXXII, The Enemy Blocking Force Destroyed; Kelly, Hard Road to Pakchon, To Sariwon and Yongju and Apple Orchard and Sinanju (21 and 22 October 1950); claim 040.130"
+      basis: reconstruction
+      why: "Kelly has the battalion hold the high ground south of the town by nightfall, and both authors have it enter the town at first light. Which hills these are is not said."
+    - id: australian-battalion-1950-apple-orchard
+      family: australia
+      stations: ["Yongyu", "the apple orchard"]
+      passage: "Appleman, ch. XXXII, The Enemy Blocking Force Destroyed; Kelly, Apple Orchard and Sinanju (22 October 1950); claims 040.130, 040.131"
+      basis: reconstruction
+      why: "Both authors have the battalion go through the town and come under fire just north of it. Appleman has the orchard on both sides of the road. The line follows the road."
+  markers:
+    yongyu:
+      name: Yongyu
+      what: "the town on the main road, entered by an American company on 21 October and by the Argylls at first light on 22 October"
+      note: "Entered from the north on 21 October 1950"
+      holder: contested
+      basis: sourced
+    opa-ri:
+      name: Opa-ri
+      what: "the village on the railway, three miles from Yongyu; the North Koreans hold the high ground round it at nightfall"
+      note: "An American company is thrown back, 21 October 1950"
+      holder: north-korea
+      basis: sourced
+    apple-orchard:
+      name: the apple orchard
+      what: "the orchard on both sides of the road just north of Yongyu, where the Australians charge on 22 October. It waits under the battle card"
+      note: "The Australians charge with the bayonet, 22 October 1950"
+      holder: contested
+      basis: reconstruction
+      why: "Appleman puts it just north of Yongyu on both sides of the road and gives no distance. It lies between Hill 163 and the American command post by Hill 281."
+    hill-163:
+      name: Hill 163
+      what: "the hill just north of Yongyu where K Company stood when the North Koreans tried to break out"
+      note: "An American company holds it, night of 21 October 1950"
+      holder: south-korea
+      basis: sourced
+    hill-281:
+      name: Hill 281
+      what: "the hill west of the railway to which I Company fell back from Opa-ri"
+      note: "I Company falls back here on 21 October 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Sukchon: "the town north of the fight; the page before marks it for the drop, when it was still fought over"
+    Pyongyang: "where the regiment and the brigade came from, south of the frame"
+    the Taedong: "the river at Pyongyang, south of the frame"
+    the Chongchon: "the next river, north of the frame"
+    Korea: "the whole country, named in passing"
+    Hill 138: "one of three hills where Pittman has the North Koreans gather again; no source says which hill is where"

@@ -1,0 +1,50 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it.
+- id: south-mountain-1950
+  page: across-the-han-to-namsan
+  phases: false
+  name: Namsan
+  date: "25 to 26 September 1950"
+  site: Namsan, in Seoul
+  sides:
+    - name: American 32nd Infantry
+      family: usa
+      commanders: [Charles Beauchamp, Charles Mount]
+      strength: "Appleman: 4,912 in the whole regiment, 1,802 of them South Koreans"
+      strength_claims: ["030.4"]
+      casualties: "Montross: 38 killed, 125 wounded and 12 missing in the whole regiment, as reported on 26 and 27 September"
+      casualties_claims: ["030.12"]
+      casualties_missing:
+        American 32nd Infantry: "The figure adds the two daily reports of the regiment, 6 killed, 92 wounded and 3 missing on the 26th and 32, 33 and 9 on the 27th. It holds the companies that fought east of the hill too, and nothing for 25 September. No file read gives the losses on Namsan alone."
+    - name: North Koreans
+      family: north-korea
+      commanders: []
+      strength: "Appleman: about 1,000 in the attack of 26 September"
+      strength_claims: ["030.9"]
+      casualties: "Appleman: 394 killed and 174 captured on 26 September, by the American count"
+      casualties_claims: ["030.11"]
+      casualties_missing:
+        North Korean force on Namsan: "The figure is the American regiment's count for the attack of 26 September. No file read gives the losses of the men who held the hill on the 25th, or names the unit."
+  outcome: "American victory: the hill is taken and held"
+- id: seoul-recaptured-1950
+  page: the-barricades-of-seoul
+  phases: true
+- id: daejeon-retaken-1950
+  page: back-to-daejeon
+  phases: false
+  name: Daejeon retaken
+  date: "27 to 28 September 1950"
+  site: The heights west of Okcheon, before Daejeon
+  sides:
+    - name: American 24th Division
+      family: usa
+      commanders: [John Church]
+      casualties_missing:
+        American 24th Division: "Its 19th Infantry fought here. Appleman gives no losses for the regiment or the division before Daejeon, and no other file read has them (030.73)."
+    - name: North Koreans
+      family: north-korea
+      commanders: []
+      casualties: "Appleman: 300 captured on 27 September, and on the 28th more than the Americans could count"
+      casualties_claims: ["030.73"]
+      casualties_missing:
+        North Korean rearguard before Daejeon: "The figure holds prisoners alone, of seven broken divisions. No file read gives the dead or the wounded, and no unit is named for the men on the heights."
+  outcome: "American victory: the North Koreans leave the heights in the night, and Daejeon is entered"

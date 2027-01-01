@@ -4,6 +4,7 @@
   when: "1950-09-21"
   until: "1950-09-22"
   tells: "The American 5th Marines crossed the Han at Haengju on 20 September and turned toward Seoul along its north bank. South of the river the 1st Marines attack Yeongdeungpo from the west on the 21st, and the North Koreans hold them at both ends of the line. One company slips through the middle, goes through the empty heart of the town and holds a dike behind the defenders through the night against tanks and infantry. By the morning of the 22nd the North Koreans have gone."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.18"]
   markers:
   - "yeongdeungpo-ridges"
   - "haengju-ridges"
@@ -19,6 +20,7 @@
   when: "1950-09-22"
   until: "1950-09-25"
   tells: "The North Korean 25th Brigade and 78th Regiment hold the ridges from Hill 296 down to the Han, the last heights before Seoul. The American 5th Marines and South Korean marines attack them from 22 September, in the heaviest fighting for the city. Hill 105 South, near the river, falls on the first day, but the middle holds. On the 24th one company of marines storms Hill 66 there and loses most of its men. The next day, 25 September, the line falls."
+  rests_on: ["020.2", "020.19", "020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.110", "020.111"]
   markers:
   - "hill-296"
   - "hill-105-north"
@@ -35,6 +37,7 @@
   when: "1950-09-22"
   until: "1950-09-28"
   tells: "The American 1st Cavalry Division has retaken Dabu-dong, and on 22 September its armoured column sets out from there, north-west through the retreating North Koreans. It crosses the Nakdong in the night and goes on by Sangju, Boeun and Cheonan. The American 7th Division has come down from Inchon to Suwon and its airfield. The first three tanks reach its lines late on the 26th, and the two forces meet north of Osan on the morning of the 27th. The last North Koreans on the hills between Osan and Suwon are beaten the next day."
+  rests_on: ["020.38", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52", "020.53"]
   markers:
   - "dabu-dong-retreat"
   - "nakdong-ni-crossing"
@@ -49,7 +52,8 @@
   date: "23 – 24 September 1950"
   when: "1950-09-23"
   until: "1950-09-24"
-  tells: "West of the Nakdong the British 27th Brigade moves on Seongju. At dawn on 23 September two companies of the Argylls, its Scottish battalion, take Hill 282, and North Koreans on the higher Hill 388 attack them through the morning. Just after noon American aircraft called to help strike the Argylls by mistake with napalm, and cause about 60 of the battalion's 89 casualties. Major Kenneth Muir leads some thirty men back to the top and is killed there, and by three in the afternoon the hill is lost. American infantry take Seongju in the night that follows, early on the 24th."
+  tells: "West of the Nakdong the British 27th Brigade moves on Seongju. At dawn on 23 September two companies of the Argylls, its Scottish battalion, take Hill 282, and North Koreans on the higher Hill 388 attack them through the morning. Just after noon American aircraft called to help strike the Argylls by mistake with napalm, and cause about 60 of the battalion's 89 casualties. Major Kenneth Muir leads some thirty men back to the top and is mortally wounded there, and by three in the afternoon the hill is lost. American infantry take Seongju in the night that follows, early on the 24th."
+  rests_on: ["020.54", "020.55", "020.56", "020.57", "020.58", "020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.65"]
   markers:
   - "hill-282"
   - "hill-388"
@@ -62,7 +66,8 @@
   date: "Late September 1950"
   when: "1950-09-23"
   until: "1950-09-30"
-  tells: "By 23 September the North Korean army is in retreat on every side of the old perimeter, the front round Busan. Its divisions break up on the roads and in the hills, and thousands of men are captured. Some go north by the mountains in the centre and the east, and others are cut off and hide in the Jiri Mountains in the south-west. By the American estimate no more than 25,000 to 30,000 men reach North Korea, without order."
+  tells: "By 23 September the North Korean army is in retreat on every side of the old perimeter, the front round Busan. Its divisions break up on the roads and in the hills, and thousands of men are captured. Some go north by the mountains in the centre and the east, and others are cut off and hide in the Jiri mountains in the south-west. By the American estimate no more than 25,000 to 30,000 men reach North Korea, without order."
+  rests_on: ["020.39", "020.53", "020.65", "020.66", "020.67", "020.68", "020.69", "020.70", "020.71", "020.72", "020.73", "020.74", "020.75", "020.76", "020.77", "020.78"]
   markers:
   - "busan-retreat"
   - "daegu-retreat"
@@ -76,7 +81,8 @@
   date: "Late September 1950"
   when: "1950-09-23"
   until: "1950-09-30"
-  tells: "As they retreat, North Korean forces kill the people they hold. At Daejeon they shoot prisoners in groups in late September: the American history counts 5,000 to 7,000 civilians, and the South Korean truth commission finds 1,557 people, prisoners of war among them. South Korean forces had killed thousands of prisoners at the same place in July. Others die at Jeonju prison, by one count 500 and by another more than 1,000, in the churches of Jeongeup and Nonsan, and in Seoul among the families of soldiers and policemen. Thousands of political prisoners are missing from Seoul, and about 800 bodies are found on the bank of the Han at Yangpyeong. No count for Seoul or Yangpyeong is sure."
+  tells: "As they retreat, North Korean forces kill the people they hold. At Daejeon they shoot prisoners in groups in late September: the American history counts 5,000 to 7,000 civilians, and the South Korean truth commission finds 1,557 people, prisoners of war among them. South Korean forces had killed thousands of prisoners outside the same city in July. Others die at Jeonju prison, by one count 500 and by another more than 1,000, among the members of a church at Jeongeup and of another at Nonsan, and in Seoul among the families of soldiers and policemen. Thousands of political prisoners are missing from Seoul, and about 800 bodies are found on the bank of the Han at Yangpyeong. No count for Seoul or Yangpyeong is sure."
+  rests_on: ["020.80", "020.81", "020.82", "020.83", "020.84", "020.85", "020.86", "020.87", "020.88", "020.89", "020.90", "020.91", "020.92", "020.93", "020.94", "020.95"]
   markers:
   - "daejeon-retreat"
   - "jeonju-retreat"
@@ -91,12 +97,13 @@
   when: "1950-09-24"
   until: "1950-09-25"
   tells: "On the road from Daegu to Daejeon, North Korean rearguards with tanks hold the ground before Gimcheon so that others can get away. The American 24th Division fights through them on 24 September, and that night two of its regiments close on the town from two sides. They enter it the next morning and clear it in the afternoon, a mass of rubble from bombs and shells. After that the resistance on the road melts away for a time."
+  rests_on: ["020.97", "020.98", "020.99", "020.100", "020.101", "020.102", "020.103", "020.104", "020.105", "020.106", "020.107", "020.108", "020.109"]
   markers:
   - "gimcheon-retreat"
   - "hill-140"
   - "waegwan-retreat"
   - "daegu-retreat"
-  - "daejeon-retreat"
+  - "daejeon-ahead"
   battles:
   - id: "gimcheon-1950"
     phases: false

@@ -42,6 +42,7 @@
 | `awm.gov.au-visit-exhibitions-korea-operations-yongju.txt` | Australian War Memorial, "Yongju/The Apple Orchard" | institution | the whole page, 22 October (040) |
 | `awm.gov.au-sites-default-files-135826-files-36-43-kelly3rar.txt` | Michael Kelly, "Hard Road to Pakchon", *Wartime* 72, Australian War Memorial | institution | Sariwon and Yongyu (040); "The Bridge at Kujin", Chongju, the death of Green (050) |
 | `history.state.gov-historicaldocuments-frus1950v07-d680.txt` | *Foreign Relations of the United States*, 1950, volume VII, document 680 | primary | the statements at Wake Island, 15 October, as Bradley put them together (040) |
+| `digitallibrary.un.org-record-477708-files-S-1863-EN.txt` | General MacArthur's communiqués of 20 to 23 October 1950, UN Security Council document S/1863 | primary | release 573: the entry into Pyongyang on 19 October, with its hours (040). The scan is read badly by the machine: page 4 of the PDF gives the clear words |
 | `ijkh.khistory.org-upload-pdf-ijkh-29-1-137.txt` | Daeyeol Yea, "The Invention of Anti-American Sentiment", *International Journal of Korean History* 29-1 (2024) | scholarly | the Sinchon killings and the North's account of them (040) |
 | `escholarship.org-content-qt98m51157-qt98m51157.txt` | Han Sunghoon, "The Ongoing Korean War at the Sinch'ŏn Museum", *Cross-Currents* (2015) | scholarly | the killings round Sinchon, October to December 1950 (040) |
 | `kcri.ewha.ac.kr-kcri-board-study-of-korean-culture.do-mode-download-articleNo-703744-attachNo-466105.txt` | Hwang Yun-hui, on the killings in North Korea in the retreat of its army, Ewha Womans University, 2013, in Korean | scholarly | tables 1 and 2, the killings by place and month and in the prisons, from the US war crimes records (040) |
@@ -58,6 +59,9 @@
 | `awm.gov.au-visit-exhibitions-korea-operations-kujin.txt` | Australian War Memorial, "Kujin/Broken Bridge" | institution | the whole page, 25 and 26 October (050) |
 | `awm.gov.au-visit-exhibitions-korea-operations-chonju.txt` | Australian War Memorial, "Chongju" | institution | the whole page, 29 October (050) |
 | `web.archive.org-web-2020-https-www.usmcu.edu-Portals-218-KoreanWar-TrainWreckers-GhostKillers.txt` | Leo J. Daugherty III, *Train Wreckers and Ghost Killers*, US Marine Corps history | scholarly | the Korean marines at Majon-ni, November 1950 (050) |
+| `archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt` | Billy C. Mossman, *Ebb and Flow: November 1950–July 1951*, US Army official history | scholarly | ch. II The Forces and the Plans, the line of 23 November, ch. III the North Korean II Corps behind the front, ch. IV The Battle of the Ch'ongch'on, Chongju on 25 November (050). The scan is read badly by the machine in places |
+| `awm.gov.au-exhibitions-korea-operations-pakchon.txt` | Australian War Memorial, "Pakchon" | institution | the whole page, 4 to 6 November (050) |
+| `m.kwnews.co.kr-page-view-2021062000000000015.txt` | *Gangwon Ilbo*, June 2021, on the police of Gangwon in the war, after the history of the Gangwon police, in Korean | institution | a newspaper: Hwacheon, Yanggu and Chuncheon, November 1950 (050) |
 | `Korean_War.wiki` | Wikipedia, "Korean War" | wikipedia | "Battle of Incheon", "Breakout from the Pusan Perimeter" (010, 020); "UN forces invade North Korea" (030, 040); "China intervenes" (050) |
 | `UN_offensive_into_North_Korea.wiki` | Wikipedia, "UN offensive into North Korea" | wikipedia | "Deciding to invade North Korea" (030); "Offensive", with Wonsan, Kumchon, Pyongyang, Sukchon (040); the advance to the Yalu and Chongjin (050) |
 | `United_Nations_Command.wiki` | Wikipedia, "United Nations Command" | wikipedia | "Establishment in 1950", "Contributing forces" (010) |
@@ -359,6 +363,9 @@ Read:
 - `awm.gov.au-visit-exhibitions-korea-operations-kujin.txt`: the whole page, 25 and 26 October (050)
 - `awm.gov.au-visit-exhibitions-korea-operations-chonju.txt`: the whole page, 29 October (050)
 - `web.archive.org-web-2020-https-www.usmcu.edu-Portals-218-KoreanWar-TrainWreckers-GhostKillers.txt`: the Korean marines at Majon-ni, November 1950 (050)
+- `archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt`: ch. II The Forces and the Plans, the line of 23 November, ch. III the North Korean II Corps behind the front, ch. IV The Battle of the Ch'ongch'on, Chongju on 25 November (050). The scan is read badly by the machine in places
+- `awm.gov.au-exhibitions-korea-operations-pakchon.txt`: the whole page, 4 to 6 November (050)
+- `m.kwnews.co.kr-page-view-2021062000000000015.txt`: a newspaper: Hwacheon, Yanggu and Chuncheon, November 1950 (050)
 - `Korean_War.wiki`: "Battle of Incheon", "Breakout from the Pusan Perimeter" (010, 020); "UN forces invade North Korea" (030, 040); "China intervenes" (050)
 - `UN_offensive_into_North_Korea.wiki`: "Deciding to invade North Korea" (030); "Offensive", with Wonsan, Kumchon, Pyongyang, Sukchon (040); the advance to the Yalu and Chongjin (050)
 - `원산_상륙_작전.wiki`: in Korean: "원산탈환작전", "영흥만 소해 작전" (040); "원산상륙작전" (050)

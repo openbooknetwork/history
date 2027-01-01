@@ -1,0 +1,21 @@
+lnglat: [125.572, 39.7]
+name: "Battle of the Broken Bridge at Kujin"
+date: "25 – 26 October 1950"
+result: "The Australians hold the west bank"
+source: https://en.wikipedia.org/wiki/Battle_of_Kujin
+default_language: en
+families:
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images:
+  - kujin-broken-bridge
+sides:
+  - name: "Australia"
+    color: australia
+    commanders: ["Charles Green"]
+    strength: "Two companies on the west bank, and the rest of the battalion round Kujin*"
+    casualties: "8 killed and 22 wounded*"
+  - name: "North Korea"
+    color: north-korea
+    strength: "Infantry with two T-34 tanks in the attack at 4 am*"
+    casualties: "100 killed and 50 taken prisoner*"

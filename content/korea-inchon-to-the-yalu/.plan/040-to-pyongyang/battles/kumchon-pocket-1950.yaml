@@ -1,0 +1,113 @@
+id: kumchon-pocket-1950
+name: "Battle of the Kumchon Pocket"
+date: "9 to 14 October 1950"
+prelude: "American troops entered Kaesong on 7 October, and patrols crossed the 38th parallel from that day. By the evening of 8 October two regiments of the 1st Cavalry Division held the ground round the town (040.33, 040.34)."
+sources:
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt
+    gives: "the American plan, the North Korean positions, the three columns from 9 to 14 October, the roadblock, the fall of the town and who got away (Appleman, ch. XXX, The Kumch'on Pocket)"
+    claims: ["040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39", "040.40", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46", "040.47", "040.48", "040.49", "040.50", "040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58", "040.59"]
+  - file: .references/korea.kr-news-policyNewsView.do-newsId-148695368.txt
+    gives: "the North Korean divisions round the town, the two regiments sent round the flanks, the mines, the road closed at Hanpo-ri on 12 October, and its own account of the end (Yong Ho, South Korean Institute for Military History)"
+    claims: ["040.34", "040.35", "040.36", "040.37", "040.40", "040.48", "040.51", "040.58", "040.59"]
+ground:
+  field: "The main road from Kaesong to Pyongyang runs north through Kumchon and crosses the Yesong at Hanpo-ri, six miles north of the town (040.37). The Yesong closes the field on the west: a damaged bridge, which bears men on foot alone, leads over it from the Kaesong side towards Paekchon, with a hill on each side of its far end (040.41). From Paekchon a road goes north to Hanpo-ri, by the passage of 040.37 in Appleman, which also puts Kumchon fifteen miles north of the parallel. In the east, fifteen miles north-east of Kaesong, a long ridge with Hills 179, 175 and 174 stands above a pass (040.46). The road by which the 5th Cavalry turned west to Kumchon leaves the road to Sibyon-ni five miles north of a crossroads, by the passage of 040.51. No source read gives coordinates, and the sites of the bridge, the ridge and the pass are to be fitted to these distances. The course of the Yesong is today's, from the ground file, which holds it from north of Hanpo-ri to below the bridge."
+  facing: "The Americans come from the south, by three roads: the centre faces north up the main road, the right north-east and then west on Kumchon, the left west over the Yesong and then north to Hanpo-ri, where it turns to face the town. The North Koreans face south on the main road, south-west on the eastern ridge and east over the Yesong, and from 12 October those who leave Kumchon face north."
+  front: "unknown"
+  basis: sourced
+  water: true
+# Each side from west to east. The cavalry regiments carry an old name: Appleman has them as regimental combat teams.
+sides:
+  - name: "Americans"
+    family: usa
+    units:
+      - { id: 7th-cavalry-1st-battalion, type: "infantry battalion of the 7th Cavalry", commander: "William Harris, the 7th Cavalry", strength: "unknown", claim: "040.41", formation: "American 1st Cavalry Division" }
+      - { id: 7th-cavalry-2nd-battalion, type: "infantry battalion of the 7th Cavalry", commander: "William Harris, the 7th Cavalry", strength: "unknown", claim: "040.42", formation: "American 1st Cavalry Division" }
+      - { id: 7th-cavalry-3rd-battalion, type: "infantry battalion of the 7th Cavalry", commander: "William Harris, the 7th Cavalry", strength: "unknown", claim: "040.48", formation: "American 1st Cavalry Division" }
+      - { id: 21st-infantry-company, type: "infantry company", strength: "unknown", claim: "040.56", formation: "American 21st Infantry" }
+      - { id: 8th-cavalry, type: "infantry regiment with tanks", commander: "Raymond Palmer", strength: "unknown", claim: "040.37", formation: "American 1st Cavalry Division" }
+      - { id: 5th-cavalry-3rd-battalion, type: "infantry battalion of the 5th Cavalry", commander: "Marcel Crombez, the 5th Cavalry", strength: "unknown", claim: "040.57", formation: "American 1st Cavalry Division" }
+      - { id: 5th-cavalry-2nd-battalion, type: "infantry battalion of the 5th Cavalry", commander: "Marcel Crombez, the 5th Cavalry", strength: "unknown", claim: "040.57", formation: "American 1st Cavalry Division" }
+      # the regiment whole in the first phase, and its leading part after that
+      - { id: 5th-cavalry, type: "infantry regiment", commander: "Marcel Crombez", strength: "unknown", claim: "040.45", formation: "American 1st Cavalry Division" }
+  - name: "North Korean army"
+    family: north-korea
+    units:
+      - { id: yesong-defenders, type: "infantry with mortars", strength: "unknown", claim: "040.36", formation: "North Korean 43rd Division" }
+      - { id: cut-off-men, type: "infantry cut off below Paekchon", strength: "unknown", claim: "040.56", formation: "North Korean 43rd Division" }
+      # one unit for two divisions: no source read says where in the area each of them stood
+      - { id: kumchon-divisions, type: "two infantry divisions, the 19th and the 27th", strength: "unknown", claim: "040.35", formation: "North Korean 19th and 27th Divisions" }
+      # the bodies below fought round Kumchon, and no source read says of which division each was
+      - { id: hanpo-ri-attackers, type: "infantry", strength: "Appleman: about 2,400, by an estimate", claim: "040.59", formation: "unknown" }
+      - { id: column-from-kumchon, type: "infantry in trucks and carts", strength: "Appleman: about 1,000, by an estimate", claim: "040.54", formation: "unknown" }
+      - { id: main-road-defenders, type: "infantry with tanks, self-propelled guns and anti-aircraft weapons", strength: "unknown", claim: "040.47", formation: "unknown" }
+      - { id: ridge-defenders, type: "infantry", strength: "unknown", claim: "040.46", formation: "unknown" }
+phases:
+  - page: kumchon-pocket-the-bridge
+    title: "The Bridge over the Yesong"
+    opens: "9 October. The 8th Cavalry stands in the centre on the main road at Kaesong, and the 5th Cavalry on its right, not yet at the parallel (040.37, 040.45). The 7th Cavalry is on the left at the east end of the damaged Yesong bridge: its 1st Battalion in front (040.41), the 2nd and the 3rd behind it, by reconstruction from their later crossings (040.42, 040.44). North Koreans, by Appleman of the 43rd Division, hold the west bank round the far end of the bridge (040.36, 040.41). The 19th and 27th Divisions hold the country round Kumchon and Namchonjom (040.35)."
+    moves:
+      - { unit: 8th-cavalry, does: "goes slowly up the main road, its tanks stopped again and again by mines", basis: sourced, claim: "040.40" }
+      - { unit: 7th-cavalry-1st-battalion, does: "sends a platoon over the bridge on foot at 15.00 on 9 October, under cover of three hours of shelling, then takes the hills on both sides of its far end", basis: sourced, claim: "040.41" }
+      - { unit: 5th-cavalry, does: "reaches the parallel at 19.30 on 9 October, crosses it the next morning and takes the hills on both sides of the road just beyond", basis: sourced, claim: "040.45" }
+      - { unit: yesong-defenders, does: "attack the men across the river after dark, and strike the flank of the 2nd Battalion from the south", basis: sourced, claim: "040.42" }
+      - { unit: 7th-cavalry-2nd-battalion, does: "crosses just before midnight, is struck in the flank, and holds the high ground south-east of the bridge by dawn", basis: sourced, claim: "040.42" }
+      - { unit: 7th-cavalry-2nd-battalion, does: "goes on west and takes Paekchon on the afternoon of 10 October", basis: sourced, claim: "040.44" }
+      - { unit: yesong-defenders, does: "lose the crossing and Paekchon, and part of them is left below the town", basis: reconstruction, why: "The Americans hold the bridge by dawn and the town by the afternoon (040.42, 040.44), and men of the 43rd Division are cut off below Paekchon three days later (040.56)." }
+      - { unit: kumchon-divisions, does: "hold the country round Kumchon", basis: sourced, claim: "040.35" }
+    decides: "The left arm of the Americans is over the Yesong and has Paekchon, where the road north to Hanpo-ri begins."
+  - page: kumchon-pocket-the-ridge-and-hanpo-ri
+    title: "The Ridge and Hanpo-ri"
+    opens: "11 October. The 2nd Battalion, 7th Cavalry, holds Paekchon (040.44), the 3rd is at the Yesong bridge and about to cross (040.44), and the 1st is by the bridge, by reconstruction: no source read moves it before 13 October. The 8th Cavalry is on the main road short of halfway to Kumchon, by reconstruction from the place where it is stopped the next day (040.47). The 5th Cavalry comes up to the pass fifteen miles north-east of Kaesong, and North Koreans hold the ridge above it (040.46). The 19th and 27th Divisions are round Kumchon (040.35)."
+    moves:
+      - { unit: 7th-cavalry-3rd-battalion, does: "crosses the Yesong on the morning of 11 October and heads north", basis: sourced, claim: "040.44" }
+      - { unit: 5th-cavalry, does: "is stopped before the ridge on 11 October", basis: sourced, claim: "040.46" }
+      - { unit: 7th-cavalry-3rd-battalion, does: "takes the railway and road bridges at Hanpo-ri on the morning of 12 October and closes the road behind Kumchon", basis: sourced, claim: "040.48" }
+      - { unit: main-road-defenders, does: "stop the Americans halfway to Kumchon on 12 October, and hold against a strike by sixteen planes and heavy howitzers", basis: sourced, claim: "040.47" }
+      - { unit: 8th-cavalry, does: "is stopped halfway to Kumchon", basis: sourced, claim: "040.47" }
+      - { unit: 5th-cavalry-2nd-battalion, does: "joins the fight for the ridge on 12 October", basis: sourced, claim: "040.46" }
+      - { unit: 5th-cavalry, does: "takes the ridge on the afternoon of 12 October", basis: sourced, claim: "040.46" }
+      - { unit: ridge-defenders, does: "are driven off the ridge", basis: sourced, claim: "040.46" }
+      - { unit: 7th-cavalry-2nd-battalion, does: "joins the 3rd Battalion at Hanpo-ri on the evening of 12 October", basis: sourced, claim: "040.48" }
+      - { unit: 7th-cavalry-3rd-battalion, does: "ambushes 11 trucks in the night with one platoon, and finds a paper on a dying officer that tells of a plan to break out of Kumchon", basis: sourced, claim: "040.49" }
+      - { unit: kumchon-divisions, does: "stay round Kumchon and mean to break out in the night of 14 October, by the paper", basis: sourced, claim: "040.49" }
+    decides: "The road north of Kumchon is closed at Hanpo-ri and the ridge in the east is taken, but the main road from the south is still shut."
+  - page: kumchon-pocket-kumchon-taken
+    title: "Kumchon Taken"
+    opens: "13 October. The 2nd and 3rd Battalions, 7th Cavalry, block the road at Hanpo-ri (040.48), and the 1st is on the road north from Paekchon (040.56). The 8th Cavalry is south of Kumchon on the main road, about halfway from Kaesong, with the North Koreans who stopped it before it (040.47, 040.52). The 5th Cavalry is east of Kumchon and comes west on it (040.57). A column of about 1,000 men is in the town (040.54), and men of the 43rd Division cut off below Paekchon are by the road north of that town (040.56). About 2,400 men attack the roadblock at Hanpo-ri by 14 October, in the passage of 040.59: where they came from no source read says."
+    moves:
+      - { unit: main-road-defenders, does: "hold the Americans back on 13 October with tanks, guns, mortars and counter-attacks", basis: sourced, claim: "040.52" }
+      - { unit: 8th-cavalry, does: "destroys eight tanks on 13 October with the arms beside it, and does not reach the town", basis: sourced, claim: "040.53" }
+      - { unit: column-from-kumchon, does: "goes north in trucks and carts and runs into the roadblock at the Hanpo-ri bridge; many get away into the hills to the north-east", basis: sourced, claim: "040.54" }
+      - { unit: 7th-cavalry-3rd-battalion, does: "holds the roadblock with the 2nd Battalion and air strikes, kills about 500 of the column by its own estimate and captures 201", basis: sourced, claim: "040.55" }
+      - { unit: 7th-cavalry-2nd-battalion, does: "holds the roadblock with the 3rd Battalion", basis: reconstruction, why: "The claim of the fight names the 7th Cavalry alone (040.55), and this battalion had joined the 3rd at Hanpo-ri the evening before (040.48)." }
+      - { unit: cut-off-men, does: "ambush the tail of the 1st Battalion north of Paekchon", basis: sourced, claim: "040.56" }
+      - { unit: 7th-cavalry-1st-battalion, does: "moves north from Paekchon, and its tail is ambushed", basis: sourced, claim: "040.56" }
+      - { unit: 21st-infantry-company, does: "comes to the place of the ambush and takes 36 prisoners", basis: sourced, claim: "040.56" }
+      - { unit: 5th-cavalry, does: "comes on Kumchon from the east through an almost unbroken minefield, and scatters about 300 men eight miles from the town", basis: sourced, claim: "040.57" }
+      - { unit: 5th-cavalry-2nd-battalion, does: "attacks at midnight and takes the northern part of Kumchon", basis: sourced, claim: "040.57" }
+      - { unit: 5th-cavalry-3rd-battalion, does: "follows and takes the southern part", basis: sourced, claim: "040.57" }
+      - { unit: 8th-cavalry, does: "sends a task force north on 14 October, which loses two tanks", basis: sourced, claim: "040.53" }
+      - { unit: 5th-cavalry-2nd-battalion, does: "goes north and meets the 7th Cavalry above Hanpo-ri about noon on 14 October", basis: sourced, claim: "040.58" }
+      - { unit: 5th-cavalry-3rd-battalion, does: "goes south and meets the 8th Cavalry four miles south of the town, about noon on 14 October", basis: sourced, claim: "040.58" }
+      - { unit: hanpo-ri-attackers, does: "leave the fight at Hanpo-ri for the hills on 14 October", basis: sourced, claim: "040.59" }
+    decides: "Kumchon falls on 14 October and the three American columns meet. How much of the North Korean force got away is in dispute: a large part by Appleman, mostly to the north and north-west, while the article of the South Korean Institute for Military History has both divisions destroyed (040.58, 040.59)."
+card:
+  site: "Kumchon"
+  sides:
+    - name: "Americans"
+      family: usa
+      commanders: ["Hobart Gay", "Raymond Palmer", "Marcel Crombez", "William Harris"]
+      casualties: "78 in one battalion at the Yesong bridge; 29 Americans and 8 South Koreans killed, and 30 and 4 wounded, in the ambush north of Paekchon (Appleman)"
+      casualties_claims: ["040.43", "040.56"]
+      casualties_missing:
+        American 1st Cavalry Division: "The two figures are of one battalion on 9 October and of one ambush on 13 October. No file read gives the losses of the division, or of the 5th and 8th Cavalry, in this battle."
+        American 21st Infantry: "One company came to the ambush, and Appleman gives no loss of its own."
+    - name: "North Korean army"
+      family: north-korea
+      commanders: []
+      casualties: "At Hanpo-ri about 50 killed and as many captured in a night ambush, then about 500 killed, by estimate, and 201 captured on 13 October; 36 captured north of Paekchon (Appleman)"
+      casualties_claims: ["040.49", "040.55", "040.56"]
+      casualties_missing:
+        North Korean 19th and 27th Divisions: "The figures at Hanpo-ri are of two fights there, and do not say of which division the men were. No file read gives the losses of either division. Appleman has a large part of the force escape, and the article of the South Korean Institute for Military History has both divisions destroyed, with no count."
+        North Korean 43rd Division: "The 36 prisoners are those of one fight on 13 October. No file read gives its losses at the Yesong."
+  outcome: "American victory"

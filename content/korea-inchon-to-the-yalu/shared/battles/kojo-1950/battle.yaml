@@ -1,0 +1,21 @@
+lnglat: [127.86, 38.945]
+name: "Battle of Kojo"
+date: "27 – 28 October 1950"
+result: "The marines hold, and the North Koreans draw off into the hills"
+source: https://www.gutenberg.org/cache/epub/65009/pg65009.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images:
+  - kojo-october-1950
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Jack Hawkins"]
+    casualties: "23 killed, 47 wounded and 4 missing, or 27 killed, 39 wounded and 3 missing*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Cho Il-kwon"]
+    strength: "An estimated 1,000 to 1,200 men*"
+    casualties: "An estimated 250 killed, and 83 taken prisoner*"

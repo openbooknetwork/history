@@ -1,0 +1,220 @@
+# The plan of the battle seoul-recaptured-1950: the battle implementor and the battle auditor read it.
+id: seoul-recaptured-1950
+name: "Street fighting in Seoul"
+date: "25 to 28 September 1950"
+sources:
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt
+    gives: "Appleman, chapter XXVI, Battle of the Barricades: the places of the regiments on each day, the night attack,
+      the barricades, Government House, and the last day"
+    claims: ["030.16", "030.17", "030.18", "030.19", "030.21", "030.22", "030.25", "030.26", "030.27", "030.28",
+      "030.29", "030.30", "030.31", "030.33", "030.34", "030.36", "030.37", "030.38", "030.39", "030.40", "030.41",
+      "030.46"]
+  - file: .references/gutenberg.org-cache-epub-65008-pg65008.txt.txt
+    gives: "Montross and Canzona, chapter XIII, from Division Attack of 25 September to Objective Secured, and the
+      opening of chapter XIV: the places of the battalions on each day, and the losses by day"
+    claims: ["030.16", "030.17", "030.18", "030.21", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31",
+      "030.33", "030.34", "030.37", "030.38", "030.40", "030.41", "030.42", "030.45", "030.48"]
+  - file: .references/archive.org-download-BattleOfTheBarricades-BattleOfTheBarricades-djvu.txt.txt
+    gives: "Alexander: the battalions and their commanders on 25 September, the night attack, the time a barricade
+      took, and the North Korean units in the city"
+    claims: ["030.17", "030.22", "030.27", "030.28", "030.29", "030.35", "030.42", "030.46", "030.48"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0005982.txt
+    gives: "Yi Sang-ho: the South Korean flag over Government House, the half of the city held on 26 September, and
+      28 September as the last day"
+    claims: ["030.19", "030.25", "030.36", "030.39", "030.40"]
+ground:
+  field: "The streets of Seoul, from the hills at its western edge to the heights over the Uijeongbu road. The American
+    left rests on the spurs of Hill 296, which run down south-east into the city, with the road from Kaesong in the
+    valley between it and Hill 338 to the north (030.18, 030.33, 030.34). The right rests on Mapo Boulevard, the street with the
+    streetcar line that comes in from the south-west, between Hill 97 and Hill 82, with the railway station ahead of
+    it (030.17, 030.31). Namsan, over the station to the east, is in American hands throughout and is the battle of the page
+    before (030.6, 030.7). The North Koreans hold the streets in between, closed at the crossings by walls of
+    earth-filled bags with mines in front and guns behind and beside them (030.21). Behind them lie the crossing of
+    Gwanghwamun, the wide avenue that runs north from it, and Government House at its end (030.38). The one road
+    out that the sources name is the road to Uijeongbu, in the north-east (030.19). No line rests on water: the Han lies
+    behind the Americans."
+  facing: "The 1st Marines face north and north-east along the boulevard, the 5th Marines east and south-east down the spurs
+    of Hill 296, and D Company of the 7th Marines south-east down the road from Kaesong. The North Koreans face
+    west and south-west in the streets and on the spur."
+  front: "unknown"
+  water: false
+  basis: reconstruction
+sides:
+  # From the north-west flank to the south-east flank. A battalion whose commander no name list holds has its regiment's.
+  - name: "Americans and South Koreans"
+    family: usa
+    units:
+      - { id: 7th-marines, type: infantry, commander: "Homer Litzenberg, 7th Marines", strength: unknown,
+          claim: "030.16", formation: "1st Marine Division" }
+      - { id: d-company-7th-marines, type: infantry, commander: "Homer Litzenberg, 7th Marines", strength: unknown,
+          claim: "030.34", formation: "1st Marine Division" }
+      - { id: 1st-battalion-5th-marines, type: infantry, commander: "Raymond Murray, 5th Marines", strength: unknown,
+          claim: "030.38", formation: "1st Marine Division" }
+      - { id: 3rd-battalion-5th-marines, type: infantry with tanks, commander: "Robert Taplett, 3rd Battalion of the 5th Marines",
+          strength: unknown, claim: "030.18", formation: "1st Marine Division" }
+      - { id: 2nd-battalion-5th-marines, type: infantry, commander: "Raymond Murray, 5th Marines", strength: unknown,
+          claim: "030.18", formation: "1st Marine Division" }
+      - { id: south-korean-marines, type: infantry platoon, commander: "Park Jeong-mo, a platoon leader", strength: unknown,
+          claim: "030.39", formation: "South Korean marines" }
+      - { id: 2nd-battalion-1st-marines, type: infantry with tanks, commander: "Lewis Puller, 1st Marines",
+          strength: unknown, claim: "030.30", formation: "1st Marine Division" }
+      - { id: 3rd-battalion-1st-marines, type: infantry with tanks, commander: "Thomas Ridge, 3rd Battalion of the 1st Marines",
+          strength: unknown, claim: "030.17", formation: "1st Marine Division" }
+      - { id: 1st-battalion-1st-marines, type: infantry with tanks, commander: "Jack Hawkins, 1st Battalion of the 1st Marines",
+          strength: unknown, claim: "030.17", formation: "1st Marine Division" }
+  - name: "North Koreans"
+    family: north-korea
+    units:
+      - { id: hill-224-force, type: infantry, strength: unknown, claim: "030.41", formation: unknown }
+      - { id: hill-338-force, type: infantry, strength: unknown, claim: "030.34", formation: unknown }
+      - { id: prison-force, type: infantry with machine guns, strength: unknown, claim: "030.34", formation: unknown }
+      - { id: hill-296-attackers, type: infantry, strength: "about 200 men", claim: "030.29", formation: unknown }
+      - { id: hill-296-defenders, type: infantry in trenches, strength: "about 200 men", claim: "030.33",
+          formation: unknown }
+      - { id: gwanghwamun-defenders, type: infantry behind a barricade, strength: unknown, claim: "030.38",
+          formation: unknown }
+      - { id: night-attack-force, type: infantry with tanks and self-propelled guns,
+          strength: "Appleman: about 700 men, with twelve tanks and two self-propelled guns", claim: "030.27",
+          formation: "North Korean 25th Brigade" }
+      - { id: boulevard-defenders, type: infantry and guns behind barricades, strength: unknown, claim: "030.30",
+          formation: unknown }
+      - { id: station-defenders, type: infantry and guns, strength: unknown, claim: "030.31", formation: unknown }
+      - { id: 18th-division, type: infantry in retreat, strength: "Appleman: about 5,000 men", claim: "030.19",
+          formation: "North Korean 18th Division" }
+phases:
+  - page: seoul-into-the-streets
+    title: "Seoul: Into the Streets"
+    opens: "On the morning of 25 September the 1st Marines stand at the south-western edge of the city and turn north, the
+      3rd Battalion on the left and the 1st on the right. The 5th Marines stand on the last hills in the west, the 3rd
+      Battalion on Hill 296 and the 2nd south of it. The 7th Marines cover the left, astride the road to Kaesong. The North
+      Koreans hold the hills at the edge, and the barricades in the streets behind them. The 18th Division is in the
+      city."
+    moves:
+      - { unit: 3rd-battalion-1st-marines, does: "goes about 2,000 yards into the city along the streetcar line of Mapo
+            Boulevard, past roadblocks of earth-filled bags, and stops for the night on the slopes of Hill 97", basis: sourced, claim: "030.17" }
+      - { unit: 1st-battalion-1st-marines, does: "goes forward on the right and stops on Hill 82, behind the right of
+            the 3rd Battalion", basis: sourced, claim: "030.17" }
+      - { unit: 2nd-battalion-1st-marines, does: "stays in reserve behind the 1st Battalion, to cover the right flank
+            and the rear", basis: sourced, claim: "030.17" }
+      - { unit: 2nd-battalion-5th-marines, does: "takes Hills 88, 72 and 105 North, the last at 15:45", basis: sourced,
+          claim: "030.18" }
+      - { unit: 3rd-battalion-5th-marines, does: "gets to peaks on the two south-eastern spurs of Hill 296",
+          basis: sourced, claim: "030.18" }
+      - { unit: 18th-division, does: "starts north on the Uijeongbu road in the evening, under air attack by the light of
+            flares", basis: sourced, claim: "030.19" }
+      - { unit: hill-296-attackers, does: "strikes the 3rd Battalion of the 5th Marines on the spur of Hill 296 and is thrown
+            back. Appleman has it come after 22:00 and last to 04:45, and Montross at about 17:00 and end after
+            nightfall", basis: sourced, claim: "030.29" }
+      - { unit: night-attack-force, does: "comes down the main boulevard from the centre shortly before 02:00 on the
+            26th, against the roadblock of the 3rd Battalion of the 1st Marines, and is broken by artillery, mortars, mines and
+            rockets. The last tanks are out by daylight", basis: sourced, claim: "030.27" }
+    decides: "The marines are inside the city and keep what they took. The night attack that General Almond had ordered is
+      not made, since the North Koreans attack first, and their attack covers the retreat of the 18th Division
+      (030.20, 030.26). At dawn the American line is where it was in the evening."
+  - page: seoul-barricade-by-barricade
+    title: "Seoul: Barricade by Barricade"
+    opens: "On the morning of 26 September the 1st Marines stand astride Mapo Boulevard at Hill 97 and on Hill 82, and the 5th
+      Marines on the spurs of Hill 296. The North Koreans hold the barricades along the boulevard, the railway
+      station, trenches on the spur that runs down into the city, Sodaemun Prison, and the slopes on both sides of the
+      road from Kaesong."
+    moves:
+      - { unit: 2nd-battalion-1st-marines, does: "passes through the 3rd Battalion at 09:00 and fights along the boulevard
+            all day, from barricade to barricade, for about 1,200 yards", basis: sourced, claim: "030.30" }
+      - { unit: 3rd-battalion-1st-marines, does: "stays at Hill 97 when the 2nd Battalion has passed through it",
+          basis: reconstruction, why: "The 2nd Battalion passes through it (030.30), and no claim has it move again." }
+      - { unit: boulevard-defenders, does: "hold one wall after another, with snipers in the houses and on the roofs, and
+            men who run at the tanks with satchel charges", basis: sourced, claim: "030.30" }
+      - { unit: 1st-battalion-1st-marines, does: "comes off Hill 82 and clears the railway station by dark. By Appleman it
+            takes the station the next morning", basis: sourced, claim: "030.31" }
+      - { unit: station-defenders, does: "are driven from the station", basis: sourced, claim: "030.31" }
+      - { unit: 3rd-battalion-5th-marines, does: "fights down the spur of Hill 296 into trenches, drives the defenders out,
+            and is stopped short of the tip of the spur", basis: sourced, claim: "030.33" }
+      - { unit: hill-296-defenders, does: "are driven from their trenches, attack uphill again, and still have the tip of the
+            spur at dark", basis: sourced, claim: "030.33" }
+      - { unit: d-company-7th-marines, does: "comes down the road from Kaesong to Sodaemun Prison, is cut off there, and
+            draws back to a road cut between Hills 296 and 338", basis: sourced, claim: "030.34" }
+      - { unit: prison-force, does: "opens fire with machine guns at the prison, at 08:30 or about 09:00",
+          basis: sourced, claim: "030.34" }
+      - { unit: hill-338-force, does: "closes the road behind the company, from the slopes of Hills 296 and 338",
+          basis: sourced, claim: "030.34" }
+    decides: "About half the city is in American and South Korean hands at dusk (030.36), though MacArthur's Communique 9 has announced
+      that all of it is taken (030.25). The middle of the city is still North Korean, and one company is cut off on the road in the
+      north-west."
+  - page: seoul-to-government-house
+    title: "Seoul: To Government House"
+    opens: "On the morning of 27 September the 2nd Battalion of the 1st Marines stands on the boulevard close below the tip of the
+      spur of Hill 296, and the 1st Battalion by the railway station. The 3rd Battalion of the 5th Marines stands on the spur,
+      with the 1st behind it. D Company of the 7th Marines is in its road cut. Most of the North Koreans have left the spur in the
+      night. Others still hold guns near the station, the crossings in the centre, the barricade at Gwanghwamun,
+      and Hill 338."
+    moves:
+      - { unit: south-korean-marines, does: "raise the South Korean flag on the roof of Government House at dawn, by the
+            Encyclopedia of Korean Culture alone", basis: sourced, claim: "030.39" }
+      - { unit: 7th-marines, does: "send tanks and infantry down the road from Kaesong in the morning, and relieve D Company",
+          basis: sourced, claim: "030.34" }
+      - { unit: d-company-7th-marines, does: "goes back up the road with the men who relieved it", basis: sourced,
+          claim: "030.34" }
+      - { unit: 3rd-battalion-5th-marines, does: "has the Seoul Middle School by 10:15, goes east to Gwanghwamun, and up
+            the wide avenue to Government House, which it has at 15:08", basis: sourced, claim: "030.38" }
+      - { unit: gwanghwamun-defenders, does: "hold the last barricade in the centre until a flame-throwing tank breaks it",
+          basis: sourced, claim: "030.38" }
+      - { unit: 1st-battalion-5th-marines, does: "turns off to the north and has the top of Hill 338 about 19:00",
+          basis: sourced, claim: "030.38" }
+      - { unit: 1st-battalion-1st-marines, does: "is stopped near the railway station until tanks burn out the guns there",
+          basis: sourced, claim: "030.31" }
+      - { unit: 2nd-battalion-1st-marines, does: "drives into the heart of the city and raises the American flag over the
+            consulates of France, the Soviet Union and the United States between 11:00 and 15:37", basis: sourced,
+          claim: "030.37" }
+      - { unit: boulevard-defenders, does: "give way in front of the 1st Marines at 16:30, and the last defenders leave the city
+            in the night", basis: sourced, claim: "030.40" }
+      - { unit: 2nd-battalion-1st-marines, does: "sweeps the north-east of the city with its regiment on the 28th and has
+            the heights over the Uijeongbu road, Hills 132 and 133, by evening", basis: sourced, claim: "030.41" }
+      - { unit: 1st-battalion-1st-marines, does: "goes forward beside the 2nd Battalion on the 28th, held up by mines and
+            small groups and no more", basis: sourced, claim: "030.41" }
+      - { unit: hill-224-force, does: "still stops the 7th Marines short of Hill 224, north of the city, on the 28th",
+          basis: sourced, claim: "030.41" }
+    decides: "Seoul is taken. The last defenders leave in the night of 27 to 28 September, and on the 28th the marines
+      have the heights in the north-east. The North Koreans who got away hold the road to Uijeongbu north of the city.
+      The North's history has the city lost on the 29th (030.40)."
+card:
+  site: "The streets of Seoul, from Mapo Boulevard to Government House"
+  sides:
+    - name: "Americans and South Koreans"
+      family: usa
+      commanders: []
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: [Edward Almond, Oliver Smith, Lewis Puller, Raymond Murray, Homer Litzenberg]
+          casualties: "Montross: 711 in the whole 1st Marine Division from 25 to 28 September, 103 of them killed in
+            action"
+          casualties_claims: ["030.42"]
+          casualties_cover: ["1st Marine Division"]
+        - name: "South Korea"
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean marines: "No claim holds a figure. The one figure found stands in a photo caption of Daugherty
+              (.references/web.archive.org-web-2020-https-www.usmcu.edu-Portals-218-KoreanWar-TrainWreckers-GhostKillers.txt):
+              more than 50 killed and 100 wounded in the battle for the capital. It gives no days, and may count the
+              ridges west of the city: the same file has the 1st Battalion lose 32 killed and 68 wounded at Hill 56
+              on 23 September, before the fighting in the streets."
+    - name: "North Koreans"
+      family: north-korea
+      commanders: [Choe Yong-gon]
+      strength: "Appleman: at least 20,000 in the city once reinforcements had come. Alexander: after the evening of
+        25 September no more than the equivalent of an armoured brigade"
+      strength_claims: ["030.46"]
+      casualties: "Montross: 4,284 from 25 to 28 September without the prisoners, by the marines' own estimate"
+      casualties_claims: ["030.45"]
+      casualties_missing:
+        North Korean 25th Brigade: "The figure is the American estimate for all the troops in front of the 1st Marine Division,
+          and is not divided by unit. Of the night attack alone the dead are 250 by Appleman and 475 to 500 by Montross (030.28)."
+        North Korean 18th Division: "No file read gives what it lost in the city or under the air attack on its way out
+          (030.45)."
+        Other North Korean units in the city: "The sources name what was left of the 78th Independent Regiment, the Seoul City
+          Regiment, the 43rd Tank Regiment, the 19th Anti-aircraft Regiment, the 513th Artillery Regiment and the 17th Rifle
+          Division, and by Montross alone a 76th Independent Regiment (030.48). Montross's list of units also has the 10th
+          Railroad Regiment and a battalion of the 111th Security Regiment in Seoul. It has the 78th suffer heavy losses
+          and the 76th leave almost intact, with no number. No file read says where in the city each stood, or counts its dead and wounded."
+  outcome: "American and South Korean victory: Seoul is taken"

@@ -1,0 +1,309 @@
+# The maps of section 050, by page id. Zones and families are those of map-design.yaml.
+the-broken-bridge:
+  bbox: [125.3, 39.5, 125.8, 39.85]
+  zones: [south-korea-1950-10-25, north-korea-1950]
+  routes:
+    - id: australians-1950-kujin
+      family: australia
+      stations: [Chongchon, Kujin, the west bank of the Taeryong]
+      passage: "Kelly, Hard Road to Pakchon, The Bridge at Kujin; claims 050.3 and 050.5"
+      basis: reconstruction
+      why: "Kelly has the battalion lead from the Chongchon and reach Kujin at 4 pm, and two companies dig in 400 metres beyond the river. He names no road, so the line follows the road north from the crossing of the Chongchon at Anju."
+    - id: middlesex-1950-taeryong
+      family: britain
+      stations: [Kujin, a point three miles west of the Taeryong]
+      passage: "Appleman, ch. XXXIII, On the West Coastal Road; Kelly, To Chongju; claims 050.11 and 050.12"
+      basis: reconstruction
+      why: "Kelly has the Middlesex pass through on the afternoon of 26 October, and Appleman has them fight three miles west of the river on the 27th. The point is measured along the road to Chongju."
+  markers:
+    kujin:
+      name: Kujin
+      what: "the village on the Taeryong with the broken concrete bridge, 3 kilometres south of Pakchon"
+      note: "Australians cross a broken bridge, 25 October 1950"
+      holder: contested
+      basis: sourced
+      rank: 2
+    pakchon:
+      name: Pakchon
+      what: "the town that one Australian company clears on the evening of 25 October"
+      note: "An Australian company clears the town, 25 October 1950"
+      holder: contested
+      basis: sourced
+      rank: 1
+  unmarked:
+    Chongju: "the brigade's goal, west of the frame; marked on the page that tells of it"
+    the Chongchon: "the river the brigade comes from, drawn as water and a station of the route"
+    the Taeryong: "the river itself, drawn as water; the marker of Kujin stands at the crossing"
+    the Yalu: "the goal of MacArthur's order, far north of the frame"
+the-yalu-at-chosan:
+  bbox: [125.35, 39.98, 126.6, 40.95]
+  zones: [south-korea-1950-10-26, north-korea-1950]
+  routes:
+    - id: south-korean-7th-regiment-1950-chosan
+      family: south-korea
+      stations: [Huichon, Onjong, Kojang, Chosan]
+      passage: "Appleman, ch. XXXIII, ROK Troops Reach the Yalu; claims 050.16, 050.17 and 050.18"
+      basis: reconstruction
+      why: "Appleman names each town and the order in which the regiment passed them. The road between the towns is the one that joins them through the valleys, and no source draws it."
+  markers:
+    chosan:
+      name: Chosan
+      what: "the town on the Yalu with the floating footbridge into China"
+      note: "South Korean troops reach the Yalu, 26 October 1950"
+      holder: contested
+      basis: sourced
+    kojang:
+      name: Kojang
+      what: "the town where the South Korean 7th Regiment stopped for the night of 25 October, and where its main body stayed or came back on the 26th"
+      note: "Taken by the South Korean 7th Regiment on 25 October 1950"
+      holder: south-korea
+      basis: sourced
+    onjong:
+      name: Onjong
+      what: "the town on the road behind the regiment, attacked by the Chinese at 03:30 on 26 October"
+      note: "The Chinese take the town early on 26 October 1950"
+      holder: contested
+      basis: sourced
+    huichon:
+      name: Huichon
+      what: "the town in the valley of the Chongchon where the regiment left the main road"
+      note: "The 6th Division comes in on the night of 23 October 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    the Yalu: "the border, drawn as water; the marker of Chosan stands on it"
+    the Chongchon: "the valley the regiment leaves at Huichon; drawn as water"
+night-at-kojo:
+  bbox: [127.3, 38.82, 128.05, 39.28]
+  zones: [south-korea-1950-10-27, north-korea-1950]
+  routes:
+    - id: marines-1950-kojo
+      family: usa
+      stations: [Wonsan, Kojo]
+      passage: "Montross and Canzona, ch. III, 1/1 Sent to Kojo; Appleman, ch. XXXVII; claim 050.29"
+      basis: reconstruction
+      why: "The battalion went by train, 39 miles down the coast. The line follows the coastal railway, whose course no source read draws."
+  markers:
+    wonsan-marines:
+      name: Wonsan
+      what: "the port where the American 1st Marine Division comes ashore from 26 October; the next page shows it too, so it has no note"
+      holder: south-korea
+      basis: sourced
+    kojo:
+      name: Kojo
+      what: "the small port the marine battalion is sent to hold; its companies stand in the hills west, south and south-west of the town"
+      note: "North Koreans attack a marine battalion, 27 October 1950"
+      holder: contested
+      basis: sourced
+      rank: 2
+    tongchon:
+      name: Tongchon
+      what: "the large village about two miles south of the marines' southern company, where the attackers' command post was thought to be"
+      note: "Struck by American aircraft on 28 October 1950"
+      holder: contested
+      basis: sourced
+      rank: 1
+  unmarked:
+    the Pusan Perimeter: "where the attackers had come from; far south of the frame"
+    Hill 109: "one of the hills of the marines, two miles from Kojo and too near its marker in this frame"
+    Hill 117 (Kojo): "one of the hills west of the town, too near the marker of Kojo in this frame"
+the-road-to-majon-ni:
+  bbox: [126.85, 38.0, 128.05, 39.35]
+  zones: [south-korea-1950-10-28, north-korea-1950]
+  routes:
+    - id: marines-1950-majon-ni
+      family: usa
+      stations: [Wonsan, Munchon-ni, Majon-ni]
+      passage: "Montross and Canzona, ch. IV, Majon-ni and Ambush Alley; Appleman, ch. XXXVII; claims 050.45, 050.46 and 050.54"
+      basis: reconstruction
+      why: "The road is 28 miles long for 16 air miles and climbs through a 3,000-foot pass, with Munchon-ni near the top of it. The bends between the three places are inferred from the ground."
+  markers:
+    majon-ni:
+      name: Majon-ni
+      what: "the village at the meeting of the roads to Wonsan, Seoul and Pyongyang, held by a marine battalion in one ring"
+      note: "A marine battalion holds the junction from 28 October 1950"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    ambush-alley:
+      name: Ambush Alley
+      what: "the road through the 3,000-foot pass between Wonsan and Majon-ni, where the convoys are ambushed"
+      note: "Supply convoys are ambushed here, 2 to 7 November 1950"
+      holder: south-korea
+      basis: reconstruction
+      why: "The name is that of the whole road. The marker stands near the top of the pass on its eastern side, where E Company was ambushed on 7 November, four miles short of Munchon-ni."
+      rank: 1
+    wonsan-marines:
+      name: Wonsan
+      what: "the port the convoys start from; the page before shows it too, so it has no note"
+      holder: south-korea
+      basis: sourced
+    hwacheon-dam:
+      name: Hwacheon Dam
+      what: "the dam east of the town of Hwacheon, whose guards were scattered on 22 October"
+      note: "Its guards are scattered on 22 October 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Seoul: "the end of one of the three roads that meet at Majon-ni; outside the frame"
+    Pyongyang: "the end of one of the three roads that meet at Majon-ni; outside the frame"
+    Munchon-ni: "a station of the route, named for the place of one ambush"
+    Hwacheon: "the town west of the dam; the marker of the dam carries it"
+    the Bukhan: "the river that rose when the gates were opened; drawn as water"
+    the Imjin: "the river whose head lies at Majon-ni; drawn as water"
+iwon-to-hyesanjin:
+  bbox: [127.6, 40.15, 129.0, 41.55]
+  zones: [south-korea-1950-10-29, north-korea-1950]
+  routes:
+    - id: american-17th-infantry-1950-hyesanjin
+      family: usa
+      stations: [Iwon, Pungsan, Ungi, Kapsan, Hyesanjin]
+      passage: "Appleman, ch. XXXVIII, U.S. 7th Infantry Division Reaches Manchurian Border; claims 050.61 to 050.67"
+      basis: reconstruction
+      why: "Appleman names each place, with 120 road miles from the beach to Pungsan. The line between them follows the mountain road, whose course no source read draws."
+  markers:
+    iwon:
+      name: Iwon
+      what: "the beach where the American 17th Infantry lands"
+      note: "The American 17th Infantry lands, 29 October 1950"
+      holder: south-korea
+      basis: sourced
+    pungsan:
+      name: Pungsan
+      what: "the town about halfway to Hyesanjin, where North Koreans attack on 1 and 2 November"
+      note: "North Koreans attack here on 1 and 2 November 1950"
+      holder: north-korea
+      basis: sourced
+    kapsan:
+      name: Kapsan
+      what: "the town the 17th Infantry takes with tanks and guns"
+      note: "Taken by the Americans on 19 November 1950"
+      holder: north-korea
+      basis: sourced
+    hyesanjin:
+      name: Hyesanjin
+      what: "the town on the Yalu, about 85 percent destroyed from the air"
+      note: "The Americans reach the Yalu on 21 November 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Yalu: "the border, drawn as water; the marker of Hyesanjin stands on it"
+    the Ungi: "a river and a station of the route, between Pungsan and Kapsan"
+    Chosan: "named for the comparison alone; marked on the page that tells of it"
+chongju:
+  bbox: [124.6, 39.5, 125.75, 40.05]
+  zones: [south-korea-1950-10-29, north-korea-1950]
+  routes:
+    - id: australians-1950-chongju
+      family: australia
+      stations: [Kujin, the ridge east of the Talchon]
+      passage: "Kelly, To Chongju; Appleman, ch. XXXIII, On the West Coastal Road; claim 050.74"
+      basis: reconstruction
+      why: "Both tell of the brigade's advance along the road to Chongju and of the ridge on the east bank of the Talchon. The line follows the road between the two."
+    - id: american-21st-infantry-1950-chonggo-dong
+      family: usa
+      stations: [Chongju, Kwaksan, Chonggo-dong]
+      passage: "Appleman, ch. XXXIII, On the West Coastal Road; claims 050.84 and 050.85"
+      basis: reconstruction
+      why: "Appleman has the regiment pass through the brigade, fight west of Kwaksan in the night and reach Chonggo-dong by noon on 1 November. The line follows the coastal road. Its way back is the same road and is not drawn a second time."
+  markers:
+    chongju:
+      name: Chongju
+      what: "the town behind the ridges, entered by the Argylls on 30 October"
+      note: "The Argylls enter the town on 30 October 1950"
+      holder: north-korea
+      basis: sourced
+    chonggo-dong:
+      name: Chonggo-dong
+      what: "the village eighteen air miles from Sinuiju where the American 21st Infantry is halted"
+      note: "The American 21st Infantry is halted, 1 November 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman gives the distance to Sinuiju alone. The point is set on the coastal road beyond Kwaksan at that distance."
+    chongchon-river:
+      name: Chongchon River
+      what: "the river the American 21st Infantry is ordered back to"
+      note: "The Americans are ordered back here, 1 November 1950"
+      holder: none
+      basis: sourced
+  unmarked:
+    Kwaksan: "a station of the American route, where a night ambush was beaten off"
+    Anju: "the town of the hospital where Charles Green died, near the marker of the Chongchon"
+    the Talchon: "the river before Chongju; the battle card stands on the ridge above it"
+    the Yalu: "the border, west of the frame; the text gives the distance to it"
+    Sinuiju: "the town on the Yalu that the distance is measured to; outside the frame"
+    the Taeryong: "the river the brigade has left behind; drawn as water"
+    Cheongju: "the town in the south, named to keep the two apart and not a place of this page"
+the-orang-river:
+  bbox: [128.95, 40.55, 130.05, 41.85]
+  zones: [south-korea-1950-11-12, north-korea-1950]
+  routes:
+    - id: south-korean-capital-division-1950-orang
+      family: south-korea
+      stations: [Songjin, Kilchu, Orang River]
+      passage: "Appleman, ch. XXXVIII, ROK I Corps Attacks up the Coastal Road; claims 050.88, 050.89 and 050.91"
+      basis: reconstruction
+      why: "Appleman names the three places and the coastal road. The line follows that road."
+    - id: north-korean-507th-brigade-1950-orang
+      family: north-korea
+      stations: [Chongjin, Nanam, Orang River]
+      passage: "Appleman, ch. XXXVIII, ROK I Corps Attacks up the Coastal Road; claims 050.91 and 050.93"
+      basis: reconstruction
+      why: "Appleman has fresh troops seen from the air on the coastal road, coming south from Chongjin and Nanam, and names the 507th Brigade and a regiment of the 41st Division in the battle. The line follows that road."
+  markers:
+    kilchu:
+      name: Kilchu
+      what: "the town the Capital Division went round and took"
+      note: "Taken by the South Koreans on 5 November 1950"
+      holder: south-korea
+      basis: sourced
+    orang-river:
+      name: Orang River
+      what: "the river thirty miles above Kilchu that the Capital Division is thrown back over, and crosses again"
+      note: "The South Koreans cross again on 20 November 1950"
+      holder: contested
+      basis: sourced
+  unmarked:
+    Songjin: "the town on the coast taken on 28 October; a station of the route"
+    Chongjin: "where the North Korean troops came from; a station of the route, and marked on the next page"
+    Nanam: "where the North Korean troops came from; a station of the route"
+chongjin:
+  bbox: [129.45, 41.3, 130.1, 41.95]
+  zones: [south-korea-1950-11-25, north-korea-1950]
+  routes:
+    - id: south-korean-18th-regiment-1950-chongjin
+      family: south-korea
+      stations: [Orang River, the southern outskirts of Chongjin]
+      passage: "Appleman, ch. XXXVIII, ROK I Corps Attacks up the Coastal Road; claims 050.99 and 050.100"
+      basis: reconstruction
+      why: "Appleman gives where the regiment stood on the evening of 25 November, and the coastal road as the way of the division. The line follows that road."
+    - id: south-korean-cavalry-regiment-1950-chongjin
+      family: south-korea
+      stations: [Orang River, Chongjin airfield]
+      passage: "Appleman, ch. XXXVIII, ROK I Corps Attacks up the Coastal Road; claims 050.99 and 050.100"
+      basis: reconstruction
+      why: "Appleman has the regiment seize the airfield on the western edge of the city. Where it left the coastal road is inferred."
+    - id: south-korean-1st-regiment-1950-chongjin
+      family: south-korea
+      stations: [Orang River, a point five miles north of Chongjin]
+      passage: "Appleman, ch. XXXVIII, ROK I Corps Attacks up the Coastal Road; claims 050.99 and 050.100"
+      basis: reconstruction
+      why: "Appleman has the regiment move round the city to a point 5 miles north of it. That it went round the landward side, west of the airfield, is inferred from the coast on the other."
+  markers:
+    chongjin:
+      name: Chongjin
+      what: "the industrial city that the Capital Division goes round on 25 November and takes the next day"
+      note: "The Capital Division goes round the city, 25 November 1950"
+      holder: north-korea
+      basis: sourced
+    chongjin-airfield:
+      name: Chongjin airfield
+      what: "the airfield on the western edge of the city"
+      note: "Seized by the Cavalry Regiment on 25 November 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    the Orang: "the river the division set out from on 20 November; the first station of the three routes"
+    Hoeryong: "the town on the border that the South Koreans planned to go on to; north of the frame"
+    the Chongchon: "the valley in the west where the Chinese attack; some 400 kilometres from this frame, and told in a sentence"
+    the Yalu: "the border, outside the frame; named for where the front stands as the story ends"

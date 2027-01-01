@@ -1,0 +1,26 @@
+lnglat: [125.75, 39.02]
+name: "Capture of Pyongyang"
+date: "18 to 20 October 1950"
+result: "American and South Korean victory"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [pyongyang-5th-cavalry]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Americans and South Koreans"
+    color: usa
+    forces:
+      - name: "American 1st Cavalry Division"
+        color: usa
+        commanders: ["Hobart Gay", "Marcel Crombez"]
+      - name: "South Korean army"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    strength: "Fewer than 8,000 men of two divisions, by the Eighth Army's estimate*"
+    casualties: "Nearly 300 killed near Kojo-dong on 19 October, by an estimate*"

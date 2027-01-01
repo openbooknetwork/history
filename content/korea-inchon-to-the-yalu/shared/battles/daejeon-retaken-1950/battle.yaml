@@ -1,0 +1,18 @@
+lnglat: [127.53, 36.31]
+name: "Daejeon retaken"
+date: "27 to 28 September 1950"
+result: "American victory: the North Koreans leave the heights in the night, and Daejeon is entered"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [daejeon-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American 24th Division"
+    color: usa
+    commanders: ["John Church"]
+  - name: "North Koreans"
+    color: north-korea
+    commanders: []
+    casualties: "300 captured on 27 September, and on the 28th more than the Americans could count*"

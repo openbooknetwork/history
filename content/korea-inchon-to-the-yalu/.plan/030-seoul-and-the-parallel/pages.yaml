@@ -8,6 +8,8 @@
     follows it. By 15:00 an American battalion has the top of Namsan, the hill that looks over the streets of Seoul,
     which the Americans call South Mountain. The rest of the force turns east along the river towards the hills over the
     road out of the city. Before dawn on the 26th about 1,000 North Koreans attack the hilltop and are thrown back."
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11",
+    "030.12", "030.13", "030.14", "030.15", "030.16"]
   markers: [sinsa-ri-ferry, namsan, hill-120, hill-348]
   battles: [{ id: south-mountain-1950, phases: false }]
 - id: the-barricades-of-seoul
@@ -19,8 +21,49 @@
     They have closed the main streets with chest-high walls of earth-filled bags, with mines in front and guns behind.
     Just before midnight the American General Almond, who commands the X Corps, announces that the city is free, while
     most of it is still to be fought for."
+  rests_on: ["030.16", "030.19", "030.20", "030.21", "030.23", "030.24", "030.46", "030.47", "030.48", "030.49", "030.50",
+    "030.51", "030.67"]
   markers: [mapo-boulevard, seoul-station, gwanghwamun, government-house, sodaemun-prison, uijeongbu-road]
   battles: [{ id: seoul-recaptured-1950, phases: true }]
+- id: seoul-into-the-streets
+  title: "Seoul: Into the Streets"
+  date: "25 – 26 September 1950"
+  when: "1950-09-25"
+  until: "1950-09-26"
+  tells: "The American 1st Marines go about 2,000 yards into the city along Mapo Boulevard, to Hills 97 and 82, while the
+    5th Marines take the last hills at the western edge and get down onto the spurs of Hill 296. Soon after 20:00 General
+    Almond orders an attack at once in the night, and General Smith objects and is told to obey. The North Koreans attack
+    first. About 200 men strike the 5th Marines on the spur, and shortly before 02:00 on the 26th about 700 men with tanks
+    come down the boulevard against the 1st Marines. Artillery, mines and rockets break them by daylight."
+  phase_of: seoul-recaptured-1950
+  markers: []
+  battles: []
+- id: seoul-barricade-by-barricade
+  title: "Seoul: Barricade by Barricade"
+  date: "26 September 1950"
+  when: "1950-09-26"
+  tells: "The American 1st Marines fight all day along Mapo Boulevard and gain less than a mile. At each barricade aircraft
+    and mortars strike first, engineers clear the mines, tanks break the wall and the infantry follows, which takes up to an hour. On
+    the right the railway station is cleared by dark, or the next morning by another account. The 5th Marines hardly get on
+    from the spur of Hill 296, and a company of the 7th Marines is cut off near Sodaemun Prison. Soon after 14:00
+    General MacArthur announces that Seoul is taken. At dusk about half of it is."
+  phase_of: seoul-recaptured-1950
+  markers: []
+  battles: []
+- id: seoul-to-government-house
+  title: "Seoul: To Government House"
+  date: "27 – 28 September 1950"
+  when: "1950-09-27"
+  until: "1950-09-28"
+  tells: "In the morning the American 5th Marines find the spur of Hill 296 nearly empty. They break the last barricade at
+    Gwanghwamun with a flame-throwing tank and have Government House at 15:08, where a South Korean account has South Korean marines
+    raise their flag at dawn. The 1st Marines reach the heart of the city, the North Korean resistance gives way at 16:30,
+    and the last defenders leave in the night. On the 28th the 1st Marines have the heights over the Uijeongbu road. The
+    four days cost the 1st Marine Division 711 men, 103 of them killed in action. No count of the civilians killed in the
+    streets was found."
+  phase_of: seoul-recaptured-1950
+  markers: []
+  battles: []
 - id: leave-to-go-north
   title: "Leave to Go North"
   date: "27 September – 7 October 1950"
@@ -30,6 +73,8 @@
     parallel, the line that divided the two states, to destroy the North Korean army. On the 29th he hands Seoul back to
     the South Korean President Syngman Rhee in Government House, in a city still burning. On 7 October the General
     Assembly of the United Nations backs the advance."
+  rests_on: ["030.54", "030.55", "030.56", "030.57", "030.58", "030.59", "030.60", "030.61", "030.62", "030.63", "030.64",
+    "030.65", "030.66", "030.88"]
   markers: [seoul-returned, gimpo-airfield-september-29, parallel-38]
   battles: []
 - id: back-to-daejeon
@@ -43,7 +88,9 @@
     Korean soldiers captured him on 25 August, after thirty-six days in the mountains. In the south-west, columns of the
     American 25th Division drive from Jinju to the Geum River. They free 86 American prisoners at Namwon on the 28th and
     take Gunsan without a fight on the 30th."
-  markers: [daejeon-retaken, okcheon, jinju-september, hadong, namwon, gunsan, geum-river-mouth]
+  rests_on: ["030.68", "030.69", "030.70", "030.71", "030.72", "030.73", "030.74", "030.75", "030.76", "030.77", "030.78",
+    "030.79", "030.80", "030.81", "030.82", "030.83"]
+  markers: [daejeon-retaken, okcheon, jinju-september, hadong, namwon, gunsan]
   battles: [{ id: daejeon-retaken-1950, phases: false }]
 - id: over-the-parallel
   title: "Over the Parallel"
@@ -54,5 +101,7 @@
     Samcheok on the 29th, and was told that afternoon to cross the 38th parallel and go on to Wonsan. On 30 September its
     patrols cross the line. Two companies follow the next day and come under fire from old positions north of it. The
     division goes on up the coast road into North Korea, and on 2 October it has its command post at Yangyang."
+  rests_on: ["030.66", "030.84", "030.85", "030.86", "030.87", "030.88", "030.89", "030.90", "030.91", "030.92", "030.93",
+    "030.94"]
   markers: [yeongdeok-september, samcheok, gangneung, crossing-of-the-parallel, yangyang]
   battles: []

@@ -1,0 +1,108 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it. All four battles have a card alone.
+- id: yeongdeungpo-1950
+  page: yeongdeungpo
+  phases: false
+  name: "Battle of Yeongdeungpo"
+  date: "20 – 22 September 1950"
+  site: "Yeongdeungpo, on the south bank of the Han across from Seoul"
+  sides:
+    - name: "American marines"
+      family: usa
+      commanders: ["Lewis Puller"]
+      casualties: "On 21 September 11 killed and 74 wounded in the 2nd Battalion, and 11 killed and 18 wounded in the 3rd (Montross and Canzona). No total is known"
+      casualties_claims: ["020.17", "020.18"]
+      casualties_missing:
+        1st Marines: "No file read gives the regiment's losses for the battle. The figure holds two of its three battalions, on 21 September alone."
+    - name: "North Korean army"
+      family: north-korea
+      commanders: []
+      strength: "About 5,000 organized troops in the area before the 87th Regiment came (Appleman)"
+      strength_claims: ["020.15"]
+      casualties: "About 300 dead on 20 September (Appleman, Alexander), and 275 (Appleman) or 210 (Alexander) round the dike by 22 September, all American counts"
+      casualties_claims: ["020.5", "020.14"]
+      casualties_missing:
+        87th Regiment: "The figure counts the dead at two places and not by regiment. Appleman reports 80 per cent losses in one battalion of the regiment, and no total."
+        18th Division: "Parts of it fought here, by Appleman. The figure counts the dead at two places and not by division, and no file read gives its losses."
+  outcome: "American victory: the North Koreans leave the town in the night of 21 to 22 September"
+- id: hill-296-1950
+  page: the-ridges-before-seoul
+  phases: false
+  name: "Ridges West of Seoul"
+  date: "22 – 25 September 1950"
+  site: "the ridges from Hill 296 to the Han, at the western edge of Seoul"
+  sides:
+    - name: "Americans and South Koreans"
+      family: usa
+      commanders: []
+      forces:
+        - name: "American 5th Marines"
+          family: usa
+          commanders: ["Raymond Murray"]
+          casualties: "176 (Appleman) or 178 (Alexander) of the 206 men of D Company on 24 September. On Hill 105 South 27 killed and 72 wounded up to 24 September (Montross and Canzona). No total is known"
+          casualties_claims: ["020.31", "020.35"]
+          casualties_missing:
+            5th Marines: "No file read gives the regiment's losses for the four days. The figure holds one company on one day, and one battalion up to 24 September."
+        - name: "South Korean marines"
+          family: south-korea
+          commanders: []
+          casualties: "32 killed and 68 wounded in the attack of 23 September (Daugherty). No total is known"
+          casualties_claims: ["020.111"]
+          casualties_missing:
+            South Korean marine battalion: "The figure holds the attack of 23 September alone. Appleman has the battalion decimated on 22 September too, and no file read gives a number for that day."
+    - name: "North Korean army"
+      family: north-korea
+      commanders: ["Wol Ki-chan", "Pak Han-lin"]
+      strength: "25th Brigade: about 2,500 (Appleman), more than 4,000 (Alexander) or 4,000 to 5,000 (Montross and Canzona). 78th Independent Regiment: 1,500 to 2,000 (Alexander)"
+      strength_claims: ["020.23", "020.24"]
+      casualties: "1,750 killed, by an American estimate (Appleman, Montross and Canzona)"
+      casualties_claims: ["020.33"]
+      casualties_cover: [25th Brigade, 78th Independent Regiment, Seoul City Regiment]
+  outcome: "American and South Korean victory: the western defences of Seoul fall on 25 September"
+- id: hill-282-1950
+  page: hill-282
+  phases: false
+  name: "Battle of Hill 282"
+  date: "23 September 1950"
+  site: "Hill 282, near Seongju"
+  sides:
+    - name: "British 27th Brigade"
+      family: britain
+      commanders: ["Kenneth Muir"]
+      strength: "Two companies of the Argylls (Appleman)"
+      strength_claims: ["020.56"]
+      casualties: "13 killed, 74 wounded and 2 missing, about 60 of the 89 by the mistaken American air attack (Appleman)"
+      casualties_claims: ["020.62"]
+      casualties_cover: [Argyll battalion]
+    - name: "North Korean army"
+      family: north-korea
+      commanders: []
+      casualties: "Very heavy, by the citation of Major Muir, which gives no number"
+      casualties_claims: ["020.63"]
+      casualties_missing:
+        10th Division: "It fought round Seongju, by Appleman, and no file read names the troops on Hill 388. The citation of Major Muir says that the losses at the crest were very heavy, and gives no number."
+  outcome: "North Korean victory: the Argylls lose the hill by 15:00"
+- id: gimcheon-1950
+  page: gimcheon
+  phases: false
+  name: "Battle of Gimcheon"
+  date: "24 – 25 September 1950"
+  site: "Gimcheon and the road east of it"
+  sides:
+    - name: "American 24th Division"
+      family: usa
+      commanders: ["John Church"]
+      casualties: "About 100 killed or wounded in the 5th Regimental Combat Team and the units with it; 6 tanks in the whole division (Appleman)"
+      casualties_claims: ["020.106", "020.107"]
+      casualties_cover: [5th Regimental Combat Team]
+      casualties_missing:
+        24th Division: "No file read gives the losses of its own regiments, the 21st Infantry among them. The figure of men holds the 5th Regimental Combat Team, which was attached to it, with the units in support."
+    - name: "North Korean army"
+      family: north-korea
+      commanders: []
+      casualties: "8 tanks; the 849th Anti-tank Regiment practically destroyed (Appleman). No count of men is known"
+      casualties_claims: ["020.107", "020.108"]
+      casualties_missing:
+        9th Division: "No file read gives its losses at Gimcheon."
+        105th Armoured Division: "The figure holds tanks lost before the town, and no file read gives its losses in men."
+        849th Anti-tank Regiment: "Appleman has it practically destroyed, and gives no count."
+  outcome: "American victory: the town is taken on 25 September"

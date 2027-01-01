@@ -1,0 +1,172 @@
+# The battles of section 050. Each has a card alone. A figure names its author.
+- id: kujin-1950
+  page: the-broken-bridge
+  phases: false
+  name: Battle of the Broken Bridge at Kujin
+  date: "25 – 26 October 1950"
+  site: Kujin
+  sides:
+    - name: Australia
+      family: australia
+      commanders: [Charles Green]
+      strength: "Two companies on the west bank, and the rest of the battalion round Kujin (Kelly)"
+      strength_claims: ["050.5"]
+      casualties: "8 killed and 22 wounded (Kelly)"
+      casualties_claims: ["050.8"]
+      casualties_cover: [3rd Battalion of the Royal Australian Regiment]
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "Infantry with two T-34 tanks in the attack at 4 am (Kelly)"
+      strength_claims: ["050.7"]
+      casualties: "100 killed and 50 taken prisoner (Kelly)"
+      casualties_claims: ["050.9"]
+      casualties_cover: [North Korean force at Kujin]
+  outcome: The Australians hold the west bank
+- id: kojo-1950
+  page: night-at-kojo
+  phases: false
+  name: Battle of Kojo
+  date: "27 – 28 October 1950"
+  site: Kojo
+  sides:
+    - name: United States
+      family: usa
+      commanders: [Jack Hawkins]
+      casualties: "23 killed, 47 wounded and 4 missing (Montross and Canzona), or 27 killed, 39 wounded and 3 missing (Appleman)"
+      casualties_claims: ["050.36"]
+      casualties_cover: ["1st Battalion, 1st Marines"]
+    - name: North Korea
+      family: north-korea
+      commanders: [Cho Il-kwon]
+      strength: "An estimated 1,000 to 1,200 men (Montross and Canzona)"
+      strength_claims: ["050.32"]
+      casualties: "An estimated 250 killed, and 83 taken prisoner (Montross and Canzona)"
+      casualties_claims: ["050.38"]
+      casualties_cover: [North Korean 5th Division]
+  outcome: The marines hold, and the North Koreans draw off into the hills
+- id: majon-ni-1950
+  page: the-road-to-majon-ni
+  phases: false
+  name: Battle of Majon-ni
+  date: "28 October – 12 November 1950"
+  site: Majon-ni
+  sides:
+    - name: American and South Korean marines
+      family: usa
+      commanders: []
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Thomas Ridge]
+          casualties: "In the battalion at Majon-ni 16 killed, 4 dead of wounds and 45 wounded (Montross and Canzona); in E Company on the road, on 7 November, 8 killed (Appleman)"
+          casualties_claims: ["050.59", "050.55"]
+          casualties_cover: ["3rd Battalion, 1st Marines"]
+          casualties_missing:
+            "1st Battalion, 1st Marines": "A Company escorted the convoy of 4 and 5 November. Montross and Canzona, ch. IV, give it eight wounded and 16 injured on the 4th, and no claim holds the figure."
+            "2nd Battalion, 1st Marines": "The figure holds E Company alone, and its killed of 7 November alone: its wounded are 38 by Montross and Canzona and 31 by Appleman."
+            "1st Battalion, 15th Infantry": "Of the American 3rd Division, shot at on the road to Majon-ni on 12 November, on its way to relieve the marines. Montross and Canzona, ch. IV, give two killed and four wounded, and no claim holds the figure."
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            3rd Battalion of the South Korean marines: "Montross and Canzona, ch. IV, give two killed and six wounded for the whole ring in the last attack, and do not say whose they were. No claim holds the figure."
+    - name: North Korea
+      family: north-korea
+      commanders: [Pak Sun-chol]
+      strength: "Reported as 11,000, a doubtful number (Montross and Canzona)"
+      strength_claims: ["050.49"]
+      casualties: "An estimated 525 killed, and 1,395 taken prisoner (Montross and Canzona)"
+      casualties_claims: ["050.60"]
+      casualties_cover: [North Korean 15th Division]
+  outcome: The marines hold the road junction
+- id: chongju-1950
+  page: chongju
+  phases: false
+  name: Battle of Chongju
+  date: "29 October 1950"
+  site: Chongju
+  sides:
+    - name: 27th British Commonwealth Brigade and American tanks
+      family: australia
+      commanders: [Basil Coad]
+      forces:
+        - name: Australia
+          family: australia
+          commanders: [Charles Green]
+          casualties: "9 killed and 30 wounded (Appleman and Kelly)"
+          casualties_claims: ["050.78"]
+          casualties_cover: [3rd Battalion of the Royal Australian Regiment]
+        - name: United States
+          family: usa
+          commanders: []
+          casualties_missing:
+            American tanks with the Australians: "Kelly has one tank knocked out on the ridge south of the road. No file read gives the losses in men, and no claim holds the tank."
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "Infantry with dug-in tanks (Kelly)"
+      strength_claims: ["050.74"]
+      casualties: "150 dead counted the next morning, then 12 killed and 10 taken prisoner (Kelly)"
+      casualties_claims: ["050.79"]
+      casualties_cover: [North Korean force before Chongju]
+  outcome: The Australians take the ridges and hold them
+- id: orang-chon-1950
+  page: the-orang-river
+  phases: false
+  name: Battle of the Orang River
+  date: "12 – 20 November 1950"
+  site: Orang River
+  sides:
+    - name: South Korea and the United States
+      family: south-korea
+      commanders: []
+      forces:
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            Capital Division: "No file read gives its losses on the Orang, for the division or for its 18th and 1st Regiments."
+        - name: United States
+          family: usa
+          commanders: []
+          casualties_missing:
+            American ships and aircraft: "No file read gives their losses on the Orang."
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "About 6,000 men with eight tanks (Appleman)"
+      strength_claims: ["050.93"]
+      casualties: "1,753 killed and 105 taken prisoner, in a report on 14 to 17 November (Appleman)"
+      casualties_claims: ["050.98"]
+      casualties_missing:
+        North Korean 507th Brigade: "The figure holds only the three days from the evening of 14 November, for all the North Koreans together."
+        Regiment of the North Korean 41st Division: "The figure holds only the three days from the evening of 14 November, for all the North Koreans together."
+  outcome: The South Koreans are thrown back, hold, and cross the river again
+- id: chongjin-1950
+  page: chongjin
+  phases: false
+  name: Capture of Chongjin
+  date: "25 – 26 November 1950"
+  site: Chongjin
+  sides:
+    - name: South Korea and the United States
+      family: south-korea
+      commanders: []
+      forces:
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            Capital Division: "No file read gives its losses at Chongjin."
+        - name: United States
+          family: usa
+          commanders: []
+          casualties_missing:
+            American ships: "No file read gives their losses off Chongjin."
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      casualties_missing:
+        North Korean force at Chongjin: "No file read names the force, its strength or its losses."
+  outcome: The South Koreans take the city

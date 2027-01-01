@@ -1,0 +1,20 @@
+lnglat: [128.324, 35.905]
+name: "Battle of Hill 282"
+date: "23 September 1950"
+result: "North Korean victory: the Argylls lose the hill by 15:00"
+source: https://en.wikipedia.org/wiki/Battle_of_Hill_282
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [kenneth-muir]
+sides:
+  - name: "British 27th Brigade"
+    color: britain
+    commanders: ["Kenneth Muir"]
+    strength: "Two companies of the Argylls*"
+    casualties: "13 killed, 74 wounded and 2 missing, about 60 of the 89 by the mistaken American air attack*"
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    casualties: "Very heavy, with no number known*"

@@ -1,0 +1,20 @@
+lnglat: [126.895, 37.52]
+name: "Battle of Yeongdeungpo"
+date: "20 – 22 September 1950"
+result: "American victory: the North Koreans leave the town in the night of 21 to 22 September"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Seoul
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [yeongdeungpo-marines-1950]
+sides:
+  - name: "American marines"
+    color: usa
+    commanders: ["Lewis Puller"]
+    casualties: "On 21 September 11 killed and 74 wounded in the 2nd Battalion, and 11 killed and 18 wounded in the 3rd. No total is known*"
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    strength: "About 5,000 organized troops in the area before the 87th Regiment came*"
+    casualties: "About 300 dead on 20 September, and 275 or 210 round the dike by 22 September, all American counts*"

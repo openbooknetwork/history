@@ -4,6 +4,7 @@
   when: "1950-10-09"
   until: "1950-10-11"
   tells: "On 9 October the South Korean 3rd and Capital Divisions stand at the south edge of Wonsan, the chief port of the east coast. They attack and enter it on 10 October, before the American landing planned there, and clear it on the 11th. From 6 to 8 October the city's North Korean guards had killed hundreds of prisoners, about 300 of them in a cave; the counts differ. In the centre the South Korean 6th Division had taken Hwacheon on the 8th. Behind the front, North Koreans cut off in the retreat had broken into Wonju on 2 October and killed civilians there until morning, 1,000 to 2,000 by one American estimate. Off the coasts mines have hit five ships within a week."
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21", "040.22", "040.23", "040.24", "040.25", "040.26"]
   markers: [wonsan-october, wonsan-airfield-october, hwacheon-october, wonju-october]
   battles:
     - { id: wonsan-1950, phases: false }
@@ -11,16 +12,45 @@
   title: "The Kumchon Pocket"
   date: "9 October 1950"
   when: "1950-10-09"
-  tells: "The American marines had ended their campaign on 3 October at Uijeongbu; the way from Inchon had cost about 3,500 casualties. On 8 October Mao Zedong orders his army on the border to prepare to enter Korea. The next day the American 1st Cavalry Division crosses the 38th parallel at Kaesong. Two North Korean divisions, the 19th and the 27th, hold the road at Kumchon, and the cavalry means to close them in from three sides: up the main road, over the Yesong on the left, and round by the east on the right."
+  tells: "The American marines had ended their campaign on 3 October at Uijeongbu; the way from Inchon had cost about 3,500 casualties. On 8 October Mao Zedong issues the order that sets up the Chinese People's Volunteers to enter the war. The next day the American 1st Cavalry Division crosses the 38th parallel at Kaesong. Two North Korean divisions, the 19th and the 27th, hold the road at Kumchon, and the cavalry means to close them in from three sides: up the main road, over the Yesong on the left, and round by the east on the right."
+  rests_on: ["040.27", "040.28", "040.29", "040.30", "040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39"]
   markers: [kumchon, kaesong-october, paekchon, hanpo-ri, yesong-bridge, uijeongbu-october]
   battles:
     - { id: kumchon-pocket-1950, phases: true }
+- id: kumchon-pocket-the-bridge
+  title: "The Bridge over the Yesong"
+  date: "9 – 10 October 1950"
+  when: "1950-10-09"
+  until: "1950-10-10"
+  tells: "On the road from Kaesong to Kumchon the American 8th Cavalry goes forward slowly, its tanks stopped again and again by mines. On the left the 7th Cavalry shells the west bank of the Yesong for three hours, and at 15.00 on 9 October a platoon goes over the damaged bridge, which can bear men on foot alone. The rest of its battalion takes the hills on both sides of the far end, at a cost of 78 casualties. In the night the North Koreans attack. A second battalion crosses just before midnight, is struck in the flank, and holds the high ground by dawn. On the afternoon of 10 October it takes Paekchon. On the right the 5th Cavalry crosses the parallel that morning."
+  phase_of: kumchon-pocket-1950
+  markers: []
+  battles: []
+- id: kumchon-pocket-the-ridge-and-hanpo-ri
+  title: "The Ridge and Hanpo-ri"
+  date: "11 – 12 October 1950"
+  when: "1950-10-11"
+  until: "1950-10-12"
+  tells: "On 11 October North Koreans on a long ridge, Hills 179, 175 and 174, stop the American 5th Cavalry fifteen miles north-east of Kaesong. A second battalion joins on the 12th, and the ridge is taken that afternoon. On the main road the 8th Cavalry is stopped halfway to Kumchon by a strongpoint with tanks and guns, which an air strike and heavy howitzers do not clear. On the left a battalion of the 7th Cavalry crosses the Yesong, goes north, and on the morning of the 12th takes the bridges at Hanpo-ri: the road behind Kumchon is closed. In the night one of its platoons ambushes 11 trucks. A dying North Korean regimental commander has a paper: the 19th and 27th Divisions mean to break out in the night of 14 October. The 27th British Commonwealth Brigade, sent through the hills towards Kumchon, finds that its road ends in the mountains. Farther east the South Korean 1st Division has crossed the Imjin."
+  phase_of: kumchon-pocket-1950
+  markers: []
+  battles: []
+- id: kumchon-pocket-kumchon-taken
+  title: "Kumchon Taken"
+  date: "13 – 14 October 1950"
+  when: "1950-10-13"
+  until: "1950-10-14"
+  tells: "On 13 October the North Koreans south of Kumchon hold the American 8th Cavalry back with tanks, guns and counter-attacks, and lose eight tanks. Behind them about 1,000 men leave the town northward in trucks and carts and run into the roadblock of the 7th Cavalry at Hanpo-ri. The Americans put the killed at about 500 and capture 201; many others get away into the hills. North of Paekchon men of the North Korean 43rd Division, cut off behind the Americans, ambush the tail of a battalion and kill 29 Americans and 8 South Koreans. The 5th Cavalry comes from the east through a minefield, attacks at midnight and takes Kumchon, which falls on 14 October. About noon it meets the other two regiments, north and south of the town. About 2,400 North Koreans leave the fight at Hanpo-ri for the hills. How many got away in all is in dispute: a large part by Appleman, while a South Korean account has both divisions destroyed. The British brigade never reached the fight, and the South Korean 1st Division entered Sibyon-ni on the 13th."
+  phase_of: kumchon-pocket-1950
+  markers: []
+  battles: []
 - id: killings-of-october
   title: "Sinchon and the Killings of October"
   date: "October – December 1950"
   when: "1950-10-17"
   until: "1950-12"
   tells: "In and near Sinchon a great number of civilians are killed while United Nations forces hold the province. By 12 October, one study says, the North's police and army had killed 700 people there, and right-wing youths rose on the 13th. North Korea claims that American troops killed 35,383 people from 17 October to 7 December; South Korean studies say that right-wing security units did most of the killing. In the retaken south, South Korean police and militia kill at least 153 people at a mine in Goyang in October and more than 460 in Namyangju by December. Before they leave, North Korean guards kill political prisoners in the prisons of the North, at Haeju, Hamhung and Pyongyang among other places; one study alone gives the counts."
+  rests_on: ["040.61", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.73", "040.74", "040.75", "040.76", "040.77", "040.78"]
   markers: [sinchon, goyang-mine, namyangju, haeju-prison, hamhung-prison, pyongyang-prison]
   battles: []
 - id: pyongyang-taken
@@ -29,6 +59,7 @@
   when: "1950-10-19"
   until: "1950-10-20"
   tells: "On Wake Island on 15 October MacArthur had told President Truman that resistance would end by Thanksgiving. On the 17th the British Commonwealth brigade took Sariwon, and South Korean troops took Hamhung and its port, Hungnam, in the east. On the 19th the American 1st Cavalry Division from the south and the South Korean 1st Division from the south-east enter Pyongyang. The North Koreans blow up the highway bridge over the Taedong, and South Korean troops cross by a ford east of the city. The city is secured the next morning."
+  rests_on: ["040.38", "040.51", "040.60", "040.79", "040.80", "040.81", "040.82", "040.83", "040.84", "040.85", "040.86", "040.87", "040.88", "040.89", "040.90", "040.91", "040.92", "040.93", "040.94", "040.95", "040.96", "040.97", "040.98", "040.99", "040.100", "040.101", "040.102", "040.103"]
   markers: [pyongyang-october, sariwon, hwangju, hamhung-october, hungnam-october]
   battles:
     - { id: pyongyang-1950, phases: false }
@@ -38,6 +69,7 @@
   when: "1950-10-20"
   until: "1950-10-21"
   tells: "The American 187th Airborne Regiment drops at Sukchon and Sunchon on 20 October to cut the roads north of Pyongyang and free American prisoners. The main North Korean force has already passed. The same day North Korean guards shoot prisoners from a train hidden in a tunnel near Sunchon. On the 21st 66 men are found shot, seven more lie dead of hunger or illness in the tunnel, and 21 live; other reports give other counts and days. On the evening of 19 October the first Chinese divisions had crossed the Yalu unseen."
+  rests_on: ["040.101", "040.104", "040.105", "040.106", "040.107", "040.108", "040.109", "040.110", "040.111", "040.112", "040.113", "040.114", "040.115", "040.116", "040.117", "040.118", "040.119", "040.120", "040.121", "040.122"]
   markers: [sukchon, sunchon, sunchon-tunnel, yalu-crossing-october]
   battles: []
 - id: yongyu-apple-orchard
@@ -45,7 +77,8 @@
   date: "21 – 22 October 1950"
   when: "1950-10-21"
   until: "1950-10-22"
-  tells: "The North Korean 239th Regiment, the last to leave Pyongyang, holds the hills between Yongyu and Opa-ri. On 21 October a battalion of the American airborne regiment comes at it from the north, and in the night the regiment tries to break out through the Americans. On the morning of the 22nd the Australian battalion, in its first battle in Korea, attacks from the south through an apple orchard, and the North Korean regiment is destroyed."
-  markers: [yongyu, opa-ri, apple-orchard]
+  tells: "The North Korean 239th Regiment, one of the last to leave Pyongyang, holds the hills between Yongyu and Opa-ri. On 21 October a battalion of the American airborne regiment comes at it from the north, and in the night the regiment tries to break out through the Americans. On the morning of the 22nd the Australian battalion, in its first battle in Korea, attacks from the south through an apple orchard, and the North Korean regiment is practically destroyed."
+  rests_on: ["040.85", "040.113", "040.114", "040.123", "040.124", "040.125", "040.126", "040.127", "040.128", "040.129", "040.130", "040.131", "040.132", "040.133", "040.134", "040.135", "040.136", "040.137", "040.138", "040.139", "040.140"]
+  markers: [yongyu, opa-ri, apple-orchard, hill-163, hill-281]
   battles:
     - { id: yongyu-1950, phases: false }

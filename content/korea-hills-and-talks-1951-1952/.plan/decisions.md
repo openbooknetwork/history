@@ -17,3 +17,14 @@
   source map has to cover it. The line of the brief stays as it is.
 - 2027-01-01 session outline-20270101T192752-acf15427: ended. `outline` checked again in the cloud, all 12 tasks done; the source map
   covers The Sea Services in the Korean War. 93 sources kept, 0 failed. Cost so far $11.73.
+- cloud ruling: the page lists are agreed at 42 pages (7, 13, 6, 5, 11), 12 of them phase pages — each section has the
+  brief's count, order, battles and phase pages, and the editor's review of 2027-01-01 left no failure open.
+- step pre-plans: done, 2027-01-01. The page lists of the five sections.
+- step pre-plan-check: done, 2027-01-01. The editor's review passed and the lists are agreed at 42 pages. Cost so far $19.15.
+- 2027-01-01 session pre-plan-20270101T192928-ba2a581e: ended, all 9 tasks done.
+- Left to do: the workflow `plan`.
+- cloud ruling: claims 020.90, 020.91 and 030.63 are dropped — Wikipedia alone gives them, and each page has other
+  claims. Gone are the Fusiliers' 100 casualties at Hill 217, the 283 Chinese dead and 50 captured on Maryang-san, and
+  the 5,800 killed and 5,700 captured, or 9,000 killed, of the guerrillas.
+- cloud ruling: the lower counts of the guerrillas that the brief asks for are those of Hermes's own note, over 9,000, and
+  of Yang Yeong-jo, over 16,000 — claims 030.61 and 030.62 carry them, so the brief stays and `rules.md` names them.

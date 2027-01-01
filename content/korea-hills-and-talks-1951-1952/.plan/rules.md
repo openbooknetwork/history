@@ -48,7 +48,9 @@ The rules every agent of this story follows, beyond `agents/`.
   - the hour at which Maryang-san fell in November 1951, the number of counter-attacks, and the British losses, which
     are the Chinese side's own claim;
   - the guerrillas killed or captured in the winter of 1951: over 19,000 reported, where only 8,000 were thought to be,
-    with far lower counts beside it. No page says how many of the dead were fighters;
+    with two lower counts beside it: over 16,000 in Yang Yeong-jo, and over 9,000 in Hermes's own note. The counts of
+    the English Wikipedia article, 5,800 killed and 5,700 captured, and 9,000 killed, are not told. No page says how
+    many of the dead were fighters;
   - the prisoners killed and hurt in Compound 62 on 18 February 1952;
   - the end of the fight for Finger Ridge, by the middle of October 1952.
 

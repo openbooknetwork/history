@@ -58,3 +58,11 @@
   and 050.97 for the American counts of the Chinese losses on the first two nights. Put the dead and the missing on the
   card, in battles.yaml and battle.yaml, and in the account, disputes and rests_on. The Chinese losses stay under
   casualties_missing, with a reason that names 050.97.
+- step research: done, 2027-01-01. The claims of the five sections, reviewed, and the thin ones ruled on.
+- step names: done, 2027-01-01. `names.yaml`.
+- step map-design: done, 2027-01-01. `map-design.yaml`, held against the claims.
+- step rough-zones: done, 2027-01-01. `rough-zones.yaml`.
+- step plans: done, 2027-01-01. The plans of the five sections and of the four battles with phases, 3 phase pages each.
+- step plan-check: done, 2027-01-01. Every plan passed its fact check, and `plan_check` prints ok. Cost so far $127.23.
+- 2027-01-01 session plan-20270101T194001-06f26848: ended, all 41 tasks done.
+- Left to do: the workflow `build`, with `--images later`.

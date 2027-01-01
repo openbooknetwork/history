@@ -1,0 +1,33 @@
+# Written by content/korea-air-and-sea/.plans/namsi-1951.mjs. Change it there and run it again.
+title: "Namsi: The Break to the Left"
+date: "23 October 1951"
+when: 1951-10-23
+zones: [north-korea-1950-cut-ef2c1d]
+routes: []
+sources:
+  - "Robert F. Futrell, The United States Air Force in Korea 1950-1953, chapter 13"
+  - "A. Timothy Warnock (ed.), The USAF in Korea: A Chronology 1950-1953"
+  - "Steadfast and Courageous: FEAF Bomber Command and the Air War in Korea, 1950-1953"
+  - "S. I. Pokladov, on the use of the air forces of both sides in the Korean War, Koreevedenie 2023, no. 3 (4), in Russian"
+bbox: [124.76491, 39.62147, 125.42083, 40.16426]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: heavy-bomber, at: [124.9406, 39.98333], width: 6000, depth: 6000, facing: 255, count: 1, id: charlie, name: 'Charlie, its leading bomber on fire; the three flights have eight B-29s together'}
+    - {side: usa, type: heavy-bomber, at: [125.08116, 40.04665], width: 6000, depth: 6000, facing: 270, count: 1, id: able, name: 'Able, which loses a bomber; the three flights have eight B-29s together'}
+    - {side: usa, type: heavy-bomber, at: [125.08116, 39.94714], width: 6000, depth: 6000, facing: 270, count: 1, id: baker, name: 'Baker, which loses a bomber; the three flights have eight B-29s together'}
+    - {side: usa, type: fighter, at: [125.29199, 40.04665], width: 7000, depth: 4500, facing: 200, count: 3, id: f84s, name: '55 F-84s of the 49th and 136th Wings, in all: the close escort'}
+    - {side: usa, type: fighter, at: [125.31542, 39.85667], width: 7000, depth: 4500, facing: 330, count: 3, id: f84s, name: '55 F-84s of the 49th and 136th Wings, in all: the close escort'}
+    - {side: soviet, type: fighter, at: [124.95232, 40.11902], width: 7000, depth: 4500, facing: 150, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+    - {side: soviet, type: fighter, at: [125.21, 40.12807], width: 7000, depth: 4500, facing: 230, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+    - {side: soviet, type: fighter, at: [124.97574, 39.85667], width: 7000, depth: 4500, facing: 35, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+  arrows:
+    - {side: usa, path: [[125.21, 39.94714], [125.18657, 39.98785], [125.1163, 39.9969], [125.01088, 39.9969]], width: 1000, id: break-left, name: The bombers break left after their bombs}
+    - {side: soviet, path: [[125.16315, 40.10545], [125.13387, 40.08736], [125.11044, 40.06927]], width: 900, id: migs-namsi, name: The MiGs go on attacking as the bombers gather}
+    - {side: soviet, path: [[124.99917, 39.87929], [125.02259, 39.90191], [125.04602, 39.92452]], width: 900, id: migs-namsi, name: The MiGs go on attacking as the bombers gather}
+    - {side: usa, path: [[124.89961, 39.95619], [124.85861, 39.84763], [124.86096, 39.7255]], width: 900, id: charlie, name: The burning bomber of Captain Shields reaches the coast, style: dashed}
+    - {side: usa, path: [[125.09873, 39.91095], [125.10458, 39.79335], [125.13972, 39.64861]], width: 900, id: bombers-leave, name: The five bombers that are left make for landings in Korea and Japan, style: dashed}
+  clashes:
+    - {at: [125.10458, 40.07379], size: 2200}
+    - {at: [125.04602, 39.92452], size: 2200}
+markers: [namsi-the-break-to-the-left-shields, namsi-the-break-to-the-left-able, namsi-the-break-to-the-left-baker, namsi-the-break-to-the-left-f84s, namsi-the-break-to-the-left-migs, namsi-airfield]

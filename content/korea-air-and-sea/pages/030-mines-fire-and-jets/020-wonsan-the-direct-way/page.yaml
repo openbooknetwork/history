@@ -1,0 +1,45 @@
+# Written by content/korea-air-and-sea/.plans/wonsan-mines-1950.mjs. Change it there and run it again.
+title: "Wonsan: The Direct Way"
+date: "10 – 11 October 1950"
+when: { from: 1950-10-10, to: 1950-10-11 }
+zones: [north-korea-1950-cut-dabe0f, south-korea-1950-10-10]
+routes: []
+sources:
+  - "James A. Field Jr., History of United States Naval Operations: Korea (1962), chapter 8"
+  - "Malcolm W. Cagle and Frank A. Manson, The Sea War in Korea (1957), chapter 4"
+  - "Samuel J. Cox, H-Gram 055-1, \"Wonsan: October–November 1950\", Naval History and Heritage Command (2020)"
+  - "Paul McElroy, The Mining of Wonsan Harbor, North Korea in 1950 (1999)"
+  - "Jason D. Menarchik, North Korean Protective Mine Warfare (2010)"
+bbox: [127.425, 39.08, 128.135, 39.37]
+emblem:
+  kind: battle-plan
+  land:
+    - {area: [[127.644, 39.235], [127.638, 39.246], [127.626, 39.248], [127.616, 39.239], [127.619, 39.227], [127.634, 39.222], [127.644, 39.235]]}
+    - {area: [[127.638, 39.285], [127.635, 39.291], [127.628, 39.293], [127.622, 39.287], [127.624, 39.28], [127.632, 39.277], [127.638, 39.285]]}
+    - {area: [[127.543, 39.212], [127.54, 39.218], [127.533, 39.22], [127.527, 39.214], [127.529, 39.207], [127.537, 39.204], [127.543, 39.212]]}
+    - {area: [[127.563, 39.17], [127.56, 39.176], [127.553, 39.178], [127.547, 39.172], [127.549, 39.165], [127.557, 39.162], [127.563, 39.17]]}
+  works:
+    - {side: neutral, path: [[128.07466, 39.28819], [127.86466, 39.23819]], width: 171, id: direct-channel, name: 'The channel swept on 10 October, 3,000 yards wide'}
+    - {side: neutral, path: [[128.06534, 39.31181], [127.85534, 39.26181]], width: 171, id: direct-channel, name: 'The channel swept on 10 October, 3,000 yards wide'}
+    - {side: neutral, path: [[127.98611, 39.2948], [127.72111, 39.2683]], width: 94, id: north-channel, name: 'The channel swept on 11 October, marked with buoys'}
+    - {side: neutral, path: [[127.98389, 39.3082], [127.71889, 39.2817]], width: 94, id: north-channel, name: 'The channel swept on 11 October, marked with buoys'}
+  units:
+    - {side: north-korea, type: elephants, at: [127.84, 39.25], width: 4800, depth: 1350, facing: 75, id: direct-way-mines, name: Five lines of moored mines across the direct way, count: 4}
+    - {side: north-korea, type: elephants, at: [127.82, 39.245], width: 4800, depth: 1350, facing: 75, id: direct-way-mines, name: Five lines of moored mines across the direct way, count: 4}
+    - {side: north-korea, type: elephants, at: [127.8, 39.24], width: 4800, depth: 1350, facing: 75, id: direct-way-mines, name: Five lines of moored mines across the direct way, count: 4}
+    - {side: north-korea, type: elephants, at: [127.78, 39.235], width: 4800, depth: 1350, facing: 75, id: direct-way-mines, name: Five lines of moored mines across the direct way, count: 4}
+    - {side: north-korea, type: elephants, at: [127.76, 39.23], width: 4800, depth: 1350, facing: 75, id: direct-way-mines, name: Five lines of moored mines across the direct way, count: 4}
+    - {side: usa, type: destroyer, at: [128.013, 39.2864], width: 1500, depth: 3300, facing: 253, id: pledge, name: 'Pledge, a steel minesweeper, leads on the direct way', count: 1}
+    - {side: usa, type: destroyer, at: [128.056, 39.2967], width: 1500, depth: 3300, facing: 253, id: incredible, name: 'Incredible, a steel minesweeper, follows Pledge', count: 1}
+    - {side: usa, type: ships, at: [128.105, 39.308], width: 3600, depth: 4000, facing: 253, id: wooden-sweepers, name: 'Four small wooden minesweepers under D''Arcy Shouldice, behind the steel ones', count: 4, rows: 2}
+    - {side: usa, type: aircraft, at: [127.968, 39.2757], width: 2600, depth: 2600, facing: 253, id: helicopter, name: The helicopter that searches ahead of the ships, count: 1}
+    - {side: usa, type: destroyer, at: [128.03, 39.3275], width: 1500, depth: 3300, facing: 255, id: pirate, name: 'Pirate, a steel minesweeper, on the longer way from 11 October', count: 1}
+    - {side: usa, type: destroyer, at: [128.07, 39.337], width: 1350, depth: 2800, facing: 255, id: redhead, name: 'Redhead, a small wooden minesweeper, marks the channel on 11 October', count: 1}
+    - {side: usa, type: destroyer, at: [128.107, 39.3458], width: 1350, depth: 2800, facing: 255, id: kite, name: 'Kite, a small wooden minesweeper, marks the channel on 11 October', count: 1}
+    - {side: south-korea, type: infantry, at: [127.462, 39.105], width: 3400, depth: 1500, facing: 345, id: rok-i-corps, name: 'South Korean I Corps, the 3rd and the Capital Divisions'}
+  arrows:
+    - {side: usa, path: [[127.948, 39.2709], [127.91, 39.2619], [127.868, 39.2518]], width: 480, id: pledge, name: 'Pledge and the ships behind her sweep west, 10 October'}
+    - {side: usa, path: [[127.852, 39.2482], [127.74, 39.2215], [127.63, 39.2], [127.525, 39.173]], width: 240, id: planned-way, name: 'The way planned to the beaches, given up on the evening of 10 October', style: dashed}
+    - {side: usa, path: [[128.008, 39.3205], [127.95, 39.3], [127.84, 39.287], [127.728, 39.2758]], width: 480, id: pirate, name: 'Pirate, Pledge and Incredible sweep the longer way, 11 October'}
+    - {side: south-korea, path: [[127.458, 39.114], [127.453, 39.128], [127.446, 39.145]], width: 420, id: rok-i-corps, name: 'South Korean troops enter the town, 10 October'}
+markers: [wonsan-1010, yo-do-1010, ung-do-1010, wonsan-the-direct-way-mines]

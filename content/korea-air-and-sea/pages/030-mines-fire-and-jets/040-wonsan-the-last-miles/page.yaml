@@ -1,0 +1,47 @@
+# Written by content/korea-air-and-sea/.plans/wonsan-mines-1950.mjs. Change it there and run it again.
+title: "Wonsan: The Last Miles"
+date: "13 – 25 October 1950"
+when: { from: 1950-10-13, to: 1950-10-25 }
+zones: [north-korea-1950-cut-dabe0f, south-korea-1950-10-10]
+routes: []
+sources:
+  - "James A. Field Jr., History of United States Naval Operations: Korea (1962), chapter 8"
+  - "Malcolm W. Cagle and Frank A. Manson, The Sea War in Korea (1957), chapter 4"
+  - "Samuel J. Cox, H-Gram 055-1, \"Wonsan: October–November 1950\", Naval History and Heritage Command (2020)"
+  - "Paul McElroy, The Mining of Wonsan Harbor, North Korea in 1950 (1999)"
+  - "Jason D. Menarchik, North Korean Protective Mine Warfare (2010)"
+  - "Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, vol. 3"
+  - "Samuel P. Porter, In Dangerous Waters: Japan's Forgotten Minesweeping Operations in the Korean War, Asia-Pacific Journal 20 (2022)"
+  - "Donald W. Boose Jr., Over the Beach: US Army Amphibious Operations in the Korean War (2008)"
+  - "Wikipedia, \"UN offensive into North Korea\""
+bbox: [127.425, 39.092, 127.81, 39.352]
+emblem:
+  kind: battle-plan
+  land:
+    - {area: [[127.644, 39.235], [127.638, 39.246], [127.626, 39.248], [127.616, 39.239], [127.619, 39.227], [127.634, 39.222], [127.644, 39.235]]}
+    - {area: [[127.638, 39.285], [127.635, 39.291], [127.628, 39.293], [127.622, 39.287], [127.624, 39.28], [127.632, 39.277], [127.638, 39.285]]}
+    - {area: [[127.543, 39.212], [127.54, 39.218], [127.533, 39.22], [127.527, 39.214], [127.529, 39.207], [127.537, 39.204], [127.543, 39.212]]}
+    - {area: [[127.563, 39.17], [127.56, 39.176], [127.553, 39.178], [127.547, 39.172], [127.549, 39.165], [127.557, 39.162], [127.563, 39.17]]}
+  works:
+    - {side: neutral, path: [[127.93152, 39.28757], [127.72168, 39.26609], [127.63268, 39.25373], [127.61388, 39.24739], [127.61283, 39.24005], [127.60877, 39.22266], [127.591, 39.19947], [127.55792, 39.18425], [127.52599, 39.16929]], width: 125, id: channel, name: 'The channel swept to the beaches, clear on 25 October'}
+    - {side: neutral, path: [[127.92848, 39.30543], [127.71832, 39.28391], [127.62732, 39.27127], [127.59812, 39.26061], [127.59017, 39.24395], [127.58723, 39.22934], [127.575, 39.21253], [127.54608, 39.19975], [127.51401, 39.18471]], width: 125, id: channel, name: 'The channel swept to the beaches, clear on 25 October'}
+  units:
+    - {side: north-korea, type: elephants, at: [127.5685, 39.254], width: 2600, depth: 750, facing: 82, id: inner-mines, name: Moored mines past the islands, count: 4}
+    - {side: north-korea, type: elephants, at: [127.559, 39.2525], width: 2600, depth: 750, facing: 82, id: inner-mines, name: Moored mines past the islands, count: 4}
+    - {side: north-korea, type: elephants, at: [127.5205, 39.184], width: 3000, depth: 750, facing: 63, id: magnetic-mines, name: Magnetic mines on the sea floor off the beaches, count: 4}
+    - {side: usa, type: ships, at: [127.6517, 39.26551], width: 1800, depth: 2200, facing: 260, id: wooden-sweepers, name: 'Four small wooden minesweepers under D''Arcy Shouldice, Redhead and Kite among them', count: 4, rows: 2}
+    - {side: japan, type: destroyer, at: [127.67495, 39.26435], width: 800, depth: 1900, facing: 260, id: ms-14, name: 'MS-14, a Japanese minesweeper with a civilian crew', count: 1}
+    - {side: south-korea, type: destroyer, at: [127.67299, 39.27286], width: 800, depth: 1900, facing: 260, id: yms-516, name: 'YMS-516, a South Korean minesweeper', count: 1}
+    - {side: japan, type: ships, at: [127.70137, 39.27241], width: 1900, depth: 2700, facing: 260, id: japanese-sweepers, name: 'Seven or eight other Japanese minesweepers, with civilian crews', count: 7, rows: 3}
+    - {side: south-korea, type: ships, at: [127.7265, 39.2759], width: 1800, depth: 1400, facing: 260, id: rok-sweepers, name: The other two South Korean minesweepers, count: 2}
+    - {side: south-korea, type: infantry, at: [127.462, 39.105], width: 2600, depth: 1000, facing: 0, id: rok-i-corps, name: 'South Korean troops of I Corps, in the town since 10 October'}
+    - {side: usa, type: merchant, at: [127.768, 39.326], width: 4200, depth: 4800, facing: 0, id: invasion-fleet, name: 'The invasion fleet, about 250 ships with the 1st Marine Division', count: 9, rows: 3}
+  arrows:
+    - {side: usa, path: [[127.63571, 39.26329], [127.606, 39.254], [127.6015, 39.242], [127.598, 39.226], [127.583, 39.206], [127.552, 39.192], [127.53, 39.1817]], width: 240, id: wooden-sweepers, name: 'The sweepers clear the way to the beaches, by 18 October, and sweep it again and again until 25 October'}
+    - {side: japan, path: [[127.601, 39.2285], [127.607, 39.217], [127.621, 39.2105]], width: 200, id: ms-14, name: MS-14 strikes a mine just south of Yo-do}
+    - {side: south-korea, path: [[127.5755, 39.1975], [127.564, 39.19], [127.5545, 39.1855]], width: 200, id: yms-516, name: YMS-516 sweeps off the beaches and strikes a magnetic mine}
+    - {side: south-korea, path: [[127.465, 39.113], [127.479, 39.146], [127.489, 39.179]], width: 240, id: rok-i-corps, name: 'South Korean troops gain control of the peninsulas and islands, 17 October'}
+    - {side: usa, path: [[127.736, 39.308], [127.733, 39.326], [127.736, 39.344]], width: 240, id: invasion-fleet, name: 'The fleet steams up and down off the coast, 19 to 25 October'}
+    - {side: usa, path: [[127.8, 39.344], [127.803, 39.326], [127.8, 39.308]], width: 240, id: invasion-fleet, name: 'The fleet steams up and down off the coast, 19 to 25 October'}
+    - {side: usa, path: [[127.775, 39.302], [127.778, 39.291], [127.768, 39.2822], [127.743, 39.2778]], width: 240, id: invasion-fleet, name: 'The fleet goes in by the swept channel, 25 October'}
+markers: [wonsan-1013, yo-do-1013, ung-do-1013, sin-do-1013, kalma-1013, wonsan-the-last-miles-ms-14, wonsan-the-last-miles-yms-516]

@@ -54,3 +54,12 @@
 - session plan-20270101T194205-683e5203: ended. 2027-01-01. Cost so far: 145.47 dollars.
 - 2027-01-01: the commits of this cloud run have Claude as their git author. The user allowed it in this session.
 - 2027-01-01: `draft: true` written into `story.yaml`, since the build finds no images.
+- 2027-01-01 cloud ruling: the four asks of the map keeper on held places are answered `stands`:
+  `sinuiju-airfield-january` on islands-of-the-partisans, `kogunyong` on the-bridge-below-kilchu,
+  `sinuiju-september-1951` on the-mig-offensive and `mig-alley-1953` on two-counts — each point, each `holder` and the
+  zone are right. Each point lies in `north-korea-1950` and in no southern zone, and the map design says that MiG Alley
+  is a name for a part of the sky, over land the north holds. No holder is changed to `none` or `mig-alley`, which would
+  be untrue, and the zone is not cut to end the lines.
+- 2027-01-01, left to do: the rule H3 in `story/rules/build.py` takes the family `mig-alley` for a holder of land, so the
+  four lines stay and `draw-zones` cannot pass. Whoever owns the code has to let H3 pass over a family that holds no land,
+  by a mark of the family in the map design. The overseer's agent did not change the code: it is the check of this work.

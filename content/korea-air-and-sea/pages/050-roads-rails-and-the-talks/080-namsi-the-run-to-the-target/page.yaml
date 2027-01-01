@@ -1,0 +1,32 @@
+# Written by content/korea-air-and-sea/.plans/namsi-1951.mjs. Change it there and run it again.
+title: "Namsi: The Run to the Target"
+date: "23 October 1951"
+when: 1951-10-23
+zones: [north-korea-1950-cut-ef2c1d]
+routes: []
+sources:
+  - "Robert F. Futrell, The United States Air Force in Korea 1950-1953, chapter 13"
+  - "William T. Y'Blood, MiG Alley: The Fight for Air Superiority"
+  - "Steadfast and Courageous: FEAF Bomber Command and the Air War in Korea, 1950-1953"
+bbox: [124.91718, 39.59433, 125.50282, 40.0376]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: heavy-bomber, at: [125.21, 39.82049], width: 6000, depth: 6000, facing: 0, count: 1, id: charlie, name: 'Charlie, the leading flight, with Captain Shields in front; the three flights have eight B-29s together'}
+    - {side: usa, type: heavy-bomber, at: [125.15144, 39.73002], width: 6000, depth: 6000, facing: 0, count: 1, id: able, name: 'Able, a flight of the 307th Wing; the three flights have eight B-29s together'}
+    - {side: usa, type: heavy-bomber, at: [125.26856, 39.73002], width: 6000, depth: 6000, facing: 0, count: 1, id: baker, name: 'Baker, a flight of the 307th Wing; the three flights have eight B-29s together'}
+    - {side: usa, type: fighter, at: [125.05188, 39.77526], width: 7000, depth: 4500, facing: 0, count: 3, id: f84s, name: '55 F-84s of the 49th and 136th Wings, in all: the close escort'}
+    - {side: usa, type: fighter, at: [125.36812, 39.77526], width: 7000, depth: 4500, facing: 0, count: 3, id: f84s, name: '55 F-84s of the 49th and 136th Wings, in all: the close escort'}
+    - {side: soviet, type: fighter, at: [125.01088, 39.94714], width: 7000, depth: 4500, facing: 45, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+    - {side: soviet, type: fighter, at: [125.40912, 39.94714], width: 7000, depth: 4500, facing: 135, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+    - {side: soviet, type: fighter, at: [125.40912, 39.65765], width: 7000, depth: 4500, facing: 225, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+    - {side: soviet, type: fighter, at: [125.01088, 39.65765], width: 7000, depth: 4500, facing: 315, count: 3, id: migs-namsi, name: 'About 50 MiGs in all, by the American accounts, round the bombers'}
+  arrows:
+    - {side: soviet, path: [[124.97574, 39.70288], [124.94646, 39.8024], [124.96989, 39.89286]], width: 900, id: migs-namsi, name: The MiGs circle the formation}
+    - {side: soviet, path: [[125.45011, 39.89286], [125.47354, 39.8024], [125.44426, 39.70288]], width: 900, id: migs-namsi, name: The MiGs circle the formation}
+    - {side: usa, path: [[125.15378, 39.7843], [125.15378, 39.82049], [125.15378, 39.85667]], width: 1000, id: charlie, name: Charlie leads the bombers over the target}
+    - {side: soviet, path: [[125.35055, 39.94262], [125.29199, 39.84763], [125.24748, 39.78611], [125.21586, 39.76169], [125.20414, 39.65765]], width: 900, id: migs-namsi, name: MiGs dive down through the bombers}
+    - {side: soviet, path: [[125.26856, 39.60337], [125.26856, 39.64861], [125.26856, 39.69112]], width: 900, id: migs-namsi, name: One flight of MiGs climbs straight up under the bombers}
+  clashes:
+    - {at: [125.22406, 39.77345], size: 2200}
+markers: [namsi-the-run-to-the-target-shields, namsi-the-run-to-the-target-f84s, namsi-the-run-to-the-target-migs, namsi-airfield]

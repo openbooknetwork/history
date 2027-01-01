@@ -1,0 +1,51 @@
+# Written by content/korea-air-and-sea/.plans/wonsan-mines-1950.mjs. Change it there and run it again.
+title: "Wonsan: Pirate and Pledge"
+date: "12 October 1950"
+when: 1950-10-12
+zones: [north-korea-1950-cut-dabe0f, south-korea-1950-10-10]
+routes: []
+sources:
+  - "James A. Field Jr., History of United States Naval Operations: Korea (1962), chapter 8"
+  - "Malcolm W. Cagle and Frank A. Manson, The Sea War in Korea (1957), chapter 4"
+  - "Samuel J. Cox, H-Gram 055-1, \"Wonsan: October–November 1950\", Naval History and Heritage Command (2020)"
+  - "C. E. McMullen, report of the loss of USS Pirate, 1950, Naval History and Heritage Command"
+  - "Paul McElroy, The Mining of Wonsan Harbor, North Korea in 1950 (1999)"
+  - "Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, vol. 3"
+  - "Samuel P. Porter, In Dangerous Waters: Japan's Forgotten Minesweeping Operations in the Korean War, Asia-Pacific Journal 20 (2022)"
+bbox: [127.518, 39.195, 127.808, 39.315]
+emblem:
+  kind: battle-plan
+  land:
+    - {area: [[127.644, 39.235], [127.638, 39.246], [127.626, 39.248], [127.616, 39.239], [127.619, 39.227], [127.634, 39.222], [127.644, 39.235]]}
+    - {area: [[127.638, 39.285], [127.635, 39.291], [127.628, 39.293], [127.622, 39.287], [127.624, 39.28], [127.632, 39.277], [127.638, 39.285]]}
+    - {area: [[127.543, 39.212], [127.54, 39.218], [127.533, 39.22], [127.527, 39.214], [127.529, 39.207], [127.537, 39.204], [127.543, 39.212]]}
+    - {area: [[127.563, 39.17], [127.56, 39.176], [127.553, 39.178], [127.547, 39.172], [127.549, 39.165], [127.557, 39.162], [127.563, 39.17]]}
+  works:
+    - {side: neutral, path: [[127.83311, 39.26724], [127.72311, 39.25624]], width: 263, id: north-channel, name: The channel swept on 11 October}
+    - {side: neutral, path: [[127.82689, 39.30476], [127.71689, 39.29376]], width: 263, id: north-channel, name: The channel swept on 11 October}
+  units:
+    - {side: north-korea, type: elephants, at: [127.63, 39.2625], width: 2900, depth: 560, facing: 90, id: island-line-mines, name: 'A line of moored mines from Yo-do to Ung-do, one every 50 yards', count: 5}
+    - {side: north-korea, type: elephants, at: [127.578, 39.2555], width: 2600, depth: 560, facing: 82, id: inner-mines, name: 'Three more lines of moored mines, reported by the helicopter', count: 5}
+    - {side: north-korea, type: elephants, at: [127.5685, 39.254], width: 2600, depth: 560, facing: 82, id: inner-mines, name: 'Three more lines of moored mines, reported by the helicopter', count: 5}
+    - {side: north-korea, type: elephants, at: [127.559, 39.2525], width: 2600, depth: 560, facing: 82, id: inner-mines, name: 'Three more lines of moored mines, reported by the helicopter', count: 5}
+    - {side: north-korea, type: artillery, at: [127.5415, 39.215], width: 1300, depth: 600, facing: 70, id: sin-do-guns, name: North Korean guns hidden on Sin-do}
+    - {side: usa, type: destroyer, at: [127.72961, 39.2805], width: 650, depth: 1700, facing: 263, id: pirate, name: 'Pirate, a steel minesweeper with a crew of 77, in the lead', count: 1}
+    - {side: usa, type: destroyer, at: [127.74338, 39.27507], width: 650, depth: 1700, facing: 263, id: pledge, name: 'Pledge, a steel minesweeper, second', count: 1}
+    - {side: usa, type: destroyer, at: [127.75715, 39.26963], width: 650, depth: 1700, facing: 263, id: incredible, name: 'Incredible, a steel minesweeper, third', count: 1}
+    - {side: usa, type: destroyer, at: [127.74662, 39.29083], width: 560, depth: 1400, facing: 263, id: redhead, name: 'Redhead, a small wooden minesweeper, marks the channel', count: 1}
+    - {side: usa, type: destroyer, at: [127.76046, 39.26379], width: 560, depth: 1400, facing: 263, id: kite, name: 'Kite, a small wooden minesweeper, marks the channel', count: 1}
+    - {side: usa, type: destroyer, at: [127.77011, 39.28319], width: 800, depth: 2000, facing: 263, id: endicott, name: 'Endicott, a destroyer-minesweeper, behind the sweepers with her guns', count: 1}
+    - {side: usa, type: ships, at: [127.7962, 39.28807], width: 2200, depth: 2400, facing: 263, id: wooden-sweepers, name: Four other small wooden minesweepers under D'Arcy Shouldice, count: 4, rows: 2}
+    - {side: usa, type: aircraft, at: [127.583, 39.3015], width: 2300, depth: 1700, facing: 180, id: carrier-aircraft, name: 'Aircraft of the carriers Philippine Sea and Leyte, 39 or 47 in the morning attack on the mines', count: 5}
+  arrows:
+    - {side: usa, path: [[127.71868, 39.27941], [127.67, 39.2695], [127.6085, 39.258]], width: 130, id: pirate, name: 'Pirate leads west, cuts six mines and strikes one at 12.09'}
+    - {side: usa, path: [[127.73245, 39.27397], [127.68, 39.2655], [127.63, 39.2585], [127.6155, 39.254], [127.6095, 39.249]], width: 130, id: pledge, name: 'Pledge cuts three mines, stops for Pirate''s crew, turns left and strikes a mine'}
+    - {side: usa, path: [[127.74622, 39.26854], [127.69, 39.2605], [127.645, 39.2555], [127.622, 39.2535]], width: 130, id: incredible, name: Incredible follows and cuts four mines}
+    - {side: usa, path: [[127.648, 39.25], [127.69, 39.254], [127.734, 39.2592]], width: 110, id: incredible, name: Incredible is towed away with dead engines, style: dashed}
+    - {side: usa, path: [[127.78041, 39.29512], [127.76547, 39.29708], [127.71829, 39.29236], [127.668, 39.2835]], width: 130, id: wooden-sweepers, name: The small wooden sweepers come up and fire on the guns}
+    - {side: usa, path: [[127.75723, 39.28326], [127.74038, 39.28612], [127.71392, 39.28347], [127.662, 39.2755]], width: 130, id: endicott, name: Endicott follows the sweepers in}
+    - {side: usa, path: [[127.657, 39.2747], [127.598, 39.2695], [127.548, 39.2225]], width: 130, id: endicott, name: Endicott fires on the guns, style: fire}
+    - {side: north-korea, path: [[127.551, 39.217], [127.573, 39.225], [127.596, 39.2398]], width: 130, id: sin-do-guns, name: The guns fire on the ships and on the men in the water, style: fire}
+    - {side: usa, path: [[127.59, 39.2925], [127.582, 39.281], [127.5725, 39.2685]], width: 130, id: carrier-aircraft, name: 'Bombs on the minefield past Yo-do, early in the morning'}
+    - {side: usa, path: [[127.572, 39.2935], [127.551, 39.265], [127.5385, 39.2235]], width: 130, id: carrier-aircraft, name: Aircraft attack the guns}
+markers: [yo-do-1012, ung-do-1012, sin-do-1012, wonsan-pirate-and-pledge-pirate]

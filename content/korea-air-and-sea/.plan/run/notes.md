@@ -8,3 +8,4 @@
 - 2027-01-01: the check that a disputed claim has two sources counts files and not works: Field and Cagle and Manson stand in one file, so a dispute between them fails it.
 - 2027-01-01: the passages tool marks many short Chinese quotes "Not placed" though they stand in their files.
 - 2027-01-01: `agents/declined.md` (uphold in doubt) and `agents/cloud.md` (drop what no strong source carries) do not say which wins where a real fault rests on Wikipedia alone. The overseer followed `cloud.md`.
+- `build`: the launcher was cut at the 2-hour limit of a background command; run again with `--session build-20270101T213722-da801e4b`. Agents at work at the cut left an empty record in `.winslow/local/agents/`, so the cost sum of `total_cost_usd` must pass over empty files and misses what those agents spent.

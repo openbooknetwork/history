@@ -80,3 +80,9 @@
   from Arrowhead on 11 July. That half of the line goes to `pork-chop-the-ride-down`, as `rules.md` says.
 - session pre-plan-20270101T221045-0070bccb: ended
 - step pre-plan-check: done again, 2027-01-01. The page lists follow the split line on Arrowhead. Cost so far $135.13.
+- session plan-20270101T194420-84724e6a: ended
+- step research: done, 2027-01-01. The claims of five sections, reviewed, and the thin ones ruled on.
+- step names, map-design, rough-zones: done, 2027-01-01. The names, the map design held against the claims, and its rough zones.
+- step plans: done, 2027-01-01. Five section plans and the four battle plans, each battle with the phase pages of the brief.
+- step plan-check: done, 2027-01-01. Every plan checked against the sources, 41 of 41 tasks. Cost so far $139.05.
+- `story.yaml` holds `draft: true` from the start of the build, which finds no images.

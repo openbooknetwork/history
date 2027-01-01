@@ -1,0 +1,166 @@
+id: hyon-ni-1951
+name: "Battle of Hyeon-ri"
+date: "16–21 May 1951"
+sources:
+  - file: .references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt
+    gives: "Mossman, chapter XXV, pp. 444-448 and 460-464, and chapter XXVI, pp. 467-468: the crossing of the Soyang, the seam of the South Korean 5th and 7th Divisions, the block on the road, the trapped guns, the North Korean divisions, the flight into the heights and the attacks near Hajinbu-ri"
+    claims: ["050.5", "050.6", "050.7", "050.8", "050.13", "050.15", "050.17", "050.18", "050.20", "050.21", "050.22", "050.23", "050.25", "050.26", "050.27", "050.123", "050.126"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0063324.txt
+    gives: "Encyclopedia of Korean Culture, the battle of Hyeon-ri, \"경과\" and \"결과\": the hours of 16 and 17 May, the pass, the crowd at Hyeon-ri, the failed attempt on the road, the way to Hajinbu-ri and the last retreat"
+    claims: ["050.5", "050.6", "050.8", "050.12", "050.14", "050.15", "050.16", "050.18", "050.19", "050.23", "050.24", "050.26", "050.27"]
+ground:
+  field: >-
+    Two fields in the eastern mountains, joined by the way the broken corps walked. The first is the one road of the
+    South Korean III Corps: from Inje south-east to Hyeon-ri, and from there south-west over the Omachi pass to
+    Sangnam-ri (050.8). The Soyang runs west of Inje, and the South Korean 5th and 7th Divisions lie close to it,
+    south-west of the town (050.7). The second field is Route 20 between Soksa-ri and Hajinbu-ri, to the south-east
+    (050.23, 050.25). The Wikipedia article on the battle of the Soyang prints coordinates for Sangnam-ri, 37.875 N
+    128.257 E, for Hyeon-ri, 37.943 N 128.316 E, and for Soksa-ri, 37.638 N 128.495 E; Mossman has Hajinbu-ri five
+    miles east of Soksa-ri. No source read gives a point for the Omachi pass: it stands on the road between Hyeon-ri
+    and Sangnam-ri, by reconstruction. The ground file holds the Soyang and the river that flows through Hyeon-ri to
+    it, the 내린천, from OpenStreetMap, as they run today. The reservoir on the Soyang today is not in the file and is not drawn.
+  facing: >-
+    On 16 May the South Korean divisions face north and north-west, toward Inje and the Soyang, and the Chinese and
+    North Koreans face them (050.5, 050.7). On 17 May the two divisions of the III Corps are pressed from the north and
+    blocked from the south-west, on the road (050.18, 050.20). On 21 May they face the Chinese coming from the
+    north-west and the North Koreans from the north. The bearings are taken from the places of the towns.
+  front: unknown
+  water: true
+  basis: reconstruction
+sides:
+  # Each from west to east, as on 16 May. The units after the 3rd Division are parts that act alone in phase 2.
+  - name: "South Korea"
+    family: south-korea
+    units:
+      - { id: southern-5th-division, type: infantry, strength: unknown, claim: "050.6", formation: "South Korean 5th Division" }
+      - { id: southern-7th-division, type: infantry, strength: unknown, claim: "050.6", formation: "South Korean 7th Division" }
+      - { id: southern-9th-division, type: infantry, commander: "Yu Jae-hung, commander of the South Korean III Corps", strength: unknown, claim: "050.6", formation: "South Korean 9th Division" }
+      - { id: southern-3rd-division, type: infantry, commander: "Yu Jae-hung, commander of the South Korean III Corps", strength: unknown, claim: "050.6", formation: "South Korean 3rd Division" }
+      - { id: southern-30th-artillery-battalion, type: artillery, strength: unknown, claim: "050.17", formation: "South Korean 9th Division" }
+      - { id: southern-9th-division-regiment, type: infantry, strength: "one regiment", claim: "050.18", formation: "South Korean 9th Division" }
+      - { id: southern-7th-division-part, type: infantry, strength: unknown, claim: "050.19", formation: "South Korean 7th Division" }
+      - { id: southern-capital-division-part, type: infantry, strength: unknown, claim: "050.19", formation: "South Korean Capital Division" }
+  - name: "China"
+    family: china
+    units:
+      - { id: chinese-81st-division, type: infantry, strength: unknown, claim: "050.13", formation: "Chinese 81st Division" }
+      # the rest of the three divisions that the Encyclopedia of Korean Culture sends against the 7th Division, unnamed
+      - { id: chinese-assault-infantry, type: infantry, strength: unknown, claim: "050.12", formation: unknown }
+      # Which Chinese unit closed the road is in dispute (050.15): no label, card or route names one for these two.
+      - { id: chinese-pass-battalion, type: infantry, strength: "one battalion, with a company ahead", claim: "050.16", formation: unknown }
+      - { id: chinese-roadblock-force, type: infantry, strength: "some two divisions (Encyclopedia of Korean Culture), or the main body of one (Mossman)", claim: "050.18", formation: unknown }
+  - name: "North Korea"
+    family: north-korea
+    units:
+      - { id: northern-6th-division, type: infantry, strength: unknown, claim: "050.20", formation: "North Korean 6th Division" }
+      - { id: northern-12th-division, type: infantry, strength: unknown, claim: "050.20", formation: "North Korean 12th Division" }
+phases:
+  - page: hyeon-ri-the-pass-is-lost
+    title: "Hyeon-ri: The Pass Is Lost"
+    opens: >-
+      At about 16:00 on 16 May the Chinese guns open fire (050.12). From west to east stand the South Korean 5th and 7th
+      Divisions, close to the Soyang south-west of Inje, under the US X Corps, and the 9th and 3rd Divisions of the
+      South Korean III Corps, south of Inje (050.6, 050.7). The Chinese are across the Soyang, round Gwandae-ri west of
+      Inje, and the North Korean V Corps is in the Inje area (050.5). That its 6th Division stands west of its 12th is
+      a reconstruction, from the order in which Mossman names them. The Omachi pass has no southern guard in any
+      source read. The page ends at about 07:00 on 17 May: the 5th and 7th Divisions are broken and south of their
+      first line, the 9th and 3rd still stand north of Hyeon-ri, and a Chinese battalion is on the pass.
+    moves:
+      - { unit: chinese-81st-division, does: "crosses the Soyang north-west of Gwandae-ri in front of its army and strikes the seam between the South Korean 5th and 7th Divisions. The arrow ends there and does not run on to the pass", basis: sourced, claim: "050.13" }
+      - { unit: chinese-assault-infantry, does: "attacks the South Korean 7th Division about an hour after the guns open", basis: sourced, claim: "050.12" }
+      - { unit: southern-7th-division, does: "loses the positions of its forward regiments at about 20:00, and its communications with them", basis: sourced, claim: "050.14" }
+      - { unit: southern-7th-division, does: "is allowed to fall back around midnight and goes back to the south, scattered. Dashed", basis: sourced, claim: "050.13" }
+      - { unit: southern-5th-division, does: "is allowed to fall back around midnight, with the 7th. Dashed", basis: sourced, claim: "050.13" }
+      - { unit: northern-6th-division, does: "attacks the front of the South Korean III Corps, which holds", basis: sourced, claim: "050.17" }
+      - { unit: northern-12th-division, does: "attacks the front of the South Korean III Corps, which holds", basis: sourced, claim: "050.17" }
+      - { unit: chinese-pass-battalion, does: "slips round the South Korean positions in the night. Its lead company is on the Omachi pass at 04:00 on 17 May, and the battalion at 07:00", basis: sourced, claim: "050.16" }
+    decides: >-
+      The left neighbour of the III Corps is gone, and the only road back is shut behind two divisions that have held their
+      own front (050.8, 050.16, 050.17). The sources differ on the unit that shut it, and the page names none (050.15).
+  - page: hyeon-ri-the-road-stays-shut
+    title: "Hyeon-ri: The Road Stays Shut"
+    opens: >-
+      On the morning of 17 May the South Korean army headquarters calls the III Corps back to the No Name Line (050.17).
+      The 9th and 3rd Divisions are still north of Hyeon-ri, with the North Korean 6th and 12th Divisions behind them
+      (050.20). The Chinese hold the road between Hyeon-ri and Sangnam-ri: at the Omachi pass in the Encyclopedia of
+      Korean Culture, just above Sangnam-ri in Mossman (050.15, 050.16). One block on that stretch of road serves for
+      both. The page ends at midmorning on 18 May, with both divisions round Hyeon-ri, the 9th on the side of the block
+      and the 3rd on the north.
+    moves:
+      - { unit: southern-30th-artillery-battalion, does: "moves down the road below Hyeon-ri and is trapped in a defile. Only its last battery saves its guns", basis: sourced, claim: "050.17" }
+      - { unit: southern-9th-division, does: "comes back to Hyeon-ri, where the troops crowd together from about 13:00", basis: sourced, claim: "050.19" }
+      - { unit: southern-3rd-division, does: "comes back to Hyeon-ri, where the troops crowd together from about 13:00", basis: sourced, claim: "050.19" }
+      - { unit: southern-7th-division-part, does: "comes into the crowd at Hyeon-ri from the broken front in the west", basis: sourced, claim: "050.19" }
+      - { unit: southern-capital-division-part, does: "stands in the crowd at Hyeon-ri. No arrow", basis: sourced, claim: "050.19" }
+      - { unit: southern-9th-division-regiment, does: "is sent from Hyeon-ri against the block and fails. The Encyclopedia of Korean Culture has the attempt from about 17:30", basis: sourced, claim: "050.18" }
+      - { unit: chinese-roadblock-force, does: "holds the road. No arrow", basis: sourced, claim: "050.18" }
+      - { unit: northern-6th-division, does: "pushes in from the north", basis: sourced, claim: "050.20" }
+      - { unit: northern-12th-division, does: "pushes in from the north", basis: sourced, claim: "050.20" }
+      - { unit: southern-9th-division, does: "takes the lead on 18 May to break the block", basis: sourced, claim: "050.21" }
+      - { unit: southern-3rd-division, does: "covers the rear against the North Koreans", basis: sourced, claim: "050.21" }
+    decides: >-
+      The road is not opened. By midmorning on 18 May both divisions are squeezed between the block and the North
+      Koreans (050.21).
+  - page: hyeon-ri-into-the-mountains
+    title: "Hyeon-ri: Into the Mountains"
+    opens: >-
+      On 18 May the South Korean 9th and 3rd Divisions are caught round Hyeon-ri, between the block to the south-west and
+      the North Koreans to the north (050.21). The heights east of the road are open. The frame reaches from Hyeon-ri to
+      Hajinbu-ri. The page ends on the evening of 21 May, and the blocks stand as they stood then: the 9th Division below
+      Route 20 between Soksa-ri and Hajinbu-ri, the 3rd giving way north-east of Hajinbu-ri, and the attackers
+      before them (050.25). The Encyclopedia of Korean Culture has both divisions go back farther on the same day, to
+      Daehwa and Songgye-ri, and Mossman has them dispersed by early afternoon on 22 May (050.26).
+    moves:
+      - { unit: southern-9th-division, does: "breaks away in disorder into the heights east of the road. Dashed", basis: sourced, claim: "050.22" }
+      - { unit: southern-3rd-division, does: "breaks away in disorder into the heights east of the road. Dashed", basis: sourced, claim: "050.22" }
+      - { unit: southern-9th-division, does: "walks scattered through the mountains, south-east toward Soksa-ri and Hajinbu-ri. Dashed", basis: sourced, claim: "050.23" }
+      - { unit: southern-3rd-division, does: "walks scattered through the mountains, south-east toward Soksa-ri and Hajinbu-ri. Dashed", basis: sourced, claim: "050.23" }
+      - { unit: chinese-81st-division, does: "comes south-east through the mountains toward Soksa-ri", basis: reconstruction, why: "050.25 has the division attack between Soksa-ri and Hajinbu-ri on 21 May. Mossman, p. 463, has its army come by the mountain road from Sangnam-ri to Soksa-ri, with this division in front, and no claim holds it. The arrow starts in the mountains south of Sangnam-ri, so that it does not name the unit of the block" }
+      - { unit: northern-6th-division, does: "follows from Hyeon-ri toward Hajinbu-ri", basis: reconstruction, why: "050.20 has the division north of Hyeon-ri, and 050.25 has its V Corps attack near Hajinbu-ri on 21 May. Mossman, p. 463, gives this line of march, and no claim holds it" }
+      - { unit: northern-12th-division, does: "follows from Hyeon-ri toward Hajinbu-ri", basis: reconstruction, why: "As the 6th Division: 050.20, 050.25 and Mossman, p. 463" }
+      - { unit: chinese-81st-division, does: "pushes the South Korean 9th Division below Route 20 between Soksa-ri and Hajinbu-ri on 21 May", basis: sourced, claim: "050.25" }
+      - { unit: northern-6th-division, does: "attacks the South Korean 3rd Division north-east of Hajinbu-ri on 21 May", basis: reconstruction, why: "050.25 names the V Corps and no division. The 6th and the 12th are the two of its divisions that the claims name (050.20)" }
+      - { unit: northern-12th-division, does: "attacks the South Korean 3rd Division north-east of Hajinbu-ri on 21 May", basis: reconstruction, why: "As the 6th Division: 050.25 names the V Corps and no division" }
+      - { unit: southern-9th-division, does: "falls back below Route 20. Dashed", basis: sourced, claim: "050.25" }
+      - { unit: southern-3rd-division, does: "begins to give way. Dashed", basis: sourced, claim: "050.25" }
+    decides: >-
+      The South Korean III Corps no longer holds a front. Its remaining guns and more than 300 vehicles are
+      left behind at Hyeon-ri (050.22). On 20 May 40 per cent of the 9th Division and 34.2 per cent of the 3rd are
+      present at Hajinbu-ri, which counts the men there and not the dead (050.24). The corps loses its sector to its
+      neighbours and is dissolved, on a day the sources give differently (050.27).
+card:
+  site: "Hyeon-ri, on the road from Inje to Sangnam-ri"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Yu Jae-hung"]
+      strength: "The 3rd and 9th Divisions of the III Corps, with the 7th and 5th Divisions on their left (Mossman)"
+      strength_claims: ["050.6"]
+      casualties: "1,200 captured, by the claim of a North Korean prisoner; all remaining guns and more than 300 vehicles left behind (Mossman)"
+      casualties_claims: ["050.123", "050.22"]
+      casualties_missing:
+        South Korean 3rd Division: "The 1,200 captured are one prisoner's claim for the whole Hyeon-ri area. No file read that counts gives its losses; that 34.2 per cent had gathered by 20 May (050.24) counts the men present."
+        South Korean 9th Division: "As the 3rd Division: one prisoner's claim for the whole area. That 40 per cent had gathered by 20 May (050.24) counts the men present."
+        South Korean 7th Division: "No file read that counts gives its losses."
+        South Korean 5th Division: "No file read gives its losses."
+        South Korean Capital Division: "A part of it was in the crowd at Hyeon-ri (050.19). No file read gives its losses there."
+    - name: "Chinese and North Koreans"
+      family: china
+      commanders: []
+      forces:
+        - name: "China"
+          family: china
+          commanders: ["Peng Dehuai"]
+          strength: "Three divisions against the South Korean 7th Division (Encyclopedia of Korean Culture)"
+          strength_claims: ["050.12"]
+          casualties_missing:
+            Chinese 81st Division: "No file read gives the losses of any Chinese unit at Hyeon-ri."
+        - name: "North Korea"
+          family: north-korea
+          commanders: []
+          strength: "The 6th and 12th Divisions of the V Corps (Mossman)"
+          strength_claims: ["050.17", "050.20"]
+          casualties_missing:
+            North Korean 6th Division: "No file read gives its losses at Hyeon-ri."
+            North Korean 12th Division: "No file read gives its losses at Hyeon-ri."
+  outcome: "Chinese and North Korean victory; the South Korean III Corps is broken and then dissolved"

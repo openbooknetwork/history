@@ -1,0 +1,387 @@
+# The frame, the zones, the routes and the markers of each page of section 010, by page id.
+mao-orders-the-crossing:
+  bbox: [124.6, 34.9, 130.2, 40.4]
+  zones: [south-korea-1950-12-13, north-korea-1950]
+  routes:
+    - id: south-korean-i-corps-1950-samcheok
+      family: south-korea
+      stations: [Hungnam, Samcheok]
+      passage: "Mossman, Ebb and Flow, ch. VIII, Redeployment South: the corps sails from Hungnam at noon on 17 December, and the landing just north of Samcheok is done on 20 December"
+      basis: reconstruction
+      why: "Mossman gives the port and the landing. The course of the ships between them is inferred: down the east coast."
+    - id: x-corps-1950-busan
+      family: usa
+      stations: [Hungnam, Busan]
+      passage: "Mossman, Ebb and Flow, ch. VIII, the evacuation of Hungnam; US Army Center of Military History, Korean War: Phase 3, 11 to 24 December"
+      basis: reconstruction
+      why: "The Army's chronicle has the corps loaded at Hungnam for Busan. The course of the ships is inferred: down the east coast, farther out than the South Korean one."
+  markers:
+    hungnam:
+      name: Hungnam
+      what: "the port where the US X Corps goes aboard; it lies in a small beachhead on the page's day"
+      note: "The last ships leave and the port is blown up, 24 December"
+      holder: south-korea
+      basis: sourced
+    pyongyang-winter:
+      name: Pyongyang
+      what: "the northern capital, which the Eighth Army has given up on 5 December"
+      note: "Given up by the Eighth Army, 5 December 1950"
+      holder: north-korea
+      basis: sourced
+    samcheok-december:
+      name: Samcheok
+      what: "where the South Korean I Corps lands to take the coast end of the new line"
+      note: "The South Korean I Corps has landed by 20 December"
+      holder: south-korea
+      basis: sourced
+    busan-december:
+      name: Busan
+      what: "the port in the south to which the ships from Hungnam go"
+      note: "The ships from Hungnam unload, December 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Korea: "the whole country, which the frame shows"
+    the 38th parallel: "a line of latitude and no place; the text explains it"
+    the Imjin: "a river, which the map itself draws"
+    the Han: "a river, which the map itself draws"
+    Kaesong: "Mao names the area as the place to strike, and nothing happens there on this page"
+    Seoul: "the later pages of the section mark it"
+    Chuncheon: "named for the place of the front on 23 December alone"
+    Wonsan: "named for the civilians who came from there alone"
+    Songjin: "named for the civilians who came from there alone"
+
+national-defence-corps:
+  bbox: [126.0, 34.7, 129.8, 38.0]
+  zones: [south-korea-1950-12-13, north-korea-1950]
+  routes:
+    - id: defence-corps-1951-busan
+      family: civilians
+      stations: [Seoul, Daegu, Busan]
+      passage: "Encyclopedia of Korean Culture, the entries on the National Defence Corps and on its scandal: on foot from Seoul and the provinces to Busan; by region toward Daegu and Busan"
+      basis: reconstruction
+      why: "The two entries give the start and the two goals, and no road. That one road joins them is inferred. It stands for many columns, which set out from every province."
+  markers:
+    seoul-winter:
+      name: Seoul
+      what: "the capital, from which men of the corps set out on foot"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    execution-hill:
+      name: "cemetery north of Seoul"
+      what: "the cemetery area where prison guards shoot 39 prisoners on 15 December, and near which the British stop an execution on 20 December"
+      note: "39 prisoners are shot in a cemetery, 15 December 1950"
+      holder: south-korea
+      basis: reconstruction
+      why: "The American ambassador has a major cemetery area just north of Seoul, in the general area of the camp of the British 29th Brigade, and gives no nearer place. The marker stands just north of the city of 1950."
+      rank: 1
+    daegu-december:
+      name: Daegu
+      what: "one of the two goals of the marches"
+      note: "Columns of conscripts head here, winter of 1950 to 1951"
+      holder: south-korea
+      basis: sourced
+    busan-conscripts:
+      name: Busan
+      what: "the end of the march"
+      note: "The goal after about 15 days on foot, January 1951"
+      holder: south-korea
+      basis: sourced
+    gimhae:
+      name: Gimhae
+      what: "one of the camps of the corps in South Gyeongsang"
+      note: "A camp of the National Defence Corps, 1951"
+      holder: south-korea
+      basis: sourced
+    jinju:
+      name: Jinju
+      what: "one of the camps of the corps in South Gyeongsang"
+      note: "A camp of the National Defence Corps, 1951"
+      holder: south-korea
+      basis: sourced
+    masan:
+      name: Masan
+      what: "one of the camps of the corps in South Gyeongsang"
+      note: "A camp of the National Defence Corps, 1951"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Korea: "the whole country, which the frame shows"
+    Namyangju: "the text tells the killing there; with it the page would have eight icons, and it lies by Seoul"
+    Jeju: "named as a place of camps alone"
+    South Gyeongsang: "a province, of which the page marks three towns"
+
+new-years-eve-on-the-imjin:
+  bbox: [126.5, 37.45, 127.95, 38.2]
+  zones: [south-korea-1950-12-31, north-korea-1950]
+  routes:
+    - id: chinese-39th-army-1950-imjin
+      family: china
+      stations: [Gorangpo, Seonam-ri]
+      passage: "Mossman, Ebb and Flow, ch. IX, The Opening Enemy Assaults: the crossing near Gorangpo; the Chinese account on Sina: the 117th Division at Seonam-ri on the morning of 1 January"
+      basis: reconstruction
+      why: "Mossman gives the crossing and the Chinese account the village. The way between them is inferred: the wedge ran south between Routes 5Y and 11."
+    - id: chinese-38th-army-1950-chilbong-san
+      family: china
+      stations: [Yeongpyeong, Chilbong-san]
+      passage: "The Chinese account on Sina: the right column breaks in between Gorangpo and Yeongpyeong, and the 114th Division takes Chilbong-san at noon on 1 January"
+      basis: reconstruction
+      why: "The account gives Yeongpyeong as the east end of the column's front, and Chilbong-san as the goal of its left. That the 114th Division started near Yeongpyeong is inferred from its place on the left."
+    - id: chinese-left-column-1950-kapyong
+      family: china
+      stations: [Yeongpyeong, Kapyong]
+      passage: "The Chinese account on Sina: the 42nd and 66th Armies break in east of Yeongpyeong, strike toward Kapyong and take it after 2 January"
+      basis: reconstruction
+      why: "The account gives the west end of the column's front and its goal. The way through the mountains between them is inferred."
+  markers:
+    gorangpo:
+      name: Gorangpo
+      what: "where the Chinese 116th Division crosses the Imjin"
+      note: "The Chinese cross the Imjin at dusk, 31 December 1950"
+      holder: north-korea
+      basis: sourced
+    deokjeong:
+      name: Deokjeong
+      what: "the town the Chinese take on 1 January, and where the British 27th Brigade covers the retreat"
+      note: "The British cover the retreat here, evening of 1 January"
+      holder: south-korea
+      basis: sourced
+    uijeongbu-january:
+      name: Uijeongbu
+      what: "the road town before Seoul; the Chinese stand north-east of it on 2 January"
+      note: "The Chinese are close to the town on 2 January 1951"
+      holder: south-korea
+      basis: sourced
+    chuncheon-january:
+      name: Chuncheon
+      what: "the town in the centre that falls on 2 January"
+      note: "Falls on the afternoon of 2 January 1951"
+      holder: south-korea
+      basis: sourced
+    seoul-winter:
+      name: Seoul
+      what: "the capital, the goal behind the broken front"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    the 38th parallel: "a line of latitude and no place; the text explains it"
+    the Imjin: "a river, which the map itself draws"
+    the Han: "a river, which the map itself draws"
+    Yeongpyeong: "a station of two routes, which the routes show"
+    Seonam-ri: "a station of a route, which the route shows"
+    Chilbong-san: "a station of a route, which the route shows"
+    Kapyong: "a station of a route, which the route shows"
+    Munsan: "the North Korean I Corps feints toward it, and nothing else happens there"
+    Paju: "named for the line of 2 January alone"
+    Daegu: "named for the headquarters that Ridgway reaches, far to the south of the frame"
+
+camps-on-the-yalu:
+  bbox: [124.2, 39.5, 127.3, 41.4]
+  zones: [north-korea-1950]
+  routes:
+    - id: prisoners-1950-kunu-ri-pyoktong
+      family: usa
+      stations: [Kunu-ri, Pyoktong]
+      passage: "US Senate, Report 848, Korean War Atrocities: the testimony on the march from Kunu-ri to Camp 5 at Pyoktong"
+      basis: reconstruction
+      why: "The report gives the two ends and no road. The way north between them is inferred."
+    - id: prisoners-1951-kanggye-chongsong
+      family: usa
+      stations: [Kanggye, Pyoktong, Chongsong]
+      passage: "Meid and Yingling, US Marine Operations in Korea V, The Communist POW Camps: the officers to Pyoktong, the others on westward to Chongsong, March 1951"
+      basis: reconstruction
+      why: "The history gives the three places. That all went by Pyoktong is inferred: the others went on westward, and Pyoktong lies on the way down the Yalu. The officers stopped there."
+  markers:
+    pyoktong:
+      name: Pyoktong
+      what: "Camp 5, the first of the lasting camps and the headquarters of them all"
+      note: "Camp 5: starvation and no medical care, from January 1951"
+      holder: north-korea
+      basis: sourced
+    chongsong:
+      name: Chongsong
+      what: "Camp 1, newly opened in March 1951"
+      note: "Camp 1, newly opened in March 1951"
+      holder: north-korea
+      basis: sourced
+    kanggye:
+      name: Kanggye
+      what: "the camp where prisoners of the first winter are held until March"
+      note: "Prisoners are held here until March 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Yalu: "a river, which the map itself draws"
+    Kunu-ri: "the start of a route, which the route shows"
+    Changsong: "the place of Camp 3, named so that the reader does not take it for Chongsong"
+
+british-rearguard:
+  bbox: [126.72, 37.5, 127.12, 37.8]
+  zones: [south-korea-1951-01-03, north-korea-1950]
+  routes:
+    - id: chinese-50th-army-1951-goyang
+      family: china
+      stations: [Byeokje-ri, Goyang, Bulmiji]
+      passage: "The Chinese account on Sina: on 3 January the 50th Army throws back an American battalion at Byeokje-ri, north of Goyang, and reaches Bulmiji, south of Goyang"
+      basis: reconstruction
+      why: "The account gives Byeokje-ri and Bulmiji, and Goyang as the place between them. That the army went through the town is inferred."
+    - id: british-29th-brigade-1951-seoul
+      family: commonwealth
+      stations: [Samha-ri, Seoul]
+      passage: "Mossman, Ebb and Flow, ch. X, The I Corps Withdrawal: back from 18:45 on 3 January behind the cover on Route 1, and over the Han by 03:30 on 4 January"
+      basis: reconstruction
+      why: "Mossman gives the start from the line, the passage behind the American cover on Route 1 five miles above Seoul, and the crossing of the Han. The road from the valley at Samha-ri to Route 1 is inferred."
+  markers:
+    goyang-january:
+      name: Goyang
+      what: "the town west of the brigade's line"
+      note: "The British line is in the hills east of it, 3 January 1951"
+      holder: south-korea
+      basis: sourced
+    samha-ri:
+      name: Samha-ri
+      what: "the village by the valley where the rearguard is cut off"
+      note: "The rearguard is cut off, night of 3 to 4 January 1951"
+      holder: contested
+      basis: sourced
+      rank: 1
+    bulmiji:
+      name: Bulmiji
+      what: "the place where the Chinese account has the road of the British cut"
+      note: "Chinese troops cut the road behind the British, 3 January"
+      holder: contested
+      basis: reconstruction
+      why: "The Chinese account gives it as south of Goyang and no more. The marker stands south of the town, by the road to Seoul."
+    seoul-winter:
+      name: Seoul
+      what: "the capital, which the army leaves that night"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    the Han: "a river, which the map itself draws"
+    Byeokje-ri: "a station of a route, which the route shows"
+    Bugok-ri: "the place of a Chinese claim alone, told in one sentence"
+    Uijeongbu: "named for the place of Bugok-ri alone"
+    Happy Valley: "the other name of the battle, whose card stands by Samha-ri"
+
+seoul-given-up:
+  bbox: [125.4, 37.1, 127.7, 39.2]
+  zones: [south-korea-1951-01-03, north-korea-1950]
+  routes:
+    - id: refugees-1951-suwon
+      family: civilians
+      stations: [Seoul, Yeongdeungpo, Suwon]
+      passage: "Mossman, Ebb and Flow, ch. X, The Civilian Exodus, and ch. XI, Withdrawal From the Han: over the footbridges and the ice, past the police in Yeongdeungpo, and about 100,000 at the rail yards of Suwon on 5 January"
+      basis: reconstruction
+      why: "Mossman gives the places. The refugees were kept off Route 1 and sent down lesser roads on either side, so the line between the places is inferred."
+  markers:
+    seoul-january:
+      name: Seoul
+      what: "the capital, left on 3 and 4 January"
+      note: "Chinese and North Korean troops enter, 4 January 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 3
+    han-bridges:
+      name: "Han bridges"
+      what: "the two bridges of the engineers right below the city, and the footbridges"
+      note: "The last bridge is blown up about 14:00, 4 January 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    yeongdeungpo:
+      name: Yeongdeungpo
+      what: "the industrial suburb on the south bank, where police turn the refugees off Route 1"
+      note: "Police turn the refugees off Route 1, 3 January 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 1
+    gimpo-january:
+      name: Gimpo
+      what: "the airfield whose buildings and fuel are burned"
+      note: "Engineers burn the airfield's buildings, 4 January 1951"
+      holder: south-korea
+      basis: sourced
+    inchon-january:
+      name: Inchon
+      what: "the port that engineers blow up"
+      note: "Engineers blow up the port, night of 4 to 5 January 1951"
+      holder: south-korea
+      basis: sourced
+    suwon-refugees:
+      name: Suwon
+      what: "the rail yards that the refugees crowd"
+      note: "About 100,000 refugees crowd the rail yards, 5 January"
+      holder: south-korea
+      basis: sourced
+    pyongyang-january:
+      name: Pyongyang
+      what: "the northern capital, which American bombers burn in the same days"
+      note: "Burned by American bombers, 3 and 5 January 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Han: "a river, which the map itself draws; the bridges over it have a marker"
+    Kapyong: "named for the Chinese column seen south-west of it alone"
+    Busan: "the new seat of government, far to the south of the frame"
+
+wonju-and-hill-247:
+  bbox: [126.8, 36.85, 128.25, 37.65]
+  zones: [south-korea-1951-01-07, north-korea-1950]
+  routes:
+    - id: north-korean-v-corps-1951-wonju
+      family: north-korea
+      stations: [Hoengseong, Wonju, Hill 247]
+      passage: "Mossman, Ebb and Flow, ch. XI, Wonju and Hill 247: down from Hoengseong in the night of 6 to 7 January, into Wonju on the 7th, and found at Hill 247 on the 8th"
+      basis: sourced
+    - id: chinese-50th-army-1951-suwon
+      family: china
+      stations: [Seoul, Suwon]
+      passage: "The Chinese account on Sina: the 50th Army crosses the Han on 5 January and takes Suwon on 7 January; Mossman, ch. XI, has vanguards in the Suwon area on 7 January"
+      basis: reconstruction
+      why: "The account gives the crossing of the Han and Suwon. That the army came by the road from Seoul is inferred."
+  markers:
+    wonju-january:
+      name: Wonju
+      what: "the road and rail junction that the US 2nd Division gives up on 7 January"
+      note: "Given up by the US 2nd Division, 7 January 1951"
+      holder: contested
+      basis: sourced
+      rank: 1
+    hill-247:
+      name: Hill 247
+      what: "the hill over the road two and a half miles south of Wonju, attacked from 9 January"
+      note: "Fought over in the snow, 9 to 12 January 1951"
+      holder: contested
+      basis: sourced
+    hoengseong-january:
+      name: Hoengseong
+      what: "the town from which the North Koreans come down on Wonju"
+      note: "The North Koreans come from here, night of 6 to 7 January"
+      holder: north-korea
+      basis: sourced
+    pyeongtaek:
+      name: Pyeongtaek
+      what: "the west end of the line where the retreat stops"
+      note: "The retreat in the west ends here, 7 January 1951"
+      holder: south-korea
+      basis: sourced
+    anseong:
+      name: Anseong
+      what: "the second town of that line"
+      note: "On the line where the retreat ends, 7 January 1951"
+      holder: south-korea
+      basis: sourced
+    suwon-january:
+      name: Suwon
+      what: "the town the Chinese hold when Peng stops"
+      note: "The Chinese reach the town, 7 January 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the 37th parallel: "a line of latitude and no place"
+    Seoul: "the start of a route, which the route shows"
+    Inchon: "the page before marks it; here it is named for its fall on 8 January alone"
+    Samcheok: "the east end of the line, outside the frame"
+    Jecheon: "a town of the line by the Chinese account alone"

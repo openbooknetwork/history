@@ -1,0 +1,37 @@
+lnglat: [126.9392, 37.9425]
+name: "Battle of the Imjin River"
+date: "22–25 April 1951"
+result: "The Chinese drive the brigade back and take most of the Gloucesters prisoner; each side judges the stand differently"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Imjin_River
+default_language: en
+families:
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: commonwealth
+    commanders: []
+    forces:
+      - name: "British 29th Brigade"
+        color: commonwealth
+        commanders: ["Thomas Brodie", "James Carne"]
+        strength: "28 officers and 671 men in the Gloucesters*"
+        casualties: "1,091, by the British count, 622 of them in the Gloucesters and the gunners with them*"
+      - name: "Belgian battalion"
+        color: un-battalions
+        commanders: ["Albert Crahay"]
+      - name: "Philippine battalion"
+        color: un-battalions
+        commanders: []
+      - name: "US 3rd Division"
+        color: usa
+        commanders: ["Robert Soule"]
+      - name: "South Korean 1st Division"
+        color: south-korea
+        commanders: []
+  - name: "Chinese army"
+    color: china
+    commanders: ["Yang Dezhi"]

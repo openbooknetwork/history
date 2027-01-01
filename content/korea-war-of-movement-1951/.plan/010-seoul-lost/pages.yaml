@@ -4,6 +4,7 @@
   when: "1950-12-13"
   until: "1950-12-24"
   tells: "On 13 December Mao orders Peng Dehuai to cross the 38th parallel together with the North Koreans, because a halt north of it would do great political harm. The Eighth Army, which has given up Pyongyang, falls back step by step to a line near the parallel. In the east the US X Corps is leaving by sea from Hungnam, and the last ships sail on 24 December."
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.11", "010.12", "010.13", "010.120"]
   markers: [hungnam, pyongyang-winter, samcheok-december, busan-december]
   battles: []
 - id: national-defence-corps
@@ -11,15 +12,17 @@
   date: "December 1950 – April 1951"
   when: "1950-12-17"
   until: "1951-04-30"
-  tells: "The south calls up about 500,000 men into the National Defence Corps and marches them from Seoul and the provinces toward Busan in winter without food or clothing, while officers steal the money meant for them. Many starve or freeze: about 1,000 by one count, over 90,000 by another estimate. Near Seoul, South Korean forces execute political prisoners from 15 December, until British officers stop an execution on the 20th. The page opens in December and goes on longer: on 30 April 1951 the Assembly votes to dissolve the corps."
-  markers: [seoul-winter, execution-hill, daegu-december, busan-december, gimhae, jinju, masan]
+  tells: "The south calls up about 500,000 men into the National Defence Corps and marches them from Seoul and the provinces toward Busan in winter without food or clothing, while officers steal the money meant for them. Many starve or freeze: about 1,000 by one count, over 90,000 by another estimate. Near Seoul, South Korean prison guards shoot 39 condemned prisoners on 15 December, and on the 20th British officers stop an execution by the South Korean army. The page opens in December and goes on longer: on 30 April 1951 the Assembly votes to dissolve the corps."
+  rests_on: ["010.14", "010.15", "010.16", "010.17", "010.19", "010.20", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29", "010.30", "010.118", "010.119"]
+  markers: [seoul-winter, execution-hill, daegu-december, busan-conscripts, gimhae, jinju, masan]
   battles: []
 - id: new-years-eve-on-the-imjin
   title: "New Year's Eve on the Imjin"
   date: "31 December 1950 – 2 January 1951"
   when: "1950-12-31"
   until: "1951-01-02"
-  tells: "General Walker has died on the road north of Seoul on 23 December, and Ridgway has taken over the Eighth Army on the 26th. At dusk on New Year's Eve Chinese and North Korean armies attack over the frozen Imjin and along the 38th parallel. They break the South Korean 1st and 6th Divisions, and by 2 January the first line is gone."
+  tells: "General Walker has died on the road north of Seoul on 23 December, and Ridgway has taken over the Eighth Army on the 26th. At dusk on New Year's Eve Chinese and North Korean armies attack over the Imjin and along the 38th parallel. They break the South Korean 1st and 6th Divisions, and by 2 January the first line is gone."
+  rests_on: ["010.5", "010.31", "010.32", "010.33", "010.34", "010.35", "010.36", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.51", "010.52", "010.53", "010.54", "010.113", "010.116"]
   markers: [gorangpo, deokjeong, uijeongbu-january, chuncheon-january, seoul-winter]
   battles:
     - { id: imjin-1950, phases: false }
@@ -28,7 +31,8 @@
   date: "From January 1951"
   when: "1951-01"
   until: "1951-03"
-  tells: "The Chinese gather captured men in camps along the Yalu, many of them marched there through the winter. At Pyoktong, Camp 5, they get a starvation diet and no medicine, and 20 to 30 die each day of pneumonia and dysentery. The page opens in January and goes on longer: in March the officers held at Kanggye are moved to Pyoktong, and others to the new Camp 1 at Chongsong."
+  tells: "The Chinese gather captured men in camps along the Yalu, many of them marched there through the winter. At Pyoktong, Camp 5, they get a starvation diet and no medicine, and by the US Marine history 20 to 30 die each day; pneumonia and dysentery spread. The page opens in January and goes on longer: in March the officers held at Kanggye are moved to Pyoktong, and others to the new Camp 1 at Chongsong."
+  rests_on: ["010.55", "010.56", "010.57", "010.58", "010.59", "010.60", "010.61", "010.62", "010.63", "010.64", "010.65"]
   markers: [pyoktong, chongsong, kanggye]
   battles: []
 - id: british-rearguard
@@ -36,7 +40,8 @@
   date: "3–4 January 1951"
   when: "1951-01-03"
   until: "1951-01-04"
-  tells: "The British 29th Brigade holds its part of the bridgehead north of Seoul against Chinese attacks on 3 January, while the army prepares to leave the city. When the brigade goes back that night, a rearguard of the Royal Ulster Rifles with tanks is cut off. The US Army history has 250 to 300 men and at least ten tanks lost. The Chinese account claims a whole battalion and 31 tanks."
+  tells: "The British 29th Brigade holds its part of the bridgehead north of Seoul against Chinese attacks on 3 January, while the army prepares to leave the city. When the brigade goes back that night, a rearguard of the Royal Ulster Rifles with tanks is cut off. The US Army history has 250 to 300 men and at least ten tanks lost, and the Hussars' museum about 200 men and ten tanks. The Chinese account claims a whole battalion and 31 tanks."
+  rests_on: ["010.66", "010.67", "010.68", "010.70", "010.71", "010.72", "010.73", "010.74", "010.75", "010.76", "010.77", "010.78", "010.79"]
   markers: [goyang-january, samha-ri, bulmiji, seoul-winter]
   battles:
     - { id: goyang-british-1951, phases: false }
@@ -46,7 +51,8 @@
   when: "1951-01-03"
   until: "1951-01-05"
   tells: "Ridgway gives up Seoul. The troops cross the Han on floating bridges, the bridges are blown, and Chinese and North Korean troops enter on 4 January. About 600,000 people flee south, many over the ice of the river. Engineers destroy the port of Inchon by the early hours of the 5th. On 3 and 5 January bombers burn Pyongyang."
-  markers: [seoul-winter, han-bridges, yeongdeungpo, gimpo-january, inchon-january, suwon-january, pyongyang-winter]
+  rests_on: ["010.33", "010.53", "010.54", "010.80", "010.81", "010.82", "010.83", "010.84", "010.85", "010.86", "010.87", "010.88", "010.89", "010.90", "010.91", "010.92", "010.93", "010.94", "010.95"]
+  markers: [seoul-january, han-bridges, yeongdeungpo, gimpo-january, inchon-january, suwon-refugees, pyongyang-january]
   battles: []
 - id: wonju-and-hill-247
   title: "Wonju and Hill 247"
@@ -54,6 +60,7 @@
   when: "1951-01-07"
   until: "1951-01-13"
   tells: "North Korean divisions drive the US 2nd Division from Wonju on 7 January. In the snow the division, with a French and a Dutch battalion, fights for Hill 247 south of the town and stops them by 13 January. In the west Peng halts his worn-out armies near the 37th parallel on 8 January."
+  rests_on: ["010.45", "010.53", "010.93", "010.96", "010.97", "010.98", "010.99", "010.100", "010.101", "010.102", "010.103", "010.105", "010.106", "010.107", "010.109", "010.110", "010.111", "010.112", "010.117"]
   markers: [wonju-january, hill-247, hoengseong-january, pyeongtaek, anseong, suwon-january]
   battles:
     - { id: wonju-january-1951, phases: false }

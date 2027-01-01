@@ -1,0 +1,319 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+# Every page lists north-korea-1950 and the one stage of south-korea that stands on the day the page opens, so a holder
+# is that of the opening day: a town the page's text sees taken later is still held by the other side.
+operation-killer:
+  bbox: [127.25, 37.05, 128.65, 37.9]
+  zones: [north-korea-1950, south-korea-1951-02-21]
+  routes:
+    - id: us-marines-1951-hoengseong
+      family: usa
+      stations: [Wonju, Hoengseong]
+      passage: "Mossman, ch. XVI, \"The Killer Operation\": the plan of the IX Corps, and the 1st Marine Division at Hoengseong on 2 March"
+      basis: sourced
+    - id: us-7th-division-1951-pyeongchang
+      family: usa
+      stations: [Yeongwol, Pyeongchang]
+      passage: "Mossman, ch. XVI, \"The Killer Operation\": the thrust up Route 60 from Yeongwol beyond Pyeongchang, made by the 7th Division for the X Corps"
+      basis: sourced
+  markers:
+    yangpyeong-arizona:
+      name: Yangpyeong
+      what: "the western end of Line Arizona, the goal of the attack, on the Han"
+      note: "The goal of the attack runs east from here."
+      holder: north-korea
+      basis: sourced
+    hoengseong-march:
+      name: Hoengseong
+      what: "the town on the road north from Wonju, lost on 13 February and cleared by the US 1st Marine Division on 2 March. Northern on the day the page opens"
+      note: "US Marines clear the town on 2 March 1951."
+      holder: north-korea
+      basis: sourced
+    pyeongchang-february:
+      name: Pyeongchang
+      what: "the town on Route 60 that the US 7th Division is to clear. The map design infers that it was not southern on 21 February"
+      note: "The US X Corps attacks up the road through here."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Wonju: "the start of a route, and behind the front."
+    Yeongwol: "the start of a route, and behind the front."
+    the Han: "the base map names the river."
+    the 38th parallel: "north of the frame."
+    Soksa-ri: "the place of a side event that the text tells in a sentence at most."
+across-the-han:
+  bbox: [126.85, 37.3, 128.2, 38.02]
+  zones: [north-korea-1950, south-korea-1951-03-07]
+  routes:
+    - id: us-25th-division-1951-bukhan
+      family: usa
+      stations: [the Han, the Bukhan]
+      passage: "Mossman, ch. XVII, \"Operation Ripper\": the crossing of 7 March and the advance on both sides of the Bukhan"
+      basis: reconstruction
+      why: "Mossman has the division cross on both sides of the mouth of the Bukhan with three regiments side by side, and clear the high ground along that river. One line stands for the three: it crosses at the mouth and goes a few miles up the Bukhan."
+    - id: us-marines-1951-hongcheon
+      family: usa
+      stations: [Hoengseong, Hongcheon]
+      passage: "Mossman, ch. XVII, \"Operation Ripper\": the 1st Marine Division along Route 29 above Hoengseong, and Hongcheon on 15 March"
+      basis: sourced
+    - id: us-1st-cavalry-division-1951-chuncheon
+      family: usa
+      stations: [the Hongcheon, Chuncheon]
+      passage: "Mossman, ch. XVII, \"Operation Ripper\": the 1st Cavalry Division at the Hongcheon River on 14 March, and the armoured task force in Chuncheon at 13:30 on 21 March"
+      basis: reconstruction
+      why: "Mossman has the division reach the river west of the town of Hongcheon and the tanks enter Chuncheon from the south. He names Route 29 between the towns of Hongcheon and Chuncheon and does not say which way the tanks took, so the line follows the way north from the river."
+  markers:
+    han-crossing-march:
+      name: the Han
+      what: "the river at the mouth of the Bukhan, where the US 25th Division crosses. Both sides stand on the north bank that day"
+      note: "The US 25th Division crosses before dawn, 7 March 1951."
+      holder: contested
+      basis: sourced
+    hongcheon-march:
+      name: Hongcheon
+      what: "the town in the centre, entered by US Marines on 15 March. The battle's card stands on it, and this marker waits under the card"
+      note: "US Marines find it ruined and empty, 15 March 1951."
+      holder: north-korea
+      basis: sourced
+    chuncheon-march:
+      name: Chuncheon
+      what: "the last goal of the US IX Corps, entered by American tanks on 21 March"
+      note: "American tanks find it empty, 21 March 1951."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Seoul: "the next page marks it for its own event, and the base map names it."
+    Hoengseong: "the start of a route, and behind the front."
+    the Bukhan: "its mouth is where the marker on the Han stands."
+    the 38th parallel: "where the army stands only at the end of March, at the edge of the frame."
+seoul-retaken:
+  bbox: [124.0, 37.2, 128.0, 40.4]
+  zones: [north-korea-1950, south-korea-1951-03-14]
+  routes:
+    - id: chinese-xix-army-group-1951-sinuiju
+      family: china
+      stations: [Sinuiju, Pyongyang, the Yesong]
+      passage: "Mossman, ch. XVII, \"Operation Ripper\": the enemy buildup, the XIX Army Group from Sinuiju to the country between the Yesong and the Imjin"
+      basis: reconstruction
+      why: "Mossman gives the crossing at Sinuiju and the place where the group gathered, above the 38th parallel between the Yesong and the Imjin. That it came by way of Pyongyang is inferred from the main road and railway."
+    - id: south-korean-1st-division-1951-seoul
+      family: south-korea
+      stations: [the Han, Seoul]
+      passage: "Mossman, ch. XVII, \"Operation Ripper\", \"Seoul Retaken\": the five patrols of 14 March"
+      basis: sourced
+  markers:
+    seoul-march:
+      name: Seoul
+      what: "the capital, empty of enemy troops, where a South Korean patrol raises the flag on the capitol. It changes hands on this day"
+      note: "South Korean patrols raise the flag, 14 March 1951."
+      holder: contested
+      basis: sourced
+    sinuiju-march:
+      name: Sinuiju
+      what: "the town on the Yalu where three Chinese armies crossed into Korea in the last two weeks of February"
+      note: "Three Chinese armies crossed here in late February 1951."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Busan: "the seat of the government for the time being, far south of the frame."
+    Koksan: "where the next Chinese army group gathers, named in the text in passing at most."
+    the Yalu: "the base map names the river, and the marker at Sinuiju stands on it."
+    the Han: "the start of the patrols' route."
+    the 38th parallel: "a line of latitude that the text names in passing."
+the-drop-at-munsan:
+  bbox: [126.6, 37.5, 127.3, 38.05]
+  zones: [north-korea-1950, south-korea-1951-03-23]
+  routes:
+    - id: task-force-growdon-1951-munsan
+      family: usa
+      stations: [Seoul, Munsan]
+      passage: "Mossman, ch. XVIII, \"Advance to the Parallel\": Task Force Growdon on Route 1, 23 March"
+      basis: sourced
+    - id: us-3rd-division-1951-uijeongbu
+      family: usa
+      stations: [Seoul, Uijeongbu, Dongducheon]
+      passage: "Mossman, ch. XVIII, \"Advance to the Parallel\": the 3rd Division at Uijeongbu on 23 March, and north along Route 33 to the paratroopers"
+      basis: reconstruction
+      why: "The division started from the heights just east of Seoul, and its regiments reached the paratroopers by Route 33. The start is drawn at the city, and the end short of Dongducheon, by inference: the two met by the heights on that road, about ten miles north of Uijeongbu, and no named town is nearer."
+    - id: us-187th-airborne-1951-uijeongbu
+      family: usa
+      stations: [Munsan, Dongducheon]
+      passage: "Mossman, ch. XVIII, \"Advance to the Parallel\": the march east from 18:00 on 24 March, and Hill 228 on 27 March"
+      basis: reconstruction
+      why: "Mossman puts Hill 228 on the west side of Route 33, and the heights to be taken about ten miles north of Uijeongbu. No named town is nearer to that place than Dongducheon, so the line makes for it and ends short of it, on the west side of the road."
+  markers:
+    munsan-march:
+      name: Munsan
+      what: "the town on the Imjin where the paratroopers land, a mile to the north-east. The battle's card stands beside it, and this marker waits under the card"
+      note: "American paratroopers land from 09:00, 23 March 1951."
+      holder: contested
+      basis: sourced
+    uijeongbu-march:
+      name: Uijeongbu
+      what: "the town that the US 3rd Division enters undefended about 09:00 on 23 March. The Chinese hold the hills just north of it"
+      note: "The Chinese hold the hills to the north, 24 March 1951."
+      holder: contested
+      basis: sourced
+  unmarked:
+    Seoul: "the start of two routes, and the page before tells its event."
+    the Imjin: "the base map names the river."
+    Hill 228: "its place is inferred, and two routes end near it."
+    Dongducheon: "the end of two routes alone. The text does not name it."
+to-line-kansas:
+  bbox: [126.6, 37.6, 128.95, 38.4]
+  zones: [north-korea-1950, south-korea-1951-04-02]
+  routes:
+    - id: us-25th-division-1951-hantan
+      family: usa
+      stations: [Uijeongbu, the Hantan]
+      passage: "Mossman, ch. XIX, \"Operation Rugged\", \"The Advance to Line Kansas\": the 25th Division west of Route 3, 3 to 5 April"
+      basis: reconstruction
+      why: "Mossman has the division attack north on the west side of Route 3 to the heights over the Hantan, and gives no starting place. Route 3 runs north from Uijeongbu, so the line starts there."
+    - id: british-27th-brigade-1951-kapyong
+      family: commonwealth
+      stations: [Kapyong, the Kapyong]
+      passage: "Mossman, ch. XIX, \"Operation Rugged\", \"The Advance to Line Kansas\": up the valley of the Kapyong to the line on 6 April"
+      basis: reconstruction
+      why: "Mossman gives the valley and the day. That the brigade came by the town of Kapyong is inferred from the valley. The line follows the river of that name up to Line Kansas."
+    - id: us-1st-cavalry-division-1951-hwacheon-reservoir
+      family: usa
+      stations: [Chuncheon, the Hwacheon reservoir]
+      passage: "Mossman, ch. XIX, \"Operation Rugged\", \"The Advance to Line Kansas\": the 1st Cavalry Division on both sides of the Bukhan"
+      basis: reconstruction
+      why: "Mossman has the division advance along the Bukhan toward the reservoir. Chuncheon, which it had taken on 21 March, lies on that river below the parallel and is drawn as the start."
+    - id: south-korean-i-corps-1951-yangyang
+      family: south-korea
+      stations: [Jumunjin, Yangyang]
+      passage: "Mossman, ch. XX, \"Toward the Iron Triangle\": the South Korean I Corps round Yangyang since 10 April"
+      basis: reconstruction
+      why: "The corps held the coast above Jumunjin in February and March, and Yangyang from 10 April. The line follows the coast between the two."
+  markers:
+    imjin-april:
+      name: the Imjin
+      what: "the western end of Line Kansas, which follows the lower bank of the river. The US I Corps stands fast there. The marker stands on the south bank"
+      note: "The line follows the south bank, April 1951."
+      holder: south-korea
+      basis: sourced
+    hwacheon-reservoir-april:
+      name: the Hwacheon reservoir
+      what: "the lake in the centre of the line, which runs along its southern shore"
+      note: "The line runs along the southern shore, April 1951."
+      holder: north-korea
+      basis: sourced
+    yangyang-april:
+      name: Yangyang
+      what: "the eastern end of the line on the coast. The South Korean I Corps is round it from 10 April"
+      note: "The line meets the east coast near here, April 1951."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the 38th parallel: "a line of latitude, which the base map shows or the text explains."
+    Line Kansas: "a line from the Imjin to the coast, given by its two ends and the reservoir."
+    the Iron Triangle: "explained in the text; the last page of the section marks its three towns."
+    the Hantan: "the end of a route, named by the base map."
+the-hwacheon-dam:
+  bbox: [127.55, 37.82, 128.02, 38.18]
+  zones: [north-korea-1950, south-korea-1951-04-09]
+  routes:
+    - id: us-7th-cavalry-1951-hwacheon-dam
+      family: usa
+      stations: [the Hwacheon reservoir, the Hwacheon dam]
+      passage: "Mossman, ch. XIX, \"Operation Rugged\", on the dam, 9 to 11 April: the one road along the reservoir, and the foot of the western ridge"
+      basis: reconstruction
+      why: "Mossman has the one road run north along the reservoir and west through a valley to the foot of the western ridge, whose southern end is Hill 364. The attack stopped there, so the line ends at the foot of that ridge, short of the dam. The place of the hill is inferred from this, and from Finlayson, who has the company within two miles of the dam."
+    - id: us-rangers-1951-hwacheon-dam
+      family: usa
+      stations: [the Hwacheon reservoir, the Hwacheon dam]
+      passage: "Mossman, ch. XIX, \"Operation Rugged\", on the dam, 11 April. Finlayson, \"That Dam\", on the crossing"
+      basis: reconstruction
+      why: "Finlayson has the boats land on the eastern ridge a mile from the dam, and the Rangers stop half a mile from it. The line crosses the water from the south shore and ends on that ridge, short of the dam."
+  markers:
+    hwacheon-dam-april:
+      name: the Hwacheon dam
+      what: "the dam at the north-west corner of the reservoir, whose gates the Chinese open. The battle's card stands beside it, and this marker waits under the card"
+      note: "The Chinese open the gates, midnight on 8 April 1951."
+      holder: north-korea
+      basis: sourced
+    chuncheon-april:
+      name: Chuncheon
+      what: "the town on the Bukhan below the dam, above and below which the Americans take up their floating bridges"
+      note: "Floating bridges are taken up as the river rises, 9 April."
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    the Bukhan: "the base map names the river."
+    the Hwacheon reservoir: "the base map shows it, and both routes start on its shore."
+macarthur-relieved:
+  bbox: [125.5, 34.0, 140.7, 39.5]
+  zones: [north-korea-1950, south-korea-1951-04-11]
+  routes:
+    - id: ridgway-1951-tokyo
+      family: usa
+      stations: [Yeoju, Tokyo]
+      passage: "Mossman, ch. XIX, \"Operation Rugged\", on the change of command: the flights of 12 and 14 April"
+      basis: reconstruction
+      why: "Mossman has Ridgway's command post at Yeoju and his arrival in Japan on the evening of 14 April. The line joins the two places and stands for the journey, whose course no source gives."
+  markers:
+    tokyo-april:
+      name: Tokyo
+      what: "MacArthur's headquarters, where he hears of his relief from the radio, and where Ridgway takes his place"
+      note: "MacArthur hears the news from the radio, 11 April 1951."
+      holder: none
+      basis: sourced
+    yeoju-april:
+      name: Yeoju
+      what: "Ridgway's command post in Korea"
+      note: "Ridgway's command post, April 1951."
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Washington: "on the other side of the world, outside the map."
+    Busan: "the place of a power failure that the text names in passing at most."
+toward-the-iron-triangle:
+  bbox: [126.7, 37.85, 128.0, 38.5]
+  zones: [north-korea-1950, south-korea-1951-04-11]
+  routes:
+    - id: us-25th-division-1951-cheorwon
+      family: usa
+      stations: [the Hantan, Cheorwon]
+      passage: "Mossman, ch. XX, \"Toward the Iron Triangle\": the 25th Division over the Hantan toward Cheorwon"
+      basis: reconstruction
+      why: "Mossman has the division cross the Hantan and fight into the hills south of Cheorwon, to the line on 20 April. Line Utah bulged eleven miles above Line Kansas: the line ends there, about halfway, and short of Cheorwon, which the division did not reach."
+    - id: us-24th-division-1951-gimhwa
+      family: usa
+      stations: [Yeongpyeong, Gimhwa]
+      passage: "Mossman, ch. XX, \"Toward the Iron Triangle\": the 24th Division toward Gimhwa"
+      basis: reconstruction
+      why: "The division attacked on the right of the 25th toward Gimhwa and was on the line on 20 April. It had come up the valley at Yeongpyeong early in April, so the start is inferred. The line ends on Line Utah, in the hills south of Gimhwa, which the division did not reach."
+    - id: us-marines-1951-hwacheon
+      family: usa
+      stations: [the Bukhan, Hwacheon]
+      passage: "Mossman, ch. XX, \"Toward the Iron Triangle\", and Montross, on the advance of 21 April: the 1st Marine Division two to five miles beyond Line Kansas"
+      basis: reconstruction
+      why: "The sources give the start at Line Kansas, which crosses the Bukhan below the dam, the miles gained on 21 April, and the town found empty by a patrol on 18 April. That the advance came up to the town is inferred from these."
+  markers:
+    cheorwon-april:
+      name: Cheorwon
+      what: "the south-western corner of the Iron Triangle, toward which the US 25th Division attacks"
+      note: "The goal of the US 25th Division, April 1951."
+      holder: north-korea
+      basis: sourced
+    gimhwa-april:
+      name: Gimhwa
+      what: "the south-eastern corner of the Iron Triangle, toward which the US 24th Division attacks"
+      note: "The goal of the US 24th Division, April 1951."
+      holder: north-korea
+      basis: sourced
+    pyonggang-april:
+      name: Pyonggang
+      what: "the northern corner of the Iron Triangle, where the Chinese gather troops and supplies. It is not Pyongyang, the capital"
+      note: "The top of the Iron Triangle, April 1951."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Hwacheon: "the end of a route; the next section marks the town for the Chinese attack there."
+    the Hantan: "the base map names the river."
+    the Iron Triangle: "the three markers are its corners."
+    the Imjin: "the quiet part of the front, named by the base map."
+    the Hwacheon dam: "taken without a fight on the last day; an earlier page marks it."
+    the 38th parallel: "a line of latitude that the text names to say how far north the towns lie."
+    Pyongyang: "named only to tell it from Pyonggang."

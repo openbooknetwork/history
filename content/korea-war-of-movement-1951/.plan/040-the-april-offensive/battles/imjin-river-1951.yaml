@@ -1,0 +1,189 @@
+# The battle plan of the Imjin River, two phases. Mossman's pages are those of Ebb and Flow.
+id: imjin-river-1951
+name: "Battle of the Imjin River"
+date: "22–25 April 1951"
+sources:
+  - file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+    gives: "Mossman, Ebb and Flow, pp. 385-397 and 410-428: the posts of each battalion and company, the fords, the attacks of the Chinese divisions, the relief column, the withdrawal and the losses of the Gloucesters"
+    claims: ["040.40", "040.41", "040.42", "040.43", "040.44", "040.45", "040.49", "040.50", "040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58", "040.59", "040.60", "040.61", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68"]
+  - file: ".references/nam.ac.uk-explore-battle-imjin.txt"
+    gives: "the National Army Museum: the brigade and its commanders, Hill 398 of the Ulster Rifles, the withdrawal down Route 11, the brigade's losses"
+    claims: ["040.41", "040.45", "040.47", "040.53", "040.54", "040.63", "040.67"]
+  - file: ".references/awm.gov.au-articles-encyclopedia-kapyong-doc.txt"
+    gives: "O'Neill, Australia in the Korean War, vol. 2: the length of the front, the crossing, the gap, the relief column, the men who came out"
+    claims: ["040.46", "040.47", "040.50", "040.52", "040.55", "040.58", "040.64", "040.66"]
+  - file: ".references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo92564-pdf-GOVPUB-D114-PURL-gpo92564.txt"
+    gives: "Restoring the Balance: the order to withdraw of 25 April, and a count of the Gloucesters' losses"
+    claims: ["040.62", "040.68"]
+  - file: ".wikipedia/Battle_of_the_Imjin_River.wiki"
+    gives: "the coordinates of Hills 148, 152, 194, 235 and 257, and the other distance of the relief column from Hill 235"
+    claims: ["040.47", "040.49", "040.51", "040.59", "040.68"]
+ground:
+  field: >-
+    The hills south of the Imjin where it bends at a right angle, by the mouth of the Hantan. Two roads run south
+    through them: Route 5Y on the left, past Jeokseong and Seolma-ri, and Route 11 on the right, the brigade's supply
+    road. Gamak-san, 675 metres, stands between the two roads with no British troops on it (040.45).
+    The Gloucesters' forward companies stand astride Route 5Y about a mile and a half south of the river: A Company
+    west of the road on Castle Hill (Hill 148), D Company on Hill 182 and B Company on Hill 144 east of it (040.42,
+    040.51). C Company is a mile behind D Company on Hill 314, below Gamak-san, and the headquarters is in the valley
+    just above Seolma-ri, with Hill 235 west of the road (Mossman, p. 388). Beyond two miles of empty hills to the
+    northeast the Fusiliers hold four company posts in a square below the lower arm of the bend: X Company at the left
+    front on Hill 152, Y Company at the right front, Z Company at the right rear on Hill 257 (040.42, 040.53; Mossman,
+    p. 387). No claim places the fourth company, so the left rear is a reconstruction. The Belgians are north of the
+    river on Hill 194, inside the bend (040.43). Their road south crosses the Imjin by one pontoon bridge and the
+    Hantan, near its mouth half a mile farther east, by another (Mossman, p. 386). The Ulster Rifles and the
+    Centurions are on Route 11 (040.44).
+    Coordinates, by Wikipedia alone: Castle Hill 126.92, 37.964; Hill 235 126.93, 37.945; Hill 152 126.975, 37.994;
+    Hill 257 127.0056, 37.995; Hill 194 126.9463, 37.9997. No file read gives coordinates for Hills 144, 182, 314 and
+    398, Gamak-san, the ford, the pass or the brigade's command post: they are placed by the distances of this plan
+    and the relief of the map, as reconstruction.
+    The water is in battles/imjin-river-1951-ground.geojson, by OpenStreetMap: the Imjin, the Hantan, and the
+    Seolmacheon, the stream in the valley of Seolma-ri. The courses are today's.
+  facing: "The British and the Belgians face north and northwest, over the river. The Chinese come from the north and northwest and attack south and southeast, toward Seoul. From the afternoon of 23 April they are also behind the Gloucesters, and on 25 April they come down on Route 11 from the west."
+  front: "12 kilometres by O'Neill, 12 miles by Wikipedia (040.47). The hills above, from Castle Hill to Hill 257, lie closer to O'Neill's figure."
+  water: true
+  basis: sourced
+sides:
+  # From the brigade's left, west of Route 5Y, to its right on Route 11.
+  - name: "British 29th Brigade"
+    family: commonwealth
+    units:
+      - { id: gloucesters-a-company, type: infantry, strength: "58 fit men near dawn on 23 April (Mossman, 040.51)", claim: "040.51", formation: "British 29th Brigade" }
+      - { id: gloucesters-d-company, type: infantry, commander: "Mike Harvey, in command on 25 April", strength: "about 100 men on 25 April (Mossman, 040.65)", claim: "040.51", formation: "British 29th Brigade" }
+      - { id: gloucesters-main-body, type: infantry, commander: "James Carne, the battalion's commander", strength: "C Company and the headquarters at first; the whole battalion 28 officers and 671 men on 22 April (Mossman, 040.68), about 350 fit men on the evening of 24 April (040.60)", claim: "040.52", formation: "British 29th Brigade" }
+      - { id: gloucesters-b-company, type: infantry, strength: "unknown; about 20 men came through to Hill 235 on 24 April (Mossman, 040.56)", claim: "040.51", formation: "British 29th Brigade" }
+      - { id: fusiliers-x-company, type: infantry, strength: unknown, claim: "040.53", formation: "British 29th Brigade" }
+      - { id: fusiliers-z-company, type: infantry, strength: unknown, claim: "040.53", formation: "British 29th Brigade" }
+      - { id: fusiliers, type: infantry, strength: unknown, claim: "040.42", formation: "British 29th Brigade" }
+      - { id: ulster-rifles, type: infantry, strength: unknown, claim: "040.44", formation: "British 29th Brigade" }
+      - { id: hussars-centurions, type: tanks, strength: "unknown; eight tanks carried the wounded on 25 April (Mossman, 040.63)", claim: "040.44", formation: "British 29th Brigade" }
+  - name: "Belgian and Philippine battalions"
+    family: un-battalions
+    units:
+      - { id: belgian-battalion, type: infantry, commander: "Albert Crahay", strength: unknown, claim: "040.43", formation: "Belgian battalion" }
+      - { id: philippine-battalion, type: "infantry with light tanks", strength: unknown, claim: "040.58", formation: "Philippine 10th Battalion Combat Team" }
+  - name: "US 3rd Division"
+    family: usa
+    units:
+      - { id: american-battalion, type: infantry, strength: "one battalion (Mossman, 040.54)", claim: "040.54", formation: "US 3rd Division" }
+  - name: "South Korean 1st Division"
+    family: south-korea
+    units:
+      - { id: south-korean-12th-regiment, type: "infantry with American tanks", strength: unknown, claim: "040.65", formation: "South Korean 1st Division" }
+  # From the Gloucesters' front to Route 11; the two bodies behind the Gloucesters last.
+  - name: "Chinese 63rd Army"
+    family: china
+    units:
+      - { id: chinese-559th-regiment, type: infantry, strength: "unknown; one battalion in the first crossing (Mossman, 040.50)", claim: "040.50", formation: "Chinese 187th Division" }
+      - { id: chinese-187th-division, type: infantry, strength: unknown, claim: "040.50", formation: "Chinese 187th Division" }
+      - { id: chinese-188th-division, type: infantry, strength: unknown, claim: "040.57", formation: "Chinese 188th Division" }
+      - { id: chinese-at-the-pass, type: infantry, strength: unknown, claim: "040.58", formation: unknown }
+      - { id: chinese-at-the-saddle, type: "infantry with machine guns", strength: unknown, claim: "040.64", formation: unknown }
+phases:
+  - page: imjin-river-the-crossing
+    title: "The Imjin: The Night Crossing"
+    opens: >-
+      About 22:00 on 22 April. The Chinese are on the north bank of the Imjin. On the brigade's left the Gloucesters
+      stand astride the road to Seolma-ri: A Company on Castle Hill, D Company and B Company on the two hills east of
+      the road, and C Company with the headquarters a mile behind them. A few men of C Company lie in ambush at the
+      ford. The Fusiliers hold four posts below the bend, with X Company on a hill by the river at the left front and
+      Z Company on Hill 257 at the right rear. Gamak-san, between the two battalions, is empty. The Belgians are on
+      Hill 194, north of the river. The Ulster Rifles and the Centurions wait on Route 11.
+    moves:
+      - { unit: gloucesters-main-body, does: "sixteen or seventeen men of C Company shoot down the first Chinese at the ford, beat back several more tries and go back when their ammunition runs low", basis: sourced, claim: "040.49" }
+      - { unit: chinese-559th-regiment, does: "a battalion crosses at the Gloucesters' ford and at a hidden underwater bridge about a mile and a half to the west, and climbs toward A Company", basis: sourced, claim: "040.50" }
+      - { unit: gloucesters-a-company, does: "loses Castle Hill near dawn on 23 April", basis: sourced, claim: "040.51" }
+      - { unit: gloucesters-d-company, does: "holds its hill through the night and loses many men", basis: sourced, claim: "040.51" }
+      - { unit: gloucesters-b-company, does: "holds its hill and is hardly touched", basis: sourced, claim: "040.51" }
+      - { unit: chinese-187th-division, does: "fords the river below the bend and attacks X Company", basis: reconstruction, why: "040.53 gives the ford and the attack and says only the Chinese. Mossman, p. 386, has patrols of the 187th Division come to all three battalions, and brings the 188th in only about daybreak." }
+      - { unit: fusiliers-x-company, does: "is driven from its hill by the river in the night", basis: sourced, claim: "040.53" }
+      - { unit: chinese-187th-division, does: "a second body attacks Hill 194, and part of it passes the Belgians, crosses by the bridges and gets into the ground of Z Company on Hill 257", basis: reconstruction, why: "040.53 and 040.54 give the way past the Belgians and the fight on both hills and say only the Chinese. The division is inferred from Mossman, pp. 386-387, as in the attack on X Company." }
+      - { unit: belgian-battalion, does: "holds Hill 194 through the night and the day", basis: sourced, claim: "040.54" }
+      - { unit: gloucesters-a-company, does: "after daylight goes back to Hill 235, west of the road at Seolma-ri", basis: sourced, claim: "040.52" }
+      - { unit: gloucesters-d-company, does: "after daylight goes back to the height beside Hill 235, west of the road", basis: sourced, claim: "040.52" }
+      - { unit: gloucesters-b-company, does: "after daylight goes back to the hills east of the road, beside C Company", basis: sourced, claim: "040.52" }
+      - { unit: fusiliers, does: "draw back after daylight, with X and Z Companies, to a ridge west of Route 11", basis: sourced, claim: "040.53" }
+      - { unit: ulster-rifles, does: "come up after daylight to the hills east of Route 11", basis: sourced, claim: "040.53" }
+      - { unit: chinese-188th-division, does: "goes with troops of the 187th into the gap between the Gloucesters and the Fusiliers and onto Gamak-san in the course of the day", basis: sourced, claim: "040.55" }
+      - { unit: chinese-at-the-pass, does: "Chinese who came through the gaps on both sides reach the road behind Seolma-ri early in the afternoon and cut the Gloucesters off", basis: sourced, claim: "040.55" }
+      - { unit: american-battalion, does: "attacks Hill 257 from the south in the evening while the Belgian vehicles cross", basis: sourced, claim: "040.54" }
+      - { unit: belgian-battalion, does: "comes back over the river in the evening: the men wade it under cover of guns and aircraft, the vehicles run over the bridge, and the last cross at about 20:00", basis: sourced, claim: "040.54" }
+    decides: >-
+      The Chinese are over the Imjin. The Gloucesters are cut off round Seolma-ri, the Fusiliers and the Ulster Rifles
+      stand farther back on Route 11, and the Belgians are out of the bend.
+  - page: imjin-river-hill-235
+    title: "The Imjin: Hill 235 and Route 11"
+    opens: >-
+      After dark on 23 April. The Gloucesters are alone round Seolma-ri: A Company and D Company west of the road on
+      and beside Hill 235, C Company and B Company on the hills east of it, and the headquarters in the valley between.
+      Chinese hold the road behind them, and others are on Gamak-san. The Fusiliers stand on the ridge west of Route 11
+      and the Ulster Rifles on the hills east of it, with the Centurions on the road behind them
+      (a reconstruction: no claim places the tanks that night). The Belgians are on their way round by the east to the
+      brigade's command post on Route 11.
+    moves:
+      - { unit: chinese-559th-regiment, does: "attacks the hills east of the road in the night and takes the top of C Company's hill", basis: reconstruction, why: "040.56 gives the attack to the 187th Division. Mossman, p. 411, names its 559th Regiment." }
+      - { unit: gloucesters-main-body, does: "C Company and the headquarters go west over the road to Hill 235", basis: sourced, claim: "040.56" }
+      - { unit: gloucesters-b-company, does: "fights on alone until the morning of 24 April, and about 20 men come through to Hill 235", basis: sourced, claim: "040.56" }
+      - { unit: chinese-188th-division, does: "presses down Route 11 in the night against the Fusiliers and the Ulster Rifles", basis: sourced, claim: "040.57" }
+      - { unit: fusiliers, does: "hold the ridge west of Route 11", basis: sourced, claim: "040.57" }
+      - { unit: ulster-rifles, does: "hold the hills east of Route 11", basis: sourced, claim: "040.57" }
+      - { unit: belgian-battalion, does: "moves round to the brigade's command post in the night", basis: reconstruction, why: "040.63 has the battalion on Route 11 on 25 April. Mossman, p. 413, has it come there from the east in the night of 23 to 24 April." }
+      - { unit: philippine-battalion, does: "goes up the road toward the Gloucesters on 24 April with its light tanks, and by about 15:30 its leading tank is knocked out in a narrow pass and blocks the road. The pass is drawn about two miles below Hill 235, by Mossman; Wikipedia has the column 2,000 yards from the hill (040.59)", basis: sourced, claim: "040.58" }
+      - { unit: hussars-centurions, does: "some of the tanks go up the same road with the column and come back with it", basis: sourced, claim: "040.58" }
+      - { unit: chinese-at-the-pass, does: "fire on the column from the hills on both sides of the pass, and the column goes back", basis: sourced, claim: "040.58" }
+      - { unit: gloucesters-main-body, does: "draws together on the long crest of Hill 235 with A and D Companies by about 21:00 on 24 April, loses the peak at daylight on the 25th and wins it back", basis: sourced, claim: "040.61" }
+      - { unit: chinese-188th-division, does: "comes down from Gamak-san onto Route 11 on 25 April, behind the Fusiliers and the Ulster Rifles", basis: reconstruction, why: "040.63 has Chinese come down on the road from Gamak-san. Mossman, p. 417, names the 188th Division and puts them a mile and a half behind the two battalions." }
+      - { unit: fusiliers, does: "withdraw on 25 April under fire, most of the men turning east over the hills", basis: sourced, claim: "040.63" }
+      - { unit: ulster-rifles, does: "withdraw with them, most of the men turning east over the hills", basis: sourced, claim: "040.63" }
+      - { unit: hussars-centurions, does: "eight tanks carry about 200 wounded down Route 11 through the fire; several tanks are disabled and most of the men on them are killed", basis: sourced, claim: "040.63" }
+      - { unit: belgian-battalion, does: "covers the withdrawal on Route 11, is scattered and holds its ground", basis: sourced, claim: "040.63" }
+      - { unit: gloucesters-main-body, does: "most of the men leave Hill 235 at about 10:00 on 25 April by the valley to the southwest and lay down their arms at the saddle; Carne stays on the hill with the badly wounded", basis: sourced, claim: "040.64" }
+      - { unit: chinese-at-the-saddle, does: "stop the Gloucesters with machine guns from round the saddle", basis: sourced, claim: "040.64" }
+      - { unit: gloucesters-d-company, does: "goes down the north side of Hill 235, west round the hills and then south, under fire from the Chinese and by mistake from American tanks, and reaches the South Koreans at about 14:00", basis: sourced, claim: "040.65" }
+      - { unit: south-korean-12th-regiment, does: "takes in the survivors of D Company, whom the tanks bring back", basis: sourced, claim: "040.65" }
+    decides: >-
+      The Chinese hold the hills of the Imjin. The brigade gets out by Route 11 and over the hills to the east, and the
+      Gloucesters are lost as a battalion: about 40 men come out from Hill 235, and most of the others are prisoners.
+card:
+  site: "the hills south of the Imjin round Seolma-ri and Route 11"
+  sides:
+    - name: "United Nations Command"
+      family: commonwealth
+      commanders: []
+      forces:
+        - name: "British 29th Brigade"
+          family: commonwealth
+          commanders: [Thomas Brodie, James Carne]
+          strength: "28 officers and 671 men in the Gloucesters (Mossman)"
+          strength_claims: ["040.68"]
+          casualties: "1,091, by the British count, 622 of them in the Gloucesters and the gunners with them (National Army Museum, Mossman)"
+          casualties_claims: ["040.67"]
+          casualties_cover: ["British 29th Brigade"]
+        - name: "Belgian battalion"
+          family: un-battalions
+          commanders: [Albert Crahay]
+          casualties_missing:
+            Belgian battalion: "No claim that stands gives its losses, and the count of the brigade does not say whether it holds them."
+        - name: "Philippine battalion"
+          family: un-battalions
+          commanders: []
+          casualties_missing:
+            Philippine 10th Battalion Combat Team: "No claim that stands gives its losses on the road to Hill 235."
+        - name: "US 3rd Division"
+          family: usa
+          commanders: [Robert Soule]
+          casualties_missing:
+            US 3rd Division: "One of its battalions attacked Hill 257 on 23 April. No claim gives its losses."
+        - name: "South Korean 1st Division"
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 1st Division: "Its 12th Regiment took in the survivors of D Company. No claim gives its losses in these days."
+    - name: "Chinese army"
+      family: china
+      commanders: [Yang Dezhi]
+      casualties_missing:
+        Chinese 187th Division: "No Chinese count was found, and no claim that stands gives an estimate for this battle."
+        Chinese 188th Division: "No Chinese count was found, and no claim that stands gives an estimate for this battle."
+        Chinese 189th Division: "Mossman has it cross beside the Gloucesters, apparently, on 23 April and go through the gap on their left. No Chinese count was found, and no claim that stands gives an estimate for this battle."
+  outcome: "The Chinese drive the brigade back and take most of the Gloucesters prisoner; each side judges the stand differently"

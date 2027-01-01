@@ -1,0 +1,26 @@
+lnglat: [127.64, 38.09]
+name: "Battle of Hwacheon"
+date: "22–24 April 1951"
+result: "The marines hold for two days and fall back on orders to Line Kansas"
+source: https://en.wikipedia.org/wiki/Battle_of_Hwacheon
+default_language: en
+images: [howitzer-crew-april-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: []
+    forces:
+      - name: "US 1st Marine Division"
+        color: usa
+        commanders: ["Oliver P. Smith", "Gerald Thomas"]
+        casualties: "Nearly 300 in the 1st Marines in 48 hours*"
+      - name: "Korean Marine regiment"
+        color: south-korea
+        commanders: []
+  - name: "Chinese army"
+    color: china
+    commanders: []

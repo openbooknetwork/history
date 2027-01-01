@@ -1,0 +1,256 @@
+id: kapyong-1951
+name: "Battle of Kapyong"
+date: "23–25 April 1951"
+sources:
+  - file: .references/awm.gov.au-articles-encyclopedia-kapyong-doc.txt
+    gives: "O'Neill: the ground, the place of each Australian company and tank platoon, the night, the day on Hill 504 and the withdrawal, hour by hour, with the Australian and American losses"
+    claims: ["040.78", "040.79", "040.80", "040.83", "040.84", "040.85", "040.86", "040.87", "040.89", "040.94", "040.96"]
+  - file: .references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt
+    gives: "Mossman, ch. XXI, pp. 391-393, and ch. XXII, pp. 401-407: the place of both battalions, the Chinese 118th Division and the way its 354th Regiment came, and the attacks on Hill 677"
+    claims: ["040.16", "040.77", "040.78", "040.79", "040.81", "040.83", "040.84", "040.88", "040.90", "040.91", "040.92", "040.93", "040.94", "040.95", "040.96"]
+  - file: .references/web.archive.org-web-2020id-http-publications.gc.ca-collections-collection-2009-forces-DA3-4965E.txt
+    gives: "Wood, Strange Battleground, pp. 85-89: the valley, the Canadian companies on Hill 677, the night of 24 to 25 April and the Canadian losses"
+    claims: ["040.77", "040.81", "040.82", "040.88", "040.89", "040.90", "040.91", "040.92", "040.93", "040.95", "040.98"]
+  - file: .references/thecanadianencyclopedia.ca-en-article-battle-of-kapyong.txt
+    gives: "Stairs: the number and the losses of the Chinese, by estimate"
+    claims: ["040.82", "040.98"]
+ground:
+  field: "The valley of the Kapyong, about 6 kilometres north of Kapyong town, where the river comes down from the north-west and is joined by a smaller stream from the north-east (O'Neill, the passage of 040.78; Mossman, p. 391). Just below the junction the river makes a large bend and turns south-west toward the Bukhan. Hill 504 stands east of the river and Hill 677 west of it, above the bend. A low ridge, some 1,000 metres long from north to south, rises like an island in the mouth of the north-eastern valley, between the stream and the foot of Hill 504. The road from the north-east passes along its eastern foot and meets the road of the Kapyong behind it. The ford lies some 800 metres south of the southern end of the ridge, on the upper arm of the large bend (040.79; Mossman, pp. 402-403). Two spurs run down from Hill 504 to the north-west: A Company is on the more westerly of the two arms of the summit ridge, and C Company on a spur some 300 metres behind it. A long ridge runs about 3 kilometres from Hill 504 to the south-west, some 500 metres east of the river, down to a second ford (040.89; O'Neill). The Middlesex battalion is on the high ground in the southernmost of the three curves of the river, about 3 kilometres down the road from the first ford (Wood, p. 86; O'Neill). The valley floor between the two hills is open farmland. The ground file holds the Kapyong (가평천) and the stream from the north-east (화악천), from OpenStreetMap, as they run today. The two fords have no coordinates in any source: their places on the river are a reconstruction from the distances above."
+  facing: "The Australians and the Canadians look north, up the two valleys. The Chinese come down them from the north-east and the north-west. In the night of 24 to 25 April the Canadian B Company looks east and south-east over the river, and D Company holds the crest against the west and the south."
+  front: "The two battalions stand about 3 kilometres (O'Neill) or three miles (Mossman) apart (040.78). O'Neill gives some 7 kilometres for the front the brigade needed to hold, and no claim holds that figure."
+  water: true
+  basis: sourced
+sides:
+  - name: "United Nations Command"     # from the west to the east
+    family: commonwealth
+    units:
+      - { id: canadian-d-company, type: infantry, commander: "J. G. W. Mills", strength: unknown, claim: "040.91", formation: "2nd Battalion, Princess Patricia's Canadian Light Infantry" }
+      - { id: canadian-a-and-c-companies, type: infantry, strength: "two companies", claim: "040.78", formation: "2nd Battalion, Princess Patricia's Canadian Light Infantry" }
+      - { id: canadian-headquarters, type: headquarters with mortars, commander: "James Stone", strength: unknown, claim: "040.90", formation: "2nd Battalion, Princess Patricia's Canadian Light Infantry" }
+      - { id: canadian-b-company, type: infantry, strength: unknown, claim: "040.90", formation: "2nd Battalion, Princess Patricia's Canadian Light Infantry" }
+      - { id: middlesex-battalion, type: infantry, strength: unknown, claim: "040.80", formation: "Middlesex battalion" }
+      - { id: new-zealand-guns, type: artillery, strength: unknown, claim: "040.80", formation: "16th New Zealand Field Regiment" }
+      - { id: australian-headquarters, type: headquarters, commander: "Bruce Ferguson", strength: unknown, claim: "040.79", formation: "3rd Battalion, Royal Australian Regiment" }
+      - { id: tanks-at-the-ford, type: tanks, strength: "the rest of the tank company, one platoon and the command tank", claim: "040.79", formation: "Company A, 72nd Tank Battalion" }
+      - { id: tanks-on-the-ridge, type: tanks, strength: "five tanks", claim: "040.79", formation: "Company A, 72nd Tank Battalion" }
+      - { id: tanks-in-front, type: tanks, strength: "five tanks", claim: "040.79", formation: "Company A, 72nd Tank Battalion" }
+      - { id: australian-b-company, type: infantry, strength: unknown, claim: "040.79", formation: "3rd Battalion, Royal Australian Regiment" }
+      - { id: australian-a-company, type: infantry, commander: "Ben O'Dowd", strength: unknown, claim: "040.85", formation: "3rd Battalion, Royal Australian Regiment" }
+      - { id: australian-c-company, type: infantry, strength: unknown, claim: "040.89", formation: "3rd Battalion, Royal Australian Regiment" }
+      - { id: australian-d-company, type: infantry, strength: unknown, claim: "040.87", formation: "3rd Battalion, Royal Australian Regiment" }
+  - name: "Chinese army"               # from the west to the east. Its division is in dispute (040.81)
+    family: china
+    units:
+      - { id: chinese-western-force, type: infantry, strength: unknown, claim: "040.91", formation: "Chinese force at Kapyong" }
+      - { id: chinese-gully-party, type: infantry, strength: unknown, claim: "040.90", formation: "Chinese force at Kapyong" }
+      - { id: chinese-before-b-company, type: infantry, strength: "about 200 men", claim: "040.90", formation: "Chinese force at Kapyong" }
+      - { id: chinese-at-the-river, type: infantry, strength: unknown, claim: "040.90", formation: "Chinese force at Kapyong" }
+      - { id: chinese-river-column, type: infantry, strength: unknown, claim: "040.84", formation: "Chinese force at Kapyong" }
+      - { id: chinese-road-column, type: infantry, strength: unknown, claim: "040.83", formation: "Chinese force at Kapyong" }
+      - { id: chinese-main-body, type: infantry, strength: unknown, claim: "040.85", formation: "Chinese force at Kapyong" }
+phases:
+  - page: kapyong-the-night-at-the-ford
+    title: "Kapyong: The Night at the Ford"
+    opens: "After dark on 23 April, at about 20:00. Men of the South Korean 6th Division pour down both valleys and through the lines of the brigade (040.16). They do not fight here, so they are no unit: where there is room, one dashed arrow down the north-eastern valley shows their flight. Five American tanks stand in front, astride the road and on the northern tip of the low ridge, without infantry. B Company of the Australians and five more tanks are on the southern end of that ridge. Ferguson's headquarters and the rest of the tanks are by the ford (040.79). On Hill 504 stand A Company on the north-western spur, C Company on the spur behind it and D Company on the summit: the hill is sourced (040.78), and the place of each company is from O'Neill, whom the claims do not quote for it. The Canadians are on the crest and the northern slopes of Hill 677 and are left almost alone this night: draw the battalion as one block. The Chinese are still up the north-eastern valley. Which division they are of is in dispute (040.81), so no label names one. The page ends at about 07:00 on 24 April, and the blocks stand as they stood then: headquarters and the tanks of the ford with the Middlesex battalion, the two Chinese columns on the road and the high ground west of it, between the ford and the Middlesex battalion, and the main body before the low ridge and Hill 504. Where the page is full, draw the tanks on the ridge with B Company as one block."
+    moves:
+      - unit: middlesex-battalion
+        does: "comes back down the valley with the guns at about 21:00 and takes its place behind the Australians"
+        basis: sourced
+        claim: "040.80"
+      - unit: new-zealand-guns
+        does: "come back at about 21:00 to a place behind the Australians"
+        basis: sourced
+        claim: "040.80"
+      - unit: chinese-road-column
+        does: "comes down the north-eastern road among the last of the South Koreans and reaches the tanks in front at about 21:30 to 22:00"
+        basis: sourced
+        claim: "040.83"
+      - unit: tanks-in-front
+        does: "fall back down the road to the ford, with their platoon leader mortally wounded"
+        basis: sourced
+        claim: "040.83"
+      - unit: chinese-river-column
+        does: "goes round the low ridge on the west, over the empty valley floor, and comes at the ford from the north-west"
+        basis: reconstruction
+        why: "Mossman, p. 403, splits the leading troops in two at the low ridge and gives this way to one of them. The claims have the attack on the ford (040.84) and not the way to it."
+      - unit: chinese-road-column
+        does: "attacks the tanks at the ford and the headquarters beside them through the night, and blocks the road to the south"
+        basis: sourced
+        claim: "040.84"
+      - unit: chinese-main-body
+        does: "attacks up the slope of Hill 504 through the night, most heavily at A Company"
+        basis: sourced
+        claim: "040.85"
+      - unit: australian-a-company
+        does: "loses its lowest platoon position and wins it back by about 07:00 on 24 April. No arrow"
+        basis: sourced
+        claim: "040.85"
+      - unit: australian-b-company
+        does: "holds the low ridge through the night. No arrow"
+        basis: sourced
+        claim: "040.85"
+      - unit: new-zealand-guns
+        does: "go back in the night to a place behind the Middlesex battalion"
+        basis: reconstruction
+        why: "Mossman, p. 404, and O'Neill both give the move, O'Neill at around 03:00, and no claim holds it."
+      - unit: australian-headquarters
+        does: "begins to withdraw down the road to the Middlesex battalion between about 05:15 and 06:00 on 24 April"
+        basis: sourced
+        claim: "040.84"
+      - unit: tanks-at-the-ford
+        does: "cover the headquarters on the way back"
+        basis: sourced
+        claim: "040.84"
+    decides: "The Chinese come between the Australian companies and their headquarters and hold the road behind them, but they win neither the low ridge nor Hill 504. At daylight the four rifle companies stand alone and unbroken. A Company has had about 50 casualties (040.85)."
+  - page: kapyong-hill-504
+    title: "Kapyong: Hill 504"
+    opens: "The morning of 24 April, at about 07:00. The four Australian companies stand as the night left them: B Company with five tanks on the low ridge, A, C and D Companies on Hill 504 (040.79, 040.85). Ferguson's headquarters and the other tanks are back with the Middlesex battalion (040.84), with the New Zealand guns behind it (reconstruction, from Mossman, p. 404). The Chinese main body is north of Hill 504 and the low ridge, and the two columns hold the high ground along the road between the ford and the Middlesex battalion (reconstruction, from Mossman, p. 405): draw them as one block. The Canadians are on Hill 677, one block but for B Company, which moves. The page ends at about 23:30, and the blocks stand as they stood then: the Australians inside the Middlesex position, and the Chinese main body on Hill 504 and the low ridge."
+    moves:
+      - unit: australian-b-company
+        does: "is called in from the low ridge to Hill 504 in the morning"
+        basis: sourced
+        claim: "040.86"
+      - unit: chinese-main-body
+        does: "takes the low ridge when B Company has left it and holds it in strength"
+        basis: reconstruction
+        why: "The claim has the ridge in Chinese hands after B Company left (040.86). That troops of the main body took it is inferred: they were the nearest."
+      - unit: australian-b-company
+        does: "goes back to win the ridge again, takes two knolls on the way with the bayonet, and is called back to Hill 504"
+        basis: sourced
+        claim: "040.86"
+      - unit: chinese-main-body
+        does: "attacks D Company on the summit of Hill 504 all day, at times every half hour"
+        basis: sourced
+        claim: "040.87"
+      - unit: new-zealand-guns
+        does: "fire in front of D Company and help to beat the attacks off. No arrow"
+        basis: sourced
+        claim: "040.87"
+      - unit: australian-d-company
+        does: "holds the summit. In the afternoon two American Corsairs drop napalm on it by mistake and kill two Australians. No arrow"
+        basis: sourced
+        claim: "040.87"
+      - unit: canadian-b-company
+        does: "moves from the northern to the south-eastern slope of Hill 677, since the Chinese have got into the hills along the road behind it"
+        basis: sourced
+        claim: "040.90"
+      - unit: tanks-at-the-ford
+        does: "come forward up the road again and stand near the first ford while the Australians withdraw"
+        basis: reconstruction
+        why: "Mossman, pp. 405-406, and O'Neill give it, and no claim holds it."
+      - unit: australian-b-company
+        does: "leaves first, from the middle of the afternoon, down the ridge to the south-west and over the second ford to the Middlesex position"
+        basis: sourced
+        claim: "040.89"
+      - { unit: australian-c-company, does: "follows by the same way", basis: sourced, claim: "040.89" }
+      - { unit: australian-a-company, does: "follows C Company by the same way", basis: sourced, claim: "040.89" }
+      - unit: australian-d-company
+        does: "leaves last, behind smoke and the fire of the New Zealand guns. Where the page is full, one arrow stands for the four companies"
+        basis: sourced
+        claim: "040.89"
+      - unit: chinese-main-body
+        does: "follows the last companies along the ridge in the dusk and loses touch"
+        basis: reconstruction
+        why: "O'Neill has the Chinese close behind A and D Companies until they turn to the ford, and no claim holds it. Mossman, p. 406, has the tanks wait until it was clear that nobody had followed. Left out where the page is full."
+    decides: "Burke judges in the morning that the Australians cannot hold alone for another night (040.88), and O'Dowd brings all four companies out by about 23:30 (040.89). Hill 504 is given up, and only the Canadians on Hill 677 are left in front."
+  - page: kapyong-hill-677
+    title: "Kapyong: Hill 677"
+    opens: "At about 22:00 on 24 April. The Australians are leaving the field, the last of them over the second ford. They play no part in this phase and get at most one block, inside the Middlesex position. The Canadians are alone on Hill 677: B Company on the south-eastern slope, with Stone's headquarters and the mortars close behind it (040.90), D Company on the left, on the crest (040.91). A and C Companies are on the northern face, A to the right and C in the centre: the hill is sourced (040.78), and the two places are from the Canadian official history, p. 86. The Chinese gather east and south-east of the hill, across the river, and come out of the Kapyong valley on the west (Mossman, p. 406). The New Zealand guns are behind the Middlesex battalion. Chinese troops hold the road between the Canadians and the Middlesex battalion: show it with the block of the two columns of the night before. The page ends in the late afternoon of 25 April, with the Canadians where they stood and the Chinese going north."
+    moves:
+      - unit: chinese-before-b-company
+        does: "attacks B Company on the south-eastern slope at about 22:00"
+        basis: sourced
+        claim: "040.90"
+      - unit: chinese-gully-party
+        does: "comes up a gully from the south-east at the Canadian headquarters and is stopped at short range by mortars and machine guns"
+        basis: sourced
+        claim: "040.90"
+      - unit: chinese-at-the-river
+        does: "fords the river toward the hill and is caught there by the guns"
+        basis: sourced
+        claim: "040.90"
+      - unit: new-zealand-guns
+        does: "break up the force at the river. No arrow"
+        basis: reconstruction
+        why: "The claim has guns catch the Chinese as they ford (040.90). Mossman, p. 406, names them as the New Zealand guns."
+      - unit: canadian-b-company
+        does: "holds its slope through the night. No arrow"
+        basis: reconstruction
+        why: "Mossman, p. 406, has the company lose a platoon position and hold the rest against attacks for most of the night. The claim gives the attack alone."
+      - unit: chinese-western-force
+        does: "attacks D Company from the west and the south at about 01:00 to 02:00 on 25 April and gets in among its men"
+        basis: sourced
+        claim: "040.91"
+      - unit: canadian-d-company
+        does: "holds on, with Mills calling the guns down on his own position. By daylight the attacks die out. No arrow"
+        basis: sourced
+        claim: "040.91"
+      - unit: canadian-headquarters
+        does: "cut off and short of ammunition and food, gets supplies by parachute from four aircraft at about 10:30. No arrow"
+        basis: sourced
+        claim: "040.92"
+      - unit: canadian-b-company
+        does: "sends out patrols, which find the road open at about 14:00"
+        basis: sourced
+        claim: "040.92"
+      - unit: chinese-western-force
+        does: "goes back north by late afternoon on 25 April, with the rest of the Chinese. One dashed arrow stands for all of them"
+        basis: sourced
+        claim: "040.93"
+    decides: "The Canadians keep Hill 677, and the Chinese give up the fight and do not try this valley again in the April offensive (040.93). The page gives the losses: those of the Australians as the sources differ on them (040.94), 10 killed and 23 wounded of the Canadians (040.95), those of the American tanks (040.96), and the Chinese losses as estimates of the other side that lie far apart (040.98)."
+card:
+  site: "The Kapyong valley between Hill 504 and Hill 677"
+  sides:
+    - name: "United Nations Command"
+      family: commonwealth
+      commanders: ["Brian Burke"]
+      forces:
+        - name: "Australian battalion"
+          family: commonwealth
+          commanders: ["Bruce Ferguson"]
+          casualties: "32 killed, 59 wounded and 3 captured (O'Neill), or 31 killed, 58 wounded and 3 missing (Mossman)"
+          casualties_claims: ["040.94"]
+          casualties_cover: ["3rd Battalion, Royal Australian Regiment"]
+        - name: "Canadian battalion"
+          family: commonwealth
+          commanders: ["James Stone"]
+          casualties: "10 killed and 23 wounded (Wood, Mossman)"
+          casualties_claims: ["040.95"]
+          casualties_cover: ["2nd Battalion, Princess Patricia's Canadian Light Infantry"]
+        - name: "British battalion"
+          family: commonwealth
+          commanders: []
+          casualties_missing:
+            Middlesex battalion: "No file read gives its losses."
+        - name: "New Zealand artillery"
+          family: commonwealth
+          commanders: []
+          casualties_missing:
+            16th New Zealand Field Regiment: "Wikipedia alone gives a count, and the overseer ruled that claim out."
+        - name: "American tanks"
+          family: usa
+          commanders: []
+          casualties: "2 killed, 11 wounded and 1 missing (Mossman), or 3 killed and 12 wounded (O'Neill)"
+          casualties_claims: ["040.96"]
+          casualties_cover: ["Company A, 72nd Tank Battalion"]
+        - name: "American cavalry"
+          family: usa
+          commanders: []
+          casualties_missing:
+            US 5th Cavalry Regiment: "Attached to the brigade at 18:00 on 24 April, in position behind the Canadians and the Middlesex battalion (Wood). Wikipedia, Battle of Kapyong, alone gives its losses, 10 killed and more wounded on 25 and 26 April, and no claim holds the figure."
+        - name: "American guns, mortars and engineers"
+          family: usa
+          commanders: []
+          casualties_missing:
+            213th Field Artillery Battalion: "Mossman has it beside the New Zealand guns, sent back behind the Middlesex battalion in the night. He has no loss of men on its way down the valley on 23 April, and no file read counts its men for the rest of the battle."
+            Company B, 2nd Chemical Mortar Battalion: "Mossman and O'Neill have it leave its place behind Hill 504 in the night and abandon its vehicles. No file read gives its losses in men."
+            74th Engineer Combat Battalion: "Mossman has two of its companies behind the Australians, and has them pull out in haste early on 24 April. No file read gives their losses in men."
+    - name: "Chinese army"
+      family: china
+      commanders: []
+      strength: "About 6,000 (intelligence staff of the United Nations Command, in Wood), or about 20,000 (Wikipedia)"
+      strength_claims: ["040.82"]
+      casualties: "By estimate, about 2,000 killed and wounded (Stairs), or about 6,000 killed (Wikipedia)"
+      casualties_claims: ["040.98"]
+      casualties_cover: ["Chinese force at Kapyong"]
+  outcome: "The brigade holds the valley, and the Chinese withdraw north"

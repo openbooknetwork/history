@@ -1,0 +1,30 @@
+lnglat: [127.87, 37.39]
+name: "Battle of Wonju"
+date: "14 February 1951"
+result: "American victory: the Chinese attack is broken up before it reaches the town"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_Wonju
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "US X Corps"
+    color: usa
+    commanders: ["Edward Almond"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: []
+      - name: "Netherlands battalion"
+        color: un-battalions
+        commanders: []
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "About a division: two regiments of the 120th Division and one of the 117th, by prisoners*"
+    casualties: "By the American count for Chipyong-ni, Juam-ri and Wonju together, 648 bodies, and an estimate of 3,200 more killed and 2,500 wounded*"

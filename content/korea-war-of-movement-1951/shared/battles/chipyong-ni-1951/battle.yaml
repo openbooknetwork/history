@@ -1,0 +1,29 @@
+lnglat: [127.637, 37.475]
+name: "Battle of Chipyong-ni"
+date: "13 to 15 February 1951"
+result: "American and French victory: the town is held"
+source: https://en.wikipedia.org/wiki/Battle_of_Chipyong-ni
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Americans and French"
+    color: usa
+    commanders: []
+    strength: "About 5,000, or 6,000*"
+    casualties: "52 killed, 250 wounded and 42 missing in the ring, or 259 wounded, or 404 in all*"
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Paul Freeman", "John Chiles", "Marcel Crombez"]
+        casualties: "In the relief column, 12 killed, about 40 wounded and 19 missing of the infantry on the tanks, and 3 tank men killed*"
+      - name: "French battalion"
+        color: un-battalions
+        commanders: ["Ralph Monclar"]
+  - name: "China"
+    color: china
+    commanders: ["Xu Guofu"]
+    strength: "No more than six regiments in the attack, 32,000 men, or three regiments with about 3,000 men*"
+    casualties: "By the American count, 4,946 at the ring and over 500 by the tanks, or at least 5,000 by captured papers; a little over 900 in three regiments*"

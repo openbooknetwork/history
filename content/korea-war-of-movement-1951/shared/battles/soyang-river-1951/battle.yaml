@@ -1,0 +1,36 @@
+lnglat: [127.97, 37.84]
+name: "Battle of the Soyang River"
+date: "16–21 May 1951"
+result: "The UN line bends and holds; the Chinese halt on 21 May"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Soyang_River
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+images: [us-2nd-division-may-1951]
+sides:
+  - name: "UN side"
+    color: usa
+    commanders: []
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Edward Almond", "Clark Ruffner"]
+        strength: "Two regiments and a task force of tanks in line on fifteen miles*"
+        casualties: "72 killed, 158 wounded and 190 missing in the 23rd Infantry and its attachments alone, by 18 May*"
+      - name: "French battalion"
+        color: un-battalions
+        commanders: []
+      - name: "Netherlands battalion"
+        color: un-battalions
+        commanders: []
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+  - name: "China"
+    color: china
+    commanders: ["Peng Dehuai"]
+    strength: "One division of the 15th Army and two of the 12th on the first evening*"
+    casualties: "By American counts some 800 dead at Hill 800, and 2,228 killed and 1,400 wounded before the 23rd Infantry*"

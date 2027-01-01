@@ -1,0 +1,27 @@
+lnglat: [127.33, 38.24]
+name: "Operation Piledriver"
+date: "3–13 June 1951"
+result: "UN advance: Cheorwon and Gimhwa taken, Pyonggang left empty"
+source: https://en.wikipedia.org/wiki/UN_May%E2%80%93June_1951_counteroffensive
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+images: [engineers-mines-cheorwon-june-1951]
+sides:
+  - name: "UN side"
+    color: usa
+    commanders: ["James Van Fleet"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Frank Milburn", "William Hoge"]
+        strength: "The 1st Cavalry, 3rd, 25th and 7th Divisions*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+        strength: "The 2nd and 6th Divisions, in the US IX Corps*"
+  - name: "China"
+    color: china
+    commanders: ["Peng Dehuai"]

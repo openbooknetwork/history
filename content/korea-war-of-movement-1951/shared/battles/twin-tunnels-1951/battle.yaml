@@ -1,0 +1,29 @@
+lnglat: [127.67, 37.446]
+name: "Battle of the Twin Tunnels"
+date: "1 February 1951"
+result: "American and French victory"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Twin_Tunnels
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Americans and French"
+    color: usa
+    commanders: []
+    casualties: "45 killed, 207 wounded and 4 missing, or 225 killed and wounded*"
+    forces:
+      - name: "US 23rd Infantry Regiment"
+        color: usa
+        commanders: ["Paul Freeman"]
+        strength: "One infantry battalion, with an artillery battalion behind it*"
+      - name: "French battalion"
+        color: un-battalions
+        commanders: ["Ralph Monclar"]
+        strength: "One infantry battalion*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Three regiments of the 125th Division*"
+    casualties: "By the American count, 1,300 bodies, and an estimate of 3,600 casualties in all or beside the bodies*"

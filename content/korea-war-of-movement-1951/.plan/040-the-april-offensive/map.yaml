@@ -1,0 +1,223 @@
+# The map of each page of section 040, by page id.
+the-gap-at-sachang-ri:
+  bbox: [127.2, 37.75, 127.85, 38.25]
+  zones: [north-korea-1950, south-korea-1951-04-22]
+  routes:
+    - id: chinese-60th-division-1951-sachang-ri
+      family: china
+      stations: [Sachang-ri, Hwaak-san]
+      passage: "Mossman, Ebb and Flow, ch. XXI, pp. 382-383; ch. XXII, pp. 401-402"
+      basis: reconstruction
+      why: "Mossman has the division strike near Sachang-ri, go on south through the gap in the centre, and strike the South Koreans again after dark on 23 April where they gathered, some ten miles south. The Encyclopedia of Korean Culture has that place behind Hwaak-san."
+    - id: south-korean-6th-division-1951-sachang-ri
+      family: south-korea
+      stations: [Sachang-ri, Hwaak-san, Kapyong]
+      passage: "Mossman, Ebb and Flow, ch. XXI, p. 383; ch. XXII, pp. 401-402; Encyclopedia of Korean Culture, the battle of Sachang-ri"
+      basis: reconstruction
+      why: "The men ran south, east and west. The route follows the part that Chang gathered behind Hwaak-san and that fled down the valleys toward Kapyong after dark on 23 April."
+  markers:
+    sachang-ri:
+      name: Sachang-ri
+      what: "the village near which the South Korean 6th Division was broken"
+      note: "The 6th Division breaks here, night of 22 April 1951"
+      holder: contested
+      basis: sourced
+      rank: 2
+    hwaaksan:
+      name: Hwaak-san
+      what: "the mountain behind which Chang gathered about 2,500 men near dawn on 23 April"
+      note: "About 2,500 men gather behind it, dawn of 23 April 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 1
+  unmarked:
+    Kapyong: "The text only says that the division streams toward it. The page kapyong marks it."
+    the Kapyong: "The river gives its name to the valley of the flight, and the route shows the way."
+    Seoul: "The goal of the offensive, outside the frame."
+the-marines-bend-back:
+  bbox: [127.4, 37.84, 127.95, 38.22]
+  zones: [north-korea-1950, south-korea-1951-04-22]
+  routes:
+    - id: first-marines-1951-horseshoe-ridge
+      family: usa
+      stations: [Chuncheon, Horseshoe Ridge]
+      passage: "Montross, The East-Central Front, ch. VI, \"Plugging the Gap on the Marine Left\"; Mossman, Ebb and Flow, ch. XXI, p. 383"
+      basis: reconstruction
+      why: "Montross has the 1st Battalion, 1st Marines, go by truck from just north of Chuncheon up the Bukhan and then west along a tributary in the night of 22 April. The ridge it then held is Horseshoe Ridge. The road between is inferred from the two rivers."
+    - id: marines-1951-line-kansas
+      family: usa
+      stations: [Hwacheon, Yucheon-ri]
+      passage: "Mossman, Ebb and Flow, ch. XXII, pp. 398-401"
+      basis: reconstruction
+      why: "Mossman has the marines on the right leave Hwacheon in the early light of 24 April and, once on Line Kansas, has the division's right flank near Yucheon-ri at the western tip of the reservoir. The road between is inferred."
+  markers:
+    hwacheon-marines:
+      name: Hwacheon
+      what: "the town the Korean Marines took on 22 April and the marines left on the 24th"
+      note: "Taken on 22 April 1951, left to the Chinese on the 24th"
+      holder: south-korea
+      basis: sourced
+      rank: 1
+    hwacheon-dam-marines:
+      name: Hwacheon dam
+      what: "the dam at the right end of the marines' line, given up on 24 April"
+      note: "The bent line of 23 April 1951 begins near the dam"
+      holder: south-korea
+      basis: sourced
+    horseshoe-ridge:
+      name: Horseshoe Ridge
+      what: "the ridge the 1st Battalion, 1st Marines, held in the night of 23 to 24 April"
+      note: "Held through the night of 23 to 24 April 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 1
+  unmarked:
+    Chuncheon: "The battalion comes from near it, and nothing happens there."
+    Kapyong: "Named for the brigade beyond the gap, outside the frame."
+    Hill 902: "The text names it beside Horseshoe Ridge, which stands for the left of the line."
+the-imjin-river:
+  bbox: [126.7, 37.85, 127.2, 38.17]
+  zones: [north-korea-1950, south-korea-1951-04-22]
+  markers:
+    castle-hill:
+      name: Castle Hill
+      what: "Hill 148 over the ford, the post of A Company of the Gloucesters"
+      note: "A Company of the Gloucesters, over the ford"
+      holder: south-korea
+      basis: sourced
+      rank: 3
+    hill-235:
+      name: Hill 235
+      what: "the height west of the road at Seolma-ri, behind the Gloucesters' forward companies"
+      note: "The height behind the Gloucesters' forward companies"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    seolma-ri:
+      name: Seolma-ri
+      what: "the village on the Gloucesters' road to the south"
+      note: "The village on the Gloucesters' road to the south"
+      holder: south-korea
+      basis: sourced
+      rank: 1
+    gamaksan:
+      name: Gamak-san
+      what: "the highest ground of the sector, 675 metres, with no British troops on it"
+      note: "The highest ground here, 675 metres, left without troops"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    belgian-hill:
+      name: Hill 194
+      what: "the low hill inside the bend, north of the river, held by the Belgian battalion"
+      note: "The Belgian battalion, alone north of the river"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    yultong:
+      name: Yultong
+      what: "where the Philippine battalion fought in the night of 22 to 23 April"
+      note: "The Philippine battalion fights here in the same night"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Seoul: "The goal of the offensive, outside the frame."
+    the Imjin: "The river is on the map itself, and the front follows it."
+    the Hantan: "Its mouth is one end of the stretch the 63rd Army is to cross, named in the text alone."
+    Gorangpo: "One end of the stretch the 63rd Army is to cross, named in the text alone."
+    Jeokseong: "The text names it once for the Gloucesters' place, which Castle Hill marks."
+kapyong:
+  bbox: [127.4, 37.78, 127.65, 37.98]
+  zones: [north-korea-1950, south-korea-1951-04-23]
+  routes:
+    - id: australians-1951-hill-504
+      family: commonwealth
+      stations: [Kapyong, Hill 504]
+      passage: "Mossman, Ebb and Flow, ch. XXI, pp. 383 and 391-392; O'Neill, Australia in the Korean War, vol. 2, \"The Battle of Kapyong, April 1951\""
+      basis: reconstruction
+      why: "The brigade was assembled near Kapyong town, and the Australians took Hill 504 on the afternoon of 23 April. The way up the valley between the two is inferred."
+    - id: canadians-1951-hill-677
+      family: commonwealth
+      stations: [Kapyong, Hill 677]
+      passage: "Mossman, Ebb and Flow, ch. XXI, pp. 383 and 391-392; Wood, Strange Battleground, Kapyong"
+      basis: reconstruction
+      why: "The brigade was assembled near Kapyong town, and the Canadians took Hill 677 on 23 April. The way between the two is inferred."
+  markers:
+    kapyong-town:
+      name: Kapyong
+      what: "the town on Route 17 that the brigade is to cover"
+      note: "The town on Route 17 that the brigade is to cover"
+      holder: south-korea
+      basis: sourced
+    hill-504:
+      name: Hill 504
+      what: "the Australians' hill, east of the river"
+      note: "The Australians, from the afternoon of 23 April 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    hill-677:
+      name: Hill 677
+      what: "the Canadians' hill, west of the river"
+      note: "The Canadians, from 23 April 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    kapyong-ford:
+      name: Kapyong ford
+      what: "the ford where the valley road crosses the river, with Ferguson's headquarters and American tanks"
+      note: "Ferguson's headquarters and American tanks"
+      holder: south-korea
+      basis: reconstruction
+      why: "O'Neill has the ford some 800 metres south of the ridge by the valley road that B Company of the Australians held, west of Hill 504. No source gives its coordinates."
+      rank: 1
+  unmarked:
+    the Kapyong: "The river is on the map itself, and the ford marks it."
+the-stand-before-seoul:
+  bbox: [126.5, 37.4, 127.45, 37.85]
+  zones: [north-korea-1950, south-korea-1951-04-28]
+  routes:
+    - id: i-corps-1951-seoul
+      family: usa
+      stations: [Uijeongbu, Seoul]
+      passage: "Mossman, Ebb and Flow, ch. XXIV, pp. 433-435"
+      basis: reconstruction
+      why: "Mossman has the US I Corps leave Uijeongbu on 27 April for a line that crossed Route 3 four miles south of it, and go into the forts above Seoul on the 28th. The route runs down Route 3, and its end stands for the line above the city."
+  markers:
+    seoul-april:
+      name: Seoul
+      what: "the capital Van Fleet means to hold"
+      note: "Van Fleet means to hold the capital"
+      holder: south-korea
+      basis: sourced
+      rank: 3
+    haengju:
+      name: Haengju
+      what: "the village on the Han where North Koreans gathered to cross on 28 April"
+      note: "North Koreans gather to cross the Han, 28 April 1951"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    uijeongbu-april:
+      name: Uijeongbu
+      what: "the town the US I Corps left on 27 April"
+      note: "Left by the US I Corps on 27 April 1951"
+      holder: north-korea
+      basis: sourced
+    bukhan-april:
+      name: Bukhan River
+      what: "the river where the No Name Line crosses it, northeast of Seoul"
+      note: "The No Name Line crosses the river here"
+      holder: south-korea
+      basis: reconstruction
+      why: "Mossman has the line cross the Bukhan five miles above the place where it meets the Han. The marker stands on the line at that point."
+  unmarked:
+    the Han: "The river is on the map itself, and Haengju stands on it."
+    the Imjin: "Named for the stand of the British brigade, which its own pages tell."
+    Kapyong: "Outside the frame, and named as lost ground alone."
+    Hwacheon: "Outside the frame, and named as lost ground alone."
+    Inchon: "The Toledo lies off it, and refugees wait there. The text names it, and the event turns on the line."
+    Gimpo: "The peninsula behind the Han that the British 29th Brigade guards, named in a clause."
+    Chuncheon: "Outside the frame: the line runs below it."
+    Yangyang: "Outside the frame: the line meets the east coast just above it."
+    Inje: "Outside the frame, and in a clause alone."

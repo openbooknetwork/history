@@ -48,3 +48,9 @@
 - cloud ruling: claim 050.50 dropped — No other source read gives a total for this battle, and the two sides' totals lie far apart. The page has the American counts of single fights, 050.37, 050.38 and 050.41.
 - cloud ruling: claim 050.90 dropped — The one source is the Chinese Wikipedia article. No other source read names the Chinese army at Cheorwon in June, so the page names none.
 - cloud ruling: claim 050.91 dropped — No other source read gives a strength for Piledriver. The page can do without it.
+- overseer's change: claim 030.123 added to `research/030.yaml`, the South Korean III Corps in Operation Ripper, with three quotes of Mossman, ch. XVII — the card operation-ripper-1951 left the corps out and had no claim to rest it on; the fact checker had found the passages, so no new research was needed.
+- 2027-01-01 ruling on a declined failure: check-plan-0620363c on write-plan-ab8ee92c, page across-the-han: upheld — The
+  failure holds. Claim 030.123 in research/030.yaml, for the page across-the-han, now gives the South Korean III Corps
+  in Operation Ripper, from Mossman, ch. XVII. Add 030.123 to rests_on of across-the-han in pages.yaml. In battles.yaml,
+  card operation-ripper-1951, add the corps to the South Korean strength, 030.123 to strength_claims, and the corps to
+  casualties_missing, since no claim gives its losses. The battle.yaml the failure names follows the card.

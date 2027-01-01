@@ -1,0 +1,39 @@
+lnglat: [127.886, 37.692]
+name: "Operation Ripper"
+date: "7 – 21 March 1951"
+result: "Hongcheon and Chuncheon taken; the bulk of the Chinese and North Koreans gets away"
+source: https://en.wikipedia.org/wiki/Operation_Ripper
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["Matthew Ridgway"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["William Hoge", "Edward Almond", "Frank Milburn"]
+        strength: "The IX and X Corps and the 25th Division of the I Corps*"
+        casualties: "The IX Corps from 7 to 13 March: 158 killed, 965 wounded and 35 missing*"
+      - name: "South Korea"
+        color: south-korea
+        strength: "The 5th and 6th Divisions*"
+      - name: "British 27th Brigade"
+        color: commonwealth
+        casualties: "One Canadian company on 7 March: 6 killed and 28 wounded*"
+  - name: "China and North Korea"
+    color: china
+    commanders: ["Peng Dehuai"]
+    casualties: "By the US Eighth Army's own count 7,151 known dead from 1 to 15 March*"
+    forces:
+      - name: "China"
+        color: china
+        strength: "The 38th, 42nd, 50th and 66th Armies, relieved during March by the 26th, 39th and 40th*"
+      - name: "North Korea"
+        color: north-korea
+        strength: "The I, II, III and V Corps*"

@@ -1,0 +1,186 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: operation-thunderbolt-1951
+  page: ridgway-goes-north
+  phases: false
+  name: Operation Thunderbolt
+  date: "25 January to 10 February 1951"
+  site: The south bank of the Han, from Osan and Yeoju to the river
+  sides:
+    - name: UN side
+      family: usa
+      commanders: [Matthew Ridgway]
+      strength: "Restoring the Balance: 178,464 American and 223,950 South Korean troops in the whole Eighth Army, most of it on other parts of the front"
+      strength_claims: ["020.36"]
+      forces:
+        - name: United States
+          family: usa
+          commanders: []
+          casualties: "Mossman: 28 killed and 141 wounded in the 8th Cavalry Regiment on 26 January alone"
+          casualties_claims: ["020.34"]
+          casualties_missing:
+            US 1st Cavalry Division: "The figure holds one of its regiments on one day. No claim that stands gives its losses in the operation."
+            US 24th Division: "No claim gives its losses in the operation."
+            US 25th Division: "No claim gives its losses in the operation."
+            US 3rd Division: "Mossman has it on the right of the I Corps in February. No claim gives its losses."
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 15th Regiment: "It fought with the US 25th Division at Gwanak-san. No claim gives its losses."
+            South Korean 6th Division: "Mossman has the IX Corps add a South Korean regiment on 30 January, and Shea names this division as the only one of the corps. No claim gives its losses."
+            South Korean marines at Inchon: "Eighty men who met no garrison. No claim gives any losses."
+        - name: Turkish brigade
+          family: un-battalions
+          commanders: []
+          casualties_missing:
+            Turkish brigade: "Mossman has it advance with the US 25th Division. No claim gives its losses."
+    - name: Chinese and North Koreans
+      family: china
+      commanders: [Peng Dehuai]
+      strength: "Restoring the Balance: some 290,000 against the whole Eighth Army"
+      strength_claims: ["020.36"]
+      forces:
+        - name: China
+          family: china
+          commanders: []
+          casualties: "Li: two of the three regiments of the 112th Division in less than ten days"
+          casualties_claims: ["020.33"]
+          casualties_missing:
+            Chinese 112th Division: "Li gives regiments lost and no count of men, and his days run past the end of the operation, to 18 February."
+            Chinese 113th Division: "No claim gives its losses."
+            Chinese 114th Division: "Mossman, ch. XIII, has it appear before the US 24th Division by 5 February. No claim gives its losses."
+            Chinese 148th Division: "No claim gives its losses."
+            Chinese 149th Division: "No claim gives its losses."
+            Chinese 150th Division: "No claim gives its losses."
+        - name: North Korea
+          family: north-korea
+          commanders: []
+          casualties_missing:
+            North Korean 8th Division: "No claim gives its losses."
+            North Korean 47th Division: "Mossman, ch. XIII, has it in the line against the I Corps and on Gwanak-san by 8 February. No claim gives its losses."
+            North Korean garrison of Inchon: "It had gone before the port was entered. No claim gives any losses."
+  outcome: "The UN side reaches the Han; the Chinese keep a foothold on its south bank east of Seoul"
+- id: twin-tunnels-1951
+  page: the-twin-tunnels
+  phases: false
+  name: Battle of the Twin Tunnels
+  date: "1 February 1951"
+  site: The Twin Tunnels, south-east of Chipyong-ni
+  sides:
+    - name: Americans and French
+      family: usa
+      commanders: []
+      casualties: "Mossman: 45 killed, 207 wounded and 4 missing; Chilcote: 225 killed and wounded"
+      casualties_claims: ["020.46"]
+      casualties_cover: [US 23rd Infantry Regiment, French battalion]
+      forces:
+        - name: US 23rd Infantry Regiment
+          family: usa
+          commanders: [Paul Freeman]
+          strength: "One infantry battalion, with an artillery battalion behind it"
+          strength_claims: ["020.40"]
+        - name: French battalion
+          family: un-battalions
+          commanders: [Ralph Monclar]
+          strength: "One infantry battalion"
+          strength_claims: ["020.40"]
+    - name: China
+      family: china
+      commanders: []
+      strength: "Mossman: three regiments of the 125th Division"
+      strength_claims: ["020.42"]
+      casualties: "By the American count, 1,300 bodies, and an estimate of 3,600 casualties in all (Mossman) or beside the bodies (Chilcote)"
+      casualties_claims: ["020.47"]
+      casualties_cover: [Chinese 125th Division]
+  outcome: American and French victory
+- id: hoengsong-1951
+  page: disaster-at-hoengseong
+  phases: false
+  name: Battle of Hoengseong
+  date: "11 to 13 February 1951"
+  site: Route 29 and the hills above Hoengseong
+  sides:
+    - name: US X Corps
+      family: south-korea
+      commanders: [Edward Almond]
+      forces:
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          casualties: "Mossman: about 9,800, of them 7,465 dead or missing in the 8th Division"
+          casualties_claims: ["020.70", "020.71", "020.72"]
+          casualties_cover: [South Korean 8th Division, South Korean 3rd Division, South Korean 5th Division]
+        - name: United States
+          family: usa
+          commanders: []
+          casualties: "Mossman: about 1,900"
+          casualties_claims: ["020.70"]
+          casualties_cover: [US 2nd Division, US 7th Division, US 187th Airborne Regimental Combat Team]
+        - name: Netherlands battalion
+          family: un-battalions
+          commanders: [Marinus den Ouden]
+          casualties: "Mossman: about 100"
+          casualties_claims: ["020.70"]
+          casualties_cover: [Netherlands battalion]
+    - name: Chinese and North Koreans
+      family: china
+      commanders: [Peng Dehuai]
+      forces:
+        - name: China
+          family: china
+          commanders: []
+          strength: "Li: four armies, the 39th, 40th, 42nd and 66th"
+          strength_claims: ["020.64"]
+          casualties_missing:
+            Chinese 117th Division: "No claim that stands gives its losses."
+            Chinese 120th Division: "No claim that stands gives its losses."
+            Chinese 124th Division: "The Encyclopedia of Korean Culture alone has it in the attack. No claim that stands gives its losses."
+            Chinese 197th Division: "Mossman, ch. XIV, has it attack the South Korean 3rd Division. No claim that stands gives its losses."
+            Chinese 198th Division: "No claim that stands gives its losses."
+        - name: North Korea
+          family: north-korea
+          commanders: []
+          casualties_missing:
+            North Korean V Corps: "Mossman, ch. XIV, has it attack the South Korean 5th Division on 12 February. No claim that stands gives its losses."
+  outcome: Chinese and North Korean victory
+- id: chipyong-ni-1951
+  page: alone-at-chipyong-ni
+  phases: true
+- id: wonju-1951
+  page: the-guns-before-wonju
+  phases: false
+  name: Battle of Wonju
+  date: "14 February 1951"
+  site: The hills and the Seom north-west of Wonju
+  sides:
+    - name: US X Corps
+      family: usa
+      commanders: [Edward Almond]
+      forces:
+        - name: United States
+          family: usa
+          commanders: []
+          casualties_missing:
+            US 2nd Division: "Its 38th Infantry and a battalion of its 9th fought here. No claim gives their losses. The 212 men lost at Juam-ri are of another fight."
+            US 187th Airborne Regimental Combat Team: "It stood on Route 29 above the town. No claim gives any losses."
+        - name: Netherlands battalion
+          family: un-battalions
+          commanders: []
+          casualties_missing:
+            Netherlands battalion: "It was pushed back a little on the left of the US 38th Infantry. No claim gives its losses."
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 18th Regiment: "The regiment of the South Korean 3rd Division east of the Americans, by Mossman, ch. XV. No claim gives its losses."
+    - name: China
+      family: china
+      commanders: []
+      strength: "About a division: two regiments of the 120th Division and one of the 117th, by prisoners (Mossman)"
+      strength_claims: ["020.102"]
+      casualties: "By the American count for Chipyong-ni, Juam-ri and Wonju together, 648 bodies, and an estimate of 3,200 more killed and 2,500 wounded (Mossman)"
+      casualties_claims: ["020.104"]
+      casualties_missing:
+        Chinese 117th Division: "The figure holds three places together, and no source read gives Wonju alone."
+        Chinese 120th Division: "The figure holds three places together, and no source read gives Wonju alone."
+  outcome: "American victory: the Chinese attack is broken up before it reaches the town"

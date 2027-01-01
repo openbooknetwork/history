@@ -1,0 +1,35 @@
+lnglat: [126.88, 37.66]
+name: "The stand before Seoul"
+date: "28–30 April 1951"
+result: "The attacks on Seoul are broken, and the Chinese and North Koreans draw back"
+source: https://en.wikipedia.org/wiki/Chinese_spring_offensive
+default_language: en
+images: [uss-toledo-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["James Van Fleet"]
+    strength: "Six regiments in the line and six more in and around Seoul*"
+    forces:
+      - name: "US I Corps"
+        color: usa
+        commanders: ["Frank Milburn"]
+      - name: "South Korean 1st Division"
+        color: south-korea
+        commanders: []
+  - name: "North Koreans and Chinese"
+    color: north-korea
+    commanders: ["Peng Dehuai"]
+    casualties: "900 to 1,000 dead seen before the South Korean 1st Division and about 1,000 before the US 25th Division, by the count of the other side*"
+    forces:
+      - name: "North Korean troops"
+        color: north-korea
+        commanders: []
+      - name: "Chinese troops"
+        color: china
+        commanders: []

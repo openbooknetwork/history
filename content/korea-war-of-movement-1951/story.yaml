@@ -2,3 +2,15 @@ id: korea-war-of-movement-1951
 title: "Seoul Lost and Won: the War of Movement"
 languages:
 - en
+extent: [123.5, 32.8, 140.8, 43.2]
+land: [North Korea, South Korea]
+countries: [China, Japan, North Korea, Russia, South Korea]
+max_zoom: 16
+families:
+  south-korea: {priority: 0, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [southern, south-korean, rok, un-side]}
+  north-korea: {priority: 1, color: '#7b3fa0', color_dark: '#bd8fe0', aliases: [northern, north-korean, dprk, nkpa]}
+  china: {priority: 1, color: '#a8322d', color_dark: '#e88a7d', aliases: [chinese, pva, ccf]}
+  usa: {priority: 0, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, americans, united-states]}
+  commonwealth: {priority: 0, color: '#5b7d1c', color_dark: '#a4cf5a', aliases: [british, britain, canadian, australian, new-zealand]}
+  un-battalions: {priority: 0, color: '#5b6470', color_dark: '#b4bfca', aliases: [french, dutch, belgian, philippine, turkish]}
+  civilians: {priority: 0, color: '#a87900', color_dark: '#e6b84d', aliases: [refugees, conscripts]}

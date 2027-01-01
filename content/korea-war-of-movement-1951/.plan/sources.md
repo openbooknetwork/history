@@ -47,6 +47,8 @@
 | `web.archive.org-web-2020id-https-www.loc.gov-rr-frd-Military-Law-pdf-KW-atrocities-Report.txt` | US Senate, Report 848, *Korean War Atrocities*, January 1954 | primary | the prison camps, Pyoktong (010) |
 | `encykorea.aks.ac.kr-Article-E0065617.txt` | Park Dong-chan, the battle of Hoengseong, Encyclopedia of Korean Culture | scholarly | the whole entry (020) |
 | `home.army.mil-wood-1317-8465-9614-Landry.txt` | Keith A. Landry, "Chipyong-ni Staff Ride", *Engineer*, July 2000, a US Army journal | institution | the one page on the 23rd Regimental Combat Team (020) |
+| `e-yearbook.com-yearbooks-Seventh-Infantry-Division-Yearbook-1954-Page-1.txt` | US 7th Infantry Division, its own book of 1954, printed for its soldiers, with no author named | institution | the account of the winter of 1951: the attack on Pyeongchang from 26 January (020) |
+| `valor.militarytimes.com-recipient-recipient-6292.txt` | US Army, citations of the Distinguished Service Cross to Captain Frank W. Lukas, in the Hall of Valor of the Military Times | primary | the action of 6 February 1951 at Mosan Hill before Gangneung (020) |
 | `arsof-history.org-articles-v6n2-buffaloes-in-korea-page-1.txt` | Charles H. Briscoe, "Buffaloes in Korea", *Veritas* 6/2, 2010, the 2nd Ranger Company | scholarly | the jump at Munsan-ni (030) |
 | `arsof-history.org-articles-v6n2-that-dam-page-1.txt` | Kenneth Finlayson, "That Dam", *Veritas* 6/2, 2010, the 4th Ranger Company | scholarly | the whole article: the raid on the Hwacheon dam (030) |
 | `encykorea.aks.ac.kr-Article-E0025992.txt` | Yang Yeong-jo, the battle of Sachang-ri, Encyclopedia of Korean Culture | scholarly | the whole entry (040) |

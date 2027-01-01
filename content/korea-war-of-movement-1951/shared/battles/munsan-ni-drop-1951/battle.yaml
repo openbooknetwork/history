@@ -1,0 +1,36 @@
+lnglat: [126.805, 37.866]
+name: "Operation Tomahawk"
+date: "23 – 28 March 1951"
+result: "Munsan and the road from Seoul taken; most of the North Koreans and the Chinese get away"
+source: https://en.wikipedia.org/wiki/Operation_Tomahawk
+default_language: en
+images: [munsan-paratroopers-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["Matthew Ridgway"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Frank Milburn", "Robert Soule"]
+        strength: "About 3,450 paratroopers, with Task Force Growdon and the 3rd Division coming from the south*"
+        casualties: "The airborne troops on 23 March: 19 battle casualties, and 84 hurt in the jump*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+        strength: "The 1st Division*"
+  - name: "China and North Korea"
+    color: north-korea
+    forces:
+      - name: "North Korea"
+        color: north-korea
+        strength: "300 to 500 men of the 36th Regiment at Munsan, by the word of prisoners*"
+        casualties: "By American counts 136 dead and 149 captured, or about 200 killed and 111 captured*"
+      - name: "China"
+        color: china
+        strength: "Parts of the 26th Army north of Uijeongbu*"

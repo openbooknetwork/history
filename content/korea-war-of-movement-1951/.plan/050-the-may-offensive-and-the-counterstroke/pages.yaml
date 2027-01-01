@@ -3,15 +3,47 @@
   date: "16 May 1951"
   when: "1951-05-16"
   tells: "American planes have opened the Hwacheon dam with torpedoes on 1 May, told in a line. Peng Dehuai has moved five Chinese armies east, and with North Korean corps beside them they mean to strike the South Koreans in the eastern mountains. The main target is the South Korean III Corps, whose 3rd and 9th Divisions hang on one road through Hyeon-ri and the Omachi pass behind it, with the South Korean 7th Division on their left. The page shows the two sides and the ground, and stops before the attack of the afternoon of 16 May, which the phase pages tell."
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11"]
   markers: [hwacheon-dam-may, inje, hyeon-ri, omachi-pass, sangnam-ri, hajinbu-ri]
   battles: [{ id: hyon-ni-1951, phases: true }]
+
+- id: hyeon-ri-the-pass-is-lost
+  title: "Hyeon-ri: The Pass Is Lost"
+  date: "16–17 May 1951"
+  when: "1951-05-16"
+  until: "1951-05-17"
+  tells: "At about 16:00 on 16 May the guns open, and an hour later the Chinese infantry attacks, with its weight on the South Korean 7th Division, to the left of the South Korean III Corps. The forward regiments lose their positions at about 20:00, and around midnight the 5th and 7th Divisions are allowed to fall back. The III Corps holds its own front against the North Koreans. In the dark a Chinese battalion slips through behind it. Its lead company is on the Omachi pass at 04:00 on 17 May and the whole battalion at 07:00, on the only road back. The sources differ on which unit it was, and the page names none."
+  phase_of: hyon-ni-1951
+  markers: []
+  battles: []
+
+- id: hyeon-ri-the-road-stays-shut
+  title: "Hyeon-ri: The Road Stays Shut"
+  date: "17–18 May 1951"
+  when: "1951-05-17"
+  until: "1951-05-18"
+  tells: "On the morning of 17 May the South Korean III Corps is called back, and its guns run into the block on the road: of one battalion only the last battery saves its guns. From about 13:00 the South Korean 3rd and 9th Divisions and parts of two others crowd together at Hyeon-ri, and fear spreads with the word that the pass is lost. An attempt to open the road fails that day. The North Korean 6th and 12th Divisions press from the north. On 18 May the 9th Division is to break the block while the 3rd covers the rear, and by midmorning both are squeezed between the two."
+  phase_of: hyon-ni-1951
+  markers: []
+  battles: []
+
+- id: hyeon-ri-into-the-mountains
+  title: "Hyeon-ri: Into the Mountains"
+  date: "18–21 May 1951"
+  when: "1951-05-18"
+  until: "1951-05-21"
+  tells: "On 18 May both South Korean divisions break away in disorder into the heights east of the road and leave their remaining guns and more than 300 vehicles. The men walk south-east through the mountains, 60 km by the South Korean account, and on 20 May 40 per cent of the 9th Division and 34.2 per cent of the 3rd are at Hajinbu-ri. On 21 May the Chinese 81st Division and the North Korean V Corps attack them near there, and they give way again. The South Korean III Corps loses its sector to its neighbours and is dissolved. The sources differ on its last days: one has the sector handed over on 21 May and the corps dissolved on 26 May, another has both divisions dispersed and the end ordered on 22 May. No source read counts the dead."
+  phase_of: hyon-ni-1951
+  markers: []
+  battles: []
 
 - id: the-soyang-river
   title: "The Line Below the Soyang"
   date: "16–21 May 1951"
   when: "1951-05-18"
   until: "1951-05-21"
-  tells: "West of the broken III Corps the US 2nd Division has been under attack since the evening of 16 May. With its east flank open and the Chinese across Route 24 behind it at Jaun-ri, it bends back on 18 May to a shorter line through Hangye and holds it under a mass of shells. The US 3rd Division comes east from Seoul to close the gap. By 21 May the Chinese have spent their food and ammunition, and their command orders a halt."
+  tells: "West of the broken III Corps the US 2nd Division has been under attack since the evening of 16 May. With its east flank open and the Chinese across Route 24 behind it at Jaun-ri, it bends back on 18 May to a shorter line through Hangye and holds it under a mass of shells. The US 3rd Division comes east from the Seoul area to close the gap. The attack loses its force, by one account from empty supplies and by another from heavy losses, and on 21 May the Chinese and North Korean command orders a halt."
+  rests_on: ["050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42", "050.43", "050.44", "050.45", "050.46", "050.47", "050.48", "050.49", "050.51", "050.124", "050.29"]
   markers: [soyang-river, hill-800, jaun-ri, hangye, pungam-ri, soksa-ri]
   battles: [{ id: soyang-river-1951, phases: false }]
 
@@ -20,7 +52,8 @@
   date: "17–20 May 1951"
   when: "1951-05-18"
   until: "1951-05-20"
-  tells: "East of Seoul the South Korean 6th Division, which ran in April, has prepared its defence on Yongmun-san, with its 2nd Regiment in outposts ahead, south of the Cheongpyeong reservoir. Three divisions of the Chinese 63rd Army cross the Bukhan, take the outposts for the main line and attack them for two nights. The regiment holds its hills, and on 20 May the division strikes back."
+  tells: "East of Seoul the South Korean 6th Division, which ran in April, has prepared its defence on Yongmun-san, with its 2nd Regiment in outposts ahead, south of the Cheongpyeong reservoir. The Chinese 63rd Army crosses the Bukhan, seems to take the outposts for the main line, and throws its three divisions at them until the dawn of 20 May. The regiment holds its hills, and on 20 May the division joins up with it and strikes back."
+  rests_on: ["050.52", "050.53", "050.54", "050.55", "050.56", "050.57", "050.58", "050.59", "050.60", "050.61", "050.62"]
   markers: [yongmun-san, cheongpyeong-reservoir, bukhan-river-may, nasan, ureop-san]
   battles: [{ id: yongmun-san-1951, phases: false }]
 
@@ -29,8 +62,9 @@
   date: "20–28 May 1951"
   when: "1951-05-20"
   until: "1951-05-28"
-  tells: "Van Fleet attacks in the west while the Chinese offensive in the east loses its force, and from 23 May the whole front moves and the Chinese turn north. On 26 May the US 17th and 21st Regiments meet near Jiam-ri, between the roads from Chuncheon and Kapyong, and the Chinese 180th Division is cut off. American troops enter Hwacheon on 27 May, but a Chinese division holds the way out north of the town, and most of the army escapes. Inje falls on the same day."
-  markers: [kapyong-may, chuncheon-may, jiam-ri, hwacheon-may, hwacheon-reservoir-may, inje]
+  tells: "Van Fleet attacks in the west while the Chinese offensive in the east loses its force, and from 23 May the whole front moves and the Chinese turn north. On 26 May the US 17th and 21st Regiments meet near Jiam-ri, between the roads from Chuncheon and Kapyong, and shut a Chinese force in. In the same days the Chinese 180th Division is cut off and breaks up. American troops enter Hwacheon on 27 May, but a Chinese division stops them north and east of the town, and by the American histories most of the large Chinese units escape. Inje falls on the same day."
+  rests_on: ["050.63", "050.64", "050.65", "050.66", "050.67", "050.68", "050.69", "050.70", "050.71", "050.72", "050.73", "050.74", "050.75", "050.76", "050.77", "050.78", "050.79", "050.80", "050.82", "050.83", "050.125", "050.128"]
+  markers: [kapyong-may, chuncheon-may, jiam-ri, hwacheon-may, hwacheon-reservoir-may, inje-retaken]
   battles: [{ id: un-counteroffensive-1951, phases: false }]
 
 - id: the-iron-triangle
@@ -38,8 +72,9 @@
   date: "3–13 June 1951"
   when: "1951-06-03"
   until: "1951-06-13"
-  tells: "On 30 May a Canadian attack on the mountain above Jail-ri has failed in the rain, told in a line. In Operation Piledriver the US I and IX Corps fight from 3 June through rain and dug-in Chinese, who give way after 8 June, and by 11 June they hold the line of Cheorwon and Gimhwa, the base of the Iron Triangle. Tanks reach Pyonggang, at its top, on 13 June, find it empty and turn back. The triangle lies between the two armies."
-  markers: [jail-ri, cheorwon-june, gimhwa-june, pyonggang-june, hwacheon-may]
+  tells: "On 30 May a Canadian attack on the mountain above Jail-ri has failed in the rain, told in a line. In Operation Piledriver the US I Corps attacks from 3 June, with the IX Corps on its right, through rain and dug-in Chinese, who give way after 8 June. By 11 June the two corps hold the line of Cheorwon and Gimhwa, the base of the Iron Triangle. Tanks reach Pyonggang, at its top, on 13 June, find it empty and turn back. The triangle lies between the two armies."
+  rests_on: ["050.84", "050.85", "050.86", "050.87", "050.88", "050.89", "050.92", "050.93", "050.94", "050.95", "050.125"]
+  markers: [jail-ri, cheorwon-june, gimhwa-june, pyonggang-june, hwacheon-june]
   battles: [{ id: iron-triangle-1951, phases: false }]
 
 - id: dosol-san
@@ -47,7 +82,8 @@
   date: "4–19 June 1951"
   when: "1951-06-04"
   until: "1951-06-19"
-  tells: "South of the Punchbowl, a ring of mountains, the Korean Marine regiment takes over from American marines who could not win Dosol-san. From 4 June it attacks the North Korean 12th Division's line of mines and dug-in guns, height by height, and makes little way by day. In the night of 10 to 11 June it attacks in the dark and breaks the main line. By the story's day, 19 June, it has all 24 heights; another account has 20 June."
+  tells: "South of the Punchbowl, a ring of mountains, the Korean Marine regiment takes over the front from the US 5th Marines, who by the South Korean account could not win Dosol-san. From 4 June it attacks the North Koreans' mines and strong positions, height by height, and makes little way by day. In the night of 10 to 11 June it attacks in the dark and breaks the main line. By the story's day, 19 June, it has all 24 heights; another account has 20 June."
+  rests_on: ["050.96", "050.97", "050.98", "050.99", "050.100", "050.101", "050.102", "050.103", "050.104", "050.105", "050.106", "050.107", "050.108", "050.109"]
   markers: [yanggu, dosol-san, daeam-san, punchbowl]
   battles: [{ id: dosol-san-1951, phases: false }]
 
@@ -56,5 +92,6 @@
   date: "23 June 1951"
   when: "1951-06-23"
   tells: "China's largest offensive has ended with its armies back north of where they began, and the front runs from the Imjin by Cheorwon and the Punchbowl to the east coast. Mao concludes that he cannot drive the UN army out of Korea, and Washington has already settled for an armistice. After private talks with George Kennan, the Soviet delegate Yakov Malik proposes in a radio speech that the two sides discuss a cease-fire. A line says that talks open at Kaesong on 10 July."
-  markers: [kaesong-june, cheorwon-june, gimhwa-june, punchbowl, seoul-june]
+  rests_on: ["050.110", "050.111", "050.112", "050.113", "050.114", "050.115", "050.116", "050.117", "050.118", "050.119", "050.120", "050.121", "050.122", "050.92"]
+  markers: [kaesong-june, cheorwon-held, gimhwa-held, punchbowl-rim, seoul-june]
   battles: []

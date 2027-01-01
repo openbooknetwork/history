@@ -1,0 +1,19 @@
+lnglat: [127.775, 38.113]
+name: "Attack on the Hwacheon Dam"
+date: "9 – 11 April 1951"
+result: "Chinese victory; the Americans withdraw and the dam stays in Chinese hands"
+source: https://en.wikipedia.org/wiki/Hwacheon_Dam
+default_language: en
+images: [hwacheon-dam-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["William Hoge"]
+    strength: "The 7th Cavalry Regiment and the 4th Ranger Company*"
+    casualties: "33 in one company on 10 April, and 4 dead and 15 wounded on the reservoir on 11 April*"
+  - name: "China"
+    color: china
+    strength: "Troops of the 39th Army*"

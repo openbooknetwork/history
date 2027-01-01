@@ -1,0 +1,29 @@
+lnglat: [127.53, 38.07]
+name: "Battle of Sachang-ri"
+date: "22–23 April 1951"
+result: "Chinese victory: the South Korean 6th Division breaks twice"
+source: https://en.wikipedia.org/wiki/Chinese_spring_offensive
+default_language: en
+images: [south-korean-6th-division-1951]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: south-korea
+    commanders: []
+    forces:
+      - name: "South Korean 6th Division"
+        color: south-korea
+        commanders: ["Chang Do-yong"]
+      - name: "American artillery"
+        color: usa
+        commanders: []
+      - name: "New Zealand artillery"
+        color: commonwealth
+        commanders: []
+  - name: "Chinese army"
+    color: china
+    commanders: ["Song Shilun"]

@@ -1,0 +1,39 @@
+lnglat: [126.9, 37.94]
+name: "Chinese break through at the Imjin"
+date: "31 December 1950 – 2 January 1951"
+result: "Chinese and North Korean victory"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_Seoul
+default_language: en
+images: [imjin-chinese-crossing]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations Command"
+    color: south-korea
+    commanders: ["Matthew Ridgway"]
+    strength: "Over 200,000 on the main lines*"
+    forces:
+      - name: "South Korean army"
+        color: south-korea
+        commanders: ["Paik Sun-yup", "Chang Do-yong"]
+        casualties: "Over 3,200 of the 2nd and 5th Divisions killed, wounded or captured*"
+      - name: "US Eighth Army"
+        color: usa
+      - name: "British 27th Brigade"
+        color: commonwealth
+  - name: "China and North Korea"
+    color: china
+    commanders: ["Peng Dehuai"]
+    strength: "Over 310,000 in the first line*"
+    forces:
+      - name: "Chinese army"
+        color: china
+        commanders: ["Han Xianchu"]
+        strength: "174,000*"
+      - name: "North Korean army"
+        color: north-korea
+        strength: "65,800*"

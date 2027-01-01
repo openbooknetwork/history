@@ -1,0 +1,44 @@
+lnglat: [127.53, 37.8767]
+name: "Battle of Kapyong"
+date: "23–25 April 1951"
+result: "The brigade holds the valley, and the Chinese withdraw north"
+source: https://en.wikipedia.org/wiki/Battle_of_Kapyong
+default_language: en
+families:
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: commonwealth
+    commanders: ["Brian Burke"]
+    forces:
+      - name: "Australian battalion"
+        color: commonwealth
+        commanders: ["Bruce Ferguson"]
+        casualties: "32 killed, 59 wounded and 3 captured, or 31 killed, 58 wounded and 3 missing*"
+      - name: "Canadian battalion"
+        color: commonwealth
+        commanders: ["James Stone"]
+        casualties: "10 killed and 23 wounded*"
+      - name: "British battalion"
+        color: commonwealth
+        commanders: []
+      - name: "New Zealand artillery"
+        color: commonwealth
+        commanders: []
+      - name: "American tanks"
+        color: usa
+        commanders: []
+        casualties: "2 killed, 11 wounded and 1 missing, or 3 killed and 12 wounded*"
+      - name: "American cavalry"
+        color: usa
+        commanders: []
+      - name: "American guns, mortars and engineers"
+        color: usa
+        commanders: []
+  - name: "Chinese army"
+    color: china
+    commanders: []
+    strength: "About 6,000, or about 20,000*"
+    casualties: "By estimate, about 2,000 killed and wounded, or about 6,000 killed*"

@@ -23,3 +23,28 @@
 - step pre-plans: done. 2027-01-01. Five page lists, 34 pages and 10 phase pages. Cost so far 17.68 usd.
 - step pre-plan-check: done. 2027-01-01. The editor passed the page lists and they are agreed. Cost so far 18.66 usd.
 - session pre-plan-20270101T192803-2f4435bf: ended. 2027-01-01. All nine tasks completed.
+- cloud ruling: claim 010.21 dropped — The range is Wikipedia's alone. The page has the disputed dead in 010.20 and the truth commission's estimate in 010.119.
+- cloud ruling: claim 010.37 dropped — Wikipedia alone has the Imjin and the Hantan frozen, and the page tells the attack without it. The page says that the armies attack over the Imjin, and leaves out the word frozen.
+- cloud ruling: claim 010.69 dropped — No other source read gives the losses of the day. The page has the losses of the night, with their dispute, in 010.75.
+- cloud ruling: claim 010.104 dropped — The bayonet charges are a detail of Wikipedia's alone, and the page tells the fight for Hill 247 without them.
+- cloud ruling: claim 010.108 dropped — The box calls the Americans dead and its own note calls them casualties of more units and more days, so the number cannot be trusted.
+- cloud ruling: claim 010.114 dropped — The box's own note gives the American number as that of two divisions over two weeks, which is not this battle. The pages have the Chinese figures of the whole offensive, 010.53 and 010.54.
+- cloud ruling: claim 010.115 dropped — Mossman names the North Korean divisions and gives no number. The page can do without the strength.
+- cloud ruling: claim 020.35 dropped — No other source read gives a total for the operation. The page has the losses of one regiment on the hardest day, 020.34.
+- cloud ruling: claim 020.52 dropped — Neither the newspaper nor the truth commission's report gives the share. The page has the 705 dead by village in 020.51.
+- cloud ruling: claim 020.74 dropped — The figure goes back to a magazine of 1951 by way of Wikipedia alone. The page says that the Chinese and North Korean losses are not known.
+- cloud ruling: claim 020.75 dropped — A Chinese claim that no other source read gives. The page can do without it.
+- cloud ruling: claim 020.86 dropped — It rests on a memoir as Wikipedia gives it. What the page needs of it, the doubt about the size of the Chinese force, stands beside Mossman and Li in 020.84.
+- cloud ruling: claim 030.38 dropped — No other source read gives the Australian losses. The page has the Canadian losses in 030.19 and 030.37.
+- cloud ruling: claim 030.40 dropped — No other source read gives the American loss of the whole operation. The page has that of the US IX Corps for 7 to 13 March in 030.34.
+- cloud ruling: claim 040.37 dropped — The number is for all of April and not for this battle. The page has the losses of the US 1st Marine Regiment in 040.36.
+- cloud ruling: claim 040.38 dropped — An American estimate of Chinese losses that neither the Marine history nor Mossman gives. The page can do without it.
+- cloud ruling: claim 040.39 dropped — Neither the Marine history nor Mossman gives the losses of the Korean marines. The fight itself stays, by 040.29.
+- cloud ruling: claim 040.48 dropped — No other source read gives the army's strength. The 63rd Army and its 187th and 188th Divisions stay, by 040.40, 040.50 and 040.55.
+- cloud ruling: claim 040.70 dropped — No other source read gives the numbers, and the five Philippine dead do not agree with the 12 of 040.74. The page has the brigade's losses in 040.67.
+- cloud ruling: claim 040.71 dropped — The Chinese losses are an estimate of the other side that no other source read gives for this battle. The page says that no Chinese count was found.
+- cloud ruling: claim 040.74 dropped — No other source read gives the battalion's losses, and Yultong gets one line, which 040.73 carries.
+- cloud ruling: claim 040.97 dropped — No other source read gives the gunners' losses. The page has those of the Australians, the Canadians and the American tanks in 040.94 to 040.96.
+- cloud ruling: claim 050.50 dropped — No other source read gives a total for this battle, and the two sides' totals lie far apart. The page has the American counts of single fights, 050.37, 050.38 and 050.41.
+- cloud ruling: claim 050.90 dropped — The one source is the Chinese Wikipedia article. No other source read names the Chinese army at Cheorwon in June, so the page names none.
+- cloud ruling: claim 050.91 dropped — No other source read gives a strength for Piledriver. The page can do without it.

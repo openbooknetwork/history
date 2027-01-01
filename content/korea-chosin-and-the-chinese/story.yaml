@@ -2,3 +2,16 @@ id: korea-chosin-and-the-chinese
 title: "China Enters: the Chongchon and the Chosin Reservoir"
 languages:
 - en
+extent: [115.5, 32.8, 140.8, 43.2]
+land: [China, North Korea, South Korea]
+countries: [China, Japan, North Korea, Russia, South Korea]
+max_zoom: 16
+families:
+  un-held: {priority: 0, color: '#0e8f83', color_dark: '#4fd6c8', pattern: hatch, aliases: [un, united-nations, un-command]}
+  north-korea: {priority: 1, color: '#7b3fa0', color_dark: '#bd8fe0', aliases: [north-korean, northern, dprk, nkpa]}
+  south-korea: {priority: 2, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [south-korean, southern, rok]}
+  china: {priority: 3, color: '#a8322d', color_dark: '#e88a7d', pattern: dots, aliases: [chinese, volunteers, cpv, pva]}
+  usa: {priority: 4, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, americans, united-states]}
+  britain: {priority: 4, color: '#4f6d1f', color_dark: '#a9cf5f', aliases: [british, commonwealth, australia]}
+  turkey: {priority: 4, color: '#d2691e', color_dark: '#ffa149', aliases: [turkish, turks]}
+  civilians: {priority: 4, color: '#a87900', color_dark: '#e6b84d', aliases: [refugees, prisoners]}

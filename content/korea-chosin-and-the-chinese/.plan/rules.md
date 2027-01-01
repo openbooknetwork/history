@@ -30,8 +30,9 @@ The rules every agent of this story follows, beyond `agents/`.
   - the first crossing of the Yalu: the evening of 19 October is the story's day, and 13 or 14 to 20 October is the
     other account;
   - the entry of the 9th Army Group: 7 to 19 November, or 11 November;
-  - the end of the 8th Cavalry's battle at Unsan: 6 November is the story's day, and the night of 3 November is the
-    other; its losses are about 600 men for the regiment, or the Chinese claim of over 2,000, most of them American;
+  - the end of the 8th Cavalry's battle at Unsan: 6 November is the story's day, and other accounts end it on the 4th or
+    the 5th; its losses are about 600 men for the regiment, or over 800. The brief's night of 3 November and its Chinese
+    claim of over 2,000 are not told: no source read carries them;
   - the march under the Tiger: its end on 8 or 9 November, and its dead, 89 shot or about 100 in all;
   - the force east of the reservoir: about 2,500 men or 3,300, and how many came back;
   - the Chinese losses: 40,000 men of the 9th Army Group, or over 30,000 in the whole campaign, west and east, or over
@@ -42,6 +43,10 @@ The rules every agent of this story follows, beyond `agents/`.
   - the vehicles from Hungnam: about 17,500, or 18,422.
 - **MacArthur orders the withdrawal from Hungnam on 9 December, and the story has the loading from 11 December.** The
   9th is never told as the day the loading began. The last ships leave and the port is blown up on 24 December.
+- **A claim ruled `drop` in `rulings.yaml` is told nowhere:** no text, card, map or note rests on it, also where the
+  brief or a page list has it.
+- **That Mao ordered the 38th parallel crossed is not told.** The last page leads on with what Zhou Enlai wrote to Mao
+  on 9 December: there were tentative plans to carry the war over it.
 - **The Chinese meeting at Dayudong on 13 November** rests on one Chinese chronology with no author named. Nothing is
   added to what it says.
 - **A Chinese account of Samso-ri that cites no sources** gives the march of the 113th Division. A feat in it that no

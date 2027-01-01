@@ -17,3 +17,17 @@
 - step pre-plans: done, 2027-01-01. The five page lists, 27 pages and 13 phase pages.
 - step pre-plan-check: done, 2027-01-01. The editor passed the lists and they are agreed. Cost so far 13.34 dollars.
 - session pre-plan-20270101T192454-1d761ce9: ended.
+- cloud ruling: the 12 `thin` claims are dropped (010.36, 010.59, 020.27, 020.28, 030.47, 030.49, 030.60, 030.62,
+  040.75, 050.52, 050.85, 050.105) — Wikipedia alone gives each, and each of their pages has other claims from better
+  sources. The reason of each is in `rulings.yaml`.
+- cloud ruling: 020.86, the 75 per cent of Kanggye, is dropped too, though it bears no `thin` — it is a figure that
+  Wikipedia alone gives. The other unmarked claims on Wikipedia alone (010.3, 010.26, 010.75, 020.7, 030.6, 040.77)
+  get no ruling: they are no figures, and the rules of the research let them stand without the mark.
+- cloud ruling: `rules.md` changed for Unsan — it had the night of 3 November and a Chinese claim of over 2,000, and the
+  research found neither in any source read (`not_found` of `research/020.yaml`). It now has the 4th or 5th as the other
+  end, and about 600 or over 800 men lost.
+- cloud ruling: `rules.md` now says that Mao's order over the 38th parallel is not told — it follows from the drop of
+  050.105, and 050.104 carries the line to the next story.
+- left to do: the brief still has both, the Unsan lines under "What could not be confirmed" and Mao's order in item 6 of
+  section 050, and so does the page list of 050. `rules.md` overrides them. To mend the brief itself, run `outline`
+  after the launcher has ended, then each workflow after it.

@@ -1,0 +1,31 @@
+lnglat: [126.836, 38.023]
+name: "Second Battle of the Hook"
+date: "18–19 November 1952"
+result: "The Commonwealth troops keep the Hook"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Hook
+default_language: en
+max_zoom: 16
+families:
+  britain: { color: "#b7791f", color_dark: "#f0b95a" }
+  canada: { color: "#8e44ad", color_dark: "#c39bd3" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Commonwealth"
+    color: britain
+    commanders: []
+    casualties: "85*"
+    forces:
+      - name: "Britain"
+        color: britain
+        commanders: []
+        strength: "The 1st Battalion, the Black Watch*"
+        casualties: "107 in the Black Watch*"
+      - name: "Canada"
+        color: canada
+        commanders: []
+        strength: "B and C Companies, Princess Patricia's Canadian Light Infantry*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "About a battalion*"
+    casualties: "At least 100 dead and around 600 wounded, by the count of the other side*"

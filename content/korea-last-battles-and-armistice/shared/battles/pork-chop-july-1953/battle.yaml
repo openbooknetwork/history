@@ -1,0 +1,21 @@
+lnglat: [127.0194, 38.2414]
+name: "Battle of Pork Chop Hill, July 1953"
+date: "6 to 11 July 1953"
+result: "The Americans leave the hill, and the Chinese occupy it"
+source: https://en.wikipedia.org/wiki/Battle_of_Pork_Chop_Hill
+default_language: en
+max_zoom: 16
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Arthur Trudeau"]
+    strength: "One company on the hill at first, or two companies and part of a third; in the end five battalions had fought*"
+    casualties: "243 killed, 916 wounded and 9 captured*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Two battalions in the first attack, or parts of three regiments with 96 guns and mortars and 19 tanks*"
+    casualties: "More than 2,000 in all, or by an American estimate 1,500 killed and 4,000 wounded*"

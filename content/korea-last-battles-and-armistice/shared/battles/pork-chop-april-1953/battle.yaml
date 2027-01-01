@@ -1,0 +1,21 @@
+lnglat: [127.0194, 38.2414]
+name: "Battle of Pork Chop Hill, April 1953"
+date: "16 to 18 April 1953"
+result: "American victory: the hill is held"
+source: https://archive.org/download/porkchophillthea011690mbp/porkchophillthea011690mbp_djvu.txt
+default_language: en
+images: [pork-chop-hill-1953]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "US 7th Division"
+    color: usa
+    commanders: ["Arthur Trudeau", "William Kern"]
+    strength: "96 men on the hill at the first attack*"
+    casualties: "In K Company alone 18 killed and 71 wounded by the afternoon of 17 April*"
+  - name: "Chinese army"
+    color: china
+    commanders: []
+    strength: "Two companies in the first attack*"
+    casualties: "More than 100 killed on the first night, by the UN Command's estimate*"

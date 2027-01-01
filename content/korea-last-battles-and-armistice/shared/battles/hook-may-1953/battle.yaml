@@ -1,0 +1,20 @@
+lnglat: [126.8425, 38.0291]
+name: "Third Battle of the Hook"
+date: "28 – 29 May 1953"
+result: "The British keep the Hook"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_the_Hook
+images: ["dukes-hook-1953"]
+default_language: en
+families:
+  britain: { color: "#b7791f", color_dark: "#f0b95a" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["Joseph Kendrew"]
+    strength: "One battalion, with the guns of the Commonwealth Division*"
+    casualties: "24 killed, 105 wounded and 20 missing among all the UN troops; in the Duke of Wellington's Regiment alone 20 killed, 86 wounded and 20 missing, or 149 casualties, 28 of them killed*"
+  - name: "China"
+    color: china
+    commanders: []
+    casualties: "By British estimates: 250 dead and 800 wounded, or 1,050 killed and over 800 wounded*"

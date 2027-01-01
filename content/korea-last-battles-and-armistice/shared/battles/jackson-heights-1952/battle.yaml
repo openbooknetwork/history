@@ -1,0 +1,20 @@
+lnglat: [127.311, 38.327]
+name: "Battle of Jackson Heights"
+date: "25–29 October 1952"
+result: "The Americans give up the height"
+source: https://en.wikipedia.org/wiki/Battle_of_Jackson_Heights
+default_language: en
+max_zoom: 16
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["George Jackson"]
+    strength: "G Company of the 65th Regiment, then F and A Companies, then C Company*"
+    casualties: "87 in G Company, and 17 in F and A Companies as they retake the height*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Men of the 3rd Battalion, 87th Regiment, 29th Division*"

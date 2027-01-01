@@ -290,6 +290,27 @@ places:
     today: "ridge north of Gimhwa, on the border between North Korea and South Korea"
     years: "whole story"
     claim: "010.29"
+  - name: "Pinpoint Hill"
+    today: "the crest of Sniper Ridge, north of Gimhwa"
+    years: "whole story"
+    claim: "010.97"
+    also: ["Pinpoint"]
+  - name: "the Dolbawi ridge"
+    today: "a part of Sniper Ridge, north of Gimhwa"
+    years: "whole story"
+    claim: "010.31"
+    also: ["Dolbawi ridge", "the Dolbawi height"]
+    other_forms: ["돌바위 능선", "돌바위 고지"]
+  - name: "Hill A"
+    today: "a height of Sniper Ridge, north of Gimhwa, named so in Korean accounts"
+    years: "whole story"
+    claim: "010.97"
+    other_forms: ["A고지"]
+  - name: "Hill Y"
+    today: "a height of Sniper Ridge, north of Gimhwa, named so in Korean accounts"
+    years: "whole story"
+    claim: "010.101"
+    other_forms: ["Y고지"]
   - name: "Osongsan"
     today: "mountain north of Gimhwa, North Korea"
     years: "whole story"
@@ -322,6 +343,7 @@ places:
     today: "hill north-east of Cheorwon"
     years: "whole story"
     claim: "010.59"
+    other_forms: ["Iron Horse Mountain", "Iron Horse", "Hill 388"]
   - name: "Camel Back Hill"
     today: "hill by Jackson Heights, north-east of Cheorwon"
     years: "whole story"
@@ -691,6 +713,21 @@ places:
     years: "whole story"
     claim: "050.16"
     also: ["Kumsong River"]
+  - name: "Juja-dong"
+    today: "place on the west of the Kumsong bulge, on the front of the Chinese 24th Army; no source read gives its exact place"
+    years: "whole story"
+    claim: "050.97"
+    other_forms: ["注字洞"]
+  - name: "Haengjeong"
+    today: "place on the west of the Kumsong bulge, on the front of the Chinese 24th Army; no source read gives its exact place"
+    years: "whole story"
+    claim: "050.97"
+    other_forms: ["杏亭"]
+  - name: "Hill 424.2"
+    today: "hill on the west of the Kumsong bulge, on the front of the Chinese 24th Army; no source read gives its exact place"
+    years: "whole story"
+    claim: "050.97"
+    other_forms: ["424.2高地"]
   - name: "Boulder City"
     today: "hill in front of the main line of the marines, north-east of Panmunjom"
     years: "whole story"
@@ -833,7 +870,7 @@ rules:
   - "Arrowhead is Hill 281 alone. The hill of the same name near the Nevada outposts is written Hill 67."
   - "Triangle Hill is the whole hill, and Hill 598 its highest point. Shangganling is the Chinese name of the one battle for Triangle Hill and Sniper Ridge."
   - "Places in South Korea have the modern spelling: Cheorwon, Gimhwa, Geoje, Busan, Seoul. Places in North Korea have the plain spelling without marks: Pyongyang, Kumsong, Kaesong, Kosong, Wonsan. An older spelling, such as Chorwon, Kumhwa, Pusan or Koje, stays inside a quote alone."
-  - "Mundung-ni, Hasakkol, Pokkae and Ungok keep the spelling of the sources. Kehuri and Jiaoyanshan are the Chinese forms of the names, as only Chinese works read name these hills."
+  - "Mundung-ni, Hasakkol, Pokkae and Ungok keep the spelling of the sources. Kehuri and Jiaoyanshan are the Chinese forms of the names, as only Chinese works read name these hills. Jwasu-dong, Juja-dong and Haengjeong are the Korean readings of names that only Chinese works read give, in characters."
   - "Geoje is the island with the great camp, and Geoje-ri one of the camps that the prisoners left in June 1953."
   - "A river stands with the article: the Imjin, the Bukhan, the Yeokgokcheon, the Samicheon, the Kumsong River. The words reservoir, dam, bulge, valley, ridge, outpost and island are in lower case where they are no part of the name."
   - "Korean and Chinese names have the family name first. A Korean given name has a hyphen and its second part is in lower case: Chung Il-kwon. Kim Il Sung, Nam Il and Syngman Rhee keep the forms readers know. Chinese names are in pinyin: Mao Zedong, Zhou Enlai, Peng Dehuai. Kim alone is Kim Il Sung, and Kim Jong-oh is named whole each time."
@@ -873,10 +910,10 @@ checks:
   - phrase: "Military Demarcation Line"
     within: ["The Military Demarcation Line"]
     say: "write the demarcation line in lower case"
-no_names: ["Wikipedia", "Hermes", "Miller", "Birtle", "Li", "Villahermosa", "Wood", "Meid", "Kelly", "Weathersby", "Briscoe", "Nalty", "Marshall", "Marino", "Guancha", "Armstrong", "Barker", "The Paper", "Zimmer", "Palermo", "PLA Daily", "Xu Yan", "Rees", "SHOWDOWN", "Iron", "Afterward", "How", "Why", "Hundreds", "Liaison", "Neither"]
+no_names: ["Wikipedia", "Hermes", "Zhang", "Miller", "Birtle", "Li", "Villahermosa", "Wood", "Meid", "Kelly", "Weathersby", "Briscoe", "Nalty", "Marshall", "Marino", "Guancha", "Armstrong", "Barker", "The Paper", "Zimmer", "Palermo", "PLA Daily", "Xu Yan", "Rees", "SHOWDOWN", "Iron", "Afterward", "How", "Why", "What", "Hundreds", "Liaison", "Neither"]
 read:
-  "010": "2cc91b2b013783ca781fb2adbe1e87d7feba849a2a1e38eca6688425206481e9"
+  "010": "60b4f8c919e262a701ea879cc301fa3472b840b519842c59c92859b8699a1271"
   "020": "ae6ff01264e0ae6b84a96da971c45f7b0c40242a4d057b4da4b2fd1d6fa65de3"
-  "030": "0f53c1fce5f24fe854fa6663b6f863aac41dc1766b61140722b346f0b73205cd"
+  "030": "2bcb62e5d9d6759c7228913ff6c3190a30dcbae53ec09dfe87b567e1aba368be"
   "040": "b57c787085bda2520e86f6d5a0ffb7046910fb1f5be95115359ef9448a538f6b"
-  "050": "207bc2d41d7da78336bc71db6646f983d05d3390e4c22ccb3956a1da5871c4cb"
+  "050": "12328c0eb4bd71cc7fc34f327ac0d7ba1bb1799c8ac4cbc309c10059e66ee68b"

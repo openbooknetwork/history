@@ -1,0 +1,31 @@
+lnglat: [127.464, 38.321]
+name: "Battle of Triangle Hill"
+date: "14 October – 5 November 1952"
+result: "The Chinese keep Triangle Hill"
+source: https://en.wikipedia.org/wiki/Battle_of_Triangle_Hill
+default_language: en
+max_zoom: 16
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "UN Command"
+    color: usa
+    commanders: ["Reuben E. Jenkins"]
+    casualties: "Over 9,000 in the two divisions, on Triangle Hill and Sniper Ridge together*"
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Wayne C. Smith", "Lloyd R. Moses"]
+        strength: "Two battalions of the 7th Division on the first day, eight in the twelve days to 25 October*"
+        casualties: "Over 2,000, or 365 killed, 1,174 wounded and 1 captured*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Chung Il-kwon"]
+        strength: "The 2nd Division, from 25 October*"
+  - name: "China"
+    color: china
+    commanders: ["Qin Jiwei"]
+    strength: "A battalion on 14 October; on 30 October three battalions, a regiment or ten companies*"
+    casualties: "On the two hills together: 5,200 in the 45th Division, and over 19,000 in all by the estimate of the other side*"

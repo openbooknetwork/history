@@ -1,0 +1,20 @@
+lnglat: [127.835, 38.382]
+name: "The June Offensive"
+date: "10 – 18 June 1953"
+result: "The South Koreans are pushed back some three kilometres"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Chung Il-kwon"]
+    strength: "Three divisions of the II Corps on the line and one in reserve*"
+    casualties: "7,377 in the II Corps, or over 7,300*"
+  - name: "China"
+    color: china
+    commanders: ["Zheng Weishan"]
+    strength: "Two divisions in the main attack, or three*"
+    casualties: "An estimated 6,628, or over 6,600, by the UN side*"

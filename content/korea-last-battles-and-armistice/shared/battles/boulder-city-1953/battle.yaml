@@ -1,0 +1,33 @@
+lnglat: [126.818, 37.9975]
+name: "Battle of Boulder City"
+date: "24 – 27 July 1953"
+result: "The marines and the Australians hold the main line"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Berlin_Outposts_and_Boulder_City
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  new-zealand: { color: "#00796b", color_dark: "#4db6ac" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+images: [marines-boulder-city-1953]
+sides:
+  - name: "UN Command"
+    color: usa
+    commanders: []
+    forces:
+      - name: "US Marines"
+        color: usa
+        commanders: ["Randolph Pate", "Wallace Nelson", "Glenn Funk"]
+        casualties: "43 killed and 316 wounded from 24 to 26 July*"
+      - name: "Australia"
+        color: australia
+        commanders: []
+        casualties: "5 killed and 24 wounded, two of whom died*"
+      - name: "New Zealand"
+        color: new-zealand
+        commanders: []
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "About 3,000 men across the marine front in the night of 24 to 25 July*"
+    casualties: "2,000 to 3,000 killed, by the estimate of Australian officers*"

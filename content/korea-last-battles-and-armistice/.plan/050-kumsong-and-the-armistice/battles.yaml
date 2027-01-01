@@ -1,0 +1,93 @@
+# battles.yaml of section 050: the battle agents and the fact checker read it.
+- id: kumsong-1953
+  page: kumsong-bulge
+  phases: true
+- id: kumsong-river-1953
+  page: kumsong-river-line
+  phases: false
+  name: "Counter-attack at the Kumsong River"
+  date: "16 – 20 July 1953"
+  site: "the high ground south of the Kumsong River, east of Gimhwa"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Chung Il-kwon"]
+      strength: "Hermes: three divisions, the 11th, 8th and 5th, side by side"
+      strength_claims: ["050.39"]
+      casualties_missing:
+        South Korean 11th Division: "No file read gives its losses in these days."
+        South Korean 8th Division: "No file read gives its losses in these days."
+        South Korean 5th Division: "No file read gives its losses in these days."
+        South Korean 6th Division: "It takes over the sector of the 5th. No file read gives its losses in these days."
+    - name: "China"
+      family: china
+      commanders: ["Yang Yong"]
+      casualties_missing:
+        Chinese 20th Army Group: "Hermes gives the US Eighth Army's estimate of over 28,000 for the breakthrough and its aftermath together (050.31), and no file gives these five days alone."
+  outcome: "South Korean forces win back the high ground south of the river, and the bulge stays lost"
+- id: berlin-outposts-1953
+  page: berlin-outposts
+  phases: false
+  name: "Battle of the Berlin Outposts"
+  date: "19 – 20 July 1953"
+  site: "Berlin and East Berlin, in front of Boulder City"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Randolph Pate", "Glenn Funk"]
+      strength: "37 marines at East Berlin and 44 at Berlin (Nalty)"
+      strength_claims: ["050.51"]
+      casualties: "6 killed, 56 missing and 118 wounded (Meid)"
+      casualties_claims: ["050.54"]
+      casualties_cover: ["US 7th Marines with the units attached to it"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "A reinforced battalion (Meid)"
+      strength_claims: ["050.51"]
+      casualties: "75 killed and 300 wounded, by the marines' estimate (Meid)"
+      casualties_claims: ["050.54"]
+      casualties_cover: ["the reinforced Chinese battalion of 19 July"]
+  outcome: "Chinese victory: both outposts fall and are not retaken"
+- id: boulder-city-1953
+  page: boulder-city
+  phases: false
+  name: "Battle of Boulder City"
+  date: "24 – 27 July 1953"
+  site: "Boulder City and Hill 111"
+  sides:
+    - name: "UN Command"
+      family: usa
+      commanders: []
+      forces:
+        - name: "US Marines"
+          family: usa
+          commanders: ["Randolph Pate", "Wallace Nelson", "Glenn Funk"]
+          casualties: "43 killed and 316 wounded from 24 to 26 July (Meid)"
+          casualties_claims: ["050.66"]
+          casualties_missing:
+            US 1st Marines: "Meid's 43 killed and 316 wounded hold both regiments together to the relief on 26 July, and not the last attacks of that night and of 27 July."
+            US 7th Marines: "As the 1st Marines: the figure holds both regiments and stops on 26 July."
+        - name: "Australia"
+          family: australia
+          commanders: []
+          casualties: "5 killed and 24 wounded, two of whom died (Kelly)"
+          casualties_claims: ["050.67"]
+          casualties_cover: ["2nd Battalion, Royal Australian Regiment"]
+          casualties_missing:
+            3rd Battalion, Royal Australian Regiment: "Kelly, press-files.anu.edu.au-downloads-press-n5114-pdf-ch13.txt, gives two killed and two wounded for all its time on the Hook, and not for these days. No claim holds the figure."
+        - name: "New Zealand"
+          family: new-zealand
+          commanders: []
+          casualties_missing:
+            the New Zealand guns: "No file read gives the losses of the gunners."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "About 3,000 men across the marine front in the night of 24 to 25 July (Meid)"
+      strength_claims: ["050.61"]
+      casualties: "2,000 to 3,000 killed, by the estimate of Australian officers (Kelly)"
+      casualties_claims: ["050.69"]
+      casualties_missing:
+        Chinese 46th Army: "The estimate is of the dead seen in front of the Australians alone. The marines' totals in 050.69 are for all of July, and a Chinese army history that Wikipedia cites counts from 24 June. Meid, gutenberg.org-cache-epub-65011-pg65011.txt.txt, also gives the marines' figures for parts of this battle: 75 killed and 425 wounded, a low estimate by one marine battalion after the fight of 24 to 25 July, and 30 known dead, an estimated 84 killed and 310 wounded for the night of 25 to 26 July. No claim holds these, and they are no total for the army. No file read gives the army's losses in the whole battle."
+  outcome: "The marines and the Australians hold the main line"

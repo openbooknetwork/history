@@ -3,15 +3,42 @@
   date: "13 July 1953"
   when: "1953-07-13"
   tells: "Rhee has given way: he will not sign the truce, but he will not obstruct it, and he gets the promise of a defence pact, money and a larger army. In June Peng had asked Mao to put off the signing for one more blow at the South Koreans, and Mao agreed. By the evening of 13 July elements of five Chinese armies stand before the Kumsong bulge. Four South Korean divisions hold it by the Chinese account, and the American history names six on the whole front of the attack. The Chinese strike all the same."
-  markers: [kumsong-july, gimhwa-july, kumsong-river, bukhan-july]
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.16", "050.36", "050.37"]
+  markers: [kumsong-july, gimhwa-july, jiaoyanshan-july, kumsong-river, bukhan-july]
   battles: [{ id: kumsong-1953, phases: true }]
+- id: kumsong-the-blow-in-the-night
+  title: "The Blow in the Night"
+  date: "13 July 1953"
+  when: "1953-07-13"
+  tells: "At nine in the evening more than 1,100 Chinese guns open fire, and the infantry goes in along 25 kilometres. In the west it strikes the right flank of the South Korean 9th Division and the Capital Division on the left shoulder of the bulge, in the middle the 6th and the 8th, and in the east the 3rd on the right shoulder. Farther east the 5th and the 7th are kept busy. At Sniper Ridge the South Koreans pull back so as not to be cut off. By midnight the Chinese are up to a kilometre inside the main line in some places."
+  phase_of: kumsong-1953
+  markers: []
+  battles: []
+- id: kumsong-the-shoulders-give-way
+  title: "The Shoulders Give Way"
+  date: "14 July 1953"
+  when: "1953-07-14"
+  tells: "In the first hour of the day the Chinese have two peaks of Jiaoyanshan, by their own account. Chinese accounts alone tell how scouts dressed as South Koreans raid the command post of the White Tiger regiment of the Capital Division. Then both shoulders of the bulge give way, the Capital Division's in the west and the 3rd Division's in the east, and the 6th and the 8th between them may be cut off. Taylor orders them all back behind the Kumsong River. Many units lose touch and do not stop there. By dusk the Chinese have come as far as nine and a half kilometres, by their own accounts."
+  phase_of: kumsong-1953
+  markers: []
+  battles: []
+- id: kumsong-a-new-front
+  title: "A New Front"
+  date: "15 – 16 July 1953"
+  when: "1953-07-15"
+  until: "1953-07-16"
+  tells: "The US 3rd Division takes over the front of the Capital Division and what is left of it, and the South Korean 11th Division comes up from reserve, to relieve the 3rd by one account and the 6th by another. An American airborne regiment flown in from Japan takes over a part of the line of the 9th. The Chinese push on more slowly, then dig in on what they have won and replace heavy losses. The bulge is gone. How deep they came is in dispute, and so are the losses: each side's count of the other is told as its own claim. On 16 July the South Korean II Corps is ordered to attack and win back the river line."
+  phase_of: kumsong-1953
+  markers: []
+  battles: []
 - id: kumsong-river-line
   title: "Back to the River"
   date: "16 – 20 July 1953"
   when: "1953-07-16"
   until: "1953-07-20"
   tells: "Three South Korean divisions, the 11th, 8th and 5th, attack side by side on 16 July to win back the line of the Kumsong River. They reach the high ground south of the river by 19 July. Attempts to cross it are given up after the 20th. There the line stays."
-  markers: [kumsong-july, gimhwa-july, kumsong-river, bukhan-july]
+  rests_on: ["050.29", "050.30", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42", "050.43", "050.44", "050.45"]
+  markers: [kumsong-july, gimhwa-july, kumsong-river-front, bukhan-july]
   battles: [{ id: kumsong-river-1953, phases: false }]
 - id: berlin-outposts
   title: "Berlin and East Berlin"
@@ -19,7 +46,8 @@
   when: "1953-07-19"
   until: "1953-07-20"
   tells: "East of Panmunjom the Chinese strike two outposts of the US marines, Berlin and East Berlin, for the second time. On 7 July, while the marines were taking their old line back from the Turks, East Berlin was lost, and it was won back the next day. Now both outposts fall in the night of 19 to 20 July. A counter-attack is called off in the morning, and the marines are told to leave the two hills to the Chinese. Hill 119 behind them, Boulder City, is now the front."
-  markers: [berlin-outpost, east-berlin-outpost, boulder-city, vegas-july, panmunjom-july]
+  rests_on: ["050.46", "050.47", "050.48", "050.49", "050.50", "050.51", "050.52", "050.53", "050.54", "050.55", "050.94", "050.95"]
+  markers: [berlin-outpost, east-berlin-outpost, boulder-city, vegas-july, hill-139-july]
   battles: [{ id: berlin-outposts-1953, phases: false }]
 - id: boulder-city
   title: "Boulder City"
@@ -27,14 +55,16 @@
   when: "1953-07-24"
   until: "1953-07-27"
   tells: "The terms of the truce are agreed, and the staffs are drawing the line. On the evening of 24 July the Chinese attack the main line of the marines at Boulder City, Hill 119, and at Hill 111 beside it. They get into the trenches in the last nights of the war and are driven out again. Australians fight beside the marines on Hill 111 and hold the Hook next to it. The last small attacks come in the early hours of 27 July. The line holds."
-  markers: [boulder-city, hill-111, hook-july, berlin-outpost, east-berlin-outpost, panmunjom-july]
+  rests_on: ["050.50", "050.55", "050.56", "050.57", "050.58", "050.59", "050.60", "050.61", "050.62", "050.63", "050.64", "050.65", "050.66", "050.67", "050.68", "050.69", "050.70", "050.93", "050.95"]
+  markers: [boulder-city-attacked, hill-111, hook-july, berlin-lost, east-berlin-lost]
   battles: [{ id: boulder-city-1953, phases: false }]
 - id: armistice-signed
   title: "The Guns Stop"
   date: "27 July 1953"
   when: "1953-07-27"
   tells: "At ten in the morning Harrison and Nam Il sign the armistice at Panmunjom without a word. Clark signs at Munsan in the afternoon, Kim Il Sung and Peng sign behind their own lines, and South Korea does not sign. At ten at night the guns stop. Both armies are to step back two kilometres from the line. In two lines: American bombers have struck the airfields of the north to the last day, and its towns lie in ruins."
-  markers: [panmunjom-july, munsan-july, seoul-july, pyongyang-july]
+  rests_on: ["050.56", "050.71", "050.72", "050.73", "050.74", "050.75", "050.76", "050.77", "050.78", "050.79", "050.80", "050.93"]
+  markers: [panmunjom-signing, munsan-signing, seoul-july, pyongyang-july]
   battles: []
 - id: prisoners-go-home
   title: "The Prisoners Go Home"
@@ -42,7 +72,8 @@
   when: "1953-08-05"
   until: "1953-09-06"
   tells: "The prisoners who want to go home are exchanged through Panmunjom from 5 August to 6 September: over 75,000 to the north, over 12,000 to the south. Those who come south are gathered at Kaesong, handed over at Panmunjom and taken on to Freedom Village near Munsan."
-  markers: [panmunjom-july, kaesong-july, munsan-july]
+  rests_on: ["050.81", "050.82", "050.83", "050.84", "050.85"]
+  markers: [kaesong-august, panmunjom-exchange, freedom-village]
   battles: []
 - id: line-of-the-armistice
   title: "The Line of the Armistice"
@@ -50,5 +81,6 @@
   when: "1953-09-23"
   until: "1953-09-24"
   tells: "In the demilitarized zone the UN Command completes the handover of more than 22,000 prisoners who refuse to go home. The commission of neutral states has been taking them in since 10 September. The other side hands over some 350 prisoners of its own the next day. The last map shows the line of the armistice, with the demilitarized zone, beside the 38th parallel: the north has gained ground in the southwest, and the south more ground in the centre and the east. How much each gained is in dispute."
-  markers: [panmunjom-july, kaesong-july, seoul-july, pyongyang-july, kumsong-july]
+  rests_on: ["050.44", "050.77", "050.86", "050.87", "050.88", "050.89", "050.90", "050.91", "050.92", "050.96"]
+  markers: [panmunjom-september, kaesong-september, seoul-july, pyongyang-july, kumsong-july]
   battles: []

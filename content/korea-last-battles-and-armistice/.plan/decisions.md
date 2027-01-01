@@ -28,3 +28,28 @@
 - 2027-01-01 cloud ruling: 010.51, the quiet days on Triangle Hill from 25 to 29 October, is told with its doubt — it bears
   no mark `thin`, but the agreed brief tells it in phase 2 and Wikipedia alone has it. Hermes has only the relief on 25
   October and the attack on the 30th.
+- 2027-01-01 ruling on a declined failure: check-plan-0620363c on write-plan-ab8ee92c, page the-canadians-on-hill-187:
+  dropped — No claim is added: Battle_of_Hill_187.wiki alone gives the losses of Princess Patricia's Canadian Light
+  Infantry and of the 81st Field Regiment, and the careful ruling on such a figure is to leave it out where its page has
+  other claims. Claim 030.12 has the battalion's losses from Wood. The card already names both units under
+  casualties_missing with the true reason, so the plan stands as it is.
+- 2027-01-01 ruling on a declined failure: check-plan-0620363c on write-plan-ab8ee92c, page
+  the-turks-on-the-nevada-outposts: upheld — research/030.yaml now holds the figure as claim 030.74, from Meid: one
+  marine killed on the first night, in the action of the marine tanks. Keep the US 1st Marine Division under
+  casualties_missing, since the figure is no count for the division, and let its reason name claim 030.74 in place of
+  saying that no claim holds it.
+- 2027-01-01 ruling on a declined failure: check-plan-0620363c on write-plan-ab8ee92c, page anchor-hill-falls: dropped —
+  The quote of Hermes on the South Korean 15th Division is added to claim 030.63 in research/030.yaml, and its `says`
+  now tells the move. The reviewer holds the plan's wording to be right, and nothing in the plan has to follow.
+- 2027-01-01 ruling on a declined failure: check-plan-f749b9fb on write-battle-plan-240c1e7c, page
+  kumsong-the-blow-in-the-night: upheld — research/050.yaml now holds claim 050.97, for the page kumsong-bulge, from the
+  PLA Daily and the chronology of 12371.cn: the 24th Army attacked on 13 July with the 74th Division and a part of the
+  72nd. Add the unit division-74 with its attack sourced to 050.97 and its place a reconstruction, carry it through the
+  later phases, and add the Chinese 74th Division to casualties_cover.
+- 2027-01-01 cloud ruling: no claim is made of the losses of Princess Patricia's Canadian Light Infantry and the 81st
+  Field Regiment at Hill 187 — Wikipedia alone gives them, and the page has the battalion's losses from Wood (030.12).
+- 2027-01-01 the overseer changed `research/030.yaml`: the new claim 030.74, one marine killed among the tanks at the
+  Nevada outposts (Meid), and in 030.63 a quote of Hermes and a sentence on the South Korean 15th Division's move in
+  late January 1953. Two declined failures of the plan's check asked for them.
+- 2027-01-01 the overseer changed `research/050.yaml`: the new claim 050.97, the Chinese 74th Division beside the 72nd on
+  13 July 1953, from two Chinese accounts. A declined failure of the battle plan's check asked for it.

@@ -1,0 +1,20 @@
+lnglat: [126.818, 38.003]
+name: "Battle of the Berlin Outposts"
+date: "19 – 20 July 1953"
+result: "Chinese victory: both outposts fall and are not retaken"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Berlin_Outposts_and_Boulder_City
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Randolph Pate", "Glenn Funk"]
+    strength: "37 marines at East Berlin and 44 at Berlin*"
+    casualties: "6 killed, 56 missing and 118 wounded*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "A reinforced battalion*"
+    casualties: "75 killed and 300 wounded, by the marines' estimate*"

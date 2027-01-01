@@ -1,0 +1,21 @@
+lnglat: [127.488, 38.331]
+name: "Battle of Sniper Ridge"
+date: "14 October – 24 November 1952"
+result: "Disputed; the South Koreans keep a part of the ridge"
+source: https://en.wikipedia.org/wiki/Battle_of_Triangle_Hill
+default_language: en
+max_zoom: 16
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Chung Il-kwon"]
+    strength: "The 2nd Division*"
+    casualties: "About a regiment; or 1,096 killed, 3,496 wounded and 97 missing*"
+  - name: "China"
+    color: china
+    commanders: ["Qin Jiwei"]
+    strength: "The 45th Division of the 15th Army, first with its 133rd Regiment*"
+    casualties: "Two regiments, by the South Korean account*"

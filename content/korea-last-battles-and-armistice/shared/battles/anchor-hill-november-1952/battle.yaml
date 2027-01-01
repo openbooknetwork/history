@@ -1,0 +1,18 @@
+lnglat: [128.33, 38.619]
+name: "Attack on Anchor Hill"
+date: "9–11 November 1952"
+result: "The South Koreans hold the hill"
+default_language: en
+max_zoom: 16
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: []
+    strength: "The 5th Division*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "Two battalions at Anchor Hill*"

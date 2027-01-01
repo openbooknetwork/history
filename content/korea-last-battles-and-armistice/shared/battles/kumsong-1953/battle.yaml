@@ -1,0 +1,28 @@
+lnglat: [127.655, 38.36]
+name: "Battle of the Kumsong Bulge"
+date: "13 – 16 July 1953"
+result: "Chinese victory: the South Koreans lose the Kumsong bulge"
+source: https://en.wikipedia.org/wiki/Battle_of_Kumsong
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "UN Command"
+    color: south-korea
+    commanders: ["Maxwell Taylor"]
+    forces:
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Chung Il-kwon"]
+        strength: "Six divisions on the front of the attack, or four in the bulge*"
+      - name: "United States"
+        color: usa
+        commanders: []
+        strength: "One division, and an airborne regiment beside the South Korean 9th Division*"
+  - name: "China"
+    color: china
+    commanders: ["Yang Yong"]
+    strength: "240,000 men, with more than 1,100 guns or 1,360*"
+    casualties: "Over 28,000 in the breakthrough and its aftermath, by the US Eighth Army's estimate*"

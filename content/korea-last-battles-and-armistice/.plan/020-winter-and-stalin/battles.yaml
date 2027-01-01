@@ -1,0 +1,105 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: nori-1952
+  page: the-noris
+  phases: false
+  name: "Battle of the Noris"
+  date: "11 to 14 December 1952"
+  site: "Little Nori and Big Nori, on the west bank of the Imjin"
+  sides:
+    - name: "South Korean 1st Division"
+      family: south-korea
+      commanders: []
+      casualties: "Hermes: about 750, 237 of them dead"
+      casualties_claims: ["020.9"]
+      casualties_cover: ["South Korean 1st Division"]
+    - name: "Chinese 420th Regiment"
+      family: china
+      commanders: []
+      strength: "Two battalions (Hermes), or a reinforced battalion (UN Command's report)"
+      strength_claims: ["020.3"]
+      casualties: "Hermes: 2,290 to 2,732, by the UN side's estimate"
+      casualties_claims: ["020.10"]
+      casualties_cover: ["Chinese 420th Regiment"]
+  outcome: "Undecided: the South Koreans win back Little Nori, but not Big Nori"
+- id: old-baldy-march-1953
+  page: old-baldy-lost
+  phases: false
+  name: "Battle of Old Baldy, March 1953"
+  date: "23 to 25 March 1953"
+  site: "Old Baldy, west of Cheorwon"
+  sides:
+    - name: "Colombians and Americans"
+      family: colombia
+      commanders: []
+      forces:
+        - name: "Colombian Battalion"
+          family: colombia
+          commanders: ["Alberto Ruiz Novoa"]
+          casualties: "Briscoe: 95 killed, 97 wounded and 30 missing"
+          casualties_claims: ["020.39"]
+          casualties_cover: ["Colombian Battalion"]
+        - name: "US 7th Division"
+          family: usa
+          commanders: ["Arthur Trudeau", "William Kern"]
+          casualties: "Hermes: over 300 dead, wounded and missing, on Old Baldy and Pork Chop together"
+          casualties_claims: ["020.40"]
+          casualties_cover: ["US 7th Division"]
+    - name: "Chinese 141st Division"
+      family: china
+      commanders: []
+      strength: "Hermes: a battalion of the 423rd Regiment in the first attack"
+      strength_claims: ["020.32"]
+      casualties: "By American estimates: 600 to 800 on Old Baldy and Pork Chop together (Hermes), or more than 500 on Old Baldy (Briscoe)"
+      casualties_claims: ["020.41"]
+      casualties_cover: ["Chinese 141st Division"]
+  outcome: "Chinese victory: Old Baldy is given up"
+- id: nevada-cities-1953
+  page: vegas-reno-carson
+  phases: false
+  name: "Battle of Vegas, Reno and Carson"
+  date: "26 to 30 March 1953"
+  site: "Vegas, Reno and Carson, north-east of Panmunjom"
+  sides:
+    - name: "US 1st Marine Division"
+      family: usa
+      commanders: []
+      strength: "Nalty: 40 or 50 men on each outpost"
+      strength_claims: ["020.42"]
+      casualties: "Meid: 1,015, of whom 116 killed, 801 wounded and 98 missing; Hermes: 118 killed, 801 wounded and 98 missing"
+      casualties_claims: ["020.52"]
+      casualties_cover: ["US 1st Marine Division"]
+    - name: "Chinese 358th Regiment"
+      family: china
+      commanders: []
+      strength: "Meid and Nalty: about 3,500"
+      strength_claims: ["020.43"]
+      casualties: "By American estimates: 2,221 (Meid), or over 1,300 (Hermes)"
+      casualties_claims: ["020.54"]
+      casualties_cover: ["Chinese 358th Regiment"]
+  outcome: "The marines keep Carson and win back Vegas, and the Chinese keep Reno"
+- id: pork-chop-april-1953
+  page: pork-chop-in-april
+  phases: false
+  name: "Battle of Pork Chop Hill, April 1953"
+  date: "16 to 18 April 1953"
+  site: "Pork Chop, west of Cheorwon"
+  sides:
+    - name: "US 7th Division"
+      family: usa
+      commanders: ["Arthur Trudeau", "William Kern"]
+      strength: "Marshall: 96 men on the hill at the first attack"
+      strength_claims: ["020.57"]
+      casualties: "Marshall: in K Company alone 18 killed and 71 wounded by the afternoon of 17 April"
+      casualties_claims: ["020.66"]
+      casualties_missing:
+        US 7th Division: "No sure total. Wikipedia's, in claim 020.67, is ruled drop. Zimmer, in warfarehistorynetwork.com-article-infantrymans-war-atop-pork-chop-hill.txt, has 73 Americans killed in April, but his is a popular article and no claim holds the figure. The figure of Marshall is of one company to the afternoon of 17 April."
+    - name: "Chinese army"
+      family: china
+      commanders: []
+      strength: "UN Command's report and Marino: two companies in the first attack"
+      strength_claims: ["020.58"]
+      casualties: "UN Command's report: more than 100 killed on the first night, by its own estimate"
+      casualties_claims: ["020.68"]
+      casualties_missing:
+        Chinese army: "No sure total for the three days. Zimmer, in warfarehistorynetwork.com-article-infantrymans-war-atop-pork-chop-hill.txt, has hundreds killed and thousands wounded, but his is a popular article and no claim holds the figure. The figure of the UN Command is of the first night alone. The sources differ on the division that fought, so the side is named as the army."
+  outcome: "American victory: the hill is held"

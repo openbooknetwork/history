@@ -411,7 +411,7 @@ claims:
         quote: "해발고도는 580m 정도이고, 능선의 크기는 1㎢ 정도의"
   - id: "010.31"
     type: Battle
-    says: "On 14 October 1952 the South Korean 2nd Division takes Sniper Ridge and loses it again the same day: the 3rd Battalion of the 32nd Regiment attacks at 05:00 and is thrown off five hours after it took the ridge, by the Chinese 133rd Regiment, 45th Division. Wikipedia has the 2nd Battalion take it by 15:20 and all the ground lost in the night."
+    says: "On 14 October 1952 the South Korean 2nd Division takes Sniper Ridge and loses it again the same day: the 3rd Battalion of the 32nd Regiment attacks at 05:00 and is thrown off five hours after it took the ridge, by the Chinese 133rd Regiment, 45th Division. Wikipedia has the 2nd Battalion take it by 15:20 and all the ground lost in the night. News2day has the attack of 05:00 fail and a second one at 13:40 take the ridge; in the night the battalion falls back and keeps only the Dolbawi height."
     standing: agreed
     pages: [sniper-ridge]
     quotes:
@@ -424,6 +424,15 @@ claims:
       - file: "encykorea.aks.ac.kr-Article-E0049082.txt"
         kind: scholarly
         quote: "제32연대 제3대대는 10월 14일 05:00에 공격을 개시하여"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "forced to give up all captured ground after running out of ammunition"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "13시 40분에 다시 공격했다"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "3대대는 돌바위 고지를 남겨두고 퇴각했다"
   - id: "010.32"
     type: Battle
     says: "From 14 October to 24 November the two sides take Sniper Ridge from each other, for 42 days. Hermes has the South Koreans take a part of it for the fourteenth time on 18 November; the Encyclopedia has them hold it firmly from that day."
@@ -618,7 +627,7 @@ claims:
         quote: "By 2100 hours, the 3d Battalion had reassembled and taken up blocking positions"
   - id: "010.46"
     type: Battle
-    says: "Phase 1, 15 October: fresh American troops take the crest of Hill 598 and reach the foot of Pike's Peak; an attack on Jane Russell Hill is thrown back to Sandy Ridge."
+    says: "Phase 1, 15 October: fresh American troops take the crest of Hill 598 and reach the foot of Pike's Peak; an attack on Jane Russell Hill is thrown back to Sandy Ridge in Hermes. Miller has two smaller heights near the main one fall too, and does not name them."
     standing: agreed
     pages: [triangle-hill-two-battalions]
     quotes:
@@ -628,6 +637,12 @@ claims:
       - file: "govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt"
         kind: scholarly
         quote: "ejected the enemy from the crest"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "The enemy assault forced the 1st Battalion to withdraw and regroup"
+      - file: "govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt"
+        kind: scholarly
+        quote: "Two smaller heights that lay a short distance from the main objective also fell"
   - id: "010.47"
     type: Battle
     says: "Phase 1, 16 October: the 2nd Battalion of the US 17th Regiment takes Jane Russell Hill on the right arm. Wikipedia has it pull back behind the crest on the 18th."
@@ -642,8 +657,8 @@ claims:
         quote: "managed to wrestle Jane Russell Hill away from the PVA on 16 October"
   - id: "010.48"
     type: Battle
-    says: "Phase 1, 18-20 October: a company of the US 17th Regiment reaches the top of Pike's Peak on the 18th. On the evening of the 19th two companies of the Chinese 134th Regiment storm its trenches and win the peak back; about 06:00 on the 20th heavy guns break the attack and the Chinese go back to their caves on the peak."
-    standing: single
+    says: "Phase 1, who holds Pike's Peak from 16 to 20 October. In Hermes the Americans cannot take it on the 16th and 17th; a company of the US 17th Regiment reaches the top of Pike's Peak on the 18th. On the evening of the 19th two companies of the Chinese 134th Regiment storm its trenches and win the peak back; about 06:00 on the 20th heavy guns break the attack and the Chinese go back to their caves on the peak. The Eighth Army's summary for 16 October has the US 7th Division take the peak that afternoon after a light fight."
+    standing: disputed
     pages: [triangle-hill-two-battalions]
     quotes:
       - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
@@ -655,6 +670,15 @@ claims:
       - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
         kind: scholarly
         quote: "the Chinese pulled back to their caves and tunnels on Pike’s Peak"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "could not budge the enemy from Pike’s Peak on 17 October"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "had committed the 134th Regiment, 45th Division, to the fight"
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "taking Pike's Peak northeast of the crest after a light engagement"
   - id: "010.49"
     type: Battle
     says: "Phase 1, 23 October: after nightfall the Chinese attack from Pike's Peak and at Jane Russell Hill, and fail. Hermes has three to six companies come from the peak, Wikipedia two in all."
@@ -1211,6 +1235,207 @@ claims:
       - file: "digitallibrary.un.org-record-605401-files-S-2970-EN.txt"
         kind: primary
         quote: "has changed hands many times in close comba t that"
+  - id: "010.93"
+    type: Battle
+    says: "Who holds Hill 391 from 6 to 15 October 1952: the South Korean 9th Division has outposts on it, and the fighting from 6 to 12 October is indecisive. On the 12th the Chinese try hard to storm the hill and the South Koreans pull back; on the 13th a company of the US 7th Division fails to win the positions back. So Hermes, with the hill Chinese until 16 October. The Eighth Army's communique has the South Korean 9th Division still defend a hill across the Cheorwon valley, east of White Horse, on 15 October; it gives the hill no name."
+    standing: disputed
+    pages: [jackson-heights]
+    quotes:
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "by threatening the ROK outpost positions on Hill 391 almost seven miles northeast of White Horse Mountain"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "Sporadic and indecisive fighting continued from 6 to 12 October when the enemy made a serious effort to storm the hill"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "attempted in vain on 13 October to regain the lost positions"
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "9th Division troops completely occupied White Horse Mountain and defended a hill across the Chorwon valley to the east"
+  - id: "010.94"
+    type: Battle
+    says: "Who holds Hill 391 from 16 to 23 October 1952 is disputed. Hermes: a battalion of the South Korean 28th Regiment wins the crest on 16 October and holds it until the 20th; the Chinese have the hill for the next two days; on the 23rd men of the 51st Regiment drive them off, beat back a counter-attack and then withdraw. The UN Command's communiques, which write of Iron Horse Mountain, have the crest change hands on most of these days: lost and won again on the 16th, lost at midnight, won at 07:05 and lost at 19:30 on the 17th, Chinese again after dark on the 18th, South Koreans on it on the 20th at 13:15 with the fight going on, and attempts to retake it that fail on the 21st."
+    standing: disputed
+    pages: [jackson-heights]
+    quotes:
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "The battalion won through to the crest and was able to maintain control until 20 October"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "when enemy counterattacks regained possession of the hill for the next two days"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "drove the Chinese off again, repulsed a counterattack, then withdrew"
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "forced two Chinese companies off the positions and the crest of Iron Horse Mountain by 2:30 P.M."
+      - file: "digitallibrary.un.org-record-618139-files-S-2820-EN.txt"
+        kind: primary
+        quote: "recaptured it and lost it again"
+      - file: "digitallibrary.un.org-record-618142-files-S-2821-EN.txt"
+        kind: primary
+        quote: "at 7: 05 AM and yielded it again at 7 :30 FM after a heavy close-in fight"
+      - file: "digitallibrary.un.org-record-618139-files-S-2820-EN.txt"
+        kind: primary
+        quote: "captured the contested hill crest"
+      - file: "digitallibrary.un.org-record-618142-files-S-2821-EN.txt"
+        kind: primary
+        quote: "2: 50 P. M. tA' lx:rni t an artillery barraGe on the cner.1Y as the fiGht cuntinued"
+      - file: "digitallibrary.un.org-record-618147-files-S-2825-EN.txt"
+        kind: primary
+        quote: "to retalre'ItIron Horse H:tl1\" were Unsu6cessfu~"
+  - id: "010.95"
+    type: Battle
+    says: "No source read says who holds the height south of Hill 391 before G Company takes it over on the night of 24-25 October 1952. Wikipedia alone names it for earlier days: after Zhang and Hermes it has the Chinese attack Jackson Heights from early October on. What the others tell of earlier days is said of Hill 391, or of Iron Horse Mountain: Villahermosa makes the height the southern part of that hill, 750 metres south of its peak. The nearest word is the Eighth Army's summary for 16 October: shortly after midnight the Chinese win the peak of Iron Horse Mountain and a position to the south of it, and the South Korean 9th Division has both back by 14:30; its communique of the 17th gives 20:00 for the crest."
+    standing: single
+    pages: [jackson-heights]
+    quotes:
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "winning the peak and position to the south in a three-and-a-quarter-hour battle"
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "forced two Chinese companies off the positions and the crest of Iron Horse Mountain by 2:30 P.M."
+      - file: "digitallibrary.un.org-record-618139-files-S-2820-EN.txt"
+        kind: primary
+        quote: "crest of the hill at 3 A.M., won it b~ck at 8 P.r-l. and yielded it ago.in at midnight"
+      - file: "valerosos.com-HonorandFidelity3.txt"
+        kind: scholarly
+        quote: "southern portion of a large hill complex known as Iron Horse Mountain"
+      - file: "valerosos.com-HonorandFidelity3.txt"
+        kind: scholarly
+        quote: "Mountain, located 750 meters to the north of Jackson Heights"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "the high ground immediately south of Hill 391"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "had been conducting … preemptive attacks on Jackson Heights since early October"
+  - id: "010.96"
+    type: Battle
+    says: "The US 65th Regiment takes over this part of the front from the South Korean 51st Regiment, 9th Division: on the night of 24 October in Hermes; Villahermosa has the regiment move up from 22 October and hold the sector by the 24th."
+    standing: agreed
+    pages: [jackson-heights]
+    quotes:
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "On the following night the 65th Infantry Regiment relieved the ROK 51st on the line"
+      - file: "valerosos.com-HonorandFidelity3.txt"
+        kind: scholarly
+        quote: "to relieve elements of the 51st ROK Regiment"
+      - file: "valerosos.com-HonorandFidelity3.txt"
+        kind: scholarly
+        quote: "By the 24th the regiment had charge of a four-mile-wide defensive sector"
+  - id: "010.97"
+    type: Battle
+    says: "When the South Koreans first come to hold Sniper Ridge after 14 October 1952 is disputed. The Eighth Army has the 2nd Division seize a key position, Pinpoint Hill, at 14:30 on 15 October and hold it against an evening counter-attack; at dawn on the 16th it is forced back 200 yards and wins Pinpoint again in three hours, while parts of the ridge are still Chinese. News2day too has Hill A won back at 14:30 on the 15th and held against attacks that night and at dawn on the 16th. The Encyclopedia of Korean Culture has the 2nd Battalion of the 17th Regiment take the objective on the 15th and lose it in the night. Wikipedia, after a Korean history, has the ridge lost on the 15th, then taken on the 16th by two battalions and held."
+    standing: disputed
+    pages: [sniper-ridge]
+    quotes:
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "seized a key position at 2:30 P.M. and held it against a late evening counter attack"
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "6:20 A.M. and drove the Chinese off Pinpoint to the northwest in a three-hour fight"
+      - file: "digitallibrary.un.org-record-618138-files-S-2819-EN.txt"
+        kind: primary
+        quote: "in their attack along enemy-held portions of Sniper Ridge"
+      - file: "encykorea.aks.ac.kr-Article-E0049082.txt"
+        kind: scholarly
+        quote: "이 대대 역시 중공군의 야간 역습에 밀려 다시 철수하게 되었다"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "2nd Battalion, 32nd Regiment captured Sniper Ridge and held it against subsequent PVA counterattacks"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "10월15일 14시 30분, A고지를 재탈환했다"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "133연대의 2개 대대로 고지를 공격했으나 실패했다"
+  - id: "010.98"
+    type: Battle
+    says: "On the night of 19 October 1952 the Chinese drive the South Koreans off the crest of Sniper Ridge, Pinpoint Hill. The Eighth Army has the South Koreans strike back at 03:40 on the 20th and hold the position again by 14:15; on the 21st they beat off five attacks on the ridge. News2day has the South Korean 17th Regiment relieve the 32nd at 08:00 on the 20th, fail three times and win Hill A back in an attack begun at 11:00. The 21st is in the UN Command's communique alone."
+    standing: agreed
+    pages: [sniper-ridge]
+    quotes:
+      - file: "digitallibrary.un.org-record-618142-files-S-2821-EN.txt"
+        kind: primary
+        quote: "troops a t'hort distance off the crest of Pinpoint Hill"
+      - file: "digitallibrary.un.org-record-618142-files-S-2821-EN.txt"
+        kind: primary
+        quote: "early afternoon. EiGhth Arny headquarters reported the position secured n t 2:15 P .M."
+      - file: "digitallibrary.un.org-record-618147-files-S-2825-EN.txt"
+        kind: primary
+        quote: "Ridge repulsed five enelny at'backs U1) to four com:panies in strength"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "Their left wing drove the ROK off Sniper Ridge"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "11시에 다시 공격을 개시하여 A고지를 탈환했다"
+  - id: "010.99"
+    type: Battle
+    says: "Who holds Sniper Ridge on 25 October 1952, when the South Korean 2nd Division also takes over Triangle Hill: the division is on the ridge in every account, and how much of it is disputed. Wikipedia, after Hermes and a Korean history, has its 17th Regiment keep control of the ridge. Hermes himself has neither side win complete control, and the division still in the fight. The Encyclopedia of Korean Culture has the ridge go back and forth up to that day. News2day has the 32nd Regiment take the place of the 17th and defend Hill A. No source read tells of 26 October by itself; Wikipedia, after a Chinese army history, has no fight of battalion size on the two hills from 20 to 29 October."
+    standing: disputed
+    pages: [sniper-ridge]
+    quotes:
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "maintained control of Sniper Ridge"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "neither could win complete control of the ridge"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "it was still engaged on Sniper Ridge"
+      - file: "encykorea.aks.ac.kr-Article-E0049082.txt"
+        kind: scholarly
+        quote: "10월 25일까지 거의 같은 양상의 공방전이 반복되고 있었다"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "저격능선에 다시 32연대를 투입하면서 방어하던 17연대를 예비 임무로 변경하였다"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "there was no battalion level combat between 20 and 29 October"
+  - id: "010.100"
+    type: Battle
+    says: "From 1 to 10 November 1952 the South Koreans defend their foothold on Sniper Ridge against attacks of up to a battalion. On 11 November the Chinese push them off: two battalions, from positions on the south slope, in the UN Command's report; the 92nd Regiment, at 16:00, from the 1st Battalion of the South Korean 32nd Regiment in Wikipedia, which has the South Korean 17th Regiment win two-thirds of the ridge back on the 12th."
+    standing: agreed
+    pages: [sniper-ridge]
+    quotes:
+      - file: "digitallibrary.un.org-record-605401-files-S-2970-EN.txt"
+        kind: primary
+        quote: "troops defend ed their foothol d against hostile attacks by up to and including battalio ns for the first ten days of the period"
+      - file: "digitallibrary.un.org-record-605401-files-S-2970-EN.txt"
+        kind: primary
+        quote: "stout United Nation s Comm and defenders from posi- tions on the south slope"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "The PVA soon drove off the defending ROK 1st Battalion, 32nd Regiment"
+      - file: "Battle_of_Triangle_Hill.wiki"
+        kind: wikipedia
+        quote: "recaptured two-thirds of Sniper Ridge"
+  - id: "010.101"
+    type: Battle
+    says: "Which part of Sniper Ridge the South Koreans hold in November 1952: positions on the south slope until 11 November, and in the middle of the month the southern and dominating peak, with the fighting still going on. So the UN Command's report. News2day names the parts at the end of the battle: Hill A and the Dolbawi ridge are South Korean, and Hill Y is Chinese. Hermes says only that the UN side has a portion."
+    standing: single
+    pages: [sniper-ridge]
+    quotes:
+      - file: "digitallibrary.un.org-record-605401-files-S-2970-EN.txt"
+        kind: primary
+        quote: "stout United Nation s Comm and defenders from posi- tions on the south slope"
+      - file: "digitallibrary.un.org-record-605401-files-S-2970-EN.txt"
+        kind: primary
+        quote: "again in possession of the southe rn and domina ting peak"
+      - file: "news2day.co.kr-article-20201106163742.txt"
+        kind: institution
+        quote: "저격능선의 A고지와 돌바위 능선은 우리 군이 점령하고, Y고지는 중공군이 점령한 상태에서"
+      - file: "archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+        kind: scholarly
+        quote: "the UNC forces controlled a portion of Sniper Ridge"
 not_found:
   - page: anchor-hill-in-november
     says: "No source read gives that the North Koreans took Hill 351 in November 1951, or how the South Koreans had it back: Hermes names the hill from November 1952 on, and Miller in June 1953. Searched both, the report of the UN Command for 1-15 November 1952, the two entries of the Encyclopedia of Korean Culture in the source map, and the web. No source read gives the losses of either side in November 1952."

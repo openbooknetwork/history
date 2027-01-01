@@ -1,0 +1,28 @@
+lnglat: [127.002, 38.232]
+name: "Battle of Old Baldy, March 1953"
+date: "23 to 25 March 1953"
+result: "Chinese victory: Old Baldy is given up"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+images: [colombian-battalion-korea-1953]
+families:
+  colombia: { color: "#c2185b", color_dark: "#ff7aa8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Colombians and Americans"
+    color: colombia
+    forces:
+      - name: "Colombian Battalion"
+        color: colombia
+        commanders: ["Alberto Ruiz Novoa"]
+        casualties: "95 killed, 97 wounded and 30 missing*"
+      - name: "US 7th Division"
+        color: usa
+        commanders: ["Arthur Trudeau", "William Kern"]
+        casualties: "Over 300 dead, wounded and missing, on Old Baldy and Pork Chop together*"
+  - name: "Chinese 141st Division"
+    color: china
+    commanders: []
+    strength: "A battalion of the 423rd Regiment in the first attack*"
+    casualties: "By American estimates 600 to 800 on Old Baldy and Pork Chop together, or more than 500 on Old Baldy*"

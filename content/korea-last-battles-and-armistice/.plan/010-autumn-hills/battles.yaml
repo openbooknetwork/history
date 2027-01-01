@@ -1,0 +1,169 @@
+# battles.yaml of section 010: the battle agents and the fact checker read it.
+# Where a commander is named: Jiang Yonghui 010.12, Chung Il-kwon 010.37, Qin Jiwei 010.43, George Jackson 010.60,
+# Leo J. Dulacki 010.72. No claim names a commander for the other sides.
+- id: arrowhead-1952
+  page: arrowhead-the-hill-across-the-valley
+  phases: false
+  name: "Battle of Arrowhead"
+  date: "6–12 October 1952"
+  site: Arrowhead
+  sides:
+    - name: France
+      family: france
+      commanders: []
+      strength: "The French Battalion of the US 2nd Division (Hermes, Miller)"
+      strength_claims: ["010.1"]
+      casualties_missing:
+        French Battalion: "Hermes, Miller and Birtle give no figure. Wikipedia alone has one, in claim 010.5, which is ruled drop."
+    - name: China
+      family: china
+      commanders: [Jiang Yonghui]
+      strength: "A battalion and then six more companies (Hermes); two companies, two more, and a regiment by dawn (Miller)"
+      strength_claims: ["010.2"]
+      casualties_missing:
+        Chinese 38th Army: "Hermes and Miller count its losses on White Horse and Arrowhead together (010.27). The Chinese official history's figure comes from an article on White Horse, which does not say that it holds Arrowhead. The one figure for Arrowhead alone, claim 010.6, is ruled drop."
+  outcome: "The French hold the hill"
+- id: white-horse-1952
+  page: white-horse-the-warning
+  phases: true
+- id: sniper-ridge-1952
+  page: sniper-ridge
+  phases: false
+  name: "Battle of Sniper Ridge"
+  date: "14 October – 24 November 1952"
+  site: Sniper Ridge
+  sides:
+    - name: South Korea
+      family: south-korea
+      commanders: [Chung Il-kwon]
+      strength: "The 2nd Division (Encyclopedia of Korean Culture)"
+      strength_claims: ["010.31"]
+      casualties: "About a regiment (Encyclopedia of Korean Culture); 1,096 killed, 3,496 wounded and 97 missing (News2day)"
+      casualties_claims: ["010.35"]
+      casualties_cover: [South Korean 2nd Division]
+      casualties_missing:
+        South Korean 9th Division: "News2day alone has the 30th Regiment, which is of this division, sent to the 2nd Division for the attack on the ridge. No claim holds that, and no file read gives its losses here."
+        South Korean 12th Division: "News2day alone has the 37th Regiment, which Hermes names in this division in February 1953, sent to the 2nd Division for the attack on the ridge. No claim holds that, and no file read gives its losses here."
+    - name: China
+      family: china
+      commanders: [Qin Jiwei]
+      strength: "The 45th Division of the 15th Army, first with its 133rd Regiment (Encyclopedia of Korean Culture)"
+      strength_claims: ["010.31"]
+      casualties: "Two regiments, by the South Korean account (Encyclopedia of Korean Culture)"
+      casualties_claims: ["010.36"]
+      casualties_cover: [Chinese 15th Army]
+      casualties_missing:
+        Chinese 31st Division: "Wikipedia alone has its 92nd Regiment attack the ridge on 11 November (010.100). The encyclopedia, whose figure the card has, names the 15th Army alone."
+        Chinese 34th Division: "Wikipedia alone has its 106th Regiment take over the attack on the night of 18 November. No claim holds that, and no file read gives its losses here."
+  outcome: "Disputed; the South Koreans keep a part of the ridge"
+- id: triangle-hill-1952
+  page: triangle-hill-two-battalions
+  phases: true
+- id: jackson-heights-1952
+  page: jackson-heights
+  phases: false
+  name: "Battle of Jackson Heights"
+  date: "25–29 October 1952"
+  site: Jackson Heights
+  sides:
+    - name: United States
+      family: usa
+      commanders: [George Jackson]
+      strength: "G Company of the 65th Regiment, then F and A Companies, then C Company (Hermes)"
+      strength_claims: ["010.60", "010.64", "010.65"]
+      casualties: "87 in G Company, and 17 in F and A Companies as they retake the height (Villahermosa)"
+      casualties_claims: ["010.66"]
+      casualties_missing:
+        US 65th Regiment: "The figure holds G Company to 27 October and the other two on the morning of the 28th, before the shelling. Villahermosa's 97 battle casualties for the regiment in these days (010.67) are fewer than the two parts together, so neither is given as the whole."
+    - name: China
+      family: china
+      commanders: []
+      strength: "Men of the 3rd Battalion, 87th Regiment, 29th Division (Hermes, Villahermosa)"
+      strength_claims: ["010.60"]
+      casualties_missing:
+        Chinese 29th Division: "No file gives its losses. Hermes has an estimated 17 in one night attack and Villahermosa 22 on the morning of 28 October, both American counts of a part of the fight."
+  outcome: "The Americans give up the height"
+- id: hook-october-1952
+  page: hook-the-marines
+  phases: false
+  name: "First Battle of the Hook"
+  date: "26–28 October 1952"
+  site: the Hook
+  sides:
+    - name: United States
+      family: usa
+      commanders: [Leo J. Dulacki]
+      strength: "The 1st Battalion, 7th Marines, with other companies sent up in the fight (Meid)"
+      strength_claims: ["010.72", "010.75"]
+      casualties: "70 killed, 386 wounded and 39 missing (Meid)"
+      casualties_claims: ["010.77"]
+      casualties_cover: [US 1st Marine Division]
+    - name: China
+      family: china
+      commanders: []
+      strength: "Men of the 357th Regiment, 119th Division (Meid)"
+      strength_claims: ["010.72"]
+      casualties: "274 killed and 73 wounded, by the marines' count (Meid)"
+      casualties_claims: ["010.78"]
+      casualties_cover: [Chinese 119th Division]
+  outcome: "The marines win the Hook back"
+- id: anchor-hill-november-1952
+  page: anchor-hill-in-november
+  phases: false
+  name: "Attack on Anchor Hill"
+  date: "9–11 November 1952"
+  site: Anchor Hill
+  sides:
+    - name: South Korea
+      family: south-korea
+      commanders: []
+      strength: "The 5th Division (Hermes, Miller)"
+      strength_claims: ["010.80"]
+      casualties_missing:
+        South Korean 5th Division: "No file read gives its losses in November 1952."
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "Two battalions at Anchor Hill (Hermes, Miller)"
+      strength_claims: ["010.80"]
+      casualties_missing:
+        North Korean army: "No file read names the division of the two battalions or gives its losses."
+  outcome: "The South Koreans hold the hill"
+- id: hook-november-1952
+  page: hook-the-black-watch
+  phases: false
+  name: "Second Battle of the Hook"
+  date: "18–19 November 1952"
+  site: the Hook
+  sides:
+    - name: Commonwealth
+      family: britain
+      commanders: []
+      casualties: "85 (Hermes)"
+      casualties_claims: ["010.90"]
+      casualties_cover: [Commonwealth Division]
+      forces:
+        - name: Britain
+          family: britain
+          commanders: []
+          strength: "The 1st Battalion, the Black Watch (Wood, Meid)"
+          strength_claims: ["010.82", "010.83"]
+          casualties: "107 in the Black Watch (Kelly)"
+          casualties_claims: ["010.90"]
+          casualties_cover: [Black Watch]
+        - name: Canada
+          family: canada
+          commanders: []
+          strength: "B and C Companies, Princess Patricia's Canadian Light Infantry (Wood)"
+          strength_claims: ["010.87", "010.89"]
+    - name: China
+      family: china
+      commanders: []
+      strength: "About a battalion (Meid)"
+      strength_claims: ["010.84"]
+      casualties: "At least 100 dead and around 600 wounded, by the count of the other side (Kelly)"
+      casualties_claims: ["010.91"]
+      # The division comes from the infobox of Wikipedia's article on the battle alone ("elements of" it). No claim holds
+      # it, so neither the strength nor a text names it.
+      casualties_cover: [Chinese 118th Division]
+  outcome: "The Commonwealth troops keep the Hook"

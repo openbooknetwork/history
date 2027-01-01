@@ -1,0 +1,30 @@
+lnglat: [126.798, 38.005]
+name: "Battle of the Nevada outposts"
+date: "28 – 29 May 1953"
+result: "The UN side gives up Carson, Elko and Vegas"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Nevada_Complex
+images: ["turkish-brigade-1953"]
+default_language: en
+families:
+  turkey: { color: "#6f153f", color_dark: "#d72d7c" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "UN side"
+    color: turkey
+    commanders: ["Samuel T. Williams"]
+    forces:
+      - name: "Turkey"
+        color: turkey
+        commanders: ["Sırrı Acar"]
+        strength: "140 men on Vegas, 44 on Carson, 33 on Elko, 27 on Berlin and 16 on East Berlin at the start*"
+        casualties: "150 killed and 245 wounded, or 104 killed, 324 wounded and 47 missing*"
+      - name: "United States"
+        color: usa
+        commanders: []
+        strength: "One company in the counter-attack*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Four battalions at the start, and more as the fight went on*"
+    casualties: "By the estimates of the UN side: about 3,000, or 2,200 killed and 1,057 wounded*"

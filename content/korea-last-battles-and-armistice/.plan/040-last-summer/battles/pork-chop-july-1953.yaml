@@ -1,0 +1,163 @@
+id: pork-chop-july-1953
+name: "Battle of Pork Chop Hill, July 1953"
+date: "6 to 11 July 1953"
+sources:
+  - file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt
+    gives: "Hermes: the outline by days from 6 to 11 July, the hold on the crest, the counter-attacks, the decision to leave, the ride down in the carriers, and the day the Chinese occupied the hill"
+    claims: ["040.53", "040.56", "040.57", "040.60", "040.61", "040.62", "040.63", "040.64", "040.67", "040.68", "040.70", "040.71", "040.72"]
+  - file: .references/digitallibrary.un.org-record-634794-files-S-3133-EN.txt
+    gives: "The UN Command's report: two battalions in the first attack, the two fingers of the hill taken, and the order to leave"
+    claims: ["040.53", "040.56", "040.57", "040.70"]
+  - file: .references/digitallibrary.un.org-record-631775-files-S-3054-EN.txt
+    gives: "The communiqué of 8 July: which parts of the hill each side held"
+    claims: ["040.50", "040.59"]
+  - file: .references/digitallibrary.un.org-record-631777-files-S-3056-EN.txt
+    gives: "The communiqué of 9 July: the American attack on the afternoon of 8 July"
+    claims: ["040.62"]
+  - file: .references/digitallibrary.un.org-record-631778-files-S-3057-EN.txt
+    gives: "The communiqué of 10 July: the fight for the main trenches on 9 July, and the Chinese attack before dawn on 10 July"
+    claims: ["040.63", "040.64"]
+  - file: .references/digitallibrary.un.org-record-631780-files-S-3058-EN.txt
+    gives: "The communiqués of 11 and 12 July: the share of the hill held, the attack before dawn on 11 July, and the order to leave"
+    claims: ["040.64", "040.67", "040.69", "040.70"]
+  - file: .references/warfarehistorynetwork.com-article-infantrymans-war-atop-pork-chop-hill.txt
+    gives: "Zimmer, a popular article: which company went up when, and the American and Chinese losses. It is the only file for most moves of single companies"
+    claims: ["040.52", "040.58", "040.59", "040.60", "040.61", "040.62", "040.63", "040.65", "040.69", "040.70", "040.73", "040.74"]
+  - file: .references/news.12371.cn-2014-10-23-ARTI1414068129096299.shtml.txt
+    gives: "The Chinese chronology: the three regiments of the 67th Division, their guns and tanks, and the Chinese count of their own losses"
+    claims: ["040.52", "040.55", "040.56", "040.74"]
+  - file: .references/archive.org-download-CMHPub19-10-CMHPub19-10-djvu.txt.txt
+    gives: "Birtle: a new Chinese battalion for every new American company, and why the hill was left"
+    claims: ["040.50", "040.53", "040.66", "040.68"]
+  - file: .references/archive.org-download-porkchophillthea011690mbp-porkchophillthea011690mbp-djvu.txt.txt
+    gives: "Marshall, on the fight of April: how the hill lies between the two lines"
+    claims: ["020.56"]
+  - file: .wikipedia/Battle_of_Pork_Chop_Hill.wiki
+    gives: "The five American battalions in the end, and the Americans captured"
+    claims: ["040.52", "040.66", "040.70", "040.73", "040.74"]
+ground:
+  field: >-
+    One hill, an outpost for a company, in front of the American line and on the Chinese side of the main valley
+    (020.56, 040.50). Chinese-held ridges stand above it: Hasakkol and Pokkae, and Old Baldy to the west (020.56,
+    040.49). Hill 200 and Hill 347, both American, stand behind it across the valley (020.56). The fight is for the
+    trenches and bunkers on the hill: a left finger in the west, a right finger in the east, the crest between them,
+    the north slope towards the Chinese and the rear slope towards the American line (040.57, 040.58, 040.59,
+    040.63). That the left finger is the western one is inferred from the American side of the hill, from which the
+    sources speak. Zimmer has a stream in the valley behind the hill. No claim holds it, and the
+    ground tool finds no stream there. The river it does find, in OpenStreetMap, is the Yeokgokcheon, which runs
+    nearly two kilometres west of the hill. No line of the battle rests on either, so no water is drawn.
+  facing: >-
+    The Americans face north and west from the hill, with their own line behind them to the south. The Chinese come from
+    the ridges to the north and the west. No claim gives the facings in words: they are inferred from the ridges and the
+    American hills behind (020.56), and from the north slope, which the Chinese keep (040.63).
+  front: unknown
+  water: false
+  basis: sourced
+sides:                         # the Americans by the order they came up, the Chinese from west to east
+  - name: "United States"
+    family: usa
+    units:
+      - { id: a-company-17, type: infantry, strength: "one company, its number unknown", claim: "040.52", formation: "US 7th Division" }
+      - { id: b-company-17, type: infantry, strength: "one company, its number unknown", claim: "040.58", formation: "US 7th Division" }
+      - { id: e-company-17, type: infantry, strength: "one company, its number unknown", claim: "040.58", formation: "US 7th Division" }
+      - { id: f-company-32, type: infantry, strength: "one company, its number unknown", claim: "040.61", formation: "US 7th Division" }
+      - { id: g-company-17, type: infantry, strength: "one company, its number unknown", claim: "040.62", formation: "US 7th Division" }
+      - { id: k-company-17, type: infantry, strength: "one company, its number unknown", claim: "040.63", formation: "US 7th Division" }
+      - { id: i-company-17, type: infantry, strength: "one company, its number unknown", claim: "040.63", formation: "US 7th Division" }
+      - { id: i-company-32, type: infantry, strength: "one company, its number unknown", claim: "040.65", formation: "US 7th Division" }
+      - { id: k-company-32, type: infantry, strength: "one company, its number unknown", claim: "040.65", formation: "US 7th Division" }
+      - { id: l-company-32, type: infantry, strength: "one company, its number unknown", claim: "040.69", formation: "US 7th Division" }
+      - { id: carriers, type: armoured carriers, strength: unknown, claim: "040.60", formation: "US 7th Division" }
+  - name: "China"
+    family: china
+    units:
+      - { id: chinese-west, type: infantry, strength: "a part of the two battalions of the first attack (UN Command's report)", claim: "040.57", formation: "Chinese 67th Division" }
+      - { id: chinese-east, type: infantry, strength: "a part of the two battalions of the first attack (UN Command's report)", claim: "040.57", formation: "Chinese 67th Division" }
+      - { id: chinese-reinforcements, type: infantry, strength: "a new battalion for each new American company (Birtle)", claim: "040.66", formation: "Chinese 67th Division" }
+phases:
+  - page: pork-chop-the-first-nights
+    title: "Pork Chop Hill: Into the Trenches"
+    opens: >-
+      Late in the evening of 6 July, in rain and dark. a-company-17 is alone in the trenches of the hill, by the American
+      accounts (040.52). b-company-17 and e-company-17 are behind the hill on the American side, and f-company-32 is on
+      Hill 347 (040.58, 040.61). chinese-west and chinese-east come from the Chinese-held ridges, one against each finger
+      of the hill, with chinese-reinforcements behind them. That the two battalions are split one to a finger is inferred,
+      since the report has the two fingers taken by the two battalions (040.56, 040.57).
+    moves:
+      - { unit: chinese-west, does: "comes up behind heavy gunfire and takes the left finger of the hill", basis: sourced, claim: "040.57" }
+      - { unit: chinese-east, does: "comes up behind heavy gunfire and takes the right finger of the hill", basis: sourced, claim: "040.57" }
+      - { unit: chinese-west, does: "gets a hold on a part of the crest", basis: reconstruction, why: "040.57 gives the hold on the crest and not which men had it. The west is where the Chinese tighten their grip on 7 July (040.59)." }
+      - { unit: a-company-17, does: "is pressed back into the centre and the east of the hill, and holds on there", basis: sourced, claim: "040.59" }
+      - { unit: b-company-17, does: "comes up the rear slope by half past midnight, and later in the night wins back bunkers on the left and clears the middle", basis: sourced, claim: "040.58" }
+      - { unit: e-company-17, does: "sends its first platoon up soon after four in the morning of 7 July", basis: sourced, claim: "040.58" }
+      - { unit: carriers, does: "bring ammunition up to the hill and take the wounded down", basis: sourced, claim: "040.60" }
+      - { unit: chinese-reinforcements, does: "come up onto the hill, a new battalion for each new American company", basis: sourced, claim: "040.66" }
+      - { unit: f-company-32, does: "comes from Hill 347 in the night of 7 to 8 July, attacks the crest, fails, and is pulled back at 04.25", basis: sourced, claim: "040.61" }
+    decides: >-
+      The Chinese have a part of the crest and the western end, and two American counter-attacks do not move them (040.57,
+      040.61). On the morning of 8 July the Americans hold the centre and the east (040.59). Neither side has the hill.
+  - page: pork-chop-the-crest
+    title: "Pork Chop Hill: Trench by Trench"
+    opens: >-
+      The morning of 8 July. The Americans hold the centre and the east of the hill, and the Chinese hold ground on
+      either side of them, with their grip strongest in the west (040.59). a-company-17 and b-company-17 are still in the
+      trenches with e-company-17. g-company-17 stands behind the hill, k-company-17 and i-company-17 behind it in
+      their turn. chinese-west is at the western end and on a part of the crest, chinese-east on the other side, and
+      chinese-reinforcements behind them to the north. i-company-32 and k-company-32 are not yet in the fight.
+    moves:
+      - { unit: a-company-17, does: "comes off the hill on 8 July", basis: reconstruction, why: "Zimmer and Wikipedia have the first defenders withdrawn on 8 July. No claim holds it." }
+      - { unit: b-company-17, does: "comes off the hill on 8 July", basis: reconstruction, why: "Zimmer and Wikipedia have the first defenders withdrawn on 8 July. No claim holds it." }
+      - { unit: e-company-17, does: "attacks at about 15.40 on 8 July and reaches the crest an hour and a half later; the attack has stalled by 18.00", basis: sourced, claim: "040.62" }
+      - { unit: g-company-17, does: "attacks at about 15.40 on 8 July beside e-company-17 and reaches the crest an hour and a half later; the attack has stalled by 18.00", basis: sourced, claim: "040.62" }
+      - { unit: g-company-17, does: "goes up on the eastern side, with e-company-17 on the western side", basis: reconstruction, why: "Zimmer gives this as the plan of the attack. No claim holds the two directions." }
+      - { unit: chinese-west, does: "strikes back at the crest in the evening of 8 July, and keeps the crest and the north slope through the night", basis: reconstruction, why: "040.62 and 040.63 give the blow and the hold to the Chinese as a whole. That it is this body is inferred from its place on the crest." }
+      - { unit: chinese-east, does: "is back on the north slope by the night of 8 to 9 July", basis: reconstruction, why: "On 9 July the Chinese are placed on the north slope and the crest, and no longer on both sides of the Americans (040.63)." }
+      - { unit: k-company-17, does: "comes up before dawn on 9 July and fights for the main trenches from about 05.30, and cannot clear them", basis: sourced, claim: "040.63" }
+      - { unit: i-company-17, does: "comes up before dawn on 9 July and fights for the main trenches from about 05.30, and cannot clear them", basis: sourced, claim: "040.63" }
+      - { unit: i-company-32, does: "relieves the men in the east of the hill on 10 July", basis: sourced, claim: "040.65" }
+      - { unit: k-company-32, does: "relieves the men in the west of the hill on 10 July", basis: sourced, claim: "040.65" }
+      - { unit: chinese-reinforcements, does: "attack before dawn on 10 July and again in the evening, with a company to a battalion at a time, and are held", basis: sourced, claim: "040.64" }
+    decides: >-
+      Nothing: neither side can push the other off (040.63). Each new American company meets new Chinese troops (040.66).
+      By the morning of 11 July the Americans have about 65 per cent of the hill (040.64).
+  - page: pork-chop-the-ride-down
+    title: "Pork Chop Hill: The Ride Down"
+    opens: >-
+      Before dawn on 11 July. i-company-32 is in the east of the hill and k-company-32 in the west (040.65), and the
+      Americans have about 65 per cent of it (040.64). l-company-32 is behind them, its place inferred from its coming up
+      later that night (040.69). chinese-west is on the crest and the western end with chinese-east on the north slope,
+      as the phase before left them, and chinese-reinforcements are below the north slope. The carriers are behind the
+      hill on the American side.
+    moves:
+      - { unit: chinese-reinforcements, does: "attack between 03.00 and 04.00 and overrun two platoons of i-company-32; one account has a battalion, the communiqué a reinforced company", basis: sourced, claim: "040.69" }
+      - { unit: l-company-32, does: "comes up and helps to win a part of the ground back", basis: sourced, claim: "040.69" }
+      - { unit: chinese-west, does: "has half of the hill, with the other Chinese troops, when the order to leave is given, by the communiqué", basis: sourced, claim: "040.70" }
+      - { unit: carriers, does: "drive up in the afternoon as on every other day, take the men in and carry them back to the American line", basis: sourced, claim: "040.70" }
+      - { unit: i-company-32, does: "rides down in the carriers", basis: reconstruction, why: "040.70 has the men on the hill ride back and names no company. This one is on the hill that morning (040.69)." }
+      - { unit: k-company-32, does: "rides down in the carriers", basis: reconstruction, why: "040.70 has the men on the hill ride back and names no company. This one went up the day before (040.65)." }
+      - { unit: l-company-32, does: "rides down in the carriers", basis: reconstruction, why: "040.70 has the men on the hill ride back and names no company. This one came up that morning (040.69)." }
+      - { unit: chinese-reinforcements, does: "take the carriers for a new attack, and come to occupy the whole hill only nearly two days later, among booby traps and under the American guns", basis: sourced, claim: "040.72" }
+    decides: >-
+      The Americans give up the hill because it is not worth the men it costs so near to the armistice (040.68). The
+      Chinese have it from about 13 July (040.72). Most accounts have the men ride off without a fight, and one has them
+      leave under fire (040.70).
+card:
+  site: "Pork Chop, Hill 255, in front of the US 7th Division"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Arthur Trudeau"]
+      strength: "One company on the hill at first (Zimmer), or two companies and part of a third (Chinese chronology); in the end five battalions had fought (Wikipedia)"
+      strength_claims: ["040.52", "040.66"]
+      casualties: "243 killed and 916 wounded (Zimmer), and 9 captured (Wikipedia)"
+      casualties_claims: ["040.73"]
+      casualties_cover: ["US 7th Division"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Two battalions in the first attack (UN Command's report), or parts of three regiments with 96 guns and mortars and 19 tanks (Chinese chronology)"
+      strength_claims: ["040.55", "040.56"]
+      casualties: "More than 2,000 in all (Chinese chronology), or by an American estimate 1,500 killed and 4,000 wounded (Zimmer)"
+      casualties_claims: ["040.74"]
+      casualties_cover: ["Chinese 67th Division"]
+  outcome: "The Americans leave the hill, and the Chinese occupy it"

@@ -1,0 +1,16 @@
+lnglat: [128.325, 38.619]
+name: "Battle of Anchor Hill"
+date: "June 1953"
+result: "The North Koreans take the hill, and the attempts to win it back are stopped"
+default_language: en
+families:
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "A reinforced regiment in the first attack*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: []

@@ -4,3 +4,4 @@
 - outline: a source taken off `references.urls` keeps its file in `.references/`.
 - cloud: the one build that `/build-story` asks for before the first run fails until `map-design` has written the map's fields into `story.yaml`: `Cannot convert undefined or null to object`.
 - cloud: the container's git identity is an AI's, so the first save, 88d977c7a, names one as its author, against `AGENTS.md`. The clone's own `user.name` and `user.email` are set to those of the earlier commits since. The squash at the merge drops that commit. `story.tools.save` could refuse such an identity.
+- pre-plan: `write_page_list.md` does not say that a lead page stops where its first phase page opens, which `agents/text.md` says: the list of 040 told the end of Kumchon on the lead page.

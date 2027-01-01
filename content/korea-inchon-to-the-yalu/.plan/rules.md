@@ -19,6 +19,9 @@ The rules every agent of this story follows, beyond `agents/`.
   companies follow on 1 October. Neither is told as the only crossing.
 - **The page of Yongyu opens on 21 October** with the airborne battalion going south. The Australian attack is on the
   22nd.
+- **The page of the killings in the retreat gives away no later page.** It says neither that Daejeon falls nor that Seoul
+  is retaken: the section after tells both. Its days are "in late September", whatever the brief's words are.
+- **The lead page of a battle with phase pages does not tell how the battle ends.** The last phase page does.
 - **A raid that bombs people at home is no battle.** Its kind is raid.
 
 ## Telling

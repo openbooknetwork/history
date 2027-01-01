@@ -1,0 +1,39 @@
+- id: a-landing-far-behind-the-front
+  title: "A Landing Far Behind the Front"
+  date: "28 August – 8 September 1950"
+  when: "1950-08-28"
+  until: "1950-09-08"
+  tells: "The North Korean army holds almost the whole country, and the American and South Korean forces are shut in the perimeter, the front round Busan. General MacArthur wants to land at Inchon, the port of Seoul, far behind the North Korean army, to cut the roads that feed it. The Joint Chiefs of Staff doubt the place, with its tides, mud flats and sea walls. On 28 August they agree with conditions, on 7 September they ask him to think again, and on the 8th they approve the plan. The landing falls to the X Corps, and the Eighth Army is to attack out of the perimeter a day later."
+  markers: [inchon-plan, seoul-plan, busan-perimeter, daegu-perimeter, nakdong-front]
+  battles: []
+- id: jangsa
+  title: "The Landing at Jangsa"
+  date: "15 – 18 September 1950"
+  when: "1950-09-15"
+  until: "1950-09-18"
+  tells: "On the east coast a South Korean guerrilla battalion lands at Jangsa about half past two in the night, hours before the landing at Inchon, behind the North Korean 5th Division. Some accounts give 14 September. It is to harass the enemy's rear while the South Korean 3rd Division attacks from the south, below Pohang. That evening a battalion of the North Korean 12th Regiment engages it in the coastal hills and drives it back to the beach. Naval guns put a ring of fire round it until ships take off 725 men on 18 September. What it lost is disputed: the American history has 39 dead left behind and 32 men who stayed, a report on the South Korean government site 139 dead and 92 wounded."
+  markers: [jangsa-beach, pohang-front, hyeongsan-river, yeongdeok]
+  battles: [{ id: jangsa-1950, phases: false }]
+- id: inchon
+  title: "The Landing at Inchon"
+  date: "10 – 15 September 1950"
+  when: "1950-09-15"
+  tells: "The invasion fleet lies off Inchon with nearly 70,000 men, against a garrison of about 2,000. The island of Wolmi-do, tied to the city by a causeway, guards the harbour. On 10 September American marine aircraft burned it with napalm and killed people of its village: the South Korean truth commission verified at least ten dead and believes there were more, and survivors speak of 100 or more. On the 13th and 14th ships shelled the island's guns until they fell silent. The tide rules the plan, for at low water the harbour is mud: the island is to be taken on the morning tide and the city on the evening one. The phase pages tell the landing itself."
+  markers: [inchon-city, wolmi-do, wolmi-do-causeway, flying-fish-channel, red-beach, blue-beach]
+  battles: [{ id: inchon-1950, phases: true }]
+- id: waegwan-taken
+  title: "Out of the Perimeter"
+  date: "16 – 19 September 1950"
+  when: "1950-09-16"
+  until: "1950-09-19"
+  tells: "One day after the landing the Eighth Army attacks out of the perimeter, where the first fifteen days of September have cost the Americans more men than any other fifteen days of the war. The American 5th Regimental Combat Team fights north along the Nakdong towards Waegwan against the North Korean 3rd Division. It wins most of Hill 268 on 18 September and the rest on the 19th, and enters Waegwan that afternoon. The North Korean division breaks apart and flees across the river. Farther south, patrols of the American 2nd Division cross the Nakdong on the 18th west of Changnyeong, find the far bank clear, and a battalion follows them the same day."
+  markers: [waegwan-breakout, hill-268-breakout, hill-121, nakdong-breakout, daegu-breakout, changnyeong-breakout, hill-308]
+  battles: [{ id: waegwan-1950, phases: false }]
+- id: gimpo-airfield
+  title: "Six Tanks and an Airfield"
+  date: "17 – 18 September 1950"
+  when: "1950-09-17"
+  until: "1950-09-18"
+  tells: "At dawn six North Korean tanks with infantry come down the Seoul road and are destroyed near Ascom City within minutes. The American 5th Marines turn north-east to Gimpo airfield, reach its southern edge by six in the evening and dig in on the southern part of the runway. In the night a few hundred North Koreans attack in several places and are beaten off, and by ten in the morning of the 18th the airfield is secure. The American 1st Marines follow the main road towards Yeongdeungpo, and stubborn North Korean troops slow them before Sosa."
+  markers: [gimpo-airfield, ascom-city, inchon-beachhead, sosa, yeongdeungpo-ahead, seoul-ahead, han-river-gimpo]
+  battles: [{ id: gimpo-1950, phases: false }]

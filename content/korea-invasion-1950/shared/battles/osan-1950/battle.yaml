@@ -1,0 +1,21 @@
+lnglat: [127.053, 37.185]
+name: "Battle of Osan"
+date: "5 July 1950"
+result: "Northern victory: the ridge taken in the afternoon"
+source: https://en.wikipedia.org/wiki/Battle_of_Osan
+default_language: en
+images: [charles-b-smith]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Charles B. Smith", "Miller O. Perry"]
+    strength: "540 men, 406 infantry and 134 gunners*"
+    casualties: "About 180, 185 or 186 killed, wounded or missing*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu"]
+    strength: "33 tanks, then the 16th and 18th Regiments of the 4th Division with three more*"
+    casualties: "About 42 killed and 85 wounded, and four or six tanks destroyed or stopped*"

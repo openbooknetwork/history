@@ -1,0 +1,24 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it.
+- id: seoul-1950
+  page: seoul-in-danger
+  phases: true
+- id: han-river-line-1950
+  page: line-on-the-han
+  phases: false
+  name: "Defence of the Han line"
+  date: "1–3 July 1950"
+  site: Yeongdeungpo
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: [Lee Kwon-mu]
+      strength: "The 4th Division, without tanks until 3 July (Appleman)"
+      strength_claims: ["020.75", "020.78"]
+      casualties: "227 killed, 1,822 wounded and 107 missing (Appleman)"
+      casualties_claims: ["020.77"]
+    - name: South Korea
+      family: south-korea
+      commanders: [Kim Hong-il]
+      strength: "Divisions put together from broken units, each weaker than a regiment (South Korean official history)"
+      strength_claims: ["020.72"]
+  outcome: "Northern victory after two days"

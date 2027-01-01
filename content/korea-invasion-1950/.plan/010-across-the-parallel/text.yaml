@@ -1,0 +1,217 @@
+# text.yaml of section 010: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "25–30 June 1950"
+  opens: "Korea is divided at the 38th parallel into two states, North Korea and South Korea. The story before this one tells the way to that division, so the first page has one sentence on it. As the section opens the southern army holds the line of the parallel, with four divisions and one regiment, and the northern army has moved up to it unseen. The reader has been told nothing yet."
+  introduces: [North Korea, South Korea, the 38th parallel, Kim Il Sung, Paik In-yup, Joseph R. Darrigo, Paik Sun-yup, Chae Byong-duk, Yu Jae-hung, Lee Hyung-keun, Kim Jong-oh, Ongjin, Bupo, Haeju, Kaesong, Songaksan, the Imjin, Munsan, Gorangpo, Dongducheon, Pocheon, Uijeongbu, Gangneung, Samcheok, Jeongdongjin, Imwonjin, the Daegwallyeong pass, the Taebaek mountains, Chuncheon, Hongcheon, Wonju, Suwon]
+  hands_on: "On 28 June the north has Ongjin, Kaesong, Uijeongbu, Gangneung and Chuncheon, and on 30 June it takes Hongcheon. The southern 1st Division is broken, and what is left of it crosses the Han. The 6th and 8th Divisions come away whole. Left unsettled: the road from Uijeongbu to Seoul has been open since the evening of 26 June, and section 020 goes back to 27 June to tell what follows there."
+  left_out:
+    - { event: "Northern troops take Samcheok on 2 July (010.86).", why: "It comes after the days of the section. The east coast page leaves the town southern." }
+    - { event: "The northern 2nd Division crosses the Han near Deokso and Yangsu-ri on 29 or 30 June (010.90).", why: "It has left the battle by then, and the crossing belongs to the front on the Han. That it turned west by Gapyeong (010.64) is for the phase pages." }
+    - { event: "The northern 2nd Division comes to Gimnyangjang in the first days of July (010.91).", why: "It comes after the days of the section and is no part of the battle." }
+pages:
+  war-at-ongjin:
+    account: >-
+      Before dawn on 25 June 1950 northern guns open fire along the 38th parallel, and the northern army attacks from
+      coast to coast (010.1). The guns begin at about 4.00. The moment differs by as much as an hour from place to place,
+      and the attack seems to run from west to east, with Ongjin first (010.2). In the ten days before, the north has
+      moved all its regular divisions close to the parallel, some 90,000 men with 150 T-34 tanks by the American official
+      history. More than half the infantry and guns and most of the tanks stand between Kaesong and Cheorwon, for the
+      attack on Seoul (010.3, 010.4). Two more divisions stand at Hwacheon and Inje, in the centre (010.45). Facing them,
+      from west to east, are the southern 17th Regiment on the Ongjin peninsula and the 1st, 7th, 6th and 8th Divisions
+      (010.5). Of each division only one regiment is at the front, and many officers and some men are away for the
+      weekend (010.6).
+
+      The southern part of the Ongjin peninsula has the sea on three sides and the parallel to the north, so it is cut
+      off from the rest of the south (010.10). After the shelling a regiment of the northern 6th Division and the 3rd
+      Border Constabulary Brigade attack on foot (010.11). They break through the 17th Regiment of Colonel Paik In-yup. One
+      of its three battalions is destroyed, and the rest falls back towards the sea (010.12). On 26 June ships take off
+      most of what is left, from the port of Bupo (010.13), about 1,750 men by the American official history (010.14). By
+      17.30 that day the north holds the whole peninsula (010.15).
+
+      The two states tell the first shot differently. The official North Korean history says that the southern army
+      crossed the parallel at dawn and that the northern army struck back (010.8). Kim Il Sung said on the radio that the
+      south had attacked near Haeju that morning (010.9). The South Korean encyclopedia and the American official history
+      both have the north attack first, in a planned assault along the whole line, and the page follows them (010.7). It
+      tells the northern claim once, as a claim.
+
+      This is the first page of the story. It says in a clause that a division has some thousands of men and is made of
+      regiments, and a regiment of battalions. The map shows the whole parallel, the northern divisions in the centre and
+      before Seoul, the attack down the peninsula and the ships' way out.
+    files:
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter3.txt, read: "the opening pages before \"Invasion\", on the northern divisions moving up, and \"Invasion\" as far as Ongjin" }
+      - { file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt, read: "ch. VI, \"The First Assault\", p. 114-115 (lines 6205-6275), and the lie of the Ongjin peninsula in ch. V (lines 5900-5920)" }
+      - { file: .references/archive.org-download-HistoryOfTheJustFatherlandLiberationWarOfHteKoreanPeople-KoreanWar-djvu.txt.txt, read: "the start of the war as the north tells it, lines 1638-1760" }
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter2.txt, read: "the southern divisions along the parallel and their strengths on 1 June 1950" }
+      - { file: .wikipedia/Battle_of_Ongjin_Peninsula.wiki, read: "\"Prelude\" and \"Timeline\", for Bupo and the ships" }
+    passages: ["Appleman, ch. III, \"Invasion\"", "Sawyer, ch. VI, \"The First Assault\", p. 114-115"]
+    disputes:
+      - { claim: "010.2", how: "The page says \"about 4.00\" for Ongjin, and that the guns did not open at one moment everywhere." }
+      - { claim: "010.3", how: "The 90,000 men and 150 tanks are given as the American official history's figure, with \"about\"." }
+      - { claim: "010.8", how: "The body gives it once as the claim of the official North Korean history. The next sentence says that the South Korean encyclopedia and the American official history have the north attack first." }
+      - { claim: "010.9", how: "The body gives the words of the broadcast and no hour. A note says that one account has it on 25 June and another on 26 June." }
+      - { claim: "010.14", how: "The body has \"about 1,750 men\". A note names the American official history, and gives Wikipedia's one ship with 1,200 men and others in small boats." }
+      - { claim: "010.16", how: "The card has \"about 2,500\" for the regiment. The note of the card names the American official history, and gives Wikipedia's 2,719 beside it." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army official history, 1961), ch. II and III."
+      - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (US Army Center of Military History), ch. V and VI."
+      - "Research Institute of History, Academy of Sciences of the DPRK, History of the Just Fatherland Liberation War of the Korean People (Pyongyang: Foreign Languages Publishing House, 1981)."
+      - "\"The Korean War\", Encyclopedia of Korean Culture (E0042143)."
+      - "\"Battle of Ongjin Peninsula\", Wikipedia."
+    images:
+      - { name: kim-il-sung-1950, shows: "Kim Il Sung in 1950 or near it, in a photograph" }
+      - { name: parallel-38-border, shows: "the 38th parallel before or in 1950: a sign, a border post or a road that crosses it" }
+  kaesong-and-the-imjin:
+    account: >-
+      Kaesong lies just south of the parallel, under Songaksan, a mountain the north has held and fortified for a long
+      time. Two battalions of the southern 12th Regiment stand just north of the town, and the third is at Yonan, some
+      twenty miles to the west (010.17). On the morning of 25 June guns and infantry attack from Songaksan. At the same
+      time a train of some fifteen cars comes into the station of Kaesong, behind the defenders, and northern soldiers get
+      out. The American adviser Captain Darrigo sees them as he drives through the town, and puts them at two or three
+      battalions, perhaps a regiment (010.18). They belong to the northern 6th Division (010.19). By mid-morning the town
+      is lost (010.20), and the 12th Regiment is broken (010.21).
+
+      Colonel Paik Sun-yup, who commands the southern 1st Division, is in Seoul when the attack begins (010.22). He sends
+      his 11th Regiment up to Munsan, behind the Imjin, beside the 13th Regiment at Gorangpo (010.23). The bridge over the
+      river near Munsan is to be blown once the 12th Regiment is over it. It is not blown, and falls whole to the north
+      (010.24). Between Munsan and Gorangpo the northern 1st Division attacks with tanks. Southern volunteers go at the
+      tanks with explosives in their hands. They destroy a few, and most of the men are killed (010.26).
+
+      The division fights on near the river for nearly three days (010.27). To its east the northern divisions have gone
+      through Uijeongbu and passed it. On 28 June Seoul falls behind it, and it has to withdraw to the Han (010.28). When
+      it has crossed, on 29 June, it has about 5,000 men left of the 9,715 of 1 June, and no artillery (010.29).
+
+      The map changes in the west: Kaesong and the land to the Imjin go to the north on the first day. The hatched ground
+      is that of the evening of 25 June, and the withdrawal of 28 June shows as a route alone.
+    files:
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter3.txt, read: "\"Invasion\", from Kaesong to the withdrawal of the ROK 1st Division, and the end of \"The Fall of Seoul\" for the crossing of 29 June" }
+      - { file: .references/encykorea.aks.ac.kr-Article-E0019503.txt, read: "\"내용\", the whole account" }
+      - { file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt, read: "ch. VI, \"The First Assault\", p. 115 (lines 6282-6306)" }
+      - { file: ".wikipedia/개성-문산_전투.wiki", read: "\"개성 철수\", \"문산 전투\" and \"임진강 방어선의 붕괴\"" }
+      - { file: ".wikipedia/봉일천_전투.wiki", read: "\"전투 과정\", for the stand at Bongilcheon" }
+    passages: ["Appleman, ch. III, \"Invasion\"", "Encyclopedia of Korean Culture, the battle of Munsan, \"내용\""]
+    disputes:
+      - { claim: "010.18", how: "The number of men on the train is given as Captain Darrigo's estimate." }
+      - { claim: "010.20", how: "The body says \"by mid-morning\". A note gives 9.00 in the history of the American advisers and 9.30 in the American official history." }
+      - { claim: "010.21", how: "The body says that the regiment is broken. A note gives both accounts: most of its men killed or captured, with two companies escaped, or scattered over the lower Han and to Munsan." }
+      - { claim: "010.25", how: "The body says that the bridge is not blown, then gives both reasons as two accounts: the northern troops came too close behind the regiment, or the charges were lit and did not go off." }
+      - { claim: "010.27", how: "The body says \"near the river for nearly three days\", which holds in both accounts. A note says that one has it at Gorangpo all that time, and the other at Bongilcheon, to the south, from the evening of 26 June." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army official history, 1961), ch. II and III."
+      - "\"The battle of Munsan\", Encyclopedia of Korean Culture (E0019503)."
+      - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (US Army Center of Military History), ch. VI."
+      - "\"The battle of Kaesong and Munsan\" and \"The battle of Bongilcheon\", Korean Wikipedia."
+    images:
+      - { name: paik-sun-yup-1950, shows: "Paik Sun-yup, commander of the southern 1st Division, in 1950 or near it" }
+      - { name: imjin-munsan, shows: "the Imjin near Munsan, with its bridge if the picture is of the war years", "on": marker imjin-bridge }
+  uijeongbu-corridor:
+    account: >-
+      The main blow falls north of Seoul. Two roads come down from the parallel and meet at Uijeongbu, and from there one
+      road leads into the capital. At about 5.30 on 25 June the northern 4th Division starts down the western road, through
+      Dongducheon, and the 3rd Division down the eastern one, through Pocheon (010.30, 010.32). Each has a tank regiment
+      with about forty T-34 tanks (010.31). The southern 7th Division holds both roads (010.33), and most of its men are
+      not at the front that morning (010.6). Shells and rockets hit the tanks and mostly do them no harm (010.34).
+      Dongducheon is lost by evening (010.35), and Pocheon that day or in the night (010.36).
+
+      General Chae, the southern chief of staff, orders a counterattack for the next morning: the 7th Division on the
+      western road, the 2nd Division on the eastern. General Lee Hyung-keun of the 2nd Division objects that most of his
+      troops have not arrived, and is overruled (010.37). On 26 June the 7th Division under General Yu Jae-hung attacks and
+      at first gains ground towards Dongducheon (010.38). On the eastern road the counterattack comes to nothing (010.39).
+      There a column of northern tanks drives through the southern infantry and into Uijeongbu (010.40). With the eastern
+      road lost, the 7th Division has to give up its own attack and falls back below the town (010.41). By evening both
+      northern divisions are in Uijeongbu, and the road to Seoul lies open (010.42).
+
+      The page explains why one road decided both: the two meet behind the 7th Division. The map changes along the two
+      roads. The hatched ground is that of the evening of 25 June, and the routes carry on to Uijeongbu for 26 June.
+    files:
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter3.txt, read: "\"Invasion\", the part on the Uijongbu Corridor, and the whole of \"The ROK Counterattack at Uijongbu\"" }
+      - { file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt, read: "ch. VI, \"The First Assault\", p. 115-116 (lines 6309-6341)" }
+      - { file: ".wikipedia/동두천·포천-의정부_전투.wiki", read: "\"포천 전투\", \"동두천 전투\" and \"의정부 전투\"" }
+    passages: ["Appleman, ch. III, \"The ROK Counterattack at Uijongbu\"", "Sawyer, ch. VI, \"The First Assault\", p. 116"]
+    disputes:
+      - { claim: "010.33", how: "The body says only that the 7th Division holds both roads, and names no regiment on the western one." }
+      - { claim: "010.34", how: "The body says that the hits mostly did no harm. A note says that the Korean Wikipedia has a few tanks destroyed." }
+      - { claim: "010.36", how: "The body says that Pocheon is lost that day or in the night. A note gives the American official history's account: southern troops leave about midnight, and the north comes in again on the morning of 26 June." }
+      - { claim: "010.39", how: "The body says that the counterattack on the eastern road comes to nothing. A note gives both accounts: never launched, or one battalion sent out at 3.00 that scatters within ten minutes." }
+      - { claim: "010.43", how: "The body has both northern divisions in the town by evening. A note gives the hours: about 13.00, by evening, or that night." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army official history, 1961), ch. III."
+      - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (US Army Center of Military History), ch. VI."
+      - "\"The battle of Dongducheon, Pocheon and Uijeongbu\", Korean Wikipedia."
+    images:
+      - { name: t34-korea-1950, shows: "a T-34 tank of the northern army in Korea in 1950, or one knocked out there that year" }
+      - { name: chae-byong-duk, shows: "General Chae Byong-duk, the southern chief of staff" }
+  east-coast-landings:
+    account: >-
+      On the east coast the mountains cut the front off from the rest. The southern 8th Division has one regiment on the
+      parallel, its headquarters at Gangneung, and the other regiment at Samcheok, down the coast. Two battalions of that
+      one are away in the mountains against guerrillas (010.75). On 25 June the northern 5th Division comes down the coast
+      road against the regiment on the parallel (010.74). At the same time troops and guerrillas land from junks and other
+      small boats far behind it (010.76). One landing is at Jeongdongjin, south of Gangneung (010.77), another at Imwonjin,
+      south of Samcheok, at about 7.00 (010.78). At Samcheok itself southern guns fire on the boats offshore, two sink, and
+      no one lands (010.79). The men from Imwonjin go into the Taebaek mountains and along the coast.
+
+      With enemies before and behind it, the 8th Division leaves Gangneung on 27 June and goes inland over the
+      Daegwallyeong pass (010.81), and northern troops take the town the same day (010.82). On the morning of 28 June the
+      division turns back to retake it. At 14.00 an order reaches it to go to Wonju, and it breaks off (010.83). It drives
+      off the next morning from Hajinbu in a column of 300 vehicles (010.84), and reports 6,135 men, against 6,866 on 1
+      June (010.85). It has saved its guns and lorries.
+
+      In one line: off Busan, far to the south, the southern patrol ship Baekdusan sinks a northern transport in the night
+      of 25 to 26 June, with about 600 armed men on board by the ship's own report (010.87, 010.88).
+
+      The map shows the landings behind the southern front, the attack down the coast road and the way out over the pass.
+      The coast itself is still southern on the evening of 25 June, so it carries no hatched ground.
+    files:
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter3.txt, read: "\"Invasion\", the last part, on the east coast" }
+      - { file: .references/web.archive.org-120328-https-www.imhc.mil.kr-user-imhc-upload-pblictn-PBLICTNEBOOK-201401080329167360.txt, read: "제7장 제4절 단양 전투, p. 559 (lines 14625-14660), for the withdrawal; 제8장, p. 614 (from line 16033), and 제3절 울진 전투, p. 631-632 (lines 16428-16480), for the landings" }
+      - { file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt, read: "ch. VI, \"The First Assault\", p. 117-118 (lines 6373-6450)" }
+      - { file: .references/encykorea.aks.ac.kr-Article-E0015235.txt, read: "\"내용\", for the transport off Busan" }
+    passages: ["Appleman, ch. III, \"Invasion\"", "6·25 War History, vol. 3, p. 559 and 631-632"]
+    disputes:
+      - { claim: "010.80", how: "The body gives no total of the men who landed. A note gives both counts: about 1,000 guerrillas round Samcheok and two battalions near Gangneung in the American official history, or 3,200 to 3,800 at four points by an American estimate that the South Korean official history cites." }
+      - { claim: "010.88", how: "The 600 men are given as what the patrol ship reported." }
+      - { claim: "010.89", how: "The body says \"off Busan\" and \"in the night of 25 to 26 June\", after the Encyclopedia of Korean Culture. A note says that Wikipedia has the ship met before dawn on 25 June and sunk near Tsushima." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army official history, 1961), ch. II and III."
+      - "Institute for Military History, 6·25 War History, vol. 3 (Seoul, 2006), ch. 7 and 8, in Korean."
+      - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (US Army Center of Military History), ch. VI."
+      - "\"The naval battle of the Korea Strait\", Encyclopedia of Korean Culture (E0015235)."
+    images:
+      - { name: baekdusan-patrol-ship, shows: "the southern patrol ship Baekdusan (PC-701)" }
+      - { name: daegwallyeong-pass, shows: "the Daegwallyeong pass above Gangneung, or the view from it to the coast", "on": marker daegwallyeong }
+  chuncheon-and-hongcheon:
+    account: >-
+      This page leads into the battle and stops as the attack begins on 25 June. The three phase pages after it tell the
+      fighting, the result and the losses, so nothing of them stands here.
+
+      In the centre the northern II Corps has the task on which the whole plan rests (010.44). It is to take Chuncheon and
+      Hongcheon on the first day, then turn west to Suwon, behind the southern army that stands north of Seoul, and cut off
+      its retreat and its reinforcements. Its 2nd Division is at Hwacheon, on the road to Chuncheon, and its 12th Division
+      at Inje, on the road to Hongcheon (010.45).
+
+      In its way stands the southern 6th Division under Colonel Kim Jong-oh (010.48). The 7th Regiment is before
+      Chuncheon, the 2nd before Hongcheon, and the 19th in reserve at Wonju, with the division's headquarters (010.47). The
+      division had 9,112 men on 1 June. On its front stand some 36,900, by a South Korean official history that an American
+      thesis cites (010.50). It has one advantage: its men have been given no weekend passes, so on 25 June its positions
+      are fully manned (010.49). Elsewhere on the parallel most of the southern troops are away from the front (010.6).
+
+      The page ends on what hangs on the day: with the two towns taken on time, the northern corps could come in behind the
+      southern army before Seoul. The map shows the northern plan as two planned routes, the northern divisions north of the parallel, and
+      the three places where the southern regiments stand.
+    files:
+      - { file: .references/encykorea.aks.ac.kr-Article-E0058023.txt, read: "\"경과\", its first three paragraphs, and \"결과\" for what the plan was" }
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter3.txt, read: "\"Invasion\", from \"Eastward across the peninsula\" to the positions fully manned" }
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter2.txt, read: "the table of the southern divisions on 1 June 1950" }
+      - { file: .references/archive.org-download-DTIC-ADA394892-DTIC-ADA394892-djvu.txt.txt, read: "the table of the forces on each front (from line 1849), and the note on Colonel Kim and the weekend passes (lines 2554-2575)" }
+    passages: ["Encyclopedia of Korean Culture, the battle of Chuncheon, \"경과\"", "Appleman, ch. III, \"Invasion\""]
+    disputes:
+      - { claim: "010.46", how: "The body calls it the 12th Division. A note says that the American official history has it as the 7th Division, renamed the 12th in early July." }
+      - { claim: "010.47", how: "The body has the 2nd Regiment before Hongcheon, after the Encyclopedia of Korean Culture. A note says that the southern army's table of 1 June gives the division the 8th Regiment in its place." }
+      - { claim: "010.50", how: "The 36,900 are given as the figure of a South Korean official history that an American thesis cites, with the units in reserve included." }
+    sources:
+      - "\"The battle of the Chuncheon district\", Encyclopedia of Korean Culture (E0058023)."
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army official history, 1961), ch. II and III."
+      - "Daniel R. Shea, An Analysis of the United States Leadership's Effective Employment of the Republic of Korea Armed Forces, July 1950-June 1951 (thesis, US Army Command and General Staff College, 2001)."
+    images:
+      - { name: kim-jong-oh, shows: "Kim Jong-oh, commander of the southern 6th Division" }
+      - { name: soyang-chuncheon, shows: "Chuncheon with the Soyang and the hill Bonguisan, in the war years if there is such a picture", "on": marker chuncheon }

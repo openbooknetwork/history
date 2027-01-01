@@ -1,0 +1,20 @@
+agent: reader
+task: read-story
+round: 7
+read_again: "the eight pages whose images or captions round 6 sent back; no text, map or phase page changed since"
+fixed: {}
+sent_back: {}
+earlier_rounds:
+  fixed: {texts 010: 1, texts 030: 1, texts 040: 2, texts 050: 1, texts 060: 1, images 020: 1}
+  sent_back: {maps 030: 1, battle 010 chuncheon-1950: 1, texts 030: 1, images 010: 4, images 020: 1, images 040: 2, images 050: 1, images 060: 1}
+not_seen: "No image loads in the built site, since the asset store does not hold them yet. Each was judged from its file, with its caption and its place on the page."
+passed_on:
+  - "jinju shows troops-land-busan-1950 on the shared marker busan: marines who land on 2 August, on a page that ends on 31 July. decisions.md already has it under what is left to do: only behind-the-nakdong shows it."
+plan_faults: []
+plan_faults_ruled:
+  - "down-the-west-coast keeps its place and takes the stage of 10 July (decisions.md)."
+  - "han-bridges keeps its place after seoul-falls (decisions.md)."
+process_faults:
+  - "Captions tell events later than their page, in four sections. agents/images.md asks for a caption true to its Commons page, and does not say that a caption keeps to the page's moment, as agents/text.md does. Proposed: put that line into agents/images.md."
+  - "Met in round 2, for the second time: port 8791 was held by the server of another agent, and the first captures of that round came from it. Proposed: the task file has the reader ask the system for a free port, and an agent stops its server before it ends."
+  - "Met again in round 6: read_story.md allows the cut of a spoiler clause as a wording fix, but a cut that drops a name counts as a change of fact, so it goes back to the producer and costs a round."

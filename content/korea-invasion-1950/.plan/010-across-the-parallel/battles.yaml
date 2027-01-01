@@ -1,0 +1,85 @@
+# battles.yaml of section 010: the battle agents and the fact checker read it.
+# Where a commander is named: Paik In-yup 010.12, Paik Sun-yup 010.22, Chae, Yu and Lee Hyung-keun 010.37 and 010.38.
+# Lee Kwon-mu: Appleman, ch. III, the order of 22 June (020.87). Pang Ho-san and Lee Yong-ho: the Korean Wikipedia's
+# articles on these two battles, and Appleman for July (030.77, 050.28).
+- id: ongjin-1950
+  page: war-at-ongjin
+  phases: false
+  name: "Battle of Ongjin"
+  date: "25–26 June 1950"
+  site: Ongjin
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "A regiment of the 6th Division and the 3rd Border Constabulary Brigade (Appleman)"
+      strength_claims: ["010.11"]
+    - name: South Korea
+      family: south-korea
+      commanders: [Paik In-yup]
+      strength: "The 17th Regiment, about 2,500 men (Appleman)"
+      strength_claims: ["010.16"]
+      casualties: "One battalion of the regiment's three destroyed (Sawyer)"
+      casualties_claims: ["010.12"]
+  outcome: Northern victory
+- id: kaesong-munsan-1950
+  page: kaesong-and-the-imjin
+  phases: false
+  name: "Battle of Kaesong and Munsan"
+  date: "25–28 June 1950"
+  site: Munsan
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: [Pang Ho-san]
+      strength: "Two regiments of the 6th Division, and the 1st Division with tanks (Appleman)"
+      strength_claims: ["010.19", "010.26"]
+    - name: South Korea
+      family: south-korea
+      commanders: [Paik Sun-yup]
+      strength: "The 1st Division, 9,715 men on 1 June (Appleman)"
+      strength_claims: ["010.29"]
+      casualties: "About 5,000 men left on 29 June, and the artillery lost (Appleman)"
+      casualties_claims: ["010.29"]
+  outcome: Northern victory
+- id: uijeongbu-1950
+  page: uijeongbu-corridor
+  phases: false
+  name: "Battle of Uijeongbu"
+  date: "25–26 June 1950"
+  site: Uijeongbu
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: [Lee Kwon-mu, Lee Yong-ho]
+      strength: "The 3rd and 4th Divisions, each with about 40 tanks (Appleman)"
+      strength_claims: ["010.30", "010.31"]
+    - name: South Korea
+      family: south-korea
+      commanders: [Chae Byong-duk, Yu Jae-hung, Lee Hyung-keun]
+      strength: "The 7th Division and part of the 2nd Division (Appleman)"
+      strength_claims: ["010.37", "010.38"]
+  outcome: Northern victory
+- id: east-coast-1950
+  page: east-coast-landings
+  phases: false
+  name: "Battle of Gangneung"
+  date: "25–28 June 1950"
+  site: Gangneung
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "The 5th Division, the 766th Unit and guerrillas (Appleman)"
+      strength_claims: ["010.74", "010.80"]
+    - name: South Korea
+      family: south-korea
+      commanders: []
+      strength: "The 8th Division, 6,866 men on 1 June (Appleman)"
+      strength_claims: ["010.85"]
+      casualties: "6,135 men left on 29 June (Appleman)"
+      casualties_claims: ["010.85"]
+  outcome: "Northern victory; the southern division withdraws whole"
+- id: chuncheon-1950
+  page: chuncheon-and-hongcheon
+  phases: true

@@ -1,0 +1,20 @@
+lnglat: [125.409, 37.949]
+name: "Battle of Ongjin"
+date: "25–26 June 1950"
+result: "Northern victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Ongjin_Peninsula
+default_language: en
+images: [ongjin-parallel-june-1950]
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "A regiment of the 6th Division and the 3rd Border Constabulary Brigade*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Paik In-yup"]
+    strength: "The 17th Regiment, about 2,500 men*"
+    casualties: "One battalion of the regiment's three destroyed*"

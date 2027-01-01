@@ -1,0 +1,221 @@
+# west, south, east, north: from the islands west of Ongjin to Tokyo, which section 020 marks, and from Jeju to the Tumen
+extent: [123.5, 32.8, 140.8, 43.2]
+land: ["North Korea", "South Korea"]
+countries: ["China", "Japan", "North Korea", "Russia", "South Korea"]
+max_zoom: 16
+families:
+  - id: north-occupied
+    state: "The ground south of the 38th parallel that the northern army has taken: the front moves with each stage."
+    priority: 0
+    color: "#b3262e"
+    color_dark: "#f0787f"
+    pattern: hatch
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: north-korea
+    state: "North Korea in its own land north of the 38th parallel; also the northern army on routes and battle cards."
+    priority: 1
+    color: "#b3262e"
+    color_dark: "#f0787f"
+    aliases: ["north", "northern", "north-korean"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: south-korea
+    state: "South Korea: the land its own army and the American troops still hold; also the southern army on routes and battle cards."
+    priority: 2
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["south", "southern", "south-korean"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: usa
+    state: "The United States: its troops from Japan, its aircraft and its ships. It holds no land of its own in Korea."
+    priority: 3
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "americans", "united-states"]
+    sections: ["020", "030", "040", "050", "060"]
+  - id: civilians
+    state: "Civilians on the move: the refugees, and the people whom either side takes away. For routes and markers alone."
+    priority: 4
+    color: "#a87900"
+    color_dark: "#e6b84d"
+    aliases: ["refugees"]
+    sections: ["020", "030", "040", "050", "060"]
+zones:
+  - id: north-korea-1950
+    family: north-korea
+    land: "North Korea as it stood before the war: all Korea north of the 38th parallel, with Haeju, Cheorwon, Hwacheon and Inje."
+    years: "1950"
+    stands: [{ from: "1950-06-25" }]
+    basis: "The line is the 38th parallel, which the claims give as the border: the northern divisions stood along it and the southern army held positions along it on 25 June. Hwacheon and Inje are where the northern II Corps stood before the attack. Haeju and Cheorwon follow from the parallel, which passes south of both."
+    claims: ["010.4", "010.5", "010.10", "010.45"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: south-korea-1950
+    family: south-korea
+    land: "What the south still holds of its land south of the 38th parallel, with Jeju and the other islands: on each day, all of it but the ground of the north-occupied stage of that day, which lies on top and cuts this zone."
+    years: "1950"
+    stands: [{ from: "1950-06-25" }]
+    basis: "The north edge on 25 June is the 38th parallel, where the southern divisions held positions. After that the edge is the front, and each north-occupied stage says how it is drawn. The outline here is the whole state before the war, so a place that a stage takes is the north's from that stage on, and not this zone's. The islands are inferred: no claim gives one as lost."
+    claims: ["010.5", "010.10", "060.54"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060"]
+
+  - id: north-occupied-1950-06-25
+    family: north-occupied
+    land: "South of the 38th parallel: the northern part of the Ongjin peninsula, Yonan, Kaesong and the land from there to the Imjin, and the two roads from the parallel through Dongducheon and Pocheon to just south of both towns. Bupo, Munsan, Gorangpo, Uijeongbu, Chuncheon, Hongcheon and Gangneung are southern."
+    years: "25 June 1950"
+    stands: [{ from: "1950-06-25", to: "1950-06-25" }]
+    basis: "By towns at the end of the day, with no line in the sources. Kaesong falls by 9.00 or 9.30 and Dongducheon by evening. For Pocheon the claims differ: lost on 25 June in one, entered again without a fight on the morning of 26 June in the other, so the north had been in it before. Inferred: the northern part of Ongjin, since the southern regiment there is broken and falls back towards the sea; Yonan, since the regiment there and at Kaesong is broken, with most of its men killed or captured in the American official history, or scattered and falling back over the lower Han and to Munsan in the Korean Wikipedia, and no day given for Yonan; and the land up to the Imjin, where the southern 1st Division takes its stand. North of Chuncheon and on the east coast no source names a place lost on this day, so the parallel stays the edge. The landings near Gangneung and Samcheok are for markers, not ground held."
+    claims: ["010.12", "010.17", "010.20", "010.21", "010.23", "010.35", "010.36", "010.53", "010.74", "010.76"]
+    reconstruction: true
+    sections: ["010"]
+  - id: north-occupied-1950-06-27
+    family: north-occupied
+    land: "The whole Ongjin peninsula with Bupo, Yonan, Kaesong and the land north-west of the Imjin, Dongducheon, Pocheon, Uijeongbu and Changdong down to the foot of the Miari hills, the land north of the Soyang with Bonguisan above Chuncheon, and the coast from the parallel to Gangneung, with the town; and, cut off from the rest, the town of Uljin on the coast far to the south. Samcheok, Munsan, Gorangpo, Bongilcheon, Seoul, the town of Chuncheon and Hongcheon are southern."
+    years: "27 June to the morning of 28 June 1950"
+    stands: [{ from: "1950-06-27", to: "1950-06-28" }]
+    basis: "By towns and rivers, with no line. Ongjin is wholly northern by 17.30 on 26 June and Uijeongbu falls on 26 June; Changdong is broken and Gangneung taken on 27 June. The southern troops go back behind the Soyang on 26 June, and Bonguisan is taken on 27 June. The claims differ on Chuncheon, which the southern regiment is ordered out of on 27 June or the north enters on the morning of 28 June: this stage leaves the town southern and the next one takes it. It runs into 28 June because the line at Miari holds through that night, while the Han bridges are blown; the stage of 28 June follows on the same day, once Seoul has fallen. Where the 1st Division stands is disputed too, at Gorangpo or back at Bongilcheon, and it is drawn on the Imjin. For Uljin the claims differ: the South Korean official history has northern troops landed from the sea hold it from about midnight on 26 June, while the Encyclopedia of Korean Culture has it taken on 1 July and the official North Korean history on 10 July. The stage follows the first and draws the town alone, since Samcheok, north of it, is lost only on 2 July. That the ground held is no more than the town is inferred."
+    claims: ["010.15", "010.20", "010.21", "010.27", "010.35", "010.36", "010.42", "010.58", "010.60", "010.62", "010.82", "010.86", "020.1", "020.11", "020.12", "020.16", "020.20", "020.27", "040.103"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: north-occupied-1950-06-28
+    family: north-occupied
+    land: "As on 27 June, with Seoul north of the Han, Munsan, Gorangpo and Bongilcheon and the road from there to the Han, and Chuncheon. Uljin stays northern, cut off from the rest. The south bank of the Han, Gimpo, Gapyeong, Deokso, Yangsu-ri, the Wonchang pass and Hongcheon are southern."
+    years: "28 June 1950"
+    stands: [{ from: "1950-06-28", to: "1950-06-28" }]
+    basis: "By towns and the Han, with no line. The northern divisions occupy Seoul on 28 June. The hour is disputed, from 11.30 to the early afternoon for the centre, and the South Korean official history has full control only around midnight. The southern 1st Division gives up Bongilcheon and withdraws to the Han that afternoon, so the land behind the Imjin is inferred to pass to the north. The north enters Chuncheon that morning by one account; by the other the southern regiment is ordered out on 27 June. The front when Seoul fell ran by Gimpo, the south bank of the Han and Hongcheon to the Daegwallyeong pass. One claim has a northern battalion seize the airfield of Gimpo in the night of 28 June and another has it taken on 29 June: the stage of 30 June takes it. Gapyeong, Deokso and Yangsu-ri are inferred to be southern still: the northern 2nd Division goes that way only after it has Chuncheon, and crosses the Han there on 29 or 30 June. Uljin is drawn as on 27 June, after the South Korean official history; other accounts have it taken later."
+    claims: ["010.28", "010.62", "010.63", "010.64", "010.90", "020.16", "020.23", "020.24", "020.69", "020.84", "040.103"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: north-occupied-1950-06-30
+    family: north-occupied
+    land: "As on 28 June, with Gimpo and its airfield, a foothold on the south bank of the Han towards Sinsa-ri, the country north of the Han between Chuncheon and Seoul with Gapyeong, Deokso, Yangsu-ri and Joan-ri, a bridgehead south of the river there with Gyeongan-ri and Habeoncheon-ri, the Wonchang pass, Hongcheon, and the Daegwallyeong pass with the road to Hajinbu. Uljin stays northern, cut off from the rest. Yeongdeungpo, Noryangjin, Incheon, Gimnyangjang, Hoengseong, Wonju and Samcheok are southern."
+    years: "30 June and 1 July 1950"
+    stands: [{ from: "1950-06-30", to: "1950-07-01" }]
+    basis: "By towns and the Han, with no line. The airfield of Gimpo is northern by 29 June, a northern regiment crosses the Han towards Sinsa-ri on 30 June, and the stage takes Hongcheon on that day too. For Hongcheon the claims differ: the Encyclopedia of Korean Culture has it taken on 30 June, at 18.00, and the South Korean official history has the same day, while the official North Korean history has its troops past the town, north of Hoengseong, on 29 June already. The stage follows the first two. The battalion at the Wonchang pass goes back on 29 June. East of Seoul the northern 2nd Division comes by Gapyeong and crosses the Han near Deokso and Yangsu-ri. The South Korean official history gives 29 June for the crossing in some passages and 30 June in others, and has a bridgehead at Habeoncheon-ri and Gyeongan-ri at about 10.00 on 30 June, so the stage has the bridgehead from its first day. The same history has the division on the railway line at Gimnyangjang late on 1 July in one passage and in the town on 2 July in another: the stage follows the second and leaves the town southern. Inferred: the depth of the foothold and of the bridgehead, the country between Chuncheon and Seoul behind the crossing, and the road from Gangneung to Hajinbu, which the southern 8th Division leaves on 29 June. The attack on Yeongdeungpo opens on 1 July and the town holds until 3 July. Uljin is drawn as on 28 June: by the South Korean official history a southern regiment has the town back on 1 July from about 7.00 to about 10.00 only, too short a time to draw. The Encyclopedia of Korean Culture has it taken on that day, and the official North Korean history on 10 July."
+    claims: ["010.64", "010.67", "010.69", "010.82", "010.84", "010.86", "010.90", "010.91", "020.69", "020.73", "020.75", "020.80", "020.83", "020.85", "040.103"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: north-occupied-1950-07-05
+    family: north-occupied
+    land: "As on 30 June, with Yeongdeungpo, Noryangjin, Sinsa-ri, Siheung, Anyang, Incheon and Suwon, the road from Suwon to the ridge north of Osan, Gimnyangjang (now Yongin) with the road to it from the bridgehead of 30 June, Hoengseong, Wonju, and the east coast from Gangneung by Samcheok to Uljin. Pyeonghae, Yeonghae, Osan, Anseong, Pyeongtaek, Eumseong and Chungju are southern."
+    years: "5 July 1950"
+    stands: [{ from: "1950-07-05", to: "1950-07-05" }]
+    basis: "By towns, with no line. Yeongdeungpo falls on 3 July and the line on the Han is given up, Incheon is entered in the night of 3 July or taken on 4 July, Suwon falls on 4 July and Samcheok on 2 July. Wonju falls on 2 July by one account and about 5 July by the other. Northern infantry holds the ridge north of Osan from the afternoon of 5 July. Its tanks drive through Osan that day, but the infantry stays on the ridge, so the town is left to the next stage. For Anseong the South Korean official history differs with itself: in one chapter the northern 2nd Division moves through the town towards Jincheon on 5 July without contact, and in another it attacks and takes it on 6 July. The stage follows the second and leaves the town southern: an American battalion is posted there, and the Americans from Osan reach the town after dark on 5 July. For Gimnyangjang the day is disputed: 1 or 2 July in the South Korean official history, while the northern history has its units still coming near Yongin from the north on 3 July. By 5 July it is drawn as northern: the northern 2nd Division takes up its attack again that day, and Appleman has a northern regiment, with no division named, lose heavily on the Yongin road on or about 5 July. Inferred: Sinsa-ri, Siheung and Anyang, which lie behind the road to Suwon, the front from Suwon by Gimnyangjang to Wonju, and the coast between Gangneung, Samcheok and Uljin, which joins places the north holds. For Uljin the claims differ: the South Korean official history has it lost for good on 1 July, to troops landed from the sea, and the Encyclopedia of Korean Culture has the same day, while the official North Korean history has 10 July. The stage follows the first two. The southern regiment there falls back by Pyeonghae to Yeonghae on 2 and 3 July, and no claim has the north in Pyeonghae before 12 July."
+    claims: ["010.86", "010.90", "010.91", "020.80", "020.81", "020.82", "020.83", "020.85", "030.1", "030.17", "030.21", "030.22", "030.86", "040.103", "040.104", "040.105"]
+    reconstruction: true
+    sections: ["030"]
+  - id: north-occupied-1950-07-06
+    family: north-occupied
+    land: "As on 5 July, with Osan, Pyeongtaek and Anseong, the country north of Eumseong and Chungju with the village of Dongnak-ri, and Jecheon. Pyeonghae, Cheonan, Jincheon, Eumseong and Chungju are southern."
+    years: "6 and 7 July 1950"
+    stands: [{ from: "1950-07-06", to: "1950-07-07" }]
+    basis: "By towns, with no line. Pyeongtaek passes to the north on the morning of 6 July, and Osan lies on the road behind it. The northern history has its troops in the area of Eumseong, north of Chungju and south-east of Jecheon on 6 July, and Chungju is lost only on 8 July. Eumseong is in southern hands until 10 July. A northern regiment rests at Dongnak-ri when it is surprised, so the village is drawn as the tip of its road, though the southern regiment wins the fight there. The day of the surprise is disputed: 17.00 on 6 July in the South Korean official history, 7 July at the ministry for veterans, and 5 July in the definition of the Encyclopedia of Korean Culture, whose own account puts it at dawn after the night of 6 July. The stage follows the South Korean official history. For Anseong the South Korean official history differs with itself: the northern 2nd Division attacks and takes the town on 6 July in one chapter, and moves through it towards Jincheon on 5 July without contact in another. The stage follows the first, and by both accounts the north has come to the town by 6 July. On the east coast the southern regiment opens a command post at Pyeonghae again on 7 July, so the edge stays between that town and Uljin."
+    claims: ["030.21", "030.22", "030.24", "030.27", "030.35", "030.38", "030.43", "030.44", "030.46", "030.86", "040.103", "040.104"]
+    reconstruction: true
+    sections: ["030"]
+  - id: north-occupied-1950-07-08
+    family: north-occupied
+    land: "As on 6 July, with Cheonan, Jincheon and Chungju. Jeonui, the hills of Bonghwasan and Munansan south of Jincheon, Eumseong, Danyang and Pyeonghae are southern."
+    years: "8 July 1950"
+    stands: [{ from: "1950-07-08", to: "1950-07-08" }]
+    basis: "By towns, with no line. Cheonan and Chungju fall on 8 July. Jincheon is lost on 8 July by the South Korean official history and entered only on 11 July in Appleman: the stage takes the first, which the page of Jincheon follows. The southern line then runs over the hills south of the town. Northern troops reach Jeonui on 9 July, after this stage. On the east coast a southern battalion takes up positions in the hills north of Pyeonghae on 8 July."
+    claims: ["030.29", "030.31", "030.43", "030.44", "030.46", "030.48", "030.50", "030.65", "040.104"]
+    reconstruction: true
+    sections: ["030"]
+  - id: north-occupied-1950-07-10
+    family: north-occupied
+    land: "As on 8 July, with Jeonui, the hills of Bonghwasan and Munansan south of Jincheon, Eumseong and Danyang. Jochiwon, Cheongju, Gongju, Yesan, the pass of Ihwaryeong, Punggi and Pyeonghae are southern."
+    years: "10 and 11 July 1950"
+    stands: [{ from: "1950-07-10", to: "1950-07-11" }]
+    basis: "By towns, with no line. Northern troops are at Jeonui from 9 July, and the Americans leave the ridge beside it for the last time just before midnight on 10 July. The southern troops leave the hills south of Jincheon on 10 July, or on 11 July in Appleman, and are ordered back from Eumseong at 6.00 on 10 July, from which its loss is inferred. For Danyang the claims differ, 10 July or 14 July, and the stage takes the first. Jochiwon falls on 12 July and Cheongju on 13 July. The land west of Cheonan is inferred to be southern: the northern 6th Division turns that way only on 11 July. On the east coast the north enters Pyeonghae on 12 or 13 July, after this stage."
+    claims: ["030.43", "030.46", "030.54", "030.64", "030.65", "030.76", "030.78", "040.105", "050.2"]
+    reconstruction: true
+    sections: ["030"]
+  - id: north-occupied-1950-07-14
+    family: north-occupied
+    land: "As on 10 July, with Jochiwon, Cheongju, Yesan and the whole country north of the Geum, Gongju and the south bank there as far as Samyo, Goesan, Yeonpung at the foot of the passes, and the east coast from Uljin by Pyeonghae to Yeonghae. Daepyeong-ri south of the Geum, Nonsan, Gunsan, Boeun, the passes of Ihwaryeong and Joryeong, Punggi and Yeongdeok are southern."
+    years: "14 July 1950"
+    stands: [{ from: "1950-07-14", to: "1950-07-14" }]
+    basis: "By rivers and towns, with no line. Jochiwon falls on 12 July and Cheongju on 13 July, and the northern 6th Division leaves Yesan on 13 July to cross the lower Geum. The northern 4th Division crosses near Gongju on the morning of 14 July, overruns the guns at Samyo in the afternoon and holds Gongju by 22.00. Northern troops gather at Yeonpung by 13 July. On the east coast the north enters Pyeonghae on 12 July by one account and about 13 July by the other. The southern regiment leaves Yeonghae on 13 July for new positions north of Yeongdeok, and Appleman has southern troops withdraw on 14 July and blow up the road between the two towns. Yeongdeok falls on 17 July, or in the night of 16 July by the other account. Inferred: Goesan, on the way to Yeonpung and Hwaryeongjang, and Yeonghae, whose loss follows from the withdrawal: no claim gives the day the north enters it."
+    claims: ["030.54", "030.64", "030.78", "030.79", "040.4", "040.6", "040.8", "040.10", "040.11", "040.38", "040.39", "040.47", "040.58", "040.103", "040.105", "040.106"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: north-occupied-1950-07-17
+    family: north-occupied
+    land: "As on 14 July, with Daepyeong-ri, Duman-ri and Nonsan and the land south of the Geum towards the Gapcheon, the passes of Ihwaryeong and Joryeong and Mungyeong, the mountains north of the Gallyeong pass, and Yeongdeok. Yuseong, Daejeon, Gunsan, Boeun, Hwaryeongjang, Hamchang and Ganggu are southern."
+    years: "17 and 18 July 1950"
+    stands: [{ from: "1950-07-17", to: "1950-07-18" }]
+    basis: "By rivers and towns, with no line. Northern troops are in Nonsan on 15 July, cross at Daepyeong-ri in the night to 16 July and block the road at Duman-ri that day. Joryeong is taken before the attack of 16 July, and Mungyeong is lost on 16 July; the 6th Division falls back south of it. The loss of Ihwaryeong is inferred from this. The north takes Yeongdeok on 17 July, or on the night of 16 July; the southern division has it back for a time on 17 or 18 July and loses it again on 19 July. Because the town goes back and forth, it is drawn as northern from its first loss until 2 August. The southern regiment stands 4 km north of the town on 16 July, before the attack, so the coast road down to it goes with the town. The mountains north of the Gallyeong pass are inferred from the northern 15th Division's march over it; the ambush ground at Sanggok-ri and Donggwan-ri stays southern. The northern history's claim of troops north of Hamchang by 18 July is not followed."
+    claims: ["040.10", "040.11", "040.13", "040.41", "040.42", "040.43", "040.45", "040.47", "040.50", "040.51", "040.58", "040.59", "040.60", "040.61", "040.68", "040.75", "040.80", "040.106"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: north-occupied-1950-07-19
+    family: north-occupied
+    land: "As on 17 July, with Yuseong and the land up to the west bank of the Gapcheon, from the Seoul road to the Nonsan road. Daejeon with its airfield, Geumsan, Okcheon and Gunsan are southern."
+    years: "19 July 1950"
+    stands: [{ from: "1950-07-19", to: "1950-07-19" }]
+    basis: "By places round Daejeon at the end of the day. The northern 3rd Division comes by Yuseong and the 4th mostly by Nonsan; the Americans leave Yuseong in the evening for their line behind the Gapcheon, and hold at the bridge on the Nonsan road. The northern troops who go round to the roads south and east of the city that night are for routes, not ground held. Yeongdeok is taken again on this day."
+    claims: ["040.60", "040.75", "040.78", "040.79", "040.80", "040.81"]
+    reconstruction: true
+    sections: ["040"]
+  - id: north-occupied-1950-07-20
+    family: north-occupied
+    land: "As on 19 July, with Daejeon and its airfield, the first miles of the roads from there to Geumsan and Okcheon, and the west coast with Gunsan and Jeonju. Okcheon, Geumsan, Gwangju, Yeongdong and Boeun are southern."
+    years: "20 July 1950"
+    stands: [{ from: "1950-07-20", to: "1950-07-20" }]
+    basis: "By towns, with no line. Daejeon falls on 20 July, at noon by the northern history, while the last American column leaves after 18.00. Northern troops hold the roads to Geumsan and Okcheon behind it, and the 21st Infantry stands near Okcheon until 21 July. No source gives the day for Gunsan or Jeonju. Inferred from the claims: Gunsan falls about the time of the attack on Daejeon, and the northern 6th Division leaves Jeonju on or about 20 July, so both are drawn from this day."
+    claims: ["030.75", "030.79", "030.80", "030.81", "040.82", "040.85", "040.92", "040.93", "040.95", "040.98", "040.99"]
+    reconstruction: true
+    sections: ["040"]
+  - id: north-occupied-1950-07-21
+    family: north-occupied
+    land: "As on 20 July, with Okcheon, and Punggi and Yeongju. Yeongdong, Geumsan, Gwangju, Boeun, Hwaryeongjang, Sangju and Andong are southern."
+    years: "21 and 22 July 1950"
+    stands: [{ from: "1950-07-21", to: "1950-07-22" }]
+    basis: "By towns, with no line. The Americans leave Okcheon shortly after 11.00 on 21 July, from which its loss is inferred. The day of Yeongju is disputed: in Appleman the two divisions fight between Yeongju and Andong from 21 July, which puts the front south of the town, the northern history has it taken on 24 July, and the South Korean official history has the southern division delay the north round Punggi and Yeongju until 24 July. The stage follows Appleman, and Punggi, north-west of it, goes with it. For Gwangju one account has 22 July and the other has the northern division there on 23 July: the next stage takes it."
+    claims: ["030.81", "040.98", "050.1", "050.2", "050.3", "050.27"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  - id: north-occupied-1950-07-23
+    family: north-occupied
+    land: "As on 21 July, with Gwangju and the land between it and Jeonju, Geumsan, Boeun, and the road from Okcheon to just north-west of Yeongdong. Yeongdong, Sangyong-ri, Hwanggan, Mokpo, Boseong, Suncheon, Yeosu, Hwaryeongjang, Sangju and Andong are southern."
+    years: "23 and 24 July 1950"
+    stands: [{ from: "1950-07-23", to: "1950-07-24" }]
+    basis: "By towns, with no line. The northern 6th Division is in Gwangju by 23 July and its regiments part there. The northern 4th Division starts south from Daejeon on the Geumsan road on 23 July, from which Geumsan is inferred. An American patrol meets a northern column near Boeun in the night of 23 July, and the American line stands at Sangyong-ri south of it, from which Boeun is inferred. The northern 3rd Division attacks the Americans before Yeongdong from 23 July."
+    claims: ["030.81", "050.3", "050.30", "050.34", "050.38", "050.40", "050.41", "060.21"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  - id: north-occupied-1950-07-26
+    family: north-occupied
+    land: "As on 23 July, with Yeongdong, Sangyong-ri and the road from Boeun to the hills north of Hwanggan, Hwaryeongjang and the road from there to ten miles west of Sangju, the divide of Mungyeong to the hills above Hamchang, and the whole southwest with Mokpo, Boseong, Suncheon, Yeosu and Hadong. No Gun Ri, Hwanggan, Sangju, Hamchang, Andong, Anui, Geochang and Jinju are southern."
+    years: "26 and 27 July 1950"
+    stands: [{ from: "1950-07-26", to: "1950-07-27" }]
+    basis: "By towns, with no line. Northern troops are in Yeongdong by 20.00 on 25 July, and that night the Americans on the Boeun road draw back to high ground near Hwanggan. The northern 6th Division gathers at Suncheon about 25 July. For Hadong the claims differ: by Appleman northern troops attack its militia and take it in the night of 25 July, while the No Gun Ri Review has the American 19th Infantry take the road junction there on 25 July and leave it the next morning. The stage follows Appleman, and its start on 26 July fits both accounts. Mokpo, Boseong and Yeosu are inferred: the regiments leave Gwangju for them on 23 July and meet again at Suncheon. Hwaryeongjang is inferred: the fight there ends on 24 July, with the order to hand the sector to the Americans, or on 25 July by the other account. The American line is ten miles west of Sangju on 26 July in Appleman, which the stage follows; the regiment's history has its western battalion some nineteen miles west on 25 July. The divide of Mungyeong is wholly northern by 27 July; for 26 July this is inferred. Anui is fought over until midnight on 27 July, and the next stage takes it."
+    claims: ["030.81", "030.82", "040.44", "040.45", "040.56", "050.17", "050.18", "050.34", "050.42", "050.45", "050.58", "060.1", "060.3", "060.22", "060.23"]
+    reconstruction: true
+    sections: ["040", "050", "060"]
+  - id: north-occupied-1950-07-29
+    family: north-occupied
+    land: "As on 26 July, with Anui and Geochang, No Gun Ri and Hwanggan, the road to eight miles west of Sangju, the country between Yeongju and the north of Andong, Chirye with the road to it from Yeongdong by Muju, and the road from Hadong through Hoengcheon to about six miles south-west of Jinju. Jinju, Sanje-ri, Hapcheon, Gimcheon, Sangju, Hamchang and Andong are southern."
+    years: "29 July 1950"
+    stands: [{ from: "1950-07-29", to: "1950-07-29" }]
+    basis: "By towns, with no line. The Americans fall back from Geochang to Sanje-ri on 29 July. Anui is inferred: the northern division closes on it on 27 July and stands on the road from there to Geochang on 28 July. The 7th Cavalry leaves No Gun Ri on the morning of 29 July and the withdrawal from Hwanggan begins that day, from which the loss of both is inferred. The 24th Infantry stands eight miles west of Sangju that morning. The northern history has its troops north of Andong on 29 July. A northern column comes up to the American post six miles south-west of Jinju before noon. The northern 7th Regiment, which went out from Yeongdong on the Muju road, begins to arrive at Chirye on 29 July by Appleman, and cuts off an American patrol there. An American force enters the town again on 30 July, with the north on the hills round it, and is shelled out on 31 July: the town is drawn as northern from 29 July. Inferred: the road by Muju behind it."
+    claims: ["050.3", "050.21", "050.45", "050.58", "050.66", "060.6", "060.11", "060.14", "060.22", "060.25", "060.27", "060.28", "060.29", "060.33"]
+    reconstruction: true
+    sections: ["050", "060"]
+  - id: north-occupied-1950-08-04
+    family: north-occupied
+    land: "All the land south of the 38th parallel outside the rectangle round Busan: the ground of 29 July, Chirye with it, and Jinju, Hapcheon, Gimcheon, Hamchang, Sangju and Andong. Its edge runs from the south coast between Jinju and Masan north to the Nam and the Nakdong, up the west bank of the Nakdong past Waegwan, and from the mountains above Waegwan east to the coast just north of Yeongdeok. Masan, the Notch, Daegu, the east bank at Waegwan, Yeongdeok, Pohang and Busan are southern."
+    years: "from 4 August 1950"
+    stands: [{ from: "1950-08-04" }]
+    basis: "The histories describe the line of 4 August: a rectangle about 100 miles by 50, or 90 by 60 in the Marine history, with the Nakdong on the west, Masan at the south-west corner, mountains above Waegwan on the north and Yeongdeok at the north-east corner. Jinju falls on 31 July, Andong on 1 August, Gimcheon and Sangju on 2 August, Hapcheon on 3 August. The Americans who had entered Chirye again leave it on 31 July. The bridge at Waegwan is blown at nightfall on 3 August, and the Americans and southerners are over the river by 4 August. The southern 3rd Division retakes Yeongdeok on 2 August by Appleman, and another account has the north take it about 3 August: the stage follows the first, with the town at the corner of the line. Inferred: Hamchang, which lies behind the line, and the edge between the places named. The battles for the line after 4 August belong to the next story, so this stage stays as it is to the end."
+    claims: ["040.23", "040.71", "050.6", "050.23", "050.45", "050.66", "060.29", "060.38", "060.43", "060.44", "060.48", "060.54", "060.55", "060.64"]
+    reconstruction: true
+    sections: ["040", "060"]
+notes: "Northern-held ground south of the parallel is one family, drawn as one zone a stage: each stage is the whole ground on its days, so no page needs two. It has the red of North Korea with a hatch, so a reader tells the taken land from the north's own, and the 38th parallel stays to be seen on every page. South Korea is one zone for the whole story: the stage on top cuts it, and the task stage-zones makes the cuts. The Americans hold ground beside the southern army, with no border between the two, so they have a family for routes, markers and cards, and no zone. The same is true of the civilians. The British cruiser off Yeongdeok gets no family: a marker names the ships. The stages have gaps, on days when no page opens: a place lost in a gap is in the next stage. A page takes the stage that stands on its first day. Four cases need a choice. On 28 June two stages stand: the bridges over the Han and the night at Miari take the one of 27 June, and the fall of Seoul and the killings the one of 28 June. The last phase of Chuncheon, 27 to 30 June, takes the one of 27 June, the day it opens: Chuncheon and Hongcheon are still southern there, and both fall within the phase. The west coast, 11 to 25 July, takes the one of 10 July, or the one of 23 July if the page is to show Gunsan, Jeonju and Gwangju taken. The last page, 2 to 4 August, takes the one of 4 August: no stage stands on 2 August, while the divisions are still crossing. The box reaches east to Tokyo, which section 020 marks, west past Ongjin, south past Jeju and north to the Tumen. No shared zone covers this land in these years, and no other story shows the two Koreas. The United States keeps the blue it has in texas-revolution and the stories of the First World War. The story counts nothing page by page, so there is no tally."
+read:
+  "010": "e8aad376e9dd67a90c1b305af619fbe17bb4f3821643d9431705b83cf7fe7607"
+  "020": "beae7d425d35fefac049ac2d815b238ee1105c215579b4554ce9425f3f31655c"
+  "030": "9cabbe4dd7590a88a80e140e39db53180f5680b9f3a10ebccda152e293f79804"
+  "040": "a54d0a4bb24ac8f43d57307bd9146e2d728ac6ade9166c98276a8575c52fff7f"
+  "050": "9d2de529e479e4b8d6a321ab83d19c39c65811eac719b4c1192793007c78a340"
+  "060": "5ce712759f36071f5f8cff5b8a896e135426841cc3b276e268f3f698a0cb7155"

@@ -1,0 +1,35 @@
+# Written by content/korea-invasion-1950/.plans/osan-1950.mjs. Change it there and run it again.
+title: "Round the Ridge"
+date: "5 July 1950"
+when: 1950-07-05
+zones: []
+routes: []
+sources:
+  - "Appleman, South to the Naktong, North to the Yalu, chapter 6, \"American Ground Forces Enter the Battle\", https://www.koreanwaronline.com/history/Appleman/Chapter6.htm"
+  - "South Korean Institute for Military History, 6·25 War History, volume 3 (2006), chapter 5, https://web.archive.org/web/20240625120328/https://www.imhc.mil.kr/user/imhc/upload/pblictn/PBLICTNEBOOK_201401080329167360.pdf"
+bbox: [127.02707, 37.1651, 127.08119, 37.20581]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[127.01579, 37.24018], [127.02932, 37.21847], [127.03609, 37.20762], [127.04105, 37.19907], [127.04793, 37.19133], [127.053, 37.185], [127.05582, 37.17686], [127.05841, 37.16844], [127.06202, 37.15786], [127.06518, 37.14881], [127.06597, 37.14429], [127.06631, 37.13705], [127.06653, 37.11263]], width: 45, id: road, name: The main road from Suwon to Osan}
+    - {side: neutral, path: [[127.01128, 37.24018], [127.02481, 37.21847], [127.03214, 37.20897], [127.03947, 37.20174], [127.05187, 37.19676], [127.06315, 37.19178], [127.06901, 37.18545], [127.06969, 37.17867], [127.06935, 37.16872], [127.06901, 37.15605], [127.06879, 37.1461], [127.06991, 37.13705], [127.07104, 37.11263]], width: 22, id: railway, name: The railway}
+  units:
+    - {side: usa, type: infantry, at: [127.05571, 37.18192], width: 260, depth: 160, facing: 270, id: b-company-west, name: 'The platoon of B Company from the knob, drawn back east of the road'}
+    - {side: usa, type: infantry, at: [127.05717, 37.185], width: 480, depth: 180, facing: 0, id: b-company, name: 'The rest of B Company, east of the road'}
+    - {side: usa, type: infantry, at: [127.06405, 37.185], width: 480, depth: 180, facing: 0, id: c-company, name: 'Two platoons of C Company, as far as the railway'}
+    - {side: usa, type: infantry, at: [127.06732, 37.18111], width: 420, depth: 180, facing: 90, id: c-company-flank, name: 'The third platoon of C Company, bent back along the railway'}
+    - {side: usa, type: artillery, at: [127.05875, 37.18138], width: 240, depth: 180, facing: 0, id: mortars, name: 'The American mortars, behind the ridge'}
+    - {side: usa, type: artillery, at: [127.05514, 37.16844], width: 400, depth: 200, facing: 0, id: battery, name: Four howitzers under Miller O. Perry, count: 4}
+    - {side: north-korea, type: infantry, at: [127.04184, 37.1983], width: 260, depth: 1000, facing: 150, id: main-column, name: 'The 16th and 18th Regiments of the 4th Division under Lee Kwon-mu, in lorries and on foot, halted on the road'}
+    - {side: north-korea, type: armour, at: [127.05108, 37.18799], width: 200, depth: 180, facing: 150, id: three-tanks, name: Three northern tanks from the head of the column}
+    - {side: north-korea, type: infantry, at: [127.04229, 37.18527], width: 520, depth: 200, facing: 90, id: west-wing, name: 'Northern infantry on the high hill west of the road, part of about 1,000 men'}
+    - {side: north-korea, type: infantry, at: [127.0733, 37.18455], width: 700, depth: 200, facing: 270, id: east-wing, name: 'Northern infantry round the American right, part of about 1,000 men'}
+  arrows:
+    - {side: usa, path: [[127.05672, 37.18618], [127.053, 37.19007], [127.04804, 37.19305]], width: 70, id: mortars, name: Mortars and machine guns stop the column at about 11.45, style: fire}
+    - {side: north-korea, path: [[127.04669, 37.19224], [127.04973, 37.18943]], width: 70, id: three-tanks, name: The three tanks come closer to the ridge}
+    - {side: north-korea, path: [[127.04669, 37.1945], [127.05695, 37.19133], [127.06653, 37.19088], [127.07239, 37.18799]], width: 90, id: east-wing, name: Infantry climbs east of the road and goes round the American right}
+    - {side: north-korea, path: [[127.03969, 37.19405], [127.03665, 37.19088], [127.04082, 37.18744]], width: 90, id: west-wing, name: Infantry goes round west of the road}
+    - {side: usa, path: [[127.04973, 37.185], [127.0512, 37.18265], [127.05447, 37.18192]], width: 60, id: b-company-west, name: The platoon on the knob is drawn back at about 12.30, style: dashed}
+  clashes:
+    - {at: [127.04635, 37.19323], size: 200}
+markers: [osan-ridge-surrounded-smith, osan-ridge-surrounded-perry, osan-ridge-surrounded-lee-kwon-mu]

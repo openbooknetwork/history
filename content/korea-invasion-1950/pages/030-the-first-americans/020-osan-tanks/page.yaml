@@ -1,0 +1,33 @@
+# Written by content/korea-invasion-1950/.plans/osan-1950.mjs. Change it there and run it again.
+title: "Tanks on the Road"
+date: "5 July 1950"
+when: 1950-07-05
+zones: []
+routes: []
+sources:
+  - "Appleman, South to the Naktong, North to the Yalu, chapter 6, \"American Ground Forces Enter the Battle\", https://www.koreanwaronline.com/history/Appleman/Chapter6.htm"
+  - "Garrett, Task Force Smith: The Lesson Never Learned, School of Advanced Military Studies, https://archive.org/download/DTIC_ADA381834/DTIC_ADA381834_djvu.txt"
+  - "South Korean Institute for Military History, 6·25 War History, volume 3 (2006), chapter 5, https://web.archive.org/web/20240625120328/https://www.imhc.mil.kr/user/imhc/upload/pblictn/PBLICTNEBOOK_201401080329167360.pdf"
+bbox: [127.02707, 37.15605, 127.07893, 37.20762]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[127.01579, 37.24018], [127.02932, 37.21847], [127.03609, 37.20762], [127.04105, 37.19907], [127.04793, 37.19133], [127.053, 37.185], [127.05582, 37.17686], [127.05841, 37.16844], [127.06202, 37.15786], [127.06518, 37.14881], [127.06597, 37.14429], [127.06631, 37.13705], [127.06653, 37.11263]], width: 45, id: road, name: The main road from Suwon to Osan}
+    - {side: neutral, path: [[127.01128, 37.24018], [127.02481, 37.21847], [127.03214, 37.20897], [127.03947, 37.20174], [127.05187, 37.19676], [127.06315, 37.19178], [127.06901, 37.18545], [127.06969, 37.17867], [127.06935, 37.16872], [127.06901, 37.15605], [127.06879, 37.1461], [127.06991, 37.13705], [127.07104, 37.11263]], width: 22, id: railway, name: The railway}
+  units:
+    - {side: usa, type: infantry, at: [127.04973, 37.185], width: 300, depth: 180, facing: 0, id: b-company-west, name: 'One platoon of B Company, on the knob west of the road'}
+    - {side: usa, type: infantry, at: [127.05717, 37.185], width: 480, depth: 180, facing: 0, id: b-company, name: 'The rest of B Company, east of the road'}
+    - {side: usa, type: infantry, at: [127.06405, 37.185], width: 480, depth: 180, facing: 0, id: c-company, name: 'Two platoons of C Company, as far as the railway'}
+    - {side: usa, type: infantry, at: [127.06732, 37.18111], width: 420, depth: 180, facing: 90, id: c-company-flank, name: 'The third platoon of C Company, bent back along the railway'}
+    - {side: usa, type: artillery, at: [127.05875, 37.18138], width: 240, depth: 180, facing: 0, id: mortars, name: 'The American mortars, behind the ridge'}
+    - {side: usa, type: artillery, at: [127.05514, 37.16844], width: 400, depth: 200, facing: 0, id: battery, name: Four howitzers under Miller O. Perry, count: 4}
+    - {side: usa, type: artillery, at: [127.05368, 37.17668], width: 200, depth: 180, facing: 0, id: forward-gun, name: One howitzer with the only six shells made to pierce armour, count: 1}
+    - {side: north-korea, type: armour, at: [127.0614, 37.15967], width: 260, depth: 480, facing: 165, id: tank-column, name: 'The northern tanks, 33 at the start, past the guns and on the way to Osan'}
+  arrows:
+    - {side: usa, path: [[127.05266, 37.16962], [127.04342, 37.17686], [127.03969, 37.18681], [127.03947, 37.19812]], width: 110, id: battery, name: 'The howitzers open fire at 8.16, at about 3.5 km', style: fire}
+    - {side: north-korea, path: [[127.03609, 37.20716], [127.04105, 37.19907], [127.04793, 37.19133], [127.053, 37.185], [127.05582, 37.17686], [127.05841, 37.16844], [127.06044, 37.16247]], width: 100, id: tank-column, name: 'The tanks keep to the road, through the infantry and past the guns'}
+    - {side: usa, path: [[127.05379, 37.17767], [127.05345, 37.18265]], width: 60, id: forward-gun, name: The forward gun fires at the tanks in the pass, style: fire}
+  clashes:
+    - {at: [127.05368, 37.18328], size: 200}
+    - {at: [127.05796, 37.17089], size: 200}
+markers: [osan-tanks-smith, osan-tanks-perry, osan-tanks-forward-gun]

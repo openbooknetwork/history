@@ -1,0 +1,37 @@
+# Written by content/korea-invasion-1950/.plans/osan-1950.mjs. Change it there and run it again.
+title: "Off the Ridge"
+date: "5 July 1950"
+when: 1950-07-05
+zones: []
+routes: []
+sources:
+  - "Appleman, South to the Naktong, North to the Yalu, chapter 6, \"American Ground Forces Enter the Battle\", https://www.koreanwaronline.com/history/Appleman/Chapter6.htm"
+  - "Garrett, Task Force Smith: The Lesson Never Learned, School of Advanced Military Studies, https://archive.org/download/DTIC_ADA381834/DTIC_ADA381834_djvu.txt"
+  - "South Korean Institute for Military History, 6·25 War History, volume 3 (2006), chapter 5, https://web.archive.org/web/20240625120328/https://www.imhc.mil.kr/user/imhc/upload/pblictn/PBLICTNEBOOK_201401080329167360.pdf"
+  - "Wiersema, No More Bad Force Myths: A Tactical Study of Regimental Combat in Korea, School of Advanced Military Studies, https://archive.org/download/DTIC_ADA340611/DTIC_ADA340611_djvu.txt"
+  - "Longabaugh, Task Force Smith and the 24th Infantry Division in Korea, July 1950, School of Advanced Military Studies, https://archive.org/download/DTIC_ADA612249/DTIC_ADA612249_djvu.txt"
+  - "Research Institute of History, Academy of Sciences of the DPRK, History of the Just Fatherland Liberation War of the Korean People (Pyongyang: Foreign Languages Publishing House, 1981), https://archive.org/download/HistoryOfTheJustFatherlandLiberationWarOfHteKoreanPeople/KoreanWar_djvu.txt"
+bbox: [127.02707, 37.13163, 127.09472, 37.2049]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[127.01579, 37.24018], [127.02932, 37.21847], [127.03609, 37.20762], [127.04105, 37.19907], [127.04793, 37.19133], [127.053, 37.185], [127.05582, 37.17686], [127.05841, 37.16844], [127.06202, 37.15786], [127.06518, 37.14881], [127.06597, 37.14429], [127.06631, 37.13705], [127.06653, 37.11263]], width: 45, id: road, name: The main road from Suwon to Osan}
+    - {side: neutral, path: [[127.01128, 37.24018], [127.02481, 37.21847], [127.03214, 37.20897], [127.03947, 37.20174], [127.05187, 37.19676], [127.06315, 37.19178], [127.06901, 37.18545], [127.06969, 37.17867], [127.06935, 37.16872], [127.06901, 37.15605], [127.06879, 37.1461], [127.06991, 37.13705], [127.07104, 37.11263]], width: 22, id: railway, name: The railway}
+  units:
+    - {side: usa, type: infantry, at: [127.06428, 37.17414], width: 400, depth: 200, facing: 180, id: b-company, name: 'B Company, the last to leave'}
+    - {side: usa, type: infantry, at: [127.06428, 37.17007], width: 300, depth: 200, facing: 180, id: b-company-west, name: The platoon of B Company from the knob}
+    - {side: usa, type: infantry, at: [127.06428, 37.16374], width: 300, depth: 200, facing: 180, id: c-company-flank, name: The third platoon of C Company}
+    - {side: usa, type: infantry, at: [127.06461, 37.15967], width: 400, depth: 200, facing: 180, id: c-company, name: 'C Company, the first to leave'}
+    - {side: usa, type: artillery, at: [127.05514, 37.16844], width: 400, depth: 200, facing: 0, id: battery, name: Four howitzers under Miller O. Perry, count: 4}
+    - {side: north-korea, type: infantry, at: [127.04184, 37.1983], width: 260, depth: 1000, facing: 150, id: main-column, name: 'The 16th and 18th Regiments of the 4th Division under Lee Kwon-mu, in lorries and on foot, halted on the road'}
+    - {side: north-korea, type: infantry, at: [127.06258, 37.185], width: 900, depth: 200, facing: 180, id: east-wing, name: Northern infantry on the empty ridge}
+    - {side: north-korea, type: infantry, at: [127.04939, 37.185], width: 480, depth: 200, facing: 180, id: west-wing, name: Northern infantry on the ridge west of the road}
+    - {side: north-korea, type: armour, at: [127.06631, 37.13615], width: 260, depth: 220, facing: 0, id: tank-column, name: 'Three northern tanks, halted at the southern edge of Osan'}
+  arrows:
+    - {side: usa, path: [[127.06484, 37.18346], [127.06755, 37.17957], [127.06788, 37.17053], [127.06777, 37.16329], [127.06698, 37.16057]], width: 80, id: c-company, name: 'C Company leaves first, along the railway', style: dashed}
+    - {side: usa, path: [[127.05807, 37.18346], [127.06258, 37.18048], [127.06428, 37.17559]], width: 80, id: b-company, name: B Company leaves last, style: dashed}
+    - {side: usa, path: [[127.05604, 37.16691], [127.06179, 37.15786], [127.06473, 37.14881], [127.06614, 37.13769]], width: 80, id: battery, name: The gunners leave with Smith and Perry and meet three tanks, style: dashed}
+    - {side: usa, path: [[127.06574, 37.14927], [127.07442, 37.15108], [127.08344, 37.14836], [127.09246, 37.14248]], width: 80, id: battery, name: They turn back and drive east to Anseong with about 100 of the infantry, style: dashed}
+    - {side: north-korea, path: [[127.07499, 37.18229], [127.0733, 37.18681], [127.06845, 37.18527]], width: 80, id: east-wing, name: Northern infantry takes the empty ridge}
+    - {side: north-korea, path: [[127.04003, 37.1859], [127.04285, 37.18618], [127.04601, 37.18518]], width: 80, id: west-wing, name: Northern infantry comes onto the ridge}
+markers: [osan-withdrawal-perry, osan]

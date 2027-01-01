@@ -1,0 +1,19 @@
+lnglat: [127.28, 36.462]
+name: "Battle of the Geum River"
+date: "14–16 July 1950"
+result: "Northern victory"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter10.htm
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+images: [geum-american-infantry-1950]
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+  - name: "United States"
+    color: usa
+    commanders: ["William Dean"]
+    strength: "3,401 in the 19th Infantry and the units beside it*"
+    casualties: "650 in the 19th Infantry and the units beside it on 16 July; 136 missing from the guns at Samyo on 14 July*"

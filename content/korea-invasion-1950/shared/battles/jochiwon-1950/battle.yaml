@@ -1,0 +1,20 @@
+lnglat: [127.225, 36.665]
+name: "Battle of Jochiwon"
+date: "10 – 12 July 1950"
+result: "Northern victory: the Americans fall back over the Geum"
+source: https://en.wikipedia.org/wiki/Battle_of_Chochiwon
+default_language: en
+images: [mortar-jochiwon-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Richard W. Stephens", "Carl C. Jensen", "Charles B. Smith"]
+    strength: "About 500 men at Jeonui and 667 in the 3rd Battalion*"
+    casualties: "Nearly 60 per cent of the 3rd Battalion*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+    strength: "The 4th and 3rd Divisions, with tanks*"

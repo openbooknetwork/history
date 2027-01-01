@@ -1,0 +1,116 @@
+- id: the-geum-line
+  title: "The Line on the Geum"
+  date: "14–16 July 1950"
+  when: "1950-07-14"
+  until: "1950-07-16"
+  tells: "The northern 4th Division crosses the Geum below Gongju and overruns a battalion of American guns. Two days
+    later the 3rd Division crosses at Daepyeong-ri and blocks the road behind the 19th Infantry, which loses, with the
+    units beside it, 650 of 3,401 men. On a hill by the blocked road northern soldiers kill the wounded Americans who can
+    be carried no farther and the chaplain who stayed with them. The southern army now stands under MacArthur's
+    United Nations command, with General Walker in charge in Korea."
+  markers: [gongju-crossing, samyo-guns, daepyeong-ri, geum-rail-bridge, hill-of-the-wounded, daejeon-behind-the-geum]
+  battles: [{ id: geum-river-1950, phases: false }]
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.19"]
+
+- id: under-northern-rule
+  title: "Under Northern Rule"
+  date: "14 July – September 1950"
+  when: "1950-07-14"
+  until: "1950-09"
+  tells: "A northern decree of 14 July orders people's committees for the occupied towns and villages, and they rule
+    until September. People's courts condemn opponents, men and boys are forced into the northern army, and people
+    repair roads and bridges under American bombs. Tens of thousands of southerners are taken north. In a line: B-29s
+    bomb the railway yard at Yongsan in Seoul on 16 July."
+  markers: [occupied-seoul, yongsan-yard]
+  battles: []
+  rests_on: ["040.20", "040.21", "040.22", "040.23", "040.24", "040.25", "040.26", "040.27", "040.28", "040.29", "040.30", "040.32", "040.33", "040.34"]
+
+- id: the-passes-of-mungyeong
+  title: "The Passes of Mungyeong"
+  date: "14–27 July 1950"
+  when: "1950-07-14"
+  until: "1950-07-27"
+  tells: "The southern 6th Division holds the passes of Ihwaryeong and Joryeong, on the main road over the mountains to
+    Sangju. In the fog of 14 July it throws back a regiment of the northern 1st Division, and on 16 July a full attack
+    breaks its line. It falls back slowly south of Mungyeong, and by 27 July the whole divide is lost. By the accounts
+    of prisoners the struggle costs the northern division 5,000 men."
+  markers: [ihwaryeong, joryeong, yeonpung, mungyeong, hamchang-road]
+  battles: [{ id: mungyeong-1950, phases: false }]
+  rests_on: ["040.35", "040.36", "040.37", "040.38", "040.39", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46"]
+
+- id: the-ambushes-at-hwaryeongjang
+  title: "The Ambushes at Hwaryeongjang"
+  date: "17–25 July 1950"
+  when: "1950-07-17"
+  until: "1950-07-25"
+  tells: "On the mountain road to Sangju the southern 17th Regiment learns that northern troops are coming. It
+    ambushes one regiment of the northern 15th Division at Sanggok-ri and a second at Donggwan-ri. From 22 July the
+    southern 1st Division joins and drives the northern division back. The sources end the battle on 24 or 25 July."
+  markers: [hwaryeongjang, sanggok-ri, donggwan-ri, gallyeong-pass, road-to-sangju]
+  battles: [{ id: hwaryeongjang-1950, phases: false }]
+  rests_on: ["040.47", "040.48", "040.50", "040.51", "040.52", "040.53", "040.55", "040.56", "040.57"]
+
+- id: the-coast-road-at-yeongdeok
+  title: "The Coast Road at Yeongdeok"
+  date: "17 July – 2 August 1950"
+  when: "1950-07-17"
+  until: "1950-08-02"
+  tells: "On the east coast the northern 5th Division takes Yeongdeok, and the southern 3rd Division takes it back,
+    again and again, until 2 August. The road runs between mountains and sea, in range of American warships. By the
+    accounts of prisoners the guns on ship and shore cost the northern division 800 men on 24 July alone."
+  markers: [yeongdeok-front, hill-181, ganggu, warships-off-yeongdeok, yeonil-airfield]
+  battles: [{ id: yeongdeok-1950, phases: false }]
+  rests_on: ["040.58", "040.59", "040.60", "040.61", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.105", "040.106"]
+
+- id: one-more-day-at-daejeon
+  title: "One More Day at Daejeon"
+  date: "18 July 1950"
+  when: "1950-07-18"
+  tells: "General Dean means to leave Daejeon, but Walker asks him to hold it a day longer, so that the 1st Cavalry
+    Division can come up from the coast. The 34th Infantry stands west of the city, behind the
+    Gapcheon, with the 21st Infantry on the road behind it near Okcheon. The scouts who watched the road to the south
+    at Geumsan are called into the city."
+  markers: [daejeon-city, yuseong, daejeon-airstrip, gapcheon-bridge, okcheon-position, geumsan-road]
+  battles: [{ id: daejeon-1950, phases: true }]
+  rests_on: ["040.2", "040.3", "040.73", "040.74", "040.75", "040.76", "040.77"]
+
+- id: daejeon-the-first-day
+  title: "Daejeon: The First Day"
+  date: "19 July 1950"
+  when: "1950-07-19"
+  tells: "Two northern divisions close on Daejeon. One comes by Yuseong on the Seoul road, and most of the other by
+    Nonsan and the road from the southwest. The Americans lose Yuseong but keep the line behind the Gapcheon, with a gap
+    of a mile between two battalions. Northern guns shell the airfield from just before noon, and after dark the
+    command post and the American guns move into the city and to its south edge. In the night northern infantry goes
+    round to the roads south and east of the city. A patrol runs into a block on the Geumsan road, and Dean does not
+    hear of it."
+  phase_of: daejeon-1950
+  markers: []
+  battles: []
+
+- id: daejeon-tanks-in-the-city
+  title: "Daejeon: Tanks in the City"
+  date: "20 July 1950"
+  when: "1950-07-20"
+  tells: "About 3.00 northern tanks and infantry attack down the Seoul road and break the battalion there. It and the
+    battalion on the Nonsan road go off into the hills south of the city. From daybreak tanks drive into Daejeon singly
+    or in small groups. The Americans destroy 10 of them that day, 8 with a new rocket launcher, and Dean himself leads
+    the hunt for one. He and Colonel Beauchamp eat a late lunch in the belief that their line west of the city still
+    stands."
+  phase_of: daejeon-1950
+  markers: []
+  battles: []
+
+- id: daejeon-the-road-to-okcheon
+  title: "Daejeon: The Road to Okcheon"
+  date: "20 July 1950"
+  when: "1950-07-20"
+  tells: "Dean orders the withdrawal in the afternoon, when northern troops already hold the roads to Geumsan and
+    Okcheon behind the city. The main column leaves just after 18.00 through burning streets. Part of it takes a wrong
+    turn, and mortar fire stops the rest on the Okcheon road. The 21st Infantry, a few miles further on, does not know in
+    time. The Americans lose 1,150 of 3,933 men by their own count, and 1,095 by the Encyclopedia of Korean Culture.
+    Dean takes the wrong road, goes for water in the hills in the night and is missing. The official North Korean
+    history has the city taken at noon. The stand has given the 1st Cavalry Division time to come up to Yeongdong."
+  phase_of: daejeon-1950
+  markers: []
+  battles: []

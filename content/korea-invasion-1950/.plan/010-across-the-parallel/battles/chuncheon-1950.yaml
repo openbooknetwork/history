@@ -1,0 +1,156 @@
+id: chuncheon-1950
+name: "Battle of Chuncheon"
+date: "25–30 June 1950"
+sources:
+  - file: .references/encykorea.aks.ac.kr-Article-E0058023.txt
+    gives: "the battle of the Chuncheon district, \"경과\" and \"결과\": the regiments of both sides, the fight at Oksanpo, the line of the Soyang, Bonguisan, the Wonchang and Malgogae passes, and the hours of each"
+    claims: ["010.44", "010.45", "010.47", "010.51", "010.53", "010.54", "010.55", "010.56", "010.58", "010.59", "010.60", "010.61", "010.62", "010.63", "010.65", "010.66", "010.67", "010.68", "010.69", "010.70"]
+  - file: .references/koreanwaronline.com-history-Appleman-Chapter3.txt
+    gives: "Appleman, ch. III, \"Invasion\": the three regiments of the northern 2nd Division, the southern regiments, the second northern division turned to Chuncheon, the entry into the town on 28 June, and the northern losses"
+    claims: ["010.45", "010.47", "010.49", "010.52", "010.53", "010.56", "010.57", "010.61", "010.62", "010.64", "010.71", "010.73"]
+  - file: .references/koreanwaronline.com-history-Appleman-Chapter2.txt
+    gives: "Appleman, ch. II: the southern 6th Division and its regiments on 1 June 1950"
+    claims: ["010.47", "010.48", "010.50"]
+  - file: .references/archive.org-download-DTIC-ADA394892-DTIC-ADA394892-djvu.txt.txt
+    gives: "Shea's thesis: the table of the forces on each front, after a South Korean official history"
+    claims: ["010.50"]
+  - file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt
+    gives: "Sawyer, ch. VI: the southern counterattacks at Chuncheon and the withdrawal in good order"
+    claims: ["010.55", "010.57", "010.70", "010.73"]
+  - file: .references/mpva.go.kr-mpva-contents.do-key-2147.txt
+    gives: "the South Korean ministry for veterans: the anti-tank party on 26 June, and the southern claim of northern losses"
+    claims: ["010.54", "010.72"]
+  - file: ".wikipedia/춘천_전투.wiki"
+    gives: "the hour of the counterattack of 25 June, the battalion of the 19th Regiment at Udusan, and the Wonchang pass"
+    claims: ["010.55", "010.57", "010.63", "010.67"]
+ground:
+  field: >-
+    Two fields, joined by the road from Chuncheon to Hongcheon. The first is Chuncheon: north of the town the Soyang
+    runs across the way of the attack, with a bridge (010.59); Oksanpo lies north of the river (010.51), in open
+    fields without cover (010.53); Udusan is on the flank of Oksanpo (010.55); Bonguisan is the hill above the town
+    (010.60). Mountains stand north of the town, and a road comes down along the river from Hwacheon (010.45, 010.52).
+    The second is the way to Hongcheon: the Wonchang pass on the road from Chuncheon (010.63), and the Malgogae pass
+    north of Hongcheon, on the road from Inje (010.65). The file chuncheon-1950-ground.geojson has the course of the
+    Soyang, the Bukhan and the Hongcheon river from OpenStreetMap, as they run today. No source read gives the place
+    of a unit by coordinates: a place in this plan is the named river, hill, pass or town.
+  facing: >-
+    At Chuncheon the southern troops face north and the northern troops south, across the Soyang from the afternoon of
+    26 June (010.52, 010.58). At the Wonchang pass the southern battalion faces north, towards Chuncheon (010.63). At
+    the Malgogae pass the southern troops face the road from Inje, to the north-east (010.45, 010.65). The bearings
+    are taken from the places of the towns.
+  front: >-
+    Unknown for each of the two fields. The Encyclopedia of Korean Culture gives the whole front of the southern
+    6th Division as 84 km, from Gapyeong to Hyeon-ri; no claim carries it, so no text gives it.
+  water: true
+  basis: reconstruction
+sides:
+  # From west to east. At Chuncheon only the river road, the mountains, Oksanpo and Udusan are placed by a source.
+  - name: North Korea
+    family: north-korea
+    units:
+      - { id: northern-6th-regiment, type: infantry, strength: unknown, claim: "010.52" }
+      - { id: northern-self-propelled-guns, type: self-propelled guns, strength: "ten, with the 6th Regiment (Encyclopedia of Korean Culture)", claim: "010.51" }
+      - { id: northern-4th-regiment, type: infantry, strength: unknown, claim: "010.52" }
+      - { id: northern-17th-regiment, type: infantry, strength: "unknown: the reserve of the 2nd Division", claim: "010.52" }
+      - { id: northern-artillery, type: artillery, strength: unknown, claim: "010.51" }
+      # Phase 2 alone: the sources name no regiment for the attack of 27 June, so the three bodies stand for the troops
+      # before Chuncheon as the sources tell them.
+      - { id: northern-wading-troops, type: infantry, strength: "unknown: the regiment is not named", claim: "010.59" }
+      - { id: northern-bridge-troops, type: infantry, strength: "unknown: the regiment is not named", claim: "010.59" }
+      - { id: northern-hill-infantry, type: infantry, strength: "unknown: the regiment is not named", claim: "010.60" }
+      - { id: northern-12th-division-part, type: infantry, strength: "disputed: a part of the division, two regiments, or the whole of it", claim: "010.57" }
+      - { id: northern-12th-division, type: infantry, strength: "unknown: the main force, on the road to Hongcheon", claim: "010.45" }
+  - name: South Korea
+    family: south-korea
+    units:
+      - { id: southern-7th-regiment-1st-battalion, type: infantry, strength: unknown, claim: "010.51" }
+      - { id: southern-7th-regiment, type: infantry, strength: "the rest of a regiment of 2,411 men on 1 June (Appleman)", claim: "010.47" }
+      - { id: southern-7th-regiment-2nd-battalion, type: infantry, strength: unknown, claim: "010.63" }
+      - { id: southern-19th-regiment-battalion, type: infantry, strength: unknown, claim: "010.55" }
+      - { id: southern-artillery, type: artillery, strength: unknown, claim: "010.53" }
+      - { id: southern-19th-regiment, type: infantry, strength: "the rest of a regiment of 2,168 men on 1 June (Appleman)", claim: "010.47" }
+      - { id: southern-2nd-regiment, type: infantry, strength: "unknown", claim: "010.47" }
+phases:
+  - page: chuncheon-the-open-fields
+    title: "Chuncheon: The Open Fields"
+    opens: >-
+      At 5.00 on 25 June the northern guns fire for thirty minutes (010.51). The northern 2nd Division comes from Hwacheon,
+      with the 6th Regiment on the river road, the 4th in the mountains north of Chuncheon and the 17th in reserve
+      (010.45, 010.52). The 1st Battalion of the southern 7th Regiment is at Oksanpo, north of the Soyang (010.51), and
+      the rest of the regiment before Chuncheon (010.47). To the east the northern 12th Division starts from Inje, and the
+      southern 2nd Regiment stands before Hongcheon. The 19th is in reserve at Wonju (010.45, 010.47).
+    moves:
+      - { unit: northern-artillery, does: "fires on the southern positions for thirty minutes from 5.00 on 25 June", basis: sourced, claim: "010.51" }
+      - { unit: northern-6th-regiment, does: "comes down the river road and attacks the southern battalion at Oksanpo", basis: sourced, claim: "010.51" }
+      - { unit: northern-self-propelled-guns, does: "go in front of the 6th Regiment. A southern anti-tank party destroys two at close range, on 25 or 26 June", basis: sourced, claim: "010.54" }
+      - { unit: northern-4th-regiment, does: "comes over the mountains north of Chuncheon", basis: sourced, claim: "010.52" }
+      - { unit: northern-17th-regiment, does: "joins the attack before the end of 25 June", basis: sourced, claim: "010.52" }
+      - { unit: southern-artillery, does: "hits the northern infantry in the open fields and stops it short of the Soyang", basis: sourced, claim: "010.53" }
+      - { unit: southern-7th-regiment-1st-battalion, does: "strikes back at 19.00 on 25 June, and again at Oksanpo on the morning of 26 June", basis: sourced, claim: "010.55" }
+      - { unit: southern-19th-regiment-battalion, does: "fires from Udusan into the northern flank on the morning of 26 June", basis: sourced, claim: "010.55" }
+      - { unit: southern-19th-regiment, does: "comes up from Wonju to Chuncheon", basis: reconstruction, why: "010.47 has the regiment in reserve at Wonju on 25 June, and 010.65 has it moved from Chuncheon to the Malgogae pass later. Appleman, ch. III, has the reserve regiment arrive from Wonju late on 25 June. Its place at Chuncheon is not given, beyond its battalion at Udusan" }
+      - { unit: northern-12th-division-part, does: "turns from the Hongcheon road to Chuncheon", basis: sourced, claim: "010.56" }
+      - { unit: southern-7th-regiment-1st-battalion, does: "goes back behind the Soyang at 15.00 on 26 June, after the new attack of about 13.00", basis: reconstruction, why: "010.58 has the troops in front of the river pulled back at 15.00 and names none. The battalion fought at Oksanpo, north of the river (010.51, 010.55)" }
+      - { unit: southern-19th-regiment-battalion, does: "goes back behind the Soyang with the other troops in front of it", basis: reconstruction, why: "010.58 has the troops in front of the river pulled back and names none; Udusan is where the battalion covered Oksanpo, in front of the river (010.55)" }
+    decides: >-
+      Chuncheon does not fall on the first day, as the northern plan asks (010.44). The northern corps weakens its attack
+      on Hongcheon to take it (010.56). On the evening of 26 June the Soyang is the southern line (010.58).
+  - page: chuncheon-the-soyang-crossed
+    title: "Chuncheon: The Soyang Crossed"
+    opens: >-
+      Before 5.00 on 27 June the southern 7th Regiment holds the Soyang from the side of the town (010.58). The northern
+      troops stand on the other bank, joined by a part of the 12th Division (010.56). Which regiment attacks where is not
+      given, so the northern troops are drawn by what they do: some wade, some take the bridge (010.59).
+    moves:
+      - { unit: northern-artillery, does: "fires heavily over the Soyang at 5.00 on 27 June", basis: sourced, claim: "010.59" }
+      - { unit: northern-wading-troops, does: "wade the Soyang", basis: sourced, claim: "010.59" }
+      - { unit: northern-bridge-troops, does: "attack over the bridge of the Soyang", basis: sourced, claim: "010.59" }
+      - { unit: northern-hill-infantry, does: "takes the top of Bonguisan at about 11.30", basis: sourced, claim: "010.60" }
+      - { unit: southern-7th-regiment, does: "falls back into the town", basis: sourced, claim: "010.60" }
+      - { unit: southern-7th-regiment-1st-battalion, does: "falls back into the town with the regiment", basis: sourced, claim: "010.60" }
+      - { unit: southern-7th-regiment, does: "leaves the town and goes back to Hongcheon, but for its 2nd Battalion", basis: sourced, claim: "010.63" }
+      - { unit: southern-7th-regiment-1st-battalion, does: "goes back towards Hongcheon with the main force of the regiment", basis: reconstruction, why: "010.63 has the 2nd Battalion alone stay at the Wonchang pass and the rest of the regiment go back to Hongcheon" }
+      - { unit: southern-7th-regiment-2nd-battalion, does: "blocks the Wonchang pass on the road to Hongcheon", basis: sourced, claim: "010.63" }
+      - { unit: northern-bridge-troops, does: "enter Chuncheon, on the morning of 28 June by the American official history", basis: reconstruction, why: "010.62 has northern troops enter that morning and names none. The bridge is the way from the north bank into the town (010.59)" }
+      - { unit: northern-wading-troops, does: "turn west by Gapyeong towards Seoul with the 2nd Division", basis: reconstruction, why: "010.64 has the 2nd Division turn west after the town falls. That these troops are of that division is inferred: it had attacked here since 25 June (010.52)" }
+      - { unit: northern-12th-division-part, does: "goes on south towards Hongcheon", basis: sourced, claim: "010.64" }
+    decides: >-
+      The hill above the town is lost, and the front near Seoul has broken, so the southern 6th Division gives up Chuncheon
+      (010.60, 010.61). It puts its weight on Hongcheon, with one battalion across the road between the two towns (010.63).
+      The day the town is lost is disputed, 27 or 28 June (010.62).
+  - page: chuncheon-the-passes-to-hongcheon
+    title: "Chuncheon: The Passes to Hongcheon"
+    opens: >-
+      The page goes back to the morning of 27 June. While the fight for the Soyang goes on, the main force of the
+      northern 12th Division, on the road from Inje, presses the southern 2nd Regiment hard north of Hongcheon (010.65).
+      The 19th Regiment is still at Chuncheon (010.65), and so is the 7th, which sends its 2nd Battalion to the Wonchang
+      pass only as it leaves the town (010.63).
+    moves:
+      - { unit: northern-12th-division, does: "presses the southern 2nd Regiment north of Hongcheon from the morning of 27 June", basis: sourced, claim: "010.65" }
+      - { unit: southern-19th-regiment, does: "is moved from Chuncheon to the Malgogae pass to help the 2nd Regiment", basis: sourced, claim: "010.65" }
+      - { unit: southern-2nd-regiment, does: "holds the Malgogae pass with a battalion of the 19th Regiment. Their anti-tank parties destroy some ten self-propelled guns, on a day the sources do not give", basis: sourced, claim: "010.66" }
+      - { unit: northern-12th-division-part, does: "attacks the Wonchang pass from Chuncheon", basis: reconstruction, why: "010.67 has several northern attacks on the pass and names no unit. 010.64 has the second northern division go on from Chuncheon towards Hongcheon, by the road the pass is on" }
+      - { unit: southern-7th-regiment-2nd-battalion, does: "throws back several attacks at the Wonchang pass until about noon on 29 June, then goes back to join the regiment", basis: sourced, claim: "010.67" }
+      - { unit: northern-12th-division, does: "attacks at the Malgogae pass with its main force from the morning of 29 June and does not break through", basis: sourced, claim: "010.68" }
+      - { unit: southern-2nd-regiment, does: "strikes back at each attack and then falls back towards Hongcheon", basis: sourced, claim: "010.68" }
+      - { unit: northern-12th-division, does: "takes Hongcheon on 30 June, at 18.00 by the Encyclopedia of Korean Culture", basis: sourced, claim: "010.69" }
+      - { unit: southern-7th-regiment, does: "withdraws in good order with the division, its weapons and units whole", basis: sourced, claim: "010.73" }
+    decides: >-
+      The north has both towns, days late. Its turn towards Suwon behind the southern army fails, and the south gains time
+      to form a line on the Han (010.70). The southern 6th Division comes away whole (010.73).
+card:
+  site: "Chuncheon, and the roads from there and from Inje to Hongcheon"
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "Shea, after a South Korean official history: about 36,900, reserves included"
+      strength_claims: ["010.50"]
+      casualties: "Appleman: more than 40 per cent of the 2nd Division, by reports"
+      casualties_claims: ["010.71"]
+    - name: South Korea
+      family: south-korea
+      commanders: [Kim Jong-oh]
+      strength: "Appleman: the 6th Division, 9,112 men on 1 June"
+      strength_claims: ["010.50"]
+  outcome: "Northern victory; the southern division delays the advance and withdraws whole"

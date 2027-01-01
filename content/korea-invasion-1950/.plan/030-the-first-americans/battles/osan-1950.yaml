@@ -1,0 +1,133 @@
+id: osan-1950
+name: "Battle of Osan"
+date: "5 July 1950"
+sources:
+  - file: ".references/koreanwaronline.com-history-Appleman-Chapter6.txt"
+    gives: "Appleman, chapter 6, \"Task Force Smith at Osan\": the American line platoon by platoon, the guns, the tanks on the road, the second column, the northern wings, the withdrawal, the losses of both sides"
+    claims: ["030.2", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.21"]
+  - file: ".references/web.archive.org-120328-https-www.imhc.mil.kr-user-imhc-upload-pblictn-PBLICTNEBOOK-201401080329167360.txt"
+    gives: "the South Korean official history, volume 3, chapter 5, section 3: the forward gun, the hours, the hill west of the road, its own count of the tanks lost"
+    claims: ["030.5", "030.7", "030.10", "030.11", "030.13", "030.14", "030.15", "030.19", "030.20", "030.21"]
+  - file: ".references/archive.org-download-DTIC-ADA381834-DTIC-ADA381834-djvu.txt.txt"
+    gives: "Garrett: the northern infantry not closing on the ridge at about 14.30, and the tanks that got through"
+    claims: ["030.11", "030.15"]
+  - file: ".references/archive.org-download-DTIC-ADA340611-DTIC-ADA340611-djvu.txt.txt"
+    gives: "Wiersema: 185 Americans lost"
+    claims: ["030.18"]
+  - file: ".references/archive.org-download-DTIC-ADA612249-DTIC-ADA612249-djvu.txt.txt"
+    gives: "Longabaugh: 186 Americans lost"
+    claims: ["030.4", "030.18"]
+ground:
+  field: >-
+    An uneven ridge of hills about three miles north of Osan, which the main road from Suwon crosses at right angles
+    through a low saddle (030.6). The American line rests on the ridge: its left on the knob just west of the road, its
+    right on the railway, which runs east of the road, with the last platoon bent back southward along the track
+    (030.6). A higher hill west of the road looks down on that knob (030.14). The four guns are 2,000 yards behind the
+    infantry, just west of the road, and the forward gun is between them and the ridge, also west of the road (030.7).
+    The northern troops come down the road from Suwon (030.9, 030.13). The coordinates of the ridge, 37.185 N
+    127.053 E, are those of .wikipedia/Battle_of_Osan.infobox.txt. The exact places of the knob, the higher hill and
+    the guns are a reconstruction from these distances and the relief. No side rests on a river or a lake, so there is
+    no ground file.
+  facing: >-
+    The Americans face north, towards Suwon, and the platoon on the right faces east over the railway (reconstruction,
+    from its place along the west side of the track). The northern army faces south.
+  front: "A mile, without the platoon bent back along the railway (030.6)"
+  water: false
+  basis: sourced
+sides:
+  # Each side from west to east; what stands behind the line, or comes later down the road, is last.
+  - name: "United States"
+    family: usa
+    units:
+      - { id: b-company-west, type: "infantry, one platoon", strength: unknown, claim: "030.6" }
+      - { id: b-company, type: "infantry, the rest of B Company", strength: unknown, claim: "030.6" }
+      - { id: c-company, type: "infantry, two platoons", strength: unknown, claim: "030.6" }
+      - { id: c-company-flank, type: "infantry, one platoon along the railway", strength: unknown, claim: "030.6" }
+      - { id: mortars, type: mortars, strength: unknown, claim: "030.14" }
+      - { id: forward-gun, type: artillery, strength: "one howitzer, with the only six shells made to pierce armour (Appleman)", claim: "030.8" }
+      - { id: battery, type: artillery, commander: "Miller O. Perry", strength: "four howitzers (Appleman)", claim: "030.7" }
+  - name: "North Korea"
+    family: north-korea
+    units:
+      - { id: tank-column, type: tanks, strength: "33 tanks (Appleman; the South Korean official history); about thirty (Schnabel)", claim: "030.9" }
+      - { id: west-wing, type: infantry, strength: "part of about 1,000 men (Appleman)", claim: "030.14" }
+      - { id: three-tanks, type: tanks, strength: "three tanks (Appleman)", claim: "030.13" }
+      - { id: east-wing, type: infantry, strength: "part of about 1,000 men (Appleman)", claim: "030.14" }
+      - { id: main-column, type: "infantry in lorries and on foot", commander: "Lee Kwon-mu (4th Division)", strength: "the 16th and 18th Regiments, their men not counted (Appleman)", claim: "030.13" }
+phases:
+  - page: osan-tanks
+    title: "Tanks on the Road"
+    opens: >-
+      5 July 1950, soon after 8.00, in rain. The Americans are on the ridge: one platoon of B Company on the knob west
+      of the road, the rest of B Company east of it, C Company as far as the railway, with its last platoon bent back
+      along the track (030.6). The mortars are behind the ridge (reconstruction: no claim gives their place; the American
+      official history, in the first file above, has them about 400 yards behind the centre of B Company). The forward gun is west of the road
+      between the ridge and the battery, and the four howitzers of the battery are 2,000 yards behind the infantry
+      (030.7). The northern tanks are on the road from Suwon, eight of them in front (030.9). The northern infantry is
+      not yet in sight.
+    moves:
+      - { unit: battery, does: "opens fire at 8.16, at about 4,000 yards; the shells do not stop the tanks", basis: sourced, claim: "030.10" }
+      - { unit: tank-column, does: "keeps to the road and drives through the infantry at the saddle; the last tank is through by 9.00", basis: sourced, claim: "030.10" }
+      - { unit: forward-gun, does: "fires its armour-piercing shells straight at the tanks in the pass", basis: reconstruction, why: "030.7 and 030.8 place it there for this, with all six shells, and 030.11 has two tanks stopped near the pass. No claim says that it fired; Appleman, in the file above, has its six shells soon used up and very likely the cause of the two tanks stopped" }
+      - { unit: tank-column, does: "destroys the forward gun and the vehicles parked behind the infantry, and kills or wounds about twenty men of the infantry", basis: sourced, claim: "030.12" }
+      - { unit: tank-column, does: "loses four tanks destroyed or stopped, two near the pass and two near the guns", basis: sourced, claim: "030.11" }
+      - { unit: tank-column, does: "passes the battery, the last tank by 10.15, and drives on towards Osan", basis: sourced, claim: "030.10" }
+    decides: >-
+      The Americans cannot stop the tanks, and most of the 33 are now behind them on the road to Osan (030.10, 030.11).
+      The infantry still holds the whole ridge, and the four guns still stand.
+  - page: osan-ridge-surrounded
+    title: "Round the Ridge"
+    opens: >-
+      Towards 11.45. The American infantry holds the same places on the ridge as in the first phase (030.6), and the
+      battery is behind it (030.7). The forward gun is lost (030.12) and the tanks have gone on towards Osan (030.10). The
+      second northern column, some six miles long, has come down the road from Suwon: three tanks, then lorries, then
+      marching infantry (030.13). Its head is 1,000 yards from the ridge (030.14).
+    moves:
+      - { unit: mortars, does: "open fire on the column at about 11.45, with the machine guns of the infantry, and stop it on the road", basis: sourced, claim: "030.14" }
+      - { unit: three-tanks, does: "come closer to the ridge and fire on it", basis: reconstruction, why: "030.13 has them at the head of the column, and no claim follows them further; Appleman, in the file above, has them move to within 200 to 300 yards and fire along the ridge" }
+      - { unit: east-wing, does: "goes up the ridge on the east side of the road and spreads out round the American right", basis: sourced, claim: "030.14" }
+      - { unit: west-wing, does: "goes round west of the road and holds the high hill there at about 12.30", basis: sourced, claim: "030.14" }
+      - { unit: b-company-west, does: "is drawn back from the knob to the east side of the road", basis: sourced, claim: "030.14" }
+      - { unit: main-column, does: "stays halted on the road to the north", basis: sourced, claim: "030.14" }
+    decides: >-
+      The Americans have given up the ground west of the road and stand on the ridge east of it alone, with northern
+      infantry round both flanks (030.14).
+  - page: osan-withdrawal
+    title: "Off the Ridge"
+    opens: >-
+      About 14.30. All the American infantry is on the ridge east of the road (030.14). Northern troops are on both flanks
+      and moving to its rear, its ammunition is nearly gone, and it has no link to the guns (030.15). The battery is where
+      it was, 2,000 yards behind (030.7). The northern column waits on the road to the north (reconstruction, from
+      030.14, where it is stopped).
+    moves:
+      - { unit: c-company, does: "leaves first, southward along the railway towards Osan", basis: sourced, claim: "030.15" }
+      - { unit: c-company-flank, does: "leaves with its company along the railway", basis: reconstruction, why: "030.15 has C Company go first and names no platoon; this one already stands on the way out (030.6)" }
+      - { unit: b-company, does: "leaves last by the same way, but for one platoon that never gets the order", basis: sourced, claim: "030.15" }
+      - { unit: b-company-west, does: "leaves with its company", basis: reconstruction, why: "it is back with B Company east of the road (030.14), and no claim says which platoon the order missed" }
+      - { unit: battery, does: "its gunners leave with Smith and Perry, turn back before three northern tanks at the southern edge of Osan, and drive east to Anseong with about 100 of the infantry", basis: sourced, claim: "030.17" }
+      - { unit: east-wing, does: "occupies the empty ridge and does not follow", basis: sourced, claim: "030.17" }
+      - { unit: west-wing, does: "comes onto the ridge as well", basis: reconstruction, why: "030.21 has the northern infantry hold the ridge from the afternoon and names no unit" }
+    decides: >-
+      The north holds the ridge, and its tanks have been through Osan (030.21). The withdrawal costs the Americans more men
+      than the fight, and they leave their dead and about 25 to 30 badly wounded men behind (030.16). They lose about 180
+      men in all (030.18), and the northern side about 42 killed and 85 wounded (030.19). The ridge was held until
+      about 14.30, more than six hours after the first shot; the official North Korean history has the Americans almost
+      wiped out in under two hours (030.20).
+card:
+  site: "the ridge north of Osan"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Charles B. Smith", "Miller O. Perry"]
+      strength: "Appleman: 540 men, 406 infantry and 134 gunners"
+      strength_claims: ["030.4"]
+      casualties: "Appleman: about 180 killed, wounded or missing; Wiersema 185; Longabaugh 186"
+      casualties_claims: ["030.18"]
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Lee Kwon-mu"]
+      strength: "Appleman: 33 tanks, then the 16th and 18th Regiments of the 4th Division with three more"
+      strength_claims: ["030.9", "030.13"]
+      casualties: "Appleman: about 42 killed and 85 wounded, and four tanks destroyed or stopped; the South Korean official history: six tanks"
+      casualties_claims: ["030.11", "030.19"]
+  outcome: "Northern victory: the ridge taken in the afternoon"

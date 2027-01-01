@@ -1,0 +1,20 @@
+lnglat: [126.917, 37.524]
+name: "Defence of the Han line"
+date: "1–3 July 1950"
+result: "Northern victory after two days"
+source: https://ko.wikipedia.org/wiki/한강_방어선_전투
+images: [kim-hong-il-1948]
+default_language: en
+families:
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Kwon-mu"]
+    strength: "The 4th Division, without tanks until 3 July*"
+    casualties: "227 killed, 1,822 wounded and 107 missing*"
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Kim Hong-il"]
+    strength: "Divisions put together from broken units, each weaker than a regiment*"

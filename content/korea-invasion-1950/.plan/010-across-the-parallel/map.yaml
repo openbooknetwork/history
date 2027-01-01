@@ -1,0 +1,278 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+# The 38th parallel is to be seen as a line on every page of this section (rules.md). It is the south edge of the zone
+# north-korea-1950, which every page lists, so it needs no route of its own.
+# A station "the 38th parallel" is the point where the named road crosses latitude 38 N.
+# Two pages of the same day, war-at-ongjin and chuncheon-and-hongcheon, share the markers hwacheon and inje: one
+# marker each, with one note.
+war-at-ongjin:
+  bbox: [124.5, 37.1, 129.4, 38.7]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-25]
+  routes:
+    - id: north-1950-ongjin
+      family: north-korea
+      stations: [the 38th parallel, Ongjin, Bupo]
+      passage: "Appleman, ch. III, \"Invasion\": the attack on the Ongjin Peninsula. Sawyer, ch. VI, \"The First Assault\", p. 114-115"
+      basis: reconstruction
+      why: "The sources give the attack across the parallel, the southern regiment thrown back towards the sea, and the whole peninsula in northern hands by 17.30 on 26 June (010.11, 010.12, 010.15). Bupo is the port at the southern end (010.13). That the advance ran by the town of Ongjin is inferred from this, and no source gives the road."
+    - id: southern-17th-regiment-1950-bupo
+      family: south-korea
+      stations: [Bupo, Incheon]
+      passage: "Appleman, ch. III, \"Invasion\": the landing ships from Inch'on and the evacuation of 26 June. Battle of Ongjin Peninsula (Wikipedia), \"Timeline\", 16:00 on 26 June"
+      basis: reconstruction
+      why: "Appleman has two landing ships come from Incheon and take the regiment off on 26 June. Wikipedia gives Bupo as the port, and a landing ship on course for Incheon. The track at sea is not given: the line keeps to open water."
+  markers:
+    ongjin:
+      name: Ongjin
+      what: "the town of the peninsula where the attack begins at about 4.00 on 25 June. The battle's card stands near it. South Korean until this day"
+      note: "The first shells fall at about 4.00 on 25 June."
+      basis: sourced
+    bupo:
+      name: Bupo
+      what: "the port at the southern end of the peninsula, where ships take off the southern 17th Regiment. In the south-korea colour"
+      note: "Ships take off the 17th Regiment, 26 June."
+      basis: sourced
+      rank: 1
+    haeju:
+      name: Haeju
+      what: "the northern town above the peninsula, near which the south attacked first, by the words of Kim Il Sung on the radio. It has no note, since a note cannot say that this is a claim: the text does. In the north-korea colour"
+      basis: sourced
+    cheorwon:
+      name: Cheorwon
+      what: "the eastern end of the arc from Kaesong where more than half the northern infantry and guns and most of the tanks stand for the attack on Seoul. North of the parallel. In the north-korea colour"
+      note: "Most northern tanks stand from Kaesong to here."
+      basis: sourced
+    hwacheon:
+      name: Hwacheon
+      what: "where the northern 2nd Division stands before the attack, on the road to Chuncheon. North of the parallel. In the north-korea colour"
+      note: "The northern 2nd Division starts from here."
+      basis: sourced
+    inje:
+      name: Inje
+      what: "where the northern 12th Division stands before the attack, on the road to Hongcheon. North of the parallel. In the north-korea colour"
+      note: "The northern 12th Division starts from here."
+      basis: sourced
+  unmarked:
+    the 38th parallel: "it shows as a line, the south edge of north-korea-1950."
+    Kaesong: "the western end of the northern arc before Seoul; the next page marks it for its own event, and an eighth icon would be too many."
+    Seoul: "the aim of the main attack; the base map names it, and section 020 tells its fall."
+    Incheon: "the end of the ships' route, a station alone."
+kaesong-and-the-imjin:
+  bbox: [126.2, 37.5, 127.15, 38.12]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-25]
+  routes:
+    - id: northern-6th-division-1950-train
+      family: north-korea
+      stations: [the 38th parallel, Kaesong]
+      passage: "Appleman, ch. III, \"Invasion\": the railway round Kaesong and what Captain Darrigo saw at the station"
+      basis: reconstruction
+      why: "Appleman gives the line: from Kaesong it turns west for six miles, then bends north over the parallel. The train came in by it, on track the northerners had relaid. The route follows the railway into the station, on the west side of the town."
+    - id: northern-6th-division-1950-songaksan
+      family: north-korea
+      stations: [Songaksan, Kaesong]
+      passage: "Appleman, ch. III, \"Invasion\": the frontal attack from Songak-san"
+      basis: sourced
+    - id: northern-1st-division-1950-gorangpo
+      family: north-korea
+      stations: [the 38th parallel, Gorangpo]
+      passage: "Appleman, ch. III, \"Invasion\": the N.K. 1st Division in the Munsan-ni and Korangp'o-ri area"
+      basis: reconstruction
+      why: "The division attacks between Munsan and Gorangpo with tanks (010.26). Its road down from the parallel is not given: the line takes the shortest way to Gorangpo."
+    - id: southern-12th-regiment-1950-imjin
+      family: south-korea
+      stations: [Kaesong, the Imjin, Munsan]
+      passage: "Appleman, ch. III, \"Invasion\": the withdrawal over the Imjin bridge. The battle of Kaesong and Munsan (Korean Wikipedia), \"개성 철수\""
+      basis: reconstruction
+      why: "What is left of the regiment goes back over the bridge near Munsan, with northern troops close behind (010.21, 010.25). The line follows the road and railway to the bridge. The men who crossed the lower Han to the Gimpo peninsula instead are told in the text alone."
+    - id: southern-11th-regiment-1950-munsan
+      family: south-korea
+      stations: [Seoul, Munsan]
+      passage: "Appleman, ch. III, \"Invasion\": the 11th Regiment moves to Munsan-ni"
+      basis: reconstruction
+      why: "The regiment comes from its camp a few miles north-west of Seoul (010.23). The line starts at that edge of the city, not in its centre, and follows the road to Munsan."
+    - id: southern-1st-division-1950-han
+      family: south-korea
+      stations: [Munsan, Bongilcheon, the Han]
+      passage: "Encyclopedia of Korean Culture, the battle of Munsan (E0019503). The battle of Bongilcheon (Korean Wikipedia), \"봉일천 방어선의 배치상황\" and \"혼란속의 한강도하\""
+      basis: reconstruction
+      why: "The division withdraws to the Han on 28 June (010.28). Bongilcheon is the last stand of the Korean Wikipedia alone (010.27); it lies on the road from Munsan to the river, so the line passes it in either account."
+  markers:
+    kaesong:
+      name: Kaesong
+      what: "the old capital two miles south of the parallel, where the train comes in behind the southern troops. In northern hands by mid-morning on 25 June"
+      note: "Lost by mid-morning on 25 June."
+      basis: sourced
+      rank: 1
+    songaksan:
+      name: Songaksan
+      what: "the mountain just north of Kaesong, on the parallel, held and fortified by the north since long before. In the north-korea colour"
+      note: "Northern guns fire on Kaesong from here."
+      basis: sourced
+    imjin-bridge:
+      name: Imjin bridge
+      what: "the bridge over the Imjin north of Munsan, on the road and railway from Kaesong. It is not blown and falls whole to the north"
+      note: "Not blown: it falls whole to the north, 25 June."
+      basis: sourced
+      rank: 2
+    munsan:
+      name: Munsan
+      what: "where the southern 11th Regiment takes its stand behind the Imjin. The battle's card stands here. In the south-korea colour"
+      note: "The southern 11th Regiment digs in, 25 June."
+      basis: sourced
+    gorangpo:
+      name: Gorangpo
+      what: "the place on the upper Imjin where the southern 13th Regiment meets the tanks of the northern 1st Division. In the south-korea colour"
+      note: "Men with explosives attack the tanks."
+      basis: sourced
+  unmarked:
+    the Imjin: "the river itself; the marker Imjin bridge stands on it."
+    Yonan: "where the regiment's third battalion stood, some twenty miles to the west, outside the frame."
+    Bongilcheon: "the last stand in one of the two accounts; a station of the withdrawal, and disputed."
+    Gimpo: "the peninsula over the lower Han where scattered men crossed; a name in the text."
+    Seoul: "its fall is section 020's; here it is a station."
+    Uijeongbu: "the next page marks it; here it is only why the division was outflanked."
+    the Han: "the river the withdrawal ends at; the base map names it."
+uijeongbu-corridor:
+  bbox: [126.75, 37.55, 127.5, 38.15]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-25]
+  routes:
+    - id: northern-4th-division-1950-dongducheon
+      family: north-korea
+      stations: [the 38th parallel, Dongducheon, Uijeongbu]
+      passage: "Appleman, ch. III, \"Invasion\" and \"The ROK Counterattack at Uijongbu\": the 4th Division on the western road"
+      basis: sourced
+    - id: northern-3rd-division-1950-pocheon
+      family: north-korea
+      stations: [the 38th parallel, Pocheon, Uijeongbu]
+      passage: "Appleman, ch. III, \"Invasion\" and \"The ROK Counterattack at Uijongbu\": the 3rd Division on the Pocheon road"
+      basis: sourced
+    - id: southern-7th-division-1950-counterattack
+      family: south-korea
+      stations: [Uijeongbu, Dongducheon]
+      passage: "Appleman, ch. III, \"The ROK Counterattack at Uijongbu\": the 7th Division on the morning of 26 June"
+      basis: reconstruction
+      why: "The division attacks up the western road and at first gains ground towards Dongducheon (010.38). No source says that it reached the town: the line stops short of it, about half way."
+  markers:
+    dongducheon:
+      name: Dongducheon
+      what: "the town on the western road. The northern 4th Division has it by the evening of 25 June"
+      note: "The northern 4th Division takes it, 25 June."
+      basis: sourced
+    pocheon:
+      name: Pocheon
+      what: "the town on the eastern road, the way of the northern 3rd Division. The day of its loss is disputed, so the note gives none"
+      note: "On the eastern road, where the tanks come through."
+      basis: sourced
+    uijeongbu:
+      name: Uijeongbu
+      what: "the town where the two roads meet, lost on 26 June. The battle's card stands here"
+      note: "The two roads meet here. Lost on 26 June."
+      basis: sourced
+  unmarked:
+    Seoul: "the roads lead on to it, and section 020 tells the rest; the base map names it."
+    Daejeon: "where the southern 2nd Division comes from by train, far outside the frame."
+east-coast-landings:
+  bbox: [128.2, 37.05, 129.7, 38.25]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-25]
+  routes:
+    - id: northern-5th-division-1950-gangneung
+      family: north-korea
+      stations: [the 38th parallel, Gangneung]
+      passage: "Appleman, ch. III, \"Invasion\": the N.K. 5th Division and the 766th Unit on the coast road"
+      basis: sourced
+    - id: northern-945th-unit-1950-jeongdongjin
+      family: north-korea
+      stations: [Jeongdongjin, Gangneung]
+      passage: "South Korean Institute for Military History, 6·25 War History, vol. 3, ch. 8, p. 631-632: the 945th Unit after its landing"
+      basis: reconstruction
+      why: "A battalion of the unit sets out north for Gangneung after the landing of 25 June, and the southern 21st Regiment meets it on the way with heavy loss. The line comes in from the sea at Jeongdongjin and stops short of the town. The road is not given."
+    - id: northern-766th-unit-1950-imwonjin
+      family: north-korea
+      stations: [Imwonjin, Samcheok]
+      passage: "South Korean Institute for Military History, 6·25 War History, vol. 3, ch. 8, p. 631: the 766th Unit from Imwonjin"
+      basis: reconstruction
+      why: "The unit goes from Imwonjin into the mountains, towards Samcheok and towards Uljin (010.78). The line comes in from the sea and shows the way north alone. It stops short of Samcheok, which stays southern until 2 July (010.86)."
+    - id: southern-8th-division-1950-daegwallyeong
+      family: south-korea
+      stations: [Gangneung, the Daegwallyeong pass, Hajinbu]
+      passage: "South Korean Institute for Military History, 6·25 War History, vol. 3, ch. 7, section 4, p. 559. Appleman, ch. III, \"Invasion\": the withdrawal of the ROK 8th Division"
+      basis: sourced
+  markers:
+    gangneung:
+      name: Gangneung
+      what: "the headquarters of the southern 8th Division, which leaves the town on 27 June. The battle's card stands here"
+      note: "The 8th Division leaves, and the north enters, 27 June."
+      basis: sourced
+      rank: 1
+    samcheok:
+      name: Samcheok
+      what: "the camp of the southern 21st Regiment. Its guns fire on the boats offshore, and no landing takes place at the town itself. In the south-korea colour"
+      note: "Guns sink two boats offshore, 25 June."
+      basis: sourced
+    jeongdongjin:
+      name: Jeongdongjin
+      what: "the landing south of Gangneung, by the 945th Unit in the South Korean official history. In the north-korea colour"
+      note: "Northern marines land early on 25 June."
+      basis: sourced
+    imwonjin:
+      name: Imwonjin
+      what: "the landing south of Samcheok, by the 766th Unit. In the north-korea colour"
+      note: "The 766th Unit lands at about 7.00, 25 June."
+      basis: sourced
+    daegwallyeong:
+      name: the Daegwallyeong pass
+      what: "the pass west of Gangneung by which the southern 8th Division goes inland. In the south-korea colour"
+      note: "The 8th Division goes inland over the pass, 27 June."
+      basis: sourced
+  unmarked:
+    Hajinbu: "the end of the withdrawal's route, a station alone."
+    Busan: "the transport is sunk in the strait off the port, some 300 km south of the landings. It has one line in the text, and its place is disputed. A frame that held it would put the landings on top of each other."
+    Wonju: "where the division is ordered to go; outside the frame."
+    Uljin: "one of the directions the 766th Unit takes from Imwonjin; outside the frame."
+    the Taebaek mountains: "the range the division crosses; the base map shows the relief."
+chuncheon-and-hongcheon:
+  bbox: [126.85, 37.1, 128.6, 38.25]
+  zones: [north-korea-1950, south-korea-1950, north-occupied-1950-06-25]
+  routes:
+    - id: northern-2nd-division-1950-plan
+      family: north-korea
+      stations: [Hwacheon, Chuncheon]
+      passage: "Appleman, ch. III, \"Invasion\": the plan of the N.K. II Corps. Encyclopedia of Korean Culture, the battle of Chuncheon (E0058023), \"경과\""
+      basis: reconstruction
+      why: "It shows the plan and no march, and its name on the map says \"planned\": the 2nd Division is to have Chuncheon by the afternoon of 25 June. Both ends are sourced; the line follows the valley road."
+    - id: northern-second-corps-1950-plan
+      family: north-korea
+      stations: [Inje, Hongcheon, Icheon, Suwon]
+      passage: "Encyclopedia of Korean Culture, the battle of Chuncheon (E0058023), \"내용 요약\", \"경과\" and \"결과\". Appleman, ch. III, \"Invasion\": the plan of the N.K. II Corps"
+      basis: reconstruction
+      why: "It shows the plan and no march, and its name on the map says \"planned\": no northern troops go beyond Hongcheon in this battle. The encyclopedia gives the way: from Inje to Hongcheon, then by Icheon to Suwon. The roads between are not given."
+  markers:
+    chuncheon:
+      name: Chuncheon
+      what: "the town on the Soyang, held by the southern 7th Regiment. The battle's card stands here. In the south-korea colour"
+      note: "The southern 7th Regiment stands before the town."
+      basis: sourced
+      rank: 1
+    hongcheon:
+      name: Hongcheon
+      what: "the town south-east of Chuncheon, with one southern regiment on the road to its north. In the south-korea colour"
+      note: "The southern 2nd Regiment stands before the town."
+      basis: sourced
+    wonju-reserve:
+      name: Wonju
+      what: "the headquarters of the southern 6th Division, with the 19th Regiment in reserve. In the south-korea colour"
+      note: "The 19th Regiment is held in reserve here."
+      basis: sourced
+    hwacheon:
+      name: Hwacheon
+      what: "where the northern 2nd Division stands before the attack, on the road to Chuncheon. North of the parallel. In the north-korea colour"
+      note: "The northern 2nd Division starts from here."
+      basis: sourced
+    inje:
+      name: Inje
+      what: "where the northern 12th Division stands before the attack, on the road to Hongcheon. North of the parallel. In the north-korea colour"
+      note: "The northern 12th Division starts from here."
+      basis: sourced
+  unmarked:
+    Suwon: "the aim of the planned turn, a station of the planned route."
+    Icheon: "a station of the planned route alone."
+    Seoul: "the southern army stands north of it, and the plan is to close in behind; the base map names it."

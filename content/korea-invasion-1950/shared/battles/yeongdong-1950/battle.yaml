@@ -1,0 +1,20 @@
+lnglat: [127.783, 36.175]
+name: "Battle of Yeongdong"
+date: "23 – 25 July 1950"
+result: "Northern victory; the Americans give up the town on 25 July"
+source: https://en.wikipedia.org/wiki/Battle_of_Yongdong
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#b3262e", color_dark: "#f0787f" }
+images: [cavalry-lands-pohang-1950]
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Hobart R. Gay", "Charles D. Palmer"]
+    casualties: "275 of the 5th Cavalry on 25 July*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Lee Yong-ho"]
+    strength: "About 5,000 men left after the battle*"
+    casualties: "About 2,000, by prisoners' accounts*"

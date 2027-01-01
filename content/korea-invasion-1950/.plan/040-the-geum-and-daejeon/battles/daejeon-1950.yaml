@@ -1,0 +1,126 @@
+id: daejeon-1950
+name: "Battle of Daejeon"
+date: "19–20 July 1950"
+prelude: "On 18 July there is no fighting at the city: Walker asks Dean to hold it longer, and Dean puts his withdrawal off by a day."
+sources:
+  - file: .references/koreanwaronline.com-history-Appleman-Chapter11.txt
+    gives: "Appleman, ch. XI: the ground, the American positions, the two northern approaches, the movements by the hour, the road blocks, the losses"
+    claims: ["040.73", "040.75", "040.76", "040.78", "040.79", "040.80", "040.81", "040.82", "040.83", "040.84", "040.85", "040.86", "040.87", "040.88", "040.89", "040.90", "040.91", "040.92", "040.93", "040.94", "040.95", "040.96", "040.97", "040.98", "040.99", "040.100", "040.101", "040.102"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0014745.txt
+    gives: "Encyclopedia of Korean Culture: the American positions, the northern approach by Yuseong, the regiment sent round towards Geumsan, the attack at 3.00, the tanks, the blocked roads, its own hours for the withdrawal and its own count of the losses"
+    claims: ["040.75", "040.78", "040.81", "040.84", "040.86", "040.87", "040.88", "040.91", "040.92", "040.93", "040.96", "040.100", "040.102"]
+  - file: .references/archive.org-download-HistoryOfTheJustFatherlandLiberationWarOfHteKoreanPeople-KoreanWar-djvu.txt.txt
+    gives: "The official North Korean history: the approach from Yuseong, the 18th Regiment sent behind the city by night, the city taken at noon on 20 July"
+    claims: ["040.78", "040.81", "040.92", "040.99"]
+  - file: .references/archive.org-download-DTIC-ADA612249-DTIC-ADA612249-djvu.txt.txt
+    gives: "The 21st Infantry in its place, and the road out of the city not kept open"
+    claims: ["040.73", "040.95"]
+ground:
+  field: >-
+    Daejeon and the roads into it. The American line west of the city rests on the ridge on the east bank of the
+    Gapcheon. Its north end lies across the Seoul road, with Yuseong on the far bank in front of it (040.75, 040.80),
+    and its south end is at the bridge on the Nonsan road, 3 miles south-west of the city (040.79 and the passage of
+    040.75). The airstrip lies north of the Seoul road, 2 miles from the city, behind the north end of the line, and a
+    ridge stands between the airstrip and the city (040.85 and the passage of 040.75). The Seoul and Nonsan roads
+    meet just west of the city. Behind the city the Geumsan road runs south, and the road to Okcheon runs east through
+    a narrow valley to the first tunnels, some 3 miles out (040.93). The shapes of the Gapcheon and of its two
+    tributaries through and beside the city, the Yudeungcheon and the Daejeoncheon, are in
+    battles/daejeon-1950-ground.geojson. They are from OpenStreetMap and are the courses of today, which may differ
+    from those of 1950. No file gives the shape of the ridges, the airstrip or the tunnels.
+  facing: >-
+    The Americans west of the city face west: north-west on the Seoul road and south-west on the Nonsan road. The
+    northern troops come from Yuseong and from Nonsan and face east. The troops that go round the city in the night
+    hold the roads south and east of it, behind the Americans. The 21st Infantry stands near Okcheon and covers the
+    road between there and Daejeon.
+  front: >-
+    About 3 miles, the length of the ridge behind the Gapcheon in Appleman, ch. XI, which no claim holds. On 19 July a
+    gap of a mile stays open in it, between the two battalions (040.79).
+  water: true
+  basis: sourced
+sides:
+  # The northern side from its left, on the Seoul road, to its right, on the Nonsan road and round the south.
+  - name: "North Korea"
+    family: north-korea
+    units:
+      - { id: third-division, type: "infantry, the 3rd Division", commander: "Lee Yong-ho", strength: unknown, claim: "040.78" }
+      - { id: fifth-regiment, type: "infantry, the 5th Regiment of the 4th Division", strength: unknown, claim: "040.78" }
+      - { id: northern-tanks, type: "tanks", strength: unknown, claim: "040.87" }
+      - { id: northern-guns, type: "artillery", strength: unknown, claim: "040.80" }
+      - { id: nonsan-column, type: "infantry with guns and tanks, the 16th and 18th Regiments of the 4th Division", commander: "Lee Kwon-mu", strength: unknown, claim: "040.78" }
+      - { id: night-march, type: "infantry, parts of the 16th and 18th Regiments of the 4th Division", strength: unknown, claim: "040.81" }
+  # The American side from its right, on the Seoul road, to its left, on the Nonsan road, then what stands behind.
+  - name: "United States"
+    family: usa
+    units:
+      - { id: b-company, type: "infantry, B Company of the 34th Infantry", strength: unknown, claim: "040.80" }
+      - { id: first-battalion-34th, type: "infantry, the 1st Battalion of the 34th Infantry", commander: "Harold B. Ayres", strength: unknown, claim: "040.75" }
+      - { id: l-company, type: "infantry, L Company of the 34th Infantry", strength: unknown, claim: "040.79" }
+      - { id: second-battalion-19th, type: "infantry, the 2nd Battalion of the 19th Infantry", strength: unknown, claim: "040.79" }
+      - { id: third-battalion-34th, type: "infantry, the 3rd Battalion of the 34th Infantry", strength: unknown, claim: "040.85" }
+      - { id: american-guns, type: "artillery", strength: unknown, claim: "040.80" }
+      - { id: command-post, type: "command post of the 34th Infantry", commander: "Charles E. Beauchamp", strength: unknown, claim: "040.80" }
+      - { id: scouts, type: "the scouts of the division", strength: unknown, claim: "040.76" }
+      - { id: rocket-teams, type: "infantry and engineers with rocket launchers", strength: unknown, claim: "040.88" }
+      - { id: dean, type: "the general and the few men with him", commander: "William Dean", strength: unknown, claim: "040.90" }
+      - { id: main-column, type: "lorries and guns with the troops left in the city", strength: unknown, claim: "040.94" }
+      - { id: twenty-first-infantry, type: "infantry, the 21st Infantry", commander: "Richard W. Stephens", strength: unknown, claim: "040.75" }
+phases:
+  - page: daejeon-the-first-day
+    title: "Daejeon: The First Day"
+    opens: "Morning of 19 July. The 1st Battalion of the 34th Infantry stands across the Seoul road behind the Gapcheon, with B Company in front of it at Yuseong. Men of L Company hold the bridge on the Nonsan road, at the south end of the line. The 3rd Battalion is on the ridge between the airfield and the city, and the guns and the command post are at the airfield. The scouts are on their way in from Geumsan. The 21st Infantry is on the road near Okcheon. The northern 3rd Division and the 5th Regiment come towards Yuseong, and the rest of the 4th Division comes from Nonsan."
+    moves:
+      - { unit: third-division, does: "comes up to Yuseong from the northwest", basis: sourced, claim: "040.78" }
+      - { unit: fifth-regiment, does: "comes by the hill road from Gongju to Yuseong", basis: sourced, claim: "040.78" }
+      - { unit: nonsan-column, does: "comes from Nonsan by the road from the southwest and presses L Company at the bridge over the Gapcheon", basis: sourced, claim: "040.79" }
+      - { unit: scouts, does: "come into the city from Geumsan, so nobody watches the road from the south", basis: sourced, claim: "040.76" }
+      - { unit: northern-guns, does: "shell the airfield from just before noon", basis: sourced, claim: "040.80" }
+      - { unit: second-battalion-19th, does: "comes up after 13.00 and holds at the bridge on the Nonsan road, with a gap of a mile between it and the 1st Battalion to the north", basis: sourced, claim: "040.79" }
+      - { unit: b-company, does: "gives up Yuseong in the evening and goes back over the Gapcheon to its battalion", basis: sourced, claim: "040.80" }
+      - { unit: command-post, does: "moves after dark from the airfield into the city", basis: sourced, claim: "040.80" }
+      - { unit: american-guns, does: "move after dark from the airfield to the south edge of the city", basis: sourced, claim: "040.80" }
+      - { unit: night-march, does: "goes round in the night to the roads south and east of the city; whether by the road through Geumsan or across the mountains is not known, so the plan gives no path", basis: sourced, claim: "040.81" }
+    decides: "The line behind the Gapcheon still stands at nightfall, with a gap of a mile in it. In the night the northern infantry reaches the roads behind the city, and the Americans do not see what that means."
+  - page: daejeon-tanks-in-the-city
+    title: "Daejeon: Tanks in the City"
+    opens: "Before 3.00 on 20 July. The 1st Battalion of the 34th Infantry is across the Seoul road behind the Gapcheon, and the 2nd Battalion of the 19th Infantry at the bridge on the Nonsan road, with the gap between them. The 3rd Battalion is on the ridge between the airfield and the city. The command post is in the city, and the guns are on its south edge. Northern tanks and infantry stand before the 1st Battalion. Other northern infantry is already on the roads to Geumsan and Okcheon."
+    moves:
+      - { unit: northern-tanks, does: "attack with infantry down the Seoul road about 3.00 and break the 1st Battalion", basis: sourced, claim: "040.84" }
+      - { unit: fifth-regiment, does: "takes the airfield, by its own claim by 4.00", basis: sourced, claim: "040.85" }
+      - { unit: first-battalion-34th, does: "leaves its line and goes off into the hills south of the city", basis: sourced, claim: "040.84" }
+      - { unit: nonsan-column, does: "comes on along the Nonsan road", basis: reconstruction, why: "It attacked on this road on 19 July (040.79), and the battalion that held the road is gone from it by 13.00 (040.84). Appleman, ch. XI, has about a battalion of northern soldiers marching towards the city on it about noon, which no claim holds." }
+      - { unit: second-battalion-19th, does: "leaves its place on the Nonsan road, by 13.00 at the latest, and goes off into the hills south of the city", basis: sourced, claim: "040.84" }
+      - { unit: third-battalion-34th, does: "stays on its ridge between the airfield and the city through the morning", basis: sourced, claim: "040.85" }
+      - { unit: rocket-teams, does: "hit a tank before dawn at the crossroads just west of the city, and hunt others in the streets by day; with the guns they destroy 10 tanks", basis: sourced, claim: "040.88" }
+      - { unit: northern-tanks, does: "drive into the city from daybreak, singly or in small groups, with no infantry line behind them", basis: sourced, claim: "040.87" }
+      - { unit: dean, does: "leads men with a rocket launcher after a tank through the streets, and about 14.00 they destroy it in the centre", basis: sourced, claim: "040.90" }
+      - { unit: command-post, does: "stays in the city and believes that the two battalions still hold the line", basis: sourced, claim: "040.86" }
+    decides: "The line west of the city is gone. The tanks alone do not take the city, and the American command does not know that its two battalions there have left."
+  - page: daejeon-the-road-to-okcheon
+    title: "Daejeon: The Road to Okcheon"
+    opens: "Afternoon of 20 July. What is left in and beside the city is the 3rd Battalion of the 34th Infantry, the guns, the scouts and the command post. The other two battalions are in the hills to the south. Northern infantry holds the roads to Geumsan and Okcheon, and the main northern force is closing on the city. The 21st Infantry is in its old place near Okcheon."
+    moves:
+      - { unit: dean, does: "orders the withdrawal by daylight, about 14.00 by one account and about 15.00 by another", basis: sourced, claim: "040.91" }
+      - { unit: night-march, does: "holds the Geumsan road behind the city", basis: sourced, claim: "040.92" }
+      - { unit: night-march, does: "holds a mile of the Okcheon road from about two miles east of the city to the first tunnels", basis: sourced, claim: "040.93" }
+      - { unit: third-division, does: "closes on the city from the north and enters it late in the afternoon", basis: reconstruction, why: "The encyclopedia has the main northern force moving into the city that afternoon (the quote of 040.92) and names no division. Appleman, ch. XI, has the 3rd Division press the city beside the 5th Regiment, reach round its north side and enter it late in the afternoon, which no claim holds." }
+      - { unit: third-battalion-34th, does: "comes down from its ridge into the city to join the column", basis: reconstruction, why: "The claims leave it on the ridge in the morning (040.85) and have the column gather in the city (040.94). Appleman, ch. XI, has it brought by lorry to the starting point of the column, which no claim holds." }
+      - { unit: main-column, does: "leaves just after 18.00 through burning streets and sniper fire; part of it takes a wrong turn into a school yard with no way out, and the rest is stopped by mortar fire on the Okcheon road just outside the city", basis: sourced, claim: "040.94" }
+      - { unit: dean, does: "misses the turn to Okcheon and drives south on the Geumsan road into a block; in the night he goes for water for the wounded in the hills and does not come back", basis: sourced, claim: "040.97" }
+      - { unit: twenty-first-infantry, does: "stays in its place near Okcheon, three or four miles from the block, and does not know in time what is happening", basis: sourced, claim: "040.95" }
+    decides: "Daejeon is in northern hands. The division has lost 1,150 of 3,933 men by the American count, and its general is missing. The delay has given the 1st Cavalry Division time to come up to Yeongdong."
+card:
+  site: "Daejeon"
+  sides:
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Lee Kwon-mu", "Lee Yong-ho"]
+      casualties: "Appleman: infantry losses apparently light; at least 15 tanks destroyed, possibly 20 or more"
+      casualties_claims: ["040.101"]
+    - name: "United States"
+      family: usa
+      commanders: ["William Dean", "Charles E. Beauchamp"]
+      strength: "Appleman: 3,933 engaged"
+      strength_claims: ["040.100"]
+      casualties: "Appleman: 1,150 dead, wounded and missing; Encyclopedia of Korean Culture: 1,095, with those captured"
+      casualties_claims: ["040.100"]
+  outcome: "Northern victory"

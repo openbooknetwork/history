@@ -1,0 +1,42 @@
+agent: story-auditor
+task: audit-story
+round: 3
+fixed: {}
+sent_back: {}
+read_this_round:
+  - "images 010 to 060, for the first time: each image a page, marker or card shows, its caption and credit against what its Commons page gives in .candidates, and its place against the text beside it. None is at fault."
+  - "zones, maps, battles and texts stand at the fingerprints of round 2. Their pages were read again for the images alone, and the claims were not checked again against the sources."
+earlier_rounds:
+  - "round 1 fixed one fault, in maps 030, task-force-smith: the note of the marker osan counted in miles. It now reads 'About 5 km behind the American ridge, 5 July 1950' (claim 030.6)."
+  - "round 2 found none."
+plan_faults_ruled:
+  - "seoul-in-danger, the northern army at the foot of the last hills: put right in claim 020.11, text.yaml and the page."
+  - "Rivers undrawn on the pages that are no battle plan, most of all han-bridges: left to the user by the overseer's ruling in decisions.md."
+  - "The card of Chuncheon names no northern commander: left open by the overseer's ruling in decisions.md."
+  - "Eight images show twice, seven in a text and on the card of the same page. On jinju, which ends on 31 July, the shared marker busan shows marines landing on 2 August. Left as they are by the overseer's ruling in decisions.md, so no image finder is failed for them."
+plan_faults: []
+unresolved:
+  - {page: war-at-ongjin, question: "The day of Kim Il Sung's broadcast, 25 or 26 June, and how many men left Ongjin by ship."}
+  - {page: kaesong-and-the-imjin, question: "Why the Imjin bridge was not blown, and how long the 1st Division held on the river."}
+  - {page: chuncheon-the-soyang-crossed, question: "The day Chuncheon was lost, 27 or 28 June."}
+  - {page: seoul-falls, question: "The hour the centre of Seoul fell, and the fate of the men on Namsan."}
+  - {page: han-bridges, question: "Who gave the order, how many died and how many of them were civilians."}
+  - {page: killings-behind-the-armies, question: "The dead of the hospital and of the Bodo League, and who ordered the killing of the league's members."}
+  - {page: dongnak-ri, question: "The day of the attack, and which battalion opened it."}
+  - {page: jincheon, question: "The day the town was lost, 8 or 11 July."}
+  - {page: jochiwon, question: "Whether the 21st Infantry won any time."}
+  - {page: sannae, question: "The days of the killings and the number of the dead."}
+  - {page: the-geum-line, question: "The night and the number of the wounded killed near Duman-ri."}
+  - {page: under-northern-rule, question: "How harsh northern rule was, and how many were taken north or forced into the northern army."}
+  - {page: the-ambushes-at-hwaryeongjang, question: "The day of the second ambush and the end of the battle."}
+  - {page: the-coast-road-at-yeongdeok, question: "The days on which the town changed hands, and who held it on 3 August."}
+  - {page: daejeon-the-road-to-okcheon, question: "The hour of the fall, and the losses of both sides."}
+  - {page: the-road-to-andong, question: "The day Yeongju was lost."}
+  - {page: the-road-to-sangju, question: "How well the 24th Infantry fought, and its losses."}
+  - {page: no-gun-ri, question: "Whether there was an order or an air attack, how long the firing lasted and how many died."}
+  - {page: behind-the-nakdong, question: "Whether the bridge at Tuksong-dong is the Goryeong bridge."}
+build: "The tool placeholders prints ok. The strict build fails on one thing: the store holds no upload of this story (HTTP 404). It passes with --no-store added. The user's upload is still to do, and the strict build is to run again after it."
+captures: "At 390 wide, built with --local-assets so that the images load. Dark: the map and the text of the 29 pages that are no phase page. Light: the text of one page of each section. The 14 phase pages have no image and were not captured this round. At 2500 high the capture cuts the foot of the longest pages."
+unclear:
+  - "audit_story.md gives a build without --local-assets, and its captures show no image before the upload. The reader's report has the same: 'No image loads in the built site'. Proposed: add --local-assets to the build line of both task files."
+  - "A server started with & in one command is dead in the next. The task file could say to start it as a background command."

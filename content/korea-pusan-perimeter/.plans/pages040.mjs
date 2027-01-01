@@ -110,7 +110,7 @@ const pages = {
     },
     markers: {
       yeongcheon: [P.yeongcheon, 'landmark', S, 'yeongcheon-1950'],
-      'gyeongju-mid-september': [P.gyeongju, 'landmark', S], sinnyeong: [P.sinnyeong, 'shield', S], 'bohyeon-mountain': [P.bohyeon, 'mountain', N],
+      'pohang-early-september': [P.pohang, 'anchor', S], 'gyeongju-mid-september': [P.gyeongju, 'landmark', S], sinnyeong: [P.sinnyeong, 'shield', S], 'bohyeon-mountain': [P.bohyeon, 'mountain', N],
     } },
   'hill-314': { nnn: '070',
     routes: ['7th-cavalry-1950-hill-314'],
@@ -124,13 +124,13 @@ const pages = {
     markers: {
       inchon: [P.inchon, 'ship', S, 'inchon-sea-wall-1950'], 'busan-september': [P.busan, 'anchor', S],
       'masan-mid-september': [P.masan, 'shield', S], 'yeongsan-mid-september': [P.yeongsan, 'shield', S],
+      'pohang-mid-september': [P.pohang, 'anchor', N],
     } },
 };
-// The markers of two pages and more, with a label and no note. Pohang is southern on 3 September and northern on the 15th,
-// so its marker names no family.
+// The markers of two pages and more, with a label and no note. Pohang has two markers, each on its own page: it is
+// southern on 3 September and northern on the 15th.
 const shared = {
   'daegu-september': [P.daegu, 'landmark', S], 'dabu-dong': [P.dabuDong, 'house', N], gasan: [P.gasan, 'castle', N],
-  'pohang-mid-september': [P.pohang, 'anchor', null],
 };
 
 // Notes of the plan that name no side: the note here says who. The plan's note on Bohyeon mountain tells what the

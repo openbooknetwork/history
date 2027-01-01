@@ -106,3 +106,7 @@
   247.79 usd.
 - session pre-plan-20261231T233959-36c74267: ended
 - session plan-20261231T234601-7a4296a9: ended
+- step build: done, 2027-01-01, with its images to be found later: 35 pages, 49 placeholders. Maps, phase pages, texts,
+  the editor, the reader and the story auditor passed; `harita check`, `rules_lint`, `generated_check` and `names_check`
+  print ok, and the build warns of the waiting images alone. Cost so far: 264.10 usd.
+- session build-20261231T203018-f7774940: ended

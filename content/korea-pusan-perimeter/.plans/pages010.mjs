@@ -27,7 +27,7 @@ const P = {
   bihak: [129.227, 36.1527], goryeongBridge: [128.3876, 35.7532],
   busan: [129.04, 35.11],          // the city by its harbour
   bongamRi: [128.375, 35.13],      // the site the Wikipedia article on Bloody Gulch gives
-  dundeok: [128.34, 35.18],        // the plan of section 020 gives it for its marker
+  dundeok: [128.3685, 35.2035],    // as in pages020.mjs: beside Ogok, one and a quarter miles west of Battle Mountain's crest
   // set by distances in Appleman
   changcheon: [128.162, 35.075],   // three and a half miles east of Sacheon, on the coast road
   samuniDong: [128.413, 35.765],   // a mile and a half beyond the bridge
@@ -127,9 +127,11 @@ const pages = [
           P.goseong, [128.309, 35.023], [128.225, 35.073], [128.199, 35.077], P.changcheon]),
       'us-5th-regimental-1950-bongam-ri': route('The American 5th Regimental Combat Team advances by Bongam-ri to the pass before Jinju, 10 – 11 August 1950', 'usa',
         INLAND),
-      // a reconstruction: the trail down the valley is Appleman's, the start at Dundeok inferred
+      // a reconstruction: the trail down the valley is Appleman's, the start at Dundeok inferred. The line follows the
+      // stream Jinjeoncheon (OpenStreetMap) down the valley, and goes straight from Dundeok to the head of the stream
       'northern-13th-regiment-1950-bongam-ri': route('Northern armour comes down from Dundeok to Bongam-ri, 12 August 1950', 'north-korea',
-        [P.dundeok, [128.355, 35.166], [128.368, 35.149], P.bongamRi]),
+        [P.dundeok, [128.3827, 35.1845], [128.379, 35.1818], [128.3795, 35.1791], [128.3776, 35.1743], [128.3726, 35.1698],
+          [128.3702, 35.1643], [128.3714, 35.1574], [128.369, 35.1545], [128.3684, 35.1476], [128.3727, 35.1394], P.bongamRi]),
     },
     markers: {
       'bongam-ri': { lnglat: P.bongamRi, icon: 'skull', color: 'north-korea', label: 'Bongam-ri',

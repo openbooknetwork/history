@@ -152,11 +152,14 @@ lines:
     km: 17.6
   - 'n': 19
     kind: estimate
-    why: 'round the north of Seobuk mountain and west to the pass called the Notch: Haman and Chungam-ni inside (010.69), and no claim gives a place between'
+    why: >-
+      round the north of Seobuk mountain and of the mining villages of Dundeok and Ogok on its western slope, the northern base (020.69), then west to the pass
+      called the Notch: Haman and Chungam-ni inside (010.69). Appleman, chapter 20, has northern troops in these mines as early as the first week of August and
+      never driven out; that they held them on 31 July is inferred, as for the mountain. No claim gives the line
     from: [128.437, 35.172]
     to: [128.285, 35.213]
-    points: 5
-    km: 14.8
+    points: 9
+    km: 16.5
   - 'n': 20
     kind: estimate
     why: >-
@@ -179,34 +182,37 @@ lines:
     kind: estimate
     why: >-
       the highest peak of Seobuk mountain northern (020.106, 040.119) and Pil peak southern (020.105, 040.118): from the hills west of Jindong-ri east and north
-      of the one and south of the other; no claim gives the line
+      of the one and south of the other, to the head of the valley below Dundeok, by which the northern trail comes down to Bongam-ri (Appleman, chapter 16):
+      the valley is northern; no claim gives the line
     from: [128.437, 35.12]
-    to: [128.368, 35.17]
+    to: [128.387, 35.183]
     points: 7
-    km: 12.5
+    km: 10.4
   - 'n': 23
     kind: estimate
     why: the peak of Seobuk mountain southern, and the high ground 1,000 yards south-west of it northern (020.105); no claim gives the line
     from: [128.437, 35.12]
-    to: [128.368, 35.17]
+    to: [128.387, 35.183]
     points: 5
-    km: 10.1
+    km: 8.8
   - 'n': 24
     kind: estimate
-    why: west of the ridge west of Haman, Battle Mountain southern (020.70, 020.74); how far down the west slope is a guess
-    from: [128.368, 35.17]
+    why: >-
+      west of the ridge west of Haman, Battle Mountain southern (020.70, 020.74), between its crest and the villages of Dundeok and Ogok at its western foot,
+      the northern base (020.69), and north of them back to the west; how far down the west slope is a guess
+    from: [128.387, 35.183]
     to: [128.36, 35.218]
-    points: 3
-    km: 5.6
+    points: 5
+    km: 5.1
   - 'n': 25
     kind: estimate
     why: >-
       Battle Mountain northern, with Pil peak to the south-east and the lower hill to the east of it southern (020.74, 040.116, 040.117); no claim gives the
       line
-    from: [128.368, 35.17]
+    from: [128.387, 35.183]
     to: [128.36, 35.218]
     points: 6
-    km: 9.3
+    km: 6.9
   - 'n': 26
     kind: estimate
     why: >-
@@ -725,128 +731,128 @@ zones:
     sourced_km: 0
     estimated_km: 2936
     other_km: 0
-    inside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobuk: ok, gigye: ok, pyongyang: ok, seoul: ok, wonsan: ok, mokpo: ok}
+    inside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobuk: ok, dundeok: ok, ogok: ok, gigye: ok, pyongyang: ok, seoul: ok, wonsan: ok, mokpo: ok}
     outside: {jeju: ok, ulleungdo: ok}
   south-korea-1950-07-31:
     lines: [13, 14, 16, 17, 19, 20, 39, 42, 43, 44, 78, 79, 80, 82, 83]
-    edge_km: 972
+    edge_km: 974
     sourced_km: 0
-    estimated_km: 973
+    estimated_km: 975
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, uiseong: ok, chungamRi: ok, notch: ok, hill181: ok, bend: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, dabuDong: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, seobuk: ok, muchonRi: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, seobuk: ok, muchonRi: ok}
   south-korea-1950-08-05:
     lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 17, 19, 20, 40, 41, 42, 43, 45, 78, 79, 80, 82, 83]
-    edge_km: 1022
+    edge_km: 1023
     sourced_km: 126
-    estimated_km: 897
+    estimated_km: 899
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, uiseong: ok, chungamRi: ok, notch: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hill409: ok, hyeonpung: ok, waegwan: ok, hill303: ok, dabuDong: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, seobuk: ok, muchonRi: ok, hill181: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, seobuk: ok, muchonRi: ok, hill181: ok}
   south-korea-1950-08-08:
     lines: [1, 2, 4, 5, 6, 7, 8, 9, 10, 13, 14, 16, 18, 19, 21, 28, 40, 41, 42, 43, 44, 78, 79, 80, 82, 83]
-    edge_km: 1037
+    edge_km: 1039
     sourced_km: 113
-    estimated_km: 925
+    estimated_km: 927
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, uiseong: ok, chungamRi: ok, notch: ok, hill181: ok, changnyeong: ok, hill409: ok, hyeonpung: ok, waegwan: ok, hill303: ok, dabuDong: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, seobuk: ok, hill255: ok, muchonRi: ok, bend: ok, obong: ok, cloverleaf: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, seobuk: ok, hill255: ok, muchonRi: ok, bend: ok, obong: ok, cloverleaf: ok}
   south-korea-1950-08-14:
     lines: [1, 2, 4, 5, 7, 8, 9, 10, 13, 15, 16, 22, 24, 27, 28, 37, 46, 48, 53, 59, 68, 78, 79, 80, 82, 83, 84, 85]
-    edge_km: 1002
+    edge_km: 999
     sourced_km: 99
-    estimated_km: 904
+    estimated_km: 902
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, changnyeong: ok, hyeonpung: ok, hill268: ok, waegwan: ok, hill303: ok, hill328: ok, suam: ok, dabuDong: ok, cheonpyeong: ok, sinjumak: ok, gasan: ok, bohyeon: ok, angang: ok, cheongha: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, hill409: ok, yuhak: ok, gigye: ok, heunghae: ok, pohang: ok, notch: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, hill409: ok, yuhak: ok, gigye: ok, heunghae: ok, pohang: ok, notch: ok}
   south-korea-1950-08-17:
     lines: [1, 2, 4, 5, 7, 8, 9, 10, 13, 15, 16, 22, 24, 27, 29, 37, 46, 51, 59, 68, 82, 83]
-    edge_km: 930
+    edge_km: 927
     sourced_km: 99
-    estimated_km: 831
+    estimated_km: 829
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, battle: ok, pil: ok, cloverleaf: ok, hill109: ok, changnyeong: ok, hyeonpung: ok, hill268: ok, waegwan: ok, hill303: ok, hill328: ok, suam: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, cheongha: ok, sinjumak: ok, cheonpyeong: ok, seobuk: ok, bend: ok, obong: ok, hill409: ok, yuhak: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, cheongha: ok, sinjumak: ok, cheonpyeong: ok, seobuk: ok, bend: ok, obong: ok, hill409: ok, yuhak: ok, gigye: ok, pohang: ok}
   south-korea-1950-08-18:
     lines: [1, 2, 4, 5, 7, 8, 9, 10, 13, 16, 22, 24, 27, 30, 31, 32, 37, 46, 48, 52, 59, 69, 78, 79, 81, 82, 83]
-    edge_km: 948
+    edge_km: 946
     sourced_km: 104
-    estimated_km: 846
+    estimated_km: 843
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, suam: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, tongyeong: ok, hill311: ok, cheonpyeong: ok, sinjumak: ok, seobuk: ok, hill409: ok, yuhak: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, tongyeong: ok, hill311: ok, cheonpyeong: ok, sinjumak: ok, seobuk: ok, hill409: ok, yuhak: ok}
   south-korea-1950-08-21:
     lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 22, 25, 27, 37, 47, 48, 52, 59, 70, 78, 79, 80, 82, 83]
-    edge_km: 961
-    sourced_km: 111
-    estimated_km: 851
-    other_km: 0
-    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, bend: ok, hill311: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, battle: ok, suam: ok, yuhak: ok, hill409: ok, seobuk: ok, cheonpyeong: ok, sinjumak: ok}
-  south-korea-1950-08-23:
-    lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 49, 52, 59, 70, 78, 79, 80, 82, 83]
-    edge_km: 956
+    edge_km: 957
     sourced_km: 111
     estimated_km: 847
     other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, bend: ok, hill311: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, battle: ok, suam: ok, yuhak: ok, hill409: ok, seobuk: ok, cheonpyeong: ok, sinjumak: ok}
+  south-korea-1950-08-23:
+    lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 49, 52, 59, 70, 78, 79, 80, 82, 83]
+    edge_km: 954
+    sourced_km: 111
+    estimated_km: 845
+    other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, seobuk: ok, yuhak: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, soiRi: ok, gasan: ok, bohyeon: ok, angang: ok, gigye: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobukSouthWest: ok, suam: ok, hill409: ok, sinjumak: ok, cheonpyeong: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobukSouthWest: ok, suam: ok, hill409: ok, sinjumak: ok, cheonpyeong: ok}
   south-korea-1950-08-27:
     lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 49, 53, 59, 71, 78, 79, 80, 82, 83]
-    edge_km: 964
+    edge_km: 963
     sourced_km: 111
-    estimated_km: 855
+    estimated_km: 853
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, seobuk: ok, yuhak: ok, cheonpyeong: ok, sinjumak: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobukSouthWest: ok, suam: ok, hill409: ok, gigye: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobukSouthWest: ok, suam: ok, hill409: ok, gigye: ok}
   south-korea-1950-08-31:
     lines: [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 16, 23, 24, 27, 37, 50, 53, 59, 72, 78, 79, 80, 82, 83]
-    edge_km: 958
+    edge_km: 956
     sourced_km: 111
-    estimated_km: 848
+    estimated_km: 846
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, seobuk: ok, yuhak: ok, suam: ok, cheonpyeong: ok, sinjumak: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, northOfUpo: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, hill409: ok, gigye: ok, hill99: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, hill409: ok, gigye: ok, hill99: ok}
   south-korea-1950-09-02:
     lines: [1, 2, 5, 7, 8, 9, 10, 13, 16, 22, 24, 27, 33, 35, 37, 49, 53, 59, 72, 78, 79, 80, 82, 83]
-    edge_km: 983
+    edge_km: 980
     sourced_km: 91
-    estimated_km: 893
-    other_km: 0
-    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, yuhak: ok, cheonpyeong: ok, sinjumak: ok, boncho: ok, northOfUpo: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, westOfYeongsan: ok, changnyeong: ok, suam: ok, hill409: ok, gigye: ok, hill99: ok}
-  south-korea-1950-09-03:
-    lines: [1, 2, 5, 8, 9, 13, 16, 22, 24, 27, 34, 35, 38, 54, 60, 61, 73, 78, 79, 80, 82, 83]
-    edge_km: 964
-    sourced_km: 80
-    estimated_km: 885
-    other_km: 0
-    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, westOfYeongsan: ok, boncho: ok, northOfUpo: ok, waegwan: ok, hill464: ok, hill570: ok, angang: ok, pohang: ok, jacheon: ok, giryong: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, hill409: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, bohyeon: ok, valleyRoad: ok, gigye: ok}
-  south-korea-1950-09-07:
-    lines: [1, 2, 5, 8, 11, 13, 15, 16, 22, 25, 27, 36, 38, 55, 56, 60, 62, 63, 67, 74, 78, 79, 80, 82, 83]
-    edge_km: 979
-    sourced_km: 89
     estimated_km: 891
     other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, yuhak: ok, cheonpyeong: ok, sinjumak: ok, boncho: ok, northOfUpo: ok, hyeonpung: ok, waegwan: ok, hill303: ok, hill328: ok, dabuDong: ok, gasan: ok, bohyeon: ok, angang: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, westOfYeongsan: ok, changnyeong: ok, suam: ok, hill409: ok, gigye: ok, hill99: ok}
+  south-korea-1950-09-03:
+    lines: [1, 2, 5, 8, 9, 13, 16, 22, 24, 27, 34, 35, 38, 54, 60, 61, 73, 78, 79, 80, 82, 83]
+    edge_km: 962
+    sourced_km: 80
+    estimated_km: 883
+    other_km: 0
+    inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, battle: ok, pil: ok, westOfYeongsan: ok, boncho: ok, northOfUpo: ok, waegwan: ok, hill464: ok, hill570: ok, angang: ok, pohang: ok, jacheon: ok, giryong: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, seobuk: ok, bend: ok, obong: ok, cloverleaf: ok, changnyeong: ok, hyeonpung: ok, hill409: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, bohyeon: ok, valleyRoad: ok, gigye: ok}
+  south-korea-1950-09-07:
+    lines: [1, 2, 5, 8, 11, 13, 15, 16, 22, 25, 27, 36, 38, 55, 56, 60, 62, 63, 67, 74, 78, 79, 80, 82, 83]
+    edge_km: 974
+    sourced_km: 89
+    estimated_km: 887
+    other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314: ok, hill660: ok, hill300: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, bohyeon: ok, giryong: ok, jacheon: ok, southHills: ok, angang: ok, angangRoad: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, bohyeon: ok, giryong: ok, jacheon: ok, southHills: ok, angang: ok, angangRoad: ok, gigye: ok, pohang: ok}
   south-korea-1950-09-09:
     lines: [1, 2, 5, 8, 12, 13, 15, 16, 22, 25, 27, 36, 38, 55, 56, 60, 62, 64, 67, 75, 78, 79, 80, 82, 83]
-    edge_km: 1000
+    edge_km: 996
     sourced_km: 81
-    estimated_km: 921
+    estimated_km: 916
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314: ok, hill660: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, bohyeon: ok, giryong: ok, jacheon: ok, station: ok, impo: ok, ahwa: ok, hill300: ok, hill482: ok, hill510: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, bohyeon: ok, giryong: ok, jacheon: ok, station: ok, impo: ok, ahwa: ok, hill300: ok, hill482: ok, hill510: ok, angang: ok, gigye: ok, pohang: ok}
   south-korea-1950-09-11:
     lines: [1, 2, 5, 8, 12, 13, 15, 16, 22, 25, 27, 36, 38, 55, 57, 60, 62, 65, 67, 76, 78, 79, 80, 82, 83]
-    edge_km: 963
+    edge_km: 958
     sourced_km: 81
-    estimated_km: 884
+    estimated_km: 879
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, pil: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314south: ok, hill660: ok, station: ok, southHills: ok, impo: ok, ahwa: ok, hill300: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, hill314: ok, bohyeon: ok, giryong: ok, jacheon: ok, hill482: ok, hill510: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, hill570: ok, hill314: ok, bohyeon: ok, giryong: ok, jacheon: ok, hill482: ok, hill510: ok, angang: ok, gigye: ok, pohang: ok}
   south-korea-1950-09-15:
     lines: [1, 2, 5, 8, 11, 13, 15, 16, 26, 27, 36, 38, 55, 58, 60, 62, 66, 67, 77, 78, 79, 80, 82, 83, 86]
     edge_km: 958
@@ -854,10 +860,10 @@ zones:
     estimated_km: 871
     other_km: 0
     inside: {busan: ok, samnangjin: ok, gyeongsan: ok, daegu: ok, masan: ok, changwon: ok, jindongRi: ok, komamRi: ok, haman: ok, namji: ok, miryang: ok, yeongsan: ok, yongpo: ok, sibidang: ok, yeongcheon: ok, gyeongju: ok, airfield: ok, guryongpo: ok, sinnyeong: ok, palgong: ok, chirwon: ok, geoje: ok, jeju: ok, ulleungdo: ok, tongyeong: ok, wonmun: ok, jangpyeong: ok, lowerHill: ok, westOfYeongsan: ok, changnyeong: ok, boncho: ok, hill314: ok, hill660: ok, hill570part: ok, hill755: ok, station: ok, impo: ok, ahwa: ok, hill300: ok, hill482: ok, hill510: ok, wolmido: ok, inchonShore: ok}
-    outside: {jinju: ok, yeongdeok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, pil: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, bohyeon: ok, giryong: ok, angang: ok, gigye: ok, pohang: ok}
+    outside: {jinju: ok, yeongdeok: ok, dundeok: ok, ogok: ok, gunwi: ok, waegwan: ok, hill464: ok, hill303: ok, hill328: ok, suam: ok, yuhak: ok, hill448: ok, sinjumak: ok, cheonpyeong: ok, dabuDong: ok, gasan: ok, seobuk: ok, pil: ok, battle: ok, bend: ok, obong: ok, cloverleaf: ok, hyeonpung: ok, bohyeon: ok, giryong: ok, angang: ok, gigye: ok, pohang: ok}
 totals:
   zones: 17
   sourced_lines: 14
   estimated_lines: 75
   sourced_km: 151
-  estimated_km: 5046
+  estimated_km: 5041

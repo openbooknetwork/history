@@ -1,4 +1,4 @@
-[Yeongcheon](@yeongcheon) is a road junction behind the front, on the road that joins [Daegu](@daegu-september) and [Pohang](@pohang-mid-september). An army that takes it can turn west, against Daegu and the rear of the Americans there. It can also turn south-east to [Gyeongju](@gyeongju-mid-september), on the way to Busan.
+[Yeongcheon](@yeongcheon) is a road junction behind the front, on the road that joins [Daegu](@daegu-september) and [Pohang](@pohang-early-september). An army that takes it can turn west, against Daegu and the rear of the Americans there. It can also turn south-east to [Gyeongju](@gyeongju-mid-september), on the way to Busan.
 
 @image yeongcheon-1950
 

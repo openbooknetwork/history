@@ -10,8 +10,10 @@ The rules every agent of this story follows, beyond `agents/`.
 - **One battle a page.** A page is earned where the map changes. A battle of another story is named in a line at most.
 - **Phase pages for four battles only:** White Horse, Triangle Hill, Pork Chop in July and the Chinese attack at
   Kumsong. No phase shows a position that no file gives.
-- **Arrowhead in July 1953 has no page and no card.** It is told in a line on the lead page of Pork Chop in July,
-  with the days 6 to 11 July.
+- **Arrowhead in July 1953 has no page and no card.** It is told in two lines, each on the page of its day. The lead
+  page of Pork Chop in July, `pork-chop-in-july`, tells the Chinese attack of 6 July and nothing of how it ends. The
+  phase page `pork-chop-the-ride-down` tells that the Chinese pull back on 11 July, after six days. Claim 040.76
+  serves both pages.
 - **What the brief gives "in a line" or "in two lines" stays that short,** and gets no page, no card and no marker that
   the page's map does not need.
 - **Triangle Hill and Sniper Ridge are two pages.** That the Chinese count them as one battle, Shangganling, is said.

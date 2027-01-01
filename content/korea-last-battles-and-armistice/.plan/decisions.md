@@ -53,3 +53,21 @@
   late January 1953. Two declined failures of the plan's check asked for them.
 - 2027-01-01 the overseer changed `research/050.yaml`: the new claim 050.97, the Chinese 74th Division beside the 72nd on
   13 July 1953, from two Chinese accounts. A declined failure of the battle plan's check asked for it.
+- 2027-01-01 ruling on a declined failure: check-plan-f749b9fb on write-plan-7691afd0, page boulder-city: upheld —
+  research/050.yaml now holds the figures as claim 050.98, from Meid, for the page boulder-city. Add them to the
+  casualties of China in battles.yaml and on the card, as the marines' estimates for parts of the battle beside the
+  Australian one, and name 050.98 in casualties_claims. Keep the Chinese 46th Army under casualties_missing, since
+  neither figure is a total for it, and let its reason name claim 050.98 in place of saying that no claim holds these.
+- 2027-01-01 the overseer changed `research/050.yaml`: the new claim 050.98, Meid's estimates of the Chinese losses at
+  Boulder City on 24 to 25 July and in the night of 25 to 26 July 1953. A declined failure of the plan's check asked
+  for it.
+- 2027-01-01 cloud ruling: the line on Arrowhead in July 1953 is split, the attack of 6 July on `pork-chop-in-july` and the
+  end of 11 July on `pork-chop-the-ride-down` — the lead page told a day after its first phase opens, which the plan's
+  check refuses and which gives away a later day. This takes the place of the away ruling that gave the lead page the
+  whole line. Changed: `brief.md`, `rules.md` and the reason of `040-arrowhead` in `rulings.yaml`; `outline`, `pre-plan`
+  and `plan` run again for it.
+- 2027-01-01 cloud ruling: the brief agreed again at 44 pages (13, 7, 7, 7, 10), 11 of them phase pages — the one change
+  since the last agreement is the split of the line on Arrowhead in July 1953, and no page, battle or day moves. Left for
+  `plan`: claim 040.76 in `research/040.yaml` lists `pork-chop-in-july` alone under `pages`, and now serves
+  `pork-chop-the-ride-down` too.
+- session outline-20270101T220956-bc2528fa: ended

@@ -2,3 +2,5 @@
 - outline: `sources.yaml` has no kind for popular or press pieces; six of the brief's addresses were marked `institution`.
 - outline: `find_references.md` asks for a least number of scholarly sources in each section, and the check counts only the total.
 - cloud: the first build of `/build-story` cannot run on a story with no `pages/` yet: `harita build` ends with "Cannot convert undefined or null to object". The run went on without it.
+- plan: the story's rules asked for a day on a battle's lead page that the lead page's check refuses. The check offers the battle coordinator no ask, so it was started until the launcher stopped it. The overseer changed the brief.
+- plan: the wait for a launcher, a background command, was stopped after two hours while the launcher went on; it was started again.

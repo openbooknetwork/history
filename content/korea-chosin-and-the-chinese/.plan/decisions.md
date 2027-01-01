@@ -70,7 +70,7 @@
 - step map-design: done, 2027-01-01.
 - step rough-zones: done, 2027-01-01.
 - step plans: done, 2027-01-01.
-- step plan-check: done, 2027-01-01. Cost so far  dollars, without the four agents cut off at the time limit.
+- step plan-check: done, 2027-01-01. Cost so far 146.92 dollars, without the four agents cut off at the time limit.
 - session plan-20270101T193402-b76833c4: ended. All 42 tasks of `plan` are completed.
 - cloud ruling: the brief is not mended before the build — `rules.md` overrides its two outdated points by name, and a
   change of the brief would ask for every workflow again with no page changed.

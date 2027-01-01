@@ -785,7 +785,7 @@ IMAGES_LATER = ("The images of this story are found later, in another build: no 
 
 # The overseer's tasks that are a ruling and nothing else. Its other tasks, such as the rules, need no one's word.
 RULINGS = ("agree-coverage", "settle-brief", "agree-brief", "agree-page-lists", "agree-thin-claims",
-           "answer-brief-asks", "rule-declined")
+           "answer-brief-asks", "answer-holder-asks", "rule-declined")
 TRANSLATION = "translation"
 # The units of a translation's run, as the tasks of `workflows/translation/` name them: lisan's question before
 # any agent starts reads the same texts as the gates.

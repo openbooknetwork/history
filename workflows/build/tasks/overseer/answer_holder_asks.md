@@ -37,8 +37,9 @@ or the plan's `holder` wrong. Its task waits until you answer. The context lists
   line is then gone. Where the plan keeps the word, put `stands` in the place of `plan`.
 - Neither is wrong: answer `stands`, with the source. The line is the keeper's again, and the zone is redrawn.
 
-An answer is given once: the keeper may not ask a second time on a line you answered. Write each answer and its reason
-to `decisions.md` too. Where an ask of the context has a `fault`, your answer has a fault of form: put it right.
+An answer is given once: the keeper may not ask a second time on a line you answered. With the user present, show each
+ask with the answer you propose, and ask. Write each answer and its reason to `decisions.md` too. Where an ask of the
+context has a `fault`, your answer has a fault of form: put it right.
 
 ## Done
 

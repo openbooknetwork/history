@@ -329,6 +329,14 @@ def test_the_tasks_of_the_build_hold_the_held_places_and_no_other_validation(roo
     assert answered == {(role, "held-places") for role in asks.ASKED["held-places"]}
 
 
+@pytest.mark.parametrize("name", ["pre-plan", "plan", "build"])
+def test_an_ask_of_the_overseer_waits_for_who_gives_the_rulings(root, monkeypatch, name):  # noqa: F811
+    early.build(root)
+    tasks = early.load(name, early.STORY, monkeypatch, root / "content").tasks
+    answers = {task.get_name() for task in tasks if getattr(task, "role", None) == "overseer"}
+    assert answers and answers <= set(launcher.RULINGS)
+
+
 # the asks, read alone
 
 

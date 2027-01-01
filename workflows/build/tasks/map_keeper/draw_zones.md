@@ -104,7 +104,7 @@ as the reason.
 
 ## Limits
 
-- Write only the files of "Writes".
+- Write only the files of "Writes", and an ask into the file the context names.
 - A zone the map design gives no basis stays undrawn, and goes into your report.
 - A failure of the map auditor is put right in the generator or in `zones.yaml`.
 - A line of `lacks` on a marker and its `holder` comes once the maps are drawn. Read the claims and the zone's `land`.

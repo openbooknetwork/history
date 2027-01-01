@@ -75,24 +75,24 @@ At the end of each step:
 
 1. Copy the agents' cost records, `.winslow/local/agents/*.json` and `.winslow/local/agents/costs.jsonl`, into
    `content/<story>/.plan/run/`.
-2. Run `uv run python -m story.tools.transcripts_pack pack`. It adds what is new among the session's transcripts
-   to `transcripts-pack/`. The transcripts end with the session, and they say why a step cost what it did.
-3. Run `uv run python -m story.tools.pack pack all --story <story>`. It adds what is new among the story's review
+2. Run `uv run python -m story.tools.pack pack all --story <story>`. It adds what is new among the story's review
    rounds, the snapshots they name, its Wikipedia files, its image originals and its agents' records to `packs/`, as
    "Packs" in `agents/overseer.md` says. It adds the references too, sealed, where the environment holds their key in
    `STORY_PACK_KEY`, and passes over them where it does not: make no key in a cloud session. Whoever goes on with the
    story on another machine needs them: the build that finds the images runs there.
-4. Save with the step's name in the message, `--shared`, `--also transcripts-pack packs`, and `--push`. The branch then
+3. Save with the step's name in the message, `--shared`, `--also packs`, and `--push`. The branch then
    reads as the plan unfolded, and a container that is taken away loses one step at the most.
+
+The session's transcripts are never packed, committed or pushed: the repository is public, and a transcript holds all
+that a session read and said.
 
 Where the story's branch holds a folder `packs/<kind>/<story>/`, of any kind, unpack it before
 `harita sources` and the launcher's first run, as "Packs" says. Where the unpack ends with status 1, abort: nobody is
 there to ask.
 
-The reviewer runs `uv run python -m story.tools.transcripts_pack unpack` and
-`uv run python -m story.tools.pack unpack all --story <story>` after pulling the branch. The merge is made on a
-machine and not with GitHub's button: on `main`, `git merge --squash <branch>`, then
-`uv run python -m story.tools.pack drop`, then `git commit`. The drop clears both folders and the records of step 1.
+The reviewer runs `uv run python -m story.tools.pack unpack all --story <story>` after pulling the branch.
+The merge is made on a machine and not with GitHub's button: on `main`, `git merge --squash <branch>`, then
+`uv run python -m story.tools.pack drop`, then `git commit`. The drop clears `packs/` and the records of step 1.
 The pull request's check `packs` stays red: a pack is for transport, and `scripts/no-packs.sh` keeps it off `main`
 and out of a release.
 
@@ -101,7 +101,7 @@ and out of a release.
 A cloud run finds no image. Wikimedia Commons refuses the address a cloud container leaves by, for hours at a
 time, so the build is started with `--images later`, as "A build that finds its images later" in
 `agents/overseer.md` says. You search no image, add none and write no `none` for a placeholder. Where the story
-came with images, step 3 of "Commits" packs their originals with the rest.
+came with images, step 2 of "Commits" packs their originals with the rest.
 
 - Write `draft: true` into `content/<story>/story.yaml` before the launcher's first run of `build`, and save it.
 - The story passes `story` as that part says: by a build without `--strict`.
@@ -117,14 +117,13 @@ clear, or when you abort after a launcher has run, as "Tools that fail later" in
    `gh api repos/{owner}/{repo}/pulls`: `gh pr create` is refused in a cloud session. Open it as a draft, always:
    the story has no images yet.
 3. Its text lists every `cloud ruling` and every `ruling on a declined failure` of `decisions.md`, what was left
-   out, every task the launcher left with its message, and the two unpack commands, of the transcripts and of the
+   out, every task the launcher left with its message, and the unpack command of the
    story's packs. It also says:
    - the images are still to be found, with the command of "A build that finds its images later" in
      `agents/overseer.md`;
    - `story.yaml` holds `draft: true` until then, and `npm run dev -- --story <story>` shows the story;
    - the translations come after the images;
-   - it is merged by squash once `transcripts-pack/` and `packs/` are removed, and its check `packs` is red
-     until then.
+   - it is merged by squash once `packs/` is removed, and its check `packs` is red until then.
 
    It names no AI as an author.
 4. Report the story, its page count and the pull request's link.

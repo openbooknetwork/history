@@ -150,12 +150,16 @@ the overseer rules.
 
 Every formation that fought is accounted for, by the side or by the force it fought in. A formation is the body whose
 losses a source would count: a division, or a brigade or regiment that fought apart from a division of its own; for
-an army with no such bodies, the army itself. It stands under `casualties_cover` where the figure of `casualties`
-holds its losses in this battle whole. Else it stands under `casualties_missing`, with the reason. A figure of a part
-of a formation, of one day or of one hill does not cover it: the reason then says what the figure holds. Each side
-has one of the two, or each of its `forces` has. Where both armies have a body of one name, the names tell them
-apart. Where a file you read gives the losses and no claim holds them, the formation stays under
-`casualties_missing`, and its reason names the file and says that no claim holds the figure.
+an army or a fleet with no such bodies, the army or the fleet itself. It stands under `casualties_cover` where the
+figure of `casualties` holds its losses in this battle whole. Else it stands under `casualties_missing`, with the
+reason, and never under both. A figure of a part of a formation, of one day or of one hill does not cover it: the
+reason then says what the figure holds.
+
+Each side has one of the two fields. Of a side with `forces`, each force has one in its place, and the side too where
+it has a `casualties` of its own. Where that figure of the whole side covers the formations of its forces, the forces
+need none. Where both armies have a body of one name, the names tell them apart. Where a file you read gives the
+losses and no claim holds them, the formation stays under `casualties_missing`, and its reason names the file and says
+that no claim holds the figure.
 
 The card of each battle with a card alone, `content/<story>/shared/battles/<battle id>/battle.yaml`, is written from
 its entry in `battles.yaml`: the sides with their families, the commanders, strengths and casualties, and the outcome.

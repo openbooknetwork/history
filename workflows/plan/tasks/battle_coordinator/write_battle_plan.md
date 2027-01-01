@@ -99,11 +99,11 @@ battle out from the plan, and the battle auditor judges the result by it.
   `workflows/plan/tasks/section_coordinator/write_plan.md`. Where states fought side by side, a side of the `card`
   names the army of each under `forces`.
 - The `formation` of a unit is the body whose losses a source would count: its division, or the brigade or regiment
-  that fought apart from a division of its own; for an army with no such bodies, the army itself. Units of one body
-  share it, letter for letter. Where no source gives the body, write `unknown`. Where both armies have a body of one
-  name, the names tell them apart: "southern 1st Division", "northern 1st Division".
+  that fought apart from a division of its own; for an army or a fleet with no such bodies, the army or the fleet
+  itself. Units of one body share it, letter for letter. Where no source gives the body, write `unknown`. Where both
+  armies have a body of one name, the names tell them apart: "southern 1st Division", "northern 1st Division".
 - Each `formation` but `unknown` stands on the `card`, under `casualties_cover` or under `casualties_missing`: see
-  "Writes" in `write_plan.md` too.
+  "Writes" in `write_plan.md` too. A side whose units are all `unknown` names its whole army there.
 - No unit id stands twice, and a move's `unit` is a unit of `sides`. A unit or a move that is `sourced` names its
   `claim`, and a move that is a `reconstruction` its `why`. Each `file` of `sources` is a fetched file.
 - A `commander` is the `name` of the man's entry in `names.yaml`, and never a form of its `other_forms`. What says

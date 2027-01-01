@@ -1,0 +1,171 @@
+id: somme-opening-1916
+name: Battle of Albert
+date: "1 – 13 July 1916"
+sources:
+  - file: .wikipedia/First_day_on_the_Somme.wiki
+    gives: >-
+      1 July corps by corps and division by division, south to north, with the German regiments opposite: VII
+      Corps at Gommecourt, VIII Corps from Beaumont-Hamel to Serre, X Corps at Thiepval and the Schwaben Redoubt,
+      III Corps at La Boisselle and Ovillers, XV Corps at Mametz and Fricourt, XIII Corps at Montauban; the French
+      XX Corps at Bois Y and Curlu, I Colonial and XXXV Corps south of the river; the mines; the losses
+    claims: ["040.14", "040.15", "040.16", "040.18", "040.19", "040.20", "040.21", "040.22", "040.23", "040.24",
+      "040.25", "040.29", "040.31"]
+  - file: .wikipedia/Battle_of_Albert_(1916).wiki
+    gives: >-
+      2 to 13 July: Fricourt, La Boisselle, Bernafay and Trônes woods, Contalmaison, Mametz Wood, Ovillers; the
+      French on the Flaucourt plateau, at Hem, Hardecourt, Biaches, La Maisonette and Barleux; the German new line
+      and reinforcements; the losses to 13 July
+    claims: ["040.6", "040.19", "040.20", "040.21", "040.23", "040.24", "040.26", "040.27", "040.28", "040.29",
+      "040.30"]
+  - file: .wikipedia/Battle_of_the_Somme.wiki
+    gives: "the front of attack, the divisions of 1 July by army, the German corps, the British loss of 1 July"
+    claims: ["040.3", "040.5", "040.6", "040.18", "040.19", "040.23", "040.25", "040.26"]
+  - file: .references/journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+    gives: "Greenhalgh: Fayolle's three corps, XX Corps north of the river and I Colonial and XXXV south of it; the French success of 1 July and the advance south of the river"
+    claims: ["040.1", "040.4", "040.6", "040.21", "040.24", "040.27"]
+ground:
+  field: >-
+    The rolling uplands of Picardy either side of the Ancre and the Somme. The front of attack ran from
+    Gommecourt in the north (the Third Army's diversion) south past Serre, Beaumont-Hamel and Thiepval, across
+    the Ancre between Thiepval and Beaumont-Hamel, over the Albert–Bapaume road at La Boisselle and Ovillers, then
+    by Fricourt, Mametz and Montauban to Maricourt, the boundary of the British and the French; the French Sixth
+    Army held from Maricourt to the Somme with one corps and south of the river with two, down to Foucaucourt
+    (040.6, 040.20, 040.21). The Germans held the commanding ground north of the Albert–Bapaume road (040.18). The
+    river Somme runs east to west through the French sector, with the loop facing Péronne on its east (040.27).
+    The water is in battles/somme-opening-1916-ground.geojson: the Somme from Natural Earth in the box
+    2.55,49.85,3.00,50.15. The Ancre was not found: Natural Earth lacks it and OpenStreetMap did not answer on two
+    tries, so the implementor draws the Ancre as an estimate, from Albert north-east past the foot of Thiepval
+    and Beaumont-Hamel, or leaves it out. The bend of the line east at Fricourt is set from the places of the
+    villages, a reconstruction.
+  facing: >-
+    The British face east and north-east towards Bapaume, the French east towards Péronne; the Germans face west
+    and south-west. The bearings come from the places of the villages in map.yaml, a reconstruction.
+  front: >-
+    About 31 km in a straight line from Gommecourt to Foucaucourt, fixed by the two sourced places (040.6), a
+    reconstruction. Greenhalgh's 65–70 km (040.1) is the joint front agreed in February, not the front attacked on
+    1 July: the text does not use it as the width of this battle.
+  basis: reconstruction
+sides:                         # each side from its north flank to its south
+  - name: British Empire
+    family: british
+    units:
+      - { id: vii-corps, type: infantry, commander: "Edmund Allenby (Third Army)", strength: "two divisions: the 46th and 56th (Somme article)", claim: "040.20" }
+      - { id: viii-corps, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 31st, 4th and 29th Divisions, with the Newfoundland Regiment", claim: "040.20" }
+      - { id: ulster-division, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 36th (Ulster) Division of X Corps", claim: "040.18" }
+      - { id: thirty-second-division, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 32nd Division of X Corps", claim: "040.18" }
+      - { id: iii-corps, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 8th and 34th Divisions", claim: "040.20" }
+      - { id: nineteenth-division, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 19th Division, from 2 July", claim: "040.28" }
+      - { id: twenty-third-division, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 23rd Division, from 5 July", claim: "040.28" }
+      - { id: welsh-division, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 38th (Welsh) Division, from 7 July", claim: "040.28" }
+      - { id: xv-corps, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 21st and 7th Divisions on 1 July", claim: "040.21" }
+      - { id: xiii-corps, type: infantry, commander: "Henry Rawlinson (Fourth Army)", strength: "unknown: the 18th and 30th Divisions", claim: "040.21" }
+  - name: France
+    family: french
+    units:
+      - { id: xx-corps, type: infantry, commander: "Émile Fayolle (Sixth Army)", strength: "unknown: the 11th and 39th Divisions in the attack", claim: "040.22" }
+      - { id: i-colonial-corps, type: infantry, commander: "Émile Fayolle (Sixth Army)", strength: "the 2nd, 3rd and 16th Colonial and the 99th Territorial divisions, with 65 heavy batteries (First day article)", claim: "040.22" }
+      - { id: xxxv-corps, type: infantry, commander: "Émile Fayolle (Sixth Army)", strength: "the 51st, 61st and 121st Divisions, with 20 heavy batteries (First day article)", claim: "040.22" }
+  - name: German Empire
+    family: german
+    units:
+      - { id: gommecourt-garrison, type: infantry, commander: "Karl von Plettenberg (Guard Corps)", strength: "unknown: Infantry Regiment 170 and Reserve Infantry Regiments 15, 55 and 91", claim: "040.20" }
+      - { id: serre-beaumont-line, type: infantry, commander: unknown, strength: "unknown: Reserve Infantry Regiments 119 and 121 and Infantry Regiment 169", claim: "040.20" }
+      - { id: thiepval-line, type: infantry, commander: "Hermann von Stein (XIV Reserve Corps)", strength: "unknown: Reserve Infantry Regiment 99 and Bavarian Reserve Infantry Regiment 8", claim: "040.20" }
+      - { id: la-boisselle-line, type: infantry, commander: "Hermann von Stein (XIV Reserve Corps)", strength: "unknown: Reserve Infantry Regiment 110 and Infantry Regiment 180", claim: "040.20" }
+      - { id: montauban-line, type: infantry, commander: "Hermann von Stein (XIV Reserve Corps)", strength: "unknown: XIV Reserve Corps' line south of the Albert–Bapaume road", claim: "040.21" }
+      - { id: curlu-garrison, type: infantry, commander: unknown, strength: "unknown: Bavarian Reserve Infantry Regiment 6", claim: "040.22" }
+      - { id: xvii-corps, type: infantry, commander: unknown, strength: "three divisions (First day article), the 121st Division in the first line", claim: "040.22" }
+      - { id: german-reinforcements, type: infantry, commander: "Fritz von Lossberg (2nd Army's chief of staff from 2 July)", strength: "seven divisions on the way by 2 July and seven more by 9 July (Harris); fourteen fresh divisions committed by 9 July (Duffy)", claim: "040.29" }
+phases:
+  - page: the-somme-the-north-on-1-july
+    title: "The Somme: the north on 1 July"
+    opens: >-
+      7.30 a.m., 1 July, after a week of shelling. North of the Albert–Bapaume road the British stand in their
+      trenches facing east, from north to south: VII Corps of the Third Army before the Gommecourt salient (the
+      56th Division south of the village, the 46th north of it); VIII Corps from Serre to Beaumont-Hamel (the 31st
+      at Serre, the 4th between Serre and Beaumont-Hamel, the 29th at Beaumont-Hamel and the Hawthorn Ridge
+      Redoubt); X Corps with the 36th (Ulster) Division between Thiepval and the Ancre and the 32nd Division before
+      the Leipzig salient and Thiepval; III Corps either side of the road, the 8th Division before Ovillers and the
+      34th before La Boisselle (040.20, 040.19). Opposite, in the first position with their dugouts whole
+      (040.15): Infantry Regiment 170 and Reserve Infantry Regiments 15, 55 and 91 at Gommecourt; Reserve Infantry
+      Regiments 119 and 121 and Infantry Regiment 169 from Beaumont-Hamel to Serre; Reserve Infantry Regiment 99
+      and Bavarian Reserve Infantry Regiment 8 at Thiepval and the Schwaben Redoubt; Reserve Infantry Regiment 110
+      and Infantry Regiment 180 at La Boisselle and Ovillers (040.20). The Hawthorn Ridge mine is blown at 7.20 and
+      warns the Germans; Y Sap and Lochnagar at 7.28 (040.14).
+    moves:
+      - { unit: vii-corps, does: "attacks the Gommecourt salient: the 46th Division finds the wire uncut, the 56th reaches the third line of trenches south of the village; the foothold is lost by night", basis: sourced, claim: "040.20" }
+      - { unit: gommecourt-garrison, does: "comes up in time and counter-attacks, Infantry Regiment 170 and Reserve Infantry Regiments 15 and 55 converging on the 56th Division", basis: sourced, claim: "040.20" }
+      - { unit: viii-corps, does: "attacks from Serre to Beaumont-Hamel and is shot down in no man's land; small parties reach the German line and are lost", basis: sourced, claim: "040.19" }
+      - { unit: serre-beaumont-line, does: "comes up from the dugouts as the barrage lifts and sets up machine-guns in the broken trenches", basis: sourced, claim: "040.15" }
+      - { unit: ulster-division, does: "overruns the German front between Thiepval and the Ancre, takes the Schwaben Redoubt and closes on Stuff Redoubt; forced out at about 10 p.m.", basis: sourced, claim: "040.18" }
+      - { unit: thiepval-line, does: "holds Thiepval and retakes the Schwaben Redoubt with fresh battalions at about 10 p.m.", basis: sourced, claim: "040.18" }
+      - { unit: thirty-second-division, does: "rushes and takes the Leipzig Redoubt, the one gain north of the road that is held; fails before Thiepval", basis: sourced, claim: "040.18" }
+      - { unit: iii-corps, does: "attacks either side of the Albert–Bapaume road at Ovillers and La Boisselle and is cut down; the 34th Division loses more men than any other division that day", basis: sourced, claim: "040.19" }
+      - { unit: la-boisselle-line, does: "holds La Boisselle and Ovillers", basis: sourced, claim: "040.19" }
+    decides: >-
+      The attack north of the road fails: by night the Germans have retaken most of the lost ground, and only the
+      foothold in the Leipzig salient is held (040.18, 040.20). Here falls most of the British loss of the day,
+      57,470 by the official history's count, 19,240 of them killed (040.19, 040.23).
+  - page: the-somme-the-south-on-1-july
+    title: "The Somme: the south on 1 July"
+    opens: >-
+      7.30 a.m., 1 July. South of the Albert–Bapaume road, from north to south: XV Corps before Fricourt and
+      Mametz, the 21st Division north of Fricourt and the 7th Division before Mametz; XIII Corps before Montauban,
+      the 18th and 30th Divisions, to Maricourt; then the French XX Corps, the 11th and 39th Divisions, beside the
+      British 30th Division from Maricourt to the Somme; south of the river I Colonial Corps (the 2nd and 3rd
+      Colonial Divisions) next to the river and XXXV Corps (the 51st, 61st and 121st Divisions) south of it, down
+      to Foucaucourt (040.6, 040.21, 040.22). Opposite: XIV Reserve Corps' line from Fricourt to Montauban
+      (040.5, 040.21), Bavarian Reserve Infantry Regiment 6 at Curlu (040.22), and south of the river XVII Corps
+      with the 121st Division in the first line (040.5, 040.22). The French guns have wrecked the German defences
+      in front of them (040.16).
+    moves:
+      - { unit: xiii-corps, does: "follows close behind the barrage, takes Montauban and reaches all its objectives", basis: sourced, claim: "040.21" }
+      - { unit: xv-corps, does: "the 7th Division takes Mametz and the 21st Division pushes in north of Fricourt, cutting the village off", basis: sourced, claim: "040.21" }
+      - { unit: montauban-line, does: "caught underground at Montauban, Mametz and Fricourt; the defence collapses, and Fricourt is left in the night", basis: sourced, claim: "040.15" }
+      - { unit: xx-corps, does: "attacks at 7.30 beside the British, takes Bois Y and, after a second bombardment, Curlu, with 2,500 prisoners by mid-morning", basis: sourced, claim: "040.22" }
+      - { unit: curlu-garrison, does: "throws back the first attack on Curlu, then is outflanked and loses the village", basis: sourced, claim: "040.22" }
+      - { unit: i-colonial-corps, does: "attacks two hours after the north bank, between XXXV Corps and the river, and overruns the first line of the German 121st Division", basis: sourced, claim: "040.22" }
+      - { unit: xxxv-corps, does: "attacks two hours after the north bank, on the colonials' right, south towards Foucaucourt", basis: sourced, claim: "040.22" }
+      - { unit: i-colonial-corps, does: "with XXXV Corps takes Dompierre, Frise and Assevillers; takes Herbécourt at 5.30 p.m. and loses it to a counter-attack", basis: sourced, claim: "040.22" }
+      - { unit: xvii-corps, does: "begins to fall back from the Flaucourt plateau towards Péronne", basis: sourced, claim: "040.21" }
+    decides: >-
+      The German defence south of the road breaks: the British hold Montauban and Mametz and the ridge between
+      them, Fricourt is cut off and left by the Germans that night, and the French take all they were asked to on
+      both banks, about 1.5 km north of the river and 2 km south of it, for about 1,590 men (040.21, 040.22,
+      040.24).
+  - page: the-somme-to-the-second-line
+    title: "The Somme: to the second line"
+    opens: >-
+      2 July. The British line north of the road is back where it started but for the Leipzig salient; south of it
+      the British hold Mametz and Montauban and face Fricourt, and the French hold Curlu and the ground taken south
+      of the river (040.18, 040.21, 040.22). On 3 July Haig gives up the attack north of the road and turns the
+      British effort south, next to the French, against Joffre's wishes (040.26). The Germans form a new line from
+      Assevillers and Herbécourt by Hem, Maurepas, Guillemont and Longueval to Bazentin-le-Petit Wood, with an
+      intermediate line through Mametz Wood to La Boisselle, and behind it the second position from Ginchy by
+      Longueval to Bazentin-le-Grand; Lossberg arrives at 5 a.m. on 2 July and orders that no ground be given up
+      (040.29). VII, VIII and X Corps hold their lines in the north and make no move in this phase.
+    moves:
+      - { unit: xv-corps, does: "occupies Fricourt, left by the Germans in the night, on 2 July", basis: sourced, claim: "040.28" }
+      - { unit: nineteenth-division, does: "takes La Boisselle on 3–4 July", basis: sourced, claim: "040.28" }
+      - { unit: xiii-corps, does: "the 30th Division occupies Bernafay Wood on 3 July; attacks Trônes Wood from 8 July, enters it and loses all but its south-eastern part by 10 July; still fighting for it on 13 July", basis: sourced, claim: "040.28" }
+      - { unit: twenty-third-division, does: "takes Contalmaison on 10 July", basis: sourced, claim: "040.28" }
+      - { unit: welsh-division, does: "attacks Mametz Wood from 10 July; the wood is cleared by 12 July", basis: sourced, claim: "040.28" }
+      - { unit: iii-corps, does: "fights on at Ovillers, still German at the end of the phase", basis: reconstruction, why: "040.28 has the fight for Ovillers go on into the Battle of Bazentin Ridge and names no corps; 040.20 places III Corps at Ovillers on 1 July" }
+      - { unit: xx-corps, does: "takes Hem on 5 July and Hardecourt on 8 July, then holds to wait for the British", basis: sourced, claim: "040.27" }
+      - { unit: i-colonial-corps, does: "takes the German first position south of the river in 48 hours, Herbécourt, Flaucourt and Feuillères, crosses the Flaucourt plateau to the loop of the Somme facing Péronne, and takes Biaches and, with the 16th Colonial Division, La Maisonette on 9 July", basis: sourced, claim: "040.27" }
+      - { unit: i-colonial-corps, does: "attacks Barleux on 5 and 9 July and fails", basis: reconstruction, why: "040.27 gives the failed attacks on Barleux with the taking of Biaches on 9 July and names no corps; set on the colonial corps, whose front faced Biaches" }
+      - { unit: xvii-corps, does: "falls back to a third position by Biaches and La Maisonette, then loses both", basis: sourced, claim: "040.27" }
+      - { unit: german-reinforcements, does: "come in piecemeal behind the new line from 2 July", basis: sourced, claim: "040.29" }
+    decides: >-
+      By 13 July the British stand before the German second position from Bazentin to Longueval, with Trônes Wood
+      still contested, and the French face Péronne across the loop of the Somme, short of Barleux (040.27, 040.28,
+      040.29). The British lose about 25,000 more men from 2 to 13 July; by 13 July the Allies have taken 19,500
+      prisoners and 94 guns (040.30). The Battle of Albert ends; the Battle of Bazentin Ridge opens on 14 July
+      (040.31).
+card:
+  site: the front from Gommecourt to Foucaucourt, either side of the Ancre and the Somme
+  sides:
+    - { name: British Empire, family: british, commanders: [Douglas Haig, Henry Rawlinson, Edmund Allenby], strength: "Sheffield: eleven divisions of the Fourth Army and two of the Third in the attack of 1 July", casualties: "Official history (Edmonds): 57,470 on 1 July, 19,240 of them killed (Philpott: 56,886); Prior and Wilson: about 25,000 more from 2 to 13 July" }
+    - { name: France, family: french, commanders: [Ferdinand Foch, Émile Fayolle], strength: "Sheffield: five divisions of the Sixth Army in the attack of 1 July", casualties: "Edmonds and Philpott: 1,590 on 1 July" }
+    - { name: German Empire, family: german, commanders: [Fritz von Below], strength: "Rogers: XVII Corps with three divisions, XIV Reserve Corps with two and the Guard Corps with three", casualties: "Edmonds and Sheffield: 10,000–12,000 on 1 July; Prior and Wilson, Philpott, Sheffield and Edmonds: 40,187 from 1 to 10 July" }
+  outcome: "Anglo-French gains south of the Albert–Bapaume road and on both banks of the Somme; British failure north of the road"

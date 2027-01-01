@@ -1,0 +1,40 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-september-1916.mjs. Change it there and run it again.
+title: "The Somme: Morval and Thiepval"
+date: "25 – 28 September 1916"
+when: 1916-09-25
+zones: []
+routes: []
+sources:
+  - "Wikipedia, “Battle of Morval”"
+  - "Wikipedia, “Battle of Thiepval Ridge”"
+  - "Wikipedia, “Battle of the Somme”"
+bbox: [2.645, 49.972, 2.94, 50.095]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.735, 50.09], [2.705, 50.087], [2.686, 50.08], [2.673, 50.071], [2.667, 50.056], [2.664, 50.04], [2.659, 50.02], [2.652, 50], [2.648, 49.985]], width: 60, id: ancre, name: The Ancre}
+  units:
+    - {side: british, type: infantry, at: [2.707, 50.0608], width: 2000, depth: 600, facing: 15, id: ii-corps, name: 'II Corps of Gough’s Reserve Army, the 18th (Eastern) and 11th divisions: takes Thiepval and Mouquet Farm'}
+    - {side: british, type: armour, at: [2.716, 50.0515], width: 600, depth: 480, facing: 15, id: tanks, name: Three tanks before Thiepval}
+    - {side: british, type: infantry, at: [2.741, 50.0695], width: 1700, depth: 600, facing: 25, id: canadian-corps, name: 'Canadian Corps of the Reserve Army, the 1st Canadian Division and the 6th Canadian Brigade: attacks north from Courcelette'}
+    - {side: british, type: infantry, at: [2.777, 50.0625], width: 1800, depth: 600, facing: 25, id: iii-corps, name: 'III Corps, the northern flank of Rawlinson’s Fourth Army'}
+    - {side: british, type: infantry, at: [2.83, 50.0625], width: 2000, depth: 600, facing: 35, id: xv-corps, name: 'XV Corps of the Fourth Army, the 21st Division and the 1st New Zealand Brigade: takes Gird Trench and Gueudecourt'}
+    - {side: british, type: infantry, at: [2.862, 50.035], width: 2600, depth: 600, facing: 80, id: xiv-corps, name: 'XIV Corps of the Fourth Army, the Guards, 6th, 5th and 56th divisions: takes Lesbœufs and Morval'}
+    - {side: french, type: infantry, at: [2.889, 49.999], width: 3600, depth: 600, facing: 40, id: french-sixth-army, name: 'French Sixth Army under Fayolle, seven divisions: takes Rancourt, Frégicourt and, with the British, Combles'}
+    - {side: german, type: infantry, at: [2.681, 50.0705], width: 1200, depth: 600, facing: 205, id: res-26-division, name: '26th Reserve Division, Infantry Regiments 180 and 66: loses Thiepval, holds the Schwaben Redoubt'}
+    - {side: german, type: infantry, at: [2.712, 50.0715], width: 1500, depth: 600, facing: 205, id: div-8, name: '8th Division, Infantry Regiments 93, 165 and 153: loses Mouquet Farm and the edge of Thiepval'}
+    - {side: german, type: infantry, at: [2.745, 50.0825], width: 1700, depth: 600, facing: 205, id: div-7, name: '7th Division, near Courcelette'}
+    - {side: german, type: infantry, at: [2.85, 50.0775], width: 1500, depth: 600, facing: 205, id: bav-6-division, name: '6th Bavarian Division of Below’s 1st Army: loses Gird Trench and Gueudecourt on 26 September'}
+    - {side: german, type: infantry, at: [2.89, 50.045], width: 1700, depth: 600, facing: 260, id: res-52-division, name: '52nd Reserve Division of the 1st Army: pushed back to a new line along the Le Transloy road'}
+    - {side: german, type: infantry, at: [2.892, 50.0245], width: 1500, depth: 600, facing: 250, id: res-51-division, name: '51st Reserve Division of the 1st Army: falls back from Combles to the Le Transloy road'}
+  arrows:
+    - {side: british, path: [[2.706, 50.048], [2.705, 50.053], [2.704, 50.0578]], width: 260, id: ii-corps-advance, name: II Corps attacks at 12:35 p.m. on 26 September; all of Thiepval is taken by 11 a.m. on the 27th}
+    - {side: british, path: [[2.851, 50.031], [2.857, 50.033], [2.861, 50.0345]], width: 220, id: xiv-corps-advance, name: XIV Corps takes Morval and Lesbœufs on the afternoon of 25 September}
+    - {side: british, path: [[2.818, 50.059], [2.826, 50.0605], [2.833, 50.064]], width: 200, id: pilgrims-way, name: 'The 21st Division and a tank take Gird Trench and Gueudecourt, 26 September'}
+    - {side: french, path: [[2.872, 49.996], [2.868, 50.003], [2.866, 50.009]], width: 220, id: combles, name: French patrols enter Combles in the night and hold its south-east by dawn on 26 September}
+    - {side: german, path: [[2.872, 50.04], [2.88, 50.043], [2.886, 50.044]], width: 200, id: res-52-retreat, name: The 52nd Reserve Division falls back east of Morval, style: dashed}
+    - {side: german, path: [[2.869, 50.014], [2.878, 50.019], [2.887, 50.023]], width: 200, id: res-51-retreat, name: The 51st Reserve Division falls back from Combles, style: dashed}
+  clashes:
+    - {at: [2.697, 50.0655], size: 400}
+    - {at: [2.842, 50.0705], size: 400}
+markers: [the-somme-morval-and-thiepval-gough, the-somme-morval-and-thiepval-thiepval, the-somme-morval-and-thiepval-rawlinson, the-somme-morval-and-thiepval-combles, the-somme-morval-and-thiepval-fayolle, the-somme-morval-and-thiepval-below]

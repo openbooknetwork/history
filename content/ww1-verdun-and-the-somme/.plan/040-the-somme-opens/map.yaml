@@ -1,0 +1,64 @@
+# map.yaml of 040 the-somme-opens. The phase pages are the battle coordinator's: battles/somme-opening-1916.yaml.
+the-plan-on-the-somme:
+  bbox: [2.40, 49.78, 3.10, 50.24]
+  zones: [german-1916-06-25, france-1916-06-25]
+  markers:
+    gommecourt:
+      name: Gommecourt
+      what: "the Third Army's diversion, at the north end of the front of attack; about 50.14 N 2.65 E"
+      basis: sourced
+    serre:
+      name: Serre
+      what: "the north end of the Fourth Army's front of attack; about 50.10 N 2.66 E"
+      basis: sourced
+    albert:
+      name: Albert
+      what: "the town behind the British line, where the Albert–Bapaume road starts; about 50.00 N 2.65 E"
+      basis: sourced
+    bapaume:
+      name: Bapaume
+      what: "German-held town, the farthest objective Haig set; about 50.10 N 2.85 E"
+      basis: sourced
+    maricourt:
+      name: Maricourt
+      what: "the boundary of the British Fourth Army and the French Sixth Army; about 49.97 N 2.79 E"
+      basis: sourced
+      rank: 1
+    foucaucourt:
+      name: Foucaucourt
+      what: "the south end of the French front of attack; about 49.87 N 2.77 E"
+      basis: sourced
+    peronne:
+      name: Péronne
+      what: "German-held town on the Somme behind the French front; about 49.93 N 2.93 E"
+      basis: sourced
+  unmarked:
+    Chantilly: "the conference of December 1915, told as background; 010 marks it"
+    Verdun: "named for what it took from the French share; 020 and 030 mark it"
+    Arras: "where Haig wanted the Reserve Army to exploit; a direction only, beyond the frame"
+    Montauban-de-Picardie: "the south end of the British first objective; marked on the phase pages"
+    Picardy: "the region; the frame shows it"
+    Somme: "the river shows on the base map"
+the-week-of-shelling:
+  bbox: [2.50, 49.85, 2.98, 50.15]
+  zones: [german-1916-06-25, france-1916-06-25]
+  markers:
+    hawthorn-ridge:
+      name: Hawthorn Ridge Redoubt
+      what: "German strongpoint by Beaumont-Hamel, mined by British tunnellers in June 1916; about 50.08 N 2.65 E"
+      basis: sourced
+    y-sap:
+      name: Y Sap
+      what: "one of the two great mines at La Boisselle, north of the Albert–Bapaume road; about 50.02 N 2.69 E"
+      basis: reconstruction
+      why: "First day on the Somme, Mining, puts Y Sap north of the road at La Boisselle and gives no point; set on the German front line just north of the road at the village."
+    lochnagar:
+      name: Lochnagar
+      what: "the other great mine at La Boisselle, south of the Albert–Bapaume road; about 50.02 N 2.70 E"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Beaumont-Hamel: "named for where the Hawthorn Ridge mine lay; the redoubt's marker stands on it"
+    La Boisselle: "the two mine markers stand at the village"
+    Albert–Bapaume road: "a road the base map draws; the mines are set either side of it"
+    Somme: "the river shows on the base map"

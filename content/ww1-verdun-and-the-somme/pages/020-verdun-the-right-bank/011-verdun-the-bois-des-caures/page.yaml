@@ -1,0 +1,42 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-right-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: the Bois des Caures"
+date: "21 – 23 February 1916"
+when: 1916-02-21
+zones: []
+routes: []
+sources:
+  - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+  - "Wikipedia, \"Battle of Verdun\""
+  - "Wikipedia, \"Émile Driant\""
+bbox: [5.26, 49.13, 5.64, 49.33]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.38149, 49.15], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.28, 49.29722]], width: 120, id: meuse, name: The Meuse}
+  units:
+    - {side: french, type: artillery, at: [5.296, 49.252], width: 2000, depth: 700, facing: 60, id: left-bank-guns, name: 'French guns on the left bank of the Meuse, in range of the right bank'}
+    - {side: french, type: infantry, at: [5.272, 49.287], width: 2400, depth: 700, facing: 0, id: vii-corps, name: 'French VII Corps, holding the north face of the left bank'}
+    - {side: french, type: infantry, at: [5.545, 49.205], width: 4000, depth: 700, facing: 70, id: ii-corps, name: French II Corps on the eastern face of the Meuse Heights}
+    - {side: french, type: fort, at: [5.438, 49.217], width: 650, depth: 650, facing: 0, id: douaumont-garrison, name: 'Fort Douaumont, held by Warrant Officer Chenot’s small maintenance crew'}
+    - {side: german, type: artillery, at: [5.4, 49.307], width: 4000, depth: 700, facing: 195, id: german-artillery, name: 'German artillery: some 1,200 guns massed against Verdun'}
+    - {side: german, type: infantry, at: [5.362, 49.281], width: 2600, depth: 700, facing: 190, id: vii-reserve-corps, name: 'German VII Reserve Corps, by the Meuse, in Haumont'}
+    - {side: german, type: infantry, at: [5.607, 49.215], width: 4000, depth: 700, facing: 250, id: xv-corps, name: German XV Corps on the Woëvre plain}
+    - {side: german, type: infantry, at: [5.47, 49.316], width: 2500, depth: 700, facing: 200, id: v-corps, name: 'German V Corps, behind the front line'}
+    - {side: french, type: infantry, at: [5.332, 49.265], width: 2600, depth: 700, facing: 58, id: xxx-corps-west, name: 'French XXX Corps: Brabant and Samogneux'}
+    - {side: french, type: infantry, at: [5.396, 49.249], width: 800, depth: 650, facing: 0, id: driant-chasseurs, name: 'What is left of Driant’s 56th and 59th chasseurs: 118 get away'}
+    - {side: french, type: infantry, at: [5.458, 49.252], width: 2200, depth: 700, facing: 35, id: xxx-corps-east, name: 'French XXX Corps: the Bois de l’Herbebois to Ornes'}
+    - {side: german, type: infantry, at: [5.402, 49.268], width: 2200, depth: 700, facing: 185, id: xviii-corps, name: 'German XVIII Corps, in the Bois des Caures'}
+    - {side: german, type: infantry, at: [5.466, 49.279], width: 3000, depth: 700, facing: 210, id: iii-corps, name: 'German III Corps, facing the Bois de l’Herbebois and Ornes'}
+  arrows:
+    - {side: german, path: [[5.382, 49.302], [5.362, 49.292], [5.338, 49.273]], width: 400, id: german-bombardment-west, name: The German guns shell the French lines by Brabant and Samogneux, style: fire}
+    - {side: german, path: [[5.4, 49.302], [5.4, 49.276]], width: 400, id: german-bombardment, name: The German guns shell the French lines from morning to late afternoon, style: fire}
+    - {side: german, path: [[5.418, 49.302], [5.45, 49.29], [5.474, 49.259]], width: 400, id: german-bombardment-east, name: The German guns shell the French lines from the Bois de l’Herbebois to Ornes, style: fire}
+    - {side: german, path: [[5.352, 49.294], [5.356, 49.288], [5.362, 49.2845]], width: 300, id: vii-reserve-corps-haumont, name: VII Reserve Corps takes Haumont}
+    - {side: german, path: [[5.41, 49.292], [5.409, 49.282], [5.408, 49.267]], width: 300, id: xviii-corps-caures, name: XVIII Corps takes the Bois des Caures and moves south through it}
+    - {side: french, path: [[5.391, 49.272], [5.392, 49.262], [5.395, 49.2515]], width: 250, id: driant-chasseurs-retreat, name: 'Driant’s chasseurs, after two days, fall back out of the wood', style: dashed}
+    - {side: german, path: [[5.462, 49.2745], [5.456, 49.269]], width: 300, id: iii-corps-herbebois, name: III Corps attacks the Bois de l’Herbebois and is thrown back}
+    - {side: french, path: [[5.358, 49.255], [5.372, 49.258], [5.385, 49.2635]], width: 250, id: xxx-corps-west-counter-attack, name: 'The French counter-attack at the Bois des Caures, 23 February, and are beaten'}
+  clashes:
+    - {at: [5.453, 49.2665], size: 500}
+    - {at: [5.387, 49.2645], size: 500}
+markers: [verdun-the-bois-des-caures-haumont, verdun-the-bois-des-caures-samogneux, verdun-the-bois-des-caures-beaumont, verdun-the-bois-des-caures-herbebois, verdun-the-bois-des-caures-ornes, verdun-the-bois-des-caures-caures, verdun-the-bois-des-caures-driant]

@@ -1,0 +1,9 @@
+Fleury, on the right bank of the Meuse at Verdun, has changed hands again and again since the Germans took it on 23 June. About a kilometre south-east of the village, on a crest, stands [Fort Souville](@fort-souville-july). It has been one of the goals of the offensive since February, and with it the Germans would hold the heights above Verdun.
+
+The German guns open first. From 9 July they send more than 60,000 gas shells onto the French batteries, and do them little harm, for the French gunners wear better masks. Three German divisions go in on 11 July. On the way up to Souville the attackers pack together, and French shells fall among them. Those who get through meet sixty machine-gunners, who have climbed out onto the fort's roof with their guns. Next day, 12 July, thirty soldiers of Infantry Regiment 140 stand on top of Souville itself, with Verdun and the spire of its cathedral in sight below them. They cannot stay. The French strike back with a small force, and the men on the fort fall back to their own lines or are taken prisoner. Souville holds.
+
+As the attack fails, Falkenhayn, chief of the German General Staff, orders Crown Prince Wilhelm's 5th Army onto a strict defensive, with nothing more than small local attacks, and sends guns to the Somme. The Germans give up trying to win more ground on the right bank and move troops north to meet the British.
+
+On the Somme the British have fought their way forward since 1 July. Before them lies the German second position. Its trenches pass the villages of [Bazentin-le-Petit](@bazentin-le-petit), Bazentin-le-Grand and [Longueval](@longueval), where Delville Wood begins, then bend north-west up the ridge to [Pozières](@pozieres), a village on the Albert–Bapaume road. General Henry Rawlinson's British Fourth Army is to attack it.
+
+@image verdun-souville-1916

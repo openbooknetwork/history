@@ -1,0 +1,22 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: fort-souville-1916
+  page: the-last-attack-at-verdun
+  phases: false
+  name: Attack on Fort Souville
+  date: "11–12 July 1916"
+  site: Fort Souville
+  sides:
+    - name: German Empire
+      family: german
+      commanders: [Crown Prince Wilhelm]
+      strength: "Battle of Verdun article: three divisions"
+    - name: France
+      family: french
+      commanders: []
+  outcome: "French defensive success: the fort held, and Falkenhayn ordered the 5th Army onto the defensive"
+- id: somme-ridge-1916
+  page: the-last-attack-at-verdun
+  phases: true
+- id: somme-september-1916
+  page: guillemont-ginchy-and-bouchavesnes
+  phases: true

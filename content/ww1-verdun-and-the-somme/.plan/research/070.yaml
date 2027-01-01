@@ -1,0 +1,503 @@
+# Claims of section 070, the winter: December 1916 to January 1917.
+# Authors with two works, checked for a withdrawal:
+# - Greenhalgh: the BJMH article of 2016 (read) and Victory Through Coalition (2014, cited in Chantilly_Conferences.wiki
+#   and Battle_of_Verdun.wiki): both have Joffre removed in December 1916; the later work withdraws nothing.
+# - Jankowski: the Historian article of 2016 (read) and Verdun (2014, cited in Battle_of_Verdun.wiki): the article's
+#   160,000 French dead stands beside the book's discussion of casualty records; nothing is withdrawn.
+# - Philpott: Bloody Victory (2009) on the Somme and the book of 2014 on Verdun, both cited in Wikipedia: different
+#   battles, nothing withdrawn.
+# - Sheffield: in 2003 an official German figure of 500,000 Somme casualties; in 2011 "perhaps" 600,000. The later
+#   work raises the figure without withdrawing the first in words: both are kept in 070.29.
+claims:
+  # ---------- new-commanders ----------
+  - id: "070.1"
+    type: Event
+    says: "In December 1916 a rift with Lloyd George forced Asquith to resign as prime minister, and Lloyd George formed a new coalition government with Conservative backing."
+    standing: agreed
+    pages: [new-commanders]
+    quotes:
+      - file: history.blog.gov.uk-08-02-asquith-lloyd-george-and-the-struggle-for-the-premiership-in-december-1916.txt
+        kind: institution
+        quote: "Rather than acquiesce to this humiliation Asquith dissolved his government, and two days later Lloyd George formed a new Coalition ministry with the backing of the Tories."
+      - file: gov.uk-government-history-past-prime-ministers-herbert-henry-asquith.txt
+        kind: institution
+        quote: "His following change of mind led to a rift with Lloyd George which forced Asquith to resign in December 1916"
+  - id: "070.2"
+    type: Event
+    says: "Asquith resigned on 5 December 1916, and Lloyd George formed his ministry two days later. Lloyd George had threatened to resign unless the day-to-day running of the war passed to a small War Cabinet."
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: history.blog.gov.uk-08-02-asquith-lloyd-george-and-the-struggle-for-the-premiership-in-december-1916.txt
+        kind: institution
+        quote: "On 5 December 1916 Herbert Henry Asquith, the Liberal Prime Minister who had governed Britain for more than eight years, resigned. … threatened to resign from the government unless the Prime Minister agreed to turn over responsibility for the day-to-day running of the conflict to a small executive ‘War Cabinet’"
+  - id: "070.3"
+    type: Person
+    says: "In December 1916 Nivelle took Joffre's place in command of the French armies (commander-in-chief of the Armies of the North and Northeast), while Joffre was moved to a post with no real power and soon asked to be relieved."
+    standing: agreed
+    pages: [new-commanders]
+    quotes:
+      - file: Joseph_Joffre.wiki
+        kind: wikipedia
+        quote: "Joffre was appointed \"general-in-chief of the French armies, technical adviser to the government, consultative member of the War Committee\", with Robert Nivelle as commander-in-chief of the Armies of the North and Northeast. … he soon found that he had no real power"
+      - file: journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+        kind: scholarly
+        quote: "Joffre too had lost the confidence of the government and the parliament and he was promoted to a shadowy powerless position, from which he resigned."
+  - id: "070.4"
+    type: Event
+    says: "The day of Nivelle's appointment is given differently. The Nivelle article gives 12 December 1916. The Joffre article (after Doughty) tells the new posts of Joffre and Nivelle with Briand's new government of 13 December, which survived a vote of confidence that day by only thirty votes, and has Joffre read of his post in the newspaper on the morning of 13 December."
+    standing: disputed
+    pages: [new-commanders]
+    quotes:
+      - file: Joseph_Joffre.wiki
+        kind: wikipedia
+        quote: "On 13 December Briand formed a new government, which that day survived a vote of confidence by only thirty votes. Joffre was appointed … with Robert Nivelle as commander-in-chief of the Armies of the North and Northeast. … when reading the newspaper on the morning of 13 December"
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "Nivelle's successful counter-strokes were an important factor behind the decision to appoint him to become the commander-in-chief of the French armies on 12 December 1916."
+  - id: "070.5"
+    type: Person
+    says: "Joffre was promoted Marshal of France on 26 December 1916, the same day he asked to be relieved; he was the first man made marshal under the Third Republic. (A 'first' that rests on Wikipedia alone: thin.)"
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: Joseph_Joffre.wiki
+        kind: wikipedia
+        quote: "on 26 December, the day he was promoted Marshal of France, he asked to be relieved. … Joffre was still popular and was the first man to be promoted Marshal under the Third Republic."
+  - id: "070.6"
+    type: Person
+    says: "Nivelle had less power than Joffre had held: he was under the orders of the War Minister, Lyautey, and his authority did not reach the Salonika front. His successful counter-strokes at Verdun were an important factor in his appointment."
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "Nivelle had less power than his predecessor Joffre. He was placed under the orders of the War Minister Hubert Lyautey and, unlike Joffre, Nivelle's authority did not extend over the Salonika front."
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "Nivelle's successful counter-strokes were an important factor behind the decision to appoint him"
+  - id: "070.7"
+    type: Event
+    says: "In December 1916 Germany and its allies (Austria-Hungary, Bulgaria and Turkey) offered to enter peace negotiations without naming any terms, and sent the offer to the Allies through the United States, Spain, Switzerland and the Netherlands."
+    standing: agreed
+    pages: [new-commanders]
+    quotes:
+      - file: history.state.gov-historicaldocuments-frus1916Supp-d131.txt
+        kind: primary
+        quote: "received from the Governments of Germany, Austria-Hungary, Turkey, and Bulgaria, respectively, identic notes for transmission to the Entente powers. … the four allied powers propose to enter even now into peace negotiations. They feel sure that the propositions which they would bring forward"
+      - file: history.state.gov-historicaldocuments-frus1916Supp-d178.txt
+        kind: primary
+        quote: "the so-called proposals of peace which have been addressed them on behalf of the enemy governments, through the intermediary of the United States, of Spain, of Switzerland, and of the Netherlands. … A suggestion without any conditions for initiating negotiations is not an offer of peace."
+  - id: "070.8"
+    type: Event
+    says: "The German note is dated Berlin, 12 December 1916, and signed by the chancellor, Bethmann-Hollweg. It claims considerable successes for Germany and its allies, and warns that if the war goes on they will fight to a victorious end and disclaim responsibility for it."
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: history.state.gov-historicaldocuments-frus1916Supp-d131.txt
+        kind: primary
+        quote: "Berlin, December 12, 1916. … Germany and her allies, Austria-Hungary, Bulgaria, and Turkey, have given proof of their indestructible strength in winning considerable successes at war. … If notwithstanding this offer of peace and conciliation the struggle should continue, the four allied powers are resolved to carry it on to a victorious end while solemnly disclaiming any responsibility before mankind and history. … Von Bethmann-Hollweg"
+  - id: "070.9"
+    type: Event
+    says: "The Allied governments refused the offer in a joint note, sent to the American ambassador in Paris on 29 December 1916 and handed over officially by Briand the next day (30 December). It called the proposal 'less an offer of peace than a manoeuvre of war' and refused 'a proposal without sincerity and without import'."
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: history.state.gov-historicaldocuments-frus1916Supp-d178.txt
+        kind: primary
+        quote: "December 29, 1916, 12 p. m. … The answer will be handed to me officially to-morrow afternoon at 5 p. m. by Mr. Briand at the Foreign Office. … appears less as an offer of peace than as a maneuver of war. … refuse to entertain a proposal without sincerity and without import."
+  - id: "070.10"
+    type: Person
+    says: "On 15 December 1916 Foch was removed from command of the Northern Army Group. The circumstances are unclear, but he had been the target of a campaign of denigration and Joffre had not defended him. (The story's rules leave Foch's removal out because no source read carried it. This source does carry it: the overseer decides.)"
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+        kind: scholarly
+        quote: "Finally, on 15 December, Foch was sacked from his command of the Northern Army Group. … The circumstances of Foch’s removal are somewhat mysterious, but it is clear that there was a campaign of denigration mounted against him and Joffre had not defended him."
+  - id: "070.11"
+    type: Person
+    says: "Haig was made a field marshal, with effect from 1 January 1917. (The promotion is in two sources; its day is in the Haig article alone, after the London Gazette.)"
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: Douglas_Haig,_1st_Earl_Haig.wiki
+        kind: wikipedia
+        quote: "On 1 January 1917, Haig was made a field marshal."
+      - file: journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+        kind: scholarly
+        quote: "Even more frustratingly, Haig’s reward was a field marshal’s baton."
+  - id: "070.12"
+    type: Event
+    says: "On 15–16 November 1916 the Allied generals met at Chantilly. Joffre wanted a bigger offensive in 1917, starting in February, but the British said they could not be ready before May. Joffre was replaced by Nivelle before detailed planning began, and Nivelle brought a more ambitious plan."
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: Chantilly_Conferences.wiki
+        kind: wikipedia
+        quote: "From 15 to 16 November 1916, the Allied generals met at Chantilly and the political leaders met in Paris before a combined session. … Joffre wanted a bigger offensive on the Western Front than that of 1916 and for it to begin in February … but the British claimed that they could not be ready until May … Before planning could begin in detail, Joffre was sacked and replaced by Robert Nivelle who substituted an altogether more ambitious plan for 1917."
+  - id: "070.13"
+    type: Event
+    says: "Joffre's headquarters, the GQG (Grand Quartier Général), was at Chantilly."
+    standing: single
+    pages: [new-commanders]
+    quotes:
+      - file: journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+        kind: scholarly
+        quote: "solely from Joffre’s Chantilly headquarters (Grand Quartier Général, or GQG)"
+  # ---------- verdun-december ----------
+  - id: "070.14"
+    type: Battle
+    says: "The Second Offensive Battle of Verdun was planned by Pétain and Nivelle and commanded by Mangin. Four French divisions (the 126th, 38th, 37th and 133rd) attacked at 10:00 a.m. on 15 December 1916, with four more divisions in reserve and 740 heavy guns in support. The attack followed a six-day bombardment of 1,169,000 shells fired from 827 guns."
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The Second Offensive Battle of Verdun (2ième Bataille Offensive de Verdun) was planned by Pétain and Nivelle and commanded by Mangin. … attacked with four more in reserve and 740 heavy guns in support. … The attack began at 10:00 a.m. on 15 December, after a six-day bombardment of 1,169,000 shells, fired from 827 guns."
+  - id: "070.15"
+    type: Battle
+    says: "Five German divisions with 533 guns held the position, two-thirds of their infantry in the battle zone and one-third in reserve. Two divisions were understrength, with about 3,000 infantry each instead of about 7,000. German reserve battalions reached the front only in the evening, and two Eingreif (counter-attack) divisions were still far off at noon."
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Five German divisions supported by 533 guns held the defensive position … Two of the German divisions were understrength with only 3,000 infantry, instead of their normal establishment of 7,000. … German reserve battalions did not reach the front until the evening and two Eingreif divisions, which had been ordered forward the previous evening, were still"
+  - id: "070.16"
+    type: Battle
+    says: "A double creeping barrage went ahead of the French infantry: shrapnel from the field artillery just in front of them, and a high-explosive barrage further ahead. Both moved toward a standing shrapnel bombardment on the German second line, which cut off retreat and reinforcement."
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The French advance was preceded by a double creeping barrage, with shrapnel-fire from field artillery … in front of the infantry and a high-explosive barrage … ahead, which moved towards a standing shrapnel bombardment along the German second line, laid to cut off the German retreat and block the advance of reinforcements."
+  - id: "070.17"
+    type: Battle
+    says: "In the December attack the French won back most of the ground the Germans still held on the right bank, and pushed the line two kilometres or more beyond Fort Douaumont."
+    standing: agreed
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "By the night of 16/17 December, the French had consolidated a new line from Bezonvaux to Côte du Poivre"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "by December 1916 they had pushed the Germans back … from Fort Douaumont"
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "The French recaptured … Douaumont in October and most of … the remaining terrain on the right bank … in November and December"
+  - id: "070.18"
+    type: Battle
+    says: "The French took Vacherauville and Louvemont, both lost in February, together with Hardaumont and Louvemont-Côte-du-Poivre, in very bad weather. By the night of 16/17 December they held a new line from Bezonvaux to the Côte du Poivre, 2–3 km beyond Douaumont and 1 km north of Fort Vaux. The repaired 155 mm turret of Fort Douaumont fired in support, and all the high observation points were retaken."
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The French reached their objectives at Vacherauville and Louvemont which had been lost in February, along with Hardaumont and Louvemont-Côte-du-Poivre, despite attacking in very bad weather. … The closest German point to Verdun had been pushed … back and all the dominating observation points had been recaptured."
+  - id: "070.19"
+    type: Figure
+    says: "The French took 11,387 prisoners and 115 guns (Doughty, as cited in the article). After Wynne, the same article gives 13,500 men lost out of the 21,000 in the five German front divisions, most of them trapped under cover and taken prisoner."
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The German defence collapsed and 13,500 men of the 21,000 in the five front divisions were lost, most having been trapped while under cover and taken prisoner when the French infantry arrived. … The French took 11,387 prisoners and 115 guns."
+  - id: "070.20"
+    type: Person
+    says: "On 16 December 1916 the Germans sacked General von Lochow, commander of the 5th Army, and General Hans von Zwehl, commander of XIV Reserve Corps."
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Lochow, the 5th Army commander and General Hans von Zwehl, commander of XIV Reserve Corps, were sacked on 16 December."
+  - id: "070.21"
+    type: Event
+    says: "Captured German officers complained to Mangin about their lack of comfort in captivity. He answered: 'We do regret it, gentlemen, but then we did not expect so many of you.'"
+    standing: single
+    pages: [verdun-december]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Some German officers complained to Mangin about their lack of comfort in captivity and he replied, We do regret it, gentlemen, but then we did not expect so many of you."
+  # ---------- the-two-battlefields ----------
+  - id: "070.22"
+    type: Border
+    says: "By December 1916 the lines on the right bank at Verdun ran more or less where they had run in February."
+    standing: single
+    pages: [the-two-battlefields]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "By December the lines on the … right bank ran more or less as they … had in February."
+  - id: "070.23"
+    type: Border
+    says: "On the left bank the Germans still held Le Mort-Homme and Côte 304 at the end of 1916. The French took them back only in August 1917."
+    standing: agreed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "And when in August … of the following year they re-took Le … Mort Homme and the Côte 304 on the … left bank"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Côte 304, Mort-Homme and Côte (hill) de l'Oie were to be captured … their attack captured all but Hill 304, which fell on 24 August."
+  - id: "070.24"
+    type: Figure
+    says: "Verdun had cost about 300,000 French and German dead by December 1916: some 160,000 French and some 140,000 German (Jankowski). Philpott counts 162,000 French killed. Clayton counts 143,000 German killed or missing. (Jankowski's text misprints the German figure as \"140,00\".)"
+    standing: agreed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "It had claimed 300,000 French and German lives by December … Some 160,000 French … and 140,00 Germans had died."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "In 2003, Anthony Clayton quoted 330,000 German casualties, of whom 143,000 were killed or missing … In 2014, William Philpott recorded 377,000 French casualties, of whom 162,000 had been killed"
+  - id: "070.25"
+    type: Figure
+    says: "Counts of the dead, wounded and missing at Verdun in 1916 differ. French: 348,000–378,000 in the army's own loss returns, 362,000 (Wendt), 377,231 (Doughty), 351,000 (Clayton). German: 336,831 (Wendt), 337,000 (Philpott, Mason), 330,000 (Clayton). Churchill gave 278,000 German casualties."
+    standing: disputed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The états numériques des pertes give French casualties as 348,000 to 378,000 and in 1930, Hermann Wendt recorded French Second Army and German 5th Army casualties of 362,000 and 336,831 respectively … David Mason wrote in 2000 that there had been 378,000 French and 337,000 German casualties. … In 2003, Anthony Clayton quoted 330,000 German casualties … the French suffered 351,000 casualties … Robert A. Doughty gave French casualties (21 February to 20 December 1916) as 377,231 … German casualties were 337,000"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "he wrote that the Germans suffered 278,000 casualties at Verdun"
+  - id: "070.26"
+    type: Figure
+    says: "In French memory the death toll of Verdun kept growing in the retelling, to half a million and even a million. This is a legend, not a count."
+    standing: single
+    pages: [the-two-battlefields]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "Not surprisingly, their death-count kept … swelling in vivid re-tellings, to half a million, a million even, less to lament the futility"
+  - id: "070.27"
+    type: Border
+    says: "The ground won on the Somme in 1916 differs between sources: about 6 miles on a 16-mile front (Battle of the Somme article, after Miles and others), or penetrations of only 8 km, about 5 miles (Western Front article, after Watson). The figures are in conversion templates the quote check cannot read, so they stand here and not in the quotes."
+    standing: disputed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The British and French had advanced about … on the Somme, on a front of"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "All told, the Somme battle had made penetrations of only … and failed to reach the original objectives."
+  - id: "070.28"
+    type: Figure
+    says: "On the Somme the British lost about 420,000 dead, wounded and missing (419,654 in the official history, up to 432,000 in Prior and Wilson), and the French about 200,000 (202,567 in Doughty, 204,253 in the IWM)."
+    standing: agreed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "at a cost of 419,654 … to 432,000 … British and about 200,000 French … Doughty wrote that French losses on the Somme were \"surprisingly high\" at 202,567 men"
+      - file: iwm.org.uk-history-how-did-the-battle-of-the-somme-end.txt
+        kind: institution
+        quote: "After five months of fighting on the Somme, British casualties stood at 419,654 men, French at 204,253"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "The British had suffered about 420,000 casualties and the French around 200,000."
+  - id: "070.29"
+    type: Figure
+    says: "German losses on the Somme are disputed. Estimates: 237,159 (Reichsarchiv tables, after Mosier and Meyer); 465,181 (Miles); about 500,000 (Harris, and Sheffield in 2003); 500,000–600,000 (IWM); 'perhaps' 600,000 (Sheffield in 2011); 660,000–680,000 (Miles in 1938). Philpott calls the figure 'disputed', with estimates from 400,000 to 680,000."
+    standing: disputed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "against 465,181 … to 500,000 … or perhaps 600,000 German casualties. … According to German Reichsarchiv tabulations, all sixty-nine divisions involved on the Somme battlefield suffered a total of 237,159 casualties of all types. … Wilfrid Miles wrote that German casualties were 660,000–680,000 … quoting the official German figure of 500,000 casualties. … Harris wrote that British losses were … German losses were … 500,000, according to the \"best\" German sources. … Philpott described German losses as \"disputed\", with estimates ranging from 400,000 to 680,000."
+      - file: iwm.org.uk-history-how-did-the-battle-of-the-somme-end.txt
+        kind: institution
+        quote: "the German army lost between 500,000 to 600,000"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "It is estimated that the Germans lost 465,000, although this figure is controversial."
+  - id: "070.30"
+    type: Event
+    says: "Whether the Somme wore the German army down is disputed. Philpott holds that the German army was exhausted by the end of 1916 and that its collapse in 1918 began on the Somme, and the IWM calls the battle a turning point. Sheldon notes that the German army survived and conquered Romania. Jankowski writes that whether Verdun weakened one side more than the other on the Somme is impossible to say."
+    standing: disputed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "Philpott argues that the German army was exhausted by the end of 1916, with loss of morale and the cumulative effects of attrition and frequent defeats causing it to collapse in 1918, a process which began on the Somme … Despite the strategic predicament of the German army, it survived the battle, withstood the pressure of the Brusilov Offensive and conquered almost all of Romania."
+      - file: iwm.org.uk-history-how-did-the-battle-of-the-somme-end.txt
+        kind: institution
+        quote: "For this reason the five month struggle on the Somme stands as a major turning point of the First World War."
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "and losses inflicted, and whether the … ordeal on the Meuse weakened one side … more than the other on the Somme is … impossible to say."
+  - id: "070.31"
+    type: Event
+    says: "The French learned the creeping (rolling) barrage at Verdun in 1916. Nivelle ordered one for the counter-stroke of 24 October, the rolling barrage carried the recapture of Fort Vaux and the advance beyond Douaumont, and a double creeping barrage led the attack of 15 December."
+    standing: agreed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "Nivelle ordered the employment of a creeping barrage when the French made their initial counter-stroke on 24 October."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "With the development of the rolling barrage, the French recaptured Fort Vaux in November"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The French advance was preceded by a double creeping barrage"
+  - id: "070.32"
+    type: Event
+    says: "The tank's first battle, at Flers–Courcelette in 1916, disappointed. Of 49 tanks assembled, 36 reached the British front line and 27 crossed no man's land. Too few came, and they broke down too often, to have much effect. Haig still ordered 1,000 more. (The verdict is in two sources; the counts of tanks are Philpott's alone.)"
+    standing: single
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "Bill Philpott wrote that the début of the tank had been a disappointment … Despite the disappointing results, Haig ordered another 1,000 tanks."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "the tanks had little effect due to their lack of numbers and mechanical unreliability"
+  - id: "070.33"
+    type: Event
+    says: "Over the winter the German army adopted defence in depth. A new manual of defensive warfare came out in December 1916 (on 1 December, by the Hindenburg Line article, after Samuels), and made the infantry section, not the battalion, the basic tactical unit. The front line was no longer crowded with troops but held by outposts, mostly machine-guns in shell craters, with a deep defensive zone behind."
+    standing: agreed
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "The changes were codified in a training manual Grundsätze für die Führung in der Abwehrschlacht (\"The Conduct of the Defensive Battle in Position Warfare\") issued on 1 December 1916, which made infantry sections (Gruppen) rather than the battalion the basic tactical unit."
+      - file: journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+        kind: scholarly
+        quote: "This elasticity meant that front lines were no longer crowded with troops, but were replaced by outposts, usually machineguns in shell craters, with a deep defensive zone behind. Ludendorff sanctioned the production of a new instruction on defensive warfare based on these principles. … It was published in December"
+  - id: "070.34"
+    type: Event
+    says: "After the Somme the British army made the platoon its basic tactical unit, as the French and German armies had. Within a year the ten-man section became the smallest unit of manoeuvre, where before it had been the company of 120 men."
+    standing: single
+    pages: [the-two-battlefields]
+    quotes:
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "the army made the platoon the basic tactical unit, similar to the French and German armies. At the time of the Somme, British senior commanders insisted that the company (120 men) was the smallest unit of manoeuvre; less than a year later, the section of ten men would be so."
+  # ---------- the-turnip-winter ----------
+  - id: "070.35"
+    type: Event
+    says: "In the winter of 1916–1917, the 'Turnip Winter', Germany's food supply was at its worst. Bad weather had cut the harvest, and the blockade cut off imported food."
+    standing: agreed
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Turnip_Winter.wiki
+        kind: wikipedia
+        quote: "The Turnip Winter occurred during the winter of 1916–1917 in Germany. Continually poor weather conditions led to a diminished harvest, most notably in cereal production."
+      - file: erster-weltkrieg.dnb.de-KI-Content-EN-Topics-Kriegsalltag-alltag-lebensmittelundrohstoffversorgung-en.txt
+        kind: institution
+        quote: "Due to the reorientation of industrial production towards the manufacture of war goods, the blockade of food imports and mistakes in food distribution, hunger became a serious problem … The climax of the supply crisis was in the winter of 1916/17, the Turnip Winter"
+  - id: "070.36"
+    type: Event
+    says: "Turnips, normally fed to animals, replaced potatoes in the German diet."
+    standing: single
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Turnip_Winter.wiki
+        kind: wikipedia
+        quote: "Traditionally used as animal feed, turnips were virtually the only food available throughout the winter of 1917. … The solution to replace potatoes with turnips greatly affected the diets and nutrition of the German people during and after the war."
+  - id: "070.37"
+    type: Figure
+    says: "In the turnip winter of 1916/17 the average daily food ration gave fewer than 1,000 calories. Later estimates put the deaths from malnutrition in Germany over the whole war at about 800,000, mostly women, children and the elderly."
+    standing: single
+    pages: [the-turnip-winter]
+    quotes:
+      - file: erster-weltkrieg.dnb.de-KI-Content-EN-Topics-Kriegsalltag-alltag-lebensmittelundrohstoffversorgung-en.txt
+        kind: institution
+        quote: "The climax of the supply crisis was in the winter of 1916/17, the Turnip Winter, when the average calorie value of the increasingly poor food was less than 1,000 calories per daily ration. … Current estimates show that the malnutrition during the war cost the lives of around 800,000 people in the German Reich alone, mostly women, children and the elderly."
+  - id: "070.38"
+    type: Event
+    says: "Through the autumn and winter of 1916–1917 the Germans were building the Siegfried Position (the Allies' Hindenburg Line) behind the Somme front, across the base of the Noyon salient from near Arras through St Quentin. Construction began at the end of September 1916: the Hindenburg Line article gives both 23 and 27 September."
+    standing: agreed
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "on 23 September work on the new Siegfriedstellung (Siegfried Position/Hindenburg Line) began. … was to be built across the base of the Noyon Salient, from Neuville Vitasse near Arras, through St Quentin and Laon … construction began on 27 September."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "During the Somme battle and through the winter months, the Germans created a fortification behind the Noyon Salient that would be called the Hindenburg Line … This line of fortifications ran from Arras south to St Quentin"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "work began on the Siegfriedstellung (Hindenburg Line) at the end of September"
+  - id: "070.39"
+    type: Event
+    says: "Over the winter the German command argued about whether to fall back to the new line. On 20 January 1917 Generalleutnant von Fuchs judged that the army could not win a second Somme battle (the article's block quote of his words names Hermann von Kuhl beneath them). The retirement (Operation Alberich) began on 16 March 1917, with the line still unfinished and badly sited in places."
+    standing: single
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "Withdrawing to the new line was not an easy decision and the German high command struggled over it during the winter of 1916–1917. … von Fuchs on 20 January 1917 said that … We cannot prevail in a second battle of the Somme with our men … A further retirement to the Hindenburg Line (Siegfriedstellung) in Operation Alberich began on 16 March 1917, despite the new line being unfinished and poorly sited in some places."
+  - id: "070.40"
+    type: Event
+    says: "British long-range reconnaissance aircraft first spotted the building of the Hindenburg Line in November 1916."
+    standing: single
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "British long-range reconnaissance aircraft first spotted the construction of the Hindenburg Line in November 1916."
+  - id: "070.41"
+    type: Event
+    says: "The Battle of the Somme article has the new defensive line decided at a conference at Cambrai on 5 September 1916. Greenhalgh and the Hindenburg Programme article date the Cambrai conference of Hindenburg and Ludendorff with the western army commanders' chiefs of staff 8 September, and neither says the line was decided there; the Hindenburg Line article has its course decided on 19 September."
+    standing: disputed
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "At a conference at Cambrai on 5 September, a decision was taken to build a new defensive line well behind the Somme front."
+      - file: journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt
+        kind: scholarly
+        quote: "On 8 September in Cambrai they met Crown Prince Rupprecht of Bavaria and the German Crown Prince, Wilhelm, together with their chiefs of staff."
+      - file: Hindenburg_Programme.wiki
+        kind: wikipedia
+        quote: "On 8 September, Hindenburg and Ludendorff held a conference at Cambrai with the chiefs of staff of the armies of the Westheer"
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "Hindenburg and Ludendorff decided its course on 19 September and construction began on 27 September."
+  - id: "070.42"
+    type: Event
+    says: "On 9 January 1917 Hindenburg and Ludendorff forced a return to unrestricted submarine warfare from 1 February, to sink 600,000 tons of shipping a month and knock Britain out of the war in five to twelve months. (The same sentence says Bethmann-Hollweg was dismissed the next day. No other source read carries that, so it is not used.)"
+    standing: single
+    pages: [the-turnip-winter]
+    quotes:
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "Hindenburg and Ludendorff forced a return to the policy of unrestricted submarine warfare on 9 January 1917 … The return to unrestricted U-boat warfare was to resume on 1 February"
+  - id: "070.43"
+    type: Event
+    says: "Admiral von Holtzendorff wrote to Hindenburg on 22 December 1916 that unrestricted submarine warfare must begin by 1 February at the latest. He accepted the risk of a break with America, judging that American troops and money could have little decisive impact. The German leadership reckoned with American entry when it decided."
+    standing: single
+    pages: [the-turnip-winter]
+    quotes:
+      - file: germanhistorydocs.org-en-wilhelmine-germany-and-the-first-world-war-1890-1918-ghdi-document-811.txt
+        kind: primary
+        quote: "The German leadership reckoned with American entry but calculated that this assistance would come too late. … Just as little decisive impact can be attached to American troops … and American money … must hazard the consequences of a break with America, for no other choice remains to us. … unlimited submarine warfare must begin no later than February 1st."
+  - id: "070.44"
+    type: Event
+    says: "Unrestricted submarine warfare brought the United States into the war against Germany in April 1917 (declaration of 6 April)."
+    standing: agreed
+    pages: [the-turnip-winter]
+    quotes:
+      - file: iwm.org.uk-history-how-did-the-battle-of-the-somme-end.txt
+        kind: institution
+        quote: "This desperate gamble to starve Britain into surrender served only to bring the United States into the war against Germany in April 1917."
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "Unrestricted submarine warfare caused the United States to declare war on 6 April"
+not_found:
+  - page: the-turnip-winter
+    says: "No source read names Wilhelmshaven (marker wilhelmshaven) as a U-boat base or links it to the decision of 9 January 1917. None names Pless, where the decision was taken: the marker berlin-january has the turnip winter and Holtzendorff's memorandum, sent from Berlin, and no place for the decision. Searched Hindenburg_Line.wiki, Turnip_Winter.wiki, Western_Front_(World_War_I).wiki, the Holtzendorff memorandum (GHDI), the IWM page and the whole of .wikipedia and .references for \"Wilhelmshaven\" and \"Pless\". The Carnegie edition of the Pless minutes (net.lib.byu.edu) answered 404."
+  - page: new-commanders
+    says: "No source read gives the day Lloyd George took office in words other than 'two days later' (070.2), and none links his government to the peace note. Searched the GOV.UK pages, Douglas_Haig,_1st_Earl_Haig.wiki (its line on Lloyd George becoming prime minister in December 1916 has no footnote) and FRUS. The 1914-1918-online 'Lloyd George, David' and 'Peace Initiatives' articles are still bot-check pages."

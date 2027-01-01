@@ -1,0 +1,68 @@
+- id: verdun-21-february
+  title: "Verdun, 21 February"
+  date: "Morning, 21 February 1916"
+  when: 1916-02-21
+  tells: >-
+    The battlefield on the morning of 21 February: the Meuse cuts it in two, the left bank to the west and the
+    right bank to the east, where the attack falls; the rings of forts round the town, stripped of most of their
+    guns; the French lines north of it, from Brabant and Samogneux on the river by the Bois des Caures to Ornes;
+    and the German corps of the 5th Army facing them. The phase pages tell the first five days.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.14", "020.21", "020.39"]
+  markers: [verdun, brabant, samogneux, caures-line, bois-de-l-herbebois, ornes]
+  battles:
+    - { id: verdun-right-bank-1916, phases: true }
+- id: verdun-the-bois-des-caures
+  title: "Verdun: the Bois des Caures"
+  date: "21 – 23 February 1916"
+  when: 1916-02-21
+  tells: >-
+    Phase one. The German guns shell the French lines from the morning of 21 February to the late afternoon, and
+    then small groups of infantry go forward. In the Bois des Caures Driant's chasseurs hold until the 22nd, and
+    Driant is killed.
+  phase_of: verdun-right-bank-1916
+  markers: []
+  battles: []
+- id: verdun-the-second-line
+  title: "Verdun: the second line"
+  date: "24 February 1916"
+  when: 1916-02-24
+  tells: >-
+    Phase two. On 24 February the second French line gives way between Brabant and Ornes.
+  phase_of: verdun-right-bank-1916
+  markers: []
+  battles: []
+- id: verdun-fort-douaumont
+  title: "Verdun: Fort Douaumont"
+  date: "25 February 1916"
+  when: 1916-02-25
+  tells: >-
+    Phase three. On 25 February a party of Brandenburgers enters Fort Douaumont, held by a small crew, and takes
+    it. Why the fort fell is told as Jankowski gives it: the orders to man it went astray, and not because Joffre
+    did not care.
+  phase_of: verdun-right-bank-1916
+  markers: []
+  battles: []
+- id: petain-takes-command
+  title: "Pétain Takes Command"
+  date: "Night of 25–26 February 1916"
+  when: 1916-02-26
+  tells: >-
+    Castelnau has ordered the right bank held, and the prime minister, Briand, will not hear of leaving Verdun.
+    On the night of 25–26 February Pétain and the Second Army take over the defence, with headquarters at Souilly,
+    and learn that Fort Douaumont has fallen. Pétain forbids more attacks on it, and the other forts are manned
+    and armed again.
+  rests_on: ["020.16", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.34"]
+  markers: [verdun, souilly-headquarters, douaumont-lost]
+  battles: []
+- id: the-sacred-way
+  title: "The Sacred Way"
+  date: "27–29 February 1916"
+  when: 1916-02-27
+  tells: >-
+    From 27 February a thaw turns the ground to mud and French guns on the left bank fire into the German flank,
+    and the advance stops; on the 29th it is held at Douaumont. Supplies and men come up the one road from
+    Bar-le-Duc, the Voie Sacrée or Sacred Way, in a column of lorries that at its height passes one every 14
+    seconds, and Pétain turns his divisions in and out of the line.
+  rests_on: ["020.2", "020.26", "020.29", "020.30", "020.31", "020.32", "020.33", "020.40", "020.41"]
+  markers: [verdun, bar-le-duc-railhead, souilly-rotation, douaumont-29-february]
+  battles: []

@@ -1,0 +1,893 @@
+story: ww1-verdun-and-the-somme
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - meuse
+  - somme
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: >-
+      the front from the Swiss frontier through the Vosges and Lorraine to Pont-à-Mousson, which stood still from the autumn of 1914 (010.8); no claim names a
+      place on it: drawn with Belfort, Thann, Saint-Dié, Lunéville and Nancy French and Mulhouse, Colmar and Metz German
+    from: [7.15, 47.5]
+    to: [6.06, 48.93]
+    points: 14
+    km: 193.2
+  - 'n': 2
+    kind: estimate
+    why: >-
+      the salient of Saint-Mihiel, which the design names and no claim gives (Verdun "in a salient with the Germans on three sides", 010.23): from
+      Pont-à-Mousson by Apremont to the Meuse at Saint-Mihiel, then north along the Meuse heights to Les Éparges, which stays French
+    from: [6.06, 48.93]
+    to: [5.59, 49.07]
+    points: 11
+    km: 62.5
+  - 'n': 3
+    kind: estimate
+    why: >-
+      the front from the Argonne by Champagne, Reims, the Chemin des Dames and Soissons to Noyon and Roye, which stood still in 1916 (010.8); no claim names a
+      place on it: drawn with Reims, Soissons and Compiègne French and Montfaucon, Craonne, Noyon and Roye German
+    from: [5.07, 49.21]
+    to: [2.755, 49.76]
+    points: 23
+    km: 199.5
+  - 'n': 4
+    kind: estimate
+    why: >-
+      the front from Gommecourt by Arras, Vimy, Loos and Armentières to the Ypres salient and along the Yser by Dixmude to the sea at Nieuport, which stood
+      still in 1916 (010.8); no claim names a place on it: drawn with Arras, Armentières and Ypres Allied and Vimy, Lille and Dixmude German
+    from: [2.633, 50.162]
+    to: [2.745, 51.17]
+    points: 23
+    km: 128.9
+  - 'n': 5
+    kind: estimate
+    why: >-
+      the North Sea, the Channel and the land west of the front: the coast and the countries of the story cut it, and it only closes the land the front leaves
+      to the Allies
+    from: [2.745, 51.17]
+    to: [7.15, 47.5]
+    points: 7
+    km: 2763.6
+  - 'n': 6
+    kind: estimate
+    why: >-
+      the front in the Woëvre plain from Les Éparges to Ornes before 21 February 1916, part of the salient (010.23): the French held the plain below the Meuse
+      heights; no claim names a place on it: drawn with Étain German
+    from: [5.59, 49.07]
+    to: [5.478, 49.263]
+    points: 7
+    km: 30
+  - 'n': 7
+    kind: sourced
+    claim: '020.5'
+    from: [5.478, 49.263]
+    to: [5.325, 49.287]
+    points: 6
+    km: 11.7
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the foot of the Meuse heights from below Fort Vaux and Moulainville to Les Éparges, to which the French fell back from the Woëvre plain on 25 February
+      (020.27: Pétain's line by Fort Vaux, Moulainville and the ridge of the Woëvre); no claim gives the line south of Moulainville
+    from: [5.505, 49.19]
+    to: [5.59, 49.07]
+    points: 6
+    km: 14.8
+  - 'n': 9
+    kind: estimate
+    why: >-
+      the line of 23 February from Samogneux by Beaumont to Ornes (020.36: the chasseurs forced back to Samogneux, Beaumont and Ornes; Haumont and the Bois des
+      Caures taken, 020.13; the attack at the Bois de l'Herbebois thrown back): no source draws it
+    from: [5.478, 49.263]
+    to: [5.345, 49.262]
+    points: 8
+    km: 10.3
+  - 'n': 10
+    kind: estimate
+    why: >-
+      the line of 24 February: the first and second lines overrun between Brabant and Ornes, Beaumont, the Bois des Fosses and the Bois des Caurières taken and
+      the Germans in the ravin Hassoule below Fort Douaumont, Samogneux French (020.15, 020.37): no source draws it
+    from: [5.478, 49.263]
+    to: [5.345, 49.261]
+    points: 11
+    km: 13
+  - 'n': 11
+    kind: estimate
+    why: >-
+      the line of 25 February from the Meuse at Vacherauville round the north of the Côte du Poivre to Louvemont: Vacherauville and Louvemont lost in February
+      (070.18), the Côte du Poivre French (030.20); no source draws it
+    from: [5.3645, 49.2185]
+    to: [5.415, 49.222]
+    points: 5
+    km: 4.1
+  - 'n': 12
+    kind: estimate
+    why: >-
+      the line of 25 February from Louvemont by Côte 347 round Fort Douaumont to the edge of Douaumont village, then by Hardaumont above Vaux to the heights
+      over the Woëvre: Côte 347 and the fort taken, the French back to the village (020.38, 020.17), Fort Vaux and Moulainville in Pétain's line (020.27); no
+      source draws it
+    from: [5.415, 49.222]
+    to: [5.505, 49.19]
+    points: 9
+    km: 7.8
+  - 'n': 13
+    kind: estimate
+    why: >-
+      the line of March from Côte 347 round Douaumont village, French on 25 February (020.38) and retaken by the French on 24 October (060.26), so German
+      between; no source gives the day it fell or draws the line; to the fort and on as in February
+    from: [5.415, 49.222]
+    to: [5.458, 49.212]
+    points: 6
+    km: 4.8
+  - 'n': 14
+    kind: estimate
+    why: the line above Vaux to the heights over the Woëvre, Fort Vaux French until 7 June (020.27, 030.35); no source draws it
+    from: [5.458, 49.212]
+    to: [5.505, 49.19]
+    points: 5
+    km: 4.3
+  - 'n': 15
+    kind: estimate
+    why: >-
+      the line of 7 June from Thiaumont by the Bois Fumin to Damloup: Fort Vaux and the ground between the forts taken (030.35), Thiaumont, Fleury, Souville and
+      Tavannes still to take (030.34); no source draws it
+    from: [5.415, 49.222]
+    to: [5.505, 49.19]
+    points: 9
+    km: 8.8
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the salient of 23 June, about 3 km by 2, with the Ouvrage de Thiaumont, the Ouvrage de Froidterre and Fleury, short of Chapelle Sainte-Fine and Fort
+      Souville (030.42, 030.43, 030.47); no source draws it
+    from: [5.415, 49.222]
+    to: [5.458, 49.193]
+    points: 9
+    km: 8.1
+  - 'n': 17
+    kind: estimate
+    why: the line from the Bois Fumin to Damloup and the heights over the Woëvre, as on 7 June (030.34, 030.35); no source draws it
+    from: [5.458, 49.193]
+    to: [5.505, 49.19]
+    points: 4
+    km: 3.5
+  - 'n': 18
+    kind: estimate
+    why: the line of late August, Fleury and the ground round it French again in mid-August (050.29), Thiaumont and Froidterre still German; no source draws it
+    from: [5.415, 49.222]
+    to: [5.458, 49.193]
+    points: 8
+    km: 7.7
+  - 'n': 19
+    kind: estimate
+    why: >-
+      the line of early November: the Haudromont quarries, Thiaumont, Douaumont fort and village, the north of Caillette Wood, Fort Vaux, Vaux pond, the east
+      edge of the Bois Fumin and the Damloup battery French again (060.26, 060.30, 060.33), Louvemont, Hardaumont and Bezonvaux still German until December
+      (070.18); no source draws it
+    from: [5.415, 49.222]
+    to: [5.505, 49.19]
+    points: 9
+    km: 8
+  - 'n': 20
+    kind: estimate
+    why: >-
+      the line of 16–17 December from the Meuse by Vacherauville, retaken (070.18), by the Côte du Poivre and Louvemont to Bezonvaux, 2–3 km beyond Douaumont
+      and 1 km north of Fort Vaux (070.18, 070.17), close to the line of February (070.22); no source draws it
+    from: [5.3455, 49.2209]
+    to: [5.505, 49.19]
+    points: 11
+    km: 16.7
+  - 'n': 21
+    kind: sourced
+    claim: '020.2'
+    feature: meuse
+    from: [5.3, 49.2736]
+    to: [5.2744, 49.2961]
+    points: 3
+    km: 3.2
+  - 'n': 22
+    kind: sourced
+    claim: '020.2'
+    feature: meuse
+    from: [5.3309, 49.256]
+    to: [5.2744, 49.2961]
+    points: 9
+    km: 7.1
+  - 'n': 23
+    kind: sourced
+    claim: '020.2'
+    feature: meuse
+    from: [5.3309, 49.256]
+    to: [5.2744, 49.2961]
+    points: 9
+    km: 7.1
+  - 'n': 24
+    kind: sourced
+    claim: '030.1'
+    feature: meuse
+    from: [5.3643, 49.2185]
+    to: [5.2744, 49.2961]
+    points: 22
+    km: 19
+  - 'n': 25
+    kind: sourced
+    claim: '030.1'
+    feature: meuse
+    from: [5.3643, 49.2185]
+    to: [5.3001, 49.2412]
+    points: 11
+    km: 7.9
+  - 'n': 26
+    kind: sourced
+    claim: '030.1'
+    feature: meuse
+    from: [5.3643, 49.2185]
+    to: [5.2964, 49.2282]
+    points: 9
+    km: 6.1
+  - 'n': 27
+    kind: estimate
+    why: >-
+      the Meuse from by Vacherauville down to below Cumières in December: no claim of December names the river as the front; drawn along it, with the French
+      back at Vacherauville on the right bank (070.18) and the Germans on the left bank heights of Le Mort-Homme and Côte 304 until August 1917 (070.23)
+    from: [5.3455, 49.2209]
+    to: [5.2964, 49.2282]
+    points: 8
+    km: 4.6
+  - 'n': 28
+    kind: estimate
+    why: >-
+      the front on the left bank from the Meuse by Forges, Béthincourt, Malancourt and Avocourt to the Argonne at Vauquois before March 1916: the French line
+      ran from Cumières by Le Mort-Homme and Côte 304 to Avocourt (030.7), with Béthincourt and Malancourt French until April (030.18); no source draws it
+    from: [5.2744, 49.2961]
+    to: [5.07, 49.21]
+    points: 7
+    km: 18.7
+  - 'n': 29
+    kind: estimate
+    why: >-
+      the line of mid-March from Cumières on the Meuse below the Bois des Corbeaux and between Côte 265 (German) and Côte 295 (French) to Béthincourt (030.12,
+      030.13, 030.14), with Forges and Regnéville, which no claim names, German beyond the French line from Cumières of 6 March (030.7); no source draws it
+    from: [5.3001, 49.2412]
+    to: [5.22, 49.272]
+    points: 8
+    km: 9.1
+  - 'n': 30
+    kind: estimate
+    why: >-
+      the line of April from Cumières below the north-east face of Le Mort-Homme, lost on 9 April by the Verdun article (030.20), and north of Côte 304 to the
+      edge of Avocourt: the woods of Avocourt and Malancourt, Malancourt, Haucourt and Béthincourt taken (030.15, 030.18); no source draws it
+    from: [5.3001, 49.2412]
+    to: [5.07, 49.21]
+    points: 11
+    km: 17.8
+  - 'n': 31
+    kind: estimate
+    why: >-
+      the line of late May from the Meuse below Cumières north of Chattancourt and Esnes to Avocourt: Côte 304, Le Mort-Homme, Cumières and the Caurettes lost
+      (030.26, 030.27), the Germans threatening Chattancourt and Avocourt in June (030.39), and holding Le Mort-Homme and Côte 304 to August 1917 (070.23); no
+      source draws it
+    from: [5.2964, 49.2282]
+    to: [5.07, 49.21]
+    points: 10
+    km: 17
+  - 'n': 32
+    kind: estimate
+    why: >-
+      the front from Roye by Chilly and Lihons to Foucaucourt, the south end of the French attack of 1 July (040.6), which names no place south of it: drawn
+      with Chilly German until the Tenth Army took it on 4 September (050.34) and Lihons French, which no claim names
+    from: [2.755, 49.76]
+    to: [2.785, 49.873]
+    points: 5
+    km: 12.9
+  - 'n': 33
+    kind: sourced
+    claim: '040.6'
+    from: [2.785, 49.873]
+    to: [2.8, 49.958]
+    points: 5
+    km: 9.6
+  - 'n': 34
+    kind: sourced
+    claim: '040.6'
+    from: [2.8, 49.972]
+    to: [2.795, 49.985]
+    points: 3
+    km: 1.5
+  - 'n': 35
+    kind: estimate
+    why: >-
+      the British front of 1 July from Maricourt west below Montauban, Mametz and Fricourt, then north before La Boisselle, Ovillers and Thiepval to the Ancre
+      (040.20, 040.21, the villages each corps faced); no source draws it
+    from: [2.795, 49.985]
+    to: [2.662, 50.072]
+    points: 11
+    km: 16.8
+  - 'n': 36
+    kind: estimate
+    why: >-
+      the British front north of the Ancre before Beaumont-Hamel, Hawthorn Ridge and Serre to Gommecourt, with Hébuterne and Foncquevillers British (040.6,
+      040.20); no source draws it
+    from: [2.662, 50.072]
+    to: [2.633, 50.162]
+    points: 7
+    km: 11.1
+  - 'n': 37
+    kind: estimate
+    why: 'the Somme between the French corps north and south of it at Frise, before 1 July (040.6: the French Sixth Army astride the river); no source draws it'
+    from: [2.8, 49.958]
+    to: [2.8, 49.972]
+    points: 2
+    km: 1.6
+  - 'n': 38
+    kind: estimate
+    why: >-
+      the French line south of the river on the night of 1 July: I Colonial Corps beyond the German first line (040.21), Dompierre, Frise and Assevillers taken
+      and Herbécourt lost again to a counter-attack, an advance of about 2 km (040.22); Becquincourt, which no claim names, drawn French; no source draws it
+    from: [2.785, 49.873]
+    to: [2.835, 49.955]
+    points: 9
+    km: 12.6
+  - 'n': 39
+    kind: estimate
+    why: 'the French line north of the river on the night of 1 July: Curlu and Bois Y taken, about 1.5 km (040.22); no source draws it'
+    from: [2.835, 49.97]
+    to: [2.8, 50.005]
+    points: 4
+    km: 4.7
+  - 'n': 40
+    kind: estimate
+    why: the Somme between the French corps on each bank east of Frise on the night of 1 July (040.21, 040.22); no source draws it
+    from: [2.835, 49.955]
+    to: [2.835, 49.97]
+    points: 2
+    km: 1.7
+  - 'n': 41
+    kind: estimate
+    why: >-
+      the British line on the night of 1 July: Montauban and the ridge to Mametz taken, Fricourt cut off and German until the night (040.21); in the north only
+      the foothold in the Leipzig salient kept (040.19, 040.20); no source draws it
+    from: [2.8, 50.005]
+    to: [2.662, 50.072]
+    points: 14
+    km: 18.6
+  - 'n': 42
+    kind: estimate
+    why: >-
+      the French line south of the river from mid-July: the German first position taken, Assevillers, Herbécourt, Flaucourt and Feuillères, then Biaches and La
+      Maisonette in the loop facing Péronne, the attacks on Barleux failing (040.27); Estrées, which no claim names, drawn German; no source draws it
+    from: [2.785, 49.873]
+    to: [2.918, 49.936]
+    points: 9
+    km: 13.7
+  - 'n': 43
+    kind: sourced
+    claim: '040.27'
+    feature: somme
+    from: [2.9153, 49.9349]
+    to: [2.8562, 49.9615]
+    points: 5
+    km: 5.6
+  - 'n': 44
+    kind: estimate
+    why: >-
+      the French line north of the river from mid-July: Hem taken on 5 July and Hardecourt on 8 July (040.27), up to the British at Maltz Horn (040.28); no
+      source draws it
+    from: [2.8562, 49.9615]
+    to: [2.823, 49.998]
+    points: 5
+    km: 4.7
+  - 'n': 45
+    kind: estimate
+    why: >-
+      the British line of 13 July from Maltz Horn by Trônes Wood, still contested, and Bernafay Wood, below the German second position of Longueval and the
+      Bazentins, north of Mametz Wood and Contalmaison to La Boisselle, Ovillers and the Leipzig salient (040.28, 040.29, 050.6, 050.8); no source draws it
+    from: [2.823, 49.998]
+    to: [2.662, 50.072]
+    points: 13
+    km: 16.6
+  - 'n': 46
+    kind: estimate
+    why: >-
+      the British line after 14 July: the second position taken from Bazentin-le-Petit and its wood by Bazentin-le-Grand to the south of Longueval, the north of
+      Longueval, Delville Wood and High Wood German (050.9, 050.10); no source draws it
+    from: [2.823, 49.998]
+    to: [2.712, 50.03]
+    points: 10
+    km: 11.6
+  - 'n': 47
+    kind: estimate
+    why: >-
+      the British line after 15 July: the South Africans in Longueval and Delville Wood but its north-west corner (050.13, 050.14), High Wood German (050.19);
+      no source draws it
+    from: [2.823, 49.998]
+    to: [2.712, 50.03]
+    points: 13
+    km: 13.6
+  - 'n': 48
+    kind: estimate
+    why: the British line from Contalmaison by La Boisselle and Ovillers to the Leipzig salient from mid-July (040.28); no source draws it
+    from: [2.712, 50.03]
+    to: [2.662, 50.072]
+    points: 6
+    km: 6.7
+  - 'n': 49
+    kind: estimate
+    why: >-
+      the British line at the end of August: all of Delville Wood (050.16), High Wood German (050.19), Pozières and the O.G. Lines on the crest east of it taken
+      and the ridge north of the village short of Mouquet Farm (050.20, 050.21, 050.22), Guillemont, Ginchy and Thiepval German; no source draws it
+    from: [2.823, 49.998]
+    to: [2.662, 50.072]
+    points: 15
+    km: 17.8
+  - 'n': 50
+    kind: estimate
+    why: >-
+      the French line south of the river from early September: the Tenth Army's attack from Chilly to Barleux took Chilly and Soyécourt (050.34), Barleux still
+      German; no source draws it
+    from: [2.755, 49.76]
+    to: [2.918, 49.936]
+    points: 13
+    km: 25.2
+  - 'n': 51
+    kind: sourced
+    claim: '040.27'
+    feature: somme
+    from: [2.9153, 49.9349]
+    to: [2.8962, 49.9503]
+    points: 2
+    km: 2.2
+  - 'n': 52
+    kind: estimate
+    why: >-
+      the French line north of the river from mid-September: Cléry taken on 3 September (050.32), Bouchavesnes on 12 September, VII Corps facing Cléry and
+      Feuillaucourt and I Corps past Marrières Wood (050.36); no source draws it
+    from: [2.8962, 49.9503]
+    to: [2.875, 50.003]
+    points: 8
+    km: 10.4
+  - 'n': 53
+    kind: estimate
+    why: >-
+      the British line of mid-September: Guillemont taken on 3 September and Ginchy on 9 September (050.32, 050.33), facing the German third position from
+      Courcelette to Flers (050.37), High Wood German (050.19); no source draws it
+    from: [2.875, 50.003]
+    to: [2.73, 50.054]
+    points: 11
+    km: 12.8
+  - 'n': 54
+    kind: estimate
+    why: the line south of Mouquet Farm and Thiepval, which stay German until 26–27 September (050.22, 050.47); no source draws it
+    from: [2.73, 50.054]
+    to: [2.662, 50.072]
+    points: 6
+    km: 6.2
+  - 'n': 55
+    kind: estimate
+    why: >-
+      the British line after 15 September: Courcelette, Martinpuich, High Wood and Flers taken, the intermediate line and about 4,000 yards of the third
+      position (050.19, 050.38, 050.44), Gird Trench beyond Flers, Lesbœufs, Morval and Combles German; no source draws it
+    from: [2.875, 50.003]
+    to: [2.73, 50.054]
+    points: 12
+    km: 16.1
+  - 'n': 56
+    kind: estimate
+    why: >-
+      the line at the end of September: the French across the Péronne–Bapaume road by Bouchavesnes (050.36), Combles, Morval, Lesbœufs and Gueudecourt taken
+      (050.45), Mouquet Farm and Thiepval taken but Stuff Redoubt and the Schwaben Redoubt on the crest not (050.47); no source draws it
+    from: [2.932, 49.992]
+    to: [2.662, 50.072]
+    points: 18
+    km: 26.3
+  - 'n': 57
+    kind: estimate
+    why: the French line north of the river at the end of September, from Cléry by Bouchavesnes (050.36); no source draws it
+    from: [2.8962, 49.9503]
+    to: [2.932, 49.992]
+    points: 5
+    km: 6
+  - 'n': 58
+    kind: estimate
+    why: >-
+      the line of October: the French at the edge of Sailly-Saillisel (060.7), the British short of Le Transloy and the Butte de Warlencourt (060.6) with
+      Eaucourt l'Abbaye and Le Sars taken (060.4, 060.5), Regina Trench but its east end (060.11), Stuff Redoubt taken on 9 October and the Schwaben Redoubt on
+      14 October, as the Le Transloy article has it (060.10, 060.44), St Pierre Divion German; no source draws it
+    from: [2.932, 49.992]
+    to: [2.662, 50.072]
+    points: 20
+    km: 26.3
+  - 'n': 59
+    kind: estimate
+    why: >-
+      the line after the Ancre: south of the river Desire Support Trench taken to the edge of Grandcourt (060.41), north of it St Pierre Divion, Beaumont-Hamel
+      and Beaucourt taken (060.38, 060.45), Serre German (060.37); no source draws it
+    from: [2.735, 50.076]
+    to: [2.652, 50.103]
+    points: 9
+    km: 7.7
+  - 'n': 60
+    kind: estimate
+    why: the British front before Serre to Gommecourt, which stood after the Ancre (060.37) as on 1 July (040.20); no source draws it
+    from: [2.652, 50.103]
+    to: [2.633, 50.162]
+    points: 4
+    km: 6.8
+  - 'n': 61
+    kind: estimate
+    why: the line of October from the edge of Sailly-Saillisel to Regina Trench, which stood until the Ancre (060.7, 060.6, 060.11); no source draws it
+    from: [2.932, 49.992]
+    to: [2.735, 50.076]
+    points: 15
+    km: 20.9
+  - 'n': 62
+    kind: estimate
+    why: >-
+      the box of the map, which cuts Great Britain on the west and the north (the design: England south and east of a line from the Wash to the Solent), and the
+      sea round England: the clip to the United Kingdom cuts it
+    from: [-2, 49.9]
+    to: [-2, 49.9]
+    points: 8
+    km: 1357.4
+zones:
+  german-1915:
+    lines: [1, 2, 3, 4, 5, 6, 7, 21, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 3194
+    sourced_km: 26
+    estimated_km: 1034
+    other_km: 2134
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, brabant: ok, samogneux: ok, bois_des_caures: ok, beaumont: ok, herbebois: ok, ornes: ok, haumont: ok, fort_douaumont: ok, louvemont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+  france-1915:
+    lines: [1, 2, 3, 4, 5, 6, 7, 21, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 2136
+    sourced_km: 26
+    estimated_km: 724
+    other_km: 1386
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, brabant: ok, samogneux: ok, bois_des_caures: ok, beaumont: ok, herbebois: ok, ornes: ok, haumont: ok, fort_douaumont: ok, louvemont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok}
+  german-1916-02-23:
+    lines: [1, 2, 3, 4, 5, 6, 9, 22, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 3195
+    sourced_km: 18
+    estimated_km: 1045
+    other_km: 2132
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, brabant: ok, haumont: ok, bois_des_caures: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, samogneux: ok, beaumont: ok, herbebois: ok, ornes: ok, fort_douaumont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+  france-1916-02-23:
+    lines: [1, 2, 3, 4, 5, 6, 9, 22, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 2137
+    sourced_km: 18
+    estimated_km: 734
+    other_km: 1385
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, samogneux: ok, beaumont: ok, herbebois: ok, ornes: ok, fort_douaumont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, brabant: ok, haumont: ok, bois_des_caures: ok}
+  german-1916-02-24:
+    lines: [1, 2, 3, 4, 5, 6, 10, 23, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 3198
+    sourced_km: 18
+    estimated_km: 1047
+    other_km: 2133
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, brabant: ok, haumont: ok, bois_des_caures: ok, beaumont: ok, herbebois: ok, bois_des_fosses: ok, caurieres: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, samogneux: ok, ornes: ok, louvemont: ok, fort_douaumont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+  france-1916-02-24:
+    lines: [1, 2, 3, 4, 5, 6, 10, 23, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 2140
+    sourced_km: 18
+    estimated_km: 737
+    other_km: 1385
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, samogneux: ok, ornes: ok, louvemont: ok, fort_douaumont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, brabant: ok, haumont: ok, bois_des_caures: ok, beaumont: ok, herbebois: ok, bois_des_fosses: ok, caurieres: ok}
+  german-1916-02-25:
+    lines: [1, 2, 3, 4, 5, 8, 11, 12, 24, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 3192
+    sourced_km: 30
+    estimated_km: 1031
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, douaumont_village: ok, fort_vaux: ok, moulainville: ok, thiaumont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+  france-1916-02-25:
+    lines: [1, 2, 3, 4, 5, 8, 11, 12, 24, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 2134
+    sourced_km: 30
+    estimated_km: 720
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, douaumont_village: ok, fort_vaux: ok, moulainville: ok, thiaumont: ok, forges: ok, regneville: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, cote_265: ok, cote_295: ok, bois_des_corbeaux: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok}
+  german-1916-03-19:
+    lines: [1, 2, 3, 4, 5, 8, 11, 13, 14, 25, 29, 32, 33, 34, 35, 36, 37]
+    edge_km: 3186
+    sourced_km: 19
+    estimated_km: 1023
+    other_km: 2144
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, forges: ok, regneville: ok, bois_des_corbeaux: ok, cote_265: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fort_vaux: ok, thiaumont: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, cote_304: ok}
+  france-1916-03-19:
+    lines: [1, 2, 3, 4, 5, 8, 11, 13, 14, 25, 29, 32, 33, 34, 35, 36, 37]
+    edge_km: 2128
+    sourced_km: 19
+    estimated_km: 712
+    other_km: 1397
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fort_vaux: ok, thiaumont: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, cote_304: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, forges: ok, regneville: ok, bois_des_corbeaux: ok, cote_265: ok}
+  german-1916-04-09:
+    lines: [1, 2, 3, 4, 5, 8, 11, 13, 14, 25, 30, 32, 33, 34, 35, 36, 37]
+    edge_km: 3181
+    sourced_km: 19
+    estimated_km: 1032
+    other_km: 2130
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, bethincourt: ok, malancourt: ok, haucourt: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fort_vaux: ok, cote_295: ok, cumieres: ok, cote_304: ok}
+  france-1916-04-09:
+    lines: [1, 2, 3, 4, 5, 8, 11, 13, 14, 25, 30, 32, 33, 34, 35, 36, 37]
+    edge_km: 2124
+    sourced_km: 19
+    estimated_km: 721
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fort_vaux: ok, cote_295: ok, cumieres: ok, cote_304: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, bethincourt: ok, malancourt: ok, haucourt: ok}
+  german-1916-05-31:
+    lines: [1, 2, 3, 4, 5, 8, 11, 13, 14, 26, 31, 32, 33, 34, 35, 36, 37]
+    edge_km: 3179
+    sourced_km: 17
+    estimated_km: 1031
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fort_vaux: ok, thiaumont: ok}
+  france-1916-05-31:
+    lines: [1, 2, 3, 4, 5, 8, 11, 13, 14, 26, 31, 32, 33, 34, 35, 36, 37]
+    edge_km: 2121
+    sourced_km: 17
+    estimated_km: 720
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fort_vaux: ok, thiaumont: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok}
+  german-1916-06-07:
+    lines: [1, 2, 3, 4, 5, 8, 11, 15, 26, 31, 32, 33, 34, 35, 36, 37]
+    edge_km: 3179
+    sourced_km: 17
+    estimated_km: 1030
+    other_km: 2132
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, thiaumont: ok, fleury: ok}
+  france-1916-06-07:
+    lines: [1, 2, 3, 4, 5, 8, 11, 15, 26, 31, 32, 33, 34, 35, 36, 37]
+    edge_km: 2121
+    sourced_km: 17
+    estimated_km: 719
+    other_km: 1385
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, thiaumont: ok, fleury: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok}
+  german-1916-06-25:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 33, 34, 35, 36, 37]
+    edge_km: 3181
+    sourced_km: 17
+    estimated_km: 1033
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok}
+  france-1916-06-25:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 33, 34, 35, 36, 37]
+    edge_km: 2123
+    sourced_km: 17
+    estimated_km: 722
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, dompierre: ok, becquincourt: ok, curlu: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok}
+  german-1916-07-01:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 38, 39, 40, 41]
+    edge_km: 3189
+    sourced_km: 6
+    estimated_km: 1052
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, herbecourt: ok, contalmaison: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, curlu: ok, montauban: ok, mametz: ok}
+  france-1916-07-01:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 38, 39, 40, 41]
+    edge_km: 2131
+    sourced_km: 6
+    estimated_km: 741
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, curlu: ok, montauban: ok, mametz: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, fricourt: ok, la_boisselle: ok, ovillers: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, peronne: ok, herbecourt: ok, contalmaison: ok}
+  german-1916-07-13:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 42, 43, 44, 45]
+    edge_km: 3193
+    sourced_km: 12
+    estimated_km: 1050
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, pozieres: ok, longueval_s: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, delville: ok, high_wood: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok}
+  france-1916-07-13:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 42, 43, 44, 45]
+    edge_km: 2135
+    sourced_km: 12
+    estimated_km: 739
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, pozieres: ok, longueval_s: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, delville: ok, high_wood: ok}
+  german-1916-07-14:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 42, 43, 44, 46, 48]
+    edge_km: 3194
+    sourced_km: 12
+    estimated_km: 1052
+    other_km: 2130
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, pozieres: ok, longueval_n: ok, delville: ok, high_wood: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, bazentin_le_grand: ok, bazentin_le_petit: ok}
+  france-1916-07-14:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 42, 43, 44, 46, 48]
+    edge_km: 2136
+    sourced_km: 12
+    estimated_km: 741
+    other_km: 1383
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, bazentin_le_grand: ok, bazentin_le_petit: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, pozieres: ok, longueval_n: ok, delville: ok, high_wood: ok}
+  german-1916-07-20:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 42, 43, 44, 47, 48]
+    edge_km: 3196
+    sourced_km: 12
+    estimated_km: 1054
+    other_km: 2130
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, pozieres: ok, high_wood: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok}
+  france-1916-07-20:
+    lines: [1, 2, 3, 4, 5, 8, 11, 16, 17, 26, 31, 32, 36, 42, 43, 44, 47, 48]
+    edge_km: 2138
+    sourced_km: 12
+    estimated_km: 743
+    other_km: 1383
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, sainte_fine: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, fleury: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, pozieres: ok, high_wood: ok}
+  german-1916-08-29:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 32, 36, 42, 43, 44, 49]
+    edge_km: 3193
+    sourced_km: 12
+    estimated_km: 1051
+    other_km: 2130
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, high_wood: ok, ginchy: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok}
+  france-1916-08-29:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 32, 36, 42, 43, 44, 49]
+    edge_km: 2136
+    sourced_km: 12
+    estimated_km: 740
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, clery: ok, estrees: ok, guillemont: ok, thiepval: ok, beaumont_hamel: ok, serre: ok, gommecourt: ok, mouquet_farm: ok, high_wood: ok, ginchy: ok}
+  german-1916-09-12:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 52, 53, 54]
+    edge_km: 3195
+    sourced_km: 8
+    estimated_km: 1056
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, high_wood: ok, flers: ok, martinpuich: ok, courcelette: ok, combles: ok, morval: ok, thiepval: ok, mouquet_farm: ok, beaumont_hamel: ok, serre: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok}
+  france-1916-09-12:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 52, 53, 54]
+    edge_km: 2137
+    sourced_km: 8
+    estimated_km: 745
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, high_wood: ok, flers: ok, martinpuich: ok, courcelette: ok, combles: ok, morval: ok, thiepval: ok, mouquet_farm: ok, beaumont_hamel: ok, serre: ok}
+  german-1916-09-15:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 52, 54, 55]
+    edge_km: 3199
+    sourced_km: 8
+    estimated_km: 1059
+    other_km: 2132
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, beaumont_hamel: ok, serre: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok}
+  france-1916-09-15:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 52, 54, 55]
+    edge_km: 2141
+    sourced_km: 8
+    estimated_km: 748
+    other_km: 1385
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, beaumont_hamel: ok, serre: ok}
+  german-1916-09-28:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 56, 57]
+    edge_km: 3198
+    sourced_km: 8
+    estimated_km: 1059
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, eaucourt: ok, le_sars: ok, stuff_redoubt: ok, schwaben: ok, st_pierre_divion: ok, beaumont_hamel: ok, serre: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok}
+  france-1916-09-28:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 56, 57]
+    edge_km: 2140
+    sourced_km: 8
+    estimated_km: 748
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, eaucourt: ok, le_sars: ok, stuff_redoubt: ok, schwaben: ok, st_pierre_divion: ok, beaumont_hamel: ok, serre: ok}
+  german-1916-10:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 57, 58]
+    edge_km: 3198
+    sourced_km: 8
+    estimated_km: 1059
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok, serre: ok, grandcourt: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok}
+  france-1916-10:
+    lines: [1, 2, 3, 4, 5, 8, 11, 17, 18, 26, 31, 36, 50, 51, 57, 58]
+    edge_km: 2140
+    sourced_km: 8
+    estimated_km: 748
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, cote_347: ok, fort_douaumont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, beaumont: ok, haumont: ok, douaumont_village: ok, fort_vaux: ok, thiaumont: ok, froidterre: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok, serre: ok, grandcourt: ok}
+  german-1916-11-02:
+    lines: [1, 2, 3, 4, 5, 8, 11, 19, 26, 31, 36, 50, 51, 57, 58]
+    edge_km: 3195
+    sourced_km: 8
+    estimated_km: 1056
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok, serre: ok, grandcourt: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, thiaumont: ok, froidterre: ok, fort_douaumont: ok, douaumont_village: ok, fort_vaux: ok, cote_347: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok}
+  france-1916-11-02:
+    lines: [1, 2, 3, 4, 5, 8, 11, 19, 26, 31, 36, 50, 51, 57, 58]
+    edge_km: 2137
+    sourced_km: 8
+    estimated_km: 745
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, thiaumont: ok, froidterre: ok, fort_douaumont: ok, douaumont_village: ok, fort_vaux: ok, cote_347: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok, serre: ok, grandcourt: ok}
+  german-1916-11-18:
+    lines: [1, 2, 3, 4, 5, 8, 11, 19, 26, 31, 50, 51, 57, 59, 60, 61]
+    edge_km: 3193
+    sourced_km: 8
+    estimated_km: 1054
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, serre: ok, grandcourt: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, thiaumont: ok, froidterre: ok, fort_douaumont: ok, douaumont_village: ok, fort_vaux: ok, cote_347: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok}
+  france-1916-11-18:
+    lines: [1, 2, 3, 4, 5, 8, 11, 19, 26, 31, 50, 51, 57, 59, 60, 61]
+    edge_km: 2135
+    sourced_km: 8
+    estimated_km: 743
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, thiaumont: ok, froidterre: ok, fort_douaumont: ok, douaumont_village: ok, fort_vaux: ok, cote_347: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, vacherauville: ok, louvemont: ok, bezonvaux: ok, hardaumont: ok, samogneux: ok, brabant: ok, ornes: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, serre: ok, grandcourt: ok}
+  german-1916-12-18:
+    lines: [1, 2, 3, 4, 5, 8, 20, 27, 31, 50, 51, 57, 59, 60, 61]
+    edge_km: 3196
+    sourced_km: 2
+    estimated_km: 1063
+    other_km: 2131
+    inside: {berlin: ok, brussels: ok, lille: ok, metz: ok, mulhouse: ok, colmar: ok, luxembourg: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, samogneux: ok, brabant: ok, ornes: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, serre: ok, grandcourt: ok}
+    outside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, thiaumont: ok, froidterre: ok, fort_douaumont: ok, douaumont_village: ok, fort_vaux: ok, cote_347: ok, vacherauville: ok, louvemont: ok, bezonvaux: ok, hardaumont: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok}
+  france-1916-12-18:
+    lines: [1, 2, 3, 4, 5, 8, 20, 27, 31, 50, 51, 57, 59, 60, 61]
+    edge_km: 2138
+    sourced_km: 2
+    estimated_km: 752
+    other_km: 1384
+    inside: {paris: ok, amiens: ok, albert: ok, arras: ok, reims: ok, soissons: ok, compiegne: ok, nancy: ok, luneville: ok, belfort: ok, thann: ok, verdun: ok, bar_le_duc: ok, souilly: ok, chantilly: ok, les_eparges: ok, avocourt: ok, esnes: ok, chattancourt: ok, fort_souville: ok, tavannes: ok, marre: ok, lihons: ok, foucaucourt: ok, maricourt: ok, carnoy: ok, auchonvillers: ok, hebuterne: ok, foncquevillers: ok, cote_du_poivre: ok, fleury: ok, thiaumont: ok, froidterre: ok, fort_douaumont: ok, douaumont_village: ok, fort_vaux: ok, cote_347: ok, vacherauville: ok, louvemont: ok, bezonvaux: ok, hardaumont: ok, dompierre: ok, becquincourt: ok, assevillers: ok, herbecourt: ok, flaucourt: ok, feuilleres: ok, biaches: ok, la_maisonette: ok, curlu: ok, hem: ok, hardecourt: ok, montauban: ok, mametz: ok, fricourt: ok, la_boisselle: ok, contalmaison: ok, mametz_wood: ok, bernafay: ok, longueval_s: ok, longueval_n: ok, delville: ok, bazentin_le_grand: ok, bazentin_le_petit: ok, pozieres: ok, guillemont: ok, ginchy: ok, clery: ok, bouchavesnes: ok, chilly: ok, soyecourt: ok, flers: ok, martinpuich: ok, courcelette: ok, high_wood: ok, combles: ok, morval: ok, lesboeufs: ok, gueudecourt: ok, thiepval: ok, mouquet_farm: ok, eaucourt: ok, le_sars: ok, schwaben: ok, stuff_redoubt: ok, st_pierre_divion: ok, beaumont_hamel: ok, beaucourt: ok}
+    outside: {lille: ok, metz: ok, mulhouse: ok, colmar: ok, mezieres: ok, saint_quentin: ok, noyon: ok, laon: ok, montfaucon: ok, etain: ok, bapaume: ok, cambrai: ok, douai: ok, vimy: ok, dixmude: ok, saint_mihiel: ok, consenvoye: ok, flabas: ok, samogneux: ok, brabant: ok, ornes: ok, forges: ok, bois_des_corbeaux: ok, cote_265: ok, cote_295: ok, cumieres: ok, bethincourt: ok, malancourt: ok, haucourt: ok, cote_304: ok, barleux: ok, peronne: ok, butte: ok, le_transloy: ok, serre: ok, grandcourt: ok}
+  britain:
+    lines: [62]
+    edge_km: 1357
+    sourced_km: 0
+    estimated_km: 1357
+    other_km: 0
+    inside: {london: ok}
+    outside: {paris: ok, dunkirk: ok, ypres: ok}
+  free-belgium:
+    lines: [4, 5]
+    cut_by: [1, 2, 3, 6, 7, 21, 28, 32, 33, 34, 35, 36, 37]
+    edge_km: 239
+    sourced_km: 0
+    estimated_km: 101
+    other_km: 138
+    inside: {ypres: ok, nieuport: ok}
+    outside: {dixmude: ok, brussels: ok, lille: ok, dunkirk: ok, london: ok}
+totals:
+  zones: 44
+  sourced_lines: 11
+  estimated_lines: 51
+  sourced_km: 81
+  estimated_km: 5244

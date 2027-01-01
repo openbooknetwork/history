@@ -1,0 +1,446 @@
+extent: [-2.0, 47.2, 15.0, 54.0]        # west, south, east, north
+land: ["France", "Belgium", "Luxembourg", "Germany", "Poland", "United Kingdom"]
+countries: ["France", "Belgium", "Luxembourg", "Germany", "Poland", "United Kingdom", "Netherlands", "Switzerland", "Czechia", "Austria", "Denmark"]
+max_zoom: 16
+families:
+  - id: german
+    state: "The German Empire and the land its armies held in the west: Belgium behind the Yser front, Luxembourg, and northern France to the front line."
+    priority: 0
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["germany", "germans", "bavarian", "bavarians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: british
+    state: "Britain, and its armies in France: the British Expeditionary Force with the Australian, Canadian, New Zealand, South African, Newfoundland and Indian troops who fought in it."
+    priority: 1
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["britain", "bef", "australian", "australians", "anzac", "canadian", "canadians", "new-zealand", "new-zealanders", "south-african", "south-africans", "newfoundland", "indian"]
+    sections: ["010", "040", "050", "060", "070"]
+  - id: belgian
+    state: "Belgium: the corner of the kingdom west of the Yser front that the Germans never took."
+    priority: 1
+    color: "#c9a227"
+    color_dark: "#f0d060"
+    pattern: hatch
+    sections: ["010", "070"]
+  - id: french
+    state: "France, the French Third Republic, west and south of the front line, and its armies."
+    priority: 2
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["france", "colonial", "moroccan"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+zones:
+  # ---------- the German-held land, stage by stage ----------
+  # Each stage is the whole of the land the Germans held in the west on its date, Germany within its frontier of
+  # 1871 to 1918 (with Alsace-Lorraine) together with occupied Belgium, Luxembourg and northern France. Where the
+  # front did not move, each stage keeps the line of german-1915.
+  - id: german-1915
+    family: german
+    land: "Germany within its frontier of 1914, with Alsace-Lorraine; Luxembourg; Belgium east of the Yser front; and northern France behind the trench line from the Yser past Ypres, Arras, the Somme between Gommecourt and Foucaucourt, Noyon, Soissons, Reims and the Argonne to the Verdun salient, where it runs round the town about 10 km out (Brabant on the Meuse, the Bois des Caures, Ornes, the Woëvre plain, the Meuse at Saint-Mihiel), then by Pont-à-Mousson and the Vosges to the Swiss frontier."
+    years: "autumn 1914 to 20 February 1916"
+    basis: "No traced line: the front stood still from the autumn of 1914 from the Swiss frontier to the North Sea (010.8); Verdun in a salient with the Germans on three sides (010.23); the arc north of Verdun from Brabant to Ornes, about 10 km out (020.5); the Somme front from Gommecourt to Foucaucourt (040.6); Germany's frontier of 1871, which no claim gives."
+    claims: ["010.8", "010.23", "020.5", "040.6"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "020": ["verdun-21-february"] }
+  - id: german-1916-02-23
+    family: german
+    land: "german-1915, with the Bois des Caures, Haumont and the woods beside them north of Verdun, to a line from Samogneux by Beaumont-en-Verdunois to Ornes."
+    years: "22 to 23 February 1916"
+    basis: "By villages and woods, with no line: the Bois des Caures taken by the 22nd, Haumont taken, the French back to Samogneux, Beaumont and Ornes."
+    claims: ["020.13", "020.36", "020.12"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["verdun-the-bois-des-caures"] }
+  - id: german-1916-02-24
+    family: german
+    land: "german-1915, with the French first and second lines between Brabant and Ornes: Beaumont-en-Verdunois, the Bois des Fosses, the Bois des Caurières and the Bois de l'Herbebois, to the head of the ravin Hassoule below Fort Douaumont; Samogneux left to the French."
+    years: "24 February 1916"
+    basis: "By villages and woods: the first and second lines overrun between Brabant and Ornes (020.15); Beaumont, the Bois des Fosses and the Bois des Caurières taken, the French holding Samogneux (020.37)."
+    claims: ["020.15", "020.37"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["verdun-the-second-line"] }
+  - id: german-1916-02-25
+    family: german
+    land: "german-1915, with the right bank north of Verdun to a line from the Meuse at Vacherauville below the Côte du Poivre (left to the French), by Louvemont, Côte 347 and Fort Douaumont to the edge of Douaumont village, and the Woëvre plain to the foot of the Meuse heights below Fort Vaux and Moulainville."
+    years: "25 February to 5 March 1916"
+    basis: "By places: Fort Douaumont and Côte 347 taken, the French pushed back to Douaumont village (020.17, 020.38); Vacherauville and Louvemont lost in February (070.18); the Côte du Poivre French, since the attack on it of 9 April failed (030.20); Pétain's line of resistance from Thiaumont round the fort to Fort Vaux, Moulainville and the ridge above the Woëvre (020.27)."
+    claims: ["020.17", "020.38", "020.27", "070.18", "030.20"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["verdun-fort-douaumont", "petain-takes-command", "the-sacred-way"], "030": ["the-left-bank"] }
+  - id: german-1916-03-19
+    family: german
+    land: "german-1916-02-25, with Douaumont village, and on the left bank the Bois des Corbeaux and the west end of Le Mort-Homme (Côte 265), to a line from Béthincourt by Côte 265 to Cumières on the Meuse; Côte 295 left to the French."
+    years: "6 to 19 March 1916"
+    basis: "By woods and hills: the Bois des Corbeaux retaken on 9 March and parts of Le Mort-Homme taken on 14 March (030.12); Côte 265 German, Côte 295 French (030.13); the German guns moved up to Côte 265 (030.14); the French line from Cumières to Le Mort-Homme, Côte 304 and Avocourt as it stood on 6 March (030.7)."
+    claims: ["030.7", "030.12", "030.13", "030.14"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["verdun-le-mort-homme"] }
+  - id: german-1916-04-09
+    family: german
+    land: "german-1916-03-19, with the Bois d'Avocourt and the Bois de Malancourt, Malancourt, Haucourt and Béthincourt, to a line from the edge of Avocourt below Côte 304 to the north-east face of Le Mort-Homme."
+    years: "20 March to April 1916"
+    basis: "By villages and woods: the woods of Avocourt and Malancourt reached on 20 March (030.15); Malancourt, Haucourt and Béthincourt taken from 31 March to 8 April (030.18); the attack of 9 April held but for the north-east face of Le Mort-Homme, which the sources give two ways (030.19, 030.20): drawn as the Verdun article gives it."
+    claims: ["030.15", "030.18", "030.19", "030.20"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["avocourt-and-malancourt"] }
+  - id: german-1916-05-31
+    family: german
+    land: "german-1916-04-09, with Côte 304 and the whole of Le Mort-Homme, Cumières and the Caurettes, to a line from Avocourt by Esnes and Chattancourt to the Meuse; on the right bank Fort Douaumont stays German."
+    years: "May 1916"
+    basis: "By hills and villages: Côte 304 lost early in May, on the 6th or 7th (030.26); Le Mort-Homme German by late May, Côte 295 and Cumières on 24 May (030.27); the French attack on Fort Douaumont of 22 May thrown back (030.31)."
+    claims: ["030.26", "030.27", "030.31"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["cote-304-and-douaumont"] }
+  - id: german-1916-06-07
+    family: german
+    land: "german-1916-05-31, with Fort Vaux and the ground between Fort Douaumont and Fort Vaux, to a line from Thiaumont by the Bois Fumin to Damloup."
+    years: "1 to 21 June 1916"
+    basis: "By forts and woods: Fort Vaux taken on 7 June (030.35); the left bank as in May, the Germans threatening Chattancourt and Avocourt (030.39); the line to Thiaumont, Fleury, Fort Souville and Fort de Tavannes as the objectives still to take (030.34)."
+    claims: ["030.34", "030.35", "030.39"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["fort-vaux"] }
+  - id: german-1916-06-25
+    family: german
+    land: "german-1916-06-07, with the salient of 23 June, about 3 km by 2: the Ouvrage de Thiaumont, the Ouvrage de Froidterre and Fleury, short of Chapelle Sainte-Fine and of Fort Souville. On the Somme the line of german-1915."
+    years: "23 June to 10 July 1916"
+    basis: "By places: Thiaumont, Froidterre and Fleury taken on 23 June in a salient of about 3 by 2 km (030.42, 030.43); Chapelle Sainte-Fine retaken by the French and the attack halted (030.47). The Somme front unchanged until 1 July (040.6)."
+    claims: ["030.42", "030.43", "030.47", "040.6"]
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["fleury-and-thiaumont"], "040": ["the-plan-on-the-somme", "the-week-of-shelling"] }
+  - id: german-1916-07-01
+    family: german
+    land: "german-1916-06-25, less the ground taken on 1 July: north of the Albert–Bapaume road only a foothold in the Leipzig salient; south of it Mametz and Montauban and the ridge between them, Fricourt cut off, and the French gains on both banks of the Somme, Curlu and Bois Y north of the river and the German first position from Dompierre to Becquincourt south of it."
+    years: "1 July 1916"
+    basis: "By villages: the north failed but for the Leipzig salient (040.19, 040.20); Mametz and Montauban taken and Fricourt isolated (040.21); the French complete success on both banks (040.21, 040.22)."
+    claims: ["040.19", "040.20", "040.21", "040.22"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["the-somme-the-north-on-1-july", "the-somme-the-south-on-1-july"] }
+  - id: german-1916-07-13
+    family: german
+    land: "german-1916-06-25, less the Somme ground to 13 July: the British line from the Leipzig salient by Ovillers, La Boisselle, Contalmaison, Mametz Wood and Bernafay and Trônes woods to Maltz Horn, facing the German second position from Bazentin-le-Petit by Longueval to Guillemont; the French by Hem and Hardecourt north of the river, and south of it the Flaucourt plateau to Biaches and La Maisonette in the loop facing Péronne, short of Barleux. At Verdun the line of 25 June, Fort Souville French."
+    years: "2 to 13 July 1916"
+    basis: "By villages and woods: the British gains of 2 to 13 July (040.28); the French gains (040.27); the German new line and second position (040.29); the front before the second position from Bazentin-le-Petit to Longueval (050.6); the attack on Fort Souville stopped on 12 July (050.1)."
+    claims: ["040.27", "040.28", "040.29", "050.6", "050.1"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["the-somme-to-the-second-line"], "050": ["the-last-attack-at-verdun"] }
+  - id: german-1916-07-14
+    family: german
+    land: "german-1916-07-13, less the German second position on the ridge: Bazentin-le-Grand and its wood, Bazentin-le-Petit and its wood, and the south end of Longueval; the north of Longueval, Delville Wood and High Wood stay German."
+    years: "14 July 1916"
+    basis: "By villages and woods: the second position taken from Bazentin-le-Petit to the south of Longueval (050.9); the starting line (050.8); High Wood not held (050.10)."
+    claims: ["050.8", "050.9", "050.10"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-bazentin-ridge"] }
+  - id: german-1916-07-20
+    family: german
+    land: "german-1916-07-14, less Longueval and Delville Wood but its north-west corner; High Wood German."
+    years: "15 to 22 July 1916"
+    basis: "By woods: the South Africans hold nearly all of Delville Wood from 15 July (050.13, 050.14); High Wood German until 15 September (050.19)."
+    claims: ["050.13", "050.14", "050.19"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-delville-and-high-wood"] }
+  - id: german-1916-08-29
+    family: german
+    land: "german-1916-07-20, less Pozières and the O.G. Lines on the crest east of it, the ridge north of the village short of Mouquet Farm, and all of Delville Wood; High Wood, Guillemont and Ginchy German. At Verdun the line of 25 June, less Fleury and the ground round it, French again."
+    years: "23 July to 2 September 1916"
+    basis: "By villages: Pozières taken on 23 July (050.20) and the O.G. Lines on 4 August (050.21); the Reserve Army on the plateau north and east of the village, towards Mouquet Farm (050.22); the last German foothold in Delville Wood taken on 27 August (050.16); Fleury retaken by the French in mid-August (050.29)."
+    claims: ["050.16", "050.20", "050.21", "050.22", "050.29"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-pozieres", "hindenburg-and-ludendorff"] }
+  - id: german-1916-09-12
+    family: german
+    land: "german-1916-08-29, less Guillemont and Ginchy, Cléry and Bouchavesnes north of the river, and south of it Chilly and Soyécourt; the British face the German third position from Courcelette to Flers."
+    years: "3 to 14 September 1916"
+    basis: "By villages: Guillemont and Cléry on 3 September (050.32), Ginchy on 9 September (050.33); the Tenth Army from Chilly to Barleux, Chilly and Soyécourt taken (050.34); Bouchavesnes on 12 September (050.36); the British facing the third position (050.37)."
+    claims: ["050.32", "050.33", "050.34", "050.36", "050.37"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["guillemont-ginchy-and-bouchavesnes"] }
+  - id: german-1916-09-15
+    family: german
+    land: "german-1916-09-12, less Courcelette, Martinpuich, High Wood and Flers, with the German intermediate line and about 4,000 yards of the third position; Gird Trench beyond Flers stays German."
+    years: "15 to 24 September 1916"
+    basis: "By villages: Courcelette, Martinpuich and Flers taken, the front pushed 2,500 to 3,500 yards (050.38); High Wood taken (050.19); the third position and Gird Trench (050.44)."
+    claims: ["050.19", "050.38", "050.44"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-flers-courcelette"] }
+  - id: german-1916-09-28
+    family: german
+    land: "german-1916-09-15, less Morval, Lesbœufs, Gueudecourt and Combles, Mouquet Farm and Thiepval; the French across the Péronne–Bapaume road by Bouchavesnes; Stuff Redoubt and the crest behind Thiepval stay German."
+    years: "25 September to 30 September 1916"
+    basis: "By villages: Morval and Lesbœufs on 25 September, Gueudecourt and Combles on the 26th (050.45); Mouquet Farm and Thiepval taken, the final objectives not (050.47); the French across the road (050.36)."
+    claims: ["050.36", "050.45", "050.47"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-morval-and-thiepval"] }
+  - id: german-1916-10
+    family: german
+    land: "german-1916-09-28, less Eaucourt l'Abbaye and Le Sars, short of the Butte de Warlencourt and Le Transloy; the Schwaben Redoubt and Regina Trench but its east end; the French at the edge of Sailly-Saillisel. At Verdun the line of german-1916-08-29."
+    years: "October 1916"
+    basis: "By villages: Eaucourt on 1 October (060.4), Le Sars on 7 October (060.5), the Butte not taken (060.6); Sailly-Saillisel little gained (060.7); Regina Trench by 21 October (060.11); the Schwaben Redoubt drawn British from mid-October as the Le Transloy article has it (060.10), since II Corps starts from it on 13 November (060.44)."
+    claims: ["060.4", "060.5", "060.6", "060.7", "060.10", "060.11", "060.44"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["mud-on-the-somme"] }
+  - id: german-1916-11-02
+    family: german
+    land: "german-1916-10, less the right bank ground retaken at Verdun: the Haudromont quarries, Thiaumont, Douaumont fort and village, the north end of Caillette Wood, Fort Vaux, Vaux pond, the east edge of Bois Fumin and the Damloup battery."
+    years: "24 October to 12 November 1916"
+    basis: "By forts and places: Fort Douaumont on 24 October (060.33) and the places taken beside it (060.26); Fort Vaux left by the Germans, on 2 November as the brief has it, a day the sources give three ways (060.30)."
+    claims: ["060.26", "060.30", "060.33"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["douaumont-retaken"] }
+  - id: german-1916-11-18
+    family: german
+    land: "german-1916-11-02, less the Ancre ground: Beaumont-Hamel, St Pierre Divion and Beaucourt, and south of the river Desire Support Trench to the edge of Grandcourt; Serre stays German."
+    years: "13 November to 14 December 1916"
+    basis: "By villages: St Pierre Divion and Beaumont-Hamel on 13 November, Beaucourt on the 14th (060.38, 060.45); the edge of Grandcourt and Desire Support Trench on 18 November (060.41); Serre not taken (060.37)."
+    claims: ["060.37", "060.38", "060.41", "060.45"]
+    reconstruction: "true"
+    sections: ["060", "070"]
+    pages: { "060": ["the-ancre"], "070": ["new-commanders"] }
+  - id: german-1916-12-18
+    family: german
+    land: "german-1916-11-18, less the right bank north of Douaumont: Vacherauville, the Côte du Poivre, Louvemont, Hardaumont and Bezonvaux, to a line from Bezonvaux to the Côte du Poivre; Le Mort-Homme and Côte 304 on the left bank stay German."
+    years: "16 December 1916 to January 1917"
+    basis: "By villages: the new line from Bezonvaux to the Côte du Poivre (070.18, 070.17); the right bank close to its line of February (070.22); the left bank heights German to August 1917 (070.23)."
+    claims: ["070.17", "070.18", "070.22", "070.23"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["verdun-december", "the-two-battlefields", "the-turnip-winter"] }
+  # ---------- France, stage by stage ----------
+  # A zone is cut once for the whole story by every zone it shares a page with, so each French stage goes with
+  # the German stage of the same pages and is cut by it alone: France within the box less that German stage.
+  - id: france-1915
+    family: french
+    land: "France within the box less the land of german-1915."
+    years: "autumn 1914 to 20 February 1916"
+    basis: "France's present frontier without Alsace-Lorraine, to the front of german-1915: the land german-1915 leaves."
+    claims: ["010.8", "010.23"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "020": ["verdun-21-february"] }
+  - id: france-1916-02-23
+    family: french
+    land: "France within the box less the land of german-1916-02-23."
+    years: "22 to 23 February 1916"
+    basis: "The land german-1916-02-23 leaves."
+    claims: ["020.13", "020.36"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["verdun-the-bois-des-caures"] }
+  - id: france-1916-02-24
+    family: french
+    land: "France within the box less the land of german-1916-02-24."
+    years: "24 February 1916"
+    basis: "The land german-1916-02-24 leaves."
+    claims: ["020.15", "020.37"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["verdun-the-second-line"] }
+  - id: france-1916-02-25
+    family: french
+    land: "France within the box less the land of german-1916-02-25."
+    years: "25 February to 5 March 1916"
+    basis: "The land german-1916-02-25 leaves."
+    claims: ["020.27", "020.38"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["verdun-fort-douaumont", "petain-takes-command", "the-sacred-way"], "030": ["the-left-bank"] }
+  - id: france-1916-03-19
+    family: french
+    land: "France within the box less the land of german-1916-03-19."
+    years: "6 to 19 March 1916"
+    basis: "The land german-1916-03-19 leaves."
+    claims: ["030.12", "030.13"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["verdun-le-mort-homme"] }
+  - id: france-1916-04-09
+    family: french
+    land: "France within the box less the land of german-1916-04-09."
+    years: "20 March to April 1916"
+    basis: "The land german-1916-04-09 leaves."
+    claims: ["030.18", "030.19"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["avocourt-and-malancourt"] }
+  - id: france-1916-05-31
+    family: french
+    land: "France within the box less the land of german-1916-05-31."
+    years: "May 1916"
+    basis: "The land german-1916-05-31 leaves."
+    claims: ["030.26", "030.27"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["cote-304-and-douaumont"] }
+  - id: france-1916-06-07
+    family: french
+    land: "France within the box less the land of german-1916-06-07."
+    years: "1 to 21 June 1916"
+    basis: "The land german-1916-06-07 leaves."
+    claims: ["030.35", "030.39"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["fort-vaux"] }
+  - id: france-1916-06-25
+    family: french
+    land: "France within the box less the land of german-1916-06-25."
+    years: "23 June to 10 July 1916"
+    basis: "The land german-1916-06-25 leaves."
+    claims: ["030.42", "030.47", "040.6"]
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["fleury-and-thiaumont"], "040": ["the-plan-on-the-somme", "the-week-of-shelling"] }
+  - id: france-1916-07-01
+    family: french
+    land: "France within the box less the land of german-1916-07-01."
+    years: "1 July 1916"
+    basis: "The land german-1916-07-01 leaves."
+    claims: ["040.21", "040.22"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["the-somme-the-north-on-1-july", "the-somme-the-south-on-1-july"] }
+  - id: france-1916-07-13
+    family: french
+    land: "France within the box less the land of german-1916-07-13."
+    years: "2 to 13 July 1916"
+    basis: "The land german-1916-07-13 leaves."
+    claims: ["040.27", "040.28", "050.6"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["the-somme-to-the-second-line"], "050": ["the-last-attack-at-verdun"] }
+  - id: france-1916-07-14
+    family: french
+    land: "France within the box less the land of german-1916-07-14."
+    years: "14 July 1916"
+    basis: "The land german-1916-07-14 leaves."
+    claims: ["050.9"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-bazentin-ridge"] }
+  - id: france-1916-07-20
+    family: french
+    land: "France within the box less the land of german-1916-07-20."
+    years: "15 to 22 July 1916"
+    basis: "The land german-1916-07-20 leaves."
+    claims: ["050.13"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-delville-and-high-wood"] }
+  - id: france-1916-08-29
+    family: french
+    land: "France within the box less the land of german-1916-08-29."
+    years: "23 July to 2 September 1916"
+    basis: "The land german-1916-08-29 leaves."
+    claims: ["050.20", "050.29"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-pozieres", "hindenburg-and-ludendorff"] }
+  - id: france-1916-09-12
+    family: french
+    land: "France within the box less the land of german-1916-09-12."
+    years: "3 to 14 September 1916"
+    basis: "The land german-1916-09-12 leaves."
+    claims: ["050.32", "050.36"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["guillemont-ginchy-and-bouchavesnes"] }
+  - id: france-1916-09-15
+    family: french
+    land: "France within the box less the land of german-1916-09-15."
+    years: "15 to 24 September 1916"
+    basis: "The land german-1916-09-15 leaves."
+    claims: ["050.38"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-flers-courcelette"] }
+  - id: france-1916-09-28
+    family: french
+    land: "France within the box less the land of german-1916-09-28."
+    years: "25 September to 30 September 1916"
+    basis: "The land german-1916-09-28 leaves."
+    claims: ["050.45", "050.47"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-somme-morval-and-thiepval"] }
+  - id: france-1916-10
+    family: french
+    land: "France within the box less the land of german-1916-10."
+    years: "October 1916"
+    basis: "The land german-1916-10 leaves."
+    claims: ["060.5", "060.11"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["mud-on-the-somme"] }
+  - id: france-1916-11-02
+    family: french
+    land: "France within the box less the land of german-1916-11-02."
+    years: "24 October to 12 November 1916"
+    basis: "The land german-1916-11-02 leaves."
+    claims: ["060.26", "060.33"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["douaumont-retaken"] }
+  - id: france-1916-11-18
+    family: french
+    land: "France within the box less the land of german-1916-11-18."
+    years: "13 November to 14 December 1916"
+    basis: "The land german-1916-11-18 leaves."
+    claims: ["060.38", "060.41"]
+    reconstruction: "true"
+    sections: ["060", "070"]
+    pages: { "060": ["the-ancre"], "070": ["new-commanders"] }
+  - id: france-1916-12-18
+    family: french
+    land: "France within the box less the land of german-1916-12-18."
+    years: "16 December 1916 to January 1917"
+    basis: "The land german-1916-12-18 leaves."
+    claims: ["070.18", "070.22", "070.23"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["verdun-december", "the-two-battlefields", "the-turnip-winter"] }
+  # ---------- Britain and free Belgium ----------
+  - id: britain
+    family: british
+    land: "Great Britain within the box: England south and east of a line from the Wash to the Solent."
+    years: "the whole story"
+    basis: "The coast of Great Britain; the box cuts it on the west and the north."
+    claims: ["010.1"]
+    sections: ["010", "070"]
+    pages: { "010": ["chantilly", "falkenhayns-plan"], "070": ["new-commanders", "the-turnip-winter"] }
+  - id: free-belgium
+    family: belgian
+    land: "Belgium west of the Yser front: the strip from Nieuport by Dixmude and the Ypres salient to the French border."
+    years: "autumn 1914 to January 1917"
+    basis: "No line: the front stood still from the North Sea to Switzerland from the autumn of 1914 (010.8); drawn along the Yser and round Ypres, which no claim gives."
+    claims: ["010.8"]
+    reconstruction: "true"
+    sections: ["010", "070"]
+    pages: { "010": ["chantilly", "falkenhayns-plan"], "070": ["new-commanders", "the-turnip-winter"] }
+notes: "The box holds London and Saint-Omer in the west, Berlin and Wilhelmshaven in the east and north, and Belfort and the Swiss frontier in the south, for the pages of the whole front (chantilly, falkenhayns-plan, new-commanders, the-turnip-winter); OHL is at Mézières (010.11), inside it. No shared zone covers this land in these years: content/shared/zones holds Ottoman-era zones and france-1492, and no other story of the war is in content/ yet, so these zones are the first to share. Colours: france and britain take those of napoleonic-wars, and german the slate of Prussia there. The German zone is one per stage and covers the whole front, so a stage dated by a Somme page carries the Verdun line of its date too and the reverse; the map keeper builds each stage from german-1915 and the changes its land lists. Each French stage is France less its German stage, on the same pages, so that no land shows bare between the two; the keeper can derive it. A battle card's page shows the stage before its battle, and each phase page the stage its phase ends on; the last phase page shows the ground the battle won. The British army in France has no zone: the land behind its line is French, and the sector boundary at Maricourt (040.6) is told by routes, battle cards and markers in the british family. The Siegfried Line (060.15) is a line under construction, drawn as a route of the german family on mud-on-the-somme and the-turnip-winter, not as a zone: no German held land moved behind it until February 1917. Netherlands, Switzerland, Denmark, Czechia and Austria are drawn as countries with no zone: the neutrals took no part, and Austria-Hungary fights off this map. Where plan_check names another screen that shows the land of britain or free-belgium, the cartographer adds that page."
+read:
+  "010": "ed8cf12cb1d5aef842c8dc2afb201c78ccb0bc554c714d56f7aa2bc8c895d7ca"
+  "020": "c1dc1c7b4f8bb115593f1e667971b40bec5981c64be38b572a8e502d9d18106e"
+  "030": "8db3a8d1a34a1b8da83b2d4b021edc7e3cfb9cc12a5bbd36da72dbd5db82e138"
+  "040": "b2732eff864471802213a47665ac497bf4a4091a4f068d11f587ac2b08c2be3d"
+  "050": "d5b2e2eb5bf6182d429ce83f555f23ed0dcd0dc4619e808adddb4b1a9a56ce72"
+  "060": "f4aeaaf5a5a13fca57e014cb874f84bae507748d8338c80d427e84f057f5ea3d"
+  "070": "b519457784758989f92004fe45f97e3773ed2c15e527640a0b077852a087c677"

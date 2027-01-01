@@ -1,0 +1,571 @@
+# Thin (agents/evidence.md, "Claims a story turns on"): these claims rest on Wikipedia alone, and the user decides
+# whether the story tells them: 050.11, 050.15 and 050.24 (casualty counts), 050.27 (the cause of Falkenhayn's fall),
+# 050.36 ("biggest attack"), 050.39 (the first tanks), 050.45 ("deepest since 14 July"), 050.47 ("first big offensive").
+claims:
+  # --- the-last-attack-at-verdun: Fort Souville, July 1916 ---
+  - id: "050.1"
+    type: Battle
+    says: "A German bombardment of Fort Souville began on 9 July, with more than 60,000 gas shells against the French guns that did little. On 11 July three German divisions attacked towards the fort and were caught by French artillery and by machine-gunners on the fort's roof; on 12 July about thirty men of Infantry Regiment 140 reached the top of the fort, saw the roofs of Verdun, and were driven back or taken by a small French counter-attack. The fort held."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "A German preparatory bombardment began on 9 July, with an attempt to suppress French artillery with over 60,000 gas shells, which had little effect … An attack by three German divisions began on 11 July, but German infantry bunched on the path leading to Fort Souville and came under bombardment from French artillery … Thirty soldiers of Infantry Regiment 140 managed to reach the top of the fort on 12 July, from where the Germans could see the roofs of Verdun and the spire of the cathedral. After a small French counter-attack, the survivors retreated to their start lines or surrendered."
+  - id: "050.2"
+    type: Event
+    says: "Fort Souville stood on a crest south-east of Fleury and was one of the objectives of the February offensive: its capture would have given the Germans the heights over Verdun. It and Fleury were the last objectives of the German plan; the German attack on the fort failed."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The Germans advanced towards the last geographical objectives of the original plan, at Fleury-devant-Douaumont and Fort Souville … a German attack on Fort Souville failed … Fort Souville dominated a crest … south-east of Fleury and was one of the original objectives of the February offensive. The capture of the fort would give the Germans control of the heights overlooking Verdun"
+  - id: "050.3"
+    type: Event
+    says: "German soldiers reached the roof of Fort Souville and the fort held, but the sources differ on when: the Wikipedia article puts the men on the top of the fort on 12 July; Jankowski writes that Bavarian dead lay on its roofs in June. A text says the attacks of the summer reached the fort and failed, without a month for the dead on its roof."
+    standing: disputed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Thirty soldiers of Infantry Regiment 140 managed to reach the top of the fort on 12 July"
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "in June Bavarian … corpses lay strewn on the rooftops of … Fort Souville; the forts had resisted."
+  - id: "050.4"
+    type: Event
+    says: "After the attack on Fort Souville failed, Falkenhayn ordered the Fifth Army at Verdun onto the defensive, allowing only small local attacks, and sent artillery to the Somme. The date differs: the Verdun article gives the evening of 11 July in one passage (after Doughty) and 12 July in another (after Foley); the Bazentin Ridge article gives 12 July."
+    standing: disputed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "During the evening of 11 July, Falkenhayn ordered Crown Prince Wilhelm to go onto the defensive … The attack failed and on 12 July Falkenhayn ordered a strict defensive policy, permitting only small local attacks to limit the number of troops the French could transfer to the Somme."
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "On 12 July, Falkenhayn ordered the 5th Army at Verdun to assume a \"strict defensive\", ordered artillery to the Somme"
+  - id: "050.5"
+    type: Event
+    says: "In the summer of 1916 the Germans moved forces from Verdun to meet the Anglo-French attack on the Somme and gave up trying to take more ground on the right bank of the Meuse; in July their offensive at Verdun was cut down to free troops, guns and shells for the Somme."
+    standing: agreed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "summer the Germans had shifted forces … to meet the predominantly British attack … on the Somme, and given up trying to … take any more ground on the right bank … of the Meuse."
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "After the failure of the attack on Fort Souville at Verdun on 12 July, Falkenhayn ordered a \"strict defensive\" and the transfer of more troops and artillery to the Somme"
+  - id: "050.6"
+    type: Border
+    says: "After the July fighting on the Somme the British front line north of the river stood before the German second position, from Bazentin-le-Petit and Bazentin-le-Grand to Longueval beside Delville Wood: that line had been the front since the advances after 1 July, and the attack of 14 July was made against it."
+    standing: agreed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "assemble close to the Braune Stellung (second position), the front line since the Entente advances after 1 July."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The Fourth Army attacked the German second defensive position from the Somme past Guillemont and Ginchy, north-west along the crest of the ridge to Pozières on the Albert–Bapaume road. The objectives of the attack were the villages of Bazentin le Petit, Bazentin le Grand and Longueval which was adjacent to Delville Wood"
+
+  # --- the Somme, the ridge: phase one, Bazentin Ridge, 14 July (card on the-last-attack-at-verdun) ---
+  - id: "050.7"
+    type: Battle
+    says: "Battle of Bazentin Ridge, 14 July: in the night of 13/14 July six British brigades, about 22,000 infantry, formed up in no man's land within about 500 yards of the German line without being seen. After a five-minute hurricane bombardment, at 3:25 a.m. four divisions of the Fourth Army attacked on a front of about 6,000 yards, close behind a creeping barrage of field artillery, which left them only a short way to cross when it lifted from the German front trench."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "Six brigades with 22,000 infantry and supporting troops, had to assemble closer than … to the Germans, at night, without being noticed … At 3:25 a.m. the leading British infantry stood up and moved forwards through a mist, with just enough light to recognise German troops. The German infantry were surprised by the intensity and brevity of the bombardment and the rapid onset of the British infantry behind a creeping barrage of high-explosive shells."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The attack was made by four divisions on a front of … after a five-minute … Field artillery fired a creeping barrage and the attacking waves pushed up close behind it in no man's land, leaving them only a short distance to cross when the barrage lifted from the German front trench."
+  - id: "050.8"
+    type: Battle
+    says: "Positions on 14 July. British: in XIII Corps the 9th (Scottish) and 3rd divisions attacked from the line Bernafay Wood – Marlboro' Wood towards Longueval and Bazentin-le-Grand; in XV Corps the 7th and 21st divisions attacked from Marlboro' Wood to the north side of Mametz Wood, towards Bazentin-le-Grand Wood, Bazentin-le-Petit and its wood; the 18th (Eastern) Division held a defensive flank on Trônes Wood beside the French, and the 1st Division a flank on the left. Germans: Gruppe Sixt von Armin held the line, the 10th Bavarian Division from Guillemont to Delville Wood, Longueval and Bazentin-le-Grand, the 7th Division from Bazentin to Pozières, with the 8th Division in reserve south of Bapaume."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "The 9th (Scottish) Division (Major-General William Furse) and the 3rd Division (Major-General Aylmer Haldane) in XIII Corps were to attack on a line from the north-west corner of Bernafay Wood to Marlboro' Wood … From Marlboro' Wood to the north side of Mametz Wood, the 7th Division (Major-General Herbert Watts) and 21st Division (Major-General David Campbell) of XV Corps … The 18th (Eastern) Division (Major-General Ivor Maxse) was to set up a defensive flank on the east face of Trônes Wood … The British attack came against Gruppe Sixt von Armin with the 10th Bavarian Division from Guillemont to Delville Wood, Longueval and Bazentin le Grand, the 7th Division from Bazentin to Pozières and the 8th Division in reserve south of Bapaume."
+  - id: "050.9"
+    type: Battle
+    says: "The attack of 14 July took most of the German second position on the ridge: Bazentin-le-Grand and its wood, Bazentin-le-Petit (taken at 7:30 a.m. and held against a counter-attack) and its wood, and the south end of Longueval, where the Germans held the north of the village and Delville Wood. The Fourth Army stood on the Ginchy–Pozières ridge with 1,442 prisoners, but the success was not followed up."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "At 7:30 a.m. the Irish captured the village with help from the 6th Leicester on the left … The Fourth Army had advanced onto the Ginchy–Pozières Ridge and captured 1,442 prisoners … it became clear that only the south end of the village had been occupied"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "Most of the objective was captured and the German defence south of the Albert–Bapaume road put under great strain but the attack was not followed up due to British communication failures, casualties and disorganisation."
+  - id: "050.10"
+    type: Battle
+    says: "High Wood, 14–16 July: by 10 a.m. on 14 July the Germans had gone from in front of the 7th Division and officers walked up to High Wood unopposed, but the division was told to wait for the cavalry. In the evening the 2nd Indian Cavalry Division (the 20th Deccan Horse and 7th Dragoon Guards) charged between Longueval and High Wood, and two battalions of the 91st Brigade entered the wood, but the Germans held its north end behind the Switch Line. German battalions of the 7th and 8th divisions counter-attacked on 15 July; the 91st Brigade was withdrawn that night and the Germans re-occupied the wood."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "Opposite the 7th and part of the 3rd Division the Germans were found to have disappeared by … and some British officers walked up to High Wood unchallenged. Watts suggested sending the 91st Brigade from reserve to occupy the wood but was ordered to wait for the cavalry … The 20th Deccan Horse and 7th Dragoon Guards were ready on the right flank … the north end of the wood, protected by the new Switch Line and the west side could not be captured … High Wood was judged to be untenable and at … the 91st Brigade was withdrawn … II Battalion, IR 165 of the German 7th Division and III Battalion, IR 72 of the 8th Division followed up the withdrawal and re-occupied the wood"
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "The Battle for Longueval and Delville Wood had started with a charge by the 2nd Indian Cavalry Division between Longueval and High Wood"
+  - id: "050.11"
+    type: Figure
+    says: "In the Battle of Bazentin Ridge the Fourth Army had 9,194 casualties, by the count of the British official history (Miles); the Bavarian Infantry Regiment 16 lost about 2,300 men on 14 July."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "The Fourth Army suffered 9,194 casualties … BIR 16 had 2,300 casualties on 14 July"
+  - id: "050.12"
+    type: Event
+    says: "Historians judge 14 July a success that was not used: Miles, the official historian, held that the divisions should have been let loose at once, when High Wood lay open; Harris calls it a false dawn, since the German 2nd Army improvised defences and made High Wood and Delville Wood into fortresses."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Bazentin_Ridge.wiki
+        kind: wikipedia
+        quote: "In 1938, Wilfrid Miles, the official historian, wrote that it had been a mistake for the attacking divisions to be held back from exploiting the victory straight away … The victory was a false dawn, because the German 2nd Army improvised defences and converted High Wood and Delville Wood into fortresses."
+
+  # --- the Somme, the ridge: phase two, Delville Wood and High Wood ---
+  - id: "050.13"
+    type: Battle
+    says: "Delville Wood: the 1st South African Brigade (Lukin), ordered to take the wood at all costs, attacked from its south-west corner at dawn on 15 July and by 7 a.m. held the wood south of Prince's Street; by the afternoon it held nearly all of it but a German strong point in the north-west corner beside Longueval. It held a salient in the wood, touching the 26th Brigade only along the south-western edge, under shelling that at night reached 400 shells a minute and counter-attacks from the east, north and north-east, until it was relieved on 20 July, when Thackeray led out the last two wounded officers and 140 men."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "The attack met little resistance and by 7:00 a.m. the South Africans had captured the wood south of Prince's Street … The brigade occupied a salient, in contact with the 26th Brigade only along the south-western edge of the wood adjoining Longueval … Later that night, fire into Delville Wood, from four German Feldartillerie brigades, reached a rate of 400 shells per minute … Thackeray marched out of the wood, leading two wounded officers and 140 other ranks, the last remnant of the South African Brigade."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "marked the Western Front debut of the South African 1st Infantry Brigade (incorporating a Southern Rhodesian contingent), which held the wood from 15 to 20 July."
+  - id: "050.14"
+    type: Battle
+    says: "Positions in Delville Wood, 15–19 July: the South Africans dug in round the fringe of the wood; German attacks came from the south-east (24th Reserve Division, from the Ginchy–Flers road), from the east (10th Bavarian Division), and at night and on 18 July from the north and north-east (8th Division, part of the 5th, and the 3rd Guards Division behind a creeping barrage), the last with about 6,000 men of nine battalions, driving the South Africans back from the north of the wood."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "A battalion of the 24th Reserve Division counter-attacked from the south-east at … An attack by a second battalion from the Ginchy–Flers road was also repulsed … Bavarian Reserve Infantry Regiment 6 of the 10th Bavarian Division attacked in force from the east … During the night, the German 3rd Guards Division advanced behind a creeping barrage … The main German attack was made by the 8th Division and part of the 5th Division from the north and north-east. Elements of nine battalions attacked with 6,000 men. … The 8th Division planned to recapture Delville Wood on 18 July"
+  - id: "050.15"
+    type: Figure
+    says: "The 1st South African Brigade lost about 2,500 men (2,536) from 1 to 20 July, by the count of the British official history (Miles), repeated by Philpott; the 9th (Scottish) Division as a whole lost 7,517 in those days."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "the 9th (Scottish) Division suffered 7,517 casualties from 1 to 20 July, of which the 1st (South African) Infantry Brigade lost 2,536 men"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "which held the wood from 15 to 20 July. When relieved, the brigade had lost 2,536 men"
+  - id: "050.16"
+    type: Battle
+    says: "The fight for Delville Wood went on after the South Africans in small attacks and counter-attacks: the last German foothold in the wood, Edge Trench, was taken on 27 August, a German attack on 31 August pushed the British back into the wood, and fighting at its east end went on into early September. Harris calls it a seven weeks' battle. The overview article dates the Battle of Delville Wood 14 July – 15 September; the Delville Wood article's account ends with the attack on Ginchy on 3 September."
+    standing: disputed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "which eliminated the last German foothold in Delville Wood … which pushed the British back into the wood, except on the left at Edge Trench … The 7th Division was due to attack Ginchy on 3 September but the Germans in Ale Alley, Hop Alley and the east end of Delville Wood commanded the ground … In 2009, J. P. Harris wrote that during the seven weeks' battle for control of Delville Wood, the infantry on both sides endured what appeared to be a bloody and frustrating stalemate"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "Battle of Delville Wood, 14 July – 15 September"
+  - id: "050.17"
+    type: Event
+    says: "In July the Germans reorganised the Somme front: the troops of the 2nd Army north of the river went under a re-established 1st Army (Below), with Gallwitz taking the 2nd Army south of the river and both armies under him. The Guillemont article dates the re-establishment to 17 July in one passage and has the 1st Army formed on 19 July in another."
+    standing: agreed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "The German defence of the Somme was reorganised in July and the troops of the Second Army north of the Somme were transferred to the command of the 1st Army, re-established under the command of Below, overseen by General Max von Gallwitz the new commander of the 2nd Army and armeegruppe Gallwitz-Somme"
+      - file: Battle_of_Guillemont.wiki
+        kind: wikipedia
+        quote: "the 1st Army (formed on 19 July) … On 17 July, Falkenhayn reorganised the twenty German divisions engaged on the Somme, by re-establishing the 1st Army under the command of Below, north of the Somme and appointing Lieutenant-General Max von Gallwitz to the command of the 2nd Army south of the river, combining both armies in"
+  - id: "050.18"
+    type: Figure
+    says: "The Germans kept feeding fresh divisions into the line: another 42 German divisions fought on the Somme in July; Prior and Wilson count 32 British divisions against 28 German from 15 July to 12 September, most of the German ones losing more than half their men; in August ten fresh divisions came to the Somme front. Harris counts seventy German counter-attacks against ninety British attacks on the Fourth Army's front, 15 July – 14 September, many near Delville Wood."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Delville_Wood.wiki
+        kind: wikipedia
+        quote: "Prior and Wilson also wrote that 32 British divisions engaged 28 German divisions, most of which suffered casualties greater than 50 per cent … the Germans counter-attacked seventy times from … September against ninety British attacks, many of them near Delville Wood … Another forty-two German divisions fought on the Somme front in July"
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "Ten fresh divisions had been brought into the Somme front and an extra division had been put into the line opposite the British."
+  - id: "050.19"
+    type: Event
+    says: "High Wood stayed in German hands until 15 September, when London troops took it, by 1 p.m., on the first day of the Battle of Flers–Courcelette, after a hurricane bombardment of Stokes mortars."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "several hundred Germans in High Wood began to surrender as Londoners worked round the flanks and the wood was captured by 1:00 p.m."
+
+  # --- the Somme, the ridge: phase three, Pozières ---
+  - id: "050.20"
+    type: Battle
+    says: "Pozières, on the Albert–Bapaume road, was given to Gough's Reserve Army, to which the three Australian divisions of I Anzac Corps were attached. Just after midnight on 23 July the 1st Australian Division attacked from the south close behind the barrage and took the village up to the road; that night its reserve secured the rest. It was the only British success of the general attack of 22/23 July."
+    standing: agreed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Pozières.wiki
+        kind: wikipedia
+        quote: "Haig decided to transfer responsibility for Pozières to the Reserve Army of Lieutenant General Hubert Gough … To Gough's army were attached the three Australian divisions of I Anzac Corps … The infantry were scheduled to attack at 12:30 a.m. on 23 July, with the Australian 1st and 3rd Brigades. The infantry crept into no man's land, close behind the bombardment and when it lifted the German trenches were rushed. The first stage took the Pozières trench that ringed the village to the south. … The third stage brought the line to the Albert–Bapaume road … That night the 8th Battalion of the Australian 2nd Brigade, which had been in reserve, moved up and secured the rest of the village … As a consequence of being the sole British gain on 23 July, Pozières became a focus of attention for the Germans."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The Battle of Pozières began with the capture of the village by the 1st Australian Division (Australian Imperial Force) of the Reserve Army, the only British success in the Allied fiasco of 22/23 July"
+  - id: "050.21"
+    type: Battle
+    says: "The Germans shelled Pozières and counter-attacked from 23 July to 7 August. The O.G. (Old German) Lines, the old German second line on the crest east of the village, defeated an attack by the 2nd Australian Division on 29 July and were taken on 4 August; the last German counter-attack, at dawn on 7 August, was beaten off, and no more attempts were made to retake Pozières."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Pozières.wiki
+        kind: wikipedia
+        quote: "took over the sector on 27 July and General Gough, eager for progress, pressed for an immediate attack … On the night of 28/29 July, in conditions far less favourable than those experienced by the 1st Division … The main attack went ahead, scheduled to start at 12:15 a.m. on 29 July … The attack was first postponed to 3 August and then to 4 August when the trenches were finally deemed ready. This careful planning and preparation delivered success and both O.G. Lines were captured … At 4:00 a.m. on 7 August, shortly before dawn, the Germans launched their final counter-attack … No more attempts to retake Pozières were made."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "German bombardments and counter-attacks began on 23 July and continued until 7 August."
+  - id: "050.22"
+    type: Battle
+    says: "After Pozières the Reserve Army pushed north along the ridge towards Mouquet Farm, which guarded the rear of Thiepval, until the Australians were relieved by the Canadian Corps in September; the fighting left the Reserve Army on the plateau north and east of the village, overlooking Thiepval from the rear."
+    standing: agreed
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Pozières.wiki
+        kind: wikipedia
+        quote: "the Reserve Army attacked northwards along the ridge towards the German strong point of Mouquet Farm which protected the rear of Thiepval … When the Australian ordeal on Pozières ridge was over in September, they were replaced by the Canadian Corps"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The fighting ended with the Reserve Army taking the plateau north and east of the village, overlooking the fortified village of Thiepval from the rear."
+  - id: "050.23"
+    type: Battle
+    says: "German side at Pozières: the village was held by parts of the 117th Division, the O.G. Lines behind it; after its loss the IV Corps shelled it with most of its guns, and the IX Corps that relieved it held the O.G. Lines rather than counter-attack. The IX Reserve Corps was \"shattered\" there, in the words the Hindenburg Line article takes from the official history."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Pozières.wiki
+        kind: wikipedia
+        quote: "The village and surrounding area was defended by elements of the 117th Division … With British activity now declining elsewhere on its front, the German IV Corps opposite Pozières, was able to concentrate most of its artillery against the village and its approaches … The German IX Corps relieved IV Corps and the commander cancelled the planned counter-attack, choosing to concentrate on the defence of the O.G. Lines"
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "had been \"shattered\" in the defence of Pozières"
+  - id: "050.24"
+    type: Figure
+    says: "At Pozières the three Australian divisions lost about 23,000 men (7,700, 8,100 and 7,100), by the count of the Australian official historian Bean: as many in six weeks as in eight months at Gallipoli."
+    standing: single
+    pages: [the-last-attack-at-verdun]
+    quotes:
+      - file: Battle_of_Pozières.wiki
+        kind: wikipedia
+        quote: "The Australians had suffered as many casualties in the Battle of Pozières in six weeks as they had in eight months during the Gallipoli campaign … The 1st Australian Division lost 7,700 men, the 2nd Australian Division had 8,100 casualties and the 4th Australian Division lost 7,100 men."
+
+  # --- hindenburg-and-ludendorff ---
+  - id: "050.25"
+    type: Event
+    says: "Romania entered the war on the Allied side at the end of August 1916, but the day differs: the Falkenhayn article says Falkenhayn heard on 27 August that Romania had declared war on Austria-Hungary; the Hindenburg Programme article gives the Romanian declaration of war on 28 August."
+    standing: disputed
+    pages: [hindenburg-and-ludendorff]
+    quotes:
+      - file: Erich_von_Falkenhayn.wiki
+        kind: wikipedia
+        quote: "On 27 August 1916 Falkenhayn received news that the Kingdom of Romania had declared war on Austria-Hungary."
+      - file: Hindenburg_Programme.wiki
+        kind: wikipedia
+        quote: "the Romanian declaration of war on 28 August"
+  - id: "050.26"
+    type: Person
+    says: "On 29 August 1916 Falkenhayn was dismissed as Chief of the German General Staff and replaced by Field Marshal Paul von Hindenburg, with General Erich Ludendorff as First Quartermaster-General, his deputy: the Third OHL. Jankowski has them succeed him in August."
+    standing: agreed
+    pages: [hindenburg-and-ludendorff]
+    quotes:
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "Erich von Falkenhayn the German Chief of the General Staff was dismissed on 29 August 1916 and replaced by Field Marshal Paul von Hindenburg, with First Generalquartiermeister General Erich Ludendorff as his deputy."
+      - file: Hindenburg_Programme.wiki
+        kind: wikipedia
+        quote: "On 29 August 1916, Field Marshal Paul von Hindenburg and General Erich Ludendorff were appointed the heads of"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 29 August Falkenhayn was replaced as Chief of the General Staff by Paul von Hindenburg and First Quartermaster-General Erich Ludendorff."
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "Hindenburg and Ludendorff, … who succeeded him in August, could"
+  - id: "050.27"
+    type: Event
+    says: "Falkenhayn fell after the failure at Verdun, the reverses in the east (the Brusilov offensive and Romania's entry), the Anglo-French offensive on the Somme, and the intrigues of Hindenburg and Ludendorff, who had demanded reinforcements from him for a decisive campaign against Russia."
+    standing: agreed
+    pages: [hindenburg-and-ludendorff]
+    quotes:
+      - file: Erich_von_Falkenhayn.wiki
+        kind: wikipedia
+        quote: "After the relative failure at Verdun, coupled with reverses on the Eastern Front (the Brusilov Offensive and the entry of Romania into the war), the beginning of the Anglo-French offensive on the Somme and the intrigues of Hindenburg and Ludendorff, Falkenhayn was replaced as chief of staff by Hindenburg on 29 August 1916."
+      - file: Hindenburg_Programme.wiki
+        kind: wikipedia
+        quote: "Hindenburg and Ludendorff had demanded reinforcements from Falkenhayn to fight a decisive campaign against Russia and intrigued against Falkenhayn over his refusals."
+  - id: "050.28"
+    type: Event
+    says: "The new supreme command ended the attacks at Verdun and sent troops from there to Romania and the Somme; Hindenburg and Ludendorff would allow nothing at Verdun but an active defence."
+    standing: agreed
+    pages: [hindenburg-and-ludendorff]
+    quotes:
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "ordered an end to attacks at Verdun and the dispatch of troops from there to Romania and the Somme front."
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "Hindenburg and Ludendorff, … who succeeded him in August, could … only countenance the most active of … defensive postures"
+  - id: "050.29"
+    type: Event
+    says: "At Verdun a German surprise attack on 1 August gained 800–900 metres towards Fort Souville; French counter-attacks then retook Fleury in mid-August and by September much of the ground lost in July and August. The article gives the day as 18 August in its account and says in its summary that Fleury changed hands sixteen times from 23 June to 17 August."
+    standing: single
+    pages: [hindenburg-and-ludendorff]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "From 23 June to 17 August, Fleury changed hands sixteen times … On 1 August, a German surprise-attack advanced … towards Fort Souville … On 18 August, Fleury was recaptured and by September, French counter-attacks had recovered much of the ground lost in July and August."
+  - id: "050.30"
+    type: Event
+    says: "In September 1916 Hindenburg and Ludendorff decided to build a new defensive line far behind the Somme front, the Siegfriedstellung, which the British called the Hindenburg Line, across the base of the Noyon salient from near Arras through St Quentin and Laon. The steps are dated differently: the Guillemont article has them order its construction on 5 September; the Hindenburg Line article has proposals asked for on 5 September, a meeting at Cambrai on 8 September, Rupprecht ordered to prepare a rear line on 15 September, the course decided on 19 September, and work begun on 23 September in one passage and on 27 September in another."
+    standing: disputed
+    pages: [hindenburg-and-ludendorff]
+    quotes:
+      - file: Battle_of_Guillemont.wiki
+        kind: wikipedia
+        quote: "Hindenburg and Ludendorff ended the policy of defending ground at all costs on 5 September and ordered the construction of the Siegfriedstellung (Hindenburg Line)"
+      - file: Hindenburg_Line.wiki
+        kind: wikipedia
+        quote: "On 5 September, proposals for a new shorter defensive position to be built in France were requested from the commanders of the western armies, who met Hindenburg and Ludendorff at Cambrai on 8 September … On 15 September Generalfeldmarschall Crown Prince Rupprecht, commander of the northern group of armies, was ordered to prepare a rear defensive line and on 23 September work on the new Siegfriedstellung (Siegfried Position/Hindenburg Line) began … The Siegfriedstellung (Siegfried Position, known to the British as the Hindenburg Line) was to be built across the base of the Noyon Salient, from Neuville Vitasse near Arras, through St Quentin and Laon … Hindenburg and Ludendorff decided its course on 19 September and construction began on 27 September."
+
+  # --- guillemont-ginchy-and-bouchavesnes ---
+  - id: "050.31"
+    type: Event
+    says: "Guillemont, on the right of the British sector next to the French, was attacked again and again through late July and August without success, while Joffre, Haig, Foch, Rawlinson and Fayolle failed to bring the armies into joint attacks; some observers judged its defence the best German performance of the war on the Western Front."
+    standing: agreed
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Guillemont.wiki
+        kind: wikipedia
+        quote: "Attempts were made by Joseph Joffre, the French supreme commander, Sir Douglas Haig, Ferdinand Foch and the army commanders Henry Rawlinson and Émile Fayolle to co-ordinate attacks, which failed … the defence of Guillemont was judged by some observers to be the best performance of the war by the German Army on the Western Front"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "Numerous meetings were held by Joffre, Haig, Foch, General Sir Henry Rawlinson (commander of the British Fourth Army) and Fayolle to co-ordinate joint attacks by the four armies, all of which broke down."
+  - id: "050.32"
+    type: Battle
+    says: "On 3 September the British Fourth Army took Guillemont on the first day of the attack: the 20th Division with a brigade of the 16th (Irish) Division attacked at noon and held the village by mid-afternoon; Cléry, to the south, fell to the French the same day."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Guillemont.wiki
+        kind: wikipedia
+        quote: "On the 20th Division front … the 47th Brigade of the 16th (Irish) Division, relieved the 60th Brigade for the attack on the northern part of the village … The main attack began at noon and in twenty minutes … a fresh battalion and a pioneer company occupied Guillemont and dug-in … On 3 September, Cléry and Guillemont to the north, fell, a severe blow to morale"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The Battle of Guillemont was an attack on the village which was captured by the Fourth Army on the first day."
+  - id: "050.33"
+    type: Battle
+    says: "Ginchy, north-east of Guillemont on a rise over Combles, was taken by the 7th Division on 3 September and lost to a counter-attack; on 9 September the 16th (Irish) Division took it in the Battle of Ginchy."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "In the Battle of Ginchy the 16th Division captured the German-held village … north-east of Guillemont, at the junction of six roads on a rise overlooking Combles … British attacks from Leuze Wood northwards to Ginchy had begun on 3 September, when the 7th Division captured the village and was then forced out by a German counter-attack."
+      - file: Battle_of_Guillemont.wiki
+        kind: wikipedia
+        quote: "Ginchy had been exposed to attack from the south and was captured in the Battle of Ginchy on 9 September."
+  - id: "050.34"
+    type: Battle
+    says: "On 4 September the French Tenth Army (Micheler), which had taken over the south bank in August, attacked south of the Somme on the right of the Sixth Army with ten divisions on a front of about 17 miles, from Chilly to Barleux; it took Chilly and Soyécourt and about 4,000 prisoners before it stopped on 7 September."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Guillemont.wiki
+        kind: wikipedia
+        quote: "the transfer of operations on the south bank to the Tenth Army (General Joseph Alfred Micheler) … The army attacked on the right flank of the Sixth Army, south of the Somme on 4 September … After six days of bombardment, the attack by ten divisions began on a"
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "X Corps captured Chilly and part of the woods in the centre of the corps front … the 43rd Division advanced from Bois Étoile and took Soyécourt … the offensive was suspended on 7 September after large German counter-attacks. The French took 4,000 prisoners"
+  - id: "050.35"
+    type: Person
+    says: "General Émile Fayolle commanded the French Sixth Army on the Somme, north of the river beside the British in September."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Le_Transloy.wiki
+        kind: wikipedia
+        quote: "the French Sixth Army (General Émile Fayolle) had crossed the Péronne–Bapaume road around Bouchavesnes"
+  - id: "050.36"
+    type: Battle
+    says: "On 12 September the French Sixth Army made its biggest attack of the battle: its VII Corps took Bouchavesnes and dug in facing Cléry and Feuillaucourt, and I Corps broke through the German defences near Marrières Wood. In early September the Sixth Army had driven the Germans back to their third position; by the Battle of Morval (25–28 September) it had crossed the Péronne–Bapaume road around Bouchavesnes. No source read says \"north of Péronne\": that is for the map."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "which forced the Germans to retire to the third position in some confusion … On 12 September, XXXIII Corps attacked towards Mont St Quentin and VII Corps attacked Bouchavesnes, taking the village and digging in facing Cléry and Feuillaucourt. I Corps took Bois d'Anderlu and broke through the German defences near Marrières Wood"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "the success of the French Sixth Army on 12 September, in its biggest attack of the battle of the Somme"
+      - file: Battle_of_Le_Transloy.wiki
+        kind: wikipedia
+        quote: "the French Sixth Army (General Émile Fayolle) had crossed the Péronne–Bapaume road around Bouchavesnes"
+  - id: "050.37"
+    type: Border
+    says: "By mid-September the British had advanced to ground that looked over the German third position: the next general attack had as its second objective the German third position covering Flers."
+    standing: agreed
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "British troops were required to advance to positions which would give observation over the German third position, ready for a general attack in mid-September."
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "A second objective (Brown Line) took in the German third position covering Flers"
+
+  # --- the Somme, the September offensive: phase one, Flers–Courcelette, 15 September (card on guillemont-ginchy-and-bouchavesnes) ---
+  - id: "050.38"
+    type: Battle
+    says: "Battle of Flers–Courcelette, 15–22 September: the British Fourth Army and Reserve Army, with the French Sixth Army, attacked the German 1st Army on 15 September. They took Courcelette, Martinpuich and Flers and pushed the front forward 2,500–3,500 yards, but did not break through: no decisive victory and no use for the cavalry."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "by the French Sixth Army and the British Fourth Army and Reserve Army, against the German 1st Army … The infliction of many casualties on the German front divisions and the capture of the villages of Courcelette, Martinpuich and Flers had been a considerable tactical victory. The German defensive success on the British right flank made exploitation and the use of cavalry impossible."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The strategic objective of a breakthrough was not achieved but the tactical gains were considerable, the front line being advanced by"
+  - id: "050.39"
+    type: Event
+    says: "On 15 September tanks went into battle for the first time, and the Canadian Corps and the New Zealand Division fought their first battles on the Somme."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "Tanks were used in battle for the first time; the Canadian Corps and the New Zealand Division fought their first engagements on the Somme."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The battle was the debut of the Canadian Corps, the New Zealand Division and tanks of the Heavy Branch of the Machine Gun Corps on the Somme."
+  - id: "050.40"
+    type: Figure
+    says: "Of the fifty tanks in France, 49 were assembled for the attack of 15 September, 36 reached the British front line and 27 crossed no man's land; only six reached the third objective (Philpott). The same article, from GHQ records, has 49 ready and 18 that took part in the battle."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "only 49 were ready and only 18 contributed to the battle … Of the fifty tanks in France, 49 were assembled for the attack, 36 reached the British front line and 27 crossed no man's land but only six reached the third objective."
+  - id: "050.41"
+    type: Battle
+    says: "Flers was taken by the British 41st Division, which had most of the tanks: tank D16 entered the village at 8:20 a.m. with infantry of the 122nd Brigade behind it. The New Zealand Division attacked beside it on the left and took the Switch Line, Flers Trench and Flers Support Trench west of the village. (The page's line that the New Zealanders took Flers is not what the source says.)"
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "The 41st Division was to attack Flers and had most tanks … D16 entered Flers at 8:20 a.m. followed by troops of the 122nd Brigade … The 2nd New Zealand Brigade (2nd NZ) of the New Zealand Division (Major-General Andrew Russell) advanced with two battalions thirty seconds early and ran into the creeping barrage … Two more battalions took over and captured Flers Trench and Flers Support Trench at"
+  - id: "050.42"
+    type: Battle
+    says: "The Canadian Corps, on the right of the Reserve Army beside the Albert–Bapaume road, took the sugar factory and the German front line in the morning of 15 September, and at about 6 p.m. fresh battalions (the 22nd French Canadian and the 25th Nova Scotia Rifles) attacked into Courcelette and took it."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "The Canadian Corps, on the right flank of the Reserve Army, made its début on the Somme next to the III Corps … within fifteen minutes drove the German infantry from the front line, the 4th Canadian Brigade reaching Factory Lane at about 7:00 a.m. and finding many German dead and wounded; about 125 prisoners were taken at the sugar factory … The 22nd Battalion (French Canadian) and the 25th Battalion (Nova Scotia Rifles) arrived on time and attacked into Courcelette when the barrage lifted, occupying a line around the village, cemetery and quarry … The Canadian infantry captured Courcelette at 6:00 p.m."
+  - id: "050.43"
+    type: Battle
+    says: "Positions on 15 September, from right to left. British: XIV Corps (56th, 6th and Guards divisions) on the right attacked the Quadrilateral east of Ginchy and was held; XV Corps (14th (Light), 41st and New Zealand divisions) attacked east of Delville Wood and on Flers; III Corps (47th, 50th and 15th (Scottish) divisions) attacked High Wood and Martinpuich; the Canadian Corps, on the right of the Reserve Army, attacked and took Courcelette; the French Sixth Army paused after 12 September. Germans: the II Bavarian Corps with the 3rd Bavarian Division from Martinpuich to High Wood and the 4th Bavarian Division from High Wood to Delville Wood; the 5th Bavarian Division held the line east of them, near Ginchy; the left flank of the 45th Reserve Division (RIR 211) faced the Canadians before Courcelette, and RIR 210 faced the 6th Canadian Brigade on their left. The 6th Bavarian Division came up from Le Transloy to the Gallwitz Riegel (Gird Trench) from 1 p.m., and at 2:30 p.m. the 4th Bavarian Division and the right of the 5th were ordered to retake Flers; the counter-attack was poorly co-ordinated, pushed the British back towards Flers, and the remnants of BIR 7 attacked near Lesbœufs."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "About five German divisions were opposite the Fourth Army, with the II Bavarian Corps … The 3rd Bavarian Division held the line from Martinpuich to High Wood and the 4th Bavarian Division the ground from High Wood to Delville Wood. The line eastwards was held by the 5th Bavarian Division … In the XIV Corps area on the right flank, the 56th (1/1st London) Division … the advance of the 6th Division and that of the Guards Division … By 15 September the Sixth Army needed a pause after its attacks on 12 September … In the XV Corps area, on the left of the main attack … The 14th (Light) Division attacked the small German salient east of Delville Wood … The 41st Division was to attack Flers … The 2nd New Zealand Brigade (2nd NZ) of the New Zealand Division … In the III Corps area, the 47th Division … In the III Corps, a 47th Division battalion of the 142nd Brigade … The 151st Brigade of the 50th Division also attacked Prue Trench … The 15th (Scottish) Division was counter-attacked during the morning and Martinpuich was bombarded all day … On the 5th Bavarian Division front … troops of Bavarian Infantry Regiment 21 (BIR 21) near Ginchy were surprised to see three vehicles emerge from the mist … The 6th Bavarian Division was sent forward from Le Transloy, Barastre and Caudry, reaching Gallwitz Riegel from 1:00 p.m. and at 2:30 p.m. the 4th Bavarian Division and the right flank units of the 5th Bavarian Division were ordered to recapture Flers and Flers Riegel. The attack was poorly co-ordinated … The British were pushed back towards Flers, with many casualties … In the 5th Bavarian Division area, the remnants of BIR 7 attacked near Lesbœufs … The Canadian Corps, on the right flank of the Reserve Army, made its début on the Somme next to the III Corps … on the left flank of the 45th Reserve Division in the area of Reserve Infantry Regiment 211 (RIR 211) … The 6th Canadian Brigade made slower progress against Reserve Infantry Regiment 210 … On the right flank, XIV Corps attacked the Quadrilateral east of Ginchy, where only one tank … The Canadian infantry captured Courcelette"
+  - id: "050.44"
+    type: Battle
+    says: "On 15 September the British took about 4,000 yards of the German third position and all of the intermediate line; Philpott writes that German historians admitted their defence almost collapsed that day. The fastest advance was on a flank, not in the centre, and the Germans held the Gallwitz Riegel (Gird Trench) beyond Flers."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Flers–Courcelette.wiki
+        kind: wikipedia
+        quote: "the divisional headquarters ordering that Gallwitz Riegel be held at all costs … William Philpott wrote in 2009 that German historians admitted that the defence almost collapsed on 15 September. The attack was a success because … of the third position and all of the intermediate line had been captured, although the fastest advance had been on a flank rather than in the centre"
+
+  # --- the Somme, the September offensive: phase two, Morval and Thiepval Ridge ---
+  - id: "050.45"
+    type: Battle
+    says: "Battle of Morval, 25–28 September: Rawlinson's Fourth Army attacked on 25 September, with the French Sixth Army on its right against Combles; the 5th Division took Morval and the Guards and 6th divisions Lesbœufs that afternoon, its deepest advance since 14 July. Gueudecourt fell on 26 September. Combles was taken by the French 2nd Division and the British 56th Division, the French entering it in the night and holding it by dawn on 26 September."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Morval.wiki
+        kind: wikipedia
+        quote: "Combles, Morval, Lesbœufs and Gueudecourt were captured and many casualties inflicted on the Germans … The Fourth Army advance on 25 September was its deepest since 14 July … A combined attack by the 2nd Division and the British 56th (1/1st London) Division took Combles, before all of the German garrison escaped … French patrols got into Combles overnight and by dawn on 26 September, the south-east of the town had been occupied … After another halt to reorganise, the village was occupied by the 15th Brigade at 3:00 p.m. … The 6th Division attacked from north of Morval, to the road through the middle of Lesbœufs, on the left of the 5th Division … to clear the south end of Lesbœufs, where the Guards Division was met as it occupied the north end … XV Corps captured Gird Trench (Gallwitz Riegel) and Gueudecourt when a fresh battalion of the 21st Division and a tank advanced up Pilgrim's Way"
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The Battle of Morval was an attack by the Fourth Army on Morval, Gueudecourt and Lesboeufs held by the German 1st Army"
+      - file: Battle_of_Le_Transloy.wiki
+        kind: wikipedia
+        quote: "the Fourth Army (General Henry Rawlinson) had taken Morval, Lesbœufs and Gueudecourt in the centre"
+  - id: "050.46"
+    type: Battle
+    says: "Positions at Morval, 25 September: British XIV Corps put all four of its divisions in line, from right to left the 56th (next to the French, before Bouleaux Wood and Combles), the 5th (on Morval), the 6th (from north of Morval to the middle of Lesbœufs) and the Guards (Lesbœufs); to its north XV Corps attacked with the 21st Division at Gird Trench and the 1st New Zealand Brigade forming a flank on Goose Alley, and with the 55th Division on 27 September; III Corps held the northern flank of the Fourth Army. The French Sixth Army attacked with seven divisions, its XXXII Corps taking Rancourt and Frégicourt. Germans: the 51st and 52nd Reserve divisions of the XXVI Reserve Corps at Combles, Morval and Lesbœufs were quickly pushed back and formed a new line along the Le Transloy road 1,000 yards east of Morval; the 238th Reserve Regiment, on the right of the 52nd Reserve Division, and the I Battalion of the 6th Bavarian Regiment, on the left of the 6th Bavarian Division, held much of Gird Trench and Gueudecourt on 25 September."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Morval.wiki
+        kind: wikipedia
+        quote: "put all four divisions of the corps in line … the Sixth Army attacked with seven divisions … The 42nd Division of XXXII Corps captured Rancourt, then occupied Frégicourt shortly after midnight on 26 September … XIV Corps attacked on the right with the 56th (1/1st London) Division next to the French Sixth Army … North of the 56th (1/1st London) Division, the 95th Brigade of the 5th Division … The 6th Division attacked from north of Morval, to the road through the middle of Lesbœufs, on the left of the 5th Division … where the Guards Division was met as it occupied the north end … To the north of XIV Corps, the 21st Division attacked on the right flank of XV Corps. Two battalions of the 64th Brigade on the right were held up by uncut wire at Gird Trench … The 1st New Zealand Brigade was to form a defensive flank either side of Goose Alley … XV Corps attacked with the 55th (West Lancashire) Division … In the III Corps area, on the northern flank of the Fourth Army … The 51st Reserve Division and the 52nd Reserve Division of the XXVI Reserve Corps were quickly pushed back … eventually forming new a line along the Le Transloy road … east of Morval … The 238th Reserve Regiment, on the right of the 52nd Reserve Division and the I Battalion of the neighbouring 6th Bavarian Regiment, on the left flank of the 6th Bavarian Division … were able to hold much of Gallwitz Riegel (Gird Trench) and Gueudecourt"
+  - id: "050.47"
+    type: Battle
+    says: "Battle of Thiepval Ridge, from 26 September: the first big offensive of Gough's Reserve Army, begun a day after Morval on a front from Courcelette to Thiepval and the Schwaben Redoubt. The attack went in at 12:35 p.m. on 26 September; Mouquet Farm fell that day and Thiepval was taken whole by 11 a.m. on 27 September, but the final objectives, Stuff Redoubt on the crest of the ridge and the Schwaben Redoubt, were reached only in the Battle of the Ancre Heights (1 October – 11 November)."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Thiepval_Ridge.wiki
+        kind: wikipedia
+        quote: "The Battle of Thiepval Ridge was the first big offensive of the Reserve Army (Lieutenant General Hubert Gough) … The battle was fought on a front from Courcelette in the east, near the Albert–Bapaume road, to Thiepval and the Schwaben Redoubt … The final British objectives were not reached until a reorganisation of the Reserve Army and the Battle of the Ancre Heights (1 October – 11 November) … Stuff Redoubt at the final objective on the crest of the ridge. On the left the corps was to take Thiepval in the second stage and then reach Schwaben Redoubt … The creeping barrage began prompt at 12:35 p.m. on 26 September … The battle for Mouquet Farm continued … the last 56 Germans surrendered … All of Thiepval had been captured by 11:00 a.m."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The Battle of Thiepval Ridge was the first large offensive mounted by the Reserve Army of Lieutenant General Hubert Gough and was intended to benefit from the Fourth Army attack at Morval by starting 24 hours afterwards."
+      - file: Battle_of_Le_Transloy.wiki
+        kind: wikipedia
+        quote: "had captured most of Thiepval Ridge on the left flank"
+  - id: "050.48"
+    type: Battle
+    says: "Positions at Thiepval Ridge, 26 September: on the right the Canadian Corps (2nd and 1st Canadian divisions) north of Courcelette; on the left II Corps, the 11th Division against Mouquet Farm and the Zollern Redoubt and the 18th (Eastern) Division against Thiepval. Germans: the 7th Division near Courcelette; the 8th Division (Infantry Regiments 93, 165 and 153) from the Zollern Redoubt by Mouquet Farm to the edge of Thiepval; the 26th Reserve Division in Thiepval (Infantry Regiment 180) and the Schwaben Redoubt (Infantry Regiment 66). The defence of Thiepval broke when tanks appeared, and the last 56 Germans in Mouquet Farm surrendered."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: Battle_of_Thiepval_Ridge.wiki
+        kind: wikipedia
+        quote: "On the right flank, the Canadian Corps attacked with the 6th Canadian Brigade of the 2nd Canadian Division on the right, as flank guard and the 1st Canadian Division on the left … West of the Canadian Corps, II Corps attacked with the 11th and 18th (Eastern) divisions. The 11th Division advanced with two brigades. The 34th Brigade on the right attacked with two battalions; a bombing party attacking Mouquet Farm just before zero … the last 56 Germans surrendered, after being attacked with smoke bombs … The 7th Division near Courcelette had all three regiments forward … Infantry Regiment 93 of the 8th Division, held the defences from Zollern Redoubt … Infantry Regiment 165 continued the line west along Mouquet Riegel (Mouquet Trench) to the Thiepval–Pozières road, with a company in Mouquet Farm … The defence of IR 153 on the outskirts of Thiepval collapsed when three tanks appeared … Infantry Regiment 180 (IR 180) of the 26th Reserve Division held Thiepval with part of Reserve Infantry Regiment 77; Schwaben Redoubt and the old front line north-west to St Pierre Divion were held by Infantry Regiment 66."
+  - id: "050.49"
+    type: Event
+    says: "Thiepval had held out on 1 July, when the British attacks on it failed with heavy loss."
+    standing: single
+    pages: [guillemont-ginchy-and-bouchavesnes]
+    quotes:
+      - file: First_day_on_the_Somme.wiki
+        kind: wikipedia
+        quote: "more British attacks against Thiepval were costly failures"
+      - file: Battle_of_Albert_(1916).wiki
+        kind: wikipedia
+        quote: "fresh attacks against Thiepval were defeated, with more great loss to the British"

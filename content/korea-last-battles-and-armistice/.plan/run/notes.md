@@ -1,3 +1,4 @@
 - outline: `harita sources` accepted a Word file (ray.yorksj.ac.uk, Barnes) and saved unreadable text. The researcher took it off `references.urls`; the useless file is still in `.references/`.
 - outline: `sources.yaml` has no kind for popular or press pieces; six of the brief's addresses were marked `institution`.
 - outline: `find_references.md` asks for a least number of scholarly sources in each section, and the check counts only the total.
+- cloud: the first build of `/build-story` cannot run on a story with no `pages/` yet: `harita build` ends with "Cannot convert undefined or null to object". The run went on without it.

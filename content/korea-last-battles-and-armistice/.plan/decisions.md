@@ -1,0 +1,18 @@
+# Decisions of korea-last-battles-and-armistice
+
+- The owner is away: each ruling below is the overseer's, an `away ruling`.
+- step brief: done, 2027-01-01. 5 sections, 44 pages.
+- step survey: done, 2027-01-01. The source map, with 4 points against the brief. No section rests on Wikipedia alone.
+- 2027-01-01 away ruling: 010 keeps the attack on Arrowhead as Hermes has it; its strength is listed as in doubt.
+- 2027-01-01 away ruling: 030 keeps 8 June 1953 as its last day. Hermes has the terms signed then; Wood alone has the
+  7th.
+- 2027-01-01 away ruling: Arrowhead in July 1953 gets a line on the lead page of Pork Chop, and no page. Hermes tells it
+  in two paragraphs and the front does not move.
+- 2027-01-01 away ruling: 050 tells 23 September 1953 as the end of the handover, which began on 10 September, by the
+  commission's own report.
+- 2027-01-01 away ruling: the four battles with phases keep their phase pages (3, 2, 3, 3). The source map has the
+  positions of both sides for each.
+- 2027-01-01 away ruling: the brief agreed at 44 pages (13, 7, 7, 7, 10), 11 of them phase pages, under the limit of 50.
+- Left for the plan: Pork Chop in July, company by company, rests on a popular article beside Hermes's outline by days.
+  Where the research cannot carry a phase, the battle keeps fewer.
+- step final-brief: done, 2027-01-01. The brief agreed at 44 pages, `rules.md` written, the brief cut into five slices.

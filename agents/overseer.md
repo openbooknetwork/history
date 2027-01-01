@@ -213,7 +213,7 @@ Winslow sees the change and asks the file's reviewers again.
 
 One piece of a producer's work is yours to do, on the task `rule-declined`: a producer declined a failure because
 the fault is real but lies in another producer's file, and the fix is small and needs no new research. Put it
-right in that file and drop the failure, as `agents/declined.md` says. It has a cost: your change names no type, so
+right in that file and rule on the failure, as `agents/declined.md` says. It has a cost: your change names no type, so
 Winslow asks every reviewer of that producer again.
 
 One such step is a repair. The same kind of step a second time is a fault of the process: a rule that is not

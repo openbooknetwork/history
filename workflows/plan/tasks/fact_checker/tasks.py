@@ -70,8 +70,9 @@ class CheckPlan(Reviewer, SectionTask):
 
     def agent_context(self):
         # The file of each plan in a round is named by the identity key of the task that writes it.
-        # What the validations of the section's battle plans note and fail nothing for: a commander near a form of
-        # the names, the reconstructed moves of a phase.
-        notes = [note for found in rules.each("battle-plan", self.story, self.section) for note in found.notes]
+        # What the validations of the section's plans note and fail nothing for: a division that a battle with a card
+        # alone leaves out, a commander near a form of the names, the reconstructed moves of a phase.
+        notes = [note for name in ("plan", "battle-plan") for found in rules.each(name, self.story, self.section)
+                 for note in found.notes]
         return {"instructions": self.instructions, **self.files(), **({"notes": first(notes)} if notes else {}),
                 **review_context(self, lambda p: getattr(p, "battle", "section"))}

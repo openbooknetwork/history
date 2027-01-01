@@ -8,6 +8,9 @@ import yaml
 
 from story.battleplan import BattlePlan
 from story.cards import parties
+from story.forms.base import read_data
+from story.forms.battle import CardPart, Unit
+from story.forms.plan import Battles
 from story.fullplan import FullPlan, card_lacks, schema_lacks
 from story.names import commanders
 from story.tools import name_keys
@@ -101,6 +104,39 @@ def test_both_schema_readers_and_both_schemas_judge_forces_alike(tmp_path, chang
         checker = Checker(str(tmp_path), [])
         checker.validate(data, checker.schema(name), "", "f")
         assert bool(schema_lacks(name, data)) == bool(checker.problems) == bool(change), name
+
+
+LOSSES = {"casualties_cover": ["British Fourth Army"], "casualties_missing": {"French First Army": "No count."}}
+LOSS_FAULTS = {
+    "no formation covered": lambda s: s["forces"][0].update(casualties_cover=[]),
+    "a formation that is no text": lambda s: s.update(casualties_cover=[7]),
+    "no formation missing": lambda s: s.update(casualties_missing={}),
+    "a list of the missing": lambda s: s["forces"][0].update(casualties_missing=["French First Army"]),
+    "a reason that is no text": lambda s: s.update(casualties_missing={"French First Army": 7}),
+}
+
+
+@pytest.mark.parametrize("change", [None, *LOSS_FAULTS.values()], ids=["whole", *LOSS_FAULTS])
+def test_both_schema_readers_and_the_forms_judge_the_losses_alike(tmp_path, change):
+    side = changed(ALLIES, lambda s: [party.update(copy.deepcopy(LOSSES)) for party in (s, s["forces"][0])])
+    side = changed(side, change) if change else side
+    for name, kind, data in (("battles", Battles, [{**BATTLE, "sides": [side, GERMANY]}]),
+                             ("battle", CardPart, phased([side, GERMANY])["card"])):
+        whole = phased([side, GERMANY]) if name == "battle" else data
+        checker = Checker(str(tmp_path), [])
+        checker.validate(whole, checker.schema(name), "", "f")
+        told = bool(read_data(kind, data, "f").faults)
+        assert bool(schema_lacks(name, whole)) == bool(checker.problems) == told == bool(change), name
+
+
+@pytest.mark.parametrize("formation", ["British Fourth Army", 7], ids=str)
+def test_both_schema_readers_and_the_form_judge_a_formation_alike(tmp_path, formation):
+    plan = phased([ALLIES, GERMANY])
+    unit = plan["sides"][0]["units"][0] = {**plan["sides"][0]["units"][0], "formation": formation}
+    checker = Checker(str(tmp_path), [])
+    checker.validate(plan, checker.schema("battle"), "", "f")
+    told = bool(read_data(Unit, unit, "f").faults)
+    assert bool(schema_lacks("battle", plan)) == bool(checker.problems) == told == (formation == 7)
 
 
 def test_a_card_with_the_forces_of_its_plan_is_whole(tmp_path):

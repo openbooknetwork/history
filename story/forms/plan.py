@@ -1,5 +1,6 @@
 """The forms of the three files a section's plan adds to its page list: `map.yaml`, `text.yaml` and `battles.yaml`,
-in the shapes of scripts/plan-schemas/. New here are a marker's `note` and the claims of a figure:
+in the shapes of scripts/plan-schemas/. New here are a marker's `note`, the claims of a figure, and the
+formations whose losses a figure holds or lacks:
 
     # map.yaml
     markers:
@@ -16,6 +17,9 @@ in the shapes of scripts/plan-schemas/. New here are a marker's `note` and the c
         strength_claims: ["020.14"]
         casualties: About 12,000 (Showalter) or 20,000 (Wikipedia)
         casualties_claims: ["020.31", "020.32"]
+        casualties_cover: [German Eighth Army]     # the formations whose losses the figure holds whole
+        casualties_missing:                        # each other formation that fought, with the reason
+          German Landwehr: The files read give its losses for the whole month alone.
 """
 
 from typing import Annotated, Any, ClassVar
@@ -210,6 +214,8 @@ class Force(Form):
     strength_claims: list[ClaimId] | None = None
     casualties: Text | None = None
     casualties_claims: list[ClaimId] | None = None
+    casualties_cover: Annotated[list[Text], Field(min_length=1)] | None = None
+    casualties_missing: Annotated[dict[Text, Text], Field(min_length=1)] | None = None
 
 
 class Side(Force):

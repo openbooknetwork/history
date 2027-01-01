@@ -174,6 +174,9 @@ class Checker:
                     ident = get(x, "id")
                     self.validate(x, s["items"], f"{at}[{show(i if ident is None else ident)}]", file)
         elif isinstance(v, dict):
+            fewest = s.get("minProperties")
+            if fewest and len(v) < fewest:
+                say_(f"has {len(v)} entries, fewer than {fewest}")
             for k in listed(s.get("required")):
                 if k not in v:
                     say_(f"has no {k}")

@@ -17,6 +17,7 @@ from story.atlas import Atlas
 from story.forms.base import read_data
 from story.forms.files import (
     ENDS_UNNAMED,
+    LOSSES_UNSAID,
     OLD,
     PLANNED_BEFORE_M7,
     PLANNED_BEFORE_N6,
@@ -116,6 +117,14 @@ def answers(**changed):
 
 
 DROP, ADD = object(), object()
+LAKES = f"{P020}/battles.yaml", 1, "sides"
+
+
+def UNIT(side):  # noqa: N802 - a path, as the names beside it
+    """The path of the one unit of a side of the battle's plan."""
+    return BATTLE, "sides", side, "units", 0
+
+
 ARTICLES = ".plan/articles.yaml"
 # the frame of every page of the story, on each screen, lies inside this box, and the two rough zones outside it
 FRAME = (17.5, 51.5, 22.5, 56.0)
@@ -1161,6 +1170,61 @@ CASES = [
         "pages.yaml: no battle with phases on its first page but the one sources.yaml names for the brief's "
         "`first`, which is none, and `tannenberg` has `tannenberg-1914`",
     ),
+    (
+        "S10",
+        "battle-plan",
+        B020,
+        both(put(*UNIT(0), "formation", DROP), put(*UNIT(1), "formation", DROP)),
+        "battles/tannenberg-1914.yaml: `formation`, the body whose losses a source would count, or `unknown`, for the "
+        "units `eighth-army`, `second-army` of the battle `tannenberg-1914`",
+    ),
+    (
+        "S10",
+        "battle-plan",
+        B020,
+        put(*UNIT(0), "formation", "German First Corps"),
+        "battles/tannenberg-1914.yaml: the formation `German First Corps` under `casualties_cover`, where the figure "
+        "holds its losses, or under `casualties_missing` with the reason, for the battle `tannenberg-1914`",
+    ),
+    (
+        "S10",
+        "battle-plan",
+        B020,
+        put(BATTLE, "card", "sides", 0, "casualties_missing", DROP),
+        "battles/tannenberg-1914.yaml: `casualties` with `casualties_cover`, or `casualties_missing` with each "
+        "formation and the reason, for the casualties of `Germany` in the battle `tannenberg-1914`",
+    ),
+    (
+        "S10",
+        "battle-plan",
+        B020,
+        both(*(put(BATTLE, "card", "sides", 1, part, DROP) for part in ("casualties", "casualties_claims"))),
+        "battles/tannenberg-1914.yaml: no `casualties_cover` without a `casualties`, for the casualties of `Russia` in "
+        "the battle `tannenberg-1914`",
+    ),
+    (
+        "S10",
+        "plan",
+        S020,
+        put(*LAKES, 1, "casualties_cover", DROP),
+        "battles.yaml: `casualties` with `casualties_cover`, or `casualties_missing` with each formation and the "
+        "reason, for the casualties of `Russia` in the battle `lakes-1914`",
+    ),
+    (
+        "S10",
+        "plan",
+        S020,
+        put(*LAKES, 2, "forces", 1, "casualties_missing", DROP),
+        "the reason, for the casualties of `Landwehr of Russia` of `Central Powers` in the battle `lakes-1914`",
+    ),
+    (
+        "S10",
+        "plan",
+        S020,
+        both(*(put(*LAKES, 1, part, DROP) for part in ("casualties", "casualties_claims"))),
+        "battles.yaml: no `casualties_cover` without a `casualties`, for the casualties of `Russia` in the battle "
+        "`lakes-1914`",
+    ),
 ]
 
 
@@ -1325,7 +1389,7 @@ def test_an_engine_that_cannot_be_asked_is_the_fault_atlas_and_never_an_error(tm
 def test_every_rule_of_the_spec_has_a_case():
     ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 34)] + [f"P{n}" for n in range(1, 8)]
     ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 12)]
-    ids += [f"S{n}" for n in range(1, 10)] + [f"B{n}" for n in range(1, 7)]
+    ids += [f"S{n}" for n in range(1, 11)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
         "O10": "dropped: it refuses right data (the design's review, B1)",
         "O16": "test_a_bot_wall_is_no_page",
@@ -2797,3 +2861,92 @@ def test_the_phase_pages_of_a_battle_ruled_a_card_alone_go(tmp_path):
         {"battle": "tannenberg-1914", "ruling": "no-phases", "reason": "No file."}])
     line = "pages.yaml: no phase page `tannenberg-the-ring`, since `tannenberg-1914` is ruled `no-phases`"
     assert line in rules.run("plan", build(tmp_path, ruled), **S020).lines
+
+
+def s10(tmp_path, name, *changes):
+    """The lines of S10 for the two plans of the made-up story after the changes."""
+    story = build(tmp_path / name, both(*changes))
+    return [fault.line for of, params in (("plan", S020), ("battle-plan", B020))
+            for fault in rules.run(of, story, **params).faults if fault.rule == "S10"]
+
+
+MISSING = {"German Eighth Army": "No count."}
+FIGURE = {"casualties": "About 12,000 (Showalter)", "casualties_claims": ["020.2"]}
+
+
+def allies(**more):
+    """A change: the side with forces of the battle with a card alone, whose forces give nothing, with more on it."""
+    def change(files):
+        side = files[LAKES[0]][1]["sides"][2]
+        side.update(more)
+        for force in side["forces"]:
+            del force["casualties_missing"]
+
+    return change
+
+
+def test_a_side_or_its_forces_account_for_the_losses(tmp_path):
+    """S10: a side with forces leaves it to them, unless it has a figure of its own."""
+    cover = {"casualties_cover": ["German Eighth Army"]}
+    assert len(s10(tmp_path, "nobody", allies())) == 2
+    assert s10(tmp_path, "the side", allies(**FIGURE, **cover)) == []
+    # a figure that covers no formation leaves its forces to answer, and so does the side itself
+    assert len(s10(tmp_path, "a figure", allies(**FIGURE))) == 3
+    assert len(s10(tmp_path, "a reason", allies(**FIGURE, casualties_missing=MISSING))) == 2
+    # a side and its force that both give a figure may name one formation
+    assert s10(tmp_path, "both", put(*LAKES, 2, "casualties", FIGURE["casualties"]),
+               put(*LAKES, 2, "casualties_claims", ["020.2"]), put(*LAKES, 2, "casualties_cover", [*MISSING])) == []
+    # a force with a fault of its form may be the one that accounts: the other waits
+    assert s10(tmp_path, "unwhole", allies(), put(*LAKES, 2, "forces", 0, "family", 7)) == []
+
+
+def test_a_formation_is_asked_for_by_its_name(tmp_path):
+    """S10: `unknown` is no formation, a name no unit has is no fault, and a line waits for an entry that does not
+    stand, which may name the formation."""
+    other = put(*UNIT(0), "formation", "German First Corps")
+    assert s10(tmp_path, "unknown", put(*UNIT(0), "formation", "unknown")) == []
+    assert len(s10(tmp_path, "other", other)) == 1
+    assert s10(tmp_path, "a side", other, put(BATTLE, "card", "sides", 0, "family", 7)) == []
+    assert s10(tmp_path, "a unit", other, put(*UNIT(1), "type", 7)) == []
+
+
+def test_the_divisions_a_card_alone_leaves_out_are_a_note(tmp_path):
+    """A battle with a card alone has no units to hold its card against: what its claims name is a note."""
+    def told(files):
+        files[".plan/research/020.yaml"]["claims"][1].update(
+            pages=["the-lakes"],
+            says="The 1st and 24th Infantry Divisions and the 2nd Cavalry Brigade of Germany fought.",
+        )
+        files[".plan/names.yaml"]["rules"].append("Infantry, Divisions, Cavalry and Brigade are written so.")
+
+    def notes(name, *changes):
+        found = rules.run("plan", build(tmp_path / name, both(told, *changes)), **S020)
+        assert found.lines == []
+        return found.notes
+
+    said = "battles.yaml: the claims of the page `the-lakes` name the {}, which no side of the battle `lakes-1914` " \
+           "accounts for"
+    assert notes("all") == (said.format("1st Division, 24th Division, 2nd Brigade"),)
+    some = {**MISSING, "German 24th Infantry Division": "No count.", "2nd Brigade": "No count."}
+    assert notes("some", put(*LAKES, 0, "casualties_missing", some)) == (said.format("1st Division"),)
+    assert notes("none", put(*LAKES, 0, "casualties_missing", {**some, "1st Division": "No count."})) == ()
+
+
+def test_a_story_planned_before_s10_gets_no_line_and_no_note_of_it(tmp_path):
+    def unsaid(files):
+        for unit in (0, 1):
+            put(*UNIT(unit), "formation", DROP)(files)
+        put(*LAKES, 1, "casualties_cover", DROP)(files)
+        files[".plan/research/020.yaml"]["claims"][1].update(pages=["the-lakes"], says="The 24th Division of Germany.")
+
+    def found(story):
+        both_ = [rules.run("plan", story, **S020), rules.run("battle-plan", story, **B020)]
+        return ([fault.rule for one in both_ for fault in one.faults if fault.rule == "S10"],
+                [note for one in both_ for note in one.notes if "accounts for" in note])
+
+    story = build(tmp_path, unsaid)
+    lines, notes = found(story)
+    # the units, and Russia on both cards: the made-up story has one mapping for the two
+    assert lines == ["S10"] * 3 and len(notes) == 1
+    for name in set(LOSSES_UNSAID) - set(OLD):
+        assert found(shutil.copytree(story, story.with_name(name))) == ([], []), name

@@ -20,6 +20,7 @@ GERMANY = {
     "commanders": ["Paul von Hindenburg"],
     "strength": "About 150,000 (Showalter)",
     "strength_claims": ["020.2"],
+    "casualties_missing": {"German Eighth Army": "The files read give no count of its losses."},
 }
 RUSSIA = {
     "name": "Russia",
@@ -27,14 +28,25 @@ RUSSIA = {
     "commanders": [],
     "casualties": "About 92,000 (Wikipedia)",
     "casualties_claims": ["020.3"],
+    "casualties_cover": ["Russian Second Army"],
 }
 ALLIES = {
     "name": "Central Powers",
     "family": "germany",
     "commanders": [],
     "forces": [
-        {"name": "German Eighth Army", "family": "germany", "commanders": ["Paul von Hindenburg"]},
-        {"name": "Landwehr of Russia", "family": "russia", "commanders": []},
+        {
+            "name": "German Eighth Army",
+            "family": "germany",
+            "commanders": ["Paul von Hindenburg"],
+            "casualties_missing": {"German Eighth Army": "The files read give no count of its losses."},
+        },
+        {
+            "name": "Landwehr of Russia",
+            "family": "russia",
+            "commanders": [],
+            "casualties_missing": {"Landwehr of Russia": "No file read names its losses."},
+        },
     ],
 }
 
@@ -463,6 +475,7 @@ def fresh():
                             "id": "eighth-army",
                             "type": "infantry",
                             "strength": "about 150,000",
+                            "formation": "German Eighth Army",
                             "commander": "Paul von Hindenburg (Eighth Army)",
                             "claim": "020.2",
                         }
@@ -476,6 +489,7 @@ def fresh():
                             "id": "second-army",
                             "type": "infantry",
                             "strength": "unknown",
+                            "formation": "Russian Second Army",
                             "commander": "Alexander Samsonov",
                         }
                     ],

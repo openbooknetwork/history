@@ -139,6 +139,15 @@ DAYS_UNGIVEN = (
     "ww1-sea-and-colonies-1914-1918",
     "ww1-south-1914-1918",
 )
+# The stories planned before S10 held a battle's losses to its formations: a planned story is not opened again.
+LOSSES_UNSAID = (
+    *PLANNED_BEFORE_N7,
+    "korea-invasion-1950",
+    "korea-pusan-perimeter",
+    "korea-road-to-war",
+    "singapore",
+    "ww1-peace-1918-1923",
+)
 
 
 def ends_judged(story, sources):

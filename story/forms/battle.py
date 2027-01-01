@@ -1,6 +1,7 @@
 """The form of `battles/<battle id>.yaml`, the plan of one battle with phases, in the shape of
 scripts/plan-schemas/battle.schema.json. New here are `ground.water`, true where the field rests on water and the
-battle has a ground file, the claims of each figure of `card.sides` (story/forms/plan.py), and `prelude`."""
+battle has a ground file, the claims of each figure of `card.sides` (story/forms/plan.py), `prelude`, and the
+`formation` of a unit: the body whose losses a source would count, or `unknown`."""
 
 import re
 from typing import Annotated, ClassVar
@@ -47,6 +48,7 @@ class Unit(Form):
     id: Slug
     type: Text
     strength: Text
+    formation: Text | None = None
     commander: Text | None = None
     claim: ClaimId | None = None
 

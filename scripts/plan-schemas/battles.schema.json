@@ -103,6 +103,20 @@
            "type": "string",
            "pattern": "^\\d{3}\\.\\d+$"
           }
+         },
+         "casualties_cover": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+           "type": "string"
+          }
+         },
+         "casualties_missing": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+           "type": "string"
+          }
          }
         }
        }
@@ -119,6 +133,20 @@
        "items": {
         "type": "string",
         "pattern": "^\\d{3}\\.\\d+$"
+       }
+      },
+      "casualties_cover": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "string"
+       }
+      },
+      "casualties_missing": {
+       "type": "object",
+       "minProperties": 1,
+       "additionalProperties": {
+        "type": "string"
        }
       }
      }

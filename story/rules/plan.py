@@ -31,12 +31,13 @@ import numpy as np
 from story import atlas, markdown
 from story.brief import earlier, moment
 from story.forms import prose
-from story.forms.base import Fault
+from story.forms.base import Entries, Fault
 from story.forms.battle import BattlePlan
 from story.forms.claims import Claims
 from story.forms.design import Design
 from story.forms.files import (
     FETCHED,
+    LOSSES_UNSAID,
     PLANNED_BEFORE_M7,
     PLANNED_BEFORE_N6,
     PLANNED_BEFORE_N7,
@@ -62,6 +63,11 @@ PLANNER = "zone-planner"
 # M9: on a grid this fine over the smaller zone's box, the blind shapes of the South story overlap in no pair, and
 # shapes pushed outward by 0.01 degree overlap in some by more than this share (the spec's tests 6 and 8).
 APART, MOST_SHARED = 100, 0.01
+# The divisions and brigades a text names by number, "the 2nd and 24th Infantry Divisions" both of them.
+DIVISIONS = re.compile(
+    r"\b(\d+(?:st|nd|rd|th)(?:(?:, | and )\d+(?:st|nd|rd|th))*) "
+    r"(?:(?:Infantry|Cavalry|Armou?red|Marine|Provisional|Airborne|Tank) )*(Division|Brigade)s?\b"
+)
 
 
 def plan(name):
@@ -756,17 +762,25 @@ def images_stand_on_the_plan(files, section):
             )
 
 
+def parties(sides):
+    """(party, side) for each side of a battle, whose own side is None, and then for each force of a side."""
+    sides = tuple(sides or ())
+    return [(side, None) for side in sides] + [(force, side) for side in sides for force in side.forces or ()]
+
+
+def whose(party, side):
+    """A party as a line names it."""
+    return f"`{party.name}`" + (f" of `{side.name}`" if side else "")
+
+
 def figures(file, battle, sides, claims, rulings, places):
     """S4: each `strength` and `casualties` that holds a number names an author, and each has its `_claims`; each
     of them is a claim of the story that is not ruled `drop`, and one that Wikipedia alone gives is ruled `tell` or
     `doubt`. That last line may be asked of the overseer, who alone writes a ruling."""
-    parties = [(side, None) for side in sides or ()]
-    parties += [(force, side) for side in sides or () for force in side.forces or ()]
-    for party, side in parties:
-        whose = f"`{party.name}`" + (f" of `{side.name}`" if side else "")
+    for party, side in parties(sides):
         for part in ("strength", "casualties"):
             figure, cited = getattr(party, part), getattr(party, f"{part}_claims")
-            where = f"for the {part} of {whose} in the battle `{battle}`"
+            where = f"for the {part} of {whose(party, side)} in the battle `{battle}`"
             if figure is None:
                 if cited is not None:
                     yield Fault(f"{file}: no `{part}_claims` without a `{part}`, {where}", "S4")
@@ -809,6 +823,91 @@ def evidence(files):
     return claims, rulings.of_claims() if rulings else {}, places
 
 
+def formations_told(sides):
+    """The formations the parties of a battle account for: those a figure covers, and those given as missing."""
+    return {
+        name
+        for party, _ in parties(sides)
+        for name in (*(party.casualties_cover or ()), *(party.casualties_missing or ()))
+    }
+
+
+def must_account(party, side):
+    """True for a party that has to say whose losses it gives. A side with forces leaves it to them, unless it has a
+    figure of its own: its forces are then asked only where that figure covers no formation."""
+    if side is not None:
+        return side.forces.whole and not (side.casualties and side.casualties_cover)
+    return party.forces is None or not party.forces.count or (party.forces.whole and bool(party.casualties))
+
+
+def losses_are_accounted(files, file, battle, sides, armies=Entries()):
+    """S10: a battle says of each formation that fought whose losses a figure holds, or that they are missing and why.
+    The figure of one formation else passes for its whole side's, and no later check sees it: each holds the card
+    against the claims, which lack the other formation too. `armies` are the `sides` of a battle plan, whose units
+    name the formations. A battle with a card alone has none: `divisions_left_out` is its note."""
+    if files.story.name in LOSSES_UNSAID or sides is None:
+        return
+    units = [unit for army in armies for unit in army.units]
+    unsaid = [f"`{unit.id}`" for unit in units if unit.formation is None]
+    if unsaid:
+        yield Fault(
+            f"{file}: `formation`, the body whose losses a source would count, or `unknown`, for the units "
+            f"{', '.join(unsaid)} of the battle `{battle}`",
+            "S10",
+        )
+    # an entry with a fault of its form may be the one that names the formation: the line waits for it
+    forces = [side.forces for side in sides if side.forces is not None]
+    if all(entries.whole for entries in (sides, armies, *forces, *(army.units for army in armies))):
+        told = {None, "unknown", *formations_told(sides)}
+        for name in dict.fromkeys(unit.formation for unit in units):
+            if name not in told:
+                yield Fault(
+                    f"{file}: the formation `{name}` under `casualties_cover`, where the figure holds its losses, or "
+                    f"under `casualties_missing` with the reason, for the battle `{battle}`",
+                    "S10",
+                )
+    for party, side in parties(sides):
+        where = f"for the casualties of {whose(party, side)} in the battle `{battle}`"
+        if party.casualties_cover and not party.casualties:
+            yield Fault(f"{file}: no `casualties_cover` without a `casualties`, {where}", "S10")
+        elif must_account(party, side) and not (party.casualties_cover or party.casualties_missing):
+            yield Fault(
+                f"{file}: `casualties` with `casualties_cover`, or `casualties_missing` with each formation and the "
+                f"reason, {where}",
+                "S10",
+            )
+
+
+def divisions(text):
+    """The divisions and brigades a text names, each as its number and its kind alone: `24th Division`."""
+    return [
+        f"{number} {found[2]}"
+        for found in DIVISIONS.finditer(text)
+        for number in found[1].replace(" and ", ", ").split(", ")
+    ]
+
+
+def divisions_left_out(files, section):
+    """A note that fails nothing: the divisions and brigades that the claims of a battle's page name and no side of the
+    battle accounts for. A battle with a card alone has no order of battle, so no line can refuse a formation that was
+    forgotten. Almost half of the divisions its claims name fought elsewhere, so the fact checker judges each."""
+    battles = files.battles(section).value
+    if battles is None or files.story.name in LOSSES_UNSAID:
+        return
+    claims, _ = files.every_claim()
+    for battle in battles.battles:
+        if battle.phases:
+            continue
+        told = {one for name in formations_told(battle.sides) for one in divisions(name)}
+        said = [one for claim in claims.values() if battle.page in claim.pages for one in divisions(claim.says)]
+        left = [one for one in dict.fromkeys(said) if one not in told]
+        if left:
+            yield (
+                f"battles.yaml: the claims of the page `{battle.page}` name the {', '.join(left)}, which no side of "
+                f"the battle `{battle.id}` accounts for"
+            )
+
+
 def figures_name_their_claims(files, section):
     battles = files.battles(section).value
     if battles is None:
@@ -816,6 +915,8 @@ def figures_name_their_claims(files, section):
     known = evidence(files)
     for battle in battles.battles:
         yield from figures("battles.yaml", battle.id, battle.sides, *known)
+        if not battle.phases:
+            yield from losses_are_accounted(files, "battles.yaml", battle.id, battle.sides)
 
 
 def card_holds(files, battle, page, box, given, phased=False):
@@ -964,6 +1065,7 @@ validation(
     per=("section",),
     says="the plan of the section {section}",
     needs=lambda files, section: [files.slice_file(section)],
+    notes=divisions_left_out,
 )
 
 
@@ -1145,7 +1247,9 @@ def battle_words_are_named(files, section, battle):
 def card_figures(files, section, battle):
     plan = files.battle(section, battle).value
     if plan is not None:
-        yield from figures(f"battles/{battle}.yaml", battle, plan.card.sides, *evidence(files))
+        file = f"battles/{battle}.yaml"
+        yield from figures(file, battle, plan.card.sides, *evidence(files))
+        yield from losses_are_accounted(files, file, battle, plan.card.sides, plan.sides)
 
 
 def its_card_holds(files, section, battle):

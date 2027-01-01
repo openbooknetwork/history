@@ -1905,3 +1905,17 @@ def test_the_build_stops_at_an_order_the_engine_refuses(root, monkeypatch):  # n
         one = found["export-plan"]
         assert ("start before the page ahead" in (one.message or "")) == stopped, (one.status, one.message)
         assert not stopped or (one.status == BLOCKED and "`plan` runs again" in one.message)
+
+
+def test_the_fact_checker_gets_the_notes_of_both_plans(root, monkeypatch):  # noqa: F811
+    """A division that a battle with a card alone leaves out is a note of `plan`: it fails nothing, so the fact
+    checker is the one who reads it, before the notes of the battle plans."""
+
+    def left_out(files):
+        files[".plan/research/020.yaml"]["claims"][1].update(pages=["the-lakes"], says="The 24th Division of Germany.")
+
+    early.build(root, left_out)
+    workflow = early.load("plan", early.STORY, monkeypatch, root / "content")
+    (task,) = [task for task in workflow.tasks if task.get_name() == "check-plan" and task.section == "020"]
+    first, second = task.agent_context()["notes"]
+    assert "the claims of the page `the-lakes` name the 24th Division" in first and "are reconstructions" in second

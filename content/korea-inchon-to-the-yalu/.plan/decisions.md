@@ -13,3 +13,4 @@
   killings of October — the collection lists crimes by either side where they happened, and one study gives them.
 - 2027-01-01 away ruling: the brief is agreed as it stands, 40 pages of at most 50.
 - step final-brief: done, 2027-01-01: `rulings.yaml`, `rules.md` and the five slices of `brief/`. Left to do: `pre-plan`.
+- 2027-01-01 cloud run: the packs unpacked, 125 sources kept and none failed. `outline` asked for nothing. session outline-20270101T192330-c51f02ae: ended.

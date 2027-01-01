@@ -2,3 +2,4 @@
 - outline: `find-references` always waits for the article review, so the research coordinator is started twice.
 - outline: `find_references.md` asks for the same least number of scholarly sources in each section and gives no number, and no check counts them.
 - outline: a source taken off `references.urls` keeps its file in `.references/`.
+- cloud: the one build that `/build-story` asks for before the first run fails until `map-design` has written the map's fields into `story.yaml`: `Cannot convert undefined or null to object`.

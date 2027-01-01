@@ -101,11 +101,13 @@ pages:
       strength_claims: ["020.14"]            # the claims the strength rests on
       casualties: "Diodorus: more than 500"
       casualties_claims: ["020.31"]          # a figure two authors give names both, with a claim for each
+      casualties_cover: [Macedonian army]    # the formations whose losses the figure holds whole
     - name: Thebes
       family: thebes
       commanders: []
       casualties: "Diodorus: more than 6,000"
       casualties_claims: ["020.32"]
+      casualties_cover: [Theban army]
   outcome: Macedonian victory
 - id: chaeronea-338
   page: chaeronea
@@ -114,13 +116,25 @@ pages:
   date: "August 338 BC"
   site: Chaeronea
   sides:
-    - { name: Macedon, family: macedon, commanders: [Philip II, Alexander] }
+    - name: Macedon
+      family: macedon
+      commanders: [Philip II, Alexander]
+      casualties_missing:        # each formation whose losses no figure holds, with the reason
+        Macedonian army: "No file read gives its dead."
     - name: Greek allies         # two states on one side: each is a force, two or more
       family: athens             # that of the first force
       commanders: []             # who led the whole camp
       forces:
-        - { name: Athens, family: athens, commanders: [Chares], casualties: "Diodorus: more than 1,000 dead" }
-        - { name: Thebes, family: thebes, commanders: [Theagenes] }
+        - name: Athens
+          family: athens
+          commanders: [Chares]
+          casualties: "Diodorus: more than 1,000 dead"
+          casualties_claims: ["010.52"]
+          casualties_cover: [Athenian army]
+        - name: Thebes
+          family: thebes
+          commanders: [Theagenes]
+          casualties_missing: { Theban army: "Diodorus says that many fell, and gives no count." }
   outcome: Macedonian victory
 - id: granicus-334
   page: the-granicus
@@ -133,6 +147,15 @@ about 12,000"; a text with no number needs none. A `strength` or a `casualties` 
 No claim of the list is ruled `drop`, and one that Wikipedia alone gives is ruled `tell` or `doubt`. Where such a
 claim has no ruling, cite another claim or take the figure out; where the story needs the figure, write an ask, and
 the overseer rules.
+
+Every formation that fought is accounted for, by the side or by the force it fought in. A formation is the body whose
+losses a source would count: a division, or a brigade or regiment that fought apart from a division of its own; for
+an army with no such bodies, the army itself. It stands under `casualties_cover` where the figure of `casualties`
+holds its losses in this battle whole. Else it stands under `casualties_missing`, with the reason. A figure of a part
+of a formation, of one day or of one hill does not cover it: the reason then says what the figure holds. Each side
+has one of the two, or each of its `forces` has. Where both armies have a body of one name, the names tell them
+apart. Where a file you read gives the losses and no claim holds them, the formation stays under
+`casualties_missing`, and its reason names the file and says that no claim holds the figure.
 
 The card of each battle with a card alone, `content/<story>/shared/battles/<battle id>/battle.yaml`, is written from
 its entry in `battles.yaml`: the sides with their families, the commanders, strengths and casualties, and the outcome.

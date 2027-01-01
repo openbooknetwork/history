@@ -72,6 +72,9 @@ not_found:                       # a page whose `tells` no source you read gives
 - Give each claim its standing. For each claim the story turns on, and each strength and casualty figure, look for a
   second source that is independent of the first. A date, a place or a figure is `agreed` only with that second
   account. Where two sources differ, keep both and make the claim `disputed`.
+- For each battle of your section, search its files for the losses of each formation that fought there, on both sides:
+  each division, and each brigade or regiment that fought apart from one. Search the notes at the end of a book too.
+  The plan names each formation whose losses no claim gives.
 - **A thin claim.** Where a claim the story turns on has `wikipedia` quotes alone, search the other files, then the
   works its article cites, once. Where a better source gives it, quote that. Where none does, add `thin` to the claim
   with what you searched, and go on: the user rules on it, and no review asks for its source again. A claim of the

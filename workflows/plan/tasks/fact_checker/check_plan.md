@@ -14,9 +14,10 @@ The context gives the section's `pages.yaml` under `pages`, and the rest of the 
 - `content/<story>/.plan/map-design.yaml`, the entry of each zone the pages list.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - `text.yaml`, where a fact you find wrong may stand too, in the page's `account`.
-- `notes` of the context, where it stands: what the checks of the battle plans note and fail nothing for, such as
-  the count of reconstructed moves of a phase, and a commander written one or two letters off a form of the names.
-  Judge each.
+- `notes` of the context, where it stands: what the checks of the plans note and fail nothing for, such as the count
+  of reconstructed moves of a phase, a commander written one or two letters off a form of the names, and the divisions
+  that the claims of a battle's page name and no side of its card accounts for. Judge each: such a division may have
+  fought elsewhere.
 - These sections of the guides: the standing of a claim and the basis of a drawing, the sides of a card, and how a
   review is written.
 
@@ -77,6 +78,12 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
   The card under `shared/battles/` names no author, and ends with `*` each figure whose plan names one.
   The sides are the camps of the battle, as "Battle cards" says: allies on sides of their own, allied states merged
   into one name, or a figure or a commander with the wrong force is a fault.
+- **Losses.** A figure under `casualties` holds the losses in this battle of each formation under `casualties_cover`,
+  whole. No formation that fought is left out of `casualties_cover` and `casualties_missing`, and the `formation` of a
+  unit is `unknown` only where no source gives its body. The sources bear out each reason of `casualties_missing`.
+  Where a source gives the losses and the reason says that no claim holds them, write a failure that quotes the
+  passage: its coordinator answers with a `reply`, the overseer adds the claim from your quote, and the card then
+  takes the figure.
 - **Dates.** Each page's `when` and `date` agree with its claims.
 - **Lead pages.** The page that holds the card of a battle with phases tells no fighting of that battle: its `tells`
   and `account` stop where the first phase page opens, give or take a day. Where the battle's plan has a `prelude`,

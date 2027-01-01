@@ -30,9 +30,10 @@ Read each failure, its reply, and what both name: the source's line, the rule, t
 
 **A fault that is real, but another producer's.** Where the fix needs no new research, as point 1 of
 `agents/reviews.md` says of a reviewer's fix, put it right yourself in that producer's file. Then `drop` the
-failure, with a reason that names the file you changed, and write the change to `decisions.md`, as "Whose work it
-is" in `agents/overseer.md` says. Know its cost: your change names no type, so Winslow asks every reviewer of that
-producer again.
+failure, with a reason that names the file you changed. Where the producer's own file has to follow your change, as a
+card does that takes its figure from a claim you added, `uphold` it instead, with the same reason. Write the change
+to `decisions.md`, as "Whose work it is" in `agents/overseer.md` says. Know its cost: your change names no type, so
+Winslow asks every reviewer of that producer again.
 
 **Who rules.** With the user present the ruling is the user's: show each failure with its reply and the ruling you
 propose, and ask once. With no user present it is yours, on the careful side: `uphold` where you are in doubt. An

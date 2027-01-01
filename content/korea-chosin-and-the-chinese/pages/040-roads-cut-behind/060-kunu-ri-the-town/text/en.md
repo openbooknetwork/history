@@ -1,0 +1,7 @@
+In the west, on the morning of 29 November 1950, Major General [Laurence Keiser](@keiser-1129) sends men to open the road behind his US 2nd Division. Chinese troops hold it at a [pass](@sunchon-road-pass-1129) about 6 km south of his command post. The military police go first, then the reconnaissance company, the scouts of the division. Neither can clear the pass. A rifle company follows with tanks. It has no more than 75 men left, and it fails too. By dusk the Americans think that a whole Chinese battalion is there.
+
+The front lies to the north. At noon two battalions of the US 23rd Infantry under Colonel [Paul Freeman](@freeman-1129) block the valley road above [Kunu-ri](@kunu-ri-1129). The US 38th Infantry and a South Korean regiment stand to the north-east. The Turkish brigade under Brigadier General [Tahsin Yazıcı](@yazici-1129) is at [Kaechon](@kaechon-1129), 8 km east of the town.
+
+Early in the afternoon the Chinese 40th and 38th Armies close in on this arc. Chinese troops pass south of Kaechon and bring the road between the Turks and Kunu-ri under fire. The Turkish brigade withdraws and breaks up. Its men are scattered all the way to Keiser's command post, so the east side of the town is open.
+
+The Americans now give up Kunu-ri. At about midnight a Chinese battalion reaches the edge of the town. An American rear guard throws back four attacks and then leaves. The 23rd and the 38th Infantry take position on a low ridge to the south. The division has the Chinese in front of it in the north and on its own road in the south.

@@ -5,3 +5,4 @@
 - outline, 2027-01-01: `find_references.md` asks for the same least number of scholarly sources in each section, and gives no number.
 - before pre-plan, 2027-01-01: the warm-up `harita build --story` the command asks for ends with "Cannot convert undefined or null to object". The story has no `pages/` and no map settings in `story.yaml` yet, which is the likely cause; not traced in the code.
 - plan, 2027-01-01: the launcher was stopped after two hours by the limit on background commands, with 31 of 42 tasks done and four agents at work (section-coordinator-010, fact-checker-020, fact-checker-040, battle-coordinator-040-kunu-ri-1950). It was run again with `--session`. The cost of the four cut-off runs is in no record.
+- build, 2027-01-01: the launcher was stopped after two hours by the limit on background commands, with 42 of 60 tasks done and the editor at work. It was run again with `--session`.

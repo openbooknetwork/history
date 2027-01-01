@@ -75,3 +75,5 @@
 - cloud ruling: the brief is not mended before the build — `rules.md` overrides its two outdated points by name, and a
   change of the brief would ask for every workflow again with no page changed.
 - `draft: true` is in `story.yaml`: the build finds its images later.
+- steps maps, texts, phases and facts: a first pass of each is done, 2027-01-01, as the first two hours of `build` ended.
+  Cost so far 270.05 dollars, without the agents cut off at a time limit.

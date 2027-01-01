@@ -1,0 +1,17 @@
+lnglat: [127.7306, 35.3369]
+name: "The war against the guerrillas in the south"
+date: "July – December 1949"
+result: "The southern army has the upper hand, and the guerrilla war mostly dies down by March 1950"
+default_language: en
+families:
+  south-korea: { color: "#6a3fb5", color_dark: "#b79bff" }
+  insurgents: { color: "#e07b24", color_dark: "#ffa149" }
+sides:
+  - name: "Southern army"
+    color: south-korea
+    commanders: []
+  - name: "Guerrillas"
+    color: insurgents
+    commanders: ["Yi Hyeon-sang", "Kim Dal-sam"]
+    strength: "About 360 men in the Odae mountains, about 300 from the north in the Taebaek mountains, and the rest of the 14th Regiment in the Jiri mountains*"
+    casualties: "5,621 killed or captured by March 1950, by the southern army's own count*"

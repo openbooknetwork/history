@@ -1,0 +1,259 @@
+# text.yaml of section 010: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "1945 – January 1948"
+  opens: >-
+    The story opens here, and the reader has been told nothing. On the morning of 9 August 1945 all Korea is a
+    colony of Japan, as it has been since 1910, and Japan is losing its war against the United States and its allies.
+    No line divides the country.
+  introduces: ["Korea", "Japan", "the Soviet Union", "the Tumen river", "Kyonghung", "Unggi", "Najin", "Chongjin",
+    "Pyongyang", "Manchuria", "General Chistyakov", "the 38th parallel", "the United States", "President Truman",
+    "Stalin", "Colonel Rusk", "Colonel Bonesteel", "Seoul", "Kaesong", "the Ongjin peninsula", "Potsdam",
+    "the People's Republic of Korea", "Lyuh Woon-hyung", "Inchon", "the US 7th Infantry Division", "General Hodge",
+    "General MacArthur", "General Arnold", "the American military government", "Moscow", "Britain", "China",
+    "the joint commission", "Kim Il Sung", "the Provisional People's Committee of North Korea", "Daegu", "Seongju",
+    "Yeongcheon", "Tongyeong", "Jinju", "Masan", "North Gyeongsang", "South Gyeongsang", "South Jeolla",
+    "North Jeolla", "Jeju", "the United Nations", "the General Assembly", "the United Nations commission"]
+  hands_on: >-
+    In January 1948 the Soviet army holds Korea north of the 38th parallel and the American army holds it south of
+    the line. The north has a central committee under Kim Il Sung, and the south an American military government. The
+    United Nations commission sits in Seoul and may not go to the north. Left unsettled: whether there will be an
+    election at all, and whether it can be held in the south alone.
+  left_out:
+    - { event: "The part of Hokkaido that Stalin asks for in his answer of 16 August 1945, and that Truman does not grant (010.13)", why: "It is about Japan and changes nothing in Korea. The page tells what the answer means for the line." }
+    - { event: "The small American party that comes to Gimpo by air days before the landing (010.19)", why: "The page opens on the landing, and the sources differ on the day: 4 September in Schnabel, 6 September in the Encyclopedia of Korean Culture." }
+    - { event: "The making public of the Moscow agreement on 27 and 28 December 1945 (010.24)", why: "The page tells the agreement and then the news of it in the south, with no day between them." }
+    - { event: "The vote on the Soviet proposal of 1947, 34 to 7 with 16 abstentions (010.47)", why: "The page says that the proposal is voted down. One count of votes is enough, and it is that of 14 November." }
+    - { event: "The eight members of the United Nations commission by name, and the empty seat of Ukraine (010.48)", why: "A list of states that do nothing on this page. The text says that eight states sit in it." }
+pages:
+  the-soviet-army-comes:
+    account: >-
+      Korea has been a colony of Japan since 1910 (010.1). On 9 August 1945 the Soviet Union, now at war with Japan,
+      attacks the Japanese army in Manchuria, and on the same day it begins to fight in Korea too (010.2). The reason
+      for the attack in Korea is Manchuria: the Soviet command wants to cut the coast of northern Korea off from Japan.
+      On the first day troops of the 25th Army of General Chistyakov cross the Tumen river and hold a bridgehead at
+      Kyonghung (010.3). From there they go down the coast while the Soviet navy lands men from the sea. The port of
+      Unggi falls almost without a fight (010.4). Najin resists (010.5). At Chongjin the Japanese fight hard for some
+      days, against a landing from the sea and a division that comes by land (010.6). The page ends there, with the
+      Soviet army in the far north-east of Korea and the rest of the country still under Japan. The change of the map:
+      the page opens with all Korea under Japan, and the Soviet advance comes into it from the north-east. The text gives
+      the day of the attack, 9 August, and no day for the ports: it says "in August". The way of the
+      army further south is left to later pages.
+    files:
+      - { file: .references/cambridge.org-core-product-B26380E11146A0FDF8766960B2947ED3-core-reader.txt, read: "Soviet-Japanese war and liberation: the attack, its purpose and the ports" }
+      - { file: .references/archive.org-download-DTIC-ADA144378-DTIC-ADA144378-djvu.txt.txt, read: "The 25th Army of the 1st Far Eastern Front, lines 6695 to 6720, 6925 to 6965 and 7020 to 7032" }
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter1.txt, read: "Lines 23 to 29: the Japanese rule from 1910" }
+      - { file: .references/theme.archives.go.kr-next-625-background-causes.do.txt, read: "Section 1, lines 40 to 48: the Soviet advance to Chongjin (in Korean)" }
+    passages: ["Glantz, August Storm, pages 135 to 137", "Lebedev, Soviet-Japanese war and liberation"]
+    disputes:
+      - { claim: "010.2", how: "The body gives 9 August for the start of the attack, as Lebedev, Glantz and the National Archives of Korea have it. Wikipedia has 10 August, and the 11 and 12 August of Schnabel are the landings." }
+      - { claim: "010.4", how: "The body gives no day: 11 August in Lebedev, 12 August in Glantz. \"Almost without a fight\" is Lebedev's." }
+      - { claim: "010.5", how: "The body gives no day: 12 to 13 August in Lebedev, 14 August in Glantz." }
+      - { claim: "010.6", how: "The body says that the fight lasts for some days in August and gives none of them: 13 to 16 August in Lebedev, and 16 or 19 August for the end of it in Glantz." }
+    sources:
+      - "Vasilii Lebedev, \"War and peace in liberated North Korea: Soviet military administration and the creation of North Korean police force in 1945\", International Journal of Asian Studies 19 (2021)."
+      - "David M. Glantz, August Storm: The Soviet 1945 Strategic Offensive in Manchuria, Leavenworth Papers No. 7 (Combat Studies Institute, 1983)."
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army), chapter I."
+      - "National Archives of Korea, The background of the outbreak of the Korean War (in Korean)."
+    images:
+      - { name: soviet-landing-korea-1945, shows: "Soviet marines or soldiers at a port of northern Korea, August 1945", "on": marker chongjin }
+      - { name: ivan-chistyakov, shows: "a portrait of General Chistyakov, commander of the 25th Army" }
+
+  a-line-at-the-38th-parallel:
+    account: >-
+      In the night of 10 to 11 August 1945, as Japan offers to surrender, officers in Washington must say at once which
+      army takes the surrender where. The Soviet army is entering Korea, and the nearest American troops are 600 miles
+      away on an island of Japan. Two colonels, Bonesteel and Rusk, propose the 38th parallel (010.11). It lies further
+      north than American troops could reach in time, and it keeps Seoul, the capital, on the American side. President
+      Truman approves the order on 15 August (010.9): north of the parallel the Japanese surrender to the Soviet army,
+      and south of it to the American army (010.10). Stalin answers on 16 August. He does not name the parallel, and he
+      does not object (010.13). The line is one of latitude: it follows no river, no ridge and no old border, and it
+      cuts across 12 rivers and more than 75 streams (010.14). Seoul lies south of it, and Kaesong just south of it
+      (010.16). The Ongjin peninsula in the west is south of the line too, with the sea on three sides, so no road
+      leads from it to the rest of the south but through the north (010.15). The north is the larger part, and about
+      twice as many people live in the south (010.17). The change of the map: one colony becomes two zones, the Soviet
+      zone and the American zone, on paper first, since no American troops have come to Korea yet and the Soviet army is still
+      in the far north-east.
+    files:
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "Chapter I, lines 960 to 1120: the drafting of the order, Stalin's answer, and the part The New Zones" }
+      - { file: .references/history.state.gov-historicaldocuments-frus1945v06-d771.txt, read: "The letter of Dean Rusk on the drafting of the line, lines 70 to 100" }
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter1.txt, read: "Korea and the background of conflict, lines 26 to 29" }
+      - { file: .references/accesson.kr-rks-assets-pdf-7749-journal-16-1-47.txt, read: "The conclusion, from line 1475: the line as an idea of July 1945" }
+    passages: ["Schnabel, Policy and Direction, chapter I, pages 9 to 12"]
+    disputes:
+      - { claim: "010.9", how: "The body gives 15 August \"by most accounts\". Schnabel and Appleman have that day, the Wikipedia article on the order has 17 August, and Stalin's answer of 16 August fits the earlier day." }
+      - { claim: "010.12", how: "The body tells the night of 10 to 11 August, and says in one clause that it is disputed whether American planners had thought of the line in July, at Potsdam. Lee argues that they had. Appleman has a line near the parallel drawn there, but not on it." }
+      - { claim: "010.17", how: "The body gives \"about twice as many people\" in the south and no count: about 21 million in Schnabel and about 19 million in the report of the United Nations commission, against 9 million in the north in both." }
+    sources:
+      - "James F. Schnabel, Policy and Direction: The First Year, United States Army in the Korean War (CMH Pub 20-1-1, 1972), chapter I."
+      - "Foreign Relations of the United States, 1945, volume VI, document 771, with the letter of Dean Rusk."
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army), chapter I."
+      - "Wan Bom Lee, \"The Potsdam Conference and the Role of the U.S. in the Division of Korea along the 38th Parallel North\", The Review of Korean Studies 16 (2013)."
+    images:
+      - { name: general-order-no-1, shows: "a page of General Order No. 1 of 1945, for the surrender of the Japanese forces" }
+      - { name: harry-truman-1945, shows: "President Truman in 1945" }
+
+  the-americans-land-at-inchon:
+    account: >-
+      Japan has given up the war. The Soviet army has gone on to Pyongyang (010.7) and has come to the 38th parallel around
+      the end of August, so it holds the north (010.8). The main American force has not yet landed in the south. On 6 September 1945 a congress in Seoul
+      proclaims a People's Republic of Korea (010.18). It comes from the committee of Lyuh Woon-hyung, which was formed
+      to prepare a Korean state, and it acts in haste because the Americans are about to land. Two days later, on 8
+      September, the US 7th Infantry Division begins to land at Inchon, the port of Seoul (010.19). On the same day the
+      Soviet troops who had come as far as Kaesong, south of the line, leave the town (010.16). On 9 September American
+      troops enter Seoul (010.50), and there the Japanese in the south surrender to General Hodge, who commands the
+      American forces in Korea (010.20, 010.21). General MacArthur, the American commander in the Far East, has already
+      put all Korea south of the 38th parallel under American military control, and General Arnold of the 7th Division
+      becomes military governor (010.22). The American military government does not recognise the People's Republic of
+      Korea (010.23): it says that the south has no government but its own. The change of the map: the American zone,
+      until now a line in an order, is held by an American army. The land of the zones does not change.
+    files:
+      - { file: .references/theme.archives.go.kr-next-625-background-causes.do.txt, read: "Section 1, lines 40 to 48: the Soviet advance to Pyongyang (in Korean)" }
+      - { file: .references/koreanwaronline.com-history-Appleman-Chapter1.txt, read: "Lines 23 to 29: the Soviet army at the parallel" }
+      - { file: .references/cambridge.org-core-product-B26380E11146A0FDF8766960B2947ED3-core-reader.txt, read: "Soviet-Japanese war and liberation, line 78: the days of Pyongyang and of the parallel" }
+      - { file: .references/archive.org-download-DTIC-ADA144378-DTIC-ADA144378-djvu.txt.txt, read: "Lines 7050 to 7053: the 25th Army at the parallel by the end of August" }
+      - { file: .references/archive.org-download-DTIC-ADA232746-DTIC-ADA232746-djvu.txt.txt, read: "Chapter I, lines 355 to 380 and the part The First Steps, lines 580 to 610" }
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "Chapter II, The Americans Occupy South Korea, lines 1179 to 1370" }
+      - { file: .references/encykorea.aks.ac.kr-Article-E0052184.txt, read: "The whole entry on the People's Republic of Korea (in Korean)" }
+      - { file: .references/digitallibrary.un.org-record-703001-files-A-575-EN.txt, read: "Lines 1868 to 1890: the People's Republic and the American military government" }
+    passages: ["Sawyer, Military Advisors in Korea, chapter I, the opening paragraph"]
+    disputes:
+      - { claim: "010.7", how: "The body gives no day: 22 August in the National Archives of Korea, 24 August in Lebedev." }
+      - { claim: "010.8", how: "The body says \"around the end of August\", which is true for 26 August (Appleman), the end of August (Glantz) and the beginning of September (Lebedev)." }
+      - { claim: "010.19", how: "The body has the division begin to land on 8 September, as Sawyer, Schnabel and Appleman have it. Wikipedia has fourteen men come that day and the main landing begin on 9 September: \"begins to land\" is true for both." }
+      - { claim: "010.50", how: "The body has the troops enter Seoul on 9 September, as Sawyer has it, the day of the surrender on which all agree. Schnabel puts the landing and the entry in one sentence, under 8 September." }
+    sources:
+      - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (Center of Military History, US Army), chapter I."
+      - "James F. Schnabel, Policy and Direction: The First Year (CMH Pub 20-1-1, 1972), chapter II."
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army), chapter I."
+      - "Vasilii Lebedev, \"War and peace in liberated North Korea: Soviet military administration and the creation of North Korean police force in 1945\", International Journal of Asian Studies 19 (2021)."
+      - "David M. Glantz, August Storm: The Soviet 1945 Strategic Offensive in Manchuria, Leavenworth Papers No. 7 (Combat Studies Institute, 1983)."
+      - "National Archives of Korea, The background of the outbreak of the Korean War (in Korean)."
+      - "Encyclopedia of Korean Culture, The People's Republic of Korea (in Korean)."
+      - "First Part of the Report of the United Nations Temporary Commission on Korea, volume I (A/575, 1948)."
+    images:
+      - { name: japanese-surrender-seoul-1945, shows: "the surrender of the Japanese in Seoul on 9 September 1945, with General Hodge", "on": marker seoul-surrender-1945 }
+      - { name: americans-in-seoul-1945, shows: "American troops landing at Inchon or entering Seoul, September 1945" }
+      - { name: lyuh-woon-hyung, shows: "a portrait of Lyuh Woon-hyung" }
+
+  a-trusteeship-for-korea:
+    account: >-
+      In December 1945 the foreign ministers of the Soviet Union, Britain and the United States meet in Moscow. The
+      meeting ends on 26 December (010.24). On Korea they agree on two steps. A joint commission of the American command
+      in the south and the Soviet command in the north will help to form a provisional Korean government (010.26). With
+      that government the powers will then work out a trusteeship, a rule by outside powers for a set time: four powers,
+      the United States, the Soviet Union, Britain and China, for up to five years (010.25). When the news reaches the
+      south, a wide movement against the trusteeship begins, for many Koreans want to be independent at once. Riots
+      break out on 29 December, and American troops put them down (010.27). At first the communists of the south are
+      against the trusteeship too. Around the turn of the year they come out for the Moscow agreement, as the Soviet
+      Union does (010.28), and from then on the two camps of the south stand against each other over it. The two powers
+      tell differently who wanted the trusteeship (010.29). The change of the map: no land changes hands. The two zones
+      have a plan to become one country again, and the plan divides the Koreans of the south.
+    files:
+      - { file: .references/ndl.go.jp-constitution-e-shiryo-03-053-053tx.txt, read: "The part on Korea of the communique, lines 60 to 70" }
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "Chapter II, lines 1465 to 1545: the Moscow agreement and the riots" }
+      - { file: .references/digitallibrary.un.org-record-703001-files-A-575-EN.txt, read: "Lines 1885 to 1910: the parties of the south and the Moscow agreement" }
+      - { file: .references/theme.archives.go.kr-next-625-background-causes.do.txt, read: "Section 2, lines 63 to 72: the movement against the trusteeship (in Korean)" }
+      - { file: .references/ecommons.cornell.edu-server-api-core-bitstreams-20394d87-36da-49d6-b865-25c37cea984e-content.txt, read: "Lines 680 to 745: the proposals of the two powers in Moscow" }
+    passages: ["Communique of the Moscow conference, December 1945, part III, Korea, paragraphs 1 to 4"]
+    disputes:
+      - { claim: "010.28", how: "The body says \"around the turn of the year\": late December 1945 in the report of the United Nations commission, 3 January 1946 in Schnabel." }
+      - { claim: "010.29", how: "The body says in one sentence that the two powers tell differently who wanted the trusteeship, and takes no side. The official North Korean history of 1981 has the Americans ask for ten years and the Soviet Union turn it down; Gwang-Oon Kim has the United States propose a trusteeship of four powers and the agreement rest on the Soviet proposal; Schnabel gives the ten years as a claim of Tass." }
+    sources:
+      - "Communique of the Moscow conference of foreign ministers, 27 December 1945 (National Diet Library of Japan)."
+      - "James F. Schnabel, Policy and Direction: The First Year (CMH Pub 20-1-1, 1972), chapter II."
+      - "First Part of the Report of the United Nations Temporary Commission on Korea, volume I (A/575, 1948)."
+      - "Gwang-Oon Kim, The Making of the North Korean State (Cornell University, Mario Einaudi Center, Working Paper 09-05, 2005)."
+      - "National Archives of Korea, The background of the outbreak of the Korean War (in Korean)."
+    images:
+      - { name: moscow-conference-1945, shows: "the three foreign ministers at the Moscow conference, December 1945" }
+      - { name: anti-trusteeship-rally-1945, shows: "a rally against the trusteeship in the south of Korea, winter of 1945 to 1946" }
+
+  a-government-in-pyongyang:
+    account: >-
+      The Soviet side has closed the 38th parallel early: it has stopped the railways and most of the traffic to the
+      south and set up roadblocks along the line (010.33). On 8 February 1946 a meeting in Pyongyang founds the
+      Provisional People's Committee of North Korea, a central government for the north (010.30). Its chairman is Kim Il
+      Sung, a communist whom the Soviet side backs (010.31). Who is behind the committee is told differently: the Soviet
+      occupation, or the communists of Korea under its guidance (010.32). In the south nothing like it exists: there the
+      American military government in Seoul still rules (010.22). Historians see in the committee the start of a
+      government of the north, apart from the south (010.34). The change of the map: the zones keep their land, but the
+      line between them, drawn for a surrender, begins to be a border between two governments.
+    files:
+      - { file: .references/encykorea.aks.ac.kr-Article-E0070131.txt, read: "The whole entry, from line 128 (in Korean)" }
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "Chapter II, The Russians in North Korea, lines 1545 to 1628" }
+      - { file: .references/ecommons.cornell.edu-server-api-core-bitstreams-20394d87-36da-49d6-b865-25c37cea984e-content.txt, read: "Lines 1050 to 1070: the committee of 8 February 1946" }
+      - { file: .references/theme.archives.go.kr-next-625-background-causes.do.txt, read: "Section 2, lines 49 to 62: the two occupations (in Korean)" }
+    passages: ["Schnabel, Policy and Direction, chapter II, The Russians in North Korea"]
+    disputes:
+      - { claim: "010.30", how: "The body gives 8 February 1946, as the Encyclopedia of Korean Culture, the National Archives of Korea and Gwang-Oon Kim have it. Schnabel alone gives 12 February." }
+      - { claim: "010.32", how: "The body says that a meeting in Pyongyang founds the committee, and that it is told differently who stands behind it: the Soviet Union, which puts Kim Il Sung forward, in the National Archives of Korea; the communists of Korea under the guidance of the foreign power in Gwang-Oon Kim; the Party alone in the official North Korean history." }
+    sources:
+      - "Encyclopedia of Korean Culture, The Provisional People's Committee of North Korea (in Korean)."
+      - "James F. Schnabel, Policy and Direction: The First Year (CMH Pub 20-1-1, 1972), chapter II."
+      - "Gwang-Oon Kim, The Making of the North Korean State (Cornell University, Mario Einaudi Center, Working Paper 09-05, 2005)."
+      - "National Archives of Korea, The background of the outbreak of the Korean War (in Korean)."
+    images:
+      - { name: provisional-peoples-committee-1946, shows: "members of the Provisional People's Committee of North Korea, 1946", "on": marker pyongyang-committee-1946 }
+      - { name: kim-il-sung-1946, shows: "Kim Il Sung in 1946 or near that year" }
+
+  the-risings-of-october:
+    account: >-
+      In 1946 people in the south are hungry. The police take grain from the farmers by force, and many of these
+      policemen have served the Japanese (010.42). In September a general strike begins. On 1 October 1946 the police
+      fire as they break up a demonstration of workers at Daegu station, and at least one man is killed (010.35). On 2
+      October crowds surround and take the city office and the police station of Daegu, and attack policemen and men of
+      the right across the city; many are killed and hurt (010.36). The American military government declares martial
+      law and has the city back in its hands the same day (010.37). From 3 October the risings spread over North
+      Gyeongsang, to Seongju, Chilgok and Yeongcheon among other places, where crowds attack police stations and offices
+      (010.38). In South Gyeongsang they begin at Tongyeong and reach Jinju and Masan (010.39). Late in October and early
+      in November they come to South Jeolla in the southwest (010.40), and the last ones come in December in North
+      Jeolla. By then they have touched all the south but Jeju (010.41). American troops, the police and young men of
+      the right put them down. The police and the right take revenge, and many people are killed and hurt on both sides
+      (010.43). The change of the map: no land changes hands. The risings go from one city to the towns of the
+      southeast and then to the southwest, and all of them stay inside the American zone.
+    files:
+      - { file: .references/encykorea.aks.ac.kr-Article-E0014119.txt, read: "The whole entry, lines 103 to 135: the background, the course and the result (in Korean)" }
+      - { file: .references/weekly.khan.co.kr-article-202301271437031.txt, read: "Lines 67 to 80: hunger, the martial law and how the risings were put down (in Korean)" }
+      - { file: .wikipedia/Autumn_Uprising_of_1946.wiki, read: "The course at Daegu and in each province, for places alone: its days and its dead stand against the other sources in part" }
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "Chapter II, The United States Seeks a Solution, lines 1630 to 1645: how the US Army saw the risings" }
+    disputes:
+      - { claim: "010.35", how: "The body has the shooting at Daegu station, as the Encyclopedia of Korean Culture has it, and \"at least one man is killed\". One passage of the Wikipedia article has it in front of the city hall, with two dead." }
+      - { claim: "010.41", how: "The body has the last risings in December, as the encyclopedia and the Weekly Kyunghyang have them. The lead of the Wikipedia article ends them in the middle of November, and its own text goes on to the end of the year." }
+      - { claim: "010.42", how: "The body gives hunger, the taking of grain and anger at the police as the causes, and adds that by an American account communists stirred the crowds up. That account is Schnabel's, for the US Army: a note names him." }
+    sources:
+      - "Encyclopedia of Korean Culture, The Daegu rising of October 1946 (in Korean)."
+      - "Weekly Kyunghyang, 27 January 2023, on the October rising (in Korean)."
+      - "James F. Schnabel, Policy and Direction: The First Year (CMH Pub 20-1-1, 1972), chapter II."
+      - "Wikipedia, Autumn Uprising of 1946."
+    images:
+      - { name: daegu-october-1946, shows: "crowds, police or American troops in Daegu, October 1946", "on": marker daegu }
+
+  one-election-for-all-korea:
+    account: >-
+      The joint commission of the two armies has met in Seoul in the spring of 1946 and again from May 1947, and it has
+      come to no agreement (010.44). The two sides differ on which Korean parties to hear: the Soviet side wants to leave
+      out those that opposed the Moscow agreement, and the American side does not. The United States then takes the
+      question to the United Nations. The Soviet side answers that the United Nations has no say over Korea, and that
+      both armies should leave first; its proposal is voted down (010.47). On 14 November 1947 the General Assembly votes
+      for an election in all Korea by 31 March 1948, watched by a United Nations commission, after which the foreign
+      armies are to leave (010.45). More than forty states vote for it and none against, and the Soviet Union takes no
+      part in the vote (010.46). The commission, of eight states, holds its first meeting in Seoul on 12 January 1948
+      (010.48). The Soviet command in Pyongyang does not accept its letter, and before the end of the month it is plain
+      that the commission may not enter the north (010.49). The change of the map: the zones keep their land, but the
+      38th parallel is now a line that the United Nations commission cannot cross. Whether the south will vote alone is open.
+    files:
+      - { file: .references/digitallibrary.un.org-record-703001-files-A-575-EN.txt, read: "Chapter I, lines 985 to 1110 and 1180 to 1200: the vote and the resolution; lines 1318 to 1330: the first meeting; lines 2010 to 2040: the joint commission; lines 4500 to 4560: the Soviet refusal" }
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "Chapter II, The United States Seeks a Solution, lines 1630 to 1705" }
+      - { file: .references/encykorea.aks.ac.kr-Article-E0068340.txt, read: "The first paragraphs of the entry, lines 104 to 110 (in Korean)" }
+      - { file: .references/encykorea.aks.ac.kr-Article-E0038395.txt, read: "Lines 103 to 108: the vote and the refusal (in Korean)" }
+    passages: ["Report of the United Nations commission, A/575, volume I, chapter I, paragraphs 34 to 36"]
+    disputes:
+      - { claim: "010.46", how: "The body says \"more than forty states vote for it and none against\", which is true for both counts: 43 to none with 6 abstentions in the report of the commission and in one entry of the Encyclopedia of Korean Culture, 41 to none with 4 abstentions in another entry." }
+    sources:
+      - "First Part of the Report of the United Nations Temporary Commission on Korea, volume I (A/575, 1948)."
+      - "James F. Schnabel, Policy and Direction: The First Year (CMH Pub 20-1-1, 1972), chapter II."
+      - "Robert K. Sawyer, Military Advisors in Korea: KMAG in Peace and War (Center of Military History, US Army), chapter I."
+      - "Encyclopedia of Korean Culture, The United Nations Temporary Commission on Korea, and The election of 10 May 1948 (in Korean)."
+    images:
+      - { name: joint-commission-seoul, shows: "the joint commission of the American and Soviet commands in Seoul, 1946 or 1947" }
+      - { name: un-commission-seoul-1948, shows: "the United Nations commission in Seoul, January 1948", "on": marker seoul-un-commission-1948 }

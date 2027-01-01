@@ -1,0 +1,61 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it.
+- id: kaesong-fighting-1949
+  page: heights-at-kaesong
+  phases: false
+  name: The fighting at Kaesong
+  date: "3 – 6 May 1949"
+  site: Hill 292
+  sides:
+    - name: Northern army
+      family: north-korea
+      commanders: []
+      strength: "Encyclopedia of Korean Culture: the 3rd Regiment of the 1st Division"
+      strength_claims: ["030.5"]
+      casualties: "Sawyer: heavy, with no count"
+      casualties_claims: ["030.8"]
+    - name: Southern army
+      family: south-korea
+      commanders: [Choe Gyeong-rok]
+      strength: "Encyclopedia of Korean Culture: the 11th Regiment of the 1st Division"
+      strength_claims: ["030.5"]
+      casualties: "Sawyer: heavy, with no count"
+      casualties_claims: ["030.8"]
+  outcome: "The south has its positions back within a week (Encyclopedia of Korean Culture), and more than 400 fights follow along the border in six months (Sawyer)"
+- id: guerrilla-campaign-1949
+  page: war-in-the-mountains
+  phases: false
+  name: The war against the guerrillas in the south
+  date: "July – December 1949"
+  site: Jiri mountains
+  sides:
+    - name: Southern army
+      family: south-korea
+      commanders: []
+    - name: Guerrillas
+      family: insurgents
+      commanders: [Yi Hyeon-sang, Kim Dal-sam]
+      strength: "Chosun Ilbo: about 360 men in the Odae mountains, about 300 from the north in the Taebaek mountains, and the rest of the 14th Regiment in the Jiri mountains"
+      strength_claims: ["030.31"]
+      casualties: "Park and Paik: 5,621 killed or captured by March 1950, by the southern army's own count"
+      casualties_claims: ["030.35"]
+  outcome: "The southern army has the upper hand, and the guerrilla war mostly dies down by March 1950"
+- id: ongjin-fighting-1949
+  page: unpa-mountain
+  phases: false
+  name: The fighting on the Ongjin peninsula
+  date: "May – November 1949"
+  site: Unpa mountain
+  sides:
+    - name: Northern border guards
+      family: north-korea
+      commanders: []
+      strength: "Cumings: 4,000 to 6,000 on 4 August; The Korean War in Gyeonggi: about two battalions"
+      strength_claims: ["030.43"]
+      casualties: "Yonhap Sinmun, a newspaper of the south: 60 dead on 23 June, by the count of the southern troops"
+      casualties_claims: ["030.67"]
+    - name: Southern army
+      family: south-korea
+      commanders: ["Paik In-yup"]
+      casualties: "Cumings: two companies destroyed on 4 August and hundreds left dead"
+      casualties_claims: ["030.43"]
+  outcome: "In most accounts the north routs the southern defenders of Unpa mountain on 4 August (Cumings), and it holds most of the main heights by the end of November (The Korean War in Gyeonggi)"

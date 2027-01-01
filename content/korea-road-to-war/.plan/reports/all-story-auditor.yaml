@@ -1,0 +1,54 @@
+task: audit-story-f7209041
+round: 3
+pages_read: 23
+fixed: {}
+sent_back: {}
+files_changed: []
+round_1:
+  fixed: {"texts 010": 1, "texts 020": 3, "texts 030": 4}
+  sent_back: {}
+  settled: "The bodies put right in round 1 stand in the pages."
+round_2:
+  fixed: {}
+  sent_back: {}
+images_read: "All 39 image folders, each caption against its Commons entry. 34 stand on pages and markers."
+# The four below were reported in round 2. decisions.md leaves them in the plan: no page shows them.
+plan_faults:
+  - file: ".plan/030-border-and-decision/text.yaml"
+    says: "The 'how' of 030.11, 030.13, 030.24 and 030.37 and the account beside them still have '4 and 5 May', 'about half came back', 'about 7,500' and '86'. rules.md says that text.yaml follows the bodies put right: '4 or 5 May', 'about 300 are thought to come back', 'some 7,500 to 12,000' and 'at least 86'."
+    propose: "Let the four entries and the account follow the bodies. The pages need no change."
+  - file: ".plan/030-border-and-decision/pages.yaml and .plan/brief.md, point 1 of section 030"
+    says: "Both have about half of the men of the two battalions return. Claim 030.13 says that no source has this in these words. The JoongAng Ilbo has 700 to 800 led out and about 300 thought to have come back."
+    propose: "Say 'about 300 of some 700 to 800 are thought to come back'."
+  - file: ".plan/030-border-and-decision/pages.yaml and map.yaml, war-in-the-mountains"
+    says: "The 'tells' of the page and the 'what' of the marker mungyeong have 86 villagers. The marker's note and the page have 'at least 86' (030.37)."
+    propose: "Say 'at least 86' in both."
+  - file: ".plan/010-two-occupations/text.yaml"
+    says: "The 'how' of 010.30 has the body give 8 February 1946 as settled. The body has 'by most accounts', since Schnabel gives 12 February."
+    propose: "Let the entry follow the body."
+plan_faults_settled:
+  - "The card of Jeju has the three counts of 3 April 1948 and the dead of the whole conflict."
+  - "The card of Ongjin has Paik In-yup and the 60 northern dead by the southern count."
+  - "The note of the marker mungyeong has 'at least 86'."
+  - "unpa-mountain comes before war-in-the-mountains."
+unresolved:
+  - "The strict build passed only with --no-store: the story is not uploaded."
+  - { page: a-line-at-the-38th-parallel, question: "Whether American planners had such a line in mind at Potsdam in July 1945 (010.12)." }
+  - { page: a-trusteeship-for-korea, question: "What each power wanted in Moscow (010.29)." }
+  - { page: a-government-in-pyongyang, question: "Who stood behind the committee of February 1946 (010.32)." }
+  - { page: the-rising-on-jeju, question: "Who burned Ora-ri, and how the talks ended (020.12, 020.13)." }
+  - { page: yeosu-retaken, question: "What burned Yeosu, and how many died in the rising (020.96, 020.98, 020.99)." }
+  - { page: heights-at-kaesong, question: "Who began the fight of 3 May 1949, and how many of the two battalions came back (030.3, 030.13)." }
+  - { page: unpa-mountain, question: "When and by whom the fighting at Ongjin began, and the outcome of 4 August (030.40, 030.44)." }
+  - { page: stalin-is-ready, question: "How far Stalin's word of 30 January 1950 went, and why he changed his mind (030.51, 030.54)." }
+  - { page: march-to-the-parallel, question: "How freely Mao agreed (030.57)." }
+left_as_they_are:
+  - "the-americans-land-at-inchon keeps 9 September for the entry into Seoul (010.50): Schnabel puts landing and entry in one sentence, and the plan gives the reason."
+  - "the-risings-of-october keeps December for the last risings (010.41): only the lead of the Wikipedia article ends them in November, against its own text."
+  - "unpa-mountain keeps the portrait of Muccio of 14 October 1950, after the story's end: it tells no event, and the candidates hold no earlier one."
+  - "the-soviet-army-comes keeps 15 August 1945 in the caption of the landing: it is the day of the photograph's title, inside the fight of 13 to 16 August (010.6), and not a day for the fall of the port."
+  - "Five image folders show on no page: parallel-post-1949-484a92 and t34-tanks-north-korea-74558a, which others replaced, and the offered wounded-southern-soldier-1949, ongjin-parallel-1950 and advisers-headquarters-seoul. No card or marker names the three. To place or remove them is the overseer's to rule on, before the upload."
+build: "placeholders prints ok. The strict build fails only because the store holds no upload of this story, and passes with --no-store. The user's upload is still to come."
+captures: "All 23 pages in the dark theme, the map at 390 by 780 and the text view at 390 by 2,300, built with --local-assets so that the images show. In the light theme, both views of the-americans-land-at-inchon, the-burned-villages and war-in-the-mountains."
+unclear:
+  - "audit_story.md builds without --local-assets, so before the upload each image shows as broken. With it the images show, but the build takes some minutes."

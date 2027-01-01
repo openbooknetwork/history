@@ -1,0 +1,37 @@
+task: read-story-acf4e7a7
+round: 5
+pages_read: 23
+pages_captured_again: "the 4 pages round 4 sent back, as each opens and with its text open"
+fixed: {}
+sent_back: {}
+round_1:
+  fixed: {"battle 020 yeosu-suncheon-rising-1948": 2, "texts 030": 1}
+  sent_back: {"maps 020": 2, "battle 020 yeosu-suncheon-rising-1948": 2}
+  settled: "All four failures sent back are put right in the pages."
+round_2:
+  fixed: {"battle 020 yeosu-suncheon-rising-1948": 1}
+  sent_back: {}
+round_3:
+  fixed: {}
+  sent_back: {}
+round_4:
+  fixed: {}
+  sent_back: {"images 010": 1, "images 020": 1, "images 030": 2}
+  settled: "Two captions put right, and two images changed for others that keep to the moment of their page."
+files_changed: []
+plan_faults:
+  - pages: [march-to-the-parallel]
+    says: "The decision for the war, in Moscow in April and in Beijing in May 1950, is told only as a look back inside the page of June, though the section is named after it. rules.md has this page open on 12 June."
+    propose: "Give the decision a page of its own between stalin-is-ready and march-to-the-parallel."
+  - pages: [the-burned-villages, heights-at-kaesong]
+    says: "The page on Jeju runs to June 1949, and gives the dead up to 1954. The next page opens on 3 May 1949."
+    propose: "Keep it: the page closes the story of the island, and the step is one of weeks into a new section."
+plan_faults_settled:
+  - "unpa-mountain now comes before war-in-the-mountains."
+  - "the-soviet-army-comes ends at Chongjin, and the-americans-land-at-inchon tells the arrival at Pyongyang and the parallel."
+  - "Jeju town and Hallasan have ids of their own on the-burned-villages, in the colour of the south."
+  - "pages.yaml has the titles The Fight for Suncheon and The Fight for Yeosu."
+unclear:
+  - "read_story.md lets the reader fix a title that names the end, but story.fingerprint types every title with another capitalised word as fact, which the same file tells the reader to undo and send back. Named in round 2 too."
+  - "The reader may fix a caption with new words, but story.fingerprint typed 'in North Korea' to 'in the north of Korea' as fact, so the fix was undone and sent back. The same fault as with the titles."
+  - "The images are not in the asset store yet, so every capture shows them as broken. They were judged from their files and captions."

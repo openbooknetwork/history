@@ -1,0 +1,226 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+heights-at-kaesong:
+  bbox: [126.2, 37.4, 128.6, 38.4]
+  zones: [south-korea-1948, north-korea-1948]
+  routes:
+    - id: first-battalion-1949-chuncheon
+      family: south-korea
+      stations: [Chuncheon, Malgogae]
+      passage: "MS Today, 30 September 2024, on the 8th Regiment"
+      basis: reconstruction
+      why: "The newspaper gives the start at Chuncheon, the crossing of the 38th parallel and the end at Malgogae near Hwacheon. The way between is inferred, and the line joins the two places."
+    - id: second-battalion-1949-hongcheon
+      family: south-korea
+      stations: [Hongcheon, Hyeon-ri]
+      passage: "MS Today, 30 September 2024, on the 8th Regiment"
+      basis: reconstruction
+      why: "The newspaper gives the start at Hongcheon and a crossing of the 38th parallel towards Hyeon-ri near Inje, where the battalion was fired on. It gives no place for the end: the line runs in that direction and stops just over the parallel."
+  markers:
+    kaesong-heights:
+      name: Songak mountain
+      what: "the mountain just north of Kaesong, with the parallel almost along its crest; the northern army held it, and Hill 292, where the southern army dug in, lies just below"
+      note: "The northern army holds the crest, May 1949"
+      basis: sourced
+    chuncheon-1949:
+      name: Chuncheon
+      what: "the post of the 1st Battalion of the southern 8th Regiment, under Major Pyo Mu-won"
+      note: "The 1st Battalion is led north, 4 or 5 May 1949"
+      basis: sourced
+    hongcheon-1949:
+      name: Hongcheon
+      what: "the post of the 2nd Battalion of the southern 8th Regiment, under Major Kang Tae-mu"
+      note: "The 2nd Battalion is led north, 5 May 1949"
+      basis: sourced
+  unmarked:
+    Kaesong: "two miles south of Songak mountain, whose marker and the battle card stand there"
+    Hill 292: "a small height just below Songak mountain, where the battle card stands"
+    UN hill: "just south of Hill 292, told in one clause"
+    Bidulgi hill: "just south of Hill 292, told in one clause"
+    Malgogae: "the end of the route of the 1st Battalion"
+    Hwacheon: "names only where Malgogae lies"
+    Hyeon-ri: "the end of the route of the 2nd Battalion"
+    Inje: "names only where Hyeon-ri lies"
+    Seoul: "where the president and the American ambassador talk; the page turns on the border"
+    38th parallel: "the edge between the two zones"
+last-americans-sail:
+  bbox: [124.6, 36.9, 128.0, 39.5]
+  zones: [south-korea-1948, north-korea-1948]
+  markers:
+    inchon-1949:
+      name: Inchon
+      what: "the port from which the last American combat troops sailed"
+      note: "The last American combat troops sail, 29 June 1949"
+      basis: sourced
+      rank: 2
+    seoul-advisers:
+      name: Seoul
+      what: "the capital of the south, where the American embassy was, under which the advisers stood; their quarters were on the southern edge of the city, by Sawyer"
+      note: "About 500 American advisers stay"
+      basis: sourced
+      rank: 1
+    pyongyang-1949:
+      name: Pyongyang
+      what: "the capital of the north, which did not let the United Nations commission in"
+      note: "The United Nations commission is not let in"
+      basis: reconstruction
+      why: "The sources say that North Korea did not let the commission in. The marker stands on the capital for the state."
+  unmarked:
+    Hawaii: "where the last regiment sailed to, far outside the map"
+    38th parallel: "the edge between the two zones"
+divisions-from-manchuria:
+  bbox: [121.8, 38.4, 128.8, 43.6]
+  zones: [south-korea-1949-06-23, north-korea-1948]
+  routes:
+    - id: 166th-division-1949-sinuiju
+      family: china
+      stations: [Manchuria, Sinuiju]
+      passage: "Appleman, South to the Naktong, North to the Yalu, chapter II; the statement of a prisoner, in the Wikipedia article on Pang Ho-san"
+      basis: reconstruction
+      why: "Appleman has the 166th Division move to Korea in July 1949, and the prisoner's statement gives Sinuiju. No source gives where in Manchuria it set out or its road: the line starts at the marker of Manchuria. The route is the 166th Division's alone, since no source gives a place in Korea for the 164th."
+  markers:
+    manchuria-1949:
+      name: Manchuria
+      what: "the land in north-east China where the Korean divisions of the Chinese Communist army stood"
+      note: "Two Korean divisions leave for the north, July 1949"
+      basis: reconstruction
+      why: "The sources say Manchuria and no town for the start of the move. The article on Pang Ho-san has the later 166th Division defend Shenyang before, so the marker stands near that city."
+    sinuiju-1949:
+      name: Sinuiju
+      what: "the border town on the Korean side, where the 166th Division arrived by one prisoner's account"
+      note: "The 166th Division arrives, about 7 August 1949"
+      basis: sourced
+  unmarked:
+    Korea: "the land the two zones show"
+unpa-mountain:
+  bbox: [124.7, 37.3, 127.4, 38.5]
+  zones: [south-korea-1949-06-23, north-korea-1948]
+  markers:
+    unpa-mountain:
+      name: Unpa mountain
+      what: "a height just north of the 38th parallel at Ongjin, held by the south since June 1949; it is the small salient of the southern zone"
+      note: "The north attacks before dawn, 4 August 1949"
+      basis: reconstruction
+      why: "Cumings has the mountain a salient above the parallel at Ongjin. A South Korean book has it east of Kuksa-bong (030.72), a height it puts 8 km north of Ongjin. No source gives its exact place: the marker stands in the salient of the zone."
+      rank: 2
+    ongjin-peninsula:
+      name: Ongjin
+      what: "the peninsula south of the parallel, cut off from the rest of the south by land, about 37.93 N 125.36 E"
+      note: "Fighting on the peninsula since May 1949"
+      basis: sourced
+      rank: 1
+    seoul-rhee:
+      name: Seoul
+      what: "where President Rhee wanted to strike north, and the Americans held him back"
+      note: "The Americans hold President Rhee back, August 1949"
+      basis: sourced
+  unmarked:
+    Ongjin peninsula: "the marker Ongjin carries it"
+    Cheorwon: "the aim of an attack that was not made"
+    Durak mountain: "a height of the fighting of May and June, told in one clause"
+    Kuksa-bong: "a height of one account of 4 August, told in one clause"
+    38th parallel: "the edge between the two zones"
+war-in-the-mountains:
+  bbox: [126.8, 34.9, 129.6, 38.1]
+  zones: [south-korea-1949-06-23, north-korea-1948]
+  markers:
+    jiri-mountains-1949:
+      name: Jiri mountains
+      what: "the guerrillas under Yi Hyeon-sang, with the rest of the 14th Regiment; the southern army draws its net here, about 35.34 N 127.73 E"
+      note: "The army draws a net round them, winter of 1949"
+      basis: sourced
+      rank: 2
+    taebaek-mountains-1949:
+      name: Taebaek mountains
+      what: "the guerrillas under Kim Dal-sam, in the mountains of North Gyeongsang and Gangwon"
+      note: "Guerrillas under Kim Dal-sam, 1949"
+      basis: reconstruction
+      why: "The Taebaek mountains are a long range. The embassy's despatch of 13 October 1949 has the guerrillas in the mountains of North Gyeongsang and Gangwon, so the marker stands where the two provinces meet."
+    odae-mountains-1949:
+      name: Odae mountains
+      what: "the guerrillas trained in the north, about 360 men, in Gangwon"
+      note: "About 360 men trained in the north, 1949"
+      basis: sourced
+    mungyeong:
+      name: Mungyeong
+      what: "the village of Seokdal near the town, where soldiers killed 86 villagers, about 36.72 N 128.21 E"
+      note: "Soldiers kill at least 86 villagers, 24 December 1949"
+      basis: sourced
+  unmarked:
+    Seokdal: "the village near Mungyeong, whose marker carries the event"
+    Jeju: "names only the rising that Kim Dal-sam had led, which section 020 tells"
+    Suncheon: "names the rising of 1948, which section 020 tells"
+    Yeosu: "names where the 14th Regiment rose in 1948, which section 020 tells"
+    North Gyeongsang: "a province, named for where the guerrillas were"
+    Gangwon: "a province, named for where the guerrillas were"
+    38th parallel: "the edge between the two zones"
+stalin-is-ready:
+  bbox: [34, 8, 179, 60]
+  zones: [south-korea-1949-11-30, north-korea-1949-11-30]
+  routes:
+    - id: defence-line-1950-pacific
+      family: usa
+      stations: [Aleutian Islands, Japan, Ryukyu Islands, the Philippines]
+      passage: "Dean Acheson, Crisis in Asia, 12 January 1950"
+      basis: sourced
+      why: "The speech names the four places in this order. It is a line of defence, and nobody travels it. It passes Korea by, on the side of Japan."
+  markers:
+    moscow-1950:
+      name: Moscow
+      what: "where Stalin decides"
+      note: "Stalin is ready to help, 30 January 1950"
+      basis: sourced
+    pyongyang-1950:
+      name: Pyongyang
+      what: "where the Soviet ambassador gives Kim Il Sung the word of Stalin"
+      note: "Kim Il Sung gets Stalin's word, 30 January 1950"
+      basis: sourced
+    pacific-defence-line:
+      name: Ryukyu Islands
+      what: "a point on the American defence line in the Pacific, between Japan and the Philippines"
+      note: "The American line leaves out Korea, 12 January 1950"
+      basis: sourced
+  unmarked:
+    Aleutian Islands: "the northern end of the line, which the route shows"
+    Washington: "where the speech was given, outside the map"
+    Asia: "the continent of the frame"
+    Pacific: "the ocean of the frame"
+march-to-the-parallel:
+  bbox: [125.0, 37.2, 128.8, 39.4]
+  zones: [south-korea-1949-11-30, north-korea-1949-11-30]
+  markers:
+    northern-main-force:
+      name: northern main force
+      what: "the 4th Division, with the 1st on its right and the 3rd on its left, north of the parallel above the road through Uijeongbu"
+      note: "Three divisions, aimed at Seoul, by 23 June 1950"
+      basis: reconstruction
+      why: "Appleman gives the three divisions and the road, and Weathersby positions 10 to 15 kilometres from the parallel. The marker stands that far north of it, in line with the road through Uijeongbu."
+      rank: 2
+    uijeongbu-road:
+      name: Uijeongbu
+      what: "the town on the road that leads straight south to Seoul"
+      note: "On the road from the parallel south to Seoul"
+      basis: sourced
+      rank: 1
+    seoul-1950:
+      name: Seoul
+      what: "the capital of the south, at which most of the northern force was aimed"
+      note: "Capital of the south, at the end of the road"
+      basis: sourced
+    kaesong-1950:
+      name: Kaesong
+      what: "the western end of the arc on which the northern force gathered"
+      note: "The western end of the northern force's arc"
+      basis: sourced
+    cheorwon-1950:
+      name: Cheorwon
+      what: "the eastern end of the arc on which the northern force gathered"
+      note: "The eastern end of the northern force's arc"
+      basis: sourced
+  unmarked:
+    Moscow: "the talks of April are told in a look back, far outside the frame; the page stalin-is-ready marks the city"
+    Beijing: "the talks of May are told in a look back, far outside the frame"
+    Wonsan: "where the veterans of April became a division, told in a look back"
+    Inje: "the place of about 30 tanks in the east, told in one clause"
+    Ongjin peninsula: "the western end of the southern line, which the zone shows"
+    Odae mountains: "where the last guerrillas were broken up in April, told in one clause"
+    38th parallel: "the edge between the two zones"

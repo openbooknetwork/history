@@ -1,0 +1,20 @@
+lnglat: [127.739, 34.738]
+name: "The Yeosu and Suncheon rising"
+date: "19–27 October 1948"
+result: "The rising is put down: the government holds all of Yeosu again on 27 October 1948"
+source: https://en.wikipedia.org/wiki/Yeosu%E2%80%93Suncheon_rebellion
+default_language: en
+families:
+  insurgents: { color: "#e07b24", color_dark: "#ffa149" }
+  south-korea: { color: "#6a3fb5", color_dark: "#b79bff" }
+sides:
+  - name: "Rebels of the 14th Regiment and their helpers"
+    color: insurgents
+    commanders: ["Ji Chang-su", "Kim Ji-hoe", "Hong Sun-seok"]
+    strength: "About 1,200 at Yeosu and about 2,000 in the end; 1,000 to 2,000; or about 2,000 to 3,000*"
+    casualties: "821 killed and 2,860 captured by the government's statistics*. The whole rising and its suppression, with townspeople and troops: about 2,000 to 5,000 dead and hurt, or 11,131 by a count of the province*"
+  - name: "Army and police of the Republic of Korea"
+    color: south-korea
+    commanders: ["Song Ho-seong", "Kim Paik-il", "Paik Sun-yup"]
+    strength: "Eleven battalions; five regiments, seven ships and ten aircraft*"
+    casualties: "141 soldiers killed, 263 missing and 391 gone over to the rebels by the government's statistics*"

@@ -1,0 +1,18 @@
+lnglat: [125.47, 38.012]
+name: "The fighting on the Ongjin peninsula"
+date: "May – November 1949"
+result: "In most accounts the north routs the southern defenders of Unpa mountain on 4 August*, and it holds most of the main heights by the end of November*"
+default_language: en
+families:
+  north-korea: { color: "#c0392b", color_dark: "#ff7a6b" }
+  south-korea: { color: "#6a3fb5", color_dark: "#b79bff" }
+sides:
+  - name: "Northern border guards"
+    color: north-korea
+    commanders: []
+    strength: "4,000 to 6,000, or about two battalions, on 4 August*"
+    casualties: "60 dead on 23 June, by the count of the southern troops*"
+  - name: "Southern army"
+    color: south-korea
+    commanders: ["Paik In-yup"]
+    casualties: "Two companies destroyed on 4 August and hundreds left dead*"

@@ -1,0 +1,102 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id. No page of this section has a
+# route: no claim gives the way of a body of men on these days, and the ship to Jeju of 19 October never sailed. The
+# marches of the Yeosu and Suncheon rising belong to its phase pages.
+the-rising-on-jeju:
+  bbox: [126.1, 33.1, 127.0, 33.6]
+  zones: [american-zone-1945]
+  markers:
+    jeju-town:
+      name: Jeju town
+      what: "the chief town of the island, on its north coast; men of the 9th Regiment of the constabulary are sent there in April 1948"
+      basis: sourced
+    hallasan:
+      name: Hallasan
+      what: "the mountain in the middle of the island; beacons burn on the hills around it as the rising begins"
+      basis: sourced
+  unmarked:
+    Ora-ri: "the text only passes through it, for the fire that broke the talks; it lies too near Jeju town for a second icon"
+    the police stations: "no claim names the 12 stations or gives their places"
+the-south-votes:
+  bbox: [124.0, 33.0, 131.0, 43.1]
+  zones: [soviet-zone-1945, american-zone-1945]
+  markers:
+    seoul-1948:
+      name: Seoul
+      what: "the seat of the American military government, and of the United Nations commission"
+      basis: sourced
+    pyongyang-1948:
+      name: Pyongyang
+      what: "the seat of the north, which the commission could not enter; Kim Ku and Kim Kyu-sik went to a conference here in April 1948"
+      basis: sourced
+    jeju-election-1948:
+      name: Jeju
+      what: "the one place where the election failed: two of its three districts, the two in the north of the island"
+      note: "Two of three districts have too few voters, 10 May 1948"
+      basis: sourced
+the-republic-of-korea:
+  bbox: [124.0, 33.0, 131.0, 43.1]
+  zones: [soviet-zone-1945, south-korea-1948]
+  markers:
+    seoul-august-1948:
+      name: Seoul
+      what: "where the Republic of Korea is proclaimed"
+      note: "The Republic of Korea is proclaimed, 15 August 1948"
+      basis: sourced
+  unmarked:
+    38th parallel: "a line of latitude and no place: the edge between the two zones shows it"
+the-state-in-the-north:
+  bbox: [124.0, 33.0, 131.0, 43.1]
+  zones: [north-korea-1948, south-korea-1948]
+  markers:
+    pyongyang-september-1948:
+      name: Pyongyang
+      what: "where the northern state is proclaimed; its capital until there is one government"
+      note: "The northern state is proclaimed, 9 September 1948"
+      basis: sourced
+    seoul-september-1948:
+      name: Seoul
+      what: "the capital of the southern state, and the capital the northern draft constitution names for all Korea"
+      basis: sourced
+  unmarked:
+    38th parallel: "a line of latitude and no place: the edge between the two states shows it"
+the-regiment-at-yeosu:
+  bbox: [126.0, 33.1, 128.3, 35.3]
+  zones: [south-korea-1948]
+  markers:
+    yeosu:
+      name: Yeosu
+      what: "the port from which the battalion is to sail to Jeju"
+      rank: 1
+      basis: sourced
+    camp-of-the-14th-regiment:
+      name: Sinwol-ri
+      what: "the camp of the 14th Regiment, just outside Yeosu, where the mutiny begins"
+      note: "The 14th Regiment mutinies in its camp, 19 October 1948"
+      rank: 2
+      basis: sourced
+    suncheon:
+      name: Suncheon
+      what: "the town north of Yeosu where two companies of the 14th Regiment are posted"
+      note: "Two companies of the 14th Regiment are posted here"
+      basis: sourced
+    jeju-island:
+      name: Jeju
+      what: "the island the battalion is ordered to, against the rising there"
+      note: "The battalion is ordered here against the rising"
+      basis: sourced
+  unmarked:
+    Gwangju: "named only as the town where the 4th Regiment was formed, from which the 14th was built"
+the-burned-villages:
+  bbox: [126.1, 33.1, 127.0, 33.6]
+  zones: [jeju-uplands-1948, south-korea-1948]
+  markers:
+    jeju-town-1949:
+      name: Jeju town
+      what: "the chief town of the island, on the coast, outside the line of the order"
+      basis: sourced
+    hallasan-1949:
+      name: Hallasan
+      what: "the mountain where people hide through the winter"
+      basis: sourced
+  unmarked:
+    Yeosu: "named only as the rising after which the campaign on Jeju turned; it lies on the mainland, outside the frame"

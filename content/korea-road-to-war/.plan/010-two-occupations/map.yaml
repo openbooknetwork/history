@@ -1,0 +1,96 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+the-soviet-army-comes:
+  bbox: [124.2, 37.7, 131.0, 43.0]
+  zones: [japanese-korea-1910]
+  routes:
+    - id: soviet-army-1945-chongjin
+      family: soviet
+      stations: [Kyonghung, Unggi, Najin, Chongjin]
+      passage: "Glantz, August Storm, the 25th Army, pages 135 to 136: the bridgehead at Kyonghung, then the 393d Rifle Division to Unggi, Najin and Chongjin"
+      basis: reconstruction
+      why: "Glantz gives the bridgehead over the Tumen at Kyonghung to advanced units of the 108th and 113th Fortified Regions, and has the 393d Rifle Division go through the lines of the 113th to Unggi, on to Najin and then to Chongjin (010.3 to 010.6). That the way by land starts at the bridgehead, and the road between the towns, are inferred. The landing from the sea at Chongjin has no route: no claim gives the port it sailed from."
+  markers:
+    kyonghung: { name: Kyonghung, what: "where the first Soviet troops hold a bridgehead over the Tumen river, in the soviet colour", note: "Soviet troops cross the Tumen river, 9 August 1945", basis: sourced, why: "010.3, from Glantz, who puts it on the Tumen north of Lake Khasan: the old town on the river. That the first day of the attack is 9 August is in 010.2." }
+    unggi: { name: Unggi, what: "the first port the Soviet army takes, in the soviet colour", note: "The first port taken, August 1945", basis: sourced, why: "010.4. The day differs between the sources, so the note gives the month." }
+    najin: { name: Najin, what: "the second port the Soviet army takes, in the soviet colour", note: "The Soviet army takes the port, August 1945", basis: sourced, why: "010.5. The day differs between the sources." }
+    chongjin: { name: Chongjin, what: "the port taken from the sea and by land after a hard fight, in the soviet colour", note: "Taken from the sea and by land, August 1945", basis: sourced, why: "010.6. The day differs between the sources." }
+  unmarked:
+    Tumen river: "the river the troops cross: Kyonghung marks the place of the crossing"
+    Manchuria: "the Soviet attack there is told in a clause, and most of it lies outside the frame"
+
+a-line-at-the-38th-parallel:
+  bbox: [124.2, 33.1, 131.0, 43.0]
+  zones: [soviet-zone-1945, american-zone-1945]
+  markers:
+    seoul: { name: Seoul, what: "the capital, south of the line, in the usa colour; a label with no note, since pages of other days share it", basis: sourced, why: "010.11" }
+    pyongyang: { name: Pyongyang, what: "the city of the north, in the soviet colour; a label with no note, since pages of other days share it", basis: sourced, why: "010.7 and 010.10: north of the parallel" }
+    kaesong: { name: Kaesong, what: "the town just south of the line, in the usa colour", note: "Just south of the line, in the American zone", basis: sourced, why: "010.16" }
+    ongjin: { name: Ongjin peninsula, what: "the peninsula the line cuts off, in the usa colour", note: "Cut off by land from the rest of the south", basis: sourced, why: "010.15. The marker stands on the peninsula, south of the parallel." }
+  unmarked:
+    38th parallel: "a line of latitude and no place: it is the edge between the two zones"
+    Potsdam: "outside the frame, and named in one clause"
+    Washington: "outside the frame: the officers who propose the line work there"
+
+the-americans-land-at-inchon:
+  bbox: [126.1, 37.2, 127.5, 38.15]
+  zones: [soviet-zone-1945, american-zone-1945]
+  routes:
+    - id: us-7th-division-1945-seoul
+      family: usa
+      stations: [Inchon, Seoul]
+      passage: "Sawyer, Military Advisors in Korea, chapter I, the opening paragraph"
+      basis: sourced
+      why: "Sawyer has the division land at Inchon on 8 September and parts of it move on to Seoul the next day (010.19, 010.50)."
+  markers:
+    inchon: { name: Inchon, what: "the port where the US 7th Infantry Division lands, in the usa colour", note: "The 7th Infantry Division lands, 8 September 1945", basis: sourced, why: "010.19" }
+    seoul-surrender-1945: { name: Seoul, what: "the capital, where the congress of 6 September meets and General Hodge takes the surrender, in the usa colour", note: "The Japanese in the south surrender, 9 September 1945", basis: sourced, why: "010.18 for the congress, 010.20 for the surrender. An id of its own, since the marker seoul has no note." }
+  unmarked:
+    Pyongyang: "the city in the north that the Soviet army has come to, told in one clause; it lies outside the frame"
+    Kaesong: "the Soviet troops leave it on 8 September: one clause of the text, and no part of the landing"
+    38th parallel: "a line of latitude and no place: it is the edge between the two zones"
+
+a-trusteeship-for-korea:
+  bbox: [124.2, 33.1, 131.0, 43.0]
+  zones: [soviet-zone-1945, american-zone-1945]
+  markers:
+    seoul: { name: Seoul, what: "the seat of the American command in the south, in the usa colour; a label with no note, since pages of other days share it", basis: sourced, why: "010.20 and 010.22" }
+    pyongyang: { name: Pyongyang, what: "the chief city of the Soviet zone, in the soviet colour; a label with no note, since pages of other days share it", basis: sourced, why: "010.7 and 010.49" }
+  unmarked:
+    Moscow: "far outside the frame: the page is about what the agreement there means for the two zones of Korea"
+
+a-government-in-pyongyang:
+  bbox: [124.4, 36.8, 129.0, 39.9]
+  zones: [soviet-zone-1945, american-zone-1945]
+  markers:
+    pyongyang-committee-1946: { name: Pyongyang, what: "where the provisional committee of the north is founded, in the soviet colour", note: "A committee to govern the north, 8 February 1946", basis: sourced, why: "010.30. An id of its own, since the marker pyongyang has no note." }
+    seoul: { name: Seoul, what: "the seat of the American military government, in the usa colour; a label with no note, since pages of other days share it", basis: sourced, why: "010.20 and 010.22" }
+  unmarked:
+    38th parallel: "a line of latitude and no place: it is the edge between the two zones. No claim gives the places of the roadblocks."
+
+the-risings-of-october:
+  bbox: [126.0, 34.3, 129.7, 36.9]
+  zones: [soviet-zone-1945, american-zone-1945]
+  markers:
+    daegu: { name: Daegu, what: "the city where the police fire on 1 October and the crowds rise on 2 October, in the insurgents colour", note: "Police fire on 1 October 1946, and crowds rise the next day", basis: sourced, why: "010.35 to 010.37", rank: 2 }
+    seongju: { name: Seongju, what: "one of the first places of North Gyeongsang to rise, in the insurgents colour", note: "Crowds rise in early October 1946", basis: sourced, why: "010.38, which has the risings of the province begin on 3 October" }
+    yeongcheon: { name: Yeongcheon, what: "one of the first places of North Gyeongsang to rise, in the insurgents colour", note: "Crowds rise in early October 1946", basis: sourced, why: "010.38, which has the risings of the province begin on 3 October" }
+    tongyeong: { name: Tongyeong, what: "where the risings of South Gyeongsang begin, in the insurgents colour", note: "The first rising in South Gyeongsang, October 1946", basis: sourced, why: "010.39" }
+    jinju: { name: Jinju, what: "a town of South Gyeongsang that rises, in the insurgents colour", note: "Crowds rise in October 1946", basis: sourced, why: "010.39" }
+    masan: { name: Masan, what: "a town of South Gyeongsang that rises, in the insurgents colour", note: "Crowds rise in October 1946", basis: sourced, why: "010.39. The days in the Wikipedia article do not fit each other, so the note gives the month." }
+  unmarked:
+    Chilgok: "named beside Seongju and Yeongcheon, which stand for the risings of the province"
+    North Gyeongsang: "a province: three markers stand in it"
+    South Gyeongsang: "a province: three markers stand in it"
+    South Jeolla: "a province: the claims name no town of the risings there"
+    North Jeolla: "a province: the claims name no town of the risings there"
+    Jeju: "the one part of the south the risings do not reach, named in one clause"
+
+one-election-for-all-korea:
+  bbox: [124.2, 33.1, 131.0, 43.0]
+  zones: [soviet-zone-1945, american-zone-1945]
+  markers:
+    seoul-un-commission-1948: { name: Seoul, what: "where the United Nations commission first meets, in the usa colour", note: "The United Nations commission meets, 12 January 1948", basis: sourced, why: "010.48. An id of its own, since the marker seoul has no note and seoul-1948 is of section 020." }
+    pyongyang-un-commission-1948: { name: Pyongyang, what: "where the Soviet command does not accept the letter of the United Nations commission, in the soviet colour", note: "The Soviet command refuses its letter, January 1948", basis: sourced, why: "010.49. An id of its own, since the marker pyongyang has no note and pyongyang-1948 is of section 020." }
+  unmarked:
+    38th parallel: "a line of latitude and no place: it is the edge between the two zones"
+    Moscow: "named only in the Moscow agreement, and far outside the frame"

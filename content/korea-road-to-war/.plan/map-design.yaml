@@ -1,0 +1,199 @@
+# west, south, east, north: from Moscow to the Aleutians, and south to the Philippines
+extent: [30, 4, 180, 62]
+land: ["North Korea", "South Korea"]
+countries: ["Afghanistan", "Akrotiri", "Armenia", "Azerbaijan", "Bahrain", "Bangladesh", "Belarus", "Bhutan", "Brunei", "Cambodia", "China", "Cyprus", "Cyprus U.N. Buffer Zone", "Dem. Rep. Congo", "Dhekelia", "Djibouti", "Egypt", "Eritrea", "Ethiopia", "Finland", "Georgia", "Guam", "Hong Kong", "India", "Indonesia", "Iran", "Iraq", "Israel", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kuwait", "Kyrgyzstan", "Laos", "Lebanon", "Macao", "Malaysia", "Maldives", "Marshall Is.", "Micronesia", "Moldova", "Mongolia", "Myanmar", "N. Cyprus", "N. Mariana Is.", "Nepal", "North Korea", "Oman", "Pakistan", "Palau", "Palestine", "Philippines", "Qatar", "Russia", "S. Sudan", "Saudi Arabia", "Scarborough Reef", "Siachen Glacier", "Somalia", "Somaliland", "South Korea", "Spratly Is.", "Sri Lanka", "Sudan", "Syria", "Taiwan", "Tajikistan", "Thailand", "Turkey", "Turkmenistan", "U.S. Minor Outlying Is.", "Uganda", "Ukraine", "United Arab Emirates", "United States of America", "Uzbekistan", "Vietnam", "Yemen"]
+max_zoom: 16
+families:
+  - id: burned-uplands
+    state: "The uplands of Jeju, more than five kilometres from the coast, where the government forces burned the villages from 1948 to 1949. Land laid waste, and no side of a battle."
+    priority: 0
+    color: "#4a4a4a"
+    color_dark: "#c9c9c9"
+    pattern: cross
+    aliases: ["uplands", "jeju-uplands"]
+    sections: ["020"]
+  - id: insurgents
+    state: "Those who rose in the south: the crowds of October 1946, the armed bands of Jeju, the 14th Regiment and its helpers at Yeosu and Suncheon, and the guerrillas of the mountains in 1949."
+    priority: 1
+    color: "#e07b24"
+    color_dark: "#ffa149"
+    aliases: ["rebels", "guerrillas", "14th-regiment", "jeju-insurgents"]
+    sections: ["010", "020", "030"]
+  - id: south-korea
+    state: "The Republic of Korea, from 15 August 1948, with its army and police, and the constabulary and police of the south before that day."
+    priority: 2
+    color: "#6a3fb5"
+    color_dark: "#b79bff"
+    aliases: ["republic-of-korea", "south-korean", "rok", "constabulary"]
+    sections: ["020", "030"]
+  - id: usa
+    state: "The United States: its army in Korea and the American zone south of the 38th parallel from 1945 to 1948, and its advisers after that."
+    priority: 3
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "united-states", "american-zone"]
+    sections: ["010", "020", "030"]
+  - id: north-korea
+    state: "The Democratic People's Republic of Korea, from 9 September 1948, and the Korean People's Army, from February 1948."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ff7a6b"
+    aliases: ["north-korean", "dprk", "korean-peoples-army"]
+    sections: ["020", "030"]
+  - id: soviet
+    state: "The Soviet Union: its army in Korea and the Soviet zone north of the 38th parallel from 1945 to 1948."
+    priority: 5
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["soviet-union", "soviet-army", "soviet-zone"]
+    sections: ["010", "020", "030"]
+  - id: japan
+    state: "Japan, which ruled Korea as a colony from 1910 until August 1945, and its army there."
+    priority: 6
+    color: "#b03a7a"
+    color_dark: "#e07ab0"
+    aliases: ["japanese"]
+    sections: ["010"]
+  - id: china
+    state: "China: the Chinese Communist army with its Korean divisions, and the People's Republic of China from October 1949. A family of routes and markers, with no zone."
+    priority: 7
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    pattern: dots
+    aliases: ["chinese", "chinese-communists"]
+    sections: ["030"]
+zones:
+  # ---- Korea as a colony, then the two occupation zones
+  - id: japanese-korea-1910
+    family: japan
+    land: "All Korea, north and south of the 38th parallel, with Jeju and the other islands, up to the Tumen river in the north-east."
+    years: "1910 to August 1945"
+    stands: [{ from: "1910", to: "1945-08-09" }]
+    basis: "Japan annexed Korea in 1910 and it was a part of the Japanese Empire. The zone ends on 9 August 1945 and shows the land as the Soviet attack opens that day: the bridgehead the Soviet army took at Kyonghung in the course of the day is not cut out. From 10 August no zone of Japan is drawn, since the Soviet army took the ports from then on and the sources differ on the days: Unggi on 11 or 12 August, and Najin on 12 to 13 or on 14 August. The fight for Chongjin ran on past the 14th: from 13 to 16 August in Lebedev, while Glantz has the two Soviet divisions meet in the city on 16 August and on a later page has it fall on 19 August. The northern border is that of Korea today: an inference, as no claim gives its course."
+    claims: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6"]
+    reconstruction: true
+    sections: ["010"]
+    pages: { "010": ["the-soviet-army-comes"] }
+  - id: soviet-zone-1945
+    family: soviet
+    land: "Korea north of the 38th parallel, up to the Tumen river in the north-east, with Pyongyang, Unggi, Najin and Chongjin. In the east it takes in land that is in South Korea today."
+    years: "August 1945 to September 1948"
+    stands: [{ from: "1945-08-15", to: "1948-09-08" }]
+    basis: "The order for the surrender gives the edge, the 38th parallel, a line of latitude. The zone starts with the day of Truman's approval, 15 August 1945 in Schnabel and Appleman; the Wikipedia article on the order gives 17 August. Until early September it shows the land the order gives to the Soviet army, and not the land that army held: it reached Pyongyang on 22 or 24 August, and the parallel on 26 August, by the end of August or at the beginning of September, as the sources differ. The zone ends on the day before the northern state was proclaimed. The northern border is that of Korea today, which is inferred."
+    claims: ["010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.14", "010.33", "020.42", "020.50"]
+    reconstruction: true
+    sections: ["010", "020"]
+    pages:
+      "010": ["a-line-at-the-38th-parallel", "the-americans-land-at-inchon", "a-trusteeship-for-korea", "a-government-in-pyongyang", "the-risings-of-october", "one-election-for-all-korea"]
+  - id: american-zone-1945
+    family: usa
+    land: "Korea south of the 38th parallel, with Seoul, Inchon, Kaesong, the Ongjin peninsula, Jeju and the other islands of the south."
+    years: "August 1945 to August 1948"
+    stands: [{ from: "1945-08-15", to: "1948-08-14" }]
+    basis: "The order for the surrender gives the edge, the 38th parallel, a line of latitude. The zone starts with the day of Truman's approval, 15 August 1945 in Schnabel and Appleman; the Wikipedia article on the order gives 17 August. Until 8 September it shows the land the order gives to the American army, and not land that army held: the first troops landed at Inchon on 8 September, Soviet troops were in Kaesong until that day, and the Japanese in the south surrendered in Seoul on 9 September. The American military government ended on 15 August 1948. That Jeju and the other islands belong to the zone is inferred from their place south of the parallel, and from the vote on Jeju in May 1948."
+    claims: ["010.9", "010.10", "010.11", "010.14", "010.15", "010.16", "010.19", "010.20", "010.22", "020.30", "020.38"]
+    reconstruction: true
+    sections: ["010", "020"]
+    pages:
+      "010": ["a-line-at-the-38th-parallel", "the-americans-land-at-inchon", "a-trusteeship-for-korea", "a-government-in-pyongyang", "the-risings-of-october", "one-election-for-all-korea"]
+  # ---- the two states
+  - id: south-korea-1948
+    family: south-korea
+    land: "Korea south of the 38th parallel, the former American zone, with Seoul, Inchon, most of Kaesong, the Ongjin peninsula, Jeju and the other islands of the south."
+    years: "August 1948 to October 1949"
+    stands:
+      - { from: "1948-08-15", to: "1949-06-22" }
+      - { from: "1949-08-05", to: "1949-08-07" }
+      - { from: "1949-10-15", to: "1949-10-16" }
+    basis: "The Republic of Korea held Korea south of the 38th parallel and no land north of it from 15 August 1948. The insurgents' land around Yeosu and Suncheon lies over this zone on 21, 22 and 24 October 1948; on 20, 23 and 25 to 27 October no page opens, so what the rebels held on those days is told by the battle and not drawn. They took Yeosu in the night to 20 October and Suncheon that afternoon; Beolgyo was retaken on 25 October, the police were back in Gurye on 27 October, and the government held all of Yeosu again on 27 October. Three hills below Songak mountain at Kaesong were lost to the north on 4 May 1949, by a South Korean book on the war in Gyeonggi, and the south had its positions on the heights back within a week, by the Encyclopedia of Korean Culture. The loss is not drawn: the zone shows the land as the fight at Kaesong opens on 3 May, no claim gives the day the hills were won back or how much ground they are, and so they stay in this zone, which is inferred. On the Ongjin peninsula the day the fighting of 1949 began differs: 4 May in Cumings, 21 May in two South Korean works, and 28 May in the American embassy's report, after a northern force of about a battalion came south of the parallel. The southern command had won back most of the lost ground by 10 June, except Durak-san, by the South Korean book. The lost ground is not drawn: no claim gives its extent, or who held Durak-san on 28 May, when the page last-americans-sail opens, and no page opens on 10 June. So the whole peninsula stays in this zone, which is inferred. Unpa mountain, north of the parallel, is not in this zone. This zone stands on the days when the mountain was the north's: until the south took it on 23 June 1949; from 5 August, after the northern attack of 4 August, until the south struck back on 8 August; and from 15 October, after the northern attack of 14 October, until the south took it back on 17 October. On the days between, the zone south-korea-1949-06-23 stands, and from the end of November 1949 the zone south-korea-1949-11-30: their basis gives the sources and their differences. The islands are inferred from their place south of the parallel."
+    claims: ["020.34", "020.38", "020.39", "020.66", "020.69", "020.72", "020.74", "020.88", "020.95", "030.1", "030.5", "030.6", "030.39", "030.40", "030.41", "030.42", "030.44", "030.67", "030.68", "030.69", "030.71"]
+    reconstruction: true
+    sections: ["020", "030"]
+    pages: { "030": ["heights-at-kaesong", "last-americans-sail"] }
+  - id: south-korea-1949-06-23
+    family: south-korea
+    land: "Korea south of the 38th parallel, as in south-korea-1948, and with it Unpa mountain, a small salient just north of the parallel at Ongjin."
+    years: "June to November 1949"
+    stands:
+      - { from: "1949-06-23", to: "1949-08-04" }
+      - { from: "1949-08-08", to: "1949-10-14" }
+      - { from: "1949-10-17", to: "1949-11-29" }
+    basis: "The days when the south held Unpa mountain. The south took it on 23 June 1949, by the report of the Yonhap Sinmun, which is the south's alone; a South Korean study has it taken in the fighting that turned by about the end of June, and gives no day. The troops went on towards Chwiya and were back on the mountain on 25 June, when the north struck back: that they kept it then is inferred, since Cumings has southern troops hold it when the northern attack came before dawn on 4 August. The accounts of 4 August differ. A South Korean book on the war in Gyeonggi has the north take the mountain. Cumings has the southern defenders routed, and does not say who held it afterwards. The Wikipedia article on the war has two southern regiments beat off attacks at Kuksa-bong and the northern troops routed. The zone follows the book. The book has the south strike back on 8 August and win back its old positions: it does not name the mountain there, and that the mountain was among them is inferred from the north's new attack on it in October. By the book the north overran it on 14 October, the south took it back on 17 October, and the north held it by the end of November. The study has one fight there from October on, opened by the south, and the official North Korean history has a southern attack in October beaten off: the zone follows the book, which alone gives days. A day on which the north attacks shows the land as that day opens, so 4 August and 14 October are in this zone. No claim gives the day of the loss in November: the 29th as the last day is inferred. The report calls the northern pillboxes south of the 38th parallel, and Cumings has the mountain a salient above it: the zone follows Cumings. No claim gives the size of the salient: a small height with its slopes is inferred. Two things of these days are not drawn. At Kaesong the book has the north take Hill 292 on 20 July, the southern 11th Regiment take Songak mountain and Hill 292 on 25 July, a northern counterattack drive it off two days later, and the fighting go to and fro until early August. No page opens between 20 July and 3 August. The book does not say who held the heights after that: that Hill 292 was the south's again on 4 August is inferred, since the American army's official history has the northern units of July thrown back, and the book has the north seize the hill by the end of November; that Songak mountain was the north's is inferred from Appleman, who has the north seize and fortify it long before June 1950. At Ongjin, Durak-san was still lost on 10 June, and no claim gives the day it was won back: it stays in this zone, which is inferred, since the fight there closed in early July with the upper hand in the south's favour. Kuksa-bong, which the book puts north of the parallel, was fought over in May and August, and no claim says from when the south held it: it is left to the north, which is inferred."
+    claims: ["020.39", "030.1", "030.5", "030.39", "030.40", "030.41", "030.42", "030.43", "030.44", "030.47", "030.67", "030.68", "030.69", "030.70", "030.71", "030.72"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["divisions-from-manchuria", "war-in-the-mountains", "unpa-mountain"] }
+  - id: south-korea-1949-11-30
+    family: south-korea
+    land: "Korea south of the 38th parallel, with Seoul, Inchon, most of Kaesong, the Ongjin peninsula, Jeju and the other islands of the south. Hill 292, a small height below Songak mountain at Kaesong, is left out, and so is Unpa mountain."
+    years: "November 1949 to June 1950"
+    stands: [{ from: "1949-11-30" }]
+    basis: "By the end of November 1949 the north held most of the main heights of Ongjin and Kaesong, among them Unpa mountain, Kuksa-bong and Hill 292, and this lasted without great change until the war, by a South Korean book on the war in Gyeonggi. The American army's official history says against this that the south pushed the northern troops back in every case: the zone follows the book, which alone names the heights. It gives no day for any one height, and 30 November is inferred. Unpa mountain and Kuksa-bong are north of the parallel in the book, so only Hill 292 is cut out of the south. That the hill lies south of the parallel is inferred: the Encyclopedia of Korean Culture has the south dig in there below the northern positions on Songak mountain, and the parallel ran almost along the crest of that mountain. The book does not name the other heights the north held, so none is drawn. No claim gives the size of the ground at Hill 292: a small height with its slopes is inferred. In the early summer of 1950 the southern 17th Regiment stood on the Ongjin peninsula, and four divisions along the parallel. The islands are inferred from their place south of the parallel."
+    claims: ["020.39", "030.1", "030.5", "030.39", "030.64", "030.69", "030.72"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["stalin-is-ready", "march-to-the-parallel"] }
+  - id: north-korea-1948
+    family: north-korea
+    land: "Korea north of the 38th parallel, the former Soviet zone, up to the Tumen river in the north-east, with Pyongyang, Sinuiju, Wonsan and Songak mountain. In the east it takes in land that is in South Korea today."
+    years: "September 1948 to November 1949"
+    stands: [{ from: "1948-09-09", to: "1949-11-29" }]
+    basis: "The northern zone, Korea north of the 38th parallel, became the area of the Democratic People's Republic when it was proclaimed on 9 September 1948. The parallel ran almost along the crest of Songak mountain, which the northern army held in May 1949. Unpa mountain, north of the parallel, was in southern hands from 23 June to 4 August 1949, from 8 August to 14 October, and from 17 October to about the end of November, by a southern newspaper report and a South Korean book, where the accounts of the fights differ: on those days the zone south-korea-1949-06-23 lies over this one, and its basis says what is inferred. On the other days the mountain is the north's. The three hills below Songak mountain that the north took on 4 May 1949 are not drawn as its own, since the south had them back within a week and no claim gives the day they were won back. In July 1949 the heights changed hands again, by the South Korean book: the north took Hill 292 on 20 July, the south took Songak mountain and Hill 292 on 25 July, and was driven off two days later, and the fighting went to and fro until early August. This is not drawn, since no page opens between 20 July and 3 August; that Songak mountain was the north's after that, and Hill 292 the south's, is inferred, as the basis of south-korea-1949-06-23 says. The ground south of the parallel at Ongjin that northern troops took from May 1949 is not drawn, since no claim gives its extent: the south had most of it back by 10 June, except Durak-san, and no claim gives the day that height was lost or won back. Kuksa-bong, north of the parallel, stays in this zone, though it was fought over in May and August: no claim says from when the south held it. The northern border is that of Korea today, which is inferred."
+    claims: ["020.42", "020.50", "030.1", "030.5", "030.6", "030.26", "030.40", "030.41", "030.42", "030.44", "030.58", "030.67", "030.68", "030.69", "030.70", "030.71", "030.72"]
+    reconstruction: true
+    sections: ["020", "030"]
+    pages: { "030": ["heights-at-kaesong", "last-americans-sail", "divisions-from-manchuria", "war-in-the-mountains", "unpa-mountain"] }
+  - id: north-korea-1949-11-30
+    family: north-korea
+    land: "Korea north of the 38th parallel, as in north-korea-1948, with Pyongyang, Sinuiju, Wonsan, Songak mountain, Unpa mountain and Kuksa-bong; and with it Hill 292, a small height just south of the parallel at Kaesong."
+    years: "November 1949 to June 1950"
+    stands: [{ from: "1949-11-30" }]
+    basis: "By the end of November 1949 the north held most of the main heights of Ongjin and Kaesong, among them Unpa mountain, Kuksa-bong and Hill 292, and this lasted without great change until the war, by a South Korean book on the war in Gyeonggi. The American army's official history says against this that the south pushed the northern troops back in every case: the zone follows the book, which alone names the heights. It gives no day for any one height, and 30 November is inferred. The book puts Unpa mountain and Kuksa-bong north of the parallel. That Hill 292 lies south of it is inferred, as the basis of south-korea-1949-11-30 says, and so is the size of the ground there. The book does not name the other heights the north held, so none is drawn. Appleman has the north seize and fortify Songak mountain long before June 1950. The northern border is that of Korea today, which is inferred."
+    claims: ["020.42", "020.50", "030.1", "030.5", "030.26", "030.58", "030.69", "030.72"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["stalin-is-ready", "march-to-the-parallel"] }
+  # ---- the rising of Yeosu and Suncheon, over the south
+  - id: insurgents-1948-10-21
+    family: insurgents
+    land: "The counties of Yeosu, Suncheon, Boseong with Beolgyo, and Gwangyang whole; and parts of Gurye, Gokseong, Hadong and Namwon. The town of Namwon and the county of Goheung are left out."
+    years: "21 October 1948"
+    stands: [{ from: "1948-10-21", to: "1948-10-21" }]
+    basis: "Lim gives the rebels' land by counties at noon on 21 October: four whole and parts of four more. The National Institute of Korean History has Gwangyang and Gokseong taken on 22 October only: Lim's day is taken for both, and Park and Paik have Gwangyang on the 21st too. Goheung is left out, since the one source that names it has it taken on 22 October. In Namwon the sources differ, up to the town itself: a part of the county without the town is drawn, after Lim. The battalion that stopped the main force at Hakgu-ri, north of Suncheon, stood inside this land and is left to the battle. No source draws a line, and how far the parts of counties reach is inferred."
+    claims: ["020.66", "020.69", "020.71", "020.72", "020.73", "020.74", "020.75", "020.76"]
+    reconstruction: true
+    sections: ["020"]
+  - id: insurgents-1948-10-22
+    family: insurgents
+    land: "The land of insurgents-1948-10-21 with Goheung added: the counties of Yeosu, Suncheon, Boseong with Beolgyo, and Gwangyang whole; Goheung; and parts of Gurye, Gokseong, Hadong and Namwon. The town of Namwon is left out."
+    years: "22 October 1948"
+    stands: [{ from: "1948-10-22", to: "1948-10-22" }]
+    basis: "The rebels' land at its widest. It is the land Lim gives by counties for noon on 21 October, with Goheung, which the National Institute of Korean History has taken on 22 October. That the rebels still held on the 22nd what Lim gives them on the 21st is inferred: the first towns retaken are Suncheon, on 22 October in Sawyer and on 23 October in three other works, and Boseong on 24 October. Suncheon is kept to the end of the 22nd. In Namwon a part of the county without the town is drawn, after Lim, where the sources differ. No source draws a line, and how far the parts of counties, and the land round Goheung, reach is inferred."
+    claims: ["020.66", "020.69", "020.72", "020.73", "020.74", "020.75", "020.76", "020.86", "020.88"]
+    reconstruction: true
+    sections: ["020"]
+  - id: insurgents-1948-10-24
+    family: insurgents
+    land: "The county of Yeosu; the town of Beolgyo with the ground round it; Goheung; and parts of Gurye, Gokseong, Hadong and Namwon, without the town of Namwon. Suncheon, Gwangyang and the town of Boseong are left out."
+    years: "24 October 1948"
+    stands: [{ from: "1948-10-24", to: "1948-10-24" }]
+    basis: "What is left to the rebels after the government has retaken Suncheon, on 22 or 23 October, and entered Boseong and Gwangyang on 24 October. Lim has the police back in Gwangyang only on 26 October: the earlier day, Sawyer's, is taken. Beolgyo fell on 25 October, the police were back in Gurye on 27 October, and Yeosu was held again on 27 October. No claim gives the day Goheung, Gokseong, Hadong and Namwon were given up, but only that every town was retaken in about a week: that the rebels still held their parts of them on the 24th is inferred. No source draws a line."
+    claims: ["020.65", "020.72", "020.74", "020.75", "020.86", "020.88", "020.90", "020.95"]
+    reconstruction: true
+    sections: ["020"]
+  # ---- Jeju
+  - id: jeju-uplands-1948
+    family: burned-uplands
+    land: "The inside of the island of Jeju, all the land more than five kilometres from the coast, with Hallasan in the middle."
+    years: "November 1948 to February 1949"
+    stands: [{ from: "1948-11", to: "1949-02" }]
+    basis: "The order of 17 October 1948 gives the line: whoever was found more than five kilometres in from the coast would be shot. The Encyclopedia of Korean Culture has the upland villages burned from the middle of November 1948 until February 1949, and the National Institute of Korean History has the operation begin on 17 October: the zone starts between the two, with the month of November. That the burned villages lay in the land behind the line of the order is inferred, and the zone does not say that all of it burned."
+    claims: ["020.107", "020.108", "020.109", "020.112"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["the-burned-villages"] }
+notes: "The box is wide for three pages of 030: stalin-is-ready marks Moscow and the American defence line from the Aleutians to the Philippines, and march-to-the-parallel marks Moscow and Beijing. A box cannot cross the 180th meridian, so the line starts at the western Aleutians. Every other page frames Korea or a part of it. The zones cover Korea alone. The Soviet Union, China with Manchuria, and Japan itself are left bare on purpose: no page turns on their borders and no claim gives them. The 38th parallel is a line of latitude, and not the border between the two Koreas of today, which the map engine draws from its own countries. Korea has one pair of zones at a time: the two occupation zones, then the two states. The southern state starts on 15 August and the northern on 9 September 1948, so the page the-republic-of-korea shows south-korea-1948 beside soviet-zone-1945. In 030 the southern state has three shapes, along the parallel, with Unpa mountain, and from the end of November 1949 without Hill 292 at Kaesong, which the northern state then has; each page takes the ones of the day it opens: last-americans-sail opens on 28 May 1949, before the mountain was taken on 23 June, and war-in-the-mountains opens in July, when the south held it, and stalin-is-ready and march-to-the-parallel have the last pair. The insurgents and the burned uplands lie over the southern state. Only 21, 22 and 24 October 1948 have a zone of the insurgents, one for each day, for the phases that open or end on those days: Goheung joins on the 22nd; the page the-regiment-at-yeosu, on 19 October, has none, since the rebels held no town yet. The risings of October 1946, the bands of Jeju in April 1948 and the guerrillas of 1949 have no zone, as no claim says what land they held: markers and routes in the family insurgents show them. The People's Republic of Korea of September 1945 never governed a land the claims name, so it has no family. Before 15 August 1948 the constabulary and police of the south fight under the family south-korea, and the land is the American zone's. Soviet, Japan, China and the United States keep the colours they have in ww1-peace-1918-1923, singapore and american-revolutionary-war. No tally: the story counts nothing page by page. No folder of content/shared/zones covers Korea."
+read:
+  "010": "3aa87d9637811ba6bb8b5f3671034c91c4396ce1a41bf2972b53ff3b17dc77da"
+  "020": "6215ae04d713997cb7cab71f9a420e67d3d8886aea9601f099be56247dd7ac03"
+  "030": "a0bfef8820ccc5bd5aef76f1547532dd6a908b102deeb6637a6bb384d94755a5"

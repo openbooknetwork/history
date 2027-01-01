@@ -2899,6 +2899,9 @@ def test_a_holder_is_a_family_with_a_zone_on_the_page(tmp_path):
     assert held(made(tmp_path, "lacks", change)) == [line]
     patches = with_file(".plan/zone-patches.yaml", {"tannenberg": {"zones": ["russia-1914"]}})
     assert held(made(tmp_path, "added", change, patches)) == []
+    # a zone the design does not have is M2's line, and no family is refused for it
+    unknown = put(MAP_020, "tannenberg", "zones", ["germany-1914", "rusia-1914"])
+    assert held(made(tmp_path, "unknown", both(holders(tannenberg="russia"), unknown))) == []
     # the colour of an ally, or an alias of a family, is no holder
     assert len(held(made(tmp_path, "ally", holders(tannenberg="britain")))) == 1
 

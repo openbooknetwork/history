@@ -17,3 +17,8 @@
   Where the research cannot carry a phase, the battle keeps fewer.
 - step final-brief: done, 2027-01-01. The brief agreed at 44 pages, `rules.md` written, the brief cut into five slices.
 - session outline-20270101T193403-d5a82a34: ended
+- 2027-01-01 cloud ruling: the page lists agreed as they stand, 33 pages and 11 phase pages, 44 in all — each section
+  has the brief's count (13, 7, 7, 7, 10) and its pages in the brief's order, and the editor's review left no failure.
+- session pre-plan-20270101T193504-6b7aa442: ended
+- step pre-plans: done, 2027-01-01. Five page lists, 33 pages and 11 phase pages. Cost so far $12.81.
+- step pre-plan-check: done, 2027-01-01. The editor's review left no failure and the page lists are agreed. Cost so far $12.81.

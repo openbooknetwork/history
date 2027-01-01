@@ -71,3 +71,12 @@
   `plan`: claim 040.76 in `research/040.yaml` lists `pork-chop-in-july` alone under `pages`, and now serves
   `pork-chop-the-ride-down` too.
 - session outline-20270101T220956-bc2528fa: ended
+- 2027-01-01 cloud ruling: the page lists agreed again as they stand, 33 pages and 11 phase pages, 44 in all — each
+  section has the brief's count (13, 7, 7, 7, 10), and the editor's review left no failure. Changed since the last
+  agreement: `pork-chop-in-july` no longer tells the end on Arrowhead, and "Northeast of Panmunjom" is written alike on
+  `vegas-reno-carson` and `berlin-outposts`. Left for `plan`: `pork-chop-the-ride-down` does not yet tell, in its line,
+  that the Chinese pull back from Arrowhead on 11 July.
+- Left for `plan`: `040-last-summer/text.yaml`, the account of `pork-chop-in-july`, still tells that the Chinese pull back
+  from Arrowhead on 11 July. That half of the line goes to `pork-chop-the-ride-down`, as `rules.md` says.
+- session pre-plan-20270101T221045-0070bccb: ended
+- step pre-plan-check: done again, 2027-01-01. The page lists follow the split line on Arrowhead. Cost so far $135.13.

@@ -1,0 +1,87 @@
+# battles.yaml of section 010: the battle agents and the fact checker read it.
+- id: korea-strait-1950
+  page: the-ship-off-busan
+  phases: false
+  name: "Battle of the Korea Strait"
+  date: "25 – 26 June 1950"
+  site: "the Korea Strait off Busan"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Choi Yong-nam"]
+      strength: "The patrol ship Baekdusan, joined by the sweeper YMS-518 (Encyclopedia of Korean Culture)"
+      strength_claims: ["010.11", "010.13"]
+      casualties: "2 killed on the Baekdusan (Boose)"
+      casualties_claims: ["010.14"]
+      casualties_cover: ["Baekdusan"]
+      casualties_missing:
+        YMS-518: "No file read says whether she had any losses. One account alone has her in the fight."
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "An armed transport with about 600 men on board, as the Baekdusan reported (Encyclopedia of Korean Culture)"
+      strength_claims: ["010.7"]
+      casualties: "The transport sunk (Field)"
+      casualties_claims: ["010.13"]
+      casualties_missing:
+        North Korean transport: "No source counts the dead. Field writes that the 600 drowned, which takes up the number the Baekdusan reported (010.17)."
+  outcome: "South Korean victory"
+- id: kimpo-air-1950
+  page: first-air-battles
+  phases: false
+  name: "Air battles over Gimpo"
+  date: "27 June 1950"
+  site: "Seoul and Gimpo"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["James Little"]    # he led one of the three squadrons, the 339th: no claim names a commander of all
+      strength: "5 F-82s at noon and 4 F-80s in the afternoon (Futrell)"
+      strength_claims: ["010.26", "010.27"]
+      casualties: "No aircraft lost (Merrill)"
+      casualties_claims: ["010.29"]
+      casualties_cover: ["American fighters"]
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "5 Yaks at noon and 8 Il-10s in the afternoon (Futrell)"
+      strength_claims: ["010.26", "010.27"]
+      casualties: "7 aircraft shot down, by the American count (Warnock)"
+      casualties_claims: ["010.28"]
+      casualties_missing:
+        North Korean air force: "The figure is the American count of aircraft. No file read gives the men lost, and no North Korean account was found."
+  outcome: "American victory"
+- id: chumunjin-1950
+  page: torpedo-boats-off-jumunjin
+  phases: false
+  name: "Battle of Jumunjin"
+  date: "2 July 1950"
+  site: "the sea off Jumunjin"
+  sides:
+    - name: "United States and Britain"
+      family: usa
+      commanders: []
+      casualties: "No ship hit (Cagle and Manson)"
+      casualties_claims: ["010.59"]
+      casualties_cover: ["Juneau", "Jamaica", "Black Swan"]
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["John Higgins"]
+          strength: "The cruiser Juneau (Field)"
+          strength_claims: ["010.50"]
+        - name: "Britain"
+          family: britain
+          commanders: []
+          strength: "The cruiser Jamaica and the frigate Black Swan (Field)"
+          strength_claims: ["010.50"]
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "4 torpedo boats and 2 gunboats (Field)"
+      strength_claims: ["010.52"]
+      casualties: "3 torpedo boats and both gunboats destroyed, 2 men taken prisoner (Field)"
+      casualties_claims: ["010.56", "010.57", "010.60"]
+      casualties_missing:
+        North Korean boats: "The figure gives the boats and the prisoners. No file read gives the dead."
+  outcome: "American and British victory"

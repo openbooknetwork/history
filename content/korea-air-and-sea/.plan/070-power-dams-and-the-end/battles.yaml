@@ -1,0 +1,30 @@
+# battles.yaml of section 070: the battle agents and the fact checker read it.
+- id: wonsan-siege-ends-1953
+  page: wonsan-the-last-day
+  phases: false
+  name: "The Siege of Wonsan Ends"
+  date: "27 July – 1 August 1953"
+  site: "Wonsan"
+  sides:
+    - name: "United Nations side"
+      family: usa
+      commanders: []
+      forces:
+        - name: "American warships"
+          family: usa
+          commanders: []
+          strength: "Two destroyers and one or two cruisers in the last hours: Wiltsie, Porter and Bremerton (Cagle and Manson), Bremerton and Saint Paul (Field)"
+          strength_claims: ["070.45"]
+          casualties_missing:
+            American siege ships: "No source read gives their losses on the last day, and no claim but the dropped 070.50 gives a total for the siege."
+        - name: "South Korean marines"
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean marines on the harbour islands: "No source read gives their losses, on the last day or in the whole siege."
+    - name: "North Korean guns"
+      family: north-korea
+      commanders: []
+      casualties_missing:
+        North Korean batteries round Wonsan: "No source read tells what they did or lost on the last day (070.45)."
+  outcome: "Ended by the armistice: neither side had driven the other out"

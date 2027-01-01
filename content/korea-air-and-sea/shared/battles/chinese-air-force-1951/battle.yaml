@@ -1,0 +1,21 @@
+lnglat: [125.88, 39.7]
+name: "The Chinese air force enters the war"
+date: "21 January 1951"
+result: "Each side claims a victory"
+source: https://cpc.people.com.cn/n1/2023/0810/c443712-40053891.html
+default_language: en
+images: [chinese-mig-pilots-1951]
+families:
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "China"
+    color: china
+    commanders: ["Fang Ziyi", "Li Han"]
+    strength: "Six MiG-15s by the Chinese account, 16 by the American one*"
+    casualties: "One MiG by the American account; the Chinese account names no loss*"
+  - name: "United States"
+    color: usa
+    commanders: ["William Bertram"]
+    strength: "Two flights of F-84s; about 20 F-84s by the Chinese account*"
+    casualties: "One F-84 shot down*"

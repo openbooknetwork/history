@@ -1,0 +1,27 @@
+lnglat: [127.55, 39.21]
+name: "The guns of Wonsan"
+date: "17 July 1951"
+result: "No ship lost; the siege of Wonsan goes on"
+source: https://web.archive.org/web/2020/https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/k/korean-war-chronology/july-december-1951.html
+default_language: en
+images: [destroyer-obrien-korea-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations ships"
+    color: usa
+    casualties: "No ship badly damaged, one man slightly hurt*"
+    forces:
+      - name: "American ships"
+        color: usa
+        commanders: ["C. W. Nimitz Jr.", "R. S. Burdick", "L. P. Spear"]
+        strength: "Three destroyers and one or two rocket ships*"
+      - name: "British frigate Morecambe Bay"
+        color: britain
+        commanders: []
+        strength: "One frigate, from 20:00*"
+  - name: "Northern shore batteries"
+    color: north-korea
+    commanders: []

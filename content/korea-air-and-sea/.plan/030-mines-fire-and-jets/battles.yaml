@@ -1,0 +1,52 @@
+# battles.yaml of 030 mines-fire-and-jets: the battle agents and the fact checker read it.
+- id: wonsan-mines-1950
+  page: the-mines-of-wonsan
+  phases: true
+- id: first-jet-battle-1950
+  page: jets-fight-jets
+  phases: false
+  name: "Air battle over Sinuiju"
+  date: "8 November 1950"
+  site: "Sinuiju"
+  sides:
+    - name: "US Air Force"
+      family: usa
+      commanders: ["Evans Stephens"]
+      strength: "Y'Blood: four F-80 jets in the flight that met the MiGs"
+      strength_claims: ["030.55"]
+      casualties_missing:
+        "51st Fighter-Interceptor Group": "No file read says whether an F-80 was lost to the MiGs that day. Claim 030.60 counts the B-29s alone, of which none was lost."
+        "8th Fighter-Bomber Group": "Its Mustangs attacked the guns around the town. Y'Blood has the MiGs make passes at them with no success. No file read says whether the guns shot any down."
+    - name: "Soviet fighters"
+      family: soviet
+      commanders: []
+      strength: "Y'Blood: eight MiG-15s"
+      strength_claims: ["030.55"]
+      casualties: "US Air Force: one MiG-15 shot down. Soviet records, as Wikipedia reports them: none lost"
+      casualties_claims: ["030.56"]
+      casualties_cover: ["Soviet fighters over Sinuiju"]
+  outcome: "Disputed: the US Air Force counts one MiG-15 shot down, and Soviet records have none lost"
+- id: first-sabre-battle-1950
+  page: the-first-sabres
+  phases: false
+  name: "Sabres and MiGs near the Yalu"
+  date: "17 December 1950"
+  site: "Sinuiju"
+  sides:
+    - name: "US Air Force"
+      family: usa
+      commanders: ["Bruce Hinton"]
+      strength: "Y'Blood: four F-86 Sabres"
+      strength_claims: ["030.94"]
+      casualties: "No Sabre lost (Zaloga, who has the first one lost to a MiG five days later)"
+      casualties_claims: ["030.95"]
+      casualties_cover: ["336th Fighter-Interceptor Squadron"]
+    - name: "Soviet fighters"
+      family: soviet
+      commanders: []
+      strength: "Futrell: four MiG-15s"
+      strength_claims: ["030.94"]
+      casualties: "Futrell: one MiG-15 shot down. The list of Soviet losses on Wikipedia has the same one, and its pilot alive"
+      casualties_claims: ["030.95"]
+      casualties_cover: ["Soviet flight of four MiG-15s"]
+  outcome: "American victory: one MiG-15 shot down"

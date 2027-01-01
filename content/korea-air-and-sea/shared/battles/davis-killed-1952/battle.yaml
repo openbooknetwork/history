@@ -1,0 +1,21 @@
+lnglat: [125.59, 39.73]
+name: "The Death of George Davis"
+date: "10 February 1952"
+result: "George Davis is shot down and killed"
+source: https://archive.org/download/DTIC_ADA137450/DTIC_ADA137450_djvu.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d", pattern: dots }
+images: [george-davis-portrait]
+sides:
+  - name: "American Sabres"
+    color: usa
+    commanders: ["George Davis"]
+    strength: "18 Sabres*"
+    casualties: "1 Sabre, with George Davis killed; 17 aircraft shot down and 9 damaged by the Chinese claim*"
+  - name: "Chinese air force"
+    color: china
+    commanders: ["Fang Ziyi"]
+    strength: "36 MiG-15s*"
+    casualties: "2 MiG-15s shot down by George Davis, by the American count*"

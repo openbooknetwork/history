@@ -1,0 +1,20 @@
+lnglat: [125.21, 39.92]
+name: "Namsi"
+date: "23 October 1951"
+result: "The MiGs break through the escort, and three of the eight B-29s are lost by the American count"
+source: https://archive.org/download/DTIC_ADA137450/DTIC_ADA137450_djvu.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "American air force"
+    color: usa
+    commanders: ["Joe Kelly"]
+    strength: "Eight B-29s, 55 F-84s and 34 Sabres*"
+    casualties: "Three B-29s and one F-84 lost by the American count; twelve B-29s and four F-84s by a Soviet-side account*"
+  - name: "Communist air forces"
+    color: soviet
+    commanders: []
+    strength: "By American accounts about 100 MiGs against the Sabres and about 50 round the bombers*"
+    casualties: "Six MiGs, or five, by the American count; one by a Soviet-side account*"

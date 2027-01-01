@@ -1,0 +1,271 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+# The zone mig-alley-1951 is a name for a part of the sky. The land under it is North Korea's, so a marker inside it has
+# the holder north-korea.
+fire-bombs-on-pyongyang:
+  bbox: [124.4, 36.9, 129.3, 40.5]
+  zones: [north-korea-1950, south-korea-1951-01-03]
+  routes: []
+  markers:
+    pyongyang-january:
+      name: "Pyongyang"
+      what: "the northern capital, under the fire bombs of 3 and 5 January 1951. No battle card: this is a raid on a town"
+      note: "B-29s drop fire bombs, 3 and 5 January 1951."
+      holder: north-korea
+      basis: sourced
+    hungnam-january:
+      name: "Hungnam"
+      what: "the port the last United Nations troops in the northeast left by sea"
+      note: "The last troops leave by sea, 24 December 1950."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Seoul: "it lies just inside the southern land on 3 January and falls on 4 January. The edge of the southern zone shows how near the front is, and the base map names the city."
+    Wonsan: "named only in the order of 30 December that lists the towns. The siege has a page of its own."
+    Hamhung: "named only in the order of 30 December that lists the towns."
+china-enters-the-air-war:
+  bbox: [124.0, 36.3, 129.2, 40.5]
+  zones: [north-korea-1950, south-korea-1951-01-21]
+  routes:
+    - id: chinese-migs-1951-chongchon
+      family: china
+      stations: [Langtou, Sinanju, the Chongchon]
+      passage: "People's Political Consultative Daily, 10 August 2023, the paragraph on 21 January under \"首开纪录\""
+      basis: reconstruction
+      why: "The newspaper has the six MiGs take off from the airfield of Langtou, pass over Sinanju, and there hear of the attack on the railway bridge 30 kilometres ahead to the left. The line between these points is straight because no source gives the course."
+  markers:
+    chongchon-bridge-january:
+      name: "Chongchon bridge"
+      what: "the railway bridge that the F-84s were bombing when the MiGs attacked. The battle's card stands on it"
+      note: "MiGs attack the F-84s at the bridge, 21 January 1951."
+      holder: north-korea
+      basis: reconstruction
+      why: "No source names the town at the bridge. The newspaper puts it 30 kilometres ahead to the left of a flight that comes over Sinanju from Antung, so the marker stands on the Chongchon about 30 kilometres up the river from Sinanju."
+    antung-january:
+      name: "Antung"
+      what: "the town on the Chinese bank of the Yalu, with the airfield of Langtou, from which the Chinese pilots fly. It is a Chinese town, and the page gives China no zone: the marker has the china colour"
+      note: "Chinese MiG-15s take off from here, 21 January 1951."
+      holder: none
+      basis: sourced
+    sansung-dong:
+      name: "Sansung-dong"
+      what: "the southern village at Yecheon that American aircraft burned with napalm. A crime against civilians: a plain marker"
+      note: "An air attack kills at least 51 villagers, 19 January 1951."
+      holder: south-korea
+      basis: sourced
+    danyang-cave:
+      name: "the cave near Danyang"
+      what: "the Gokgyegul cave in the south, where civilians sheltered"
+      note: "An air attack kills over 200 at the cave, 20 January 1951."
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Sinuiju: "a second fight of the same day, in one sentence. Its airfield is marked on the next page, and its icon would stand on that of Antung."
+    Langtou: "the airfield of Antung, and the start of the route."
+    Sinanju: "a station of the route alone."
+    Yecheon: "the county of Sansung-dong, which is marked."
+    Danyang: "the cave near it is marked."
+    the Yalu: "the river at Antung, which the base map draws."
+    the Chongchon: "the river under the marked bridge, which the base map draws."
+    Anju: "the end of the railway that the MiGs cover, in one clause."
+    Korea: "the whole country, named in passing."
+islands-of-the-partisans:
+  bbox: [123.7, 37.6, 126.7, 40.5]
+  zones: [north-korea-1950, south-korea-1951-01-21, mig-alley-1951]
+  routes:
+    - id: partisans-1951-baengnyeong-do
+      family: south-korea
+      stations: [Hwanghae, Baengnyeong-do]
+      passage: "Lee Dong-uk, Gunsa 141, p. 302-304: the South Korean navy brings refugees and militiamen out to the islands"
+      basis: reconstruction
+      why: "Lee has the ships take people from the coast of Hwanghae to Baengnyeong-do and the other islands, and names no one port. The line leaves the nearest part of that coast and keeps to the water."
+    - id: f-84s-1951-sinuiju
+      family: usa
+      stations: [Daegu, Sinuiju]
+      passage: "Futrell, The United States Air Force in Korea, ch. 9, section 3, p. 288: the 27th Wing on 23 January"
+      basis: reconstruction
+      why: "Futrell gives the airfield they left, Daegu, and the target. No source gives the course, so the line is straight. Daegu lies outside the frame, and the line comes in from the south-east."
+  markers:
+    baengnyeong-do:
+      name: "Baengnyeong-do"
+      what: "the island of the partisan base"
+      note: "The US Army forms a partisan base, February 1951."
+      holder: south-korea
+      basis: sourced
+    hwanghae-coast:
+      name: "Hwanghae"
+      what: "the coast of the mainland that the partisans came from and go back to raid"
+      note: "Partisans raid this coast from the islands, 1951."
+      holder: north-korea
+      basis: reconstruction
+      why: "Hwanghae is a wide region and no source gives one landing place. The marker stands on its west coast, opposite the islands."
+    sinuiju-airfield-january:
+      name: "Sinuiju"
+      what: "the airfield that the F-84s strafe and over which the fight with the MiGs follows"
+      note: "F-84s and MiGs fight for half an hour, 23 January 1951."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Antung: "the MiGs take off from here, just across the Yalu from Sinuiju. The two icons would stand on each other, and the page before marks it."
+    Cho-do: "an island named in a list of those kept. The southern zone shows it."
+    Daecheong-do: "an island beside Baengnyeong-do, named in the same list. The southern zone shows it."
+    the Yalu: "the northern side of MiG Alley, which the zone and the base map show."
+    the Chongchon: "the southern side of MiG Alley, which the zone and the base map show."
+    Daegu: "the airfield the F-84s left, far outside the frame: a station of the route."
+    MiG Alley: "drawn as the zone mig-alley-1951."
+the-siege-of-wonsan-opens:
+  bbox: [127.38, 39.08, 127.72, 39.32]
+  zones: [north-korea-1950, south-korea-1951-02-16]
+  routes:
+    - id: korean-marines-1951-sin-do
+      family: south-korea
+      stations: [the Sea of Japan, Sin-do]
+      passage: "Boose, Over the Beach, \"The Siege of Wonsan\", p. 263-264; Cagle and Manson, The Sea War in Korea, ch. 12, \"The Harbor Islands (1951)\""
+      basis: reconstruction
+      why: "Boose has the marines enter the harbour in a South Korean landing ship with the destroyers, and go ashore on Sin-do. No source gives the swept lane they used. The line comes in from the open sea by the mouth of the harbour, between the Hodo peninsula and the Kalma peninsula, and ends on the island."
+  markers:
+    wonsan-february:
+      name: "Wonsan"
+      what: "the port under siege, in northern hands again since December 1950. The battle's card stands on it, so the text links the town"
+      note: "American destroyers open the siege, 16 February 1951."
+      holder: north-korea
+      basis: sourced
+    sin-do-february:
+      name: "Sin-do"
+      what: "the island whose guns hit Ozbourn on 18 February, and which the South Korean marines take on 24 February. It is northern as the page opens and southern as it ends"
+      note: "Marines land and meet no one, 24 February 1951."
+      holder: contested
+      basis: sourced
+      rank: 1
+    yo-do-february:
+      name: "Yo-do"
+      what: "the largest island, in the mouth of the harbour. The map design draws it as northern in these days, since the accounts differ on when South Korean marines took it"
+      holder: north-korea
+      basis: sourced
+    hwangto-do-february:
+      name: "Hwangto-do"
+      what: "an island in the south of the harbour, not yet held by the south in February"
+      holder: north-korea
+      basis: sourced
+    kalma-peninsula-february:
+      name: "Kalma peninsula"
+      what: "the peninsula in front of Wonsan. Its cape lies 4,000 yards from Sin-do"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Kalma peninsula: "marked, as kalma-peninsula-february."
+    Ung-do: "named once beside Yo-do, in the account that has both islands taken on 14 February."
+the-bridge-below-kilchu:
+  bbox: [124.3, 39.2, 130.1, 41.3]
+  zones: [north-korea-1950, south-korea-1951-03-01, mig-alley-1951]
+  routes:
+    - id: princeton-aircraft-1951-kilchu
+      family: usa
+      stations: [the Sea of Japan, Kilchu]
+      passage: "Field, History of United States Naval Operations: Korea, ch. 10, the bridge below Kilchu; Cagle and Manson, ch. 8, \"The Battle of Carlson's Canyon\""
+      basis: reconstruction
+      why: "Both accounts have the strikes flown from the carrier Princeton, which worked off the east coast. Neither gives her position. The line comes in from the open sea and ends at the bridge, eight miles southwest of Kilchu, and not in the town."
+    - id: royal-marines-1951-sorye-dong
+      family: britain
+      stations: [the Sea of Japan, Sorye Dong]
+      passage: "Field, ch. 10, the commando raid of 7 April; Boose, Over the Beach, p. 270"
+      basis: reconstruction
+      why: "Field has the ships sail from Japan to Sorye Dong, eight miles south of Songjin. The course is not given: the line comes in from the open sea to the beach."
+  markers:
+    kogunyong:
+      name: "Kogunyong"
+      what: "the railway bridge near Chongju where the B-29s were caught without their escort"
+      note: "MiGs damage ten B-29s, 1 March 1951."
+      holder: north-korea
+      basis: reconstruction
+      why: "The US Air Force histories name the place, and no source gives its coordinates. The claims put it near Chongju, on the railway from Sinuiju to Sinanju."
+    kilchu-bridge:
+      name: "the bridge below Kilchu"
+      what: "the high railway bridge between two tunnels, eight miles southwest of Kilchu"
+      note: "Broken and rebuilt, 2 March to 2 April 1951."
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    songjin-march:
+      name: "Songjin"
+      what: "the port on the same railway, which warships bombard"
+      note: "Warships begin to bombard the port, 8 March 1951."
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    sorye-dong:
+      name: "Sorye Dong"
+      what: "the place on the coast eight miles south of Songjin where the Royal Marines blow up the track"
+      note: "Royal Marines blow up 100 feet of track, 7 April 1951."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Kilchu: "the town that gives the bridge its name; the marker stands on the bridge."
+    Chongju: "named to place Kogunyong, which is marked near it."
+    MiG Alley: "drawn as the zone mig-alley-1951."
+    Seoul: "far south of the frame. Its return to southern hands on 14 and 15 March is one sentence on the state of the front."
+    Korea: "named in passing, for the landing of three damaged bombers in the south."
+    Manchuria: "where the three railway lines come from, in one clause."
+bombers-over-the-sinuiju-bridge:
+  bbox: [123.9, 39.6, 125.1, 40.5]
+  zones: [north-korea-1950, south-korea-1951-04-12]
+  routes:
+    - id: f-84s-1951-sinuiju-bridge
+      family: usa
+      stations: [Itazuke, Sinuiju]
+      passage: "Futrell, ch. 9, section 4, p. 299: the 27th Wing flies from Itazuke to escort the bombers"
+      basis: reconstruction
+      why: "Futrell gives the airfield of the escort and the target. No source gives the course, or the point where the fighters met the B-29s. Itazuke lies outside the frame: the line comes in from the south-east. No route is drawn for the B-29s, whose way to the bridge no source gives."
+    - id: soviet-migs-1951-sinuiju-bridge
+      family: soviet
+      stations: [Antung, Sinuiju]
+      passage: "Zaloga, The Russians in MiG Alley: the regiments of Kozhedub on 12 April; Futrell, ch. 9, section 4, p. 299"
+      basis: reconstruction
+      why: "Zaloga names the Soviet division that flew, and has it move in March 1951 to airfields along the Yalu, Antung among them. That its MiGs rose from Antung on this day is inferred from that. Futrell has the MiGs dive on the bombers just before the target."
+  markers:
+    sinuiju-bridge-april:
+      name: "Sinuiju bridge"
+      what: "the railway bridge over the Yalu from Antung to Sinuiju. The battle's card stands on it, so the text links the bridge"
+      note: "Hit many times and still standing, 12 April 1951."
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    antung-april:
+      name: "Antung"
+      what: "the town on the Chinese bank, where the railway from China comes to the river. The marker stands at the airfield of Langtou, southwest of the town, so that it is clear of the bridge. It is a Chinese town, and the page gives China no zone: the marker has the china colour"
+      note: "The railway from China reaches the Yalu here."
+      holder: none
+      basis: sourced
+  unmarked:
+    the Yalu: "the river under the marked bridge, which the base map draws."
+    Suwon: "far south of the frame: one damaged bomber tried to reach it."
+torpedoes-at-the-hwacheon-dam:
+  bbox: [126.7, 37.3, 129.4, 38.7]
+  zones: [north-korea-1950, south-korea-1951-04-30]
+  routes:
+    - id: princeton-aircraft-1951-hwacheon
+      family: usa
+      stations: [the Sea of Japan, the Hwacheon dam]
+      passage: "Field, ch. 10, the attack on the dam; Cagle and Manson, ch. 8, the paragraphs before \"Operation Strangle\""
+      basis: reconstruction
+      why: "The Skyraiders flew from the carrier Princeton off the east coast to the dam. No source gives the course or her position, so the line runs straight in from the open sea."
+  markers:
+    hwacheon-dam-april:
+      name: "the Hwacheon dam"
+      what: "the dam on the Bukhan, in Chinese hands on these days and drawn with the north"
+      note: "Torpedoes break two of its gates, 1 May 1951."
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    princeton-april:
+      name: "Sea of Japan"
+      what: "the carrier Princeton, from which the Skyraiders fly: an icon of a ship in the open sea, in the usa colour"
+      note: "Princeton launches her Skyraiders, 30 April and 1 May."
+      holder: none
+      basis: reconstruction
+      why: "No source gives the position of the carrier. Task Force 77 worked off the east coast, so the icon stands in the open sea east of the front."
+  unmarked:
+    the Bukhan: "the river below the dam, which the base map draws."
+    the Han: "the river the Bukhan runs into, which the base map draws."
+    Seoul: "named to place the mouth of the Bukhan, just inside the southern zone."
+    Yangyang: "the eastern end of the front, which the edge of the southern zone shows."
+    Yeongdeungpo: "the western end of the front, which the edge of the southern zone shows."

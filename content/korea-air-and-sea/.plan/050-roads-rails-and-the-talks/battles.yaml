@@ -1,0 +1,111 @@
+- id: wonsan-july-1951
+  page: the-guns-of-wonsan
+  phases: false
+  name: "The guns of Wonsan"
+  date: "17 July 1951"
+  site: "Wonsan harbour"
+  sides:
+    - name: "United Nations ships"
+      family: usa
+      commanders: []
+      casualties: "Field: no ship hit and one man slightly hurt. US Navy chronology: one man slightly hurt on O'Brien, and two rocket ships struck by splinters"
+      casualties_claims: ["050.22"]
+      casualties_cover: ["American ships at Wonsan", "Morecambe Bay"]
+      casualties_missing:
+        Aircraft of Task Force 77: "The accounts read of 17 July give no losses of the aircraft called in that day."
+      forces:
+        - name: "American ships"
+          family: usa
+          commanders: ["C. W. Nimitz Jr.", "R. S. Burdick", "L. P. Spear"]
+          strength: "Three destroyers and one rocket ship (Field), or two rocket ships (US Navy chronology)"
+          strength_claims: ["050.16", "050.18"]
+        - name: "British frigate Morecambe Bay"
+          family: britain
+          commanders: []
+          strength: "One frigate, from 20:00 (Field)"
+          strength_claims: ["050.20"]
+    - name: "Northern shore batteries"
+      family: north-korea
+      commanders: []
+      casualties_missing:
+        Shore batteries of Wonsan: "No source read gives the losses of the batteries."
+  outcome: "No ship lost; the siege of Wonsan goes on"
+- id: han-river-1951
+  page: frigates-in-the-han
+  phases: false
+  name: "Frigates in the Han estuary"
+  date: "25 July – 27 November 1951"
+  site: "the Han estuary"
+  sides:
+    - name: "United Nations ships and aircraft"
+      family: britain
+      commanders: ["George Dyer"]
+      forces:
+        - name: "British and Australian frigates"
+          family: britain
+          commanders: ["A. N. Dollard"]
+          strength: "Murchison and Cardigan Bay, then Morecambe Bay (Royal Australian Navy); Black Swan on 3 October (Field)"
+          strength_claims: ["050.29", "050.38"]
+          casualties: "On Murchison nobody reported killed: one man slightly wounded on 28 September, and one seriously and two slightly in the heavier fight (US Navy chronology), or several wounded, one seriously (Australian War Memorial)"
+          casualties_claims: ["050.36"]
+          casualties_cover: ["Murchison"]
+          casualties_missing:
+            Cardigan Bay, Morecambe Bay, Black Swan and the other Commonwealth ships: "No claim gives losses on these ships. The figure is of Murchison alone."
+        - name: "South Korean ships"
+          family: south-korea
+          commanders: []
+          strength: "The frigate PF 62 and six small craft (Royal Australian Navy)"
+          strength_claims: ["050.29"]
+          casualties_missing:
+            South Korean ships in the Han: "No source read gives their losses."
+        - name: "American carrier aircraft"
+          family: usa
+          commanders: []
+          strength: "13 aircraft of Rendova on 3 October (Field, US Navy chronology)"
+          strength_claims: ["050.38"]
+          casualties_missing:
+            Aircraft of Rendova: "No claim gives losses of the aircraft over the Han."
+    - name: "Communist troops on the north bank"
+      family: china
+      commanders: []
+      casualties_missing:
+        Guns and troops on the north bank: "No source read gives a count of the losses on the bank."
+  outcome: "The ships stay until the two sides agree on a provisional line"
+- id: mig-offensive-1951
+  page: the-mig-offensive
+  phases: false
+  name: "The MiG offensive of September"
+  date: "September 1951"
+  site: "MiG Alley, and south to Pyongyang"
+  sides:
+    - name: "American air force"
+      family: usa
+      commanders: ["Otto Weyland", "Frank Everest"]
+      strength: "28 Sabres in the fight of 9 September and 36 in that of 25 September (US Air Force chronology)"
+      strength_claims: ["050.58", "050.59"]
+      casualties: "By the American count three Sabres, one F-51, one F-80 and one F-84 lost in air combat in September (Futrell), or five aircraft (US Air Force chronology)"
+      casualties_claims: ["050.64"]
+      casualties_cover: ["Fifth Air Force"]
+    - name: "Communist air forces"
+      family: soviet
+      commanders: []
+      strength: "525 MiGs, by the American count (Futrell)"
+      strength_claims: ["050.54"]
+      casualties: "By the American count 15 MiGs in September (Futrell), or 13 (US Air Force chronology)"
+      casualties_claims: ["050.64"]
+      casualties_cover: ["64th Fighter Aviation Corps", "Chinese 4th Air Division"]
+      forces:
+        - name: "Soviet 64th Fighter Aviation Corps"
+          family: soviet
+          commanders: ["Georgy Lobov"]
+          strength: "190 newer MiGs round Antung (Shen Zhihua)"
+          strength_claims: ["050.55"]
+        - name: "Chinese air force"
+          family: china
+          commanders: []
+          strength: "32 MiGs on 25 September (Y'Blood)"
+          strength_claims: ["050.60"]
+  outcome: "The American attacks on the railways pulled back south of the Chongchon"
+- id: namsi-1951
+  page: namsi
+  phases: true

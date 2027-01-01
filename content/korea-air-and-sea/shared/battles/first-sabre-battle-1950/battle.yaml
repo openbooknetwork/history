@@ -1,0 +1,20 @@
+lnglat: [124.42, 40.0]
+name: "Sabres and MiGs near the Yalu"
+date: "17 December 1950"
+result: "American victory: one MiG-15 shot down"
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [bruce-hinton-1950]
+sides:
+  - name: "US Air Force"
+    color: usa
+    commanders: ["Bruce Hinton"]
+    strength: "Four F-86 Sabres*"
+    casualties: "No Sabre lost*"
+  - name: "Soviet fighters"
+    color: soviet
+    commanders: []
+    strength: "Four MiG-15s*"
+    casualties: "One MiG-15 shot down; its pilot lived*"

@@ -30,3 +30,27 @@
 - session pre-plan-20270101T193104-8a98136e: ended. 2027-01-01. Cost so far: 18.86 dollars.
 - 2027-01-01 cloud ruling: the five `thin` claims 010.16, 050.68, 060.30, 070.50 and 070.74 are dropped — Wikipedia
   alone gives them, and each of their pages has other claims to stand on. The reasons stand in `rulings.yaml`.
+- 2027-01-01: I changed `research/030.yaml` myself, claim 030.39: it now has the sick of the transport Marine Phoenix,
+  700 of 2,000 troops with 84 in hospital by the H-Gram, and a sick list of 750 by the Marine Corps history — a
+  reviewer asked for the figure, and both sources were read for the claim already.
+- 2027-01-01 ruling on a declined failure: check-plan-0620363c on write-battle-plan-3e7745f6, page the-mines-of-wonsan:
+  upheld — Claim 030.39 in research/030.yaml now holds the figure: 700 of 2,000 troops sick on the transport Marine
+  Phoenix, 84 of them in hospital (H-Gram), and a sick list of 750 on her (Marine Corps history). Give it on the card as
+  sick on one transport, with its author, and not as the loss of the fleet. Keep the invasion fleet under
+  casualties_missing, with a reason that follows the claim.
+- 2027-01-01 ruling on a declined failure: check-plan-78c82ba9 on write-plan-91b72a9a, page
+  bombers-over-the-sinuiju-bridge: dropped — The ten stands in the Russian Wikipedia article alone, in a sentence with
+  no reference, and no other file read was found to give it. agents/cloud.md has a claim that no strong source carries
+  dropped. The six and the twelve have named authors, and the card's range from six to twelve holds the ten, so the plan
+  stands as it is.
+- 2027-01-01 ruling on a declined failure: check-plan-3745b028 on write-plan-d8b9b199, page the-death-of-george-davis:
+  dropped — Wikipedia alone gives the three aircraft and the dead wingman, and no other file read was found to give
+  them. agents/cloud.md has a claim that no strong source carries dropped, and the page has other claims, so no claim is
+  added. The entry under casualties_missing says so already and stands as it is.
+- step research, names, map-design, rough-zones, plans, plan-check: done. 2027-01-01. The claims of the seven sections,
+  reviewed; the names; 25 zones, all of them reconstructions; the section plans and the two battle plans, checked.
+- 2027-01-01 cloud ruling: the north is purple and the south teal, as in `korea-pusan-perimeter` — red would clash with
+  Britain and China on these pages. Whether the whole collection takes this pair is the user's to decide.
+- session plan-20270101T194205-683e5203: ended. 2027-01-01. Cost so far: 145.47 dollars.
+- 2027-01-01: the commits of this cloud run have Claude as their git author. The user allowed it in this session.
+- 2027-01-01: `draft: true` written into `story.yaml`, since the build finds no images.

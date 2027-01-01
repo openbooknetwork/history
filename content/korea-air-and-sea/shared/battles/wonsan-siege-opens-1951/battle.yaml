@@ -1,0 +1,33 @@
+lnglat: [127.443, 39.153]
+name: "The siege of Wonsan opens"
+date: "16 – 24 February 1951"
+result: "The siege begins; South Korean marines take Sin-do without a fight"
+source: https://en.wikipedia.org/wiki/Blockade_of_Wonsan
+default_language: en
+images: [wonsan-bombardment-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations"
+    color: usa
+    commanders: []
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Allan Smith"]
+        strength: "Two destroyers on 16 February, with a cruiser offshore*"
+        casualties: "Two men wounded in the destroyer Ozbourn*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+        strength: "210 marines, or 110*"
+      - name: "Britain"
+        color: britain
+        commanders: []
+        strength: "The cruiser Belfast, on 19 February*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []

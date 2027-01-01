@@ -1,0 +1,310 @@
+# west, south, east, north: from Mukden, Anshan and Port Arthur to Vladivostok, and from south of Jeju to north of Hoeryong
+extent: [120.5, 31.5, 136, 45.5]
+land: ["North Korea", "South Korea"]
+countries: ["China", "Japan", "North Korea", "Russia", "South Korea"]
+max_zoom: 16
+families:
+  - id: mig-alley
+    state: "MiG Alley, the American name for the sky over the northwest of North Korea, between the Yalu and the Chongchon. It marks a part of the air war and no holder: the land under it is North Korea's."
+    priority: 0
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    pattern: hatch
+    sections: ["040", "050", "070"]
+  - id: south-korea
+    state: "The Republic of Korea, its army, navy, marines and air force, the partisans on the islands who fight on its side, and the land that it and its American and other United Nations allies hold together, in the south and, in the autumn of 1950, in the north."
+    priority: 1
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["southern", "south-korean", "rok", "partisans"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: north-korea
+    state: "The Democratic People's Republic of Korea, its army, navy and air force, and the land that it and, from the autumn of 1950, its Chinese allies hold together."
+    priority: 2
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["northern", "north-korean", "dprk"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: usa
+    state: "The United States: its air force, its navy with the carriers of Task Force 77, and its marines. It holds no land of its own, and has routes, markers and units alone."
+    priority: 3
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "americans", "united-states"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: britain
+    state: "Britain and the Commonwealth: the British, Australian, New Zealand and Canadian warships, the Royal Marines and the Australian 77 Squadron. For routes, markers and units alone."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "commonwealth", "australia", "australian", "new-zealand", "canada", "canadian"]
+    sections: ["010", "040", "050", "060", "070"]
+  - id: soviet
+    state: "The Soviet Union: the pilots of its 64th Fighter Aviation Corps and their airfields in northeast China. For routes, markers and units alone."
+    priority: 5
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    pattern: cross
+    aliases: ["soviet-union", "soviets"]
+    sections: ["020", "030", "040", "050", "060", "070"]
+  - id: china
+    state: "The People's Republic of China: its air force, the troops that land on the islands, and the towns and airfields beyond the Yalu. For routes, markers and units alone."
+    priority: 6
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    pattern: dots
+    aliases: ["chinese"]
+    sections: ["020", "030", "040", "050", "060", "070"]
+  - id: japan
+    state: "Japan: the minesweepers with civilian crews that help to clear Wonsan. For routes, markers and units alone."
+    priority: 7
+    color: "#b03a7a"
+    color_dark: "#e07ab0"
+    pattern: cross
+    aliases: ["japanese"]
+    sections: ["030"]
+zones:
+  # ---- the north, one outline for the whole story: the south lies over it
+  - id: north-korea-1950
+    family: north-korea
+    land: "All of Korea on the mainland, north and south of the 38th parallel, with the islands off the coasts of the north, and with the island of Wolmi-do off Inchon, which goes with that town. What the south and its allies hold on the day of a page, the zone of south-korea of that day, lies over it, and that land is not the north's."
+    years: "1950 to 1953"
+    stands: [{ from: "1950-06-25" }]
+    basis: "An outline and not a claim to the whole: the land the north holds on a day is what the south-korea stage of that day leaves of it, and each of those stages says how the front between them is drawn. So the front is one line on every page. That the outline takes in the far south, which the north never held, is a way of drawing and no statement. Wolmi-do has a northern garrison on 10 September 1950, until American marines land there on 15 September. That it goes with Inchon on every other day is inferred: it lies just off the harbour."
+    claims: ["020.49"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+
+  # ---- the south and its allies, stage by stage
+  - id: south-korea-1950-06-25
+    family: south-korea
+    land: "South Korea south of the 38th parallel with Seoul, Gimpo, Suwon, Chuncheon, Jumunjin, Ulsan, Jinhae and Busan, and with Jeju, Ulleungdo and the other islands; less the northern part of the Ongjin peninsula, Yonan, Kaesong and the land from there to the Imjin, and the roads from the parallel through Dongducheon and Pocheon to just south of both towns."
+    years: "25 and 26 June 1950"
+    stands: [{ from: "1950-06-25", to: "1950-06-26" }]
+    basis: "Inferred: no claim of this story gives the front on the first evening of the war. The claims have the Baekdusan sail from Jinhae on 25 June and Busan, the one large port, almost undefended. The edge in the north is the one that the story korea-invasion-1950 draws for the end of 25 June, its zone north-occupied-1950-06-25. It is kept for 26 June, since the page opens on 25 June and its fight is at sea off Busan, far from the front."
+    claims: ["010.2", "010.20"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-06-27
+    family: south-korea
+    land: "As south-korea-1950-06-25, less the whole Ongjin peninsula, Uijeongbu with the road down to the hills north of Seoul, the land north of the Soyang above Chuncheon, and the east coast from the parallel by Jumunjin to Gangneung. Seoul, Gimpo, Suwon and the town of Chuncheon are in it."
+    years: "27 June 1950"
+    stands: [{ from: "1950-06-27", to: "1950-06-27" }]
+    basis: "On 27 June Seoul has not fallen, transports still use Gimpo and Suwon, and the broken southern divisions stream back toward the Han. The line itself is inferred, since no claim gives one for this day: it follows the zone north-occupied-1950-06-27 of the story korea-invasion-1950. That story also has northern troops in the town of Uljin, far down the coast; no claim here speaks of it, and it is left out."
+    claims: ["010.22", "010.35"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-06-29
+    family: south-korea
+    land: "South Korea south of the Han and of a line from there to the east coast, with Suwon, the south bank of the Han opposite Seoul, Hongcheon, Wonju, Samcheok, Daejeon, Daegu, Pohang and Busan, and with Jeju, Ulleungdo and the islands of the south. Seoul, Gimpo with its airfield, Gapyeong, Chuncheon, Jumunjin and Mukho are not in it."
+    years: "29 and 30 June 1950"
+    stands: [{ from: "1950-06-29", to: "1950-06-30" }]
+    basis: "When Seoul fell on 28 June the northern line ran from Jumunjin through Chuncheon and Gapyeong to Seoul. One chronology has Gimpo airfield occupied and Mukho on the east coast taken that same day, and another has Seoul fall on 27 June. On 29 June the north massed on the north bank of the Han. The stage is the front of 29 June, the day the page opens: the crossing of the Han and the arrival of the north at Samcheok, both by 30 June, are in the next stage. Inferred: the line between the towns named, with Hongcheon and Wonju behind it."
+    claims: ["010.36", "010.49", "010.67"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-07-02
+    family: south-korea
+    land: "As south-korea-1950-06-29, less the ground south of the Han south-east of Seoul, Hongcheon, and the east coast down to Samcheok with the town. Suwon, Wonju, Daejeon, Pohang and Busan are in it. Jumunjin is not in it."
+    years: "2 July 1950"
+    stands: [{ from: "1950-07-02", to: "1950-07-02" }]
+    basis: "On 30 June the north ferried tanks and troops over the Han south-east of Seoul and threatened Suwon, and northern forces reached Samcheok. The coast at Jumunjin was behind the northern lines on 2 July. No claim gives the fall of Suwon, which the American command post left on the night of 30 June: that the town is still southern is inferred, as is the line from the Han to Samcheok. Both follow the zone north-occupied-1950-06-30 of the story korea-invasion-1950, which has Hongcheon lost and Suwon held; Samcheok follows the claim here."
+    claims: ["010.49", "010.67"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-07-16
+    family: south-korea
+    land: "The south of Korea south of the Geum and of the mountain passes: Daejeon, Gunsan, Jeonju, Gwangju, Boeun, Hamchang, Sangju, Andong, Gimcheon, Daegu, Pohang, Masan and Busan, with Jeju, Ulleungdo and the islands of the south. Seoul, Inchon with the island of Wolmi-do, Nonsan, Mungyeong and Yeongdeok are not in it."
+    years: "16 to 18 July 1950"
+    stands: [{ from: "1950-07-16", to: "1950-07-18" }]
+    basis: "Seoul has been in northern hands since 28 June. That Pohang is southern is inferred: the claim on the carriers has the landing there on 18 July meet no enemy. No claim gives the front of these days, so the line is inferred: it follows the zone north-occupied-1950-07-17 of the story korea-invasion-1950, which draws 17 and 18 July. On 16 July the north was still coming up to it in places, such as Yeongdeok. That Inchon and Wolmi-do are northern is inferred: they lie far behind that line. The pages are of Seoul and Wonsan, far behind the front, so the one line serves the three days."
+    claims: ["020.8", "020.22"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-08-16
+    family: south-korea
+    land: "The south-east corner of Korea behind the Nakdong: the east bank at Waegwan and the town, Daegu, Yeongcheon, Gyeongju, Angang, Miryang, Changnyeong, Masan and Busan, with Geoje, Jeju and Ulleungdo. The edge runs from the coast west of Masan to the Nakdong, up the river to above Waegwan, and from there east through the mountains to the coast south of Pohang. The west bank of the Nakdong, the bend of the river west of Yeongsan, Pohang and No Gun Ri are not in it."
+    years: "16 August 1950"
+    stands: [{ from: "1950-08-16", to: "1950-08-16" }]
+    basis: "The front lies on the Nakdong, a defensive line held by the United Nations forces, with American troops watching the raid from the east bank. Inferred, since no claim here gives it: the rest of the line, which follows the zone south-korea-1950-08-14 of the story korea-pusan-perimeter, drawn for 14 to 16 August. One claim has much of the northern force over the Nakdong before the bombs fell; only the bend west of Yeongsan is drawn as its ground on the near side, after that story."
+    claims: ["020.27", "020.30"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-09-10
+    family: south-korea
+    land: "The south-east corner of Korea: Daegu, the town of Yeongcheon, Gyeongju, Miryang, Yeongsan, Changnyeong, Masan and Busan, with Geoje, Jeju and Ulleungdo. Waegwan, Angang, Pohang, Inchon with the island of Wolmi-do, and Seoul are not in it."
+    years: "10 September 1950"
+    stands: [{ from: "1950-09-10", to: "1950-09-10" }]
+    basis: "Wolmi-do is held by northern troops on 10 September and is taken only on 15 September, and South Korean rule returns to Seoul at the end of the month. Inferred, since no claim here gives it: the front in the south-east, which follows the zone south-korea-1950-09-09 of the story korea-pusan-perimeter, drawn for the day before."
+    claims: ["020.8", "020.49"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1950-10-10
+    family: south-korea
+    land: "All Korea south of the 38th parallel with Inchon and the island of Wolmi-do, Seoul and the islands, and north of it Kaesong, Hwacheon and the east coast by Yangyang and Kojo to the town of Wonsan with its airfield. The islands of Wonsan harbour, Yo-do, Ung-do, Sin-do and Hwangto-do, the tip of the Kalma peninsula, the Hodo peninsula, Pyongyang, Chinnampo and Hungnam are not in it."
+    years: "10 to 16 October 1950"
+    stands: [{ from: "1950-10-10", to: "1950-10-16" }]
+    basis: "South Korean troops entered Wonsan on 10 October, by two accounts with the airfield the same day; another has the town secure on 11 October. The islands and peninsulas that command the approaches stayed northern until 17 October, and the page and its phases open before that day, so they are left out to the end of the stage. That this means the tip of the Kalma peninsula, in front of the airfield, and the Hodo peninsula is inferred, since the claim names none of them. Inchon is American since 15 September, and so is Wolmi-do, where marines landed that morning, and Seoul was given back to the South Korean president at the end of September. Inferred, with no claim: the line north of the parallel. The article on the offensive into North Korea, a source of this story, has the South Koreans at Yangyang on 2 October and in Hwacheon on 8 October, and the Americans in Kaesong on 7 October. Northern troops cut off in the south are not drawn."
+    claims: ["020.8", "020.49", "030.14", "030.15", "030.16", "030.24"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-11-05
+    family: south-korea
+    land: "All Korea south of the Chongchon in the west, with Pyongyang, Chinnampo, the islands Cho-do and Sok-to and the south bank of the river; and in the east Wonsan with its islands, Hungnam, Hamhung, and the coast by Iwon and Songjin to Kilchu, with the land behind it as far as Pungsan. Sinuiju, Kanggye, Namsi, the Chosin reservoir, Hyesanjin, Chongjin, the islands of the Yalu Gulf and all the land up to the Yalu are not in it."
+    years: "5 to 20 November 1950"
+    stands: [{ from: "1950-11-05", to: "1950-11-20" }]
+    basis: "In the first week of November the Eighth Army forms up along the south bank of the Chongchon; Kanggye and Sinuiju are in northern and Chinese hands. Chinnampo was occupied at about the time Pyongyang fell, which the American chronology has held since 19 October, and the islands of Wonsan were taken on 17 October. Inferred, with no claim: the line in the middle and the east. The article on the offensive into North Korea, a source of this story, has the South Koreans take Songjin on 28 October and Kilchu on 5 November, and the Americans near Pungsan on 4 November. The Americans reach Hyesanjin on 21 November, the last day of the page on the bridges, so the stage ends the day before and leaves the town out. Cho-do and Sok-to came into United Nations hands with the advance of 1950, by a claim that gives no day: that they are held by now, like Chinnampo beside them, is inferred. The South Korean navy seized a group of islands in the Yalu Gulf in this month, on a day that no claim gives and without the names of the islands, so they are first drawn in the stage of 17 December."
+    claims: ["030.16", "030.44", "030.78", "030.79", "030.92", "060.69", "060.70"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-11-27
+    family: south-korea
+    land: "As south-korea-1950-11-05, with Hyesanjin on the Yalu and the road to it by Pungsan, the south end of the Chosin reservoir, and the coast from Kilchu to Chongjin with the town. Sinuiju, Suiho, Kanggye, the islands of the Yalu Gulf and the northwest up to the Yalu are not in it."
+    years: "27 November 1950"
+    stands: [{ from: "1950-11-27", to: "1950-11-27" }]
+    basis: "The Americans reached Hyesanjin on 21 November. By 28 November the United Nations force was in retreat before a great Chinese attack, which the claim has begin on 25 November, without the day in its quotes. No claim gives a line for 27 November, so it is inferred: in the west the Chongchon, where the army stood before its last advance and toward which it falls back; in the east the places reached before the retreat. Chongjin is inferred from the article on the offensive into North Korea, a source of this story, which has the South Koreans envelop it on 25 November, and the reservoir from the fight round it at the end of the month in the American chronology. Who held what in the mountains between the two is not known from the claims. Cho-do and Sok-to are in it as in the stage before. The islands of the Yalu Gulf were seized in this month, but no claim says that it was done by this day, so they are first drawn in the stage of 17 December."
+    claims: ["030.44", "030.78", "030.90", "060.69", "060.70"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1950-12-17
+    family: south-korea
+    land: "South Korea south of the 38th parallel, with Seoul, Gimpo, Inchon and Suwon, and with Baengnyeong-do, Daecheong-do and the islands of the south; the islands Cho-do and Sok-to; Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf; and, apart from it, a beachhead round the port of Hungnam. Pyongyang, Chinnampo, Wonsan, Songjin, Hyesanjin and the Chosin reservoir are not in it."
+    years: "17 December 1950"
+    stands: [{ from: "1950-12-17", to: "1950-12-17" }]
+    basis: "By 15 December the Eighth Army had withdrawn south of the 38th parallel and the South Koreans had left Wonsan. Gimpo was an American air base. The evacuation of Hungnam by sea was completed only on 24 December, so the port is still held. Pyongyang was given up on 3 or 5 December. Inferred: the parallel as the edge on the whole width, the size of the beachhead, the loss of the rest of the northeast, since the troops there left by Hungnam, and the islands off the west coast, which a claim has under United Nations naval control in January. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred."
+    claims: ["030.92", "030.93", "040.1", "040.2", "040.25", "040.33", "060.1", "060.6", "060.69", "060.70", "060.71"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-01-03
+    family: south-korea
+    land: "South Korea south of a line a little north of Seoul and from there east to the coast near the 38th parallel, with Seoul, Gimpo, Inchon, Suwon and Wonju, and with Baengnyeong-do, Daecheong-do and the islands of the south; the islands Cho-do and Sok-to; and Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf. Pyongyang, Wonsan and Hungnam are not in it."
+    years: "3 January 1951"
+    stands: [{ from: "1951-01-03", to: "1951-01-03" }]
+    basis: "Pyongyang is in northern and Chinese hands, Hungnam was left on 24 December, and Seoul falls on 4 January, so on 3 January, the day the page opens, it is still southern. The stage ends that day. The islands Cho-do, Daecheong-do and Baengnyeong-do stay under United Nations naval control in January. Inferred: the line, which no claim gives. It is drawn close to the north of Seoul, as the city falls the next day, and near the parallel in the east. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred."
+    claims: ["040.1", "040.2", "040.3", "040.25", "060.1", "060.6", "060.69", "060.70", "060.71"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-01-21
+    family: south-korea
+    land: "South Korea south of a line that runs just south of Suwon and of Wonju to the east coast by Samcheok: Danyang, Yecheon with Sansung-dong, Daejeon, Daegu, Pohang and Busan, with the islands of the south; and the west coast islands Baengnyeong-do, Daecheong-do, Cho-do and Sok-to; and Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf. Seoul, Gimpo, Inchon with the island of Wolmi-do, Suwon and Wonju are not in it."
+    years: "21 to 24 January 1951"
+    stands: [{ from: "1951-01-21", to: "1951-01-24" }]
+    basis: "Seoul fell on 4 January and is not southern again until March. The American jets fly from Daegu. The islands Cho-do, Daecheong-do and Baengnyeong-do are under United Nations naval control. Sansung-dong and the cave near Danyang, bombed on 19 and 20 January, lie in the south. Inferred: the line, which no claim gives. The US Air Force chronology, a source of this story, has the American ground troops leave Suwon after 5 January and draw back south of Wonju on 8 January, and has the advance of February start from a line by Suwon, Wonju and Samcheok. It also has the Eighth Army open an attack on 25 January to clear the land south of the Han and retake the airfield at Suwon, and aircraft land at the recaptured airfield on 30 January. No claim gives the day Suwon was retaken, so the stage ends on 24 January, the day before the attack opens; the two pages that take it open on 21 and 23 January. That Danyang and Yecheon lie behind the line is inferred from it. Inchon, and Wolmi-do with it, is inferred to be lost with Seoul. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred."
+    claims: ["040.3", "040.19", "040.21", "040.25", "040.30", "040.86", "060.1", "060.6", "060.69", "060.70", "060.71"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-02-16
+    family: south-korea
+    land: "South Korea south of a line along the south bank of the Han in the west, a little north of Wonju in the middle, and the east coast north of Samcheok, with Inchon and the island of Wolmi-do, Gimpo, Suwon, Wonju, Danyang, Daegu and Busan and the islands of the south; and the west coast islands Baengnyeong-do, Daecheong-do, Cho-do and Sok-to; and Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf. Seoul, the town of Wonsan, its peninsulas and its islands Sin-do, Yo-do, Ung-do, Hwangto-do, Mo-do, Sa-do and Tae-do are not in it."
+    years: "16 to 23 February 1951"
+    stands: [{ from: "1951-02-16", to: "1951-02-23" }]
+    basis: "Wonsan was left by sea in December 1950 and is in northern and Chinese hands again; no source read gives the day they came in. Guns on Sin-do fire on the Ozbourn on 18 or 19 February, and South Korean marines take the island on 24 February, after the days of this stage: the page's route shows the landing. Hwangto-do is not yet held. For Yo-do and Ung-do the claims differ: one has South Korean marines occupy both on 14 February, and the others have Sin-do as the first island taken and Yo-do as the next. The stage follows the others and leaves both out. Tae-do is taken with Sin-do on 24 February at the earliest, and Mo-do and Sa-do later, from Yo-do. Inferred: the front, which no claim gives. The US Air Force chronology, a source of this story, has the troops advance twelve to fifteen miles in February from a line by Suwon, Wonju and Samcheok, reach the Han east-south-east of Seoul on 9 February, and capture Inchon and Gimpo on 10 February. It has the last enemy south of the Han gone only on 28 February: what was still held there is not known, and is not drawn. It also has South Korean troops enter Yangyang on 10 February; no source read says that they stayed, so the coast is drawn from the line by Samcheok. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred."
+    claims: ["040.25", "040.33", "040.37", "040.40", "040.43", "040.44", "040.86", "040.88", "040.89", "040.90", "060.1", "060.6", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["the-siege-of-wonsan-opens"] }
+  - id: south-korea-1951-03-01
+    family: south-korea
+    land: "As south-korea-1951-02-16, with the whole south bank of the Han, and with the islands Sin-do, Tae-do, Yo-do and Ung-do in Wonsan harbour. Seoul, Hwangto-do, Mo-do, Sa-do, the Yang-do islands, Songjin and Kilchu are not in it."
+    years: "1 to 3 March 1951"
+    stands: [{ from: "1951-03-01", to: "1951-03-03" }]
+    basis: "The front of 1 March, the day the page opens. South Korean marines hold Sin-do since 24 February. Yo-do and Ung-do are inferred: both are taken on 14 February in one account, and Yo-do is the next after Sin-do in the other, with no day. Whether Ung-do was held all through the spring differs, and no account has the north on it. Tae-do is inferred too: one account has the marines land there with Sin-do on 24 February and another has the South Korean navy on it in March, while a third calls it not occupied on 24 March, but for a leper colony. Mo-do and Sa-do were reached from Yo-do gradually, with no day, and are in the next stage. Hwangto-do is occupied on 4 March, the Yang-do islands on a day of March that no claim gives, and Seoul is entered again on 14 and 15 March: all three are in the next stage. Inferred: the line, which no claim gives. The US Air Force chronology, a source of this story, has Inchon and Gimpo captured on 10 February and the last enemy south of the Han gone on 28 February. Sok-to and the islands of the Yalu Gulf are in it as in the stage before."
+    claims: ["040.25", "040.40", "040.43", "040.44", "040.86", "040.88", "040.89", "040.90", "060.1", "060.6", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-04-12
+    family: south-korea
+    land: "South Korea up to a line near the 38th parallel, from the Imjin in the west to just south of the Hwacheon dam and the east coast about Yangyang, with Seoul, Gimpo, Inchon, Suwon and Chuncheon and the islands of the south; the west coast islands Baengnyeong-do, Daecheong-do, Cho-do and Sok-to; Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf; Sin-do, Yo-do, Ung-do, Hwangto-do, Mo-do, Sa-do and Tae-do in Wonsan harbour; and the Yang-do islands off Songjin. The Hwacheon dam, Kaesong and the town of Wonsan are not in it."
+    years: "12 April 1951"
+    stands: [{ from: "1951-04-12", to: "1951-04-12" }]
+    basis: "Seoul is southern again since 14 and 15 March. The attack of American cavalry and rangers on the Hwacheon dam by land failed: the claims give 9 to 11 April for it, and 18 or 21 April for the day South Korean marines held the dam, days that their quotes do not carry. That the front lies just south of the dam is inferred from both. Hwangto-do was occupied on 4 March and the Yang-do islands were captured in March. Inferred: the rest of the line, which no claim gives for this day. The Imjin is taken from the US Air Force chronology, a source of this story, which has the troops there in the last week of March, and the coast from the line of 1 May in the US Navy chronology. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred. Inferred too: all seven islands of Wonsan harbour. One account has all the important ones occupied as April opened, and names none. Yo-do, Hwangto-do, Sa-do, Mo-do and Sin-do were held when an officer came to Yo-do on 13 June, with no day for Mo-do and Sa-do. He leaves out Tae-do and Ung-do, for which the accounts differ; no account has the north on either."
+    claims: ["040.25", "040.40", "040.43", "040.44", "040.75", "040.76", "040.77", "040.86", "040.88", "040.89", "040.90", "060.1", "060.6", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-04-30
+    family: south-korea
+    land: "South Korea south of a line from a point a little north of Yeongdeungpo, close round the north of Seoul, to a point on the east coast about six miles north of Yangyang, with Seoul, Gimpo, Inchon, Suwon and Yangyang and the islands of the south; the west coast islands Baengnyeong-do, Daecheong-do, Cho-do and Sok-to; Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf; Sin-do, Yo-do, Ung-do, Hwangto-do, Mo-do, Sa-do and Tae-do in Wonsan harbour; and the Yang-do islands. The Hwacheon dam and Chuncheon are not in it."
+    years: "30 April and 1 May 1951"
+    stands: [{ from: "1951-04-30", to: "1951-05-01" }]
+    basis: "The US Navy chronology gives both ends of the line of 1 May: about six miles north of Yangyang on the east coast, and slightly north of Yeongdeungpo on the west. The Eighth Army gave up the Hwacheon dam on 25 April. Seoul lies next to Yeongdeungpo; no claim has it lost again after March, so the line is drawn round its north. Inferred: the line between the two ends, with Chuncheon, below the dam, on the northern side, and the line of 1 May for 30 April too. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred. Inferred too: all seven islands of Wonsan harbour. One account has all the important ones occupied as April opened, and names none. Yo-do, Hwangto-do, Sa-do, Mo-do and Sin-do were held when an officer came to Yo-do on 13 June, with no day for Mo-do and Sa-do. He leaves out Tae-do and Ung-do, for which the accounts differ; no account has the north on either."
+    claims: ["040.25", "040.40", "040.43", "040.44", "040.76", "040.77", "040.86", "040.88", "040.89", "040.90", "060.1", "060.6", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-05-31
+    family: south-korea
+    land: "South Korea up to a line from the Imjin near Munsan, south of Cheorwon and just south of the Hwacheon dam, to the east coast south of Kosong, with Seoul, Gimpo, Chuncheon and Yangyang and the islands of the south; the west coast islands Baengnyeong-do, Daecheong-do, Cho-do and Sok-to; Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do in the Yalu Gulf; Sin-do, Yo-do, Ung-do, Hwangto-do, Mo-do, Sa-do and Tae-do in Wonsan harbour; and the Yang-do islands. The Hwacheon dam, Kaesong, Kumhwa, Pyonggang, Kojo and the towns of the north are not in it."
+    years: "31 May 1951"
+    stands: [{ from: "1951-05-31", to: "1951-05-31" }]
+    basis: "The attacks on the roads fall between 38° 15' and 39° 15' north, between the railheads and the front, and the roads attacked run to Pyonggang and Kumhwa: so the front lies south of both towns and of 38° 15'. The South Korean 6th Division captured the Hwacheon dam for the final time on 1 June, the day after this stage, so the line is drawn just south of it. Inferred: the rest of the line. The ends are taken from the lines that the US Navy chronology, a source of this story, gives for 1 May and 8 July. The stage is the front of 31 May, the day the page opens; the dam is in the next one. Sok-to goes with Cho-do: both came with the advance of 1950, by a claim that gives no day. The South Korean navy seized a group of islands in the Yalu Gulf in November 1950, and guerrillas held them in 1951; that the group is the five islands named here, which guerrillas hold in the autumn of 1951, is inferred. Inferred too: all seven islands of Wonsan harbour. One account has all the important ones occupied as April opened, and names none. Yo-do, Hwangto-do, Sa-do, Mo-do and Sin-do were held when an officer came to Yo-do on 13 June, with no day for Mo-do and Sa-do. He leaves out Tae-do and Ung-do, for which the accounts differ; no account has the north on either."
+    claims: ["040.25", "040.40", "040.43", "040.44", "040.77", "040.80", "040.86", "040.87", "040.88", "040.89", "040.90", "050.2", "050.3", "050.4", "060.1", "060.6", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-07-17
+    family: south-korea
+    land: "South Korea up to a line from the Imjin by Munsan, twelve miles south-east of Kaesong, by Cheorwon and Kumhwa to the east coast a few miles south of Kosong, with Seoul, Gimpo, Chuncheon and the Hwacheon dam and the islands of the south; the west coast islands Baengnyeong-do, Daecheong-do, Cho-do, Sok-to, Taehwa-do, Sohwa-do, Ka-do, T'an-do and Sinmi-do; Sin-do, Yo-do, Ung-do, Hwangto-do, Mo-do, Sa-do and Tae-do in Wonsan harbour; and the Yang-do islands. Kaesong, Yonan, the north bank of the Han estuary, the Ongjin peninsula, and Hodo Pando, Umi-do, Kalma Pando and the town of Wonsan are not in it."
+    years: "17 July to 11 October 1951"
+    stands: [{ from: "1951-07-17", to: "1951-10-11" }]
+    basis: "Batteries on Hodo Pando, Umi-do and Kalma Pando fire on the American ships on 17 July, so all three are northern. The United Nations forces came to use seven islands of the harbour. Who held the land south of the parallel and west of the Imjin, Yonan and Ongjin, was in dispute at the talks: patrolled by guerrillas of the United Nations side in one account, lightly held by the enemy in another. It is drawn as northern, since the frigates fire on that bank and guns on it fire back. Inferred: the line, which no claim gives for these months. The US Navy chronology, a source of this story, has it on 1 August from about twelve miles south of Kosong to about twelve miles south-east of Kaesong, and on 1 October six miles south-east of Kosong with the same western end; the small gains between are not drawn. The Hwacheon dam is southern since 1 June. Cho-do and Sok-to have South Korean marines and guerrillas on them in August. Sinmi-do was attacked on 9 October and its guerrillas withdrew on 12 October, so the stage ends the day before. Mo-do and Sa-do are held by 13 June. Inferred too: that Tae-do and Ung-do are held by July, since the accounts of both differ and give them for certain only by the autumn of 1952; and that the guerrillas hold Taehwa-do, Ka-do, T'an-do and Sinmi-do through these months, since the claims have them there in the autumn, and say of the islands of the Yalu Gulf only as a group that they were seized in November 1950; and that they hold Sohwa-do, beside Taehwa-do, since Chinese troops take it only in November, on a day in dispute."
+    claims: ["040.25", "040.43", "040.44", "040.87", "040.88", "040.89", "040.90", "050.16", "050.27", "050.33", "050.34", "060.1", "060.6", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-10-23
+    family: south-korea
+    land: "As south-korea-1951-07-17, less Sinmi-do. Taehwa-do, Sohwa-do, Ka-do, T'an-do, Cho-do, Sok-to, the seven islands of Wonsan harbour and the Yang-do islands are in it. Namsi, Taechon and Saamcham are not in it."
+    years: "12 to 23 October 1951"
+    stands: [{ from: "1951-10-12", to: "1951-10-23" }]
+    basis: "On 9 October 600 men from the mainland landed on Sinmi-do, and the guerrillas withdrew on 12 October. Ka-do and T'an-do fall only on the night of 5 or 6 November, and Taehwa-do is still held in late October, when it was the only island of any importance left there. Sohwa-do is inferred: Chinese troops take it in November, on a day in dispute. Inferred: the front, which no claim gives. It is the line of the stage before, which the US Navy chronology, a source of this story, has on 1 October from six miles south-east of Kosong to about twelve miles south-east of Kaesong."
+    claims: ["040.25", "040.43", "040.44", "040.87", "040.88", "040.89", "040.90", "050.27", "060.1", "060.6", "060.18", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["namsi"] }
+  - id: south-korea-1951-11-30
+    family: south-korea
+    land: "As south-korea-1951-10-23, with the line on the east coast about four miles south-east of Kosong and on the west about two miles north of Munsan, and less Ka-do, T'an-do and Sohwa-do. Taehwa-do is in it, and so are Hwangto-do, Cho-do and Sok-to."
+    years: "30 November 1951"
+    stands: [{ from: "1951-11-30", to: "1951-11-30" }]
+    basis: "The line is the one the US Navy chronology gives for 1 December, a day later; its course between the two ends is inferred. Chinese troops took Ka-do and T'an-do on the night of 5 or 6 November. Taehwa-do falls in the night that follows this day. For Sohwa-do the claims differ: taken before this day in two accounts, and together with Taehwa-do in the Chinese one; the stage follows the two. The raid on Hwangto-do on the night of 28 November did not take the island. Cho-do and Sok-to are still held that winter."
+    claims: ["050.27", "060.1", "060.6", "060.7", "060.18", "060.24", "060.37", "060.57", "060.69", "060.70", "060.71", "070.36"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-fall-of-taehwa-do"] }
+  - id: south-korea-1951-12-01
+    family: south-korea
+    land: "As south-korea-1951-11-30, less Taehwa-do. Cho-do, Sok-to, Baengnyeong-do and Daecheong-do off the west coast, the seven islands of Wonsan harbour and the Yang-do islands are in it."
+    years: "December 1951 to July 1953"
+    stands: [{ from: "1951-12-01", to: "1953-07-26" }]
+    basis: "On 1 December 1951 the line runs from about four miles south-east of Kosong to about two miles north of Munsan, and Taehwa-do has fallen in the night before. After its fall the accounts of Taehwa-do differ: the US Air Force chronology has it retaken with the help of aircraft, and the special operations history has the guerrillas take it back within a month, while Field and the Chinese account have only its loss. The stage follows the last two and leaves the island out to its end, as the story ends Taehwa-do with the night it falls; that it stayed northern is inferred. Cho-do and Sok-to stay in United Nations hands through the winter, Ung-do and Tae-do in Wonsan harbour are held by the autumn of 1952 at the latest, and the Yang-do islands are still held after the raid of February 1952. Inferred: the course of the line between its ends, and that it stays the same until the last day of the war. The US Navy chronology, a source of this story, has the east end five miles south-east of Kosong in 1952, and the US Air Force chronology has the lines unchanged in February 1952. That the south lost ground near Kumsong in July 1953 is in the next stage: no page opens in between."
+    claims: ["040.89", "040.90", "050.27", "060.18", "060.22", "060.24", "060.37", "060.57", "060.70", "070.36"]
+    reconstruction: true
+    sections: ["060", "070"]
+    pages: { "060": ["the-meteors-over-sunchon", "the-death-of-george-davis", "the-raid-on-yang-do", "night-fighters-over-kwaksan"] }
+  - id: south-korea-1953-07-27
+    family: south-korea
+    land: "South Korea up to the line of the armistice, today's border between the two Koreas, with Seoul, Gimpo, Chuncheon, Hwacheon and Yangyang, and with Baengnyeong-do, Daecheong-do and the islands of the south; and the islands that are still to be left: Yo-do in Wonsan harbour, Cho-do and Sok-to in the west and the Yang-do islands in the east. Taehwa-do, Kaesong, Yonan, the Ongjin peninsula, Kosong, the town of Wonsan and the smaller islands of its harbour, Sin-do, Ung-do, Hwangto-do, Mo-do, Sa-do and Tae-do, are not in it."
+    years: "27 July to 1 August 1953"
+    stands: [{ from: "1953-07-27", to: "1953-08-01" }]
+    basis: "The armistice is signed and takes effect on 27 July. The United Nations side has to leave the islands beyond the demarcation line; the smaller islands of Wonsan are given up on the day of the truce, and Yo-do takes longer. Inferred: the line, whose course no claim gives. It is drawn as today's border between the two Koreas in the map's own data, which goes back to this armistice. Inferred too: that Yo-do, Cho-do, Sok-to and the Yang-do islands are still held on these days, since no claim gives the day on which each was left, and that Baengnyeong-do and Daecheong-do are among the few in the west that the United Nations side keeps, since the claim does not name them. Taehwa-do is left out as in the stage before: two accounts have it retaken after its fall, and two have only its loss."
+    claims: ["040.25", "060.22", "060.37", "060.57", "070.36", "070.47", "070.48"]
+    reconstruction: true
+    sections: ["070"]
+
+  # ---- a name of the air war, over the north's land
+  - id: mig-alley-1951
+    family: mig-alley
+    land: "The northwest of North Korea between the Yalu and the Chongchon, from the coast of the Yellow Sea inland to the upper Chongchon, with the sky over Sinuiju, Suiho, Namsi, Taechon and Chongju. The islands of the Yalu Gulf off that coast, which guerrillas hold until the autumn of 1951, are not in it. It is a name for a part of the sky: the land under it, with all its towns, is held by North Korea and its Chinese allies."
+    years: "1951 to 1953"
+    stands: [{ from: "1951-02" }]
+    basis: "The two rivers and the coast give three sides: the sources have the name for the area between the Chongchon and the Yalu. Inferred: the eastern side, which no source read gives, drawn from the upper Chongchon north to the Yalu; and the start, since the quotes give no day: the US Air Force chronology, a source of this story, has the name come up in February 1951."
+    claims: ["040.85", "050.56", "060.69"]
+    reconstruction: true
+    sections: ["040", "050", "070"]
+    pages: { "040": ["islands-of-the-partisans", "the-bridge-below-kilchu"], "050": ["the-mig-offensive"], "070": ["two-counts"] }
+notes: "Two sides hold land, so a page shows two zones, and MiG Alley on four pages whose claims or markers name it. The north is one outline, and the south lies over it in stages, so the front is one line on every page and no land is bare. The south and its allies are one zone: the Americans, the British and the other allies hold no border of their own inside it. The Chinese troops in Korea are drawn with the north for the same reason. China, the Soviet Union and Japan have families for routes, markers and units and no zone, since no claim gives land of theirs in dispute; the map draws their borders, and a marker at Antung, Mukden or Anshan takes the colour china or soviet by its holder. A stage is the front of the day its page opens; what changes later in the page's days is for its routes and text, and the days between two stages have none. Namsi, on 23 October, has a stage of its own, since Sinmi-do was lost on 12 October. The fall of Taehwa-do opens on 30 November and takes that stage, not the one of 1 December. Kilchu to Sorye Dong, 1 March to 7 April 1951, takes the stage of 1 March. The phases of Wonsan all take the stage of 10 October, in which the islands are northern until the sweep is nearly done. The small islands in Wonsan harbour and off the coasts may be missing from the coastline the zones are cut to: a marker then shows the holder. MiG Alley lies on top with the lowest number, so it cuts the north's zone there: it has the north's colour with a hatch, to read as northern land with a name. The stages of June to September 1950 follow the drawn zones of korea-invasion-1950 and korea-pusan-perimeter, which the map keeper can take the front from: content/korea-invasion-1950/shared/zones and content/korea-pusan-perimeter/shared/zones. No shared zone covers this land. The other Korea stories do not agree on colours: this one takes those of korea-pusan-perimeter, whose notes ask later stories to, with the south's teal also that of korea-invasion-1950. The red that korea-invasion-1950 and korea-road-to-war give the north would be one with Britain's and China's here, and British ships and Chinese troops fight on these pages. The box runs from Mukden and Anshan in the west to Vladivostok in the east, so that the Soviet airfields, Najin, Aoji and Hoeryong, the sea off both coasts and the American bases in Kyushu lie in it, with room for a phone held upright. The story counts nothing page by page, so there is no tally."
+read:
+  "010": "70b4b90fcc4eba076f22b7f91a5431e7de3b636c8dccef3680b39548e99b2a6f"
+  "020": "9c0966f323b58c519fa07faf1e3280be39a199841b6aacafbd34efdafa50ac55"
+  "030": "1d7404db65d158da2a3bc31380a8831efe51ad80a8e4880aa9651a003384463d"
+  "040": "6cedebedc8e5a1caecbb65a330a74e26c90e58b4261a9c4e547b0f600fbf9453"
+  "050": "c0535cbdc3c194589f5cb35acbf7dfbd542dc574f0113f7a69bfc8a9055aa92c"
+  "060": "ecfd0d3072e026c69e5dfc791869c98a284a8d2922bbd1af7a6a9b0e2ab32ec4"
+  "070": "bca11ad699610c3e1d4e167c3f80a09954b92813f7853705440df87ad67dae4e"

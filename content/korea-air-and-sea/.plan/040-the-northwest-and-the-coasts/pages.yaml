@@ -4,6 +4,7 @@
   when: "1951-01-03"
   until: "1951-01-05"
   tells: "The United Nations armies have left the north, the last of them by sea from Hungnam in December. On 3 and 5 January about 60 B-29s each day drop fire bombs on Pyongyang, where people still live. By the American count 35 percent of the built-up area is destroyed. The city's radio says that it burned like a furnace for two days."
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.72"]
   markers: [pyongyang-january, hungnam-january]
   battles: []
 - id: china-enters-the-air-war
@@ -11,6 +12,7 @@
   date: "19 – 21 January 1951"
   when: "1951-01-21"
   tells: "On 21 January six Chinese MiG-15s led by Li Han attack American F-84s that bomb the railway bridge over the Chongchon: the Chinese air force enters the war. Each side claims a victory, and each tells its own account of the fight. A line names two American bombings of civilians in the south on the days before: the village of Sansung-dong on 19 January and the cave near Danyang on 20 January."
+  rests_on: ["040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21", "040.22", "040.84"]
   markers: [chongchon-bridge-january, antung-january, sansung-dong, danyang-cave]
   battles:
     - { id: chinese-air-force-1951, phases: false }
@@ -20,6 +22,7 @@
   when: "1951-01-23"
   until: "1951-02"
   tells: "North Korean partisans have withdrawn to the islands off the west coast. In February the US Army forms a base for them on Baengnyeong-do, for raids on the mainland of Hwanghae. In the air, F-84s attack the airfield at Sinuiju on 23 January and fight MiG-15s over it for half an hour. The American count has MiGs shot down and no F-84 lost, and the Chinese account has no aircraft shot down."
+  rests_on: ["040.23", "040.24", "040.25", "040.26", "040.28", "040.29", "040.30", "040.31", "040.32", "040.85"]
   markers: [baengnyeong-do, hwanghae-coast, sinuiju-airfield-january]
   battles: []
 - id: the-siege-of-wonsan-opens
@@ -28,6 +31,7 @@
   when: "1951-02-16"
   until: "1951-02-24"
   tells: "Wonsan is in North Korean hands again. On 16 February two American destroyers, Wallace L. Lind and Ozbourn, open fire on the harbour from a small swept area, and the siege begins. Two days later guns on the island of Sin-do hit Ozbourn. On 24 February, after a bombardment of two hours, 210 South Korean marines land on Sin-do and take it without a fight."
+  rests_on: ["040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39", "040.40", "040.41", "040.42", "040.43", "040.44", "040.45"]
   markers: [wonsan-february, sin-do-february, yo-do-february, hwangto-do-february, kalma-peninsula-february]
   battles:
     - { id: wonsan-siege-opens-1951, phases: false }
@@ -37,6 +41,7 @@
   when: "1951-03-01"
   until: "1951-04-07"
   tells: "In the northwest, on 1 March, MiG-15s catch eighteen B-29s without their escort at Kogunyong and damage ten. On the east coast, from 2 March, aircraft of the carrier Princeton break a high railway bridge south of Kilchu again and again while the North Koreans rebuild it. After the strikes of 2 April the builders give it up and lay a four-mile bypass. On 7 April British Royal Marines land at Sorye Dong, farther down the same railway, blow up a stretch of track and leave again the same day."
+  rests_on: ["040.46", "040.47", "040.48", "040.49", "040.50", "040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58", "040.59", "040.83", "040.85", "040.86"]
   markers: [kogunyong, kilchu-bridge, songjin-march, sorye-dong]
   battles: []
 - id: bombers-over-the-sinuiju-bridge
@@ -44,6 +49,7 @@
   date: "12 April 1951"
   when: "1951-04-12"
   tells: "B-29s with a large escort of fighters attack the railway bridge over the Yalu at Sinuiju, which carries supplies from China. MiG-15s break through to the bombers and shoot down three by the American count. The bridge is hit and still stands, and General Stratemeyer, who commands the American air forces in the Far East, calls it too costly a target for the B-29s."
+  rests_on: ["040.60", "040.61", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.73", "040.84"]
   markers: [sinuiju-bridge-april, antung-april]
   battles:
     - { id: sinuiju-bridge-1951, phases: false }
@@ -53,5 +59,6 @@
   when: "1951-04-30"
   until: "1951-05-01"
   tells: "An attack by land on the Hwacheon dam failed in April, and its gates let whoever holds them flood the river below. On 30 April six Skyraiders from the carrier Princeton bomb the dam and do not break its gates open. The next day eight come back with torpedoes, and six run true. One gate is knocked out and a second is broken, and the water runs out."
+  rests_on: ["040.55", "040.74", "040.75", "040.76", "040.77", "040.78", "040.79", "040.80", "040.81", "040.82", "040.83"]
   markers: [hwacheon-dam-april, princeton-april]
   battles: []

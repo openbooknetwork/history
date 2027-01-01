@@ -4,7 +4,8 @@
   when: "1951-11-30"
   until: "1951-12-01"
   tells: "Both sides fight for the small islands off the coasts of North Korea. Chinese bombers struck Taehwa-do on 6 November, and on the night of 28 November North Koreans raided Hwangto-do in Wonsan harbour. On 30 November American Sabres attack the Chinese Tu-2 bombers on their way to Taehwa-do and shoot down eight of twelve by the American count; the Chinese account has only nine bombers in all. That night Chinese troops land under the fire of guns on Ka-do and take the island. Of some 1,200 guerrillas and inhabitants about a quarter get out."
-  markers: [taehwa-do, ka-do, hwangto-do-november, wonsan-november]
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11", "060.12", "060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.23", "060.24", "060.69", "060.70", "060.71"]
+  markers: [taehwa-do, ka-do, yongampo-november, hwangto-do-november, wonsan-november]
   battles:
     - { id: taehwa-do-1951, phases: false }
 - id: the-meteors-over-sunchon
@@ -12,7 +13,8 @@
   date: "1 December 1951"
   when: "1951-12-01"
   tells: "Soviet pilots in MiG-15s attack the Meteor jets of the Australian 77 Squadron high over Sunchon and shoot down three. The Australians claim MiGs of their own, and the Soviet records have none lost. The squadron is then moved from fighting other aircraft to attacks on the ground."
-  markers: [sunchon-december, pyongyang-winter]
+  rests_on: ["060.24", "060.25", "060.26", "060.27", "060.28", "060.29", "060.31", "060.32", "060.33", "060.34"]
+  markers: [sunchon-december, pyongyang-winter, gimpo-december-1951]
   battles:
     - { id: sunchon-meteors-1951, phases: false }
 - id: the-death-of-george-davis
@@ -20,7 +22,8 @@
   date: "23 December 1951 – 10 February 1952"
   when: "1952-02-10"
   tells: "On 23 December American air intelligence admitted that North Korean repair crews had opened the railways to Pyongyang again, and by 23 January 20,476 refugees had been taken off the west coast islands. On 10 February Sabres cover an attack on the railway near Kunu-ri. Major George Davis, the leading American jet pilot at that time, leaves them with his wingman to attack MiG-15s over the northwest, shoots down two and is killed. The Chinese credit their pilot Zhang Jihui and say that the wreck lay near Pakchon."
-  markers: [kunu-ri-february, pakchon-february, pyongyang-winter, cho-do]
+  rests_on: ["060.35", "060.36", "060.37", "060.38", "060.39", "060.40", "060.41", "060.42", "060.43", "060.44", "060.45", "060.46", "060.70"]
+  markers: [kunu-ri-february, pakchon-february, taechon-february, antung-february-1952, pyongyang-winter, cho-do]
   battles:
     - { id: davis-killed-1952, phases: false }
 - id: the-raid-on-yang-do
@@ -28,6 +31,7 @@
   date: "20 February 1952"
   when: "1952-02-20"
   tells: "About 250 North Koreans cross in sampans to the Yang-do islands off Songjin after midnight, under the fire of guns on the mainland. The garrison beats them. One New Zealand and two American warships fire on the guns on the shore and sink many of the boats in the strait."
+  rests_on: ["060.47", "060.48", "060.49", "060.50", "060.51", "060.52", "060.53", "060.54", "060.55", "060.56", "060.57", "060.58"]
   markers: [yang-do, east-yang-do, songjin-february]
   battles:
     - { id: yang-do-1952, phases: false }
@@ -36,6 +40,7 @@
   date: "25 March – 10 June 1952"
   when: "1952-06-10"
   tells: "By day the railways are bombed and mended as before: the stretch between Chongju and Sinanju, struck on 25 and 26 March, was rebuilt by 30 March. On 19 May partisans raided the mainland near Haeju with the help of British and Australian ships. The B-29s now fly by night. On 10 June searchlights catch them on their way to the railway bridges at Kwaksan, MiGs attack them in the dark, and two are lost. The sources count from four to eleven bombers."
+  rests_on: ["060.59", "060.60", "060.61", "060.62", "060.63", "060.64", "060.65", "060.66", "060.67", "060.68"]
   markers: [kwaksan, chongju-march, sinanju-march, haeju-may]
   battles:
     - { id: kwaksan-1952, phases: false }

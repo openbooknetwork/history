@@ -1,4 +1,18 @@
 id: korea-air-and-sea
 title: "The War in the Air and at Sea"
+draft: true
 languages:
 - en
+extent: [120.5, 31.5, 136.0, 45.5]
+land: [North Korea, South Korea]
+countries: [China, Japan, North Korea, Russia, South Korea]
+max_zoom: 16
+families:
+  mig-alley: {priority: 0, color: '#7b3fa0', color_dark: '#bd8fe0', pattern: hatch}
+  south-korea: {priority: 1, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [southern, south-korean, rok, partisans]}
+  north-korea: {priority: 2, color: '#7b3fa0', color_dark: '#bd8fe0', aliases: [northern, north-korean, dprk]}
+  usa: {priority: 3, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, americans, united-states]}
+  britain: {priority: 4, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british, commonwealth, australia, australian, new-zealand, canada, canadian]}
+  soviet: {priority: 5, color: '#2e8b57', color_dark: '#5fcf8f', pattern: cross, aliases: [soviet-union, soviets]}
+  china: {priority: 6, color: '#a8322d', color_dark: '#e88a7d', pattern: dots, aliases: [chinese]}
+  japan: {priority: 7, color: '#b03a7a', color_dark: '#e07ab0', pattern: cross, aliases: [japanese]}

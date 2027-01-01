@@ -1,0 +1,269 @@
+# text.yaml of 030 mines-fire-and-jets: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "October – December 1950"
+  opens: "10 October 1950. Inchon has been in American hands since the landing of 15 September, and the front runs north of the 38th parallel. The United Nations side commands the sea off both coasts, and its aircraft have met no jet over Korea. The reader has met MacArthur, Stratemeyer, Struble and O'Donnell, the B-29, Task Force 77 and napalm, and has read of the bombs on Seoul and Wolmi-do in the sections before."
+  introduces: ["Richard Spofford", "Allan Smith", "Earle Partridge", "Evans Stephens", "Russell Brown", "Kharitonov", "Semyon Khominich", "William Amen", "Mikhail Grachev", "Stephen Archer", "Ivan Belov", "Bruce Hinton", "Yakov Yefromeyenko", "Yo-do", "Ung-do", "Sin-do", "Hwangto-do", "the Kalma peninsula", "Kanggye", "Antung", "Hyesanjin", "Chinnampo", "Mukden", "Anshan", "Suiho", "the MiG-15", "the F-80", "the F-86 Sabre", "the 64th Fighter Aviation Corps"]
+  hands_on: "17 December 1950. The United Nations armies are back south of the 38th parallel, apart from the beachhead at Hungnam, and Wonsan and Pyongyang are given up. The towns along the Yalu are burned, the railway bridge at Sinuiju stands, and Soviet pilots in MiG-15s fight over the northwest. The first Sabres fly from Gimpo and have shot down one MiG. Left open: whether the Sabres can hold the sky near the Yalu, whether Gimpo can be kept as the front comes south, and what becomes of Wonsan, which is northern again."
+  left_out:
+    - { event: "The loss of the first Sabre to a MiG on 22 December 1950 (030.95)", why: "It comes five days after the last page of the section, and a page does not look ahead." }
+    - { event: "The message of Allan Smith after 12 October that the US Navy had lost control of the sea (030.42)", why: "It follows the loss of Pirate and Pledge, so it belongs to a phase page of wonsan-mines-1950 and not to the lead page." }
+    - { event: "The dead and wounded of Brush, Mansfield and YMS-509 (030.5)", why: "The counts differ, and the lead page needs only that five ships were struck and that Magpie sank." }
+    - { event: "The B-29 attacks on the other Yalu bridges after 21 November 1950", why: "They come after the last day of the page on the bridges, and no claim of the section holds them." }
+pages:
+  the-mines-of-wonsan:
+    account: >-
+      The page leads into the sweep and stops as the first ships start. After Inchon, MacArthur directs planning on 26
+      September for a second landing, at Wonsan on the east coast (030.1). X Corps is to go by sea, with the 1st
+      Marine Division and the 7th Infantry Division, and the landing is due ten days after this page opens. The
+      sea there is already closed. Since late July or early August barges
+      towed by small boats have laid mines off the town. The mines are Soviet, and Soviet naval officers trained the
+      crews, put the magnetic mines together and planned the fields (030.10). Some 2,000 to 3,000 lie there, by
+      different counts (030.9). The fleet has learned in a week what mines do: between 26 September and 2 October
+      they struck five American and South Korean ships off the coasts, and Magpie, a small American minesweeper, sank
+      with 21 of her crew (030.2, 030.3, 030.4). A clause tells the other scare of these days: on 8 October two
+      American F-80 jets that had lost their way fired again and again on an airfield in the Soviet Union, near
+      Vladivostok (030.6). Then the harbour, as the reader sees it on the map. Yo-do lies in the middle of the
+      approach, Ung-do north of it, Sin-do further in and Hwangto-do in the south; the beaches are on the Kalma
+      peninsula in front of the town. The direct way in passes south of Yo-do, and a longer one passes between Yo-do
+      and Ung-do (030.11, 030.12). South Korean troops reach the town by land on this same day, but the islands stay
+      northern (030.15, 030.16). The force that has to clear the way is small: Captain Spofford, in the destroyer
+      Collett, has three steel sweepers, Pirate, Pledge and Incredible, seven small wooden ones, two
+      destroyer-minesweepers, and South Korean and Japanese sweepers (030.7, 030.8). At dawn on 10 October the
+      first of them start on the direct way. What changes on the map: nothing yet; the harbour is shut. The page does
+      not say which ships will sink, that guns are hidden on the islands, or which way will be given up.
+    files:
+      - { file: ".references/web.archive.org-ory.navy.mil-about-us-leadership-director-directors-corner-h-grams-h-gram-055-h-055-1.txt", read: "Planning for Wonsan Landings, and on to the start of the sweep on 10 October" }
+      - { file: ".references/archive.org-load-TheSeaServicesInTheKoreanWar1950-1953-TheSeaServicesInTheKoreanWar1950-1953-djvu.txt.txt", read: "Field, chapter 7, section 3, The Clearance of South Korea, and chapter 8, sections 1 and 2; Cagle and Manson, chapter 4, The Battle of the Mines (Part I, Wonsan), up to 10 October" }
+      - { file: ".references/archive.org-download-DTIC-ADA529052-DTIC-ADA529052-djvu.txt.txt", read: "Chapter 2, Wonsan: A Case Study, the part before the sweep" }
+      - { file: ".references/archive.org-download-DTIC-ADA539219-DTIC-ADA539219-djvu.txt.txt", read: "The Russian Role; The Minelayers: who laid the mines, and how many" }
+    passages: ["Field, History of United States Naval Operations: Korea, ch. 7 section 3 and ch. 8 sections 1 and 2", "Cagle and Manson, The Sea War in Korea, ch. 4"]
+    disputes:
+      - { claim: "030.2", how: "the text says five American and South Korean ships between 26 September and 2 October, and gives no day or place for the two South Korean ones" }
+      - { claim: "030.3", how: "the text gives no day for the loss of Magpie, and a note says that the sources have 29 September or 1 October" }
+      - { claim: "030.4", how: "the text says that 21 of her crew were lost, on which all agree, and leaves out the size of the crew" }
+      - { claim: "030.8", how: "the text says South Korean and Japanese sweepers with no number" }
+      - { claim: "030.9", how: "the text says some 2,000 to 3,000 mines, and a note gives the counts: about 2,000 in the Marine Corps history, more than 2,000 in Field, about 3,000 in Cagle and Manson" }
+      - { claim: "030.13", how: "the text has the longer way pass between Yo-do and Ung-do, as the naval histories do. Hwangto-do stands in the south of the harbour and not on that way" }
+      - { claim: "030.15", how: "the text says that South Korean troops reach the town on 10 October, and not that it is secure, which one study puts on 11 October" }
+    sources:
+      - "James A. Field Jr., History of United States Naval Operations: Korea (1962), chapters 7 and 8"
+      - "Malcolm W. Cagle and Frank A. Manson, The Sea War in Korea (1957), chapter 4"
+      - "Samuel J. Cox, H-Gram 055-1, \"Wonsan: October–November 1950\", Naval History and Heritage Command (2020)"
+      - "Paul McElroy, The Mining of Wonsan Harbor, North Korea in 1950 (1999)"
+      - "Jason D. Menarchik, North Korean Protective Mine Warfare (2010)"
+    images:
+      - { name: wonsan-harbour-1950, shows: "Wonsan harbour or its islands from the air or from a ship, 1950 or 1951" }
+      - { name: soviet-moored-mine-korea, shows: "a Soviet-made moored mine of the kind laid off Korea, afloat or on a deck" }
+      - { name: magpie-minesweeper, shows: "the American minesweeper Magpie, or a wooden sweeper of her class" }
+  kanggye-burns:
+    account: >-
+      The war has changed sides again. Chinese troops have crossed the Yalu since 19 October, unseen, and on the night
+      of 1 November they and American troops first fought each other, at Unsan (030.43). The Eighth Army draws back
+      to the south bank of the Chongchon (030.44). On 1 November, too, jets came over the Yalu for the first time:
+      the MiG-15, the Soviet jet fighter, with Soviet pilots, attacked American aircraft near Sinuiju (030.45). On 3
+      November Stratemeyer proposes to burn Kanggye and other towns as a lesson, and MacArthur answers: "Burn it if
+      you so desire" (030.49). Until now Washington and MacArthur's headquarters had held back fire bombing of towns
+      (030.50). On 5 November MacArthur orders two weeks of the greatest air effort: first the Korean end of every
+      bridge on the Yalu, then, from the border south to the front, "every means of communication and every
+      installation, factory, city, and village". Only Najin, the Suiho dam and the other power plants are spared, and
+      no aircraft may cross the border (030.47). That same day 21 B-29s drop 170 tons of fire bombs on Kanggye, a
+      town in the mountains, and burn 65 percent of its built-up area by the count of the US Air Force (030.51,
+      030.52). It is the first planned fire raid on a town in this war. The day before, clouds had saved Kanggye, and
+      the bombs fell on Chongjin. To Washington Stratemeyer calls the whole town an arsenal; to MacArthur he had
+      spoken of a lesson, of its roads and railways, and of troops thought to be in it (030.53). No source read
+      counts the people killed, and the text says so plainly. What changes on
+      the map: a town burns, and every town between the front and the Yalu is now a target.
+    files:
+      - { file: ".references/web.archive.org-web-2023-https-apjjf.org-wp-content-uploads-2023-11-article-999.txt", read: "The Korean War: from Stratemeyer's requests of October and 3 November to the burning of Kanggye" }
+      - { file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt", read: "Chapter 7, sections 5 and 6: the Chinese volunteers, and Air Battle at the Yalu as far as the raid on Kanggye" }
+      - { file: ".references/marxists.org-chinese-reference-books-szh-2003-25.txt", read: "Second afterword (余论二), the paragraph on 1 November 1950, with the Soviet report to Stalin" }
+    passages: ["Conway-Lanz, The Ethics of Bombing Civilians After World War II, the part on the Korean War", "Futrell, The United States Air Force in Korea, ch. 7 sections 5 and 6"]
+    disputes:
+      - { claim: "030.45", how: "the text says that MiG-15s attacked American aircraft near Sinuiju and gives no number: one account has six jets, another four" }
+      - { claim: "030.46", how: "where the text tells what came of it, it gives both sides: the Soviet report claims two aircraft shot down by the MiGs, and the American histories have every one of them get away" }
+      - { claim: "030.52", how: "the text says 65 percent by the count of the US Air Force. Its later figure of 75 percent stays off this page" }
+    sources:
+      - "Sahr Conway-Lanz, \"The Ethics of Bombing Civilians After World War II\", Asia-Pacific Journal"
+      - "Robert F. Futrell, The United States Air Force in Korea 1950–1953, chapter 7"
+      - "A. Timothy Warnock (ed.), The USAF in Korea: A Chronology 1950–1953"
+      - "Shen Zhihua, Mao Zedong, Stalin and the Korean War (2003, in Chinese), second afterword, on the Soviet air force"
+    images:
+      - { name: kanggye-1950, shows: "Kanggye from the air before, during or after the raid of November 1950, or another view of the town from before the war", "on": marker kanggye }
+      - { name: b-29-fire-bombs-korea, shows: "B-29s dropping bombs over North Korea in the autumn of 1950" }
+      - { name: stratemeyer-1950, shows: "General George Stratemeyer in 1950, alone or with MacArthur" }
+  jets-fight-jets:
+    account: >-
+      8 November 1950, over Sinuiju. The bombers are on their way to the town, and the guns around it have to be
+      silenced first. F-80 jets and F-51 Mustangs of the US Fifth Air Force go in low with machine guns, rockets and
+      napalm, while other F-80s fly above them as cover (030.54). MiG-15s come over the Yalu from Antung, with
+      Soviet pilots (030.58). The MiG is about 100 miles an hour faster than the F-80 and climbs far better (030.59).
+      Lieutenant Colonel Evans Stephens leads four F-80s that have fired on the guns and are climbing back to 18,000
+      feet when they see eight MiGs across the river at their own height (030.55). The MiGs dive into them. One
+      sweeps past and turns left, and Stephens's wingman, Lieutenant Russell Brown, cuts inside the turn and fires
+      until, as he reports, it blows up. The US Air Force counts this as the first victory of one jet over another. The
+      other side tells it differently, and the page gives both: by Soviet records the pilot, Kharitonov, pulled out of
+      his dive low down and got home, and no MiG was lost that day (030.56). The Russian side gives the first victory to
+      Senior Lieutenant Semyon Khominich, for an F-80 on 1 November, which the Americans count as lost to ground fire
+      (030.57). The page does not say who is right. What changes on the map: nothing on the ground. The sky over the
+      Yalu is no longer American alone. The page ends with the bombers still to come. The text links both Antung and Sinuiju, whose markers stand close together.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA440091-DTIC-ADA440091-djvu.txt.txt", read: "The pages on 6 to 10 November 1950: the Mustangs, Stephens's flight and Brown" }
+      - { file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt", read: "Chapter 7, section 6, Air Battle at the Yalu, the passage on 8 November; chapter 8, section 2, on the speed of the MiG and the F-80" }
+      - { file: ".wikipedia/Lockheed_P-80_Shooting_Star.wiki", read: "The part on the Korean War, with Khominich, Brown and Kharitonov" }
+      - { file: ".references/lk.iccaras.ru-assets-components-dsgfileupload-files-31418050.txt", read: "The paragraph on the first victory in a battle of jets, in Russian" }
+    passages: ["Y'Blood, MiG Alley, the passage on 8 November 1950", "Futrell, The United States Air Force in Korea, ch. 7 section 6"]
+    disputes:
+      - { claim: "030.54", how: "the text has the fight before the bombers arrive, as Futrell does, and a note says that Hallion puts it during their attack" }
+      - { claim: "030.56", how: "the text gives the American count and the Soviet records side by side, each named, and does not choose. The note of the card names both" }
+      - { claim: "030.57", how: "the text says that the US Air Force counts Brown as the first and that the Russian side names Khominich" }
+    sources:
+      - "William T. Y'Blood, MiG Alley: The Fight for Air Superiority"
+      - "Robert F. Futrell, The United States Air Force in Korea 1950–1953, chapters 7 and 8"
+      - "S. I. Pokladov, on the air forces of both sides in the war in Korea (2023, in Russian)"
+      - "Wikipedia, \"Lockheed P-80 Shooting Star\""
+    images:
+      - { name: russell-brown-1950, shows: "Lieutenant Russell Brown, or an F-80 of the 51st Fighter-Interceptor Group in Korea", "on": card first-jet-battle-1950 }
+      - { name: mig-15-in-flight, shows: "a MiG-15 of the Korean War in flight" }
+  sinuiju-burns:
+    account: >-
+      The same day, shortly before noon. Sinuiju is a provincial capital on the south bank of the Yalu, tied by two
+      long bridges to Antung in Manchuria. Over 60,000 people live there by one estimate, and many have already
+      fled across the river (030.63). Kim Il Sung's government had gone there after the fall of Pyongyang (030.65).
+      Stratemeyer had asked in October to burn the town without warning, and was refused; on 3 November MacArthur
+      refused again, and by the evening he had changed his mind (030.66). On 6 November the Joint Chiefs of Staff put
+      off all bombing within five miles of the border. MacArthur answered that men and supplies were pouring over the
+      bridges, and the same day they let the attack go on (030.67). Now seventy B-29s drop fire bombs on the town,
+      the largest fire raid of the war by the US Air Force's own chronology, and nine more aim at the two bridges (030.61). Guns
+      fire from the Manchurian side, where the Americans may not fire back, so the bombers stay above 18,000 feet, too
+      high to hit a bridge well (030.69). By the Air Force's photographs 60 percent of the built-up area is burned
+      out, and General O'Donnell reports that "the town was gone" (030.62). One historian gives 2,000 dead and names
+      no source (030.64). No bomber is lost (030.60). The two bridges are damaged on the Korean side, still stand, and
+      traffic goes on over them (030.68). The page ends with what the order of 5 November did to the towns: by a count
+      of 28 November, 95 percent of the built-up area of Manpojin was destroyed, 90 of Hoeryong, 85 of Chosan and 75 of Huichon
+      (030.70). What changes on the map: a provincial capital burns, and the way over the Yalu stays open. The text links Antung and the Yalu, whose markers stand close together.
+    files:
+      - { file: ".references/web.archive.org-web-2023-https-apjjf.org-wp-content-uploads-2023-11-article-999.txt", read: "The Korean War: Sinuiju, from October to the raid of 8 November, and the count of 28 November" }
+      - { file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt", read: "Chapter 7, section 6, Air Battle at the Yalu: the orders of 6 November, the raid and the bridges" }
+      - { file: ".references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch06.txt", read: "Halt phase redux: the paragraph on 8 November" }
+      - { file: ".references/archive.org-download-DTIC-ADA440095-DTIC-ADA440095-djvu.txt.txt", read: "The pages on Sinuiju and the bridges in November 1950" }
+    passages: ["Conway-Lanz, The Ethics of Bombing Civilians After World War II, the part on the Korean War", "Futrell, The United States Air Force in Korea, ch. 7 section 6"]
+    disputes:
+      - { claim: "030.63", how: "the text says over 60,000 people by one estimate, many of whom had fled. A note says that another history has close to 100,000 in peacetime" }
+      - { claim: "030.64", how: "the text gives the 2,000 dead as one historian's number, with no source named for it, and says that no other count is known" }
+      - { claim: "030.54", how: "the fight of the jets is the page before; this page has it over when the bombers come, as Futrell does" }
+    sources:
+      - "Sahr Conway-Lanz, \"The Ethics of Bombing Civilians After World War II\", Asia-Pacific Journal"
+      - "Robert F. Futrell, The United States Air Force in Korea 1950–1953, chapter 7"
+      - "Richard Hallion, \"The air war in Korea\", ANU Press, chapter 6"
+      - "Wayne Thompson and Bernard C. Nalty, Within Limits: The U.S. Air Force and the Korean War (1996)"
+    images:
+      - { name: sinuiju-raid-november-1950, shows: "Sinuiju and the bridges from the air in November 1950, with smoke or burned blocks", "on": marker sinuiju-bridges-november }
+      - { name: sinuiju-before-the-war, shows: "a street, a station or a view of Sinuiju from before the war" }
+  the-yalu-bridges:
+    account: >-
+      The bombers have failed to cut the bridges, and the navy is asked to try. From 9 November aircraft from the
+      carriers Valley Forge, Philippine Sea and Leyte, of Task Force 77, fly from the Sea of Japan over 220 miles
+      across the mountains (030.71). They may hit only the first span on the Korean side, and may not cross the border or
+      silence the guns beyond it. They attack on eight days up to 21 November, and fly 593 sorties (030.72). The road
+      bridge at Sinuiju and two lighter bridges at Hyesanjin, far up the river, come down. The railway bridge at Sinuiju
+      stands (030.73). MiGs rise against them too. On 9 November Lieutenant Commander William Amen of Philippine Sea
+      shoots one down from a Panther jet, and the Soviet side confirms that loss: Captain Grachev is killed (030.77).
+      B-29s try once more on 14 and 15 November and do little harm, while MiGs badly damage two of them, and MacArthur
+      agrees that Sinuiju is too strongly defended for them (030.75). None of it stops the crossing. The Chinese lay four
+      pontoon bridges, and by 19 November the Yalu is frozen between Sinuiju and Uiju (030.76). On 21 November
+      American troops reach the river at Hyesanjin and find the town deserted (030.78). Meanwhile, on the
+      west coast, the other mined port is opened. Chinnampo, the port of Pyongyang, is held but shut by mines
+      (030.79). Commander Stephen Archer's sweepers begin on 29 October, and a North Korean river pilot helps to show
+      where the mines lie. Small ships come in from the first week of November, and by 17 November the port is open to
+      all shipping, with no ship and no life lost (030.80, 030.81, 030.82). What changes on the map: three bridges are
+      down, the crossing goes on over the ice, and the Eighth Army has a port. The text links Antung, whose marker waits under that of Sinuiju.
+    files:
+      - { file: ".references/archive.org-load-TheSeaServicesInTheKoreanWar1950-1953-TheSeaServicesInTheKoreanWar1950-1953-djvu.txt.txt", read: "Field, chapter 8, section 2 on Chinnampo and section 4, New Plans and New Problems; Cagle and Manson, chapter 5, The Battle of the Mines (Part II, Chinnampo), and in chapter 8 the pages on the Yalu bridges" }
+      - { file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt", read: "Chapter 7, section 6, Air Battle at the Yalu: the carriers and the B-29s from 9 November" }
+      - { file: ".references/web.archive.org-ory.navy.mil-about-us-leadership-director-directors-corner-h-grams-h-gram-055-h-055-1.txt", read: "The part on Chinnampo, near the end" }
+      - { file: ".references/archive.org-download-DTIC-ADA440095-DTIC-ADA440095-djvu.txt.txt", read: "The pages on the Yalu bridges in the rest of November 1950" }
+    passages: ["Cagle and Manson, The Sea War in Korea, ch. 5 and ch. 8", "Field, History of United States Naval Operations: Korea, ch. 8", "Futrell, The United States Air Force in Korea, ch. 7 section 6"]
+    disputes:
+      - { claim: "030.73", how: "the text gives the road bridge to the carrier aircraft, as the American histories do, and names them as its source in a note" }
+      - { claim: "030.74", how: "the same note says that a Chinese account has bombers break the road bridge on 14 November" }
+      - { claim: "030.75", how: "the text says 14 and 15 November for the two attacks together, and gives no single day for the two damaged bombers" }
+      - { claim: "030.77", how: "the text has 9 November, the day of the naval history and of the Soviet list of losses, and a note says that other accounts put the navy's first fight with MiGs later" }
+      - { claim: "030.81", how: "the text says open to all shipping by 17 November, as the US Navy chronology has it, and a note says that Field has the deep channel open three days later" }
+    sources:
+      - "Malcolm W. Cagle and Frank A. Manson, The Sea War in Korea (1957), chapters 5 and 8"
+      - "James A. Field Jr., History of United States Naval Operations: Korea (1962), chapter 8"
+      - "Robert F. Futrell, The United States Air Force in Korea 1950–1953, chapter 7"
+      - "US Navy, Korean War: Chronology of U.S. Pacific Fleet Operations, June–December 1950"
+      - "Samuel J. Cox, H-Gram 055-1, \"Wonsan: October–November 1950\", Naval History and Heritage Command (2020)"
+      - "Wikipedia, \"Yalu River Broken Bridge\""
+    images:
+      - { name: yalu-bridges-attack-1950, shows: "the bridges between Sinuiju and Antung under attack from the air, November 1950" }
+      - { name: carrier-aircraft-korea-1950, shows: "Skyraiders, Corsairs or Panthers on the deck of Valley Forge, Philippine Sea or Leyte in the autumn of 1950", "on": route task-force-77-1950-sinuiju }
+      - { name: hyesanjin-yalu-1950, shows: "American soldiers at the Yalu at Hyesanjin, 21 November 1950", "on": marker hyesanjin }
+  the-soviet-fighter-corps:
+    account: >-
+      The pilots who came over the Yalu on 1 November now get a command of their own. Late in November three Soviet
+      fighter divisions in northeast China, the 28th, 50th and 151st, are joined into the 64th Fighter Aviation Corps
+      (030.83, 030.84). Its first commander is Major General Ivan Belov (030.88). Its fighters have flown from
+      Mukden and Anshan, deep in Manchuria, and at about this time they move to Antung, on the river itself (030.87). The
+      corps is to shield the bridges over the Yalu, the airfields around Antung, the Suiho power plant and the rear of
+      the Chinese and North Korean armies (030.85). At first its pilots may go no further than the Yalu and the coast;
+      as the armies move south they are to cover a strip 75 kilometres deep (030.86). All this is secret. The pilots wear
+      foreign uniforms, their aircraft carry foreign markings, and they are ordered to speak Korean on the radio, which does not
+      last in the heat of a fight (030.89). The Soviet Union says nothing, and its veterans tell of it openly only some forty
+      years later. In these same days the land war turns. Chinese troops strike the Eighth Army in the west from 25
+      November, and by 28 November both parts of MacArthur's force are in retreat (030.90). The supply lines that the corps
+      covers feed that attack. What changes on the map: the Soviet fighters stand at Antung, beside the
+      bridges they cover. The text links Sinuiju, whose marker waits under that of Antung.
+    files:
+      - { file: ".references/web.archive.org-.wilsoncenter.org-document-report-64th-fighter-aviation-corps-soviet-air-forces-korea.txt", read: "The opening of the report, in Russian and in English: the task, the limits and the forming of the corps" }
+      - { file: ".references/marxists.org-chinese-reference-books-szh-2003-25.txt", read: "Second afterword (余论二), the paragraph after 1 November 1950: the forming of the corps, Belov and the move to Antung" }
+      - { file: ".references/airandspaceforces.com-article-0291russians.txt", read: "From the opening to The First MiG-15s Arrive: the secrecy" }
+      - { file: ".references/archive.org-download-DTIC-ADA440091-DTIC-ADA440091-djvu.txt.txt", read: "The pages on the Soviet pilots, their uniforms and the radio" }
+    passages: ["Report of the 64th Fighter Aviation Corps, 1953, the opening", "Shen Zhihua, on the Soviet air force in the Korean War, the paragraph on the forming of the corps"]
+    disputes:
+      - { claim: "030.83", how: "the text says late in November, and a note says that 27 November stands in one account and that the report of the corps commander says only the end of November" }
+      - { claim: "030.84", how: "the text has the three divisions of the report of the corps. Shen's two divisions are left to a note" }
+      - { claim: "030.88", how: "the text calls Belov a major general, as Shen and Pokladov do" }
+      - { claim: "030.45", how: "a clause alone looks back to 1 November, with no number of aircraft" }
+      - { claim: "030.46", how: "the clause on 1 November says nothing of losses: the page of Kanggye tells both sides" }
+    sources:
+      - "Report of the 64th Fighter Aviation Corps of the Soviet Air Forces in Korea (1953), Wilson Center Digital Archive"
+      - "Shen Zhihua, Mao Zedong, Stalin and the Korean War (2003, in Chinese), second afterword, on the Soviet air force"
+      - "Steven J. Zaloga, \"The Russians in MiG Alley\", Air & Space Forces Magazine, February 1991"
+      - "William T. Y'Blood, MiG Alley: The Fight for Air Superiority"
+      - "Wikipedia, \"64-й истребительный авиационный корпус\""
+    images:
+      - { name: soviet-pilots-antung, shows: "Soviet pilots of the 64th Fighter Aviation Corps, or their MiG-15s, at an airfield in northeast China, 1950 to 1952", "on": marker antung-november }
+      - { name: suiho-dam-view, shows: "the Suiho dam on the Yalu, before or during the war", "on": marker suiho-november }
+  the-first-sabres:
+    account: >-
+      The Americans need a fighter that can meet the MiG-15. Stratemeyer asked for better ones on 7 November, and the
+      next day Washington promised him a wing of the F-86 Sabre, the newest American jet fighter (030.91). The
+      aircraft crossed the Pacific by ship. By mid December the war on the ground is going the other way: Pyongyang
+      was left on 5 December, and the Eighth Army is south of the 38th parallel (030.92, 030.93). A detachment of 32 Sabres of the
+      4th Fighter-Interceptor Wing flies from Gimpo, near Seoul, first on 15 December. The two fighters are about
+      equal: the MiG climbs better, flies higher and has cannon, the Sabre has six machine guns, and from Gimpo it has
+      fuel for only a short patrol at the Yalu (030.97). On the afternoon of 17 December Lieutenant Colonel Bruce
+      Hinton, commander of the 336th Fighter-Interceptor Squadron, leads four Sabres north, flying slowly to save fuel
+      (030.94, 030.96). A few miles south of Sinuiju they see four MiG-15s below them, still climbing. The Soviet pilots
+      seem to take them for the slower F-80s. The Sabres dive, the MiGs run for the Yalu, and Hinton closes behind one and
+      fires until it burns and falls. The other three get away. It is the first MiG shot down by a Sabre, and the Soviet
+      side confirms it: the pilot, Yakov Yefromeyenko, bailed out and lived (030.95). What changes on the map:
+      nothing on the ground. From now on the two best fighters of the day meet over the northwest. The page
+      does not yet use the name that the Americans will give to that sky.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA440091-DTIC-ADA440091-djvu.txt.txt", read: "The pages on the coming of the 4th Wing, the flight of 17 December, and the comparison of the Sabre and the MiG-15" }
+      - { file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt", read: "Chapter 8, section 2, Sabres to the Rescue" }
+      - { file: ".wikipedia/Список_потерь_советской_авиации_в_Корейской_войне_(1950).wiki", read: "The entry for 17 December 1950, in Russian" }
+    passages: ["Y'Blood, MiG Alley, the passage on 15 to 17 December 1950", "Futrell, The United States Air Force in Korea, ch. 8 section 2"]
+    disputes:
+      - { claim: "030.94", how: "the text says that the MiGs were below and climbing, and gives no height: the accounts differ" }
+    sources:
+      - "William T. Y'Blood, MiG Alley: The Fight for Air Superiority"
+      - "Robert F. Futrell, The United States Air Force in Korea 1950–1953, chapter 8"
+      - "A. Timothy Warnock (ed.), The USAF in Korea: A Chronology 1950–1953"
+      - "Wikipedia, \"Список потерь советской авиации в Корейской войне (1950)\""
+    images:
+      - { name: bruce-hinton-1950, shows: "Lieutenant Colonel Bruce Hinton, or a Sabre of the 336th Fighter-Interceptor Squadron", "on": card first-sabre-battle-1950 }
+      - { name: sabres-at-gimpo, shows: "F-86 Sabres of the 4th Fighter-Interceptor Wing at Gimpo, winter of 1950 to 1951", "on": marker gimpo-december }

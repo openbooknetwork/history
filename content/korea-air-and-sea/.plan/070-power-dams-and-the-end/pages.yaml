@@ -8,7 +8,8 @@
     marine aircraft attack the hydroelectric plants, the great one at Suiho on the Yalu first and then those in the
     mountains of the northeast, and go on until 27 June. More than 90 percent of the electric power of North Korea
     is put out of action.
-  markers: [suiho, chosin-plants, pujon-plants, kyosen-plants]
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8", "070.9", "070.10", "070.11", "070.12"]
+  markers: [suiho, chosin-plants, pujon-plants, kyosen-plants, antung-june-1952]
   battles: []
 - id: pyongyang-july
   title: "Three Raids on Pyongyang"
@@ -20,6 +21,7 @@
     On 11 July aircraft of the American air force, navy and marines, a British carrier and the South Korean air
     force attack Pyongyang three times in one day, and B-29s follow in the night. The city's radio speaks of 1,500
     buildings destroyed and 7,000 casualties.
+  rests_on: ["070.13", "070.14", "070.15", "070.16", "070.17", "070.18", "070.19", "070.20", "070.21"]
   markers: [pyongyang-july-1952, sakchu]
   battles: []
 - id: the-toksan-dam
@@ -33,6 +35,7 @@
     12 September, the chemical plant at Namsan-ni on 30 September, and the Chongchon bridges for six days in January
     1953. On 13 May American Thunderjets bomb the Toksan irrigation dam north of Pyongyang, and it breaks in the
     night. The flood washes away railway, road, houses and rice fields down the river.
+  rests_on: ["070.22", "070.23", "070.24", "070.25", "070.26", "070.27", "070.28", "070.29", "070.30", "070.31", "070.32", "070.33", "070.34"]
   markers: [toksan-dam, sinuiju-light-metals, pyongyang-august-1952, aoji, suiho-september, namsan-ni, chongchon-bridges-1953]
   battles: []
 - id: wonsan-the-last-day
@@ -46,7 +49,8 @@
     behind the front from 9 October, and a false landing at Kojo on 15 October. On the day the armistice is signed
     American warships fire on Wonsan until a minute before the truce, and the smaller harbour islands are given up.
     Yo-do takes longer, and the last two ships leave the harbour on 1 August.
-  markers: [wonsan-july-1953, yo-do-july-1953, sarsi-lost, iroquois-hit, kojo-october-1952]
+  rests_on: ["070.35", "070.36", "070.37", "070.38", "070.39", "070.41", "070.42", "070.44", "070.45", "070.46", "070.47", "070.48", "070.49", "070.51"]
+  markers: [wonsan-july-1953, yo-do-july-1953, sin-do-july-1953, hwangto-do-july-1953, hodo-peninsula-july-1953, kalma-peninsula-july-1953]
   battles: [{ id: wonsan-siege-ends-1953, phases: false }]
 - id: towns-in-ruins
   title: "The Towns in Ruins"
@@ -57,6 +61,7 @@
     the airfields from 10 June to 27 July. Now the towns of North Korea lie in ruins, and North Korea says that only
     two modern buildings stand in Pyongyang. Soviet reports put the civilians killed by bombing at 282,000, an
     estimate.
+  rests_on: ["070.52", "070.53", "070.54", "070.55", "070.56", "070.57", "070.58", "070.59", "070.60", "070.61"]
   markers: [chasan-dam, kuwonga-dam, pyongyang-july-1953]
   battles: []
 - id: two-counts
@@ -69,5 +74,6 @@
     319 of its own aircraft and 110 pilots lost. The last months are told in a line each: navy jets against Soviet
     MiGs on 18 November 1952, the reward offered for a MiG in April 1953, the sixteen MiGs the Sabres claimed on
     30 June, and the transport shot down on the day of the armistice.
+  rests_on: ["070.62", "070.63", "070.64", "070.65", "070.66", "070.67", "070.68", "070.69", "070.70", "070.71", "070.72", "070.73"]
   markers: [hoeryong-november, mig-alley-1953, transport-shot-down]
   battles: []

@@ -1,0 +1,9 @@
+On 10 March 1915 the British First Army of Sir Douglas Haig attacks the village of [Neuve-Chapelle](@neuve-chapelle) in the German line. Six of its divisions, British and Indian, face the two divisions of the German VII Corps of General von Claer, part of the German Sixth Army of Crown Prince Rupprecht of Bavaria. Haig means to take the village, widen the gap, and push on to [Aubers Ridge](@aubers-ridge) beyond it. From there his troops would threaten the German link between [La Bassée](@la-bassee-1915) and [Lille](@lille-1915).
+
+@image haig-1915
+
+At 7.30 a.m. the British guns open fire. Thirty-five minutes later they lift onto the village, and the infantry go forward. Indian and British battalions break into the German trenches, and that morning the whole of Neuve-Chapelle is in British hands. Only 200 yards of German trench in front of [Port Arthur](@port-arthur) hold out.
+
+Then the attack loses its pace. Orders arrive late, the telephones fail, and fresh troops struggle forward through crowded trenches. The Germans use the time to bring up men and dig a new line behind the breach. The Sixth Army sends in the 6th Bavarian Reserve Division, which has only just reached its rest billets at Roubaix and Tourcoing. Its men board trains that evening. With some Saxon battalions they make up a force of about 16,000, which counter-attacks before dawn on 12 March. Within an hour the attack has failed, and several hundred German dead and wounded lie in front of the British line.
+
+By the night of 12 March the battle has all but died down. Its last act comes on 13 March, when an attack by the 7th Division fails. The British guns are now short of shells, and on 15 March Sir John French, the British commander-in-chief, gives the offensive up. The British keep the village, but in this battle they do not reach the ridge. They have lost between 12,592 and 12,897 men, the Germans about 8,500 to 12,000.

@@ -1,0 +1,9 @@
+In Champagne, east of Reims, the French strike at the southern shoulder of the Noyon salient. The French Fourth Army of General Fernand de Langle de Cary is to attack north from about [Suippes](@suippes-1914) towards [Rethel](@rethel-objective) and Mézières, against the German Third Army of Karl von Einem. Its front runs twelve to twenty miles by different counts, but each attack goes in on a few hundred yards.
+
+@image langle-de-cary-portrait
+
+The battle opens on 20 December. The XVII Corps and a corps of colonial troops attack first, behind the fire of nearly 700 guns, and gain footholds in the German front line. On the 21st the XII Corps is stopped, because machine-guns cover most of the gaps in the German wire, and its men turn to mining. German counter-attacks, bad weather and faulty shells, some of them bursting inside the French guns, make any further gain hard. Langle moves his main effort to the centre, near [Perthes-lès-Hurlus](@perthes-1914), and on 27 December Joseph Joffre, the French commander-in-chief, sends him the IV Corps. The Germans hit back on 30 December, and in the night of 7/8 January a second counter-attack costs the French a bulge in their line west of Perthes.
+
+In mid-January Langle halts the attacks to take stock. They begin again on 16 February with even more guns, and the next four days are the fourth battle of Perthes in the German official count. By the French official naming the battle ends on 17 March; by other counts, the German among them, it runs to the 20th.
+
+The French have taken the German front line and little more: about five square kilometres in all, and nowhere more than three kilometres forward. The Germans hold their lines. The French Fourth Army loses about 93,000 men killed, wounded or missing; other counts run to more than 200,000, or about 240,000 in February. German losses are put at between 45,000 and 80,000.

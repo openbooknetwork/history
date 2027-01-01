@@ -1,0 +1,21 @@
+lnglat: [4.53, 50.42]
+name: "Battle of Charleroi"
+date: "21 – 23 August 1914"
+result: "German victory: the French Fifth Army retreats from the Sambre on 24 August"
+source: https://en.wikipedia.org/wiki/Battle_of_Charleroi
+images: [lanrezac-portrait]
+default_language: en
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Charles Lanrezac"]
+    strength: "13 divisions (Edmonds) or 15 (Doughty)"
+    casualties: "about 10,000 (Brose); 4,000 prisoners and 35 guns taken (Spears)"
+  - name: "German Empire"
+    color: german
+    commanders: ["Karl von Bülow", "Max von Hausen"]
+    strength: "18 divisions of the Second and Third Armies (Doughty)"
+    casualties: "Second Army about 11,000 (Spears); Third Army 4,275 at Dinant (Herwig)"

@@ -1,0 +1,9 @@
+Antwerp is the last fortress of Belgium, with the Belgian field army inside its forts. On 28 September German heavy and super-heavy guns, among them 42-cm pieces, open fire on the outer forts of the south-eastern sector. Hans von Beseler, an engineer officer, leads the siege, and Erich von Falkenhayn, the new German chief of staff, orders him to press it by every means. Charles de Broqueville, the Belgian prime minister, gives the field army as about 65,000 men and the garrison as about 80,000.
+
+The forts of the sector fall on 1 and 2 October, [Fort Walem](@fort-waelhem) (then Fort Waelhem) among them. Victor Deguise, the military governor, draws the line back behind the flooded [Nete](@nete-river), west of [Lier](@lier) (then Lierre). Britain sends help: the Royal Marine Brigade goes into the line at Lier on 4 October, and two naval brigades follow on the 5th or 6th, all three under General Archibald Paris as the Royal Naval Division.
+
+@image royal-naval-division-antwerp-1914
+
+On the 6th the Germans cross the Nete. That night the field army crosses the Scheldt and sets off west towards [Ghent](@ghent) and the coast at [Ostend](@ostend), leaving the naval brigades, the Belgian 2nd Division and the fortress troops to hold the inner line. Albert I, King of the Belgians, leaves on the 7th. Around midnight on 7/8 October the Germans begin to shell the city of [Antwerp](@antwerp-inner-line) itself; on the evening of the 8th its last field troops are ordered out.
+
+On the evening of the 9th the city's civil authorities, threatened with more shelling, sign the surrender of the fortress at Kontich. Next morning Deguise's chief of staff gives up on those conditions. Counts of the garrison taken differ widely. At Ghent, French marines and the British 7th Division stand guard while the Belgian army passes west. Beseler's divisions, held at Antwerp for twelve days, are only now free to march for the coast.

@@ -1,0 +1,47 @@
+# Written by content/ww1-west-1914-1915/.plans/loos-1915.mjs. Change it there and run it again.
+title: "Loos: the reserves"
+date: "26 September – 13 October 1915"
+when: 1915-09-26
+zones: []
+routes: []
+sources:
+  - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, Macmillan 1928"
+  - "Wikipedia, Battle of Loos"
+  - "National Army Museum, Battle of Loos"
+bbox: [2.728, 50.433, 2.862, 50.54]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.7, 50.53387], [2.73976, 50.52338], [2.75229, 50.52245], [2.7772, 50.52136], [2.82643, 50.52548], [2.86244, 50.52985], [2.8828, 50.52515]], width: 40, id: la-bassee-canal, name: 'The La Bassée canal, the north flank of the attack'}
+    - {path: [[2.92, 50.46803], [2.88908, 50.47031], [2.88491, 50.47187], [2.88341, 50.47342], [2.88133, 50.478], [2.87974, 50.49684], [2.88283, 50.51379], [2.88601, 50.52074]], width: 40, id: haute-deule-canal, name: 'The Haute Deûle canal, the objective of the First Army'}
+  works:
+    - {side: british, style: trench, width: 30, id: british-front-line, name: The British front line of 25 September, path: [[2.7795, 50.4425], [2.7725, 50.4515], [2.768, 50.462], [2.774, 50.475], [2.78, 50.486], [2.7725, 50.497], [2.77, 50.506], [2.7665, 50.515], [2.765, 50.5215]]}
+    - {side: german, style: trench, width: 30, id: german-front-line, name: 'The German front position, the 117th and 14th Divisions', path: [[2.784, 50.4425], [2.777, 50.4515], [2.7725, 50.462], [2.7785, 50.475], [2.7845, 50.486], [2.777, 50.497], [2.7745, 50.506], [2.771, 50.515], [2.7695, 50.5215]]}
+    - {side: german, style: trench, width: 30, id: german-second-position, name: 'The German second position, from Cité Saint-Laurent past Bois Hugo and Hulluch to Haisnes', path: [[2.815, 50.441], [2.82, 50.452], [2.8215, 50.46], [2.818, 50.472], [2.815, 50.483], [2.809, 50.495], [2.804, 50.506], [2.801, 50.515]]}
+    - {side: neutral, width: 20, id: lens-la-bassee-road, name: The Lens – La Bassée road, path: [[2.83, 50.434], [2.8195, 50.447], [2.815, 50.46], [2.812, 50.472], [2.809, 50.484], [2.8045, 50.496], [2.7995, 50.508], [2.7985, 50.524]]}
+  units:
+    - {side: french, type: infantry, at: [2.803, 50.452], width: 1500, depth: 400, facing: 110, id: french-ix-corps, name: 'French IX Corps (Tenth Army): takes over Loos and Hill 70 from 30 September to 3 October'}
+    - {side: british, type: infantry, at: [2.811, 50.4655], width: 700, depth: 300, facing: 90, id: 1st-division, name: '1st Division: beats off the German attack of 8 October beside the French'}
+    - {side: british, type: infantry, at: [2.806, 50.4765], width: 900, depth: 300, facing: 90, id: guards-division, name: 'Guards Division (XI Corps): relieves the 21st and 24th; takes the Chalk Pit on 27 September'}
+    - {side: british, type: infantry, at: [2.786, 50.456], width: 900, depth: 300, facing: 90, id: 15th-division, name: '15th Division with the 62nd Brigade: fails to retake the Hill 70 redoubt on 26 September'}
+    - {side: british, type: infantry, at: [2.786, 50.469], width: 1000, depth: 350, facing: 90, id: 21st-division, name: '21st Division (New Army): thrown back from the wire to Lone Tree ridge'}
+    - {side: british, type: infantry, at: [2.788, 50.48], width: 900, depth: 350, facing: 90, id: 24th-division, name: '24th Division (New Army): thrown back from the wire before Hulluch'}
+    - {side: british, type: infantry, at: [2.797, 50.4895], width: 800, depth: 300, facing: 90, id: october-attack, name: British infantry of the attack of 13 October on the Quarries}
+    - {side: british, type: infantry, at: [2.7655, 50.4985], width: 800, depth: 300, facing: 90, id: october-attack, name: British infantry of the attack of 13 October on the Hohenzollern Redoubt}
+    - {side: german, type: infantry, at: [2.824, 50.47], width: 1500, depth: 300, facing: 270, id: local-reserves, name: 'Local reserves in the second position: counter-attack through Bois Hugo'}
+    - {side: german, type: infantry, at: [2.783, 50.5045], width: 700, depth: 300, facing: 270, id: local-reserves, name: 'Local reserves: retake the rest of the Hohenzollern Redoubt on 3 October'}
+    - {side: german, type: infantry, at: [2.792, 50.509], width: 800, depth: 300, facing: 270, id: 14th-division, name: 'German troops of the north flank: retake Fosse 8 and the Dump on 27 September'}
+    - {side: german, type: infantry, at: [2.8235, 50.4545], width: 1300, depth: 300, facing: 290, id: 8th-division, name: 'German counter-attack of 8 October to retake Loos: some four hundred yards gained by the Double Crassier'}
+    - {side: german, type: infantry, at: [2.842, 50.484], width: 1200, depth: 450, facing: 270, id: guard-corps, name: 'Guard Corps, two divisions from the East: sent in piecemeal, most of it drawn to Vimy'}
+  arrows:
+    - {side: british, path: [[2.7905, 50.474], [2.803, 50.476], [2.815, 50.478]], width: 160, id: xi-corps-attack, name: 'The 21st and 24th Divisions cross the Lens – La Bassée road to the uncut wire, 26 September'}
+    - {side: british, path: [[2.812, 50.472], [2.801, 50.47], [2.792, 50.47]], width: 140, id: xi-corps-retreat, name: The 21st and 24th Divisions fall back under fire from both flanks, style: dashed}
+    - {side: german, path: [[2.802, 50.513], [2.796, 50.508], [2.788, 50.506]], width: 120, id: fosse-8-counter-attack, name: 'German counter-attacks retake Fosse 8 and the Dump, 27 September'}
+    - {side: german, path: [[2.82, 50.451], [2.808, 50.447], [2.795, 50.444]], width: 140, id: october-8-attack, name: 'The German attack of 8 October between the Double Crassier, Hill 70 and Chalk Pit Wood'}
+    - {side: british, path: [[2.768, 50.499], [2.7715, 50.4998], [2.7745, 50.5005]], width: 120, id: october-13-attack, name: 'The British attack the Hohenzollern Redoubt again, 13 October'}
+  clashes:
+    - {at: [2.8165, 50.4775], size: 230}
+    - {at: [2.7895, 50.5065], size: 200}
+    - {at: [2.799, 50.446], size: 230}
+    - {at: [2.7745, 50.4995], size: 160}
+markers: [loos-the-reserves-thesiger, loos-the-reserves-haig, loos-the-reserves-sixt-von-armin, loos-the-reserves-loos, loos-the-reserves-hohenzollern]

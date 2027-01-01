@@ -1,0 +1,167 @@
+the-armies-deploy:
+  bbox: [-1.8, 47.3, 8.4, 51.7]
+  zones: [germany-1914, occupied-1914-08-04, france-1914, belgium-1914, netherlands-1914, switzerland-1914, great-britain-1914]
+  routes:
+    - id: german-cavalry-1914-vise
+      family: german
+      stations: [Aachen, Visé]
+      passage: "Edmonds 1914 vol. I, ch. I, Progress of Events (p. 33); Belgian report, part II, Defence of Liège"
+      basis: reconstruction
+      why: Edmonds and the Belgian report have German cavalry cross the frontier on the morning of 4 August and move on Visé; the start at Aachen is inferred from the stroke on Liège being assembled at Aachen, Eupen and Malmedy (010.9). The line ends at the blown bridge of Visé and does not cross the Meuse.
+    - id: bef-1914-crossing
+      family: british
+      stations: [Southampton, Le Havre, Rouen, Maubeuge]
+      passage: "Edmonds 1914 vol. I, ch. I, Progress of Events (p. 32) and The British Entry into France (pp. 48–50)"
+      basis: reconstruction
+      why: Edmonds gives Southampton as the port of embarkation, Le Havre, Rouen and Boulogne as the ports of landing, and the assembly about Maubeuge (010.11, 010.12); the line by Le Havre and Rouen stands for the landings, and the way by rail from the ports to Maubeuge is not given and is drawn straight.
+  markers:
+    vise: { name: Visé, what: "where German cavalry found the Meuse bridge blown on the morning of 4 August 1914 and crossed by the ford at Lixhe; about 50.737 N 5.695 E. In the belgian colour", basis: sourced, rank: 1 }
+    liege: { name: Liège, basis: sourced, rank: 2 }
+    aachen: { name: Aachen, what: "where the German force for the stroke on Liège stood ready on 4 August, with Kluck's First Army assembling north-east of it; about 50.776 N 6.084 E. In the german colour", basis: sourced, rank: 1 }
+    brussels: { name: Brussels, basis: sourced }
+    metz: { name: Metz, basis: sourced }
+    maubeuge: { name: Maubeuge, what: "the fortress about which the BEF assembled by about 20 August 1914, after landing from 14 August; about 50.278 N 3.973 E. In the french colour", basis: sourced }
+    le-havre: { name: Le Havre, what: "a port where the BEF landed from 14 August 1914, beside Rouen and Boulogne; about 49.494 N 0.108 E. In the french colour", basis: sourced }
+  unmarked:
+    Southampton: "the BEF's port of embarkation, a station of its route; the route shows it."
+    Rouen: "a port of landing, a station of the BEF's route."
+    Boulogne-sur-Mer: "a port of landing, where Sir John French landed on 14 August; it changes nothing the route does not show."
+    Lixhe: "the ford north of Visé, a few kilometres off; the Visé marker carries it."
+    Eupen: "a place of assembly of the force for Liège, beside Aachen; Aachen stands for the three."
+    Malmedy: "a place of assembly of the force for Liège, beside Aachen."
+    Épinal: "the First Army's region; the army is told in the text, and the Lorraine page marks the land."
+    Nancy: "the Second Army's region; marked on the Lorraine page."
+    Verdun: "the Third Army's region, named in the text only."
+    Mézières: "the Fifth Army's region, named in the text only."
+    Sainte-Menehould: "the Fourth Army's region in reserve, named in the text only."
+    Commercy: "the Fourth Army's region in reserve, named in the text only."
+    Toul: "named in the French directive's first operation, named in the text only."
+    Tienen: "the Belgian 1st Division's place on the Gete; the Liège page tells the Belgian line."
+    Leuven: "the Belgian 2nd Division's place; named in the text only."
+    Wavre: "the Belgian 6th Division's place; named in the text only."
+    Perwez: "the Belgian 5th Division's place; named in the text only."
+    Namur: "the 4th Division's fortress, marked on the Liège page."
+    Antwerp: "a fortress named with the Belgian army, marked on the Liège page."
+    Thionville: "a station of the planned line of 23 August, which is told as doubt and not drawn."
+    Sedan: "a station of the planned line of 23 August, which is not drawn."
+    Mons: "a station of the planned line of 23 August, which is not drawn."
+    Ghent: "a station of the planned line of 23 August, which is not drawn."
+liege-to-brussels:
+  bbox: [3.9, 50.2, 6.3, 51.4]
+  zones: [germany-1914, occupied-1914-08-20, france-1914-08-20, belgium-1914-08-20, netherlands-1914]
+  routes:
+    - id: belgian-3rd-division-1914-liege
+      family: belgian
+      stations: [Liège, Jeker, Gete]
+      passage: "Belgian report, part II, Defence of Liège, and part III, the Gete"
+      basis: sourced
+      why: The Belgian report has the field troops assemble between Forts Loncin and Hollogne on 6 August, reach the Jeker (Geer) the same evening and join the main army on the Gete (010.18).
+    - id: belgian-army-1914-antwerp
+      family: belgian
+      stations: [Tienen, Antwerp]
+      passage: "Edmonds 1914 vol. I, ch. I, Progress of Events (p. 36); Belgian report, part III, Retirement of the Army on Antwerp"
+      basis: reconstruction
+      why: Edmonds has the five divisions drawn off from the Gete north-westward to Antwerp on the evening of 18 August, entering its lines on the 20th (010.27); no source gives the roads, so the line runs straight from the Gete at Tienen to the fortress.
+    - id: german-first-army-1914-brussels
+      family: german
+      stations: [Aachen, Visé, Brussels]
+      passage: "Kluck, ch. I, Brussels – Antwerp"
+      basis: reconstruction
+      why: Kluck has the First Army assemble north-east of Aachen and advance across the Meuse north of Liège (010.9), and the IV Corps enter Brussels on 20 August (010.28); the crossing at Visé is inferred from the ford of Lixhe and the bridge there (010.8), and the roads beyond are not given.
+    - id: german-second-army-1914-namur
+      family: german
+      stations: [Liège, Namur]
+      passage: "Edmonds 1914 vol. I, ch. I, Progress of Events (p. 37); Kluck, ch. I"
+      basis: reconstruction
+      why: Edmonds and Kluck have the Germans before Namur on 20 August, the Second Army's left wing beginning the attack (010.29); the way from Liège up the Meuse is inferred.
+  markers:
+    liege: { name: Liège, basis: sourced, rank: 3 }
+    fort-loncin: { name: Fort Loncin, what: "the fort west of the city where Leman moved his headquarters on 6 August and was taken from the ruins after its magazine blew up, on 15 August by the Wikipedia article; about 50.668 N 5.501 E. In the german colour, since it fell", basis: sourced, rank: 2 }
+    fort-hollogne: { name: Fort Hollogne, what: "with Fort Flémalle the last of the forts of Liège, given up on the morning of 16 August 1914 (the Belgian report has the last fall on the 16th and 17th); about 50.626 N 5.468 E. In the german colour, since it fell", basis: sourced, rank: 1 }
+    antwerp: { name: Antwerp, what: "the fortress the Belgian field army entered on 20 August 1914; about 51.219 N 4.402 E. In the belgian colour", basis: sourced, rank: 2 }
+    brussels: { name: Brussels, basis: sourced, rank: 2 }
+    namur: { name: Namur, what: "the fortress held by the Belgian 4th Division, whose outposts the Germans drove in on 20 August 1914; about 50.465 N 4.867 E. In the belgian colour", basis: sourced, rank: 2 }
+  unmarked:
+    Visé: "a station of the First Army's route; marked on the page before."
+    Lixhe: "the ford of 4 August, told on the page before."
+    Fort Flémalle: "the last fort to fall with Hollogne, a few kilometres south of it; the Hollogne marker names it."
+    Fort Pontisse: "a fort of the right bank bombarded from 12 August; the forts are told as a ring, not one by one."
+    Fort Fléron: "a fort of the right bank bombarded from 12 August; told in the text only."
+    Fort Barchon: "the fort Kluck has Emmich take before the city; told in the text only."
+    Jeker: "a station of the 3rd Division's route."
+    Gete: "the river of the Belgian line, a station of two routes."
+    Tienen: "a station of the Belgian route; Leuven, Wavre and Perwez beside it are named in the text only."
+    Aachen: "the start of the First Army's route; marked on the page before."
+mulhouse:
+  bbox: [6.6, 47.4, 7.8, 48.1]
+  zones: [germany-1914, occupied-1914-08-04, france-1914, belgium-1914, switzerland-1914]
+  routes:
+    - id: french-vii-corps-1914-mulhouse
+      family: french
+      stations: [Belfort, Altkirch, Mulhouse]
+      passage: "Wikipedia, Battle of Mulhouse, Battle; Edmonds 1914 vol. I, ch. I, Progress of Events (p. 39)"
+      basis: sourced
+      why: The VII Corps went into Alsace from Belfort, took Altkirch and reached Mulhouse, which it occupied on 8 August (010.30, 010.31).
+    - id: german-1914-cernay
+      family: german
+      stations: [Cernay, Mulhouse]
+      passage: "Wikipedia, Battle of Mulhouse, Battle"
+      basis: reconstruction
+      why: Parts of the XIV and XV Corps came from Strasbourg, counter-attacked at Cernay on 9 August and retook Mulhouse on the 10th (010.31); the leg from Strasbourg lies outside the frame, and the way from Cernay to the city is inferred.
+    - id: army-of-alsace-1914-mulhouse
+      family: french
+      stations: [Belfort, Thann, Mulhouse]
+      passage: "Wikipedia, Battle of Mulhouse, Battle; Wikipedia, Battle of the Frontiers, Alsace"
+      basis: reconstruction
+      why: The Army of Alsace renewed the offensive on 14 August, took Thann that evening and held Mulhouse again by the evening of 19 August (010.34); the way from Belfort to Thann and from Thann by Dornach to the city is inferred.
+    - id: army-of-alsace-1914-altkirch
+      family: french
+      stations: [Mulhouse, Altkirch]
+      passage: "Wikipedia, Battle of Mulhouse, Aftermath"
+      basis: sourced
+      why: On 26 August the French left Mulhouse for a line near Altkirch (010.35).
+  markers:
+    mulhouse: { name: Mulhouse, what: "German Mülhausen, taken by the French on 8 August 1914 and lost on the 10th, held again by the evening of 19 August and given up on 26 August; about 47.750 N 7.338 E. In the german colour", basis: sourced, rank: 2 }
+    altkirch: { name: Altkirch, what: "the first town the VII Corps took, and near it the line the French fell back to on 26 August 1914; about 47.624 N 7.240 E. In the french colour", basis: sourced, rank: 1 }
+    belfort: { name: Belfort, what: "the French fortress both offensives went out from, and where Bonneau fell back after 10 August; about 47.638 N 6.863 E. In the french colour", basis: sourced, rank: 1 }
+    cernay: { name: Cernay, what: "German Sennheim, where the German XIV and XV Corps counter-attacked on 9 August 1914; about 47.806 N 7.177 E. In the german colour", basis: sourced, rank: 1 }
+    thann: { name: Thann, what: "taken by the Army of Alsace on the evening of 14 August 1914; about 47.807 N 7.103 E. In the french colour", basis: sourced, rank: 2 }
+  unmarked:
+    Dornach: "the suburb of Mulhouse fought through house by house on 19 August; the Mulhouse marker carries it."
+    Strasbourg: "where the German corps came from; outside the frame."
+    Rhine: "the river the Germans fell back across, named in the text only."
+    Colmar: "no source read names it for August 1914; the page list's marker is replaced by Cernay."
+sarrebourg-and-morhange:
+  bbox: [5.8, 48.2, 7.4, 49.25]
+  zones: [germany-1914, occupied-1914-08-20, france-1914-08-20, belgium-1914-08-20, switzerland-1914]
+  routes:
+    - id: french-first-army-1914-sarrebourg
+      family: french
+      stations: [Lunéville, Sarrebourg]
+      passage: "Wikipedia, Battle of Lorraine, Battle; Edmonds 1914 vol. I, ch. I, Progress of Events (pp. 42–43)"
+      basis: reconstruction
+      why: The First Army advanced on 14 August with two corps north-east towards Sarrebourg (010.39) and stood near it on 20 August in front of Lunéville (010.40); the start at Lunéville is inferred from Edmonds' line of the 20th.
+    - id: french-second-army-1914-morhange
+      family: french
+      stations: [Nancy, Morhange]
+      passage: "Wikipedia, Battle of Lorraine, Battle; Edmonds 1914 vol. I, ch. I, Progress of Events (pp. 42–43)"
+      basis: reconstruction
+      why: The Second Army, about Nancy (010.3), advanced towards Morhange from 14 August (010.39); the roads are not given.
+    - id: german-1914-charmes
+      family: german
+      stations: [Morhange, Lunéville, Charmes]
+      passage: "Edmonds 1914 vol. I, ch. I, Progress of Events (p. 43); Wikipedia, Battle of Lorraine, Battle"
+      basis: reconstruction
+      why: The Sixth and Seventh Armies counter-attacked on 20 August and pursued slowly towards the Trouée de Charmes, where the two French armies stopped them between 24 and 26 August, Edmonds giving the 25th (010.41, 010.42); the line by Lunéville is inferred, and the arrow stops short of Charmes, which held.
+  markers:
+    sarrebourg: { name: Sarrebourg, what: "German Saarburg, where the French First Army was beaten on 20 August 1914; about 48.735 N 7.054 E. In the german colour", basis: sourced, rank: 2 }
+    morhange: { name: Morhange, what: "German Mörchingen, where the French Second Army was struck in front and on its left flank on 20 August 1914; about 48.923 N 6.641 E. In the german colour", basis: sourced, rank: 2 }
+    nancy: { name: Nancy, what: "the Second Army's base, before which Castelnau took up positions after the defeat and the German counter-offensive stopped by 25 August 1914; about 48.692 N 6.184 E. In the french colour", basis: sourced, rank: 2 }
+    luneville: { name: Lunéville, what: "the town the First Army stood in front of on 20 August 1914 and fell back on; about 48.592 N 6.496 E. In the french colour", basis: sourced, rank: 1 }
+    metz: { name: Metz, basis: sourced, rank: 1 }
+    charmes: { name: Charmes, what: "the gap (the Trouée de Charmes) where the two French armies stopped the German offensive between 24 and 26 August 1914; about 48.373 N 6.292 E. In the french colour", basis: sourced, rank: 1 }
+  unmarked:
+    Delme: "the left end of the French line of 20 August, near Morhange; named in the text only."
+    Donon: "the Vosges summit the First Army's right went towards; named in the text only."
+    Épinal: "the First Army's region at the start, south of the frame's heart; Charmes stands for the ground there. The page list's marker is replaced by Charmes."
+    Vosges: "the mountains, which the relief shows."

@@ -1,0 +1,20 @@
+lnglat: [3.47, 50.11]
+name: "Battle of Le Cateau"
+date: "26 August 1914"
+result: "British II Corps withdraws and gets away; who won is disputed"
+source: https://en.wikipedia.org/wiki/Battle_of_Le_Cateau
+images: [smith-dorrien-portrait]
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Expeditionary Force"
+    color: british
+    commanders: ["Sir Horace Smith-Dorrien"]
+    strength: "II Corps: 3 infantry divisions, the 19th Brigade and the Cavalry Division"
+    casualties: "7,812 men and 38 guns (Edmonds); at least 14,000 and about 80 guns (Sir John French)"
+  - name: "German Empire"
+    color: german
+    commanders: ["Alexander von Kluck", "Friedrich Sixt von Armin", "Georg von der Marwitz"]
+    strength: "2 infantry and 3 cavalry divisions in action, the guns of 5 divisions (Edmonds)"
+    casualties: "Never revealed (Edmonds); 2,900 (Zuber); not above about 2,000 (Cave and Sheldon)"

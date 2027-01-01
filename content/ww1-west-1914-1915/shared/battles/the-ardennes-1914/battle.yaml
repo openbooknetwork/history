@@ -1,0 +1,21 @@
+lnglat: [5.484, 49.716]
+name: "Battle of the Ardennes"
+date: "21 – 23 August 1914"
+result: "German victory: the French Third and Fourth Armies thrown back to their start lines"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Ardennes
+images: [duke-albrecht-wurttemberg]
+default_language: en
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Fernand de Langle de Cary", "Pierre Ruffey"]
+    strength: "about 361,000: Third Army 168,000, Fourth Army 193,000 (Edmonds)"
+    casualties: "the Colonial Corps alone at Rossignol 11,646 (Doughty) or about 11,277 (Zuber)"
+  - name: "German Empire"
+    color: german
+    commanders: ["Crown Prince Wilhelm", "Duke Albrecht of Württemberg"]
+    strength: "about 380,000: Fifth Army 200,000, Fourth Army 180,000 (Edmonds)"
+    casualties: "about 1,318 at Rossignol (Zuber)"

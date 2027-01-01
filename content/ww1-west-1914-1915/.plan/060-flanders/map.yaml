@@ -1,0 +1,45 @@
+the-yser:
+  bbox: [2.55, 50.90, 3.05, 51.22]
+  zones: [occupied-1914-10-19, belgium-1914-10-31, france-1914-10-19, yser-inundation]
+  markers:
+    nieuwpoort-yser: { name: Nieuwpoort, what: "the Belgians open the sluices to flood the plain, end of October 1914; the sluices of the Ganzepoot at the river mouth, about 51.130 N 2.752 E", basis: reconstruction, why: "Edmonds names the gates of the old Furnes lock at Nieuport and the Belgian report the sluices at Nieuport (060.11); the point is the sluice complex at the Yser mouth east of the town, where the Furnes canal and the Yser meet.", rank: 2 }
+    tervate: { name: Tervate, what: "the Germans cross the Yser by night at the river's bend, 21–22 October 1914, about 51.073 N 2.825 E", basis: sourced, why: "the Belgian report names the temporary bridge near Tervaete (060.8); the point is the hamlet on the bend of the river." }
+    ramskapelle: { name: Ramskapelle, what: "the Germans take the village over the railway and lose it again, 30 October 1914, about 51.108 N 2.773 E", basis: sourced, rank: 1 }
+    diksmuide-yser: { name: Diksmuide, what: "the bridgehead the marines hold, taken by the Germans on 10 November 1914, about 51.033 N 2.864 E", basis: sourced, rank: 1 }
+  unmarked:
+    Schore: "an outpost lost on 18 October; named in the text only"
+    Keiem: "an outpost lost on 18 October; named in the text only"
+    Mannekensvere: "an outpost partly lost on 18 October; named in the text only"
+    Beerst: "an outpost lost on 19 October; named in the text only"
+    Lombardsijde: "the outpost before Nieuwpoort that held on 18 October; close under the Nieuwpoort marker"
+    Middelkerke: "how far the warships' fire reached along the coast; named in the text only"
+    Zuidschote: "the southern end of the Belgian line on the Ypres canal; named in the text only"
+    Beverdijk: "the stream the Belgian centre fell back to on 24 October; a line, not a place"
+    Pervijze: "a village on the railway embankment; named in the text only, if at all"
+first-ypres:
+  bbox: [2.70, 50.70, 3.20, 50.98]
+  zones: [occupied-1914-10-19, belgium-1914-10-19, france-1914-10-19]
+  markers:
+    ypres-first-ypres: { name: Ypres, what: "the town behind the British line, October–November 1914, about 50.851 N 2.885 E", basis: sourced, rank: 1 }
+    langemarck: { name: Langemark, what: "I Corps comes into line here, 21 October 1914, about 50.913 N 2.918 E", basis: sourced, why: "French gives I Corps on the line Zonnebeke–Langemarck–Bixschoote on 21 October (060.24)." }
+    zonnebeke: { name: Zonnebeke, what: "where I Corps meets the 7th Division's line, 21 October 1914, about 50.872 N 2.987 E", basis: sourced, why: "the 7th Division holds Zandvoorde–Gheluvelt–Zonnebeke and I Corps comes in from Zonnebeke northward (060.24)." }
+    gheluvelt: { name: Geluveld, what: "the 7th Division holds the Menin road here, 19 October 1914, about 50.834 N 2.993 E", basis: sourced, why: "the Belgian report gives the 7th Division on the line Zandvoorde–Gheluvelt–Zonnebeke (060.24)." }
+    messines-first-ypres: { name: Mesen, what: "the southern end of Fabeck's attack front, 30 October 1914, about 50.765 N 2.898 E", basis: sourced, why: "Edmonds has the line between Messines and Gheluvelt forced back by Fabeck's attack (060.33)." }
+  unmarked:
+    Zandvoorde: "the 7th Division's right; between the Geluveld and Mesen markers, named in the text only"
+    Bikschote: "the left end of I Corps' line; close to the Langemark marker, named in the text only"
+    Menen: "the end of the German front of attack, Menin to the sea; named in the text only"
+    Dunkirk: "the German aim; far outside the frame"
+    Calais: "the German aim; far outside the frame"
+the-flank-closed:
+  bbox: [2.30, 50.45, 3.30, 51.22]
+  zones: [occupied-1914-11-22, belgium-1914-11-22, france-1914-11-22, yser-inundation]
+  markers:
+    ypres-flank-closed: { name: Ypres, what: "French corps take over the salient, 15–21 November 1914, about 50.851 N 2.885 E", basis: sourced, rank: 2 }
+    givenchy-flank-closed: { name: Givenchy, what: "the southern end of the BEF's new front, November 1914, about 50.528 N 2.765 E", basis: sourced, why: "Edmonds: the BEF on one front from the La Bassée Canal at Givenchy (060.47)." }
+    wytschaete-flank-closed: { name: Wijtschate, what: "the BEF's front ends opposite the village, November 1914, about 50.785 N 2.880 E", basis: sourced, why: "Edmonds: the BEF's front runs to opposite Wytschaete, which the Germans hold (060.47, 060.39)." }
+  unmarked:
+    Zonnebeke: "the north end of the line the French took over; named in the text only"
+    Ypres–Comines canal: "the south end of the line the French took over; a line, not a place"
+    Nieuwpoort: "the sea end of the line; marked on the Yser page"
+    La Bassée Canal: "the BEF's southern end runs along it at Givenchy; the Givenchy marker carries it"

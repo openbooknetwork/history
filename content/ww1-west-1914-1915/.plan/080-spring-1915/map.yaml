@@ -1,0 +1,86 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. The phase pages of second-ypres-1915 are
+# planned in battles/second-ypres-1915.yaml by the battle coordinator.
+neuve-chapelle:
+  bbox: [2.62, 50.47, 3.24, 50.73]
+  zones: [occupied-1914-11-22, france-1914-11-22, belgium-1914-11-22]
+  routes:
+    - id: bavarian-reserve-1915-03
+      family: german
+      stations: [Tourcoing, Roubaix, Wavrin, Halpegarbe]
+      passage: "Edmonds, Military Operations France and Belgium 1915, vol. I, ch. VI (the German counter-measures of 10 March), and ch. VII (the counter-attack of 12 March)"
+      basis: sourced
+      why: >-
+        Edmonds has the 6th Bavarian Reserve Division resting at Tourcoing and Roubaix; its infantry went by train on
+        the evening of 10 March to Wavrin and Don, and shortly after midnight the 14th Bavarian Reserve Brigade marched
+        westward to Halpegarbe. Wavrin stands for the two railheads, which lie side by side.
+  markers:
+    neuve-chapelle: { name: "Neuve-Chapelle", what: "village taken on the morning of 10 March 1915", basis: sourced, rank: 2 }
+    port-arthur: { name: "Port Arthur", what: "German trench before it holds out, 10 March 1915", basis: sourced }
+    aubers-ridge: { name: "Aubers Ridge", what: "the ridge Haig aims for and never reaches, March 1915", basis: sourced, rank: 1 }
+    la-bassee-1915: { name: "La Bassée", what: "German link to Lille the attack threatens, March 1915", basis: sourced }
+    lille-1915: { name: "Lille", what: "the city behind the German line, March 1915", basis: sourced }
+  unmarked:
+    Herlies: "an objective on Aubers Ridge; the ridge's marker stands for it"
+    Illies: "an objective on Aubers Ridge; the ridge's marker stands for it"
+    Bois Grenier: "the north end of the VII Corps front, named in passing"
+    Roubaix: "a station of the Bavarian route, beside Tourcoing"
+    Tourcoing: "the start of the Bavarian route, which shows it"
+    Wavrin: "a railhead of the Bavarian route, which shows it"
+    Don: "a railhead beside Wavrin, named in passing"
+    Halpegarbe: "the end of the Bavarian route, which shows it"
+second-ypres:
+  bbox: [2.78, 50.79, 3.06, 50.94]
+  zones: [occupied-1914-11-22, france-1914-11-22, belgium-1914-11-22]
+  markers:
+    ypres-1915: { name: "Ypres", what: "the town the salient covers, April 1915", basis: sourced, rank: 2 }
+    hill-60: { name: "Hill 60", what: "mined and taken by the British, 17 April 1915", basis: sourced, rank: 1 }
+    steenstrate: { name: "Steenstrate", what: "French left on the canal, April 1915", basis: sourced }
+    langemarck-1915: { name: "Langemark", what: "village in the French sector, April 1915", basis: sourced }
+    st-julien: { name: "Sint-Juliaan", what: "village behind the Canadian line, April 1915", basis: sourced }
+    gravenstafel: { name: "Gravenstafel", what: "the Canadian line on its ridge, April 1915", basis: reconstruction, why: "No claim puts the Canadian line at Gravenstafel; the Nomenclature Committee's name for the battle of 22–23 April (080.21) and the Canadians on the French right by the Poelcappelle road (080.11) place it there." }
+  unmarked:
+    Poelkapelle: "the road that parts the French and the Canadians, named in passing"
+    Menin road: "named in passing"
+artois-and-aubers:
+  bbox: [2.55, 50.25, 3.45, 50.69]
+  zones: [occupied-1915-05, france-1915-05, belgium-1915-05]
+  routes:
+    - id: german-58th-1915-05
+      family: german
+      stations: [Roubaix, Lille, Seclin, Hénin-Liétard, Lens]
+      passage: "Edmonds, Military Operations France and Belgium 1915, vol. II, ch. II, main text (the German reserves on the night of 9 May)"
+      basis: sourced
+      why: >-
+        Edmonds has the 58th Division leave Roubaix about 8.30 p.m. on 9 May, railed by way of Lille, Seclin and
+        Hénin-Liétard to south of Lens; the last station, Lens, stands for "south of Lens".
+    - id: german-115th-1915-05
+      family: german
+      stations: [Tournai, Orchies, Vimy Ridge]
+      passage: "Edmonds, Military Operations France and Belgium 1915, vol. II, ch. II, main text (the German reserves on the night of 9 May)"
+      basis: sourced
+      why: >-
+        Edmonds has the 115th Division leave Tournai the same night, going by way of Orchies to the Vimy battle zone;
+        Vimy Ridge stands for that zone.
+  markers:
+    vimy-ridge: { name: "Vimy Ridge", what: "Pétain's corps reaches the crest, 9 May 1915", basis: sourced, rank: 2 }
+    souchez-1915: { name: "Souchez", what: "village the French cannot take, May–June 1915", basis: sourced }
+    neuville-saint-vaast: { name: "Neuville-Saint-Vaast", what: "taken by the French, about 10 June 1915", basis: sourced, rank: 1 }
+    aubers-ridge-1915: { name: "Aubers Ridge", what: "British attack fails in a day, 9 May 1915", basis: sourced }
+    festubert: { name: "Festubert", what: "British night attack opens, 15 May 1915", basis: sourced, rank: 1 }
+  unmarked:
+    Notre-Dame-de-Lorette: "taken house by house; the text names it, the card stands near"
+    Carency: "taken house by house, named in passing"
+    Ablain-Saint-Nazaire: "taken house by house, named in passing"
+    La Targette: "an end of the break-in, named in passing"
+    La Folie farm: "an end of the crest reached, named in passing"
+    Fromelles: "where IV Corps attacked; the Aubers Ridge marker stands for it"
+    Rue du Bois: "where I and Indian Corps attacked; the Aubers Ridge marker stands for it"
+    Lens: "named in passing"
+    Arras: "named in passing"
+    Douai: "named in passing"
+    Roubaix: "the start of a route, which shows it"
+    Tournai: "the start of a route, which shows it"
+    Lille: "a station of the 58th Division's route, which shows it"
+    Seclin: "a station of the 58th Division's route, which shows it"
+    Hénin-Liétard: "a station of the 58th Division's route, which shows it"
+    Orchies: "a station of the 115th Division's route, which shows it"

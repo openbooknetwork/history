@@ -1,0 +1,21 @@
+lnglat: [3.952, 50.454]
+name: "Battle of Mons"
+date: "23 August 1914"
+result: "The BEF gives up the canal and Mons, and retreats on 24 August"
+source: https://en.wikipedia.org/wiki/Battle_of_Mons
+images: [kluck-portrait]
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Expeditionary Force"
+    color: british
+    commanders: ["Sir John French", "Sir Horace Smith-Dorrien", "Sir Douglas Haig"]
+    strength: "about 80,000 in all (Gordon); the 3rd and 5th Divisions, which did the fighting, just under 36,000 (Edmonds)"
+    casualties: "just over 1,600 (Edmonds)"
+  - name: "German Empire"
+    color: german
+    commanders: ["Alexander von Kluck"]
+    strength: "about six divisions engaged (Edmonds)"
+    casualties: "not known: estimates run from no more than 2,000 (Zuber) to about 5,000 (Keegan, Herwig)"

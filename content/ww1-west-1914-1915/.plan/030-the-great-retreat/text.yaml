@@ -1,0 +1,239 @@
+# text.yaml of 030 the-great-retreat: the writer, the fact checker, the reviewer and the image finder read it.
+# "Edmonds" is .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt,
+# the British official history, Military Operations, France and Belgium, 1914, vol. I.
+section:
+  years: "24 August – 4 September 1914"
+  opens: >-
+    The Battle of the Frontiers is lost. On 23 August the BEF fought at Mons and the French Fifth Army of Lanrezac
+    fell back from Charleroi and the Sambre; Namur has fallen; the French armies in Lorraine and the Ardennes are
+    beaten. The German First, Second and Third Armies stand in Belgium and on the French frontier, the Belgian army
+    is shut in Antwerp, and the reader has been told that the German plan behind this march is argued over.
+  introduces:
+    - Sir Douglas Haig
+    - Charles Lanrezac, where 020 has not named him
+    - Michel-Joseph Maunoury and the French Sixth Army
+    - Joseph Gallieni
+    - Louis Franchet d'Espèrey
+    - Henry Wilson
+    - Joseph Fournier
+    - Hans von Zwehl
+    - Friedrich Sixt von Armin
+    - Georg von der Marwitz
+    - André Sordet
+    - Albert d'Amade
+    - General Valabrègue
+    - Forest of Mormal, Landrecies, Le Cateau, Caudry, Inchy
+    - Leuven, Mechelen, Hofstade
+    - Maubeuge and its forts
+    - Guise, Marle, Saint-Quentin, La Fère
+    - Compiègne, Noyon, Néry, Villers-Cotterêts, Château-Thierry, La Ferté-sous-Jouarre
+    - Bordeaux, Melun, Bar-sur-Aube, the Ourcq
+  hands_on: >-
+    On the evening of 4 September the retreat is over: the BEF and the French Fifth Army, now under Franchet
+    d'Espèrey, stand south of the Marne, the Sixth Army of Maunoury at Paris under Gallieni, and Joffre has ordered
+    the attack for 6 September, though only Gallieni has his orders that night. Kluck's First Army is over the
+    Marne east of Paris, worn out and far from its railways, with a weak flank guard towards the city, and unaware
+    of the army there. Maubeuge still holds, to 7 September, and Antwerp is watched by two reserve corps. Who first
+    saw the chance, Gallieni or Joffre, is left open for 040.
+  left_out:
+    - event: "The rearguard fights of the BEF at Le Grand Fayt, Étreux and Cerizy, 26–28 August"
+      why: "No claim of the section carries them; Great_Retreat.wiki names them, and the page of the retreat has no room for them."
+    - event: "The rearguard action of Crépy-en-Valois, 1 September"
+      why: "Named in a clause on the-inward-wheel beside Néry and Villers-Cotterêts (claim 030.38), with no marker and no detail."
+    - event: "The VII Reserve Corps, freed by the fall of Maubeuge, closing the gap on the Chemin des Dames on 13 September"
+      why: "It falls in 050; behind-the-german-right gives it at most as one forward clause (claim 030.19), and the Aisne page tells it."
+pages:
+  the-retreat-from-the-sambre:
+    account: >-
+      On the evening of 24 August Sir John French ordered the BEF back to a position near Le Cateau and, because
+      the Forest of Mormal lay across its road, split it: I Corps under Haig went east of the forest by the Sambre
+      roads, II Corps under Smith-Dorrien west of it by the Roman road. The corps stayed apart until after Le
+      Cateau. On the night of the 25th German troops coming through and round the forest attacked I Corps at
+      Landrecies and were driven off, and I Corps went on south instead of joining II Corps. On the BEF's right
+      the French Fifth Army of Lanrezac had been retiring since the 23rd towards the line Laon – La Fère, by
+      Avesnes, Fourmies and Hirson. It was a retreat of marching more than fighting, in summer heat, the German
+      First, Second and Third Armies following; by Edmonds' count the BEF marched thirteen days with one halt, 136
+      miles as the crow flies and at least 200 as the men walked, from Mons to beyond the Marne (claim 030.5,
+      single: give it as Edmonds' figure). Joffre ordered a general withdrawal on the 24th, began moving troops from
+      the east to his left, and on the 25th, in his General Instruction No. 2, set a line from Verdun by Reims to
+      Amiens and the gathering of a new mass near Amiens; he put off any new attack until it was formed. It became
+      the Sixth Army of Maunoury: by 28 August its first units were arriving between Amiens and Ham. The page says
+      once what the BEF is if no earlier page has, and names the German armies with their commanders as the rules
+      say. The routes of the two British corps and of the Fifth Army are reconstructions from Edmonds' text.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "Chapter V, The Retreat from Mons (continued), 25th August; chapter VI, Maroilles and Landrecies; chapter X, note II, Movements of the French Fifth Army from Charleroi to Guise" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "Chapter IV, The Retreat from Mons" }
+      - { file: .wikipedia/Great_Retreat.wiki, read: "Retreat, 24 August – 1 September" }
+      - { file: .wikipedia/Battle_of_the_Frontiers.wiki, read: "the part on Joffre's orders of 24 and 25 August" }
+    passages: ["Edmonds, Military Operations 1914, vol. I, chapters V and VI", "Sir John French, 1914, chapter IV"]
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I (3rd ed., 1933)."
+      - "Field Marshal Viscount French of Ypres, 1914 (1919)."
+    images:
+      - { name: retreat-from-mons-column, shows: "British infantry on the march in the retreat from Mons, late August 1914" }
+      - { name: forest-of-mormal-1914, shows: "the Forest of Mormal, or a road along its edge", "on": marker forest-of-mormal }
+  behind-the-german-right:
+    account: >-
+      Behind the German right wing the war went on. From 25 August German troops sacked Leuven, shooting citizens
+      and burning the university library on purpose; Edmonds names the IX Reserve Corps, hurrying up behind the
+      advance. The losses: about 230,000 books, 950 manuscripts and 800 incunabula, over 2,000 buildings, about
+      10,000 people driven out and 1,500 deported to Germany (claim 030.12, single: give them as "about").
+      The page does not take Battle_of_the_Frontiers.wiki's date of 26 August: Edmonds and Rape_of_Belgium.wiki give
+      the 25th. On the 25th, to help the allies at Mons and on the Sambre, the Belgian field army made its first
+      sortie from Antwerp: four divisions attacked south from Mechelen towards the gap between Leuven and Brussels,
+      took Hofstade and the Schiplaeken woods, and went back into the fortress on the 26th on news of the allied
+      retreat (claim 030.13, single: the Belgian report, which Edmonds follows). The German right left corps behind
+      as it went: the First Army left the III and IX Reserve Corps to watch Antwerp, the Second Army the VII Reserve
+      Corps and part of the VII Corps to invest Maubeuge. Believing the battle in the West won, Moltke resolved on
+      the 25th to send forces east; two corps went, the Guard Reserve Corps of the Second Army and the XI Corps of
+      the Third, freed by the fall of Namur, by rail from Aachen. Kluck held they should have come from the left
+      wing; the page says that authors differ on the number of corps sent (claim 030.15). Maubeuge, a ring of six
+      forts round the old town, was surrounded by 26–27 August; the bombardment by Austrian 305 mm and German 420 mm
+      guns opened on 29 August on Fort de Boussois, a sortie of 1 September failed, the north-east forts fell from
+      3 to 6 September, and on the 7th, with Fort de Leveau shelled out, Fournier surrendered to Zwehl (claims
+      030.16, 030.17). The card holds the figures. Glad holds that the siege's length took troops from the First and
+      Second Armies in the pursuit to the Marne (claim 030.19). This page holds the card of a battle that runs past
+      the section's end; the text tells its end on 7 September as the state at that date.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "Chapter VI, note II, First Belgian Sortie from Antwerp; chapter XI, note I, Movements of the German First and Second Armies, 29th-31st August" }
+      - { file: .references/archive.org-download-warof1914militar01belg-warof1914militar01belg-djvu.txt.txt, read: "Chapter I, the sortie of 25–26 August" }
+      - { file: .references/archive.org-download-marchonparisbatt00klucuoft-marchonparisbatt00klucuoft-djvu.txt.txt, read: "Chapter II, Brussels–Somme, on the corps sent east" }
+      - { file: .wikipedia/Siege_of_Maubeuge.wiki, read: "Siege; Aftermath" }
+      - { file: .wikipedia/Rape_of_Belgium.wiki, read: "the part on Leuven" }
+    passages: ["Edmonds, Military Operations 1914, vol. I, chapter VI, note II", "The War of 1914: Military Operations of Belgium, chapter I"]
+    disputes:
+      - { claim: "030.15", how: "the body gives two corps sent east, as Edmonds and Kluck do, and says Meyer counts otherwise" }
+      - { claim: "030.18", how: "the card gives the prisoners as a range, about 32,700 to 45,000, and the German losses as 1,100 to 2,500" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I (3rd ed., 1933)."
+      - "Belgian General Staff, The War of 1914: Military Operations of Belgium (1915)."
+      - "Alexander von Kluck, The March on Paris and the Battle of the Marne, 1914 (1920)."
+    images:
+      - { name: leuven-library-ruins, shows: "the burned-out university library of Leuven, 1914", "on": marker leuven-library }
+      - { name: maubeuge-fort-1914, shows: "a fort of Maubeuge wrecked by the bombardment, September 1914", "on": card maubeuge-1914 }
+  le-cateau:
+    account: >-
+      II Corps reached the Le Cateau position on the evening of the 25th exhausted, with the Germans close behind
+      and I Corps far to the east. In the small hours of the 26th Smith-Dorrien decided to stand and strike before
+      going on (about 3 a.m. by Boff; 3.30 by Zuber; Great_Retreat.wiki puts it the evening before: the text says
+      "in the small hours"); his orders reached the 4th Division as the Germans opened fire. The corps held a low
+      ridge west of Le Cateau, the 5th Division on the right by the town, the 3rd between Inchy and Caudry, the 4th
+      on the left by the Warnelle; the 5th Division had counted on I Corps holding the heights east of the town,
+      from which the Germans could rake the British right. Kluck brought into action only two infantry divisions of
+      Sixt von Armin's IV Corps and three cavalry divisions of Marwitz, with the guns of five divisions. It was an
+      artillery battle, British guns close behind the infantry and German guns firing from cover; around noon the
+      British right gave way and then the left, and in the early afternoon II Corps withdrew, Sordet's French
+      cavalry covering its left; the 1st Gordon Highlanders never got the order to go. The Germans did not press on,
+      and that night the British fell back towards St Quentin; in two days of marching II Corps broke contact
+      (claim 030.28, single). Who won is told as disputed: the German official account calls it an uncontestable
+      success, Edmonds disputes it, and Spencer Jones calls it a bloody victory for the BEF because II Corps got
+      away (claim 030.26). The quarrel of French and Smith-Dorrien is told as in doubt, as the rules say: French
+      sent peremptory orders to break off, praised the battle in his despatch of September 1914, and in 1914 (1919)
+      wrote that the stand had cost the army dearly; Boff calls it an unseemly, long-running dispute. The losses are
+      on the card with their authors, and the text gives them only with the author beside each figure.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "Chapters VII, VIII and IX, The Battle of Le Cateau; chapter IX, note I, German Accounts of Le Cateau" }
+      - { file: .references/bjmh.gold.ac.uk-index.php-bjmh-article-download-1311-1442-1552.txt, read: "the whole article" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "Chapter V, Further Course of the Retreat, on Le Cateau and the despatch" }
+      - { file: .wikipedia/Battle_of_Le_Cateau.wiki, read: "Prelude; Battle; Aftermath" }
+    passages: ["Edmonds, Military Operations 1914, vol. I, chapters VII to IX", "Sir John French, 1914, chapter V"]
+    disputes:
+      - { claim: "030.24", how: "the card and the text give Edmonds' 7,812 men and 38 guns beside French's at least 14,000 and about 80 guns" }
+      - { claim: "030.25", how: "the card says Edmonds found the German losses never revealed, and gives Zuber's 2,900 and Cave and Sheldon's not above 2,000" }
+      - { claim: "030.26", how: "the text gives the German claim of success and Edmonds' and Jones's answer, and names no winner" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I (3rd ed., 1933)."
+      - "Jonathan Boff, 'Two Battles at Le Cateau, 1914 and 1918: The Transformation of War', British Journal for Military History, 5.2 (2019)."
+      - "Field Marshal Viscount French of Ypres, 1914 (1919)."
+    images:
+      - { name: smith-dorrien-portrait, shows: "General Sir Horace Smith-Dorrien", "on": card le-cateau-1914 }
+      - { name: le-cateau-guns, shows: "British field guns in action at Le Cateau, 26 August 1914, or a painting of it" }
+  guise:
+    account: >-
+      From 27 August Joffre pressed Lanrezac to turn on the Germans following the BEF; on the 28th he came to
+      Lanrezac's headquarters at Marle with a written order, and the Fifth Army spent most of the day turning from
+      north to west towards St Quentin. A copy of the French orders fell into German hands, giving Bülow time to
+      prepare (claim 030.32, single: "a copy is said to have fallen"). On the 29th two battles were fought on either
+      side of the Oise. Towards St Quentin the XVIII Corps and Valabrègue's reserve divisions attacked the X Reserve
+      and VII Corps and failed; on the right, at Guise, the X and III Corps, rallied by Franchet d'Espèrey with his
+      I Corps, pushed the Guard and X Corps back towards the Oise. G.Q.G.'s order to break off, sent at 10 p.m. on
+      the 29th, reached Lanrezac only on the morning of the 30th; the renewed attacks were thrown back, German
+      counter-attacks began before noon, and in the afternoon the Fifth Army withdrew almost unhindered and went on
+      south towards the Marne. Bülow reported a victory but pursued only with guns and small parties and rested his
+      army on the 31st; the pursuit took about 1,700 prisoners (claim 030.36, single, on the card). The outcome is
+      weighed two ways (claim 030.34): Bülow's victory, against Edmonds' judgement that the Germans had taken too
+      hard a blow to follow; the counter-attack checked Bülow without stopping the German advance. The BEF did not
+      join in and kept marching; Edmonds holds that I Corps could have made the check a real defeat, had French let
+      it fight. The page names the battle "Guise" and says once that the Germans call it St Quentin.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "Chapter XI, The Retreat (continued), 29th–31st August, and note II, The Battle of Guise, 29th–30th August" }
+      - { file: .wikipedia/Battle_of_St._Quentin_(1914).wiki, read: "Battle" }
+      - { file: .wikipedia/Great_Retreat.wiki, read: "Battle of St. Quentin" }
+    passages: ["Edmonds, Military Operations 1914, vol. I, chapter XI, note II"]
+    disputes:
+      - { claim: "030.34", how: "the text gives Bülow's claim of victory and Edmonds' judgement, and the card's result says both" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I (3rd ed., 1933)."
+    images:
+      - { name: lanrezac-portrait, shows: "General Charles Lanrezac", "on": card guise-1914 }
+      - { name: guise-1914-oise, shows: "Guise and its castle above the Oise, in a photograph or postcard of about 1914" }
+  the-inward-wheel:
+    account: >-
+      On the evening of 30 August, answering Bülow's call to exploit his "victory", Kluck wheeled the First Army
+      south-east to cross the Oise on the 31st by Compiègne and Noyon; OHL approved, and the lower Seine, west of
+      Paris, ceased to be his goal. He judged the British out of reach and hoped to catch the French towards
+      Soissons. On 1 September his columns tried to trap the British rearguards: at Néry the German 4th Cavalry
+      Division surprised the 1st Cavalry Brigade at dawn and was beaten off with heavy loss, the 4th Guards Brigade
+      fought at Villers-Cotterêts, and there was a fight at Crépy-en-Valois; the British slipped away. On the night of
+      2–3 September OHL ordered the French pushed south-east away from Paris, with the First Army following in
+      echelon behind the Second as its flank guard. Kluck, a day's march ahead of Bülow, went on across the Marne
+      instead, leaving only the IV Reserve Corps and the 4th Cavalry Division towards Paris and the II Corps behind
+      his right: he passed east of Paris, not west of it. On 3 September his advanced guards crossed the Marne, the
+      first Germans to do so; the IX Corps fought its way over at Chézy and Château-Thierry, and the IV Corps was
+      ordered over at La Ferté-sous-Jouarre. His men were worn out: Kluck wrote of ever longer marches, and Moltke
+      said on 4 September that the army had hardly a horse that could go out of a walk. Herwig's figures (claim
+      030.42, single: give them as Herwig's) put the army about 140 km beyond its railhead, with 60 per cent of its
+      motor transport broken down. Kluck did not know that a new French army stood at Paris on his flank; his flank
+      guard had no aeroplanes. Whether Kluck disobeyed OHL or read its order broadly is told with both words, as the
+      sources give them. The First Army's routes are reconstructions joining the places of Kluck's orders.
+    files:
+      - { file: .references/archive.org-download-marchonparisbatt00klucuoft-marchonparisbatt00klucuoft-djvu.txt.txt, read: "Chapter III, The Inward Wheel against the Enemy's Main Forces – Paris – Crossing of the Marne" }
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "Chapter XII, The Fight at Néry and the rear-guard actions; chapter XIII, The Last Stages of the Retreat, and note I, Operations of the German First and Second Armies, 2nd–5th September" }
+      - { file: .wikipedia/First_Battle_of_the_Marne.wiki, read: "Prelude, on Kluck's turn and the state of the First Army" }
+      - { file: .wikipedia/Great_Retreat.wiki, read: "Affair of Néry; Rearguard Actions of Villers-Cotterêts" }
+    passages: ["Kluck, The March on Paris, chapter III", "Edmonds, Military Operations 1914, vol. I, chapters XII and XIII"]
+    sources:
+      - "Alexander von Kluck, The March on Paris and the Battle of the Marne, 1914 (1920)."
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I (3rd ed., 1933)."
+    images:
+      - { name: kluck-portrait, shows: "General Alexander von Kluck" }
+      - { name: nery-l-battery, shows: "the guns of L Battery, Royal Horse Artillery, at Néry, or a painting of the fight", "on": marker nery }
+  paris:
+    account: >-
+      On Joffre's advice the French government left Paris for Bordeaux on 2 September. Gallieni, the new Military
+      Governor, held the city: on 25 August the Minister of War had ordered Joffre to send an army of at least three
+      corps to Paris if he had to retreat, and on 1 September Joffre put Maunoury's Sixth Army under the governor,
+      with the IV Corps to follow; Gallieni reckoned on about 150,000 men as the Army of Paris (as Gallieni's
+      reckoning). On 3 September Joffre removed Lanrezac and gave the Fifth Army to Franchet d'Espèrey. Kluck's
+      march east of Paris laid his flank open, and he did not know the Sixth Army was there. On 4 September Gallieni
+      warned Maunoury at 9 a.m. that he meant to send him east against the German flank; that afternoon Gallieni
+      and Maunoury came to the BEF's headquarters at Melun, and Franchet d'Espèrey and Henry Wilson drew up a plan
+      for a joint attack. At Bar-sur-Aube Joffre weighed it through the afternoon; towards 8 p.m., after Gallieni
+      pressed to attack north of the Marne, he decided, and that night ordered the attack for 6 September; only
+      Gallieni had his orders that night. The credit is told as disputed (claim 030.49): it has been claimed for
+      Gallieni, Edmonds holds the decision was Joffre's, and the Marne article has Franchet d'Espèrey outline the
+      plan. The page closes on Edmonds' tally of the BEF's retreat if the first page has not given it, and names
+      the Marne battle to come without telling it.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "Chapter XII, note II, The Army of Paris; chapter XIII, The Last Stages of the Retreat, and note II, The Genesis of the Battle of the Marne" }
+      - { file: .references/archive.org-download-marchonparisbatt00klucuoft-marchonparisbatt00klucuoft-djvu.txt.txt, read: "Chapter III, on Paris and the government's move" }
+      - { file: .wikipedia/First_Battle_of_the_Marne.wiki, read: "Prelude" }
+    passages: ["Edmonds, Military Operations 1914, vol. I, chapter XIII, note II"]
+    disputes:
+      - { claim: "030.49", how: "the text gives Gallieni's claim, Edmonds' view that the decision was Joffre's, and Franchet d'Espèrey's plan, and takes no side" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I (3rd ed., 1933)."
+      - "Alexander von Kluck, The March on Paris and the Battle of the Marne, 1914 (1920)."
+    images:
+      - { name: gallieni-portrait, shows: "General Joseph Gallieni, Military Governor of Paris" }
+      - { name: bordeaux-government-1914, shows: "the French government's move to Bordeaux, September 1914", "on": marker bordeaux }

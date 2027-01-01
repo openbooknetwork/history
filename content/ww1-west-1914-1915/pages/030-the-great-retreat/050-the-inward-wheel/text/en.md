@@ -1,0 +1,9 @@
+After Guise, Bülow asks Kluck to help him exploit what he calls his victory. On the evening of 30 August Kluck wheels his First Army inward, south-east, to cross the Oise on the 31st by [Noyon](@noyon-1914-08) and [Compiègne](@compiegne). OHL, the German high command, approves: he is no longer to pass west of Paris. Kluck judges that the British are out of reach, and he hopes to catch the French as they fall back towards Soissons.
+
+On 1 September his columns try to trap the British rearguards. At dawn at [Néry](@nery) the German 4th Cavalry Division surprises the British 1st Cavalry Brigade in its camp, but the Germans are beaten off with heavy loss. The 4th Guards Brigade fights at [Villers-Cotterêts](@villers-cotterets), and there is a fight at Crépy-en-Valois too. The British slip away.
+
+@image kluck-portrait
+
+On the night of 2–3 September OHL orders the French to be driven south-east, away from Paris, with the First Army following in echelon behind the Second to guard its flank. Kluck is a day's march ahead of Bülow. He either disobeys the order or reads it broadly, and presses on across the Marne. Towards Paris he leaves only the IV Reserve Corps and the 4th Cavalry Division, with the II Corps behind his right, and so he passes east of [Paris](@paris-inward-wheel) instead of west of it. On 3 September his advanced guards reach the south bank of the Marne, ahead of every other German army. The IX Corps fights its way over at Chézy and [Château-Thierry](@chateau-thierry), and the IV Corps is ordered over at [La Ferté-sous-Jouarre](@la-ferte-sous-jouarre).
+
+His men are worn out by ever longer marches. By one count the First Army's railheads now lie about 140 km behind it, and three in five of its motor vehicles are out of action. Moltke says on 4 September that the army has hardly a horse that can go faster than a walk. Kluck does not know that a new French army stands at Paris on his flank, and his flank guard has no aeroplanes.

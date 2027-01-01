@@ -1,0 +1,132 @@
+id: loos-1915
+name: Battle of Loos
+date: "25 September – 13 October 1915"
+sources:
+  - file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt
+    gives: "Edmonds 1915 II: the ground (ch. VIII, The Ground), the First Army plan and its divisions from right to left (ch. VIII; ch. X and XI, the tasks of the IV and I Corps), the German regiments and reserves (ch. IX, Note III; ch. XIII, Note, German movements), the day of 25 September, the attack of the 26th, the 27th, the pocket, the relief by the French, 8 and 13 October, and the losses"
+    claims: ["090.30", "090.31", "090.32", "090.34", "090.35", "090.37", "090.38", "090.39", "090.40", "090.41", "090.42", "090.43", "090.44", "090.45", "090.46", "090.47", "090.48", "090.49", "090.60"]
+  - file: .wikipedia/Battle_of_Loos.wiki
+    gives: "the two corps, the German IV Corps and its commander, the counter-attack at the Quarries, the attack of the 21st and 24th Divisions, Fosse 8 and Thesiger, the start lines by 28 September, 3 and 8 October"
+    claims: ["090.30", "090.31", "090.32", "090.35", "090.39", "090.41", "090.42", "090.43", "090.44", "090.45", "090.47", "090.50", "090.60"]
+  - file: .references/nam.ac.uk-explore-battle-loos.txt
+    gives: "the gas and its blow-back, the break-in near Loos and Hulluch, the start points by 28 September, the dates, the losses and the outcome"
+    claims: ["090.33", "090.34", "090.35", "090.36", "090.38", "090.44", "090.47", "090.48", "090.50"]
+  - file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt
+    gives: "the break-in at Loos over 7½ miles that the British could not develop"
+    claims: ["090.38"]
+ground:
+  field: >-
+    The mining country of the Gohelle between Lens and the La Bassée canal, two bare chalk spurs with the Loos valley
+    between them, none of it more than about 130 feet above the rest (Edmonds, ch. VIII, The Ground). The front of
+    25 September runs north from Grenay along the crest of the Grenay spur to the Vermelles – Hulluch road, then over
+    flatter ground past the Hohenzollern Redoubt and Fosse 8 to the La Bassée canal, which is the north flank of
+    the attack (090.30, 090.35). The British right rests on the Double Crassier facing Lens (090.37). Behind the
+    German front, about two miles back and parallel to it, runs the Lens – La Bassée road over Hill 70 and through
+    Cité Saint-Élie and Haisnes; the German second position lies along it from Cité Saint-Laurent and Cité
+    Saint-Auguste to Hulluch and Haisnes (090.30, 090.37, 090.39). The objective beyond it is the Haute Deûle canal
+    (090.30). The water is in loos-1915-ground.geojson: the La Bassée canal (OSM "Canal d'Aire" and "Canal d'Aire à
+    La Bassée") and the Haute Deûle canal (OSM "Canal de la Deûle"), cut from the tool's list of the box
+    2.70,50.40,2.92,50.56; its run with --name found no server, its run without a name did.
+  facing: "The British face east, towards Loos, Hulluch and Haisnes; the Germans face west. The 47th Division turns south to face Lens on the first day (090.37)."
+  front: >-
+    Edmonds: six miles from Grenay to the La Bassée canal for the six divisions (ch. VII, The Plan of Operations; no
+    claim holds the figure). The break-in of 25 September: 7½ miles by Falkenhayn (090.38); Edmonds' German note
+    gives a four-mile gap in the front defences between Loos and Auchy.
+  basis: sourced
+sides:
+  # The British First Army from right (south) to left (north), then its general reserve and the divisions of 13 October.
+  - name: British First Army
+    family: british
+    units:
+      - { id: special-companies, type: "Royal Engineers Special Companies, releasing chlorine from cylinders in the British front line along the whole front of attack", strength: unknown, claim: "090.33" }
+      - { id: 47th-division, type: "infantry division, IV Corps (Rawlinson), the right, from the Double Crassier towards Loos Crassier", strength: unknown, claim: "090.37" }
+      - { id: 15th-division, type: "infantry division, IV Corps (Rawlinson), towards Loos and Hill 70", strength: unknown, claim: "090.30" }
+      - { id: 1st-division, type: "infantry division, IV Corps (Rawlinson), north of Loos towards the Lens – La Bassée road", strength: unknown, claim: "090.30" }
+      - { id: 7th-division, type: "infantry division, I Corps (Gough), north of the Vermelles – Hulluch road towards Hulluch and the Quarries", strength: unknown, claim: "090.30" }
+      - { id: 9th-division, type: "infantry division, I Corps (Gough), against the Hohenzollern Redoubt and Fosse 8, towards Haisnes", commander: George Thesiger, strength: unknown, claim: "090.37" }
+      - { id: 2nd-division, type: "infantry division, I Corps (Gough), the left, by the La Bassée canal", strength: unknown, claim: "090.30" }
+      - { id: 21st-division, type: "infantry division, New Army, XI Corps, general reserve", strength: unknown, claim: "090.31" }
+      - { id: 24th-division, type: "infantry division, New Army, XI Corps, general reserve", strength: unknown, claim: "090.31" }
+      - { id: guards-division, type: "infantry division, XI Corps, general reserve", strength: unknown, claim: "090.31" }
+      - { id: october-attack, type: "the British infantry of the attack of 13 October on the Hohenzollern Redoubt and the Quarries; no claim names its divisions", strength: unknown, claim: "090.46" }
+  # The German Sixth Army (Rupprecht) from south to north, then its reserves.
+  - name: German Sixth Army
+    family: german
+    units:
+      - { id: 117th-division, type: "infantry division, IV Corps (Sixt von Armin): the 22nd Reserve, 157th and 11th Reserve Regiments from south to north, the south and centre of the front of attack, from opposite the Double Crassier past Loos towards the Vermelles – Hulluch road; each regiment one battalion in the front line", commander: Friedrich Sixt von Armin, strength: "three regiments", claim: "090.32" }
+      - { id: 14th-division, type: "infantry division, VII Corps: the 16th Regiment with the 11th Jäger Battalion on the north of the front of attack up to the canal; the 56th and 57th Regiments north of the canal", strength: "one regiment on the front of attack", claim: "090.32" }
+      - { id: local-reserves, type: "the support and rest battalions of the front regiments and of the 7th and 123rd Divisions west of Lens, which man the second position", strength: unknown, claim: "090.39" }
+      - { id: 2nd-guard-reserve-division, type: "infantry division, near reserve, about Allennes north of the canal", strength: unknown, claim: "090.32" }
+      - { id: 8th-division, type: "infantry division, IV Corps reserve, at Douai", strength: unknown, claim: "090.32" }
+      - { id: guard-corps, type: "two divisions, from the East; sent in piecemeal", strength: unknown, claim: "090.50" }
+  - name: France
+    family: french
+    units:
+      - { id: french-ix-corps, type: "corps of the French Tenth Army, which takes over Loos and Hill 70 from the British", strength: unknown, claim: "090.60" }
+phases:
+  - page: loos-the-gas
+    title: "Loos: the gas"
+    opens: >-
+      Dawn, 25 September. The six British divisions stand in their trenches from Grenay to the canal, right to left
+      47th, 15th, 1st (IV Corps) and 7th, 9th, 2nd (I Corps) (090.30). Opposite them the four German front
+      regiments of the 117th and 14th Divisions, one battalion each in the front line (090.32). The 21st and 24th
+      Divisions have come up overnight to Nœux-les-Mines and Beuvry, about five miles back, the Guards Division
+      behind them about Lillers (090.31, 090.40). The German near reserves are at Douai and Allennes (090.32).
+    moves:
+      - { unit: special-companies, does: "release the gas along the front at 5.50 a.m. by Edmonds (an hour before the infantry by the NAM; 090.34); carries over the Germans before Loos and at the Hohenzollern Redoubt, drifts back in the centre either side of the Vermelles – Hulluch road and hangs over the 2nd Division by the canal", basis: sourced, claim: "090.35" }
+      - { unit: 47th-division, does: "takes the German front line and forms the defensive flank facing Lens by the Double Crassier", basis: sourced, claim: "090.37" }
+      - { unit: 15th-division, does: "takes Loos shortly after 8 a.m., crosses Hill 70 and drifts south-east towards Cité Saint-Laurent and Cité Saint-Auguste", basis: sourced, claim: "090.37" }
+      - { unit: 1st-division, does: "reaches the Lens – La Bassée road north of Loos", basis: sourced, claim: "090.37" }
+      - { unit: 7th-division, does: "reaches the Lens – La Bassée road as far as the Quarries", basis: sourced, claim: "090.37" }
+      - { unit: 9th-division, does: "takes the Hohenzollern Redoubt, Fosse 8 and the Dump and breaks into the second position opposite Haisnes", basis: sourced, claim: "090.37" }
+      - { unit: 2nd-division, does: "fails by the canal and goes back to its trenches", basis: sourced, claim: "090.37" }
+      - { unit: local-reserves, does: "man the second position from Cité Saint-Laurent and Cité Saint-Auguste to Bois Hugo and Hulluch and before Cité Saint-Élie; retake the Hill 70 redoubt in the afternoon and hold it at nightfall", basis: sourced, claim: "090.39" }
+      - { unit: 9th-division, does: "German counter-attacks take back part of what was lost; the 9th Division loses Pekin Trench, in the second position opposite Haisnes, bay by bay to German bombers and by dusk falls back to Fosse Alley by the Dump (Edmonds 1915 II, p. 248)", basis: sourced, claim: "090.38" }
+      - { unit: 21st-division, does: "set off at 11.15 a.m. and come up into the Loos valley in the night, wet and tired", basis: sourced, claim: "090.40" }
+      - { unit: 24th-division, does: "as the 21st, beside it", basis: sourced, claim: "090.40" }
+      - { unit: local-reserves, does: "in the night of 25/26 September a German counter-attack takes the Quarries back from the 7th Division", basis: sourced, claim: "090.39" }
+    decides: >-
+      The British break in on a wide front near Loos and Hulluch, the first day costing them about 15,000 men, but
+      stand short of the German second position in broken, improvised trenches, and the Germans hold it with their
+      local reserves; whether the break-in becomes a breakthrough hangs on the reserve (090.37, 090.38).
+  - page: loos-the-reserves
+    title: "Loos: the reserves"
+    opens: >-
+      26 September. The 47th Division faces Lens from the Double Crassier; the 15th Division and the 62nd Brigade
+      stand below the Hill 70 redoubt, which the Germans hold; the 21st and 24th Divisions are in the Loos valley
+      west of the Lens – La Bassée road, facing the German second position between Bois Hugo and Hulluch; the 7th
+      is short of the Quarries; the 9th holds the Hohenzollern Redoubt, Fosse 8 and the Dump; the 2nd is in its own
+      trenches (090.37, 090.39, 090.41). The German second position is one strongly held trench behind new wire,
+      with machine guns in Hulluch, Bois Hugo and the Hill 70 redoubt (090.42).
+    moves:
+      - { unit: 15th-division, does: "with the 62nd Brigade fails in the morning to retake the Hill 70 redoubt", basis: sourced, claim: "090.41" }
+      - { unit: local-reserves, does: "counter-attack through Bois Hugo", basis: sourced, claim: "090.41" }
+      - { unit: 21st-division, does: "from about 11 a.m. crosses the Lens – La Bassée road against the second position between Bois Hugo and Hulluch, reaches the uncut wire under fire from both flanks, and falls back to Lone Tree ridge and the old German front line", basis: sourced, claim: "090.41" }
+      - { unit: 24th-division, does: "attacks on the left of the 21st, towards Hulluch, and falls back with it", basis: sourced, claim: "090.41" }
+      - { unit: guards-division, does: "relieves the 21st and 24th in the night of 26/27 September; on the 27th takes the Chalk Pit but fails at Puits 14 bis and on Hill 70", basis: sourced, claim: "090.43" }
+      - { unit: 14th-division, does: "German counter-attacks retake Fosse 8 and the Dump from the 9th Division on 27 September; Thesiger is killed", basis: reconstruction, why: "090.43 says the Germans retook Fosse 8 and the Dump; that the troops were those of the north flank about Haisnes rests on Edmonds' German note, where the battalions sent there came from north of the canal and Douai" }
+      - { unit: guard-corps, does: "arrives and is sent in piecemeal (Edmonds 1915 II, ch. XIX, footnote, after the Sixth Army's account in Schwarte), the greater part of it drawn to Vimy instead of against the British (090.25)", basis: sourced, claim: "090.25" }
+      - { unit: french-ix-corps, does: "takes over the line at Loos and on Hill 70 from the British between 30 September and 3 October", basis: sourced, claim: "090.45" }
+      - { unit: local-reserves, does: "in the early hours of 3 October the Germans retake the rest of the Hohenzollern Redoubt, though not Big Willie", basis: sourced, claim: "090.45" }
+      - { unit: 8th-division, does: "on the afternoon of 8 October the German counter-attack between the Double Crassier, Hill 70 and Chalk Pit Wood to retake Loos is beaten off by the French IX Corps and the British 1st Division; it gains some four hundred yards of trench by the Double Crassier", basis: reconstruction, why: "090.60 gives the attack and its ground but not its units; Edmonds' passage of the claim names battalions of the 7th and 8th Divisions and of the 153rd and 216th Regiments" }
+      - { unit: october-attack, does: "attacks the Hohenzollern Redoubt and the Quarries on 13 October, wins little and loses it again for lack of good grenades", basis: sourced, claim: "090.46" }
+    decides: >-
+      The reserve comes too late and too tired to break the German second position; the gains of the first day
+      shrink. Edmonds leaves the First Army a pocket from Loos and the western slope of Hill 70 to the Quarries and
+      the Hohenzollern Redoubt, told as a narrow salient round Loos; the NAM and Wikipedia have the British back on
+      their start lines by 28 September (090.44). The battle ends on 13 October with the last fight for the
+      Hohenzollern Redoubt (090.47).
+card:
+  site: Loos and Hulluch, between Lens and the La Bassée canal
+  sides:
+    - name: British First Army
+      family: british
+      commanders: [Sir Douglas Haig, Sir John French, Henry Rawlinson, Hubert Gough]
+      strength: "Edmonds: six divisions in the assault, with the XI Corps (Guards, 21st and 24th Divisions) and the Cavalry Corps in general reserve"
+      casualties: "Edmonds: 61,713 (2,466 officers and 59,247 other ranks) with the subsidiary attacks, 2,013 officers and 48,367 other ranks without them, 25 September – 16 October; NAM: over 50,000"
+    - name: German Sixth Army
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria, Friedrich Sixt von Armin]
+      strength: "Edmonds: four regiments of the 117th and 14th Divisions in the line at the start, reinforced by the Guard Corps"
+      casualties: "Edmonds: about 26,000 opposite the British"
+  outcome: "German defensive success; the British break in on the first day but keep only a narrow salient round Loos"

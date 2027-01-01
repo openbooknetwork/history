@@ -1,0 +1,52 @@
+- id: sea-to-switzerland
+  title: "From the Sea to Switzerland"
+  date: "Late November 1914"
+  when: 1914-11-23
+  tells: >-
+    With Flanders quiet, one line runs from the North Sea at Nieuwpoort to the Swiss frontier, held by the Belgians
+    on the Yser, the British from Givenchy to opposite Wytschaete and the French on either side of them and on to
+    Switzerland. Almost all of Belgium and a part of northern France, with much of its coal and iron, lie behind the
+    German side, and the Noyon salient points at Paris. The German high command chooses to stand on the defensive
+    in the West and sends divisions east.
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8"]
+  markers: [nieuwpoort-line-end, noyon-salient, briey-basin, swiss-frontier]
+  battles: []
+- id: the-trench-line
+  title: "What a Trench Line Is"
+  date: "December 1914 – February 1915"
+  when: 1914-12
+  tells: >-
+    On the British front near La Bassée, the line is drawn as it stands that winter: the front trench, the support
+    trenches and the first communication trenches behind it, the keeps behind the support line, the wire, and the
+    guns further back, in the waterlogged ground of the Lys plain; across from it the Germans dig several lines one
+    behind the other. At Givenchy and at the Brickstacks of Cuinchy posts are lost and retaken through January and
+    February.
+  rests_on: ["070.2", "070.9", "070.10", "070.11", "070.12", "070.13", "070.14", "070.15", "070.17"]
+  markers: [givenchy-keeps, cuinchy-brickstacks]
+  battles: []
+- id: attacks-and-a-truce
+  title: "December Attacks and a Christmas Truce"
+  date: "14–25 December 1914"
+  when: 1914-12-14
+  tells: >-
+    The British attack at Wytschaete from 14 December and along their front to the 24th, and the French Tenth Army
+    attacks north of Arras from 17 December, for little ground; on 20 December the Germans blow mines at Givenchy
+    and take ground in front of Festubert. On Christmas Day men on parts of the line stop firing, bury the dead of
+    those attacks and meet between the trenches.
+  rests_on: ["070.12", "070.15", "070.18", "070.19", "070.20", "070.21", "070.22", "070.23", "070.24",
+    "070.25", "070.26", "070.27", "070.28", "070.29", "070.30", "070.32"]
+  markers: [wytschaete-1914-12, petit-bois, neuve-chapelle-1914-12, givenchy-mines, lorette-1914-12, ploegsteert-wood,
+    frelinghien]
+  battles: []
+- id: first-champagne
+  title: "The Winter Battle in Champagne"
+  date: "20 December 1914 – March 1915"
+  when: 1914-12-20
+  tells: >-
+    The French Fourth Army of Langle de Cary attacks the German Third Army of Einem around Perthes, east of Reims,
+    from 20 December, pauses in January, attacks again from 16 February and stops in March, having taken the German
+    front line and little more, at a heavy cost.
+  rests_on: ["070.6", "070.33", "070.34", "070.35", "070.36", "070.37", "070.38", "070.39", "070.40", "070.41",
+    "070.42"]
+  markers: [perthes-1914, suippes-1914, rethel-objective]
+  battles: [{ id: first-champagne-1914, phases: false }]

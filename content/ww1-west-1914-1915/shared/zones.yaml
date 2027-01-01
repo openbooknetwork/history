@@ -1,0 +1,21 @@
+# Zones that take the outline of another zone of the story, as map-design.yaml gives them with same_as. Written
+# by hand beside .plans/zones.mjs: each stage of France, Belgium and Germany shares its pages with one stage of
+# the occupied land (or with the French corner of Alsace), and a zone is cut once for the whole story.
+germany-1914-08-26: { zone: germany-1914 }   # 26 August 1914 to 1915
+france-1914-08-20: { zone: france-1914 }   # 20 to 25 August 1914
+france-1914-08-26: { zone: france-1914 }   # 26 to 30 August 1914
+france-1914-09-05: { zone: france-1914 }   # 31 August to 9 September 1914
+france-1914-09-14: { zone: france-1914 }   # 10 to 27 September 1914
+france-1914-10-06: { zone: france-1914 }   # 28 September to 9 October 1914
+france-1914-10-19: { zone: france-1914 }   # 10 October to 21 November 1914
+france-1914-11-22: { zone: france-1914 }   # 22 November 1914 to 7 May 1915
+france-1915-05: { zone: france-1914 }   # 8 May to December 1915
+belgium-1914-08-20: { zone: belgium-1914 }   # 20 to 25 August 1914
+belgium-1914-08-26: { zone: belgium-1914 }   # 26 to 30 August 1914
+belgium-1914-09-05: { zone: belgium-1914 }   # 31 August to 9 September 1914
+belgium-1914-09-14: { zone: belgium-1914 }   # 10 to 27 September 1914
+belgium-1914-10-06: { zone: belgium-1914 }   # 28 September to 9 October 1914
+belgium-1914-10-19: { zone: belgium-1914 }   # 10 to 25 October 1914
+belgium-1914-10-31: { zone: belgium-1914 }   # 26 October to 21 November 1914
+belgium-1914-11-22: { zone: belgium-1914 }   # 22 November 1914 to 7 May 1915
+belgium-1915-05: { zone: belgium-1914 }   # 8 May to December 1915

@@ -1,0 +1,42 @@
+# Written by content/ww1-west-1914-1915/.plans/second-ypres-1915.mjs. Change it there and run it again.
+title: "Second Ypres: St Julien and the withdrawal"
+date: "24 April – 6 May 1915"
+when: 1915-04-24
+zones: []
+routes: []
+sources:
+  - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (Macmillan, 1927), ch. XI–XV"
+  - "Veterans Affairs Canada, 2nd Battle of Ypres"
+  - "Wikipedia, Second Battle of Ypres"
+bbox: [2.815, 50.815, 3.03, 50.942]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.886, 50.857], [2.879, 50.868], [2.872, 50.88], [2.867, 50.892], [2.862, 50.905], [2.855, 50.917], [2.848, 50.93], [2.843, 50.942]], width: 60, id: ypres-canal, name: The canal from Ypres to the Yser}
+    - {area: [[2.9515, 50.8502], [2.9558, 50.85], [2.957, 50.8515], [2.9542, 50.8527], [2.9512, 50.8517]], id: bellewaarde-lake, name: Bellewaarde Lake}
+  works:
+    - {side: british, style: trench, width: 40, id: line-of-4-may, name: 'The new British line of 4 May, three miles round Ypres', path: [[2.931, 50.826], [2.94, 50.836], [2.948, 50.846], [2.955, 50.856], [2.957, 50.865], [2.94, 50.874], [2.921, 50.879], [2.903, 50.88], [2.875, 50.882]]}
+  units:
+    - {side: neutral, type: irregular, at: [2.926, 50.887], width: 650, depth: 380, facing: 0, id: kitcheners-wood, name: 'Kitchener''s Wood, an oak plantation west of Sint-Juliaan'}
+    - {side: british, type: infantry, at: [2.958, 50.84], width: 3800, depth: 450, facing: 140, id: 27th-division, name: 'British 27th Division under Major-General T. D’O. Snow, from near Hill 60 to Polygon Wood'}
+    - {side: british, type: infantry, at: [2.988, 50.868], width: 3200, depth: 450, facing: 95, id: 28th-division, name: 'British 28th Division under Major-General E. S. Bulfin, from Polygon Wood to opposite Passchendaele'}
+    - {side: german, type: infantry, at: [2.977, 50.827], width: 3400, depth: 450, facing: 320, id: xv-corps, name: 'German XV Corps, south-east of the salient'}
+    - {side: german, type: infantry, at: [2.988, 50.906], width: 2400, depth: 450, facing: 210, id: xxvii-reserve-corps, name: 'German XXVII Reserve Corps, attacking the Canadian apex from the north-east'}
+    - {side: british, type: infantry, at: [2.985, 50.889], width: 1600, depth: 350, facing: 40, id: canadian-2nd-brigade, name: '2nd Canadian Brigade, holding the right of the old front near Gravenstafel'}
+    - {side: british, type: infantry, at: [2.959, 50.884], width: 1200, depth: 350, facing: 320, id: canadian-3rd-brigade, name: '3rd Canadian Brigade under Brigadier-General Turner, driven back from the apex'}
+    - {side: british, type: infantry, at: [2.933, 50.88], width: 800, depth: 350, facing: 0, id: 10th-brigade, name: 'British 10th Brigade under Brigadier-General Hull, attacking towards Sint-Juliaan on 25 April'}
+    - {side: british, type: infantry, at: [2.946, 50.873], width: 800, depth: 350, facing: 345, id: northumberland-brigade, name: 'Northumberland Brigade, attacking towards Sint-Juliaan on 26 April; it loses 42 officers and 1,912 other ranks'}
+    - {side: british, type: infantry, at: [2.887, 50.883], width: 1500, depth: 350, facing: 0, id: lahore-division, name: 'Lahore Division, attacking north between Sint-Juliaan and the canal on 26 April'}
+    - {side: british, type: infantry, at: [2.909, 50.876], width: 1300, depth: 350, facing: 350, id: 4th-division, name: 'British 4th Division, from Mouse Trap Farm to Turco Farm on the new line by 4 May'}
+    - {side: german, type: infantry, at: [2.935, 50.894], width: 1400, depth: 350, facing: 180, id: 51st-reserve-division, name: 'German 51st Reserve Division, in Sint-Juliaan'}
+    - {side: german, type: infantry, at: [2.9, 50.894], width: 2200, depth: 400, facing: 170, id: 52nd-reserve-division, name: German 52nd Reserve Division on Pilkem ridge}
+  arrows:
+    - {side: german, path: [[3, 50.912], [2.985, 50.902], [2.972, 50.894]], width: 150, id: xxvii-reserve-corps, name: The XXVII Reserve Corps follows the gas against the Canadian apex at 4 a.m. on 24 April}
+    - {side: british, path: [[2.931, 50.874], [2.933, 50.881], [2.936, 50.888]], width: 110, id: 10th-brigade, name: Hull’s 10th Brigade attacks Sint-Juliaan on 25 April and fails}
+    - {side: british, path: [[2.886, 50.876], [2.887, 50.884], [2.892, 50.89]], width: 110, id: lahore-division, name: The Lahore Division attacks north on 26 April and fails}
+    - {side: british, path: [[2.968, 50.84], [2.958, 50.843], [2.947, 50.842]], width: 120, id: 27th-division, name: 'The 27th Division falls back to the new line near Hooge, 1–3 May', style: dashed}
+    - {side: british, path: [[2.985, 50.876], [2.972, 50.87], [2.96, 50.866]], width: 120, id: 28th-division, name: 'The 28th Division falls back to Frezenberg ridge, 1–3 May', style: dashed}
+  clashes:
+    - {at: [2.938, 50.89], size: 250}
+    - {at: [2.972, 50.896], size: 250}
+markers: [second-ypres-st-julien-ypres, second-ypres-st-julien-plumer, second-ypres-st-julien-st-julien, second-ypres-st-julien-frezenberg, second-ypres-st-julien-mouse-trap-farm, second-ypres-st-julien-turner, second-ypres-st-julien-hull]

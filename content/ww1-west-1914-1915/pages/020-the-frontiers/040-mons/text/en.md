@@ -1,0 +1,9 @@
+The BEF of Field Marshal Sir John French has come up on the left of the French Fifth Army. On 23 August its II Corps, under Sir Horace Smith-Dorrien, holds the [Mons–Condé canal](@mons-conde-canal): the 5th Division from [Condé](@conde) to Mariette, and the 3rd Division round the loop the canal makes north of [Mons](@mons), from [Nimy](@nimy) to [Obourg](@obourg). It is a poor salient to defend. The I Corps of Sir Douglas Haig stands back on the right, along the road from Mons to Beaumont. Against them comes the German First Army of Alexander von Kluck with about six divisions.
+
+From about 9 a.m. the German IX Corps attacks the salient. Its infantry comes on in dense masses until British rifle and machine-gun fire breaks them, then in open order. From 11 a.m. the III Corps attacks at [Jemappes](@jemappes) and the IV Corps further west along the canal.
+
+In the afternoon the British give up the salient. The battalion at Nimy leaves the bridge at 2 p.m., and about 4 p.m. two battalions of the 8th Brigade fall back to Bois la Haut. The 3rd Division comes back from the canal and the 5th follows. By night the II Corps stands about three miles behind it, and the Germans hold Mons. Those two battalions bear nearly half of the British loss, just over 1,600 men. The German loss is not known; estimates run from no more than 2,000 to about 5,000.
+
+@image bef-infantry-mons-1914
+
+At 11.30 that night a telegram from Joffre's headquarters brings Sir John French bad news from his right, and just before midnight Lieutenant Spears, a liaison officer with the Fifth Army, brings word that Lanrezac will retreat from 3 a.m. Sir John French judges his line untenable and orders the BEF back to the line Valenciennes – Maubeuge for the 24th. Kluck holds that, tied to Bülow's army on his left, he has not been free to go round the British western flank. That evening he resolves to envelop the British left next day.

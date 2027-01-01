@@ -1,0 +1,26 @@
+lnglat: [3.3, 48.95]
+name: "First Battle of the Marne"
+date: "5–13 September 1914"
+result: "Allied victory: the German armies fall back from the Marne to the Aisne, 9–13 September; how complete the victory was is argued"
+source: https://en.wikipedia.org/wiki/First_Battle_of_the_Marne
+default_language: en
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Joseph Joffre", "Michel-Joseph Maunoury", "Louis Franchet d'Espèrey", "Ferdinand Foch", "Fernand de Langle de Cary", "Maurice Sarrail"]
+    strength: "Herwig (in Wikipedia): about 980,000 between Paris and Verdun; Edmonds: 49 Allied divisions and eight cavalry divisions, the British counted"
+    casualties: "Sumner and Clodfelter (in Wikipedia): about 250,000 (5–12 September); Herwig: about 85,000"
+  - name: "British Expeditionary Force"
+    color: british
+    commanders: ["Sir John French"]
+    strength: "Herwig (in Wikipedia): about 100,000"
+    casualties: "Edmonds: 1,701 (6–10 September); Sumner (in Wikipedia): 12,733"
+  - name: "Germany"
+    color: german
+    commanders: ["Helmuth von Moltke", "Alexander von Kluck", "Karl von Bülow", "Max von Hausen"]
+    strength: "Herwig (in Wikipedia): about 750,000 between Paris and Verdun, the First Army 320,000, the Second 260,000, the Third 180,000; Edmonds: 46 divisions and seven cavalry divisions"
+    casualties: "Sumner and Clodfelter (in Wikipedia): about 298,000 (5–12 September); Herwig: about 67,700 for the five armies from Verdun to Paris; Nelipovich: 10,602 killed, 16,815 missing, 47,432 wounded"

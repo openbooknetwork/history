@@ -1,0 +1,21 @@
+lnglat: [4.6, 49.217]
+name: "First Battle of Champagne"
+date: "20 December 1914 – March 1915"
+result: "Inconclusive: the French take the German front line, about five square kilometres in all (Lukasik), and no more; the Germans hold their lines"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Champagne
+default_language: en
+images: [champagne-french-trench-1915]
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Fernand de Langle de Cary"]
+    strength: "The Fourth Army, with the XVII, I Colonial, XII, II and IV Corps; Lukasik: the fire of nearly 700 guns"
+    casualties: "Lukasik: 93,000 dead, wounded or missing; Sheldon: 93,432; Foley: about 240,000 (in February); Krause, after Cailleteau: more than 200,000 killed or wounded"
+  - name: "German Empire"
+    color: german
+    commanders: ["Karl von Einem"]
+    strength: "The Third Army; Falkenhayn: no more than one to six against the attackers"
+    casualties: "Sheldon: 46,100; Foley: about 45,000; Krause: 80,000"

@@ -1,0 +1,24 @@
+lnglat: [3.62, 49.44]
+name: "First Battle of the Aisne"
+date: "13 – 28 September 1914"
+result: "Deadlock: the Germans hold the heights, the allies hold a footing north of the river, and both sides dig in"
+source: https://en.wikipedia.org/wiki/First_Battle_of_the_Aisne
+images: [aisne-broken-bridge-1914]
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Expeditionary Force"
+    color: british
+    commanders: ["Sir John French", "Sir Douglas Haig"]
+    strength: "Edmonds: 78 battalions, with the 6th Division"
+    casualties: "Edmonds: about 3,500 in the I Corps and nearly 1,000 in the 3rd Division on 14 September; nearly 2,200 on 20 September"
+  - name: "French Fifth and Sixth Armies"
+    color: french
+    commanders: ["Louis Franchet d'Espèrey", "Michel-Joseph Maunoury"]
+  - name: "German First, Seventh and Second Armies"
+    color: german
+    commanders: ["Karl von Bülow", "Alexander von Kluck", "Josias von Heeringen"]
+    strength: "Edmonds: at least 100 battalions facing the BEF"

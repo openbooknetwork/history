@@ -1,0 +1,40 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: second-champagne-1915
+  page: champagne-1915
+  phases: false
+  name: Second Battle of Champagne
+  date: "25 September – October 1915"
+  site: Souain and Tahure, Champagne
+  sides:
+    - name: France
+      family: french
+      commanders: [Joseph Joffre, Noël de Castelnau, Philippe Pétain, Fernand de Langle de Cary]
+      strength: "Edmonds: 20 divisions in the first line, 7 in the second; Falkenhayn: 35 divisions in all"
+      casualties: "Edmonds: 143,567 (25 September – 7 October); Foley: 145,000"
+    - name: German Empire
+      family: german
+      commanders: [Karl von Einem, Fritz von Lossberg]
+      strength: "Edmonds: 6 divisions in line at the start; Doughty: the equivalent of 16 divisions in all"
+      casualties: "Edmonds: 85,000; Der Weltkrieg: 81,000 (22 September – 14 October)"
+  outcome: German defensive success
+- id: third-artois-1915
+  page: artois-and-loos
+  phases: false
+  name: Third Battle of Artois
+  date: "25 September – October 1915"
+  site: Vimy Ridge and Souchez
+  sides:
+    - name: France
+      family: french
+      commanders: [Ferdinand Foch, Victor d'Urbal]
+      strength: "Edmonds: 17 divisions and 2 territorial divisions, 420 heavy and 670 field guns"
+      casualties: "Edmonds: 48,230 (25 September – 15 October)"
+    - name: German Empire
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria]
+      strength: "Greenhalgh: about 13 divisions"
+      casualties: "Der Weltkrieg: 51,100 in the Sixth Army to the end of October"
+  outcome: German defensive success
+- id: loos-1915
+  page: artois-and-loos
+  phases: true

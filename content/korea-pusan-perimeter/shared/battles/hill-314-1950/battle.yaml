@@ -1,0 +1,28 @@
+lnglat: [128.585, 35.984]
+name: "Battle of Hill 314"
+date: "11 – 12 September 1950"
+result: "American victory"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter22.htm
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "Americans and the southern army"
+    color: usa
+    commanders: []
+    forces:
+      - name: "3rd Battalion of the American 7th Cavalry"
+        color: usa
+        commanders: ["James Lynch", "Robert Walker"]
+        strength: "535*"
+        casualties: "229 in two hours: 38 Americans killed and 167 wounded, the rest attached South Koreans*"
+      - name: "Southern 5th Training Battalion"
+        color: south-korea
+        commanders: []
+  - name: "Northern 13th Division"
+    color: north-korea
+    commanders: []
+    strength: "About 700*"
+    casualties: "200 dead on the hill, by the American count*"

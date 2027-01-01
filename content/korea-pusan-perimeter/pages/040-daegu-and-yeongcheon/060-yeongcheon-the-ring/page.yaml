@@ -1,0 +1,35 @@
+# Written by content/korea-pusan-perimeter/.plans/yeongcheon-1950.mjs. Change it there and run it again.
+title: "The Ring on the Gyeongju Road"
+date: "9 – 13 September 1950"
+when: 1950-09-09
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (Washington, 1961), chapters XXII and XXVII."
+  - "Park Dong-hwi, on the political and military meaning of the battle of Yeongcheon, Korean Journal of Political Science 32-2 (2024), in Korean."
+  - "Yi Sang-ho, \"The battle of Yeongcheon\", Encyclopedia of Korean Culture, in Korean."
+bbox: [128.89904, 35.90425, 129.04112, 36.10146]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.96974, 35.96951], [128.96977, 35.96895], [128.96526, 35.96547], [128.9602, 35.96536], [128.95793, 35.96431], [128.95675, 35.96543], [128.94815, 35.97002], [128.94362, 35.96979], [128.93774, 35.96842], [128.93236, 35.96502], [128.92559, 35.96207], [128.92192, 35.95683], [128.92079, 35.95284], [128.92236, 35.94522], [128.92315, 35.94357], [128.92314, 35.93571], [128.92594, 35.9315], [128.92585, 35.92896], [128.92694, 35.9261], [128.92831, 35.92552], [128.92806, 35.92106], [128.92628, 35.91871], [128.92447, 35.91755], [128.92089, 35.91684], [128.9169, 35.9172], [128.91315, 35.91684], [128.91165, 35.91458], [128.91005, 35.91493], [128.90863, 35.91542], [128.90197, 35.92135], [128.89962, 35.9225], [128.89845, 35.92216], [128.89204, 35.92428], [128.8851, 35.92913], [128.87872, 35.93079], [128.8719, 35.92976], [128.85712, 35.92423], [128.85334, 35.9213], [128.8503, 35.91567], [128.84723, 35.91237]], width: 150, id: geumho, name: The Geumho river}
+    - {path: [[128.84055, 35.90921], [128.8425, 35.90862], [128.8461, 35.9108], [128.84723, 35.91237], [128.84247, 35.91045], [128.84055, 35.90921], [128.82763, 35.90917], [128.821, 35.90809], [128.81363, 35.90561], [128.80997, 35.90365], [128.80392, 35.89786], [128.8, 35.8968]], width: 150, id: geumho, name: The Geumho river}
+  units:
+    - {side: south-korea, type: infantry, at: [128.94677, 36.08608], width: 2600, depth: 800, facing: 0, id: southern-8th-division, name: 'The southern 8th Division and the 5th Regiment, about 13 km north of the town on 12 September'}
+    - {side: south-korea, type: infantry, at: [128.93123, 35.94224], width: 1200, depth: 600, facing: 95, id: southern-11th-regiment, name: The southern 11th Regiment}
+    - {side: south-korea, type: infantry, at: [128.96453, 35.97933], width: 1200, depth: 600, facing: 170, id: southern-5th-regiment, name: The southern 5th Regiment}
+    - {side: south-korea, type: infantry, at: [128.96453, 35.9142], width: 1200, depth: 600, facing: 15, id: southern-regiment-south-of-town, name: A southern regiment}
+    - {side: south-korea, type: infantry, at: [128.9834, 35.99381], width: 1200, depth: 600, facing: 170, id: southern-19th-regiment, name: The southern 19th Regiment}
+    - {side: south-korea, type: infantry, at: [129.0056, 35.99381], width: 1200, depth: 600, facing: 190, id: southern-16th-regiment, name: The southern 16th Regiment}
+    - {side: north-korea, type: infantry, at: [128.97452, 35.93953], width: 2200, depth: 800, facing: 45, id: northern-15th-division, name: 'The northern 15th Division on the hills beside the Gyeongju road, surrounded on 9 and 10 September'}
+    - {side: north-korea, type: artillery, at: [129.0167, 35.93681], width: 1200, depth: 700, facing: 135, id: northern-artillery, name: 'The artillery of the northern 15th Division, ahead of its infantry'}
+    - {side: north-korea, type: camp, at: [128.98795, 35.96739], width: 800, depth: 800, facing: 0, id: northern-headquarters, name: The headquarters of the northern 15th Division in an orchard at Daeui-dong}
+  arrows:
+    - {side: south-korea, path: [[128.94677, 35.96848], [128.97119, 35.95762], [128.99117, 35.94496], [129.00227, 35.93139]], width: 220, id: southern-8th-division, name: 'The southern 8th Division clears the road to Gyeongju, 10 September'}
+    - {side: south-korea, path: [[128.94011, 35.98205], [128.94455, 36.01823], [128.94677, 36.07884]], width: 260, id: southern-8th-division, name: The southern 8th Division and the 5th Regiment go north after the survivors}
+    - {side: south-korea, path: [[128.93567, 35.94179], [128.94677, 35.94043], [128.9612, 35.94043]], width: 220, id: southern-11th-regiment, name: Southern troops attack from the west}
+    - {side: south-korea, path: [[128.96508, 35.97571], [128.96675, 35.96214], [128.96897, 35.94857]], width: 220, id: southern-5th-regiment, name: Southern troops attack from the north}
+    - {side: south-korea, path: [[128.96564, 35.91782], [128.9673, 35.92324], [128.97008, 35.93003]], width: 220, id: southern-regiment-south-of-town, name: Southern troops attack from the south}
+    - {side: south-korea, path: [[128.98395, 35.99019], [128.98562, 35.98114], [128.98617, 35.97137]], width: 200, id: southern-19th-regiment, name: 'The southern 19th Regiment raids the northern headquarters, 10 September'}
+    - {side: south-korea, path: [[129.00393, 35.99019], [129.00116, 35.97933], [128.99339, 35.9692]], width: 200, id: southern-16th-regiment, name: 'The southern 16th Regiment raids the northern headquarters, 10 September'}
+markers: [yeongcheon-the-ring-town, yeongcheon-the-ring-impo, yeongcheon-the-ring-kim-yon]

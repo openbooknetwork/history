@@ -1,0 +1,9 @@
+At midnight on 5 August red and yellow flares burst over the Nakdong. At [the Ohang ferry](@nakdong-bulge-the-crossing-ohang-ferry) some 800 men of the northern 16th Regiment step into water up to their shoulders. Most have stripped, and carry their clothes and weapons in bundles on their heads. Others push rafts. They belong to the northern 4th Division of Major General [Lee Kwon-mu](@nakdong-bulge-the-crossing-lee-kwon-mu). On the far bank they leave the American companies on the hills alone, march through the gap between two of them and make for [Yeongsan](@nakdong-bulge-the-crossing-yeongsan). Further north a second crossing runs into mines and gunfire, and is driven back over the river.
+
+In the morning the American battalion in reserve strikes back down the road to the river. Its C Company drives up in trucks to a command post that is already lost. Fire from the hills above cuts it to pieces. B Company digs in on part of [Cloverleaf Hill](@nakdong-bulge-the-crossing-cloverleaf-hill), the height north of the road. A Company gets through to the river by evening and joins the men who still hold out there. On the northern side the American 19th Infantry under Colonel [Ned Moore](@nakdong-bulge-the-crossing-ned-moore) traps about 300 northern soldiers in a village and kills most of them.
+
+On 7 August the Americans attack again, short of food and water and in great heat. By night the northern troops have the greater part of Cloverleaf Hill and of [Obong-ri ridge](@nakdong-bulge-the-crossing-obong-ri-ridge), the height south of the road.\* From the top they can see the road that supplies the Americans, all the way back to Yeongsan, eight kilometres off. In the dark about two more northern battalions cross the river.
+
+### Notes
+
+\* Appleman. In Robertson the 19th Infantry also takes the hill by the ferry, and wins Hill 165 at nightfall but loses it that night.

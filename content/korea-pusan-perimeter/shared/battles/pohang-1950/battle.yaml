@@ -1,0 +1,26 @@
+lnglat: [129.364, 36.039]
+name: "Pohang and Gigye in August"
+date: "10 – 20 August 1950"
+result: "The northern attack thrown back beyond Gigye and Pohang"
+source: https://en.wikipedia.org/wiki/Battle_of_P%27ohang-dong
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Southern army and Americans"
+    color: south-korea
+    commanders: []
+    forces:
+      - name: "Southern army"
+        color: south-korea
+        commanders: ["Kim Suk-won"]
+      - name: "American army"
+        color: usa
+        commanders: ["Joseph Bradley"]
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "The 12th Division had 6,000 men on 5 August*"
+    casualties: "3,800 killed and 181 captured from 17 August, a claim of the southern army*"

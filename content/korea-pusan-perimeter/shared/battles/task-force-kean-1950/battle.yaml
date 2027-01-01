@@ -1,0 +1,28 @@
+lnglat: [128.375, 35.15]
+name: "Task Force Kean"
+date: "7 – 14 August 1950"
+result: "Jinju not reached; both sides back about where they began, and Masan safe for the time"
+source: https://en.wikipedia.org/wiki/Battle_of_Masan
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Americans and southern army"
+    color: usa
+    commanders: []
+    forces:
+      - name: "American army and Marines"
+        color: usa
+        commanders: ["William Kean", "Edward Craig"]
+        strength: "About 20,000, or about 23,080*"
+        casualties: "No total is given. The Marines lost 66 killed, 240 wounded and 9 missing. At Bongam-ri the 555th Field Artillery Battalion lost 75 to 100 killed and 80 wounded, the 90th lost 10 killed, 60 wounded and about 30 missing*"
+      - name: "Southern army"
+        color: south-korea
+        commanders: []
+  - name: "Northern army"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+    strength: "About 7,500*"
+    casualties: "4,000 to 5,000 men and 13 tanks, a South Korean estimate*"

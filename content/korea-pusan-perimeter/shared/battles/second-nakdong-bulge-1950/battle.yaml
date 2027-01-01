@@ -1,0 +1,18 @@
+lnglat: [128.505, 35.457]
+name: "Second Battle of the Nakdong Bulge"
+date: "31 August – 5 September 1950"
+result: "The northern attack on Miryang is stopped, and the northern army keeps Obong-ri ridge and Cloverleaf Hill"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Naktong_Bulge
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Lawrence Keiser", "John Hill", "Edward Craig", "Raymond Murray"]
+    casualties: "34 killed and 157 wounded among the Marines on 3 September*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Pak Kyo-sam"]
+    strength: "9th Division about 9,350 men, 4th Division about 5,500*"

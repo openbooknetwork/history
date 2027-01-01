@@ -1,0 +1,273 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+hill-518:
+  bbox: [128.33, 35.74, 128.65, 36.1]
+  zones: [north-korea-1950, south-korea-1950-09-03]
+  routes:
+    - id: 7th-cavalry-1950-hill-518
+      family: usa
+      stations: ["the ridge south-east of Hill 518", "Hill 518"]
+      passage: "Appleman, ch. XXII, Back on Taegu (2 September 1950); claim 040.6"
+      basis: reconstruction
+      why: "Appleman has the 1st Battalion attack from the south-east along a narrow ridge and stop short of the crest. He does not say where it started, so the start is a short way down the south-east side, and the line ends just below the crest."
+    - id: northern-3rd-division-1950-hill-464
+      family: north-korea
+      stations: ["Hill 518", "the Dabu-dong road south of Hill 518", "Hill 464"]
+      passage: "Appleman, ch. XXII, Back on Taegu (night of 4 September 1950); claims 040.11, 040.16"
+      basis: reconstruction
+      why: "Appleman has the division come through the gap between the battalion on the southern slope of Hill 518 and the one west of it, turn west and occupy Hill 464, south of the road. The papers of a dead officer name Hill 464 as its assembly point on the way from Hill 518 to Daegu. The exact path is inferred."
+    - id: 7th-cavalry-1950-back-to-daegu
+      family: usa
+      stations: ["Hill 518", "Waegwan", "Daegu"]
+      passage: "Appleman, ch. XXII, The 7th Cavalry's Withdrawal Battle (night of 5 to 7 September 1950); claims 040.13, 040.14"
+      basis: reconstruction
+      why: "Appleman has the 3rd Battalion march west by night and near Waegwan at dawn on 6 September, and the regiment, less one battalion, move to a point near Daegu on 7 September. The leg from Waegwan to Daegu follows the main road by inference. It ends short of the city."
+    - id: 5th-cavalry-1950-below-waegwan
+      family: usa
+      stations: ["Hill 303", "Waegwan", "the Daegu road below Waegwan"]
+      passage: "Appleman, ch. XXII, The 7th Cavalry's Withdrawal Battle (6 to 8 September 1950); claims 040.10, 040.17"
+      basis: reconstruction
+      why: "Appleman has the battalion on Hill 303 give it up on 6 September, and the regiment draw back below Waegwan to positions across the main road to Daegu in the night of 7 September. He gives no distance below the town, so the end is inferred at the front of 7 September, a few kilometres south-east of Waegwan."
+  markers:
+    hill-518:
+      name: Hill 518
+      what: "the mountain the American 7th Cavalry attacks, five miles north-east of Waegwan and two miles east of the river; held by the north"
+      note: "The 7th Cavalry attacks and fails, 2 to 4 September"
+      basis: sourced
+      rank: 1
+    waegwan-september:
+      name: Waegwan
+      what: "the town on the river that the Americans leave; southern on 3 September, in northern hands by the page's end"
+      note: "The Americans draw back below the town by 8 September"
+      basis: sourced
+    hill-303:
+      name: Hill 303
+      what: "the hill just north of Waegwan, taken by the 5th Cavalry on 4 September and given up on 6 September"
+      note: "Taken on 4 September and given up on 6 September"
+      basis: sourced
+    hill-464:
+      name: Hill 464
+      what: "the hill behind the 7th Cavalry that the northern 3rd Division occupies"
+      note: "Northern troops pass round to it, night of 4 September"
+      basis: reconstruction
+      why: "Appleman places it opposite Hill 518, on the south side of the road from Waegwan to Dabu-dong, half a mile north of Hill 380. He gives no distance from Waegwan, so the place is the hill mass across the road from Hill 518."
+    yongpo-british:
+      name: Yongpo
+      what: "the bridge on the Nakdong where the British brigade takes over the line from an American battalion; held by Britain"
+      note: "The British go into the line here, 5 September"
+      basis: sourced
+    daegu-september:
+      name: Daegu
+      what: "the city the northern divisions make for; southern. Pages of three days share it, so it has no note"
+      basis: sourced
+  unmarked:
+    Dabu-dong: "the eastern end of the road from Waegwan; the next page marks it, and it would be the eighth icon"
+    Nakdong: "the river the map draws; it has no event of its own here"
+    Busan: "where the British landed on 29 August; it lies far south of the frame"
+    Hill 490: "the 1st Battalion turned on it in the afternoon of 2 September; the text only passes it"
+    Suam mountain: "the southern name of Hill 518, whose marker stands for it"
+    Sangju: "it names the road General Gay first wanted to take, and lies north of the frame"
+    Korea: "the whole country, named in passing"
+    Hong Kong: "where the British brigade came from; far outside the map"
+    Hill 380: "half a mile south of Hill 464, whose marker stands for both"
+walls-of-gasan:
+  bbox: [128.45, 35.84, 128.75, 36.12]
+  zones: [north-korea-1950, south-korea-1950-09-03]
+  routes:
+    - id: northern-13th-division-1950-hill-448
+      family: north-korea
+      stations: ["the Bowling Alley", "Hill 448", "Dabu-dong"]
+      passage: "Appleman, ch. XXII, Troopers in the Mountains (night of 2 to 3 September 1950); claims 040.28, 040.29, 040.30"
+      basis: reconstruction
+      why: "Appleman names the hill, west of the Bowling Alley and two miles north of Dabu-dong, and has the village lost the next day. He names the 13th Division as the one that overran the battalion. Where in the valley it started is inferred."
+    - id: northern-1st-division-1950-gasan
+      family: north-korea
+      stations: ["the ridges north of Gasan", "Gasan", "Palgong mountain"]
+      passage: "Appleman, ch. XXII, Troopers in the Mountains (3 to 10 September 1950); claims 040.5, 040.31, 040.45"
+      basis: reconstruction
+      why: "Appleman has the division come along the high ridges east of the Sangju road and take Gasan on 3 September, and has its 2nd Regiment go six air miles east from there to Palgong mountain by daylight on 10 September. The way between the two summits is drawn along the high ridge that joins them."
+    - id: 8th-engineers-1950-hill-755
+      family: usa
+      stations: ["the foot of the southern spur of Gasan", "Hill 755"]
+      passage: "Appleman, ch. XXII, Troopers in the Mountains (4 September 1950); claim 040.35"
+      basis: reconstruction
+      why: "Appleman has D Company climb a trail up a southern spur and come through a tunnel under the wall onto Hill 755. The line of the trail is inferred from the spur."
+    - id: southern-1st-division-1950-gasan
+      family: south-korea
+      stations: ["Palgong mountain", "Hill 755"]
+      passage: "Appleman, ch. XXII, Hill 314 (12 to 14 September 1950); claim 040.46"
+      basis: reconstruction
+      why: "Appleman gives both ends, the attack north-west from Palgong mountain and the taking of Hill 755 about dark on 14 September. The way between follows the high ridge on which he has the two sides fight."
+  markers:
+    dabu-dong:
+      name: Dabu-dong
+      what: "the village on the Sangju road, lost to the north on 3 September. Pages of three days share it, so it has no note"
+      basis: sourced
+    hill-448:
+      name: Hill 448
+      what: "where the 2nd Battalion of the American 8th Cavalry is overrun; two miles north of Dabu-dong, west of the Bowling Alley"
+      note: "An American battalion is overrun, night of 2 September"
+      basis: sourced
+    gasan:
+      name: Gasan
+      what: "the walled summit, Hill 902, four miles east of Dabu-dong and ten miles north of Daegu; in northern hands. It waits under the card, and has no note, since the page of Hill 314 shows it too"
+      basis: sourced
+    hill-755:
+      name: Hill 755
+      what: "the southern end of the summit, inside the wall, which the engineers reach and the southern army takes ten days later"
+      note: "American engineers reach it on 4 September"
+      basis: sourced
+    palgongsan:
+      name: Palgong mountain
+      what: "the mountain six air miles east of Gasan where the southern 1st Division stands"
+      note: "The southern army throws back a charge, about 10 September"
+      basis: sourced
+    daegu-september:
+      name: Daegu
+      what: "the city that can be seen from Gasan; southern. No note"
+      basis: sourced
+  unmarked:
+    Hill 570: "occupied by the north on 6 September; the page of Hill 314 marks it, where it is fought over"
+    the Bowling Alley: "the valley north of Dabu-dong, shown by the route; the reader knows it from August"
+    Sangju: "it names the road, and lies north of the frame"
+yeongcheon:
+  bbox: [128.45, 35.78, 129.42, 36.42]
+  zones: [north-korea-1950, south-korea-1950-09-03]
+  routes:
+    - id: northern-15th-division-1950-to-yeongcheon
+      family: north-korea
+      stations: ["Yuhak mountain", "Uiseong", "Bohyeon mountain"]
+      passage: "Appleman, ch. XIX and ch. XXII, Enemy Breakthrough at Yongch'on; Yi Sang-ho, The battle of Yeongcheon, Encyclopedia of Korean Culture, second paragraph of the contents; Park Dong-hwi, section II.1; claims 040.52, 040.55"
+      basis: reconstruction
+      why: "Appleman and the Encyclopedia of Korean Culture have the division leave the Yuhak mountain area about 20 August for the Yeongcheon front, and Park Dong-hwi has it come up before Bohyeon mountain. Yi Sang-ho has it moved to Yeongcheon by way of Uiseong. Appleman bears out a swing so far north: on 1 September he has the division in the mountains just below Andong, 35 air miles north of Yeongcheon, though Park Dong-hwi has it before Bohyeon mountain from 25 August. No source gives the roads between the three stations, so the line between them is inferred: it runs behind the northern front and stays north of the southern zone."
+    - id: northern-8th-division-1950-sinnyeong
+      family: north-korea
+      stations: ["the Andong road north-west of Sinnyeong", "Hwajong-dong"]
+      passage: "Appleman, ch. XXII, Enemy Breakthrough at Yongch'on; Park Dong-hwi, section II.2; claims 040.53, 040.54, 040.78, 040.81"
+      basis: reconstruction
+      why: "Appleman has the division astride the road from Andong by Sinnyeong to Yeongcheon on 1 September, 20 air miles north-west of Yeongcheon, on its way to Hayang. It gained only a few miles in ten days, and had Hwajong-dong, 14 air miles north-west of Yeongcheon, only on 12 September. Park Dong-hwi has it stopped in the mountains north of Sinnyeong. The start is set by the distance on the road, and the line ends at Hwajong-dong and does not reach Sinnyeong."
+  markers:
+    yeongcheon:
+      name: Yeongcheon
+      what: "the road junction the northern 15th Division is to take; southern on this day. No note: the phase pages may show it on other days"
+      basis: sourced
+    daegu-september:
+      name: Daegu
+      what: "the city an attacker could reach from Yeongcheon by turning west; southern. No note"
+      basis: sourced
+    pohang-early-september:
+      name: Pohang
+      what: "the eastern end of the road behind the front; still southern on 3 September, so in the colour of south-korea. No note"
+      basis: sourced
+    gyeongju-mid-september:
+      name: Gyeongju
+      what: "the town an attacker could reach from Yeongcheon by turning south-east; southern"
+      note: "The road from Yeongcheon to Busan runs through it"
+      basis: sourced
+    sinnyeong:
+      name: Sinnyeong
+      what: "where the southern 6th Division stops the northern 8th; southern"
+      note: "The southern 6th Division stops the northern 8th here"
+      basis: sourced
+    bohyeon-mountain:
+      name: Bohyeon mountain
+      what: "the mountain north of Yeongcheon, in the line of the southern 8th Division as the attack begins; northern by this day's map"
+      note: "The southern line north of Yeongcheon runs here"
+      basis: sourced
+  unmarked:
+    Yuhak mountain: "where the northern 15th Division came from; the start of its route, and it would be the eighth icon"
+    Dabu-dong: "it only says where Yuhak mountain is, which the reader knows from August"
+    Busan: "where the road by Gyeongju leads; it lies south of the frame"
+    Hayang: "the goal of the northern 8th Division, which it never reaches; the text only names it"
+    Giryong mountain: "where the southern 8th Division falls back to; the first phase page may want it"
+hill-314:
+  bbox: [128.45, 35.84, 128.72, 36.09]
+  zones: [north-korea-1950, south-korea-1950-09-11]
+  routes:
+    - id: 7th-cavalry-1950-hill-314
+      family: usa
+      stations: ["the lower southern slope of Hill 314", "Hill 314"]
+      passage: "Appleman, ch. XXII, Hill 314 (12 September 1950); claims 040.83, 040.88, 040.90"
+      basis: reconstruction
+      why: "Appleman has the 3rd Battalion start from the lines of the 8th Cavalry on the lower slope and go up the ridge that runs north. He gives no point on the slope: the start is inferred at the southern foot."
+  markers:
+    hill-314:
+      name: Hill 314
+      what: "the southern knob of a ridge a mile long, two miles south-east of Hill 570; its crest is northern on 11 September"
+      note: "The 7th Cavalry storms the ridge on 12 September"
+      basis: sourced
+      rank: 1
+    hill-570:
+      name: Hill 570
+      what: "two miles south-west of the walls of Gasan, over the Daegu road from the east; northern, and won in part on 14 September"
+      note: "The Americans gain part of it on 14 September"
+      basis: sourced
+    hill-660:
+      name: Hill 660
+      what: "the hill east of Hill 314 that the 2nd Battalion of the 7th Cavalry takes over from southern troops"
+      note: "An American battalion takes it over on 12 September"
+      basis: reconstruction
+      why: "Appleman says only that it lies east of Hill 314 and south-east of Hill 570. The place is the high ground next to the east."
+    gasan:
+      name: Gasan
+      what: "the walled summit the north still holds. No note, since the page of Gasan shows it on another day"
+      basis: sourced
+    dabu-dong:
+      name: Dabu-dong
+      what: "the village on the road to Daegu, in northern hands. No note"
+      basis: sourced
+    daegu-september:
+      name: Daegu
+      what: "the city that can be seen from Hill 314; southern. No note"
+      basis: sourced
+  unmarked:
+    Hill 174: "south-east of Waegwan, at the western edge; the text gives it one sentence"
+    Waegwan: "in northern hands since 8 September; the page only says where the other fight goes on"
+the-line-still-stands:
+  bbox: [126.35, 34.95, 129.6, 37.6]
+  zones: [north-korea-1950, south-korea-1950-09-15]
+  routes: []
+  markers:
+    inchon:
+      name: Inchon
+      what: "the port on the west coast where the Marines land; its landing places are southern on this day's map"
+      note: "The Marines land, 15 September"
+      basis: sourced
+    busan-september:
+      name: Busan
+      what: "the port behind the whole perimeter; southern"
+      note: "The port the perimeter has kept"
+      basis: sourced
+    daegu-september:
+      name: Daegu
+      what: "the city the northern army did not reach; southern. No note"
+      basis: sourced
+    dabu-dong:
+      name: Dabu-dong
+      what: "still in northern hands on 15 September, north of Daegu. No note"
+      basis: sourced
+      rank: 1
+    masan-mid-september:
+      name: Masan
+      what: "the southern end of the front, kept by the American 25th Division; southern"
+      note: "The American 25th Division still holds the way to it"
+      basis: sourced
+    yeongsan-mid-september:
+      name: Yeongsan
+      what: "the American 2nd Division stands west of it; southern"
+      note: "The American 2nd Division holds the front west of it"
+      basis: sourced
+    pohang-mid-september:
+      name: Pohang
+      what: "still in northern hands on 15 September, so in the colour of north-korea. No note"
+      basis: sourced
+  unmarked:
+    Yeongcheon: "kept by the southern army; the page before told it, and it would be the eighth icon"
+    Gyeongju: "kept by the southern army; it would be the ninth icon"
+    Wolmido: "the island before Inchon, whose marker stands for both"
+    Battle Mountain: "one of the heights west of Haman the north holds; the marker of Masan stands for that front"
+    Pil peak: "beside Battle Mountain, and told with it"
+    Seobuk mountain: "south of Battle Mountain, and told with it"
+    Angang: "southern troops reach its southern edge that day; the marker of Pohang stands for the east"
+    Hill 570: "still fought over, just south of Dabu-dong, whose marker stands for the front north of Daegu"
+    Changnyeong: "the line of the 2nd Division runs past it; the marker of Yeongsan stands for the sector"
+    Waegwan: "still northern, west of Dabu-dong, whose marker stands for the front north of Daegu"

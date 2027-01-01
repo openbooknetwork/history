@@ -1,0 +1,107 @@
+id: second-nakdong-bulge-1950
+name: "Second Battle of the Nakdong Bulge"
+date: "31 August – 5 September 1950"
+sources:
+  - file: ".references/koreanwaronline.com-history-Appleman-Chapter23.txt"
+    gives: "the posts of the 9th Infantry on the river, the crossings of the night of 31 August, and the loss of Cloverleaf Hill and Obong-ri ridge"
+    claims: ["030.83", "030.84", "030.85", "030.87", "030.88", "030.89", "030.90"]
+  - file: ".references/koreanwaronline.com-history-Appleman-Chapter24.txt"
+    gives: "the fight for Yeongsan on 1 and 2 September, the counterattack of 3 to 5 September, the losses and the line at the end"
+    claims: ["030.86", "030.89", "030.91", "030.92", "030.93", "030.94", "030.95", "030.97", "030.98", "030.99", "030.100", "030.101", "030.102", "030.103", "030.104"]
+  - file: ".references/koreanwaronline.com-history-Appleman-Chapter21.txt"
+    gives: "the strength of the northern divisions on 1 September"
+    claims: ["030.8"]
+  - file: ".references/gutenberg.org-cache-epub-65007-pg65007-images.txt"
+    gives: "the Marine Corps history: the dawn of 3 September, the Marine battalions on both sides of the road, Hill 125 and Observation Hill"
+    claims: ["030.95", "030.96", "030.97", "030.99", "030.100", "030.101", "030.102", "030.104"]
+  - file: ".references/archive.org-download-FireBrigade-FireBrigade-djvu.txt.txt"
+    gives: "Chapin: the loss of Obong-ri ridge, the advance of 4 September, northern troops seen leaving the ridge on 5 September"
+    claims: ["030.90", "030.99", "030.102"]
+  - file: ".references/journal.kci.go.kr-imhc-archive-articlePdf-artiId-ART001536000.txt"
+    gives: "Jang: the hours and the ferries of the northern crossing"
+    claims: ["030.84", "030.85", "030.88"]
+ground:
+  field: "The bend of the Nakdong west of Yeongsan, and the road that runs from the ferry of Bakjin in the middle of the bend east to Yeongsan and on to Miryang. In the first phase the American posts rest on the hills of the east bank, from Hill 209 above Bakjin south to Agok and the ferry of Gihang. Behind them the road goes through the pass between Cloverleaf Hill, north of it, and Obong-ri ridge, south of it. In the second phase the fight is for the town, with the American engineers on the hill at its southern edge, above the road to Miryang. In the third phase both lines lie across the road on the low hills west of the town, and the last line is the pass. The river is in the ground file, in its course of today; the Nam and the smaller streams are not in it."
+  facing: "The Americans face west and the northern troops east. In the night of 1 to 2 September the northern troops in Yeongsan came in from the south, and the engineers on the hill south of the town look down on it to the north."
+  front: "More than 20,000 yards of river for the 9th Infantry on 31 August (Appleman, 030.83); unknown for the lines at Yeongsan"
+  water: true
+  basis: sourced
+sides:
+  - name: "United States"
+    family: usa
+    units:   # from south to north, facing west: first the river line, then the reserve, then those who fought at Yeongsan
+      - { id: agok-post, type: "infantry and tanks at the ferry of Gihang", strength: unknown, claim: "030.88" }
+      - { id: c-company, type: "infantry, C Company of the 9th Infantry", strength: unknown, claim: "030.89" }
+      - { id: b-company, type: "infantry, B Company of the 9th Infantry", strength: unknown, claim: "030.89" }
+      - { id: e-company, type: "infantry, E Company of the 9th Infantry, its only reserve", strength: unknown, claim: "030.90" }
+      - { id: engineers, type: "engineers fighting as infantry, companies of the 2nd Engineer Battalion", strength: unknown, claim: "030.93" }
+      - { id: american-tanks, type: "tanks", strength: unknown, claim: "030.93" }
+      - { id: ninth-infantry, type: "infantry, the 9th Infantry, led by its 2nd Battalion at Yeongsan", commander: "John Hill", strength: unknown, claim: "030.94" }
+      - { id: marines-first-battalion, type: "infantry, 1st Battalion of the 5th Marines", commander: "Raymond Murray (5th Marines)", strength: unknown, claim: "030.97" }
+      - { id: marines-second-battalion, type: "infantry, 2nd Battalion of the 5th Marines", commander: "Raymond Murray (5th Marines)", strength: unknown, claim: "030.97" }
+  - name: "North Korea"
+    family: north-korea
+    units:   # from north to south, facing east, then those behind or with no place in the line
+      - { id: first-regiment, type: "infantry, 1st Regiment of the northern 9th Division", commander: "Pak Kyo-sam (9th Division)", strength: unknown, claim: "030.91" }
+      - { id: second-regiment, type: "infantry, 2nd Regiment of the northern 9th Division", commander: "Pak Kyo-sam (9th Division)", strength: unknown, claim: "030.91" }
+      - { id: town-battalion, type: "infantry in Yeongsan, its regiment not named", strength: "about a battalion (Appleman)", claim: "030.92" }
+      - { id: northern-tanks, type: "tanks", strength: "four in Yeongsan on 2 September, two in the attack of 5 September (Appleman)", claim: "030.92" }
+      - { id: northern-fourth-division, type: "infantry, the worn-down northern 4th Division", strength: "about 5,500 men (Appleman)", claim: "030.8" }
+phases:
+  - page: yeongsan-across-the-river
+    title: "Across the River in the Night"
+    opens: "The evening of 31 August. The posts of the American 9th Infantry stand far apart on the hills of the east bank: from the south, agok-post at the ferry of Gihang, c-company north of it, and b-company on Hill 209 above the ferry of Bakjin. e-company is in reserve behind them, west of Yeongsan. The northern 9th Division is on the west bank: first-regiment opposite Bakjin and second-regiment opposite Gihang, both places a reconstruction from the approach to Yeongsan, where the first was on the north and the second on the south."
+    moves:
+      - { unit: first-regiment, does: "crosses the river at Bakjin, in the middle of the bend, from about 21:30 to after midnight", basis: reconstruction, why: "030.88 gives the crossing at Bakjin and its hours to the 9th Division; that it was this regiment is inferred from its place on the north in 030.91 and from the regiment's own crossing plan in Jang" }
+      - { unit: second-regiment, does: "crosses in the south by Gihang and Agok", basis: reconstruction, why: "030.88 gives the crossing there with no regiment; this one was on the south in 030.91" }
+      - { unit: agok-post, does: "breaks the bridge the northern troops are laying with its fire, and is then attacked in the night by others who have crossed", basis: sourced, claim: "030.88" }
+      - { unit: c-company, does: "is overrun and driven off", basis: sourced, claim: "030.89" }
+      - { unit: b-company, does: "is driven from Hill 209 after 02:00", basis: sourced, claim: "030.89" }
+      - { unit: e-company, does: "is sent west to block the pass, and is stopped by fire on the road east of it before it gets there", basis: sourced, claim: "030.90" }
+      - { unit: first-regiment, does: "has the key parts of Cloverleaf Hill before dawn on 1 September", basis: reconstruction, why: "030.90 gives the hill to the 9th Division; that it was this regiment is inferred from its place on the north in 030.91, as the hill is north of the road" }
+      - { unit: first-regiment, does: "is on the hills just west of Yeongsan in the afternoon of 1 September, on the north", basis: sourced, claim: "030.91" }
+      - { unit: second-regiment, does: "has the key parts of Obong-ri ridge before dawn on 1 September", basis: reconstruction, why: "030.90 gives the ridge to the 9th Division; that it was this regiment is inferred from its place on the south in 030.91, as the ridge is south of the road" }
+      - { unit: second-regiment, does: "is on the hills just west of Yeongsan in the afternoon of 1 September, on the south", basis: sourced, claim: "030.91" }
+      - { unit: northern-fourth-division, does: "comes over the river behind the 9th Division", basis: sourced, claim: "030.91" }
+    decides: "The river line is lost in one night, and with Cloverleaf Hill and Obong-ri ridge the best ground for the defence between the river and Yeongsan. The northern troops stand before the town."
+  - page: yeongsan-the-fight-for-the-town
+    title: "The Fight for Yeongsan"
+    opens: "The night of 1 to 2 September. first-regiment and second-regiment are on the hills just west of Yeongsan, north and south. engineers are on the hill at the southern edge of the town, above the road to Miryang, with american-tanks at the edge of the town. ninth-infantry gathers what is left of it behind them, a reconstruction from its attack of the afternoon."
+    moves:
+      - { unit: town-battalion, does: "crosses the low ground and enters Yeongsan from the south in the night", basis: sourced, claim: "030.92" }
+      - { unit: northern-tanks, does: "are in the town by about 03:00, four of them", basis: sourced, claim: "030.92" }
+      - { unit: engineers, does: "hold the hill and the road to Miryang until 11:00", basis: sourced, claim: "030.93" }
+      - { unit: american-tanks, does: "fight beside the engineers at the edge of the town", basis: sourced, claim: "030.93" }
+      - { unit: marines-second-battalion, does: "comes up to a covering position on the road to Yeongsan in the morning", basis: sourced, claim: "030.95" }
+      - { unit: ninth-infantry, does: "attacks into the town with the tanks, has it back at 15:00, and holds the first low hills half a mile beyond it by evening", basis: sourced, claim: "030.94" }
+      - { unit: town-battalion, does: "is driven into the hills west of the town by evening", basis: sourced, claim: "030.94" }
+    decides: "The road to Miryang stays closed to the northern troops, and Yeongsan is American again. The Marines are there to attack the next morning."
+  - page: yeongsan-the-marines-attack
+    title: "The Marines Attack West"
+    opens: "Dawn on 3 September. ninth-infantry and engineers hold the ridge west of Yeongsan from which the Marines are to start. marines-second-battalion comes through the town, and marines-first-battalion is south of it. first-regiment and second-regiment are in the hills to the west, north and south of the road, a reconstruction from their places on 1 September. northern-fourth-division is behind them."
+    moves:
+      - { unit: second-regiment, does: "strikes first, at dawn, against the ridge", basis: reconstruction, why: "030.96 gives the attack to the 9th Division; this regiment was the one on the south, and the ridge the Americans lost lies south of the road in the Marine Corps history" }
+      - { unit: ninth-infantry, does: "is driven off the ridge at dawn", basis: sourced, claim: "030.96" }
+      - { unit: ninth-infantry, does: "attacks on the right of the Marines, to the north of them", basis: sourced, claim: "030.97" }
+      - { unit: marines-first-battalion, does: "attacks west on the south of the road and digs in about two miles west of Yeongsan that night", basis: sourced, claim: "030.97" }
+      - { unit: marines-second-battalion, does: "attacks west on the north of the road", basis: sourced, claim: "030.97" }
+      - { unit: marines-first-battalion, does: "goes on against little resistance on 4 September, and finds what looks like the command post of the 9th Division south of the road", basis: sourced, claim: "030.100" }
+      - { unit: marines-first-battalion, does: "takes Hill 125 and Observation Hill, on both sides of the pass, on 5 September, and stands before Obong-ri ridge", basis: sourced, claim: "030.101" }
+      - { unit: ninth-infantry, does: "nears Cloverleaf Hill on 5 September", basis: sourced, claim: "030.101" }
+      - { unit: northern-tanks, does: "attack with infantry from Dugok about 14:30 on 5 September, two tanks, and are beaten off", basis: sourced, claim: "030.101" }
+      - { unit: northern-fourth-division, does: "holds Obong-ri ridge and Cloverleaf Hill with what is left of the 9th Division", basis: sourced, claim: "030.102" }
+    decides: "The northern 9th Division is thrown back to the pass and can attack no more, but the northern army keeps Obong-ri ridge, Cloverleaf Hill and the ground back to the river. The Marines leave the line that night."
+card:
+  site: "the road between the Nakdong and Yeongsan"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Lawrence Keiser", "John Hill", "Edward Craig", "Raymond Murray"]
+      casualties: "34 killed and 157 wounded among the Marines on 3 September (Appleman)"
+      casualties_claims: ["030.98"]
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Pak Kyo-sam"]
+      strength: "9th Division about 9,350 men, 4th Division about 5,500 (Appleman)"
+      strength_claims: ["030.8"]
+  outcome: "The northern attack on Miryang is stopped, and the northern army keeps Obong-ri ridge and Cloverleaf Hill"

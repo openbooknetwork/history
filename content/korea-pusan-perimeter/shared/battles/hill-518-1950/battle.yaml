@@ -1,0 +1,17 @@
+lnglat: [128.455, 36.05]
+name: "Battle of Hill 518 and Waegwan"
+date: "2 – 8 September 1950"
+result: "Northern victory: the hill is held, and the Americans leave Waegwan"
+source: https://www.koreanwaronline.com/history/Appleman/Chapter22.htm
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American 1st Cavalry Division"
+    color: usa
+    commanders: ["Hobart Gay", "Cecil Nist", "Marcel Crombez"]
+  - name: "Northern 3rd Division"
+    color: north-korea
+    commanders: []
+    strength: "1,200 on Hill 518, by a prisoner's account*"

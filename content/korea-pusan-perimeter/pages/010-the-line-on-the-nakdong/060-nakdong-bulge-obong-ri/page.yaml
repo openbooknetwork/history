@@ -1,0 +1,36 @@
+# Written by content/korea-pusan-perimeter/.plans/first-nakdong-bulge-1950.mjs. Change it there and run it again.
+title: "Obong-ri Ridge"
+date: "14 – 19 August 1950"
+when: 1950-08-14
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (US Army Center of Military History), chapter 17"
+  - "William Glenn Robertson, Counterattack on the Naktong, 1950 (Leavenworth Papers 13)"
+  - "Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, vol. 1, The Pusan Perimeter"
+bbox: [128.365, 35.41, 128.475, 35.492]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[128.35322, 35.6], [128.36069, 35.57638], [128.35933, 35.56834], [128.35692, 35.56377], [128.35027, 35.55343], [128.34989, 35.5521], [128.34941, 35.54892], [128.34959, 35.54636], [128.35063, 35.54058], [128.35184, 35.53695], [128.361, 35.52688], [128.37158, 35.51797], [128.39124, 35.50957], [128.40392, 35.50258], [128.41825, 35.4956], [128.42344, 35.49188], [128.42478, 35.48973], [128.42524, 35.48804], [128.42487, 35.48356], [128.42158, 35.47731], [128.41998, 35.47552], [128.41503, 35.4718], [128.41025, 35.46909], [128.39478, 35.46322], [128.38279, 35.45807], [128.3801, 35.45628], [128.37695, 35.45322], [128.37569, 35.45051], [128.37482, 35.44691], [128.37563, 35.44223], [128.37724, 35.43896], [128.38528, 35.42836], [128.38874, 35.42593], [128.39549, 35.42286], [128.40596, 35.4198], [128.4188, 35.4173], [128.42191, 35.41601], [128.424, 35.41442], [128.42652, 35.41147], [128.43835, 35.39094], [128.44111, 35.38846], [128.44457, 35.38647], [128.45258, 35.38357], [128.46781, 35.38061], [128.47459, 35.38076], [128.47854, 35.38139], [128.48093, 35.38239], [128.48727, 35.38794], [128.498, 35.39575], [128.50163, 35.39697], [128.50676, 35.39731], [128.51472, 35.39599], [128.53283, 35.38743], [128.54772, 35.38135], [128.55339, 35.3795], [128.56, 35.3783], [128.565, 35.37803], [128.57388, 35.37857], [128.58047, 35.37973], [128.58504, 35.38296], [128.59365, 35.39217], [128.59774, 35.3936], [128.60338, 35.39133], [128.61768, 35.37757], [128.62797, 35.37252], [128.64532, 35.37276]], width: 260, id: nakdong, name: The Nakdong}
+  units:
+    - {side: north-korea, type: infantry, at: [128.427, 35.4735], width: 1200, depth: 320, facing: 75, id: north-5th-regiment, name: 'Northern 5th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men at the start'}
+    - {side: north-korea, type: infantry, at: [128.439, 35.459], width: 850, depth: 320, facing: 90, id: north-16th-regiment, name: 'Northern 16th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men at the start, on Cloverleaf Hill, a battalion of it on the ridge'}
+    - {side: north-korea, type: infantry, at: [128.4408, 35.4382], width: 1300, depth: 320, facing: 55, id: north-18th-regiment, name: 'Northern 18th Regiment of Lee Kwon-mu''s 4th Division, about 1,500 men at the start, on Obong-ri ridge with a battalion of the 16th'}
+    - {side: north-korea, type: armour, at: [128.423, 35.4455], width: 600, depth: 320, facing: 90, id: north-tanks, name: 'Four northern T-34 tanks, evening of 17 August'}
+    - {side: usa, type: infantry, at: [128.462, 35.4215], width: 900, depth: 320, facing: 280, id: us-21st-1st-battalion, name: '1st Battalion of the American 21st Infantry, on the left of the Marines'}
+    - {side: usa, type: infantry, at: [128.452, 35.4395], width: 800, depth: 320, facing: 235, id: marines-2nd-battalion, name: '2nd Battalion of the 5th Marines under Raymond Murray, first against the ridge'}
+    - {side: usa, type: infantry, at: [128.46, 35.444], width: 800, depth: 320, facing: 245, id: marines-1st-battalion, name: '1st Battalion of the 5th Marines under Raymond Murray, second against the ridge'}
+    - {side: usa, type: infantry, at: [128.451, 35.4555], width: 1300, depth: 320, facing: 270, id: us-9th-infantry, name: 'American 9th Infantry under John Hill, before Cloverleaf Hill'}
+    - {side: usa, type: infantry, at: [128.449, 35.469], width: 1100, depth: 320, facing: 260, id: us-34th-infantry, name: American 34th Infantry}
+    - {side: usa, type: infantry, at: [128.444, 35.4825], width: 1100, depth: 320, facing: 245, id: us-19th-infantry, name: 'American 19th Infantry under Ned Moore, on the right of the line'}
+  arrows:
+    - {side: usa, path: [[128.45, 35.438], [128.447, 35.4365], [128.444, 35.435]], width: 110, id: marines-2nd-battalion, name: 'The 2nd Battalion attacks alone and is thrown back, morning of 17 August'}
+    - {side: usa, path: [[128.448, 35.456], [128.445, 35.4575], [128.442, 35.4585]], width: 110, id: us-9th-infantry, name: 'The 9th Infantry takes Cloverleaf Hill, afternoon of 17 August'}
+    - {side: usa, path: [[128.457, 35.4455], [128.448, 35.446], [128.4385, 35.445], [128.435, 35.44], [128.44, 35.4335], [128.447, 35.4285]], width: 110, id: marines-1st-battalion, name: 'The 1st Battalion takes the northern knobs of the ridge on 17 August, and the ridge is won from north to south the next day'}
+    - {side: north-korea, path: [[128.4265, 35.447], [128.431, 35.448], [128.4345, 35.447]], width: 110, id: north-tanks, name: The tanks come down the road between the two heights}
+    - {side: north-korea, path: [[128.431, 35.434], [128.418, 35.433], [128.4, 35.441], [128.371, 35.446]], width: 140, id: north-16th-regiment, name: 'The northern troops flee over the river, 18 August', style: dashed}
+    - {side: usa, path: [[128.445, 35.4665], [128.43, 35.46], [128.41, 35.457], [128.39, 35.457]], width: 140, id: us-34th-infantry, name: 'The 34th Infantry drives to the river, 18 and 19 August'}
+  clashes:
+    - {at: [128.4365, 35.4452], size: 320}
+markers: [nakdong-bulge-obong-ri-ridge, nakdong-bulge-obong-ri-raymond-murray, nakdong-bulge-obong-ri-john-hill]

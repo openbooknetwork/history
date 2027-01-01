@@ -1,0 +1,112 @@
+id: yeongcheon-1950
+name: "Battle of Yeongcheon"
+date: "2 – 13 September 1950"
+prelude: "Park Dong-hwi has the northern 15th Division come against Bohyeon mountain from 25 August and press the southern line slowly back; this plan follows Appleman, who has its attack begin on 2 September (040.55)."
+sources:
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt
+    gives: "the course from 2 to 12 September, the northern roadblock, the southern 5th Regiment, the station, the ring south-east of the town and the pursuit (Appleman, ch. XXII)"
+    claims: ["040.51", "040.53", "040.55", "040.56", "040.58", "040.60", "040.61", "040.62", "040.63", "040.64", "040.66", "040.68", "040.69", "040.70", "040.72", "040.73", "040.74", "040.76", "040.77"]
+  - file: .references/koreanwaronline.com-history-Appleman-Chapter22.txt
+    gives: "the same chapter, for the counterattack of the southern 11th Regiment on 8 September"
+    claims: ["040.65"]
+  - file: .references/koreapss.or.kr-thesis-old-thesis-1717167801682410.txt
+    gives: "the line north of the town, the regiments and tanks, the town lost and won, Impo and Ahwa, the raid on the headquarters (Park Dong-hwi, sections II.1 and II.3)"
+    claims: ["040.53", "040.55", "040.56", "040.57", "040.61", "040.62", "040.64", "040.65", "040.67", "040.70", "040.71", "040.72", "040.75"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0037758.txt
+    gives: "the attack in the rain on 5 September, the regiments lent by other divisions, the counterattack from three sides and the last day (Yi Sang-ho)"
+    claims: ["040.51", "040.59", "040.68", "040.70", "040.75", "040.76"]
+ground:
+  field: "Yeongcheon is a road junction on the road from Daegu to Pohang (040.51). Mountains stand north of it: Bohyeon mountain, then Giryong mountain, with Jacheon and Seoncheon-dong nearer the town (040.57). The Geumho river runs past the south of the town, and the foremost northern troops cross it on their way to Impo and Ahwa (040.67). The hills south and south-east of the town overlook the road to Gyeongju (040.63), and the railway station lies south-east of the town (040.66). Three distances are sourced, all from the town: the northern roadblock three and a half miles south-east and a southern regiment one mile south (040.63), and the farthest southern troops eight miles north on 12 September (040.74). The course of the river is today's, from the ground file, which begins at the fork just east of the town; the streams above the fork are not in it."
+  facing: "In the first phase the northern troops face south and the southern army north. In the second the foremost northern troops are past the town and face south and south-east, and the southern troops come at the town from the east and the west. In the third the southern army faces inward round the hills south-east of the town, and then north."
+  front: "unknown"
+  basis: sourced
+  water: true
+# Each side from west to east, as it stands in the second phase.
+sides:
+  - name: "Southern army and the Americans"
+    family: south-korea
+    units:
+      - { id: southern-19th-regiment, type: "infantry regiment of the southern 6th Division", strength: "unknown", claim: "040.65" }
+      - { id: southern-11th-regiment, type: "infantry regiment of the southern 1st Division", strength: "unknown", claim: "040.65" }
+      - { id: southern-8th-division, type: "infantry division", strength: "unknown", claim: "040.53" }
+      - { id: southern-16th-regiment, type: "infantry regiment of the southern 8th Division", strength: "unknown", claim: "040.71" }
+      - { id: american-tanks, type: "tanks, in the family usa", strength: "Park Dong-hwi: five tanks", claim: "040.64" }
+      - { id: southern-regiment-south-of-town, type: "infantry regiment, which no source names", strength: "unknown", claim: "040.63" }
+      - { id: southern-5th-regiment, type: "infantry regiment of the southern 7th Division", strength: "unknown", claim: "040.64" }
+  - name: "Northern army"
+    family: north-korea
+    units:
+      - { id: northern-15th-division, type: "infantry division, its main body", strength: "Appleman: about 3,600 in its three regiments on 2 September; Park Dong-hwi: about 4,200 on 5 September", claim: "040.56" }
+      - { id: northern-tanks, type: "tanks", strength: "Park Dong-hwi: twelve tanks", claim: "040.56" }
+      - { id: northern-foremost-troops, type: "infantry of the northern 15th Division", strength: "unknown", claim: "040.63" }
+      - { id: northern-headquarters, type: "headquarters of the northern 15th Division", strength: "unknown", claim: "040.71" }
+      - { id: northern-artillery, type: "artillery regiment of the northern 15th Division", strength: "unknown", claim: "040.72" }
+phases:
+  - page: yeongcheon-the-breakthrough
+    title: "The Breakthrough"
+    opens: "The southern 8th Division stands across the mountains north of the town, with the northern 15th Division before it (040.53). Its line on Bohyeon mountain is giving way in these first days of September, and no scholarly source gives the day (040.57). The northern tanks stand with the main body, by reconstruction: Park Dong-hwi, section II.2, has the division attack with five tanks along the road to Yeongcheon at the time of 2 September, and gives no place on it. Yeongcheon is southern, and no source names troops in it."
+    moves:
+      - { unit: northern-15th-division, does: "attacks the southern 8th Division from the north, from 2 September by Appleman", basis: sourced, claim: "040.55" }
+      - { unit: southern-8th-division, does: "loses Bohyeon mountain and stands from 4 September north of Jacheon and near Seoncheon-dong", basis: sourced, claim: "040.57" }
+      - { unit: northern-15th-division, does: "attacks in the rain from three directions on 5 September", basis: sourced, claim: "040.59" }
+      - { unit: northern-foremost-troops, does: "come round the right of the southern 8th Division, as one of the three directions", basis: reconstruction, why: "By 4 September a gap of eight miles lay open there (040.58), and the attack came from three directions (040.59). No claim says that the division used the gap; a South Korean newspaper that cites no source, the one of 040.57, has it come through there." }
+      - { unit: northern-tanks, does: "one tank gets behind the southern line north of the town", basis: sourced, claim: "040.60" }
+      - { unit: southern-8th-division, does: "one regiment flees in panic from the tank, on a day no source gives", basis: sourced, claim: "040.60" }
+      - { unit: southern-8th-division, does: "breaks up and falls back", basis: sourced, claim: "040.59" }
+      - { unit: northern-foremost-troops, does: "enter the town on 6 September, in the morning by Park Dong-hwi, and are in it and south of it by the middle of the afternoon by Appleman", basis: sourced, claim: "040.62" }
+      - { unit: american-tanks, does: "help southern troops win the town back that afternoon, by the account of Park Dong-hwi alone", basis: sourced, claim: "040.64" }
+      - { unit: northern-foremost-troops, does: "go on to the hills south and south-east of the town", basis: sourced, claim: "040.63" }
+    decides: "The southern line north of Yeongcheon is broken, and the northern army is over the road that joins Daegu and Pohang."
+  - page: yeongcheon-the-town
+    title: "The Town Lost and Won"
+    opens: "The foremost northern troops are on the hills south and south-east of the town, and a southern regiment stands a mile south of it (040.63). The main body of the northern 15th Division is north of the town, by reconstruction from its attack on the town the next day (040.64). What is left of the southern 8th Division stands on both sides of the gap north of the town, by reconstruction. The southern 5th Regiment is east of the town, on the road from Pohang (040.64). The southern 11th and 19th Regiments are not there yet."
+    moves:
+      - { unit: northern-foremost-troops, does: "set up a roadblock three and a half miles south-east of the town on 7 September, and attack the southern regiment a mile south of it", basis: sourced, claim: "040.63" }
+      - { unit: southern-regiment-south-of-town, does: "is attacked a mile south of the town", basis: sourced, claim: "040.63" }
+      - { unit: southern-8th-division, does: "holds the ground on both sides of the gap north of the town", basis: reconstruction, why: "Park Dong-hwi, in the passage of 040.67, has the southern troops keep the positions at the left and right edges of the lost ground. No claim says so, and no source places them." }
+      - { unit: southern-5th-regiment, does: "attacks from the east and clears the town on 7 September, by Appleman", basis: sourced, claim: "040.64" }
+      - { unit: northern-15th-division, does: "takes the town again with fresh troops, on 8 September by Appleman; by Park Dong-hwi with the northern 45th and 50th Regiments on 7 September", basis: sourced, claim: "040.64" }
+      - { unit: northern-foremost-troops, does: "cross the Geumho and come as far as Impo and Ahwa, and can go no farther", basis: sourced, claim: "040.67" }
+      - { unit: southern-11th-regiment, does: "arrives from the Daegu front and wins back most of the town on the afternoon of 8 September", basis: sourced, claim: "040.65" }
+      - { unit: southern-19th-regiment, does: "attacks the town with the southern 11th Regiment on 8 September, by Park Dong-hwi", basis: sourced, claim: "040.65" }
+      - { unit: northern-15th-division, does: "keeps the railway station south-east of the town", basis: sourced, claim: "040.66" }
+    decides: "The southern army has most of the town again, and the northern troops beyond it are cut off from their supplies and their way back."
+  - page: yeongcheon-the-ring
+    title: "The Ring on the Gyeongju Road"
+    opens: "Most of the town is southern. Northern troops still hold the railway station south-east of it, and others are on the road towards Gyeongju (040.66). The northern 15th Division is on the hills beside that road (040.69), its artillery ahead of the infantry (040.72) and its headquarters in an orchard at Daeui-dong (040.71). The southern regiments stand west, north and south of it: the three sides are from Yi Sang-ho (040.70), and which regiment stands on which side is reconstruction."
+    moves:
+      - { unit: northern-artillery, does: "spends its shells ahead of the infantry and is largely destroyed by southern guns, on a day no source gives", basis: sourced, claim: "040.72" }
+      - { unit: southern-11th-regiment, does: "closes in from the west", basis: reconstruction, why: "Southern units surround the division (040.69), from the south, west and north (040.70). The regiment came from the Daegu front, in the west (040.65)." }
+      - { unit: southern-5th-regiment, does: "closes in from the north", basis: reconstruction, why: "The southern 7th Division, to which it belongs, takes part in the attack from the south, west and north (040.70). In the passage of 040.64 the regiment went into position north of the town on 7 September." }
+      - { unit: southern-regiment-south-of-town, does: "closes in from the south", basis: reconstruction, why: "It stood a mile south of the town on 7 September (040.63), and one of the three attacks came from the south (040.70)." }
+      - { unit: northern-15th-division, does: "is surrounded on the hills beside the Gyeongju road and mostly destroyed on 9 and 10 September", basis: sourced, claim: "040.69" }
+      - { unit: southern-16th-regiment, does: "overruns the northern headquarters at Daeui-dong on 10 September, with the southern 19th Regiment", basis: sourced, claim: "040.71" }
+      - { unit: southern-19th-regiment, does: "overruns the northern headquarters at Daeui-dong on 10 September, with the southern 16th Regiment", basis: sourced, claim: "040.71" }
+      - { unit: northern-headquarters, does: "is raided and overrun", basis: sourced, claim: "040.71" }
+      - { unit: southern-8th-division, does: "clears the road from the town to Gyeongju on 10 September", basis: sourced, claim: "040.73" }
+      - { unit: southern-8th-division, does: "goes north after the survivors, and is eight miles north of the town on 12 September", basis: sourced, claim: "040.74" }
+      - { unit: southern-5th-regiment, does: "goes north with the southern 8th Division", basis: sourced, claim: "040.74" }
+    decides: "The northern 15th Division is destroyed as a fighting force, and the southern army keeps Yeongcheon and the road to Gyeongju."
+card:
+  site: "Yeongcheon"
+  sides:
+    - name: "Southern army and the Americans"
+      family: south-korea
+      commanders: ["Walton Walker"]
+      forces:
+        - name: "Southern army"
+          family: south-korea
+          commanders: []
+        - name: "Americans"
+          family: usa
+          commanders: []
+          strength: "Five tanks (Park Dong-hwi)"
+          strength_claims: ["040.64"]
+    - name: "Northern 15th Division"
+      family: north-korea
+      commanders: []
+      strength: "About 3,600 in its three regiments (Appleman), or about 4,200 with twelve tanks (Park Dong-hwi)"
+      strength_claims: ["040.56"]
+      casualties: "Most of the division: a few hundred scattered men were left by mid-September (Appleman)"
+      casualties_claims: ["040.69", "040.77"]
+  outcome: "Southern victory: the town is kept and the northern 15th Division beaten"

@@ -1,0 +1,26 @@
+lnglat: [128.491, 35.114]
+name: "The Notch and Jindong-ri"
+date: "2 – 3 August 1950"
+result: "Both roads to Masan held"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Notch
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Americans and southern army"
+    color: usa
+    commanders: []
+    forces:
+      - name: "American army"
+        color: usa
+        commanders: ["Ned Moore", "Gilbert Check"]
+        casualties: "About 90 at the Notch, about 30 on the southern road and 60 at Jindong-ri*"
+      - name: "Southern army"
+        color: south-korea
+        commanders: []
+  - name: "Northern army"
+    color: north-korea
+    commanders: ["Pang Ho-san"]
+    casualties: "Not known at the Notch. At Jindong-ri 400 dead counted by the Americans, who estimated 600 killed and wounded*"

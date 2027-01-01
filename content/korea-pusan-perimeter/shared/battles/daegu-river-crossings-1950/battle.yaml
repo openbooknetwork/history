@@ -1,0 +1,19 @@
+lnglat: [128.391, 35.96]
+name: "The crossings of the Nakdong below Waegwan"
+date: "9 – 14 August 1950"
+result: "The crossings beaten back, all but a northern foothold on Hill 409"
+source: https://en.wikipedia.org/wiki/Battle_of_Taegu
+default_language: en
+families:
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "American army"
+    color: usa
+    commanders: ["Hobart Gay"]
+    casualties: "14 killed and 48 wounded at Hill 268*"
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "About 1,000 men reached Hill 268, by prisoners' accounts, and 1,700 crossed at Yongpo on 14 August, by American estimate*"
+    casualties: "About 700 at Hill 268, and 2,500 in the 10th Division from 12 to 14 August, by prisoners' accounts*"

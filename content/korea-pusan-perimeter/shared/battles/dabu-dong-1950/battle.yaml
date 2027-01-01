@@ -1,0 +1,27 @@
+lnglat: [128.505, 36.056]
+name: "Battle of Dabu-dong"
+date: "13 to 28 August 1950"
+result: "Southern victory: the northern army does not break through to Daegu"
+source: https://www.korea.kr/news/issueQAView.do?newsId=148695114
+default_language: en
+images: [paik-sun-yup]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "Southern and American armies"
+    color: south-korea
+    forces:
+      - name: "Southern 1st Division"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+        casualties: "600 to 700 men a day on average, about 19 August*"
+      - name: "American 23rd Infantry"
+        color: usa
+        commanders: ["Paul Freeman"]
+  - name: "Northern army"
+    color: north-korea
+    commanders: []
+    strength: "Three divisions, the 3rd, 13th and 15th*"
+    casualties: "About 3,000 in the 13th Division, 1,500 of them on Yuhak mountain*"

@@ -1,0 +1,4 @@
+- outline: the review of the sources missed a wrong credit in `brief.md`: the losses at Jangsa were given to the Maeil Shinmun, whose text has none. `run/brief-sources.md` and perhaps the collection's notes still have it.
+- outline: `find-references` always waits for the article review, so the research coordinator is started twice.
+- outline: `find_references.md` asks for the same least number of scholarly sources in each section and gives no number, and no check counts them.
+- outline: a source taken off `references.urls` keeps its file in `.references/`.

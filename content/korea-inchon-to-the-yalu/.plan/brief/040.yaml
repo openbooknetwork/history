@@ -1,0 +1,28 @@
+number: '040'
+id: to-pyongyang
+years: October 1950
+first: '1950-10-09'
+last: '1950-10-21'
+pages: 9
+battles:
+- id: wonsan-1950
+  name: Wonsan
+  phases: false
+  when: '1950-10-09'
+- id: kumchon-pocket-1950
+  name: Kumchon Pocket
+  phases: true
+  phase_pages: 3
+  when: '1950-10-09'
+  phase_days:
+  - '1950-10-09'
+  - '1950-10-11'
+  - '1950-10-13'
+- id: pyongyang-1950
+  name: Pyongyang taken
+  phases: false
+  when: '1950-10-19'
+- id: yongyu-1950
+  name: Yongyu and the apple orchard
+  phases: false
+  when: '1950-10-21'

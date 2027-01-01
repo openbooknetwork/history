@@ -16,3 +16,4 @@
 - away ruling: the brief of 44 pages, 10 of them phase pages, is agreed as it stands on 2027-01-01. It is inside the
   limit of 50 pages.
 - step final-brief: done. 2027-01-01. The brief agreed, `rules.md` written, the five slices of the brief cut.
+- session outline-20270101T192705-86c7b174: ended. 2027-01-01. Every task of `outline` was completed already.

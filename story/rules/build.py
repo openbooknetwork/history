@@ -115,12 +115,13 @@ def misplaced(files):
                     if far <= EDGE:
                         continue
                     lies += f", {far:.1f} km from that land"
+                # the key names the holder: once `plan` has changed the word, a line on the new one is the keeper's
                 yield Fault(
                     f"shared/zones: the point {point[0]}, {point[1]} of the marker `{marker}` in land of `{holder}`, "
                     f"its `holder`, {lies}, for the page `{name}`",
                     "H3",
                     OVERSEER,
-                    f"H3 {marker} {name}",
+                    f"H3 {marker} {name} {holder}",
                 )
 
 

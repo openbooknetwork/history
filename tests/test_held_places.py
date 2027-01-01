@@ -77,7 +77,7 @@ def test_a_place_in_another_zone_is_a_line_that_may_be_asked_of_the_overseer(tmp
     folder = story(tmp_path, holder="russia")
     (fault,) = rules.run("held-places", folder).faults
     assert fault.line == line((19.5, LAT), "russia", f"`germany-1914`, {0.5 / KM:.1f} km from that land")
-    assert (fault.rule, fault.ask, fault.key) == ("H3", "overseer", "H3 allenstein tannenberg")
+    assert (fault.rule, fault.ask, fault.key) == ("H3", "overseer", "H3 allenstein tannenberg russia")
 
 
 @pytest.mark.parametrize("km, lines", [(0.4, 0), (0.6, 1)])
@@ -140,6 +140,18 @@ def test_a_zone_through_zones_yaml_is_read(tmp_path):
         files["shared/zones.yaml"] = {"germany-1914": {"zone": "the-west", "name": "Germany", "family": "germany"}}
 
     assert len(found(story(tmp_path, entry, holder="russia"))) == 1
+
+
+def test_a_zone_added_by_rule_is_the_pages_whatever_the_order(tmp_path):
+    """The zones a page shows are the plan's and those `build` added, and the one on top is told by its family's
+    number, not by its place in the list."""
+
+    def added(files):
+        files[MAP]["tannenberg"]["zones"] = ["russia-1914"]
+        files[".plan/zone-patches.yaml"] = {"tannenberg": {"zones": ["germany-1914"]}}
+
+    (said,) = found(story(tmp_path, added, holder="russia", zones=(GERMANY, (19.0, 53.0, 21.0, 54.5))))
+    assert "it lies in `germany-1914`" in said
 
 
 def test_a_page_with_a_rough_shape_alone_is_silent(tmp_path):

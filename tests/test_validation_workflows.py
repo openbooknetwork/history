@@ -903,7 +903,7 @@ def test_a_held_place_goes_to_the_map_keeper_then_to_the_overseer(root, monkeypa
     monkeypatch.setattr(Zones, "standing_pairs", lambda self, fresh=False: ([], None))  # nor the engine's report
     for name in ("lacks", "regenerate_wanted", "check_lacks"):  # nor the book's checks of the pages
         monkeypatch.setattr(SectionMaps, name, lambda self: [])
-    key, place = "H3 allenstein tannenberg", "the marker `allenstein` in land of `russia`"
+    key, place = "H3 allenstein tannenberg russia", "the marker `allenstein` in land of `russia`"
     waits = ("audit-maps 010", "audit-maps 020", "edit-story")
 
     def batch():
@@ -951,7 +951,13 @@ def test_a_held_place_goes_to_the_map_keeper_then_to_the_overseer(root, monkeypa
             "the held places of the maps wait for `plan` to run again: the overseer answered that the plan must change"
         ), one.message
         assert found["answer-holder-asks"].status in early.PASSING and says_it(found) == list(waits)
+    # a new word that the drawn zones do not show either is the keeper's line, with no answer on it
     (file,) = (story / ".plan").glob("020-*/map.yaml")
+    word = file.read_text()
+    file.write_text(word.replace("holder: russia", "holder: britain"))
+    one = batch()["draw-zones"]
+    assert one.status == ASKS and "in land of `britain`" in one.lacks[0] and "answers" not in one.context
+    file.write_text(word)
     plan = yaml.safe_load(file.read_text())
     plan["tannenberg"]["markers"]["allenstein"]["holder"] = "germany"
     file.write_text(dump(plan))

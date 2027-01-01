@@ -10,8 +10,8 @@ validation, `.plan/asks/<validation>[-<section>[-<battle>]].yaml` (story/forms/a
 - An answer `outline` names the brief it was given on, by its digest. The line stays held while the brief is that
   one. Once the outline has changed the brief, the line, where it still stands, is the producer's own again.
 - An answer `plan`, on the held places of `build` alone, holds the line for as long as it stands: `plan` runs again and
-  changes the word, and the line is gone. It needs no digest, and an open ask in its place would ask the owner anew in
-  every round.
+  changes the word, and the line is gone. It needs no digest: the key names the word, so a line on the new word is the
+  producer's own. An open ask in its place would ask the owner anew in every round.
 - An ask that holds nothing gives a line of its own, in the producer's lines: an ask on no line of now, an ask to
   the wrong role, a second ask on one line. So an answered line is asked no second time.
 

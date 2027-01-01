@@ -1,6 +1,42 @@
 agent: reader
 task: read-story-acf4e7a7
-state: "Round 4 is written, 2027-01-01: no failures and no fixes. Section 010 was read again whole and its pages built and captured at phone size. Changed since round 3: the losses of the American 24th Division on nakdong-bulge-obong-ri, the note on figures of behind-the-nakdong, and the northern route from Dundeok on task-force-kean. Sections 020 to 040 are unchanged and stand as rounds 1 to 3 read them."
+state: "Round 7 is written, 2027-01-01. No fixes, no failures. The new image of komam-ri, Kean with Fisher, fits the page. Everything else stands as in round 6."
+counts_round_7: {fixed: 0, sent_back: 0}
+open_points_round_7:
+  - "The pictures are still not in the asset store, so the captures show no picture. The new image was judged from its file in shared/images/."
+  - "william-kean-1950-cedadc now stands on komam-ri, and images 010 also proposes it for the card of task-force-kean, where it is not placed. Proposed: leave it off that card, or the reader meets one picture twice."
+  - "rocky-crags-1950 is listed for battle-mountain and stands on no page yet. It fits that page."
+counts_round_6:
+  fixed: 0
+  sent_back: {images 010: 0, images 020: 1, images 030: 0, images 040: 0}
+sent_back_round_6:
+  images 020:
+    - page: komam-ri
+      says: "The Rocky Crags lie on the ridge at Pil peak, which battle-mountain tells; the page is about Sibidang mountain."
+open_points_round_6:
+  - "The pictures are still not in the asset store, so the captures show empty frames with captions. The five new images were judged from their files in shared/images/."
+  - "Three images chosen for the phase pages of the Bowling Alley stand on no page yet: southern-1st-division-road-1950, jeong-bong-uk-1950, tanks-bowling-alley-1950. By their dates each fits the page its entry names."
+counts_round_5:
+  fixed: 0
+  sent_back: {images 010: 1, images 020: 3, images 030: 1, images 040: 0}
+sent_back_round_5:
+  images 010:
+    - page: the-notch-and-jindong-ri
+      says: "masan-front-tanks-1950 names the battle of the Nam River, which across-the-nam tells."
+  images 020:
+    - page: komam-ri
+      says: "american-infantry-west-of-masan-1950 shows a flag captured in September 1950; the page ends on 23 August."
+    - page: bowling-alley
+      says: "The marker's image shows the battle on 21 August; the lead page stops on 18 August."
+    - page: dabu-dong
+      says: "The card's portrait of Paik Sun-yup is of 18 September 1950, after the story's last day."
+  images 030:
+    - page: the-road-to-miryang
+      says: "refugees-yeongsan-1950 is of 28 September 1950, after the story's last day."
+open_points_round_5:
+  - "The pictures themselves are not in the asset store yet (404), so the phone captures show empty frames with captions. Each image was judged from its file in shared/images/."
+  - "pages/040-daegu-and-yeongcheon/pid is a stray file with a process id, committed in 93e3179ed. Proposed: the overseer deletes it."
+  - "Four images are listed in no text, marker or card: fifth-cavalry-mortars-waegwan-1950, jeong-bong-uk-1950, southern-1st-division-road-1950, william-kean-1950. Where the two for the Bowling Alley are placed, they fit the phase pages and not the lead page's card."
 counts_round_4: {fixed: 0, sent_back: 0}
 counts_round_3: {fixed: 0, sent_back: 0}
 counts_round_2: {fixed: 0, sent_back: 0}

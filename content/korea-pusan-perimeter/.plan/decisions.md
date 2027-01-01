@@ -110,3 +110,17 @@
   the editor, the reader and the story auditor passed; `harita check`, `rules_lint`, `generated_check` and `names_check`
   print ok, and the build warns of the waiting images alone. Cost so far: 264.10 usd.
 - session build-20261231T203018-f7774940: ended
+- 2027-01-01 away ruling: the cover is `pusan-perimeter-hill-1950-225b29`, a southern and an American soldier in one
+  foxhole near Waegwan on 4 September 1950 — it shows both armies that held the line, inside the days of the story, and
+  it is wider than tall.
+- 2027-01-01 away ruling: six images that show on a page and again on the card of that page's battle stay for this run —
+  `rules.md` does not change during a build, and the cards and texts are their producers' files. They are
+  `jindong-ri-1950` (chindong-ni-1950), `marines-road-to-sacheon-1950` (task-force-kean-1950),
+  `first-cavalry-nakdong-1950` (daegu-river-crossings-1950), `southern-troops-pohang-1950` (pohang-1950),
+  `hill-518-observation-post` (hill-518-1950) and `gasan-fortress-wall` (ka-san-1950).
+  Left to do: the user says whether each card takes another image or none. No image shows on two pages.
+- 2027-01-01 away ruling: the story stands last in `stories` of `site.yaml`, and `draft: true` is out of `story.yaml` —
+  it is of no series in the list, and its images and cover are in place.
+- 2027-01-01 `strict-build` passes but for the asset store's check. Left to do, by the user: read the story, then
+  `./node_modules/.bin/harita upload --story korea-pusan-perimeter`.
+- 2027-01-01, ruled by the user: the images are cleaned up before the upload. The six cards that repeated an image of their page have none now. `rocky-crags-1950` stands in the text of `battle-mountain`. Images that no page, marker or card shows are out of `shared/images/`, kept in `.cache/images-set-aside/`. The stray file `pages/040-daegu-and-yeongcheon/pid` is deleted.

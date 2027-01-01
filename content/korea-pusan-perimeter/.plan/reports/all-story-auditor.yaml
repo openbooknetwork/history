@@ -1,8 +1,9 @@
 agent: story-auditor
 task: audit-story-f7209041
-state: "Round 3 is written, 2027-01-01: one fault of the zones fixed, none sent back. Both failures of round 2, on the place of Dundeok, are put right. Round 1 named three faults of the plan: two are put right, and one waits for the user."
-waits: "The task is BLOCKED after round 3: the four draw-maps tasks wait, since the zones, changed by this round, have no passed audit. audit-zones-c8266302 reads them next, and then this task is checked again."
-counts:
+state: "Round 4 is written, 2027-01-01: no failures and no fixes. This round read the images for the first time, and the rest of the story again. Round 1 named three faults of the plan: two are put right, and one waits for the user."
+waits: "Nothing of this task."
+counts: {fixed: 0, sent_back: 0}
+counts_round_3:
   fixed: {zones: 1}
   sent_back: {}
 counts_round_2:
@@ -21,6 +22,8 @@ read_round_1: "All 35 texts, page files and markers, the 20 cards and the whole 
 seen_round_1: "All 35 maps at phone size in the dark theme, one page of each section in the light theme, and the top of four cards in the Text view."
 read_round_2: "All the texts once more, the sentences and markers changed since round 1, the card of the first bulge battle, and the passages behind claims 010.114, 020.69 and 030.81."
 seen_round_2: "Six pages in the dark theme at phone size, the map view, and five of them in the light theme: the changed pages, behind-the-nakdong (dark alone) and battle-mountain."
+read_round_4: "All 35 texts and the 20 cards. The caption of every image in the index was set beside the Commons description kept in .candidates/, and each fits it."
+seen_round_4: "All 35 maps at phone size in the dark theme, five in the light theme, and the Text view of 22 of the 23 pages that show an image, whole or nearly whole. The two images of across-the-nam were seen on the contact sheet and its marker alone. Built with --local-assets, so the pictures themselves show."
 read_round_3: "The zones and the changed route in full, and the texts once more. The passages on Dundeok in Appleman, chapters 16 and 20."
 seen_round_3: "16 pages in the dark theme at phone size, the map view, and four in the light theme. After the fix six in the dark theme and two in the light. The pages not captured in this round were seen in round 1."
 plan_faults:
@@ -35,7 +38,7 @@ process_faults:
 looked_at_and_left:
   - page: nakdong-bulge-task-force-hill
     says: "Cloverleaf Hill and Obong-ri ridge have no marker here, and Cloverleaf Hill has none on nakdong-bulge-obong-ri, though both pages turn on them. The battle auditor had the markers taken off in its first round, since they hid the units and the clash at phone size. The units' names give the hills. The removal stands."
-unresolved:   # open in the sources, and told as open
+unresolved:   # the strict build passes only with --no-store; the rest is open in the sources, and told as open
   - {page: pohang-and-gigye, question: "the day Pohang was first entered, who held it in mid-August, and how many soldiers the ships took off"}
   - {page: hill-303, question: "how many prisoners were shot, and the day they were captured"}
   - {page: tongyeong-landing, question: "the day of the landing, the northern loss and what became of the survivors"}
@@ -46,8 +49,13 @@ unresolved:   # open in the sources, and told as open
   - {page: yeongcheon, question: "the day the attack began and the strength of the northern 15th Division"}
   - {page: yeongcheon-the-town, question: "the days the town was lost and won back"}
   - {page: the-line-still-stands, question: "the northern losses of September and the northern strength in mid-September"}
-builds: "The check prints ok, with 49 image placeholders that wait. The plain build is good. No strict build was made, as the dispatch asks, so the store was not checked."
-files_changed:
+builds: "Round 4: the check prints ok. The strict build fails only because the store holds no upload of this story (HTTP 404). With --no-store added it passes."
+open_points_round_4:
+  - {who: user, says: "Six images show on a page and again on the card of that page's battle, against agents/images.md. The overseer ruled that they stay for this run (decisions.md); the user says whether each card takes another image or none."}
+  - {who: user, says: "The story has to be uploaded with harita upload --story korea-pusan-perimeter before a strict build passes without --no-store."}
+  - {who: overseer, says: "pages/040-daegu-and-yeongcheon/pid is a stray file with a process id, committed in 93e3179ed. Proposed: delete it. The reader named it too, in round 5."}
+  - {who: overseer, says: "Five offered images have no place in a text, marker or card of their own: jeong-bong-uk-1950, southern-1st-division-road-1950, tanks-bowling-alley-1950, rocky-crags-1950, and william-kean-1950, whose picture shows on komam-ri. This is no fault; the first four fit the pages their entries name."}
+files_changed:   # in round 4 this report alone
   - "content/korea-pusan-perimeter/.plans/zones.mjs, and what it writes: shared/zones/ and .plan/ground.yaml"
   - "content/korea-pusan-perimeter/pages/010-the-line-on-the-nakdong/030-behind-the-nakdong/text/en.md"
   - "content/korea-pusan-perimeter/pages/010-the-line-on-the-nakdong/060-nakdong-bulge-obong-ri/text/en.md"

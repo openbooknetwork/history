@@ -17,3 +17,9 @@
   limit of 50 pages.
 - step final-brief: done. 2027-01-01. The brief agreed, `rules.md` written, the five slices of the brief cut.
 - session outline-20270101T192705-86c7b174: ended. 2027-01-01. Every task of `outline` was completed already.
+- cloud ruling: the page lists of the five sections are agreed as they stand on 2027-01-01, 34 pages and 10 phase
+  pages — each section has the count of the brief, every telling and battle of the brief has its page in the brief's
+  order, and the editor's review left no failure open.
+- step pre-plans: done. 2027-01-01. Five page lists, 34 pages and 10 phase pages. Cost so far 17.68 usd.
+- step pre-plan-check: done. 2027-01-01. The editor passed the page lists and they are agreed. Cost so far 18.66 usd.
+- session pre-plan-20270101T192803-2f4435bf: ended. 2027-01-01. All nine tasks completed.

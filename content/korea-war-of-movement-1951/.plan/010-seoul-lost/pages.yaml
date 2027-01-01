@@ -1,0 +1,59 @@
+- id: mao-orders-the-crossing
+  title: "Across the Parallel"
+  date: "13–24 December 1950"
+  when: "1950-12-13"
+  until: "1950-12-24"
+  tells: "On 13 December Mao orders Peng Dehuai to cross the 38th parallel together with the North Koreans, because a halt north of it would do great political harm. The Eighth Army, which has given up Pyongyang, falls back step by step to a line near the parallel. In the east the US X Corps is leaving by sea from Hungnam, and the last ships sail on 24 December."
+  markers: [hungnam, pyongyang-winter, samcheok-december, busan-december]
+  battles: []
+- id: national-defence-corps
+  title: "The March of the Conscripts"
+  date: "December 1950 – April 1951"
+  when: "1950-12-17"
+  until: "1951-04-30"
+  tells: "The south calls up about 500,000 men into the National Defence Corps and marches them from Seoul and the provinces toward Busan in winter without food or clothing, while officers steal the money meant for them. Many starve or freeze: about 1,000 by one count, over 90,000 by another estimate. Near Seoul, South Korean forces execute political prisoners from 15 December, until British officers stop an execution on the 20th. The page opens in December and goes on longer: on 30 April 1951 the Assembly votes to dissolve the corps."
+  markers: [seoul-winter, execution-hill, daegu-december, busan-december, gimhae, jinju, masan]
+  battles: []
+- id: new-years-eve-on-the-imjin
+  title: "New Year's Eve on the Imjin"
+  date: "31 December 1950 – 2 January 1951"
+  when: "1950-12-31"
+  until: "1951-01-02"
+  tells: "General Walker has died on the road north of Seoul on 23 December, and Ridgway has taken over the Eighth Army on the 26th. At dusk on New Year's Eve Chinese and North Korean armies attack over the frozen Imjin and along the 38th parallel. They break the South Korean 1st and 6th Divisions, and by 2 January the first line is gone."
+  markers: [gorangpo, deokjeong, uijeongbu-january, chuncheon-january, seoul-winter]
+  battles:
+    - { id: imjin-1950, phases: false }
+- id: camps-on-the-yalu
+  title: "The Camps on the Yalu"
+  date: "From January 1951"
+  when: "1951-01"
+  until: "1951-03"
+  tells: "The Chinese gather captured men in camps along the Yalu, many of them marched there through the winter. At Pyoktong, Camp 5, they get a starvation diet and no medicine, and 20 to 30 die each day of pneumonia and dysentery. The page opens in January and goes on longer: in March the officers held at Kanggye are moved to Pyoktong, and others to the new Camp 1 at Chongsong."
+  markers: [pyoktong, chongsong, kanggye]
+  battles: []
+- id: british-rearguard
+  title: "The Rearguard North of Seoul"
+  date: "3–4 January 1951"
+  when: "1951-01-03"
+  until: "1951-01-04"
+  tells: "The British 29th Brigade holds its part of the bridgehead north of Seoul against Chinese attacks on 3 January, while the army prepares to leave the city. When the brigade goes back that night, a rearguard of the Royal Ulster Rifles with tanks is cut off. The US Army history has 250 to 300 men and at least ten tanks lost. The Chinese account claims a whole battalion and 31 tanks."
+  markers: [goyang-january, samha-ri, bulmiji, seoul-winter]
+  battles:
+    - { id: goyang-british-1951, phases: false }
+- id: seoul-given-up
+  title: "Seoul Given Up"
+  date: "3–5 January 1951"
+  when: "1951-01-03"
+  until: "1951-01-05"
+  tells: "Ridgway gives up Seoul. The troops cross the Han on floating bridges, the bridges are blown, and Chinese and North Korean troops enter on 4 January. About 600,000 people flee south, many over the ice of the river. Engineers destroy the port of Inchon by the early hours of the 5th. On 3 and 5 January bombers burn Pyongyang."
+  markers: [seoul-winter, han-bridges, yeongdeungpo, gimpo-january, inchon-january, suwon-january, pyongyang-winter]
+  battles: []
+- id: wonju-and-hill-247
+  title: "Wonju and Hill 247"
+  date: "7–13 January 1951"
+  when: "1951-01-07"
+  until: "1951-01-13"
+  tells: "North Korean divisions drive the US 2nd Division from Wonju on 7 January. In the snow the division, with a French and a Dutch battalion, fights for Hill 247 south of the town and stops them by 13 January. In the west Peng halts his worn-out armies near the 37th parallel on 8 January."
+  markers: [wonju-january, hill-247, hoengseong-january, pyeongtaek, anseong, suwon-january]
+  battles:
+    - { id: wonju-january-1951, phases: false }

@@ -1,0 +1,50 @@
+- id: the-mines-of-wonsan
+  title: "The Mines of Wonsan"
+  date: "10 October 1950"
+  when: "1950-10-10"
+  tells: "After the landing at Inchon in September the front moves north, and a second landing is planned at Wonsan, on the east coast. The sea there is full of mines. Between 26 September and 2 October mines struck five American and South Korean ships off the coasts of Korea, and the minesweeper Magpie sank. On 8 October two American jets that had lost their way fired on an airfield in the Soviet Union. The few minesweepers now start on the way into Wonsan. The phase pages tell the sweep."
+  markers: [wonsan-october, yo-do-october, sin-do-october, hwangto-do-october, inchon-october]
+  battles: [{ id: wonsan-mines-1950, phases: true }]
+- id: kanggye-burns
+  title: "Fire Bombs on Kanggye"
+  date: "5 November 1950"
+  when: "1950-11-05"
+  tells: "China's troops have entered the war, and on 1 November MiG-15s, the Soviet jet fighters, attacked American aircraft near the Yalu with Soviet pilots. On 5 November MacArthur orders two weeks of the greatest air effort: the Korean end of the bridges on the Yalu and every factory, city and village between the border and the front are to be destroyed. The same day B-29s burn the centre of Kanggye with 170 tons of fire bombs."
+  markers: [kanggye, sinuiju-november, antung-november]
+  battles: []
+- id: jets-fight-jets
+  title: "Jets Fight Jets"
+  date: "8 November 1950"
+  when: "1950-11-08"
+  tells: "Before the bombers come to Sinuiju, American fighters attack the guns around the town. MiG-15s come up from Antung, across the Yalu, and meet the F-80 jets that cover the attack from above. Lieutenant Russell Brown claims a MiG, which the US Air Force counts as the first victory of one jet over another."
+  markers: [sinuiju-november, antung-november]
+  battles: [{ id: first-jet-battle-1950, phases: false }]
+- id: sinuiju-burns
+  title: "The Burning of Sinuiju"
+  date: "8 November 1950"
+  when: "1950-11-08"
+  tells: "Shortly before noon seventy B-29s drop fire bombs on Sinuiju, a provincial capital of over 60,000 people, and burn out 60 percent of its built-up area. Nine more bomb the two bridges over the Yalu to Antung. The bridges are damaged and still stand."
+  markers: [sinuiju-november, antung-november]
+  battles: []
+- id: the-yalu-bridges
+  title: "The Bridges over the Yalu"
+  date: "9 – 21 November 1950"
+  when: "1950-11-09"
+  until: "1950-11-21"
+  tells: "Aircraft from three carriers attack the bridges over the Yalu until 21 November. The road bridge at Sinuiju and two bridges at Hyesanjin fall, and the railway bridge at Sinuiju stands. On the west coast Chinnampo is swept of mines and open to all shipping by 17 November."
+  markers: [sinuiju-november, antung-november, hyesanjin, chinnampo]
+  battles: []
+- id: the-soviet-fighter-corps
+  title: "The Soviet Fighter Corps"
+  date: "27 November 1950"
+  when: "1950-11-27"
+  tells: "Three Soviet fighter divisions in northeast China are joined into the 64th Fighter Aviation Corps. It covers the bridges on the Yalu, the power plants and the supply lines of the Chinese troops, who are driving the United Nations armies back. The day is in doubt: 27 November stands in one account, and the report of the corps commander says only the end of November."
+  markers: [mukden, anshan, antung-november, sinuiju-november, suiho-november]
+  battles: []
+- id: the-first-sabres
+  title: "The First Sabres"
+  date: "17 December 1950"
+  when: "1950-12-17"
+  tells: "The Americans bring their newest fighter, the F-86 Sabre, which can meet the MiG-15. Flying from Gimpo, a flight of them surprises four MiG-15s near the Yalu, and Lieutenant Colonel Bruce Hinton shoots one down. The other three get away."
+  markers: [gimpo-december, sinuiju-november, antung-november]
+  battles: [{ id: first-sabre-battle-1950, phases: false }]

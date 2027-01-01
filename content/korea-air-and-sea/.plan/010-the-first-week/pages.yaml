@@ -1,0 +1,33 @@
+- id: the-ship-off-busan
+  title: "The Ship off Busan"
+  date: "25 – 26 June 1950"
+  when: "1950-06-25"
+  until: "1950-06-26"
+  tells: "On the first evening of the war the South Korean patrol ship Baekdusan finds an unmarked ship heading south off Busan, with about 600 armed men on board by her report. In the night she sinks her. The sources differ on whether the ship went down late on 25 June or early on 26 June."
+  markers: [busan-june, korea-strait]
+  battles:
+    - { id: korea-strait-1950, phases: false }
+- id: first-air-battles
+  title: "Air Battles over Gimpo"
+  date: "27 June 1950"
+  when: "1950-06-27"
+  tells: "Transports fly Americans out of Gimpo and Suwon to Japan while the North Korean army nears Seoul. Twice that day North Korean aircraft come to attack the transports, and American fighters waiting over Seoul and Gimpo shoot down seven, by the American count."
+  markers: [gimpo-june, suwon-june, seoul-june]
+  battles:
+    - { id: kimpo-air-1950, phases: false }
+- id: the-war-goes-north
+  title: "The War Goes North"
+  date: "29 – 30 June 1950"
+  when: "1950-06-29"
+  until: "1950-06-30"
+  tells: "On the evening of 29 June eighteen American B-26 bombers attack the airfield at Pyongyang, the first American air raid on North Korea. The next day President Truman makes public that the north may be bombed, that its coast will be blockaded and that ground troops will be sent."
+  markers: [pyongyang-june, north-korean-coast]
+  battles: []
+- id: torpedo-boats-off-jumunjin
+  title: "Torpedo Boats off Jumunjin"
+  date: "2 July 1950"
+  when: "1950-07-02"
+  tells: "On the morning of 2 July the American cruiser Juneau and the British ships Jamaica and Black Swan meet North Korean boats off Jumunjin, four torpedo boats and two gunboats by the American naval history. The boats are on their way north after they escorted ammunition trawlers down the coast. The torpedo boats turn to attack, and only one boat escapes. How many boats fought and were lost is in some doubt."
+  markers: [jumunjin]
+  battles:
+    - { id: chumunjin-1950, phases: false }

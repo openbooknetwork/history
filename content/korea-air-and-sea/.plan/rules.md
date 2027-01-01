@@ -49,6 +49,8 @@ The rules every agent of this story follows, beyond `agents/`.
   1951 are called just that. Where a note needs it, it says that some works carry the name over to them.
 - **A page does not look ahead.** The lead page of Wonsan does not tell which ships sink, and the lead page of Namsi
   does not tell the losses.
+- **The page of the Sinuiju bridge does not say that the B-29s never came back.** It ends with General Stratemeyer
+  calling the bridge too costly a target for them, in place of the brief's "sent against it no more".
 
 ## Words
 

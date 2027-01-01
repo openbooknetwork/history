@@ -202,10 +202,10 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
    `second-army-1914-tannenberg`. The check refuses an id an earlier section has. A route two of your pages show
    keeps its id, its family and its stations on both. Each marker has a `holder`: the family that holds the place on
    this page's day, by the `land` of the page's zones where it names the place, else by the claims; `contested` where
-   both sides stand in it or it changes hands that day; `none` for a place nobody holds, or whose land the page gives
-   no zone. It is a family's `id`, and never the colour the marker will have. A place that changes hands between two
-   pages has a marker id for each holder. A marker's `name` and each station of a route is written in
-   a form of `names.yaml`.
+   both sides stand in it or it changes hands that day, whatever the `land` says; `none` for a place
+   nobody holds, or whose land the page gives no zone. It is a family's `id`, and never the colour the marker will
+   have. A place that changes hands between two pages has a marker id for each holder. A marker's `name` and
+   each station of a route is written in a form of `names.yaml`.
 4. **Battles.** A battle with phases is planned by its own task: its entry in `battles.yaml` has `id`, `page` and
    `phases: true` alone, and you write no phase page. The `account` of the page that holds its card leads into the
    battle and stops where the fighting starts: the course, the result and the losses are the phase pages'. Where

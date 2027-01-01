@@ -1,0 +1,334 @@
+# west, south, east, north: from Moscow, which section 020 marks, to the east coast of Korea, and south past Jeju
+extent: [34, 30, 133, 59]
+land: ["North Korea", "South Korea"]
+countries: ["Afghanistan", "Akrotiri", "Armenia", "Azerbaijan", "Bahrain", "Bangladesh", "Belarus", "Bhutan", "China", "Cyprus", "Cyprus U.N. Buffer Zone", "Dhekelia", "Egypt", "Finland", "Georgia", "India", "Iran", "Iraq", "Israel", "Japan", "Jordan", "Kazakhstan", "Kuwait", "Kyrgyzstan", "Lebanon", "Moldova", "Mongolia", "Myanmar", "N. Cyprus", "Nepal", "North Korea", "Oman", "Pakistan", "Palestine", "Qatar", "Romania", "Russia", "Saudi Arabia", "Siachen Glacier", "South Korea", "Syria", "Taiwan", "Tajikistan", "Turkey", "Turkmenistan", "Ukraine", "United Arab Emirates", "Uzbekistan"]
+max_zoom: 16
+families:
+  - id: demilitarized
+    state: "Ground that neither side holds: Panmunjom, where the talks are held, and the demilitarized zone of the armistice, two kilometres to each side of the demarcation line. Also the commission of the five neutral states and its Indian guards, on markers and routes."
+    priority: 0
+    color: "#7d7a1e"
+    color_dark: "#dcd86a"
+    pattern: cross
+    aliases: ["neutral", "neutral-commission", "india"]
+    sections: ["020", "030", "040", "050"]
+  - id: south-gained
+    state: "The ground north of the 38th parallel that South Korea has at the armistice and did not have in June 1950. For the last page alone."
+    priority: 1
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    pattern: hatch
+    sections: ["050"]
+  - id: north-gained
+    state: "The ground south of the 38th parallel that North Korea has at the armistice and did not have in June 1950. For the last page alone."
+    priority: 1
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    pattern: hatch
+    sections: ["050"]
+  - id: south-korea
+    state: "The Republic of Korea, its army and its guards, and all the land that its army holds together with the American and other troops of the UN Command."
+    priority: 2
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["south-korean", "southern", "rok", "un-command"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: north-korea
+    state: "The Democratic People's Republic of Korea, its army, and all the land that its army holds together with the Chinese."
+    priority: 3
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["north-korean", "northern", "dprk"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: china
+    state: "China: its armies in Korea and its government in Beijing. It holds no land of its own in Korea, and has routes, units and markers alone."
+    priority: 4
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    aliases: ["chinese"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: usa
+    state: "The United States: its army, marines and aircraft in Korea. It holds no land of its own there, and has routes, units and markers alone."
+    priority: 5
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "united-states"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: britain
+    state: "The United Kingdom: the Black Watch and the Duke of Wellington's Regiment on the Hook. Routes and units alone."
+    priority: 6
+    color: "#b7791f"
+    color_dark: "#f0b95a"
+    aliases: ["british"]
+    sections: ["010", "030"]
+  - id: canada
+    state: "Canada: its battalions on the Hook and on Hill 187. Routes and units alone."
+    priority: 7
+    color: "#8e44ad"
+    color_dark: "#c39bd3"
+    aliases: ["canadian"]
+    sections: ["010", "030"]
+  - id: france
+    state: "France: its battalion on Arrowhead. Routes and units alone."
+    priority: 8
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["010"]
+  - id: colombia
+    state: "Colombia: its battalion on Old Baldy. Routes and units alone."
+    priority: 9
+    color: "#c2185b"
+    color_dark: "#ff7aa8"
+    aliases: ["colombian"]
+    sections: ["020"]
+  - id: turkey
+    state: "Turkey: its brigade on the Nevada outposts and the Berlin outposts. Routes and units alone."
+    priority: 10
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    aliases: ["turkish"]
+    sections: ["030", "050"]
+  - id: greece
+    state: "Greece: its battalion at Outpost Harry. Routes and units alone."
+    priority: 11
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: hatch
+    aliases: ["greek"]
+    sections: ["040"]
+  - id: australia
+    state: "Australia: its battalions on the Hook and on Hill 111. Routes and units alone."
+    priority: 12
+    color: "#2e7d32"
+    color_dark: "#66bb6a"
+    aliases: ["australian"]
+    sections: ["050"]
+  - id: new-zealand
+    state: "New Zealand: its guns behind the Hook. Units alone."
+    priority: 13
+    color: "#00796b"
+    color_dark: "#4db6ac"
+    sections: ["050"]
+  - id: soviet
+    state: "The Soviet Union, which stands behind North Korea and China. A family for the marker of Moscow."
+    priority: 14
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["soviet-union"]
+    sections: ["020"]
+  - id: prisoners
+    state: "The prisoners of war and the interned civilians of both sides, in the camps, in their escapes and on the way home. Routes and markers alone."
+    priority: 15
+    color: "#5b6470"
+    color_dark: "#c3c9d4"
+    aliases: ["internees"]
+    sections: ["020", "030", "040", "050"]
+zones:
+  - id: north-korea-1952
+    family: north-korea
+    land: "All of Korea on the mainland that the south does not hold on the day, with Pyongyang, the Toksan dam, Kaesong, Kumsong, Kosong, Osongsan, Hill 166, Star Hill, T-Bone Hill with Spud Hill, Hasakkol and Pokkae. What the south holds on the day of a page, the south-korea zone of that day, lies on top and cuts this zone."
+    years: "October 1952 to September 1953"
+    stands: [{ from: "1952-10-06" }]
+    basis: "The south edge is the front, and each zone of south-korea says how that is drawn. The Chinese and the North Koreans hold this land together, and it is drawn as the land of North Korea, which is inferred from whose country it is. Hill 166, Star Hill and Spud Hill are named as Chinese-held, and Hasakkol and Pokkae as Chinese-held ridges. Kosong lies less than four miles north of the southern line at Anchor Hill, and the bulge reaches only to the hills south of Kumsong, from which both are inferred to be northern, as is Osongsan, from which Sniper Ridge runs. Kaesong, south of the 38th parallel, is northern at the armistice, and it is inferred for the months before, as the front had not materially changed for nearly two years. No claim gives Panmunjom a holder: it is the place of the talks, and the drawing leaves it in front of the southern line."
+    claims: ["010.30", "010.79", "020.27", "020.28", "020.56", "030.4", "030.23", "040.3", "040.20", "050.84", "050.90", "050.91"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: south-korea-1952-10-06
+    family: south-korea
+    land: "Korea south of the front, with Seoul, Munsan, Cheorwon, Gimhwa, Nonsan, Masan, Busan, Gwangju, Geoje, Bongam, Yongcho-do, Jeju and the other islands of the south. At the front, from west to east: the outposts Carson, Reno, Vegas, Elko, Berlin, East Berlin and Dagmar, the Hook with Ronson and Warsaw, Hill 146, Hill 121, Hill 111 and Hill 119, Hill 187 with Hills 97 and 123, Big Nori, Little Nori, Hill 69, Hill Betty and Hill 105 at the bend of the Imjin, Old Baldy, Pork Chop, Westview, Hill 200, Hill 347, Arsenal and Dale, Arrowhead, White Horse, Outpost Harry, the Kumsong bulge up to the hills south of Kumsong with the South Hill of Kehuri and Jiaoyanshan, Capitol Hill, Hills 973 and 882 east of the Bukhan, Heartbreak Ridge, the Punchbowl, Hill 812, and Anchor Hill with Hills 268 and 345. Triangle Hill, Sniper Ridge and Jackson Heights are northern."
+    years: "6 to 14 October 1952"
+    stands: [{ from: "1952-10-06", to: "1952-10-11" }, { from: "1952-10-14", to: "1952-10-14" }]
+    basis: "By hills, with no line in the sources. The French are on Arrowhead and the South Korean 9th Division on White Horse when the Chinese attack on the evening of 6 October. The crest of White Horse is lost and won back on 7 October and again on 8 or 9 October, where the claims differ on the day, and the 29th Regiment has it early on 10 October: the hill is drawn as southern through these days, and the next zone takes the loss of the night of 11 October. By 15 October the battle is over, and one account has the hill under full control on the 14th, which the zone follows for that day. Triangle Hill and Sniper Ridge are Chinese before the attack of 14 October, and both are in Chinese hands again that night. Inferred: every other hill, from a later claim that has the south on it, since the front had not materially changed for nearly two years. So Old Baldy was won back in September 1952 and is lost in March 1953, the marines are on the Hook, Ronson and Warsaw by 26 October, and the South Koreans on the Noris before 11 December and on Anchor Hill by 9 November. How the south had Anchor Hill back is not known. Jackson Heights is left northern, as no claim has the south on it before the night of 24 October. The bulge is drawn by its course in June 1953."
+    claims: ["010.1", "010.3", "010.17", "010.19", "010.20", "010.21", "010.23", "010.25", "010.29", "010.31", "010.45", "010.60", "010.72", "010.79", "020.2", "020.27", "020.30", "020.31", "020.42", "020.43", "020.56", "030.3", "030.16", "030.17", "030.55", "040.3", "040.7", "040.9", "040.20", "050.17", "050.55"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1952-10-12
+    family: south-korea
+    land: "As south-korea-1952-10-06, less the crest of White Horse. The southern slopes of the hill stay southern."
+    years: "12 October 1952"
+    stands: [{ from: "1952-10-12", to: "1952-10-12" }]
+    basis: "The crest of White Horse falls to the Chinese on the night of 11 October in the Encyclopedia of Korean Culture alone; Hermes calls 12 October a break in the struggle. The South Korean 30th Regiment attacks on the morning of 12 October to win the crest back. The zone shows the hour before that attack. That the south keeps the slopes is inferred from the attack, which passes through the 29th Regiment on the hill."
+    claims: ["010.23", "010.24"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1952-10-25
+    family: south-korea
+    land: "As south-korea-1952-10-06, with White Horse whole, and with Triangle Hill: Hill 598, Sandy Ridge and Jane Russell Hill, and with Jackson Heights. Pike's Peak on the left arm of Triangle Hill, Hill 391, Camel Back Hill and Sniper Ridge are northern."
+    years: "25 and 26 October 1952"
+    stands: [{ from: "1952-10-25", to: "1952-10-26" }]
+    basis: "By hills, with no line. American troops take the crest of Hill 598 on 15 October and Jane Russell Hill on 16 October, and the South Korean 2nd Division takes the hill over from them on 25 October by two accounts, while the Chinese still hold Pike's Peak. G Company of the US 65th Regiment takes over Jackson Heights on the night of 24 to 25 October and leaves it on the night of 27 October. Ronson, Warsaw and the Hook are still held when the attack of the evening of 26 October opens. Inferred: Sandy Ridge, which lies between the two hills taken; and Sniper Ridge, which changes hands for weeks and for which no claim names a holder on these days: it stays as it was after its loss on 14 October."
+    claims: ["010.25", "010.31", "010.32", "010.41", "010.46", "010.47", "010.50", "010.51", "010.60", "010.61", "010.63", "010.72", "010.73"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1952-11-09
+    family: south-korea
+    land: "As south-korea-1952-10-06, with White Horse whole, the Hook with Ronson and Warsaw, and Anchor Hill, and with a part of Sniper Ridge, its southern end. Triangle Hill with Jane Russell Hill and Pike's Peak, and Jackson Heights, are northern."
+    years: "9 November to 11 December 1952"
+    stands: [{ from: "1952-11-09", to: "1952-11-10" }, { from: "1952-11-18", to: "1952-12-11" }]
+    basis: "By hills, with no line. The Chinese have the crest of Triangle Hill from 30 October and Jane Russell Hill from 1 November, and the American corps stops the attacks on 5 November. The marines are back on the Hook, Ronson and Warsaw on 28 October. The southern main line rests on Anchor Hill when the North Koreans attack on 9 November, and two counter-attacks win the crest back. On Sniper Ridge the South Koreans are pushed off positions on 11 November, so they held some before, and they take a part of the ridge for good on 18 November: between these days the zone does not stand. Which part it is no claim says, and the southern end is inferred. Jackson Heights is empty after its last company leaves on 29 October, and the Chinese come from it in June 1953: that it is northern from November is inferred. On 11 December the zone shows Big Nori and Little Nori as they stood before the attack of that day."
+    claims: ["010.25", "010.32", "010.33", "010.52", "010.53", "010.54", "010.65", "010.75", "010.76", "010.79", "010.80", "010.81", "010.82", "010.84", "010.92", "020.2", "020.3", "040.21"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: south-korea-1952-12-14
+    family: south-korea
+    land: "As south-korea-1952-11-09, less Big Nori. Little Nori, Hill 69, Hill Betty and Hill 105 stay southern, and so do Old Baldy, Pork Chop, Carson, Reno and Vegas."
+    years: "14 December 1952 to 23 March 1953"
+    stands: [{ from: "1952-12-14", to: "1953-03-23" }]
+    basis: "By hills, with no line. A South Korean battalion wins back Little Nori on 13 December and does not clear Big Nori, and the fight is a stalemate on the morning of 14 December. The claims differ here: the UN Command's report of the time has all the lost ground regained. The zone follows Hermes, who has the South Koreans still raid Big Nori in January 1953. In early 1953 the front stands with little change. On 23 March the zone shows Old Baldy and Pork Chop as they stood before the attack of that evening."
+    claims: ["020.2", "020.4", "020.6", "020.7", "020.27", "020.31", "020.32", "020.42"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1953-03-26
+    family: south-korea
+    land: "As south-korea-1952-12-14, less Old Baldy. Pork Chop, Westview, Carson, Reno and Vegas are southern."
+    years: "26 March 1953"
+    stands: [{ from: "1953-03-26", to: "1953-03-26" }]
+    basis: "The Americans give up Old Baldy in the night of 25 to 26 March. Pork Chop was won back by the morning of 24 March. The zone shows Carson, Reno and Vegas as they stood before the attack of 19.10 that evening. The rest of the front is carried on from the stage before, which is inferred."
+    claims: ["020.34", "020.35", "020.37", "020.42", "020.43"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1953-03-31
+    family: south-korea
+    land: "As south-korea-1953-03-26, less Reno. Carson, Elko, Vegas, Berlin, East Berlin, Pork Chop, Hill 187 and the South Hill of Kehuri are southern."
+    years: "31 March to 13 May 1953"
+    stands: [{ from: "1953-03-31", to: "1953-04-16" }, { from: "1953-04-19", to: "1953-05-13" }]
+    basis: "By hills, with no line. Reno is overrun on 26 March and not won back. Vegas is lost that night and won back by 29 March, and the Chinese leave it for good on 30 March by the marine histories, or on 29 March by Hermes: the zone begins after both. Pork Chop is southern until the attack shortly before midnight on 16 April and again once the Chinese give up on 18 April, at dusk or at daylight; between these days the zone does not stand, as most of the hill was overrun. On Hill 187 the Chinese enter the trenches of one Canadian platoon in the night of 2 to 3 May and withdraw before dawn. The South Hill of Kehuri is shown as it stood before the attack of the evening of 13 May. No claim gives its exact place on the line south of Kumsong, and where it is drawn is inferred."
+    claims: ["020.45", "020.46", "020.48", "020.50", "020.51", "020.58", "020.59", "020.64", "030.1", "030.3", "030.7", "030.10", "030.11", "030.16", "030.17", "030.21", "030.38", "030.39"]
+    reconstruction: true
+    sections: ["020", "030"]
+  - id: south-korea-1953-05-14
+    family: south-korea
+    land: "As south-korea-1953-03-31, less the South Hill of Kehuri. Carson, Elko, Vegas, Berlin, East Berlin and the Hook are southern."
+    years: "14 to 28 May 1953"
+    stands: [{ from: "1953-05-14", to: "1953-05-28" }]
+    basis: "The Chinese take the surface of the South Hill of Kehuri on the evening of 13 May and the whole hill after six hours, and the South Korean counter-attacks from 14 to 17 May fail. Chinese accounts alone tell it, and the place of the hill on the line is inferred. The zone shows the Hook and the outposts on 28 May as they stood before the attack of that evening."
+    claims: ["030.16", "030.18", "030.20", "030.21", "030.26", "030.38", "030.40"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1953-05-30
+    family: south-korea
+    land: "As south-korea-1953-05-14, less Carson, Elko and Vegas. Berlin, East Berlin, the Hook, Hill 812 and Anchor Hill are southern."
+    years: "30 May to 1 June 1953"
+    stands: [{ from: "1953-05-30", to: "1953-06-01" }]
+    basis: "Carson falls in the night of 28 to 29 May, and the defenders are ordered off Vegas and Elko on the evening of 29 May and are back on the main line by daybreak on 30 May. Berlin and East Berlin hold, and the Hook is British again on 29 May. On 1 June the zone shows Hill 812 as it stood before the attack: Hermes has it seized on that day, and the UN Command's report has the attack open shortly before midnight. The rest of the front is carried on from the stage before, which is inferred."
+    claims: ["030.30", "030.31", "030.42", "030.43", "030.46", "030.47", "030.53", "030.55"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1953-06-02
+    family: south-korea
+    land: "As south-korea-1953-05-30, less the top of Hill 812. The positions beside the hill, the Punchbowl and Anchor Hill are southern."
+    years: "2 to 4 June 1953"
+    stands: [{ from: "1953-06-02", to: "1953-06-04" }]
+    basis: "Hermes has the North Koreans seize Hill 812 on 1 June. The UN Command's report has the fight go on, with a part of the hill given up on 5 June and more lost by the night of 8 June. The zone follows Hermes and takes off the top alone, as the UN side held the positions that abut the hill. Anchor Hill is attacked in these days. It falls on 4 June in Hermes, and the UN Command's report has the fight go on to 7 June: on 4 June the zone shows it as southern still, before its fall."
+    claims: ["030.53", "030.57", "030.59", "030.60", "030.61"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1953-06-05
+    family: south-korea
+    land: "As south-korea-1953-06-02, less Anchor Hill. Hills 268 and 345 south of it, and Hills 973 and 882 and the whole Kumsong bulge but the South Hill of Kehuri, are southern."
+    years: "5 to 10 June 1953"
+    stands: [{ from: "1953-06-05", to: "1953-06-10" }]
+    basis: "Anchor Hill falls three days after Hill 812 in Hermes, which makes it 4 June. The UN Command's report names no day for the loss and has its side cease its efforts on the morning of 7 June. The zone follows Hermes. That the two hills behind Anchor Hill stay southern is inferred: no claim gives them lost. On 10 June the zone shows the line on both sides of the Bukhan and Outpost Harry as they stood before the attacks of that evening."
+    claims: ["010.81", "030.53", "030.59", "030.60", "030.72", "040.1", "040.3", "040.4", "040.7", "040.20"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: south-korea-1953-06-18
+    family: south-korea
+    land: "As south-korea-1953-06-05, less Hills 973 and 882 and the ground from there back to the Bukhan, and less a strip west of the river in the Capitol Hill sector, some three kilometres deep. Outpost Harry, Pork Chop, Arrowhead, Berlin, East Berlin and the rest of the bulge are southern."
+    years: "18 June to 6 July 1953"
+    stands: [{ from: "1953-06-18", to: "1953-07-06" }]
+    basis: "The Chinese take Hills 973 and 882 on the first night, 10 June. The South Korean 5th Division goes back to the Bukhan by 14 or 15 June: the claims differ on whether it stood south of the river or on its east bank, and the zone is drawn to the river. The 8th Division stands on a new line 3,000 yards, or over a mile, behind the old one. By 18 June the front settles. The depth of the strip is the average of 3,000 metres on 13,000 metres of front in Hermes; the other accounts differ, and where the strip lies hill by hill is inferred. Outpost Harry is still held on 18 June, and is partly overrun and cleared on 24 June. One communiqué has a part of Anchor Hill won back on 15 June, while Hermes and Miller have the hill lost: it is drawn as northern. On 6 July the zone shows Pork Chop and Arrowhead as they stood before the attacks of that day."
+    claims: ["030.59", "030.72", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.29", "040.30", "040.50", "040.53", "040.76", "050.5"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1953-07-07
+    family: south-korea
+    land: "As south-korea-1953-06-18, less the western end of Pork Chop, its north slope and a part of its crest. The centre and the east of the hill are southern, and so are Hill 200, Hill 347, Arrowhead, Berlin and East Berlin."
+    years: "7 to 11 July 1953"
+    stands: [{ from: "1953-07-07", to: "1953-07-11" }]
+    basis: "The Chinese get a hold on a part of the crest of Pork Chop in the night of 6 to 7 July. By the communiqué of 8 July the Americans hold the centre and the east of the hill, and by the morning of 11 July about 65 per cent of it. The ground goes back and forth trench by trench, and one division of the hill stands for all five days, which is a reconstruction. On 11 July it shows the hours before the Americans ride off. East Berlin is lost shortly before midnight on 7 July and won back at 12.33 on 8 July, too short a time to draw. On Arrowhead two outposts are struck on 6 July and cleared by 11 July."
+    claims: ["040.57", "040.59", "040.61", "040.62", "040.63", "040.64", "040.69", "040.70", "040.76", "050.46", "050.47", "050.94"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1953-07-13
+    family: south-korea
+    land: "As south-korea-1953-06-18, less Pork Chop. The Kumsong bulge as the June fighting left it, with Jiaoyanshan, Gimhwa, the part of Sniper Ridge, Arrowhead, Berlin and East Berlin, is southern."
+    years: "13 July 1953"
+    stands: [{ from: "1953-07-13", to: "1953-07-13" }]
+    basis: "The Americans leave Pork Chop on 11 July, and the Chinese come to occupy it nearly two days after, so about 13 July. Much of the bulge is left after June. The zone shows the bulge as it stood before the attack of 21.00. That Jiaoyanshan is southern until then is inferred from its capture by the Chinese in the first hours of 14 July, and the line in front of it is inferred too."
+    claims: ["040.70", "040.72", "050.5", "050.6", "050.7", "050.11", "050.12", "050.17"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1953-07-14
+    family: south-korea
+    land: "As south-korea-1953-07-13, less a strip up to one kilometre deep along the front of the bulge, with the middle and east peaks of Jiaoyanshan, and less the part of Sniper Ridge. The rest of the bulge down to the Kumsong River is southern."
+    years: "The first hours of 14 July 1953"
+    stands: [{ from: "1953-07-14", to: "1953-07-14" }]
+    basis: "The state at the start of the day. By midnight on 13 July the Chinese are up to 1,000 metres inside the main line in some places, and by 00.44 they have the middle and east peaks of Jiaoyanshan, by their own account. At Sniper Ridge the South Koreans had to pull back. That the strip runs along the whole front of the bulge is inferred. Later that day both shoulders give way and Taylor orders the divisions back south of the Kumsong River: the next zone shows that."
+    claims: ["050.12", "050.13", "050.14", "050.15", "050.17", "050.19", "050.20", "050.21"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1953-07-15
+    family: south-korea
+    land: "As south-korea-1953-07-14, less the whole Kumsong bulge, the Kumsong River and the high ground just south of the river. Gimhwa, Arrowhead, Outpost Harry, Berlin and East Berlin are southern."
+    years: "15 and 16 July 1953"
+    stands: [{ from: "1953-07-15", to: "1953-07-16" }]
+    basis: "By the river and the depth of the attack, with no line. On 14 July the divisions are ordered back south of the Kumsong River, at the base of the bulge, and many units do not stop there. The Chinese are 9.5 kilometres forward at the furthest by dusk that day, by their own accounts, and in all about six miles in Hermes, with other figures elsewhere. On 15 July the US 3rd Division and the South Korean 11th, 8th and 5th Divisions stand on the front. That the high ground south of the river is northern is inferred: the South Koreans attack from 16 or 17 July to reach it."
+    claims: ["050.20", "050.21", "050.22", "050.23", "050.24", "050.27", "050.29", "050.30", "050.38", "050.39", "050.40"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1953-07-19
+    family: south-korea
+    land: "As south-korea-1953-07-15, with the high ground south of the Kumsong River up to its south bank. Berlin, East Berlin, Hill 119 and Hill 111 are southern."
+    years: "19 July 1953"
+    stands: [{ from: "1953-07-19", to: "1953-07-19" }]
+    basis: "The South Korean 11th, 8th and 5th Divisions reach the high ground south of the river by 19 July in Hermes, and by 20 July in Miller: the zone follows Hermes. Where the front leaves the river at each end is inferred. The zone shows Berlin and East Berlin as they stood before the attack of 22.30 that evening."
+    claims: ["050.39", "050.40", "050.47", "050.50", "050.51"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1953-07-20
+    family: south-korea
+    land: "As south-korea-1953-07-19, less Berlin and East Berlin. Boulder City, which is Hill 119, Hill 111, the Hook, Hill 121, Arrowhead, White Horse, Outpost Harry, Gimhwa, Cheorwon and the line of the Kumsong River are southern."
+    years: "20 July to September 1953"
+    stands: [{ from: "1953-07-20" }]
+    basis: "Both outposts are declared lost at 01.46 on 20 July and are not to be retaken. The South Korean II Corps holds the line of the Kumsong River to the end, and attempts to cross it are given up after 20 July. The Chinese get into trenches at Boulder City and Hill 111 from 24 to 26 July and are driven out each time. The demarcation line of 27 July follows the line on which the armies stand, so the land stays the same after the cease-fire, and the demilitarized zone then lies on top and cuts this one. The course between the named places is inferred."
+    claims: ["050.42", "050.44", "050.52", "050.53", "050.55", "050.59", "050.60", "050.62", "050.63", "050.64", "050.65", "050.77", "050.90", "050.91"]
+    reconstruction: true
+    sections: ["050"]
+  - id: demilitarized-zone-1953
+    family: demilitarized
+    land: "A strip across the whole peninsula, two kilometres to each side of the military demarcation line of 27 July 1953, with Panmunjom. Kaesong is north of it, and Munsan is south."
+    years: "From the end of July 1953"
+    stands: [{ from: "1953-07-30" }]
+    basis: "Both sides withdraw two kilometres from the demarcation line within 72 hours of the cease-fire at 22.00 on 27 July, so the zone stands from 30 July. The demarcation line follows the line of contact at the end of July, south of the 38th parallel in the west and north of it in the east. The prisoners who refuse to go home are handed to the neutral commission in this zone. Inferred: the course of the line between the places the claims name, and Panmunjom inside the strip, as the place of the signing and of the exchange between the sides."
+    claims: ["050.71", "050.76", "050.77", "050.81", "050.84", "050.86", "050.90", "050.91"]
+    reconstruction: true
+    sections: ["050"]
+  - id: north-gained-1953
+    family: north-gained
+    land: "The land between the 38th parallel and the demarcation line in the west, south of the parallel, with Kaesong, Yonan and the Ongjin peninsula, up to the edge of the demilitarized zone."
+    years: "1953, against the border of June 1950"
+    stands: [{ from: "1953-09-23" }]
+    basis: "The demarcation line runs south of the 38th parallel in the west, and Kaesong passed to North Korea. The gain is 850 square miles southwest of the parallel in Meid, after Rees, and another account gives the north a net loss. Yonan and the Ongjin peninsula are inferred: they lie south of the parallel and west of Kaesong. The land is northern from the armistice on and before it; the zone starts on 23 September because the last page alone shows it."
+    claims: ["050.90", "050.91", "050.92"]
+    reconstruction: true
+    sections: ["050"]
+    pages: {"050": ["line-of-the-armistice"]}
+  - id: south-gained-1953
+    family: south-gained
+    land: "The land between the 38th parallel and the demarcation line in the centre and the east, north of the parallel, with Cheorwon, Gimhwa and the Punchbowl, up to the edge of the demilitarized zone."
+    years: "1953, against the border of June 1950"
+    stands: [{ from: "1953-09-23" }]
+    basis: "The demarcation line runs north of the 38th parallel in the east. The gain is 2,350 square miles north of the border of June 1950 in Meid, after Rees. Cheorwon, Gimhwa and the Punchbowl are inferred: the south holds them at the end, and they lie north of the parallel. The land is southern from the armistice on and before it; the zone starts on 23 September because the last page alone shows it."
+    claims: ["010.10", "010.29", "030.53", "050.90", "050.91", "050.92"]
+    reconstruction: true
+    sections: ["050"]
+    pages: {"050": ["line-of-the-armistice"]}
+notes: "The box reaches west and north to Moscow, which the page stalin-dies marks with Beijing; every other page frames Korea or a part of it. It runs south past Jeju. China and the Soviet Union have markers and no zone: no claim speaks of their borders. Two sides hold land. The north is one outline, all of mainland Korea, and the south lies over it in stages, so the front is one line on every page and no land is bare. The land is South Korea's or North Korea's whoever stands on it, so the Chinese, the Americans and the other troops are families for routes, units and markers alone. A stage shows the front at the opening of the page or phase that starts on its first or last day, before that day's attack, and the page's card and routes tell the rest. The stages have gaps, on days when a hill is fought over and no page opens. Most changes are of one hill and cannot be seen on a map of the whole peninsula: the drawing needs them for the close pages. Phase pages: White Horse opens on 6, 8 and 12 October, Triangle Hill on 14 and 25 October, Pork Chop on 6, 8 and 11 July, Kumsong on 13, 14 and 15 July, and each of these days has its stage. The last page lays three zones over the two states: the demilitarized zone, and the ground each state gained, hatched in its colour. The edge of the hatched ground is the 38th parallel on one side, so the page shows both lines. The colours of the two Koreas are those of korea-pusan-perimeter, and the purple of the north keeps it apart from the red of China. Britain leaves the red it has in other stories, which could not be told from China's on the Hook, where the two fight. Panmunjom has a marker in the colour of the family demilitarized. No folder of content/shared/zones covers Korea. No tally: the story counts nothing page by page."
+read:
+  "010": "2cc91b2b013783ca781fb2adbe1e87d7feba849a2a1e38eca6688425206481e9"
+  "020": "ae6ff01264e0ae6b84a96da971c45f7b0c40242a4d057b4da4b2fd1d6fa65de3"
+  "030": "0f53c1fce5f24fe854fa6663b6f863aac41dc1766b61140722b346f0b73205cd"
+  "040": "b57c787085bda2520e86f6d5a0ffb7046910fb1f5be95115359ef9448a538f6b"
+  "050": "207bc2d41d7da78336bc71db6646f983d05d3390e4c22ccb3956a1da5871c4cb"

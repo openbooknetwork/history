@@ -22,3 +22,9 @@
 - session pre-plan-20270101T193504-6b7aa442: ended
 - step pre-plans: done, 2027-01-01. Five page lists, 33 pages and 11 phase pages. Cost so far $12.81.
 - step pre-plan-check: done, 2027-01-01. The editor's review left no failure and the page lists are agreed. Cost so far $12.81.
+- 2027-01-01 cloud ruling: seven thin claims dropped, 010.5, 010.6, 010.56, 020.67, 050.10, 050.32 and 050.33 — each is a
+  figure that Wikipedia alone gives, and each page has other claims to stand on. No page is lost. The cards get no French
+  losses for Arrowhead, no American total for Pork Chop in April and no South Korean losses for Kumsong.
+- 2027-01-01 cloud ruling: 010.51, the quiet days on Triangle Hill from 25 to 29 October, is told with its doubt — it bears
+  no mark `thin`, but the agreed brief tells it in phase 2 and Wikipedia alone has it. Hermes has only the relief on 25
+  October and the attack on the 30th.

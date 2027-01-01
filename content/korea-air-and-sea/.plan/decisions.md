@@ -63,3 +63,13 @@
 - 2027-01-01, left to do: the rule H3 in `story/rules/build.py` takes the family `mig-alley` for a holder of land, so the
   four lines stay and `draw-zones` cannot pass. Whoever owns the code has to let H3 pass over a family that holds no land,
   by a mark of the family in the map design. The overseer's agent did not change the code: it is the check of this work.
+- 2027-01-02: I took the key `pattern` out of the battle cards `han-river-1951`, `taehwa-do-1951`, `sunchon-meteors-1951`,
+  `davis-killed-1952` and `kwaksan-1952` myself — the schema of a battle's families has no such key, and the story did
+  not build. No fact changed.
+- 2027-01-02: I took the twelve entries of `korea-air-and-sea/south-korea-1950-08-16` out of
+  `content/shared/zones/apart.yaml` myself — the zone takes its drawing from `korea-pusan-perimeter` now, and the build
+  warned that they name a zone that is gone.
+- 2027-01-02 cloud ruling: the run ends with `draw-zones` open, and with what waits for it: the audits of the zones and
+  of the maps, the editor, the reader, the story audit and the two revisions. `rules.md` and the agreed brief have MiG
+  Alley drawn as an area, so the zone is not dropped, and the rule H3 is the check of this work, so the overseer does not change
+  it. The user decides between the two.

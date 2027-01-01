@@ -12,6 +12,8 @@
 // line of mines, and a disc stands for many of them: the lines lie as far apart as reads on a phone. Every block is at
 // least 6 pixels deep there, and a single ship is one hull. The channel of 10 October has its real width of 3,000
 // yards, and the later ones a width picked to hold the ships that sail in them.
+// MS-14 and YMS-516 on the last page are of the type 'ships': a hull of the type 'destroyer' does not show there on a
+// phone. The American sweepers stand far enough east to keep clear of the marker of Ung-do.
 // The fleet of the last page waits north of the swept channel, clear of the five lines of the first page.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -175,16 +177,16 @@ writePlan(page('040-wonsan-the-last-miles', 'Wonsan: The Last Miles', '13 – 25
       ...[[127.5685, 39.254], [127.559, 39.2525]].map(at =>
         mines(at, 2600, 750, 82, 4, 'inner-mines', 'Moored mines past the islands')),
       mines([127.5205, 39.184], 3000, 750, 63, 4, 'magnetic-mines', 'Magnetic mines on the sea floor off the beaches'),
-      unit(US, 'ships', at13(1900, 0), 1800, 2200, 260, 'wooden-sweepers', "Four small wooden minesweepers under D'Arcy Shouldice, Redhead and Kite among them", { count: 4, rows: 2 }),
-      ship(JP, at13(3850, 480), 800, 1900, 260, 'ms-14', 'MS-14, a Japanese minesweeper with a civilian crew'),
-      ship(ROK, at13(3850, -480), 800, 1900, 260, 'yms-516', 'YMS-516, a South Korean minesweeper'),
+      unit(US, 'ships', at13(2500, 0), 1800, 1400, 260, 'wooden-sweepers', "Four small wooden minesweepers under D'Arcy Shouldice, Redhead and Kite among them", { count: 4, rows: 2 }),
+      unit(JP, 'ships', at13(4050, 480), 900, 1500, 260, 'ms-14', 'MS-14, a Japanese minesweeper with a civilian crew', { count: 1 }),
+      unit(ROK, 'ships', at13(4050, -480), 900, 1500, 260, 'yms-516', 'YMS-516, a South Korean minesweeper', { count: 1 }),
       unit(JP, 'ships', at13(6250, 0), 1900, 2700, 260, 'japanese-sweepers', 'Seven or eight other Japanese minesweepers, with civilian crews', { count: 7, rows: 3 }),
       unit(ROK, 'ships', at13(8450, 0), 1800, 1400, 260, 'rok-sweepers', 'The other two South Korean minesweepers', { count: 2 }),
       unit(ROK, 'infantry', [127.462, 39.105], 2600, 1000, 0, 'rok-i-corps', 'South Korean troops of I Corps, in the town since 10 October'),
       unit(US, 'merchant', [127.768, 39.326], 4200, 4800, 0, 'invasion-fleet', 'The invasion fleet, about 250 ships with the 1st Marine Division', { count: 9, rows: 3 }),
     ],
     arrows: [
-      arrow(US, [at13(500, 0), IN[3], IN[4], IN[5], IN[6], IN[7], [127.530, 39.1817]], 240, 'wooden-sweepers', 'The sweepers clear the way to the beaches, by 18 October, and sweep it again and again until 25 October'),
+      arrow(US, [at13(1500, 0), IN[3], IN[4], IN[5], IN[6], IN[7], [127.530, 39.1817]], 240, 'wooden-sweepers', 'The sweepers clear the way to the beaches, by 18 October, and sweep it again and again until 25 October'),
       arrow(JP, [[127.601, 39.2285], [127.607, 39.2170], [127.621, 39.2105]], 200, 'ms-14', 'MS-14 strikes a mine just south of Yo-do'),
       arrow(ROK, [[127.5755, 39.1975], [127.564, 39.1900], [127.5545, 39.1855]], 200, 'yms-516', 'YMS-516 sweeps off the beaches and strikes a magnetic mine'),
       arrow(ROK, [[127.465, 39.113], [127.479, 39.146], [127.489, 39.179]], 240, 'rok-i-corps', 'South Korean troops gain control of the peninsulas and islands, 17 October'),

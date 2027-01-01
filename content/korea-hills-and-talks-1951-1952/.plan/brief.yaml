@@ -1,0 +1,138 @@
+form: 2
+max_pages: 50
+sections:
+- number: "010"
+  id: talks-and-ridges
+  years: "July 1951 – September 1951"
+  first: "1951-07-10"
+  last: "1951-08-31"
+  pages: 7
+  battles:
+  - id: j-ridge-1951
+    name: "The J Ridge"
+    phases: false
+    when: "1951-08-18"
+  - id: bloody-ridge-1951
+    name: "Bloody Ridge"
+    phases: true
+    phase_pages: 3
+    when: "1951-08-18"
+    phase_days:
+    - "1951-08-18"
+    - "1951-08-26"
+    - "1951-08-31"
+  - id: punchbowl-1951
+    name: "The Punchbowl"
+    phases: false
+    when: "1951-08-31"
+- number: "020"
+  id: autumn-offensives
+  years: "September 1951 – October 1951"
+  first: "1951-09-11"
+  last: "1951-10-13"
+  pages: 13
+  battles:
+  - id: kanmubong-1951
+    name: "Kanmubong Ridge"
+    phases: false
+    when: "1951-09-11"
+  - id: heartbreak-ridge-first-1951
+    name: "Heartbreak Ridge: the first attacks"
+    phases: true
+    phase_pages: 3
+    when: "1951-09-13"
+    phase_days:
+    - "1951-09-13"
+    - "1951-09-16"
+    - "1951-09-23"
+  - id: operation-commando-1951
+    name: "Operation Commando"
+    phases: false
+    when: "1951-10-03"
+  - id: maryang-san-1951
+    name: "Maryang-san"
+    phases: true
+    phase_pages: 3
+    when: "1951-10-03"
+    phase_days:
+    - "1951-10-03"
+    - "1951-10-05"
+    - "1951-10-07"
+  - id: heartbreak-ridge-touchdown-1951
+    name: "Heartbreak Ridge: tanks in the valley"
+    phases: false
+    when: "1951-10-10"
+  - id: wolbisan-1951
+    name: "Wolbisan"
+    phases: false
+    when: "1951-10-10"
+  - id: kumsong-advance-1951
+    name: "The advance toward Kumsong"
+    phases: false
+    when: "1951-10-13"
+- number: "030"
+  id: line-and-prisoners
+  years: "October 1951 – January 1952"
+  first: "1951-10-25"
+  last: "1952-01-02"
+  pages: 6
+  battles:
+  - id: maryang-san-november-1951
+    name: "Maryang-san is lost"
+    phases: false
+    when: "1951-11-04"
+  - id: hill-355-1951
+    name: "Hills 355 and 227"
+    phases: false
+    when: "1951-11-23"
+- number: "040"
+  id: camps-and-outposts
+  years: "February 1952 – June 1952"
+  first: "1952-02-18"
+  last: "1952-06-10"
+  pages: 5
+  battles:
+  - id: old-baldy-june-1952
+    name: "Old Baldy: the outposts are taken"
+    phases: false
+    when: "1952-06-06"
+- number: "050"
+  id: war-for-outposts
+  years: "July 1952 – October 1952"
+  first: "1952-07-17"
+  last: "1952-10-08"
+  pages: 11
+  battles:
+  - id: old-baldy-july-1952
+    name: "Old Baldy: July and August"
+    phases: false
+    when: "1952-07-17"
+  - id: capitol-hill-august-1952
+    name: "Capitol Hill: the outposts"
+    phases: false
+    when: "1952-08-05"
+  - id: bunker-hill-1952
+    name: "Bunker Hill"
+    phases: true
+    phase_pages: 3
+    when: "1952-08-11"
+    phase_days:
+    - "1952-08-11"
+    - "1952-08-13"
+    - "1952-08-15"
+  - id: capitol-hill-september-1952
+    name: "Capitol Hill: lost and won back"
+    phases: false
+    when: "1952-09-06"
+  - id: finger-ridge-1952
+    name: "Finger Ridge"
+    phases: false
+    when: "1952-09-06"
+  - id: outpost-kelly-1952
+    name: "Outpost Kelly"
+    phases: false
+    when: "1952-09-17"
+  - id: old-baldy-september-1952
+    name: "Old Baldy: September"
+    phases: false
+    when: "1952-09-18"

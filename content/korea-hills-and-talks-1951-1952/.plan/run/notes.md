@@ -1,0 +1,9 @@
+# Notes of the run
+
+- outline: `story/articles.py` reports an opening of 60 characters or fewer as "(no opening)"; a short Chinese article failed two rounds and was replaced.
+- outline: `story.tools.articles` gives map code as the opening of an article that starts with a map block (Korean article on Heartbreak Ridge); passed on its title and its point.
+- outline: `find_articles.md` says to run `fetch-articles` at once after the list changes; it fetches only after a `check_tasks`.
+- outline: `find-references` waits for the review of the articles, and its task file does not say so.
+- outline: a change of the article list while the source reviewer answers undoes the review, and nothing warns of it.
+- outline: `write_source_map.md` does not say that the "Battles:" list must start right under its heading.
+- outline: `settle_brief.md` does not say which ruling fits a day that stays while another day goes under "could not be confirmed".

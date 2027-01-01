@@ -1,0 +1,101 @@
+# text.yaml of section 040: the writer, the fact checker, the reviewer and the image finder read it. The three phase
+# pages of the Second Marne take their accounts from the battle plan, battles/second-marne-1918.yaml.
+section:
+  years: "4 July – 6 August 1918"
+  opens: >-
+    Early July 1918. The supreme command's attacks of the spring have won three salients: on the Somme towards
+    Amiens, on the Lys, and from the Aisne to the Marne at Château-Thierry, which Gneisenau widened on the Matz in
+    June. East of Amiens the Australians face the Germans before Villers-Bretonneux; on the Marne the Americans have
+    taken Belleau Wood and Vaux. Foch, still a General, commands the allied armies. The reader has been told of
+    storm troops and the creeping barrage, of the Aisne and of the Americans' first fights.
+  introduces: [Le Hamel, Vaire Wood, Hamel Wood, Pear Trench, Ville-sur-Ancre, Fouilloy, Hamelet, Anthony Courage, the American 33rd Division, the 131st and 132nd Infantry Regiments, the British 5th Tank Brigade, the Mark V tank, Henri Gouraud, the French Fourth Army, Karl von Einem, the German Third Army, Max von Boehn, the German Seventh Army, the French Sixth Army, Dormans, the Argonne, the American 42nd Division, Hagen, Flanders, Rudolf Binding]
+  hands_on: >-
+    By 6 August the salient of the Aisne is gone: the front runs straight along the Vesle from Soissons to Reims and
+    along the Aisne west of Soissons, about 45 km shorter by Foch's count. The supreme command has lost the
+    initiative and given up the attack in Flanders. Foch was made Marshal of France on 5 August, the day the only
+    source read gives (the CMH pamphlet), and is "Marshal" from the next section on. Hamel has shown the allied way
+    of attacking with guns, tanks, aircraft and infantry to one plan; east of Amiens the British, Australians,
+    Canadians and French are about to use it on a far larger scale on 8 August.
+  left_out:
+    - { event: "The American attack on Vaux of 1 July", why: "it falls before the section's first day; the zone of 4 July shows Vaux lost, and section 030 tells the Americans in the line (040.53)." }
+    - { event: "The Australians' and Americans' fight for each strong point at Hamel, platoon by platoon", why: "a card alone holds the battle: the page tells the plan, the result and the counter-attack, not the course street by street." }
+    - { event: "Spanish flu among the men of the German Ninth Army on 18 July (040.44)", why: "rules.md and the ruling 040-influenza keep influenza in the German army out of the story; the only source is the army group's war diary through one Wikipedia article, and the careful side is to leave it out." }
+    - { event: "The German 1st Army east of Reims under Mudra, 23 and 17 divisions, the British XXII Corps and 85,000 Americans as reinforcements, some 350 tanks, the German hours of 08:30 and noon, the line of 22 July to Marfaux, the 8 km of 1 August and the Italian loss of 9,334", why: "the research found no counted source for any of them (not_found of 040)." }
+    - { event: "The allied losses of the Second Marne", why: "only infoboxes give them, with no footnote that counts (040.52)." }
+pages:
+  hamel:
+    account: >-
+      Monash, a month in command of the Australian Corps, plans a set-piece attack on the spur of Hamel,
+      about 3 km north-east of Villers-Bretonneux, whose heights look over the allied rear and which mattered for
+      Amiens, 17 km away in one source and about 20 in another. His first plan was turned down by his subordinates,
+      and a recent study holds that Brigadier General Anthony Courage of the 5th Tank Brigade did most of the first
+      planning: the text does not credit the plan to Monash alone. The 4th, 6th and 11th Australian Brigades attack,
+      with companies of the American 131st and 132nd Infantry, a platoon to each Australian company: the first time
+      American soldiers fought under a foreign command. Pershing withdrew six of the ten companies promised on
+      3 July, and four went in. The British 5th Tank Brigade gives 60 Mark V tanks, and the guns and aircraft work to
+      one plan: aircraft bomb Hamel to hide the noise of the tanks coming up from Fouilloy and Hamelet, drop
+      ammunition by parachute, and tanks carry supplies forward. At 03:10 on 4 July the barrage opens and the
+      infantry follow it, against the German 13th Division and 43rd Reserve Division of Marwitz's 2nd Army, through
+      Pear Trench, Vaire and Hamel Woods and the village, on a front of about 6 km (6 or 6.5 in two sources) and
+      about 2 km deep. Planned for 90 minutes, it is done in 93. North of the Somme a feint of the 15th Brigade takes
+      the German line east of Ville-sur-Ancre. A German counter-attack at about 22:00 on 5 July breaks into the 44th
+      Battalion's line and is thrown out at 02:00 on the 6th. The allies lose about 1,400 (or about 1,380, 176 of
+      them American); the Germans about 1,600 captured and about 2,000 more. The same methods are used on a far
+      larger scale at Amiens from 8 August, but less than a fortnight later the Germans attack again on the Marne:
+      Hamel ends nothing. Whether it was a first for combined arms is put as the sources allow: the first time under
+      Australian command. The map shows the German front of 4 July and the advance; the advance's line and the order
+      of its stations are a reconstruction.
+    files:
+      - { file: .wikipedia/Battle_of_Hamel.wiki, read: "Background, Prelude, Battle and Aftermath" }
+      - { file: .references/anzacportal.dva.gov.au-wars-and-missions-ww1-where-australians-served-western-front-battle-of-hamel.txt, read: "the whole page, from Role of the Australians to Legacy of the battle" }
+      - { file: .references/awm.gov.au-commemoration-anniversaries-hamel.txt, read: "Historical overview" }
+      - { file: ".wikipedia/Battle_of_Amiens_(1918).wiki", read: "the sentence on Hamel in the Background" }
+    disputes:
+      - { claim: "040.4", how: "the body says a front of about 6 km, and may give 6 km (Anzac Portal) and 6.5 km (Wikipedia, after Richardson)." }
+      - { claim: "040.5", how: "the card gives both strengths, about 7,000 or 8,000 against about 5,600 or 5,000; the body gives no strength or both." }
+      - { claim: "040.8", how: "the body gives no gun figure, or both: 302 heavy and 326 field guns, or 550 guns." }
+      - { claim: "040.10", how: "the body says the first time under Australian command, or claims no first." }
+      - { claim: "040.15", how: "the body and the card give about 1,400, or about 1,380 after the Anzac Portal." }
+    sources:
+      - "\"Battle of Hamel\", Wikipedia, after C. E. W. Bean, Official History of Australia in the War of 1914–1918, vol. VI."
+      - "\"Battle of Hamel\", Anzac Portal, Australian Government Department of Veterans' Affairs."
+      - "\"Battle of Hamel\", Australian War Memorial, Commemoration."
+    images:
+      - { name: monash-1918, shows: a photograph of John Monash in 1918, "on": card hamel-1918 }
+      - { name: hamel-mark-v-tank, shows: "a British Mark V tank of 1918, or Australian and American soldiers at Hamel in July 1918" }
+  the-eve-of-the-marne:
+    account: >-
+      After the Matz the supreme command, Ludendorff at its head, puts off Hagen, its attack on the British in
+      Flanders south of Ypres, set for about 1 August: first the British and French reserves must be drawn away
+      from the north. So it means to strike on both sides of Reims and to widen eastward the salient won on the
+      Aisne in May, which runs from just west of Reims to Noyon and south to Château-Thierry. The army group of the
+      German Crown Prince, with the First, Third and Seventh Armies, has about 48 divisions, about 650,000 men and
+      6,353 guns on a front of 119 km from Château-Thierry almost to the Argonne. East of Reims about 22 divisions
+      are to attack Gouraud's French Fourth Army, some of them of Einem's Third Army where the American 42nd Division
+      stands, in a second-line position about 30 km east of the city. West of Reims Boehn's Seventh Army, with
+      nearly half the guns, is to cross the Marne against Degoutte's French Sixth Army, which holds a rigid line on
+      the river. Pétain moves five divisions east of Château-Thierry on 7 to 9 July and more into Champagne after
+      the 12th. The French know what is coming: air observation warns them, and at 20:00 on 14 July a raid of the
+      French IV Corps brings in 27 prisoners who name the hour, between three and five the next morning. Gouraud
+      has emptied his front line: behind a thin line of outposts and strong points his main line stands several
+      kilometres back, on a reverse slope beyond the reach of the German field guns. The page stops as the guns
+      open: the attack, its course and its end are the phase pages'. The text says once that the battle's days are
+      given differently: a German attack of 15 to 17 July and an allied counter-attack that runs to 6 August, with
+      the fighting at Soissons, 18 to 22 July, one part of it. The map shows the front of 4 July and the four places
+      the plan turns on; the marker in Flanders is a reconstruction.
+    files:
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo106475-pdf-GOVPUB-D114-PURL-gpo106475.txt, read: "Strategic Setting, and Operations to the end of Defending Champagne before 15 July" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "Last German attack (Marneschütz-Reims/Friedenssturm)" }
+      - { file: .wikipedia/Second_Battle_of_the_Marne.wiki, read: "Background, and German attack to the first bombardment" }
+      - { file: .references/army.mil-rticle-208436-national-guardsmen-of-the-rainbow-division-stopped-germans-cold-in-1918-battle.txt, read: "the paragraphs before 15 July" }
+    disputes:
+      - { claim: "040.29", how: "the body says the main line stood several kilometres behind the front: four to five km in the Marne article, three km for the 42nd Division in the CMH pamphlet." }
+      - { claim: "040.35", how: "the body says once that the German attack ran 15 to 17 July and the counter-attack to 6 August, with Soissons 18 to 22 July one part of it." }
+    sources:
+      - "Mark E. McGeorge and Mark Watson, The Marne, 15 July–6 August 1918, U.S. Army Center of Military History (2018)."
+      - "\"German spring offensive\", Wikipedia, after B. H. Liddell Hart and D. T. Zabecki."
+      - "\"Second Battle of the Marne\", Wikipedia, after D. T. Zabecki."
+      - "Richard Goldenberg, \"National Guardsmen of the Rainbow Division stopped Germans cold in 1918 battle\", army.mil (2018)."
+    images:
+      - { name: gouraud-1918, shows: a photograph of Henri Gouraud in the war }
+      - { name: reims-cathedral-1918, shows: the shelled cathedral of Reims in 1918, "on": marker reims-1918-07 }

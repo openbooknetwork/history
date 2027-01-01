@@ -1,0 +1,20 @@
+step: build
+task: read-story (read-story-acf4e7a7), round 4
+status: pass
+changed_files:
+  - .winslow/local/reviews/build-ww1-west-1918-e3694c7f/read-story-acf4e7a7/review-4/
+  - content/ww1-west-1918/.plan/reports/all-reader.yaml
+unresolved: []
+stale: []
+fixed: {texts: 0, maps: 0, battle: 0, images: 0}
+sent_back: {texts: 0, maps: 0, battle: 0, images: 0}
+read_this_round:
+  - "hamel (texts 040): the 'first time under a foreign commander' clause cut; the paragraph still leads cleanly into Pershing holding back six more companies."
+  - "amiens-the-black-day (battle 050): Hindenburg now first named as a person here, with rank and tie to Ludendorff ('his superior'); reads in order."
+  - "albert-and-bapaume (texts 050): the short 'Hindenburg, who heads the general staff' follows on from the page before."
+  - "the-note-to-wilson (texts 070, maps 070): '30 September or 3 October 1918 by different accounts', page date 'October 1918' and the Berlin marker's 'heads the government, October 1918' agree; nothing told early and no step back past the 060 pages."
+  - "Neighbours read too: gneisenau, the-eve-of-the-marne, foch-plan, amiens-the-battle-closes, mont-saint-quentin, st-quentin-canal-beaurevoir, the-argonne-in-october. Captures at phone size, once as each page opens and once in Text view."
+plan_faults:
+  - "shared/battles/lys-1918/battle.yaml, Germany's strength: 'the Sixth Army' and 'the Fourth Army' break the names rule (German armies take figures). It is in no producer's fingerprint, so it is the battle coordinator's to change. Still open."
+  - "second-marne-the-retreat makes Foch Marshal on 5 August; rules.md says 'General' until 6 August. The story auditor should decide this against the sources. Still open."
+  - "names.yaml gives Prince Max 'imperial chancellor from 3 October 1918', while the-note-to-wilson now gives '30 September or 3 October' as the audit set it. names.yaml should match."

@@ -1,0 +1,21 @@
+lnglat: [3.672, 49.436]
+name: "Third Battle of the Aisne"
+date: "27 May – 6 June 1918"
+result: "German advance from the Aisne to the Marne, halted on 6 June"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_the_Aisne
+front: [[3.33, 49.47], [3.52, 49.46], [3.67, 49.45], [3.85, 49.42], [3.98, 49.35], [4.03, 49.29]]
+default_language: en
+families:
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+images: [aisne-1918-retreat]
+sides:
+  - name: "Germany"
+    color: german
+    commanders: ["Erich Ludendorff", "Crown Prince Wilhelm"]
+    strength: "Hart: over 4,000 guns and 17 storm divisions"
+    casualties: "Marix Evans: about 130,000 up to 6 June"
+  - name: "France and Britain"
+    color: french
+    commanders: ["Denis Duchêne", "Alexander Hamilton-Gordon"]
+    casualties: "Marix Evans: about 127,000 up to 6 June. Zabecki: just over 50,000 taken prisoner and over 800 guns lost by 30 May"

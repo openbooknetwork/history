@@ -1,0 +1,153 @@
+the-note-to-wilson:
+  bbox: [0.5, 47.2, 14.5, 54.0]
+  zones: [german-1918-10-05]
+  markers:
+    berlin:
+      name: Berlin
+      what: "Prince Max of Baden made chancellor, 3 October 1918"
+      basis: reconstruction
+      why: "No claim of 070 names the city. The new government rests on the Reichstag (060.36, 070.12), and 080.27 puts the Reichstag building in Berlin."
+    spa-1918-10:
+      name: Spa
+      what: "The supreme command, which demanded the truce, October 1918"
+      basis: reconstruction
+      why: "No claim of 070 names Spa. 070.3 has the government offer the truce Ludendorff insisted on; 060.35 has that demand made at Spa on 29 September, and 080.3 seats the Kaiser and the supreme command at Spa."
+  unmarked:
+    Washington: "Where the note was handed to Wilson (070.3): outside the map's extent, named in the text only."
+
+the-argonne-in-october:
+  bbox: [4.3, 49.0, 5.5, 49.55]
+  zones: [german-1918-10-25]
+  routes:
+    - id: aef-first-army-1918-10
+      family: american
+      stations: [Montfaucon, Côte de Châtillon]
+      passage: "Meuse–Argonne offensive (Wikipedia), \"Second phase (October 4–28, 1918)\""
+      basis: reconstruction
+      why: "The source gives the start, the line of 26-28 September through Montfaucon (060.8, zone german-1918-09-28), and the Côte de Châtillon taken between 14 and 17 October (070.18, 070.19). The path between them is inferred; no source gives the line of each day."
+    - id: french-fourth-front-1918-10
+      family: french
+      stations: [Somme-Py, the Aisne]
+      passage: "Meuse–Argonne offensive (Wikipedia), \"Second phase (October 4–28, 1918)\""
+      basis: reconstruction
+      why: "The French on the Americans' left advanced about twenty miles to the Aisne by the end of October (070.20). The start is the French line round Somme-Py of 26 September (060.10); no source gives the French army or the point on the Aisne, so the route ends on the Aisne where the front of german-1918-10-25 meets it, north-west of the Argonne."
+  markers:
+    cornay:
+      name: Cornay
+      what: "Alvin York takes 132 prisoners, 8 October 1918"
+      basis: sourced
+      why: "070.16: near Cornay."
+      rank: 1
+    cote-de-chatillon:
+      name: Côte de Châtillon
+      what: "Taken by the 42nd Division, 14 to 17 October 1918"
+      basis: sourced
+      why: "070.19. The height by Landres-et-Saint-Georges (names.yaml)."
+      rank: 2
+    argonne-forest-1918-10:
+      name: Argonne Forest
+      what: "Cleared of the Germans by the end of October 1918"
+      basis: sourced
+      why: "070.20. The icon stands in the middle of the forest, between Apremont and Grandpré; the forest is no point, and its place is the cartographer's."
+  unmarked:
+    the Meuse: "The east edge of the attack, a river the text names."
+    the Aisne: "The French reach it (070.20); drawn as the end of the French route, not marked."
+    Montfaucon: "The start of the American route; the battle of 14-17 October takes its name, and 060 marks the town."
+    Kriemhilde line: "A line of defences no source draws; named in the text, not marked."
+
+cambrai:
+  bbox: [2.95, 49.9, 3.7, 50.35]
+  zones: [german-1918-10-10]
+  routes:
+    - id: canadians-cambrai-1918-10
+      family: canadian
+      stations: [Bourlon Wood, Cambrai, Naves]
+      passage: "Battle of Cambrai (1918) (Wikipedia), \"Battle\"; Battle of the Selle (Wikipedia), \"Prelude\""
+      basis: reconstruction
+      why: "The Canadians come from the Canal du Nord and Bourlon Wood (060), enter Cambrai on 8-9 October and press north (070.23); the allies then free Naves and Thun-Saint-Martin (070.26). The Cambrai article puts the 2nd Canadian Division into the town in a paragraph with no footnote; the path is inferred."
+    - id: fourth-army-le-cateau-1918-10
+      family: british
+      stations: [Montbrehain, Le Cateau]
+      passage: "Battle of the Selle (Wikipedia), \"Prelude\""
+      basis: reconstruction
+      why: "By 11 October the Fourth Army had closed on the Germans near Le Cateau (070.26). The start is Montbrehain, its last gain of the St Quentin Canal battle (060.49); the path between them is inferred."
+  markers:
+    cambrai-1918-10:
+      name: Cambrai
+      what: "Entered by the Canadians, 8 to 10 October 1918"
+      basis: sourced
+      why: "070.23. The marker waits under the card's crossed swords."
+      rank: 1
+    naves:
+      name: Naves
+      what: "Freed after Cambrai, October 1918"
+      basis: sourced
+      why: "070.26."
+      rank: 2
+    thun-saint-martin:
+      name: Thun-Saint-Martin
+      what: "Freed after Cambrai, October 1918"
+      basis: sourced
+      why: "070.26."
+      rank: 2
+  unmarked:
+    Le Cateau: "Where the Fourth Army closes by 11 October; the end of its route here, and marked on the-selle."
+    the Selle: "The river the Germans fall back behind, named in the text and marked on the-selle."
+    Canal du Nord: "Where the Canadians came from; 060 tells it."
+
+the-selle:
+  bbox: [3.15, 49.95, 3.85, 50.45]
+  zones: [german-1918-10-25]
+  routes:
+    - id: fourth-army-selle-1918-10
+      family: british
+      stations: [Le Cateau, Sambre-Oise canal]
+      passage: "Battle of the Selle (Wikipedia), \"Battle\""
+      basis: reconstruction
+      why: "The Fourth Army crosses the Selle at Le Cateau on 17 October and by the 19th has advanced over 5 miles, driving the Germans back towards the Sambre-Oise canal (070.28, 070.29); how far towards the canal it reached by the 25th no source gives, so the route stops short of the canal."
+    - id: ii-corps-selle-1918-10
+      family: american
+      stations: [the Selle south of Le Cateau, the Le Cateau-Wassigny railway]
+      passage: "Battle of the Selle (Wikipedia), \"Battle\""
+      basis: reconstruction
+      why: "The 27th and 30th Divisions waded the Selle on a front south of Le Cateau, the 27th to the north and the 30th to the south, and the fighting was fiercest along the Le Cateau-Wassigny railway (070.28). The depth of their advance is not given."
+    - id: canadians-denain-1918-10
+      family: canadian
+      stations: [the Sensée canal, Denain, Valenciennes]
+      passage: "Battle of the Selle (Wikipedia), \"Battle\"; Veterans Affairs Canada, \"Canada's Hundred Days\""
+      basis: reconstruction
+      why: "The Canadians cross the Sensée canal on the 18th, take Denain on the 19th (070.29) and sweep round Valenciennes to the north on the 20th (070.30). The path is inferred from those places; the route ends north of Valenciennes, which is not taken until November."
+  markers:
+    le-cateau:
+      name: Le Cateau
+      what: "Taken by the Fourth Army, 17 October 1918"
+      basis: sourced
+      why: "070.28. The card stands on the Selle by the town and leads; the town waits under it."
+      rank: 1
+    selle-river:
+      name: Selle
+      what: "Crossed by night on planks, 17 October 1918"
+      basis: sourced
+      why: "070.28. Placed on the river south of Le Cateau, where the Americans waded it."
+      rank: 1
+    denain:
+      name: Denain
+      what: "Taken by the Canadians, 19 October 1918"
+      basis: sourced
+      why: "070.29."
+      rank: 2
+    valenciennes:
+      name: Valenciennes
+      what: "The Canadians sweep round it, 20 October 1918"
+      basis: sourced
+      why: "070.30."
+      rank: 2
+    sambre-oise-canal:
+      name: Sambre-Oise Canal
+      what: "Haig's next goal, 5 miles east of the Selle"
+      basis: sourced
+      why: "070.31. Placed on the canal due east of Le Cateau, about 5 miles (8 km) from the Selle as the source gives."
+      rank: 1
+  unmarked:
+    Metz-Bruges railway: "The lateral line the Germans are pressed towards (070.31): far outside the frame, named in the text."
+    the Sensée canal: "The start of the Canadian route."

@@ -1,0 +1,163 @@
+section:
+  years: "9 April – June 1918"
+  opens: >-
+    "Michael" is over: on 5 April Ludendorff ended it with the Germans at their furthest point before Amiens, in a
+    salient won from the British Fifth and Third Armies, and Villers-Bretonneux and Amiens still allied. General Foch
+    has co-ordinated the allied armies since Doullens on 26 March, and at Beauvais on 3 April his powers were widened,
+    with Bliss giving the United States' assent. The reader has been told of the supreme command (OHL), the storm
+    troops and the creeping barrage, the code name "Michael", and why the Germans attack before the Americans arrive in
+    strength.
+  introduces: [Ferdinand von Quast, Friedrich Sixt von Armin, Henry Horne, Denis Duchêne, Alexander Hamilton-Gordon,
+    Jean Degoutte, James Harbord, Omar Bundy, Maurice Shearer, Charles Mangin, the Portuguese Expeditionary Corps,
+    the Portuguese 2nd Division, the Belgian Army, the American 1st, 2nd and 3rd Divisions, the Marine brigade,
+    Georgette, Blücher-Yorck, Gneisenau, Hagen, the Lys, Armentières, Festubert, Estaires, Hazebrouck, Calais,
+    Dunkirk, Boulogne, Béthune, Mesen, Merville, Hinges Ridge, Nieppe Forest, Bailleul, Passendale, the Yser canal,
+    Merkem, Kippe, Houthulst Forest, Kemmelberg, Scherpenberg, Chemin des Dames, the Aisne, the Vesle, Soissons, Reims,
+    the Marne, Cantigny, Château-Thierry, Vaux, Lucy-le-Bocage, Triangle Farm, Hill 142, Bouresches, Belleau Wood,
+    the Paris-Metz highway, the Matz, Compiègne]
+  hands_on: >-
+    At the end of June the Germans hold three salients, towards Amiens, on the Lys before Hazebrouck, and from the
+    Aisne to the Marne at Château-Thierry and widened along the Matz; they have taken neither Amiens, Hazebrouck nor
+    the Channel ports, and Paris is not reached. Belleau Wood and Cantigny are American. The German army has lost its
+    best-trained men and cannot replace its losses, its line is longer than in March, and its lead in the west has all
+    but gone, while 250,000 to 300,000 Americans arrive each month. Foch is Commander-in-Chief of the Allied Armies.
+    Left open: where Ludendorff strikes next, whether at Reims and the Marne or in Flanders, as "Hagen" was meant to.
+  left_out:
+    - { event: "gas and fog on the morning of 9 April on the Lys, which the brief gives", why: "no source read gives either (the not_found of the claims); the phase page tells the bombardment from 7 April to dawn on 9 April instead." }
+    - { event: "the day Bailleul fell", why: "no source read gives it; the phase page gives the fighting for it as 13 to 15 April (030.16)." }
+    - { event: "the day Bouresches was taken", why: "no source read gives it; the page names Bouresches only in the German line of 2 June (030.37)." }
+    - { event: "the frenzy in Paris in early June and the government's plans to leave for Bordeaux", why: "in German_spring_offensive.wiki (Hart) but in no claim of the section; the page keeps to the battle." }
+    - { event: "the American defence of Seicheprey on 20 April", why: "in German_spring_offensive.wiki but in no claim of the section, and outside the brief's lines." }
+pages:
+  georgette:
+    account: >-
+      Michael has ended on 5 April with the Germans at their furthest point before Amiens (030.6), and it has drawn the
+      British reserves south, leaving the rail route through Hazebrouck and the approaches to the Channel ports exposed
+      (030.5; the source marks that sentence "citation needed", so the text says it plainly as the plan's reading of
+      the map, or with "it seemed"). The supreme command now plans "Georgette": to break the British First Army, push
+      the Second Army aside to the north and drive west to the Channel, cutting the British off from Calais, Dunkirk
+      and Boulogne, the ports through which they are supplied (030.1). The attack zone runs about 40 km from east of
+      Ypres to east of Béthune, with the Lys crossing the front near Armentières; the Belgian Army holds the far north,
+      Plumer's Second Army the north and centre, Horne's First Army the south (030.2). Horne's army is weak: worn
+      divisions sent to a quiet sector, among them the Portuguese, short of almost half their officers, low in morale
+      and due to be relieved on the very day of the attack; the Portuguese 1st Division has gone to the rear on 6 April
+      and left the 2nd alone (030.4). Against them stand Quast's 6th Army in the south and Sixt von Armin's 4th Army in
+      the north, both with many storm troops (030.3). Behind the front lies Hazebrouck, the supply centre (030.5). On
+      the allied side, Foch's powers were widened at Beauvais on 3 April, and on 14 April he writes that they are
+      enough to lead the allied war and asks for the title of Commander-in-Chief of the Allied Armies, which both
+      governments grant (030.7): that sentence may close the page, as what is to come. The page stops where the
+      bombardment of the evening of 7 April starts: what the attack won, how it ended on 29 April and what it cost
+      (030.8, 030.9) are the phase pages' and the card's. The map shows the land held after Michael and the places the
+      attack turns on, with no route: the phase pages draw the fighting.
+    files:
+      - { file: .wikipedia/Battle_of_the_Lys_(1918).wiki, read: "Background, Strategic developments; Prelude, Tactical developments and German plan of attack" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "Georgette, first two paragraphs" }
+      - { file: .wikipedia/Operation_Michael.wiki, read: "Battle of the Ancre, 5 April, and Aftermath, Analysis" }
+      - { file: .wikipedia/Doullens_Conference.wiki, read: "Beauvais Conference" }
+    disputes:
+      - { claim: "030.9", how: "not told on this page, which stops before the fighting; the card of lys-1918 and the last phase page give the three counts with their authors: the British official historians, Marix Evans and Zabecki." }
+    sources:
+      - "Wikipedia, \"Battle of the Lys (1918)\", after J. E. Edmonds, Military Operations France and Belgium 1918, vol. II (1937)."
+      - "Wikipedia, \"German spring offensive\"."
+      - "Wikipedia, \"Operation Michael\"."
+      - "Wikipedia, \"Doullens Conference\"."
+    images:
+      - { name: portuguese-corps-flanders-1918, shows: "soldiers of the Portuguese Expeditionary Corps in the trenches of Flanders, 1918" }
+      - { name: hazebrouck-1918, shows: "Hazebrouck or its railway station in 1918", "on": marker hazebrouck }
+  blucher-yorck:
+    account: >-
+      "Blücher-Yorck", planned chiefly by Ludendorff, is a large diversion: an attack on the French to draw allied
+      forces from Flanders, so that the next German blow there, "Hagen", can go in more easily (030.23). The
+      Chemin des Dames is held by General Duchêne's French Sixth Army and by four worn British divisions of
+      Hamilton-Gordon's IX Corps, sent there to rest after Michael; the German attack is made by part of the army group
+      under the German Crown Prince (Crown Prince Wilhelm) in name (030.24). Duchêne, unwilling to give up the ridge won
+      at such cost the year before, has built no defence in depth and has massed the troops in the front trenches
+      against the instructions of Pétain, the French commander-in-chief: huddled together they are easy targets, and
+      there are no local reserves to hold the Germans once the front breaks (030.25, 030.49). On the morning of 27 May
+      over 4,000 guns open on the front lines, then gas, then 17 storm divisions attack (030.26). They go through a
+      40 km gap between Reims and Soissons, reach the Aisne in under six hours, break eight allied divisions and stand
+      on the Vesle by nightfall, 15 km further on (030.27). By 30 May they have taken just over 50,000 prisoners and over
+      800 guns, and Ludendorff turns the diversion into a drive by his 7th Army, which was never its aim (030.28). The
+      Germans reach the Marne and come within about 56 km of Paris on 3 June, as Zabecki has it; Veterans Affairs Canada
+      says the spring offensives came within 70 km of Paris (030.29). Short of reserves and supplies, with heavy losses
+      and tired troops, they are halted on the Marne on 6 June (030.30). The losses to 6 June, which the card gives,
+      fell again on the assault divisions the Germans could least replace (030.31). The map shows the salient to the
+      Marne in outline, and the advance of 27 May from the ridge across the Aisne to the Vesle; both are
+      reconstructions, as is the card's front line along the Chemin des Dames, drawn from the ridge and the two ends of
+      the break at Soissons and Reims. No German army or corps line after 27 May is drawn.
+    files:
+      - { file: .wikipedia/Third_Battle_of_the_Aisne.wiki, read: "Background, Battle and Aftermath" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "Blücher–Yorck" }
+      - { file: .references/veterans.gc.ca-en-remembrance-military-history-first-world-war-last-hundred-days.txt, read: "the paragraph on the German spring offensives" }
+    disputes:
+      - { claim: "030.29", how: "the body gives both: within about 56 km of Paris on 3 June after Zabecki, and within 70 km in Veterans Affairs Canada, which gives it for the spring offensives as a whole. Never 90 km." }
+    sources:
+      - "Wikipedia, \"Third Battle of the Aisne\", after D. T. Zabecki, The German 1918 Offensives (2006), and P. Hart, 1918: A Very British Victory (2008)."
+      - "Wikipedia, \"German spring offensive\"."
+      - "Veterans Affairs Canada, \"The Last Hundred Days\"."
+    images:
+      - { name: aisne-1918-retreat, shows: "French and British troops falling back across the Marne country, late May 1918", "on": card aisne-1918 }
+      - { name: chemin-des-dames-ridge, shows: "the Chemin des Dames ridge above the Aisne valley", "on": marker chemin-des-dames }
+  the-americans-in-the-line:
+    account: >-
+      On 28 May, the day after the Aisne broke, the American 1st Division makes the first American attack of the war, at
+      Cantigny (030.32). At 06:45, after an hour of artillery, the 28th Infantry Regiment with attached companies,
+      3,564 men, goes in behind a rolling barrage, with French aircraft, 368 heavy guns, tanks and flamethrowers in
+      support, takes the village from units of the German 18th Army in 30 minutes and goes on about half a kilometre
+      (030.33). German counter-attacks that day and over the next two days are all beaten off (030.34); the card gives
+      the losses (030.35). On the Marne, on 31 May, the 3rd Division holds the main bridge at Château-Thierry as the
+      French 10th Colonial Division comes back over it, and its 7th Machine Gun Battalion covers them (030.36). On 1 June
+      the Germans enter the town from the north and drive the French to the bridge, which they hold under American
+      machine-gun fire and then blow; on 2 June a German attempt on the remaining bridge fails (030.50). West of the town
+      Vaux falls and the Germans move into Belleau Wood. The 2nd Division, with its brigade of Marines, under Degoutte's
+      French XXI Corps, comes up the Paris-Metz highway and by the night of 2 June holds a line from Triangle Farm to
+      Lucy-le-Bocage and Hill 142, facing a German line from Vaux by Bouresches to Belleau; on 3 June Marine rifle fire
+      breaks a German attack through the wheat (030.37). Harbord, at the head of the Marine brigade, orders it to hold
+      where it stands; Bundy, commanding the division, takes over the American sector on 4 June; Degoutte orders the
+      wood taken (030.41). On 6 June at 03:45 the Marines attack Hill 142 beside the French 167th Division and hold it
+      by afternoon; at 17:00 two Marine battalions go into the wood through machine-gun fire and win a foothold, for
+      31 officers and 1,056 men, the heaviest day in the history of the Marine Corps to that time (030.38). Then the
+      fight is deadlocked: the Marines attack the wood six times against parts of five German divisions, relieved for a
+      time by the army's 7th Infantry from 15 June, until on 26 June the 3rd Battalion, 5th Marines, clears it and Major
+      Shearer reports "Woods now U.S. Marine Corps entirely" (030.39). The card gives the losses of the three weeks
+      (030.40). The map shows the salient to the Marne; the 2nd Division's way up the highway to its line and the Marines'
+      attack of 6 June into the wood are reconstructions, drawn from the places the source names.
+    files:
+      - { file: .wikipedia/Battle_of_Cantigny.wiki, read: "Capture of Cantigny; Defense against German counterattacks" }
+      - { file: .wikipedia/Battle_of_Château-Thierry_(1918).wiki, read: "Background and Prelude" }
+      - { file: .wikipedia/Battle_of_Belleau_Wood.wiki, read: "Background; Battle, from German advance halted at Belleau Wood to Fighting in Belleau Wood; Aftermath, first paragraphs" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "Blücher–Yorck, first paragraph" }
+    sources:
+      - "Wikipedia, \"Battle of Cantigny\"."
+      - "Wikipedia, \"Battle of Château-Thierry (1918)\", after D. Bonk, Château Thierry and Belleau Wood 1918 (2007)."
+      - "Wikipedia, \"Battle of Belleau Wood\", after J. R. Moskin, The U.S. Marine Corps Story, and R. W. Stewart, ed., American Military History, vol. II (2005)."
+    images:
+      - { name: cantigny-1918, shows: "American soldiers of the 1st Division at Cantigny, May 1918", "on": card cantigny-1918 }
+      - { name: belleau-wood-1918, shows: "American infantry or Marines of the 2nd Division at Belleau Wood, June 1918", "on": card belleau-wood-1918 }
+      - { name: chateau-thierry-bridge, shows: "the Marne bridge at Château-Thierry, 1918", "on": marker chateau-thierry }
+  gneisenau:
+    account: >-
+      Ludendorff meant the Aisne as a prelude to "Hagen", a decisive blow on the British in Flanders, but he has fed
+      reserves from Flanders into a merely tactical success, while Foch and Haig did not overcommit theirs (030.42; the
+      source gives Hart for it). With "Gneisenau" he seeks to widen the salient westward, draw still more allied
+      reserves south and link with the salient at Amiens (030.42). Warned by German prisoners, the French meet the
+      bombardment of 9 June with a defence in depth; even so 21 German divisions, on a front of about 23 miles, advance
+      about 9 miles along the Matz. On 11 June, at Compiègne, Mangin strikes back with four divisions and 150 tanks and
+      no bombardment, takes the Germans by surprise and halts them; "Gneisenau" is called off the next day (030.43). The
+      card gives the losses (030.51). Then the balance at the end of June. In six months the German army has fallen from
+      5.1 million fighting men to 4.2 million (030.44). The supreme command reckons it needs 200,000 men a month to make
+      good its losses, and has 70,000 to 80,000 returning convalescents a month and 300,000 recruits of the next class
+      of eighteen-year-olds (030.46). It has lost most of its best-trained men, the storm troops who led each attack, and
+      its gains are salients that greatly lengthen the line it must hold (030.47). By July its lead in the west is down
+      to 207 divisions against 203 allied, a lead the Americans will reverse (030.45): by summer 250,000 to 300,000
+      Americans arrive in France each month (030.48). The map shows the salient widened along the Matz, a
+      reconstruction from the river and the two figures; no route is drawn, since the source gives no line beyond its
+      one paragraph, as rules.md says.
+    files:
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "Gneisenau; Aftermath, Analysis" }
+      - { file: .wikipedia/Western_Front_(World_War_I).wiki, read: "the paragraphs on 1918 and the American arrival" }
+    sources:
+      - "Wikipedia, \"German spring offensive\", after P. Hart, 1918: A Very British Victory (2008), J. E. Edmonds, Military Operations France and Belgium 1918, vol. III (1939), and H. Herwig, The First World War (2014)."
+      - "Wikipedia, \"Western Front (World War I)\", after H. W. Baldwin, World War I (1962)."
+    images:
+      - { name: french-tanks-june-1918, shows: "French tanks of 1918 going forward, as Mangin's were on 11 June", "on": card matz-1918 }

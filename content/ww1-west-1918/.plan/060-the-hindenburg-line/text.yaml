@@ -1,0 +1,172 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "26 September – 5 October 1918"
+  opens: >-
+    The Germans stand behind the Hindenburg Line, from the Scarpe by the Canal du Nord and the St Quentin Canal to
+    St Quentin, and on to the Vesle; the Americans have cut off the Saint-Mihiel salient on 12 and 13 September.
+    The reader has followed the Hundred Days from Amiens on 8 August to the Drocourt-Quéant line and Saint-Mihiel,
+    and knows Foch as Marshal, Haig, Pershing, Rawlinson, Monash, Currie, Hindenburg and Ludendorff. Bulgaria's
+    front, broken on 15 September, is news the German command has; the story has not told it.
+  introduces:
+    - Henri Berthelot
+    - George C. Marshall
+    - Max von Gallwitz
+    - Albert I
+    - Jean Degoutte
+    - Walter Braithwaite
+    - Gerald Boyd
+    - George W. Read
+    - Adolph von Carlowitz
+    - Georg von Hertling
+    - Paul von Hintze
+    - Wilhelm Heye
+    - Bulgaria
+    - Montfaucon
+    - Somme-Py
+    - the Argonne
+    - the Canal du Nord
+    - Sains-lès-Marquion
+    - Bourlon Wood
+    - Passchendaele
+    - Houthulst Forest
+    - Bellicourt
+    - Bellenglise
+    - Riqueval
+    - the Beaurevoir Line
+    - the Le Catelet-Nauroy Line
+    - Spa
+  hands_on: >-
+    By 5 October the whole depth of the Hindenburg Line is passed on about 30 km south of Cambrai, the defences round
+    Cambrai are overrun but the town is still German, the Flanders advance has stopped east of Moorslede and on the
+    Lys at Comines, and the Americans start again between the Meuse and the Argonne on 4 October after a halt. The
+    Australian Corps has left the line for good. At Spa the supreme command has demanded an armistice and agreed to a
+    government resting on the Reichstag; Hertling has offered his resignation, and who follows him, and the note to
+    Wilson, are the next section's.
+  left_out:
+    - { event: "Prince Max of Baden follows Hertling as chancellor (060.39)", why: "070 opens with it, on 3 October; this section says only that Hertling offered his resignation on 29 September, and gives no day for Max, which the sources give three ways." }
+    - { event: "Cambrai falls on 9 October (060.20)", why: "After the section's last day; 070's page on Cambrai tells it." }
+    - { event: "Liggett takes the First Army from Pershing on 16 October (060.4)", why: "070 tells the change of command in October." }
+    - { event: "The Meuse-Argonne's second and third phases (060.12 for the totals)", why: "070 and 080 tell its state at their own dates; the card gives the totals of the 47 days." }
+    - { event: "The strength and the losses of the Canal du Nord in its infobox: 13 divisions, 30,000 casualties, 36,500 prisoners and 380 guns (060.56, 060.57)", why: "The infobox cites no source for them, and a Wikipedia line with no footnote is no source; the card and the page give the figures of Veterans Affairs Canada, the Canadian War Museum and the article instead." }
+    - { event: "Ludendorff tells Hindenburg on the evening of 28 September that Germany must ask for an armistice", why: "In the brief, but no source read gives it (not_found of 060); the page tells the reforms proposed from the 28th and the demand of the 29th." }
+    - { event: "The Americans take over the French line 'in days'; Exermont in the first phase", why: "In the brief, but no source read gives them (not_found of 060); the page tells the move from Saint-Mihiel without its days." }
+pages:
+  meuse-argonne:
+    account: >-
+      Open with Foch's plan (060.1): attacks at four points of the German line on four days, from Verdun to the sea,
+      so that the Germans cannot gather their reserves against one; this page is the first. The Americans come from
+      Saint-Mihiel, where Pershing halted on 13 September so that units could go to the new front, Marshall managing
+      the move (060.6): give no number of days, no source gives one. The forces (060.4, 060.5, 060.7): the US First
+      Army of 15 divisions under Pershing, its divisions twice the size of others, with guns, tanks and aircraft
+      mostly French; beside it 31 French divisions, Gouraud's Fourth Army and Berthelot's Fifth; against them the
+      German Fifth Army of Group Gallwitz under Marwitz, its divisions at half strength or less. 26 September: the
+      barrage from 02:30, the infantry and tanks at 05:30 (060.3); most first objectives met, but Montfaucon not
+      taken (060.8). 27 September: little gained, but the 79th Division takes Montfaucon and the 35th Charpentry
+      (060.9); then six German divisions come up and the 35th, out of food and ammunition, is broken. The French beside
+      them go about 15 km round Somme-Py, faster over more open ground (060.10). Supplies fail; Pershing halts
+      on 1 October, which nearly costs him his command, and the attack starts again on the 4th (060.11), where 070
+      takes it up. The totals of the 47 days stand on the card; the text may give them once as the offensive's
+      whole cost (060.12). The two American routes and the French one are reconstructions between sourced ends.
+    files:
+      - { file: .wikipedia/Meuse–Argonne_offensive.wiki, read: "Prelude; Opposing forces; First phase (September 26 – October 4, 1918)" }
+      - { file: .wikipedia/Battle_of_Saint-Mihiel.wiki, read: "Battle; Aftermath" }
+      - { file: .wikipedia/Hundred_Days_Offensive.wiki, read: "Battles of the Hindenburg Line" }
+      - { file: .wikipedia/Battle_of_the_Canal_du_Nord.wiki, read: "Background (Foch's plan of four attacks)" }
+    disputes:
+      - { claim: "060.2", how: "The body gives 26 September, as four articles do; the one account that has the attack open on 28 September (the armistice article) is against all the others and is not followed." }
+    sources:
+      - "Wikipedia: Meuse–Argonne offensive"
+      - "Wikipedia: Battle of Saint-Mihiel"
+      - "Wikipedia: Hundred Days Offensive"
+    images:
+      - { name: meuse-argonne-1918-americans, shows: "American infantry or tanks between the Meuse and the Argonne, late September 1918", "on": card meuse-argonne-1918 }
+      - { name: montfaucon-ruins-1918, shows: "The ruins of Montfaucon-d'Argonne on its hill, 1918", "on": marker montfaucon }
+  canal-du-nord:
+    account: >-
+      The second of the four attacks (060.1). The British First Army under Horne and Third Army under Byng attack
+      along their boundary towards Cambrai, the Canadian Corps leading the First Army (060.13). The ground (060.14,
+      060.16): the canal unfinished, the ground north of Sains-lès-Marquion flooded, a dry stretch of about 2.5 km to
+      Mœuvres, still a ditch some 40 yards wide with steep banks; behind it the Canal du Nord Line, the Marquion Line
+      a mile on and the Marcoing Line before Cambrai. Currie's plan (060.17): cross on the narrow front, then fan out
+      to Marquion, Bourlon and Bourlon Wood; Horne thought it too risky, and Haig did not overrule Currie; XXII Corps
+      feints to the north. At 05:20 four battalions, about 2,100 men, attack in the dark and surprise the 1st Guards
+      Reserve and 3rd Naval Divisions; three Canadian divisions and a British division pass through (060.15, 060.18).
+      Bourlon Wood, the high ground of the German guns, falls and the day's objectives are reached, nearly 8 km on
+      (060.19, 060.20); the Germans bring up six more divisions and the advance slows, but by 1 October Currie's
+      objectives are taken and the defences round Cambrai overrun. Cambrai itself is 070's. Losses as the card gives
+      them (060.22). The Canadian route fans through sourced places and is a reconstruction between them.
+    files:
+      - { file: .wikipedia/Battle_of_the_Canal_du_Nord.wiki, read: "Background; Tactical plan and preparations; Battle; Aftermath" }
+      - { file: .references/veterans.gc.ca-en-remembrance-military-history-first-world-war-last-hundred-days.txt, read: "the Canal du Nord" }
+      - { file: .references/warmuseum.ca-firstworldwar-history-battles-and-fighting-land-battles-arras-and-canal-du-nord-1918.txt }
+    disputes:
+      - { claim: "060.21", how: "If the bombardment is named at all, say Veterans Affairs Canada calls it the heaviest single day's bombardment of the war; do not call it the heaviest without the source, since another article gives that place to the bombardment before 29 September." }
+      - { claim: "060.51", how: "Do not call the crossing a break of the Hindenburg Line or the first break: say the canal and the defences round Cambrai were overrun. Which attack first broke the line is told three ways." }
+      - { claim: "060.15", how: "The width of the front as about 2.5 km: 2,700 yards in one account, 2,500 metres in the other." }
+    sources:
+      - "Wikipedia: Battle of the Canal du Nord"
+      - "Veterans Affairs Canada: The Last Hundred Days"
+      - "Canadian War Museum: Arras and the Canal du Nord, 1918"
+    images:
+      - { name: canal-du-nord-dry-bed, shows: "The dry bed of the Canal du Nord crossed by the Canadians, 1918", "on": card canal-du-nord-1918 }
+      - { name: bourlon-wood-1918, shows: "Bourlon Wood, or Canadian troops near it, late September 1918", "on": marker bourlon-wood }
+  flanders:
+    account: >-
+      The third of the four attacks (060.1). At 05:30 on 28 September, after three hours of guns, the Flanders Army
+      Group under King Albert attacks from Ypres: 12 Belgian divisions, 10 of Plumer's British Second Army and 6 of
+      the French Sixth Army, with the French General Degoutte as chief of staff (060.23); the British south of the
+      Ypres-Zonnebeke road, the Belgians north of it to Diksmuide (060.24). Against them Sixt von Armin's Fourth Army
+      of Crown Prince Rupprecht's army group, with fewer than five divisions (060.25). In a day the allies go up to
+      about 6 miles and win back most of the ground west of Passchendaele, given up in the
+      spring of 1918 (060.26): the Belgians take Zonnebeke, Poelcappelle and Houthulst Forest, the British Zandvoorde
+      and Becelaere, and in the south Messines. By the 30th they hold all the high ground round Ypres, the ground
+      turning to mud; by 1 October the Lys is reached at Comines and the Belgians are east of Moorslede (060.27). On
+      2 October German reserves arrive and the advance outruns its supplies: 15,000 rations are dropped by parachute
+      from 80 aircraft (060.27, 060.11). Losses and prisoners as the card gives them (060.28). The three routes are
+      reconstructions through the villages the article names for each day.
+    files:
+      - { file: .wikipedia/Fifth_Battle_of_Ypres.wiki, read: "Background; Battle; Aftermath; Order of battle" }
+      - { file: .wikipedia/Hundred_Days_Offensive.wiki, read: "Battles of the Hindenburg Line" }
+    sources:
+      - "Wikipedia: Fifth Battle of Ypres"
+      - "Wikipedia: Hundred Days Offensive"
+    images:
+      - { name: passchendaele-ground-1918, shows: "The shell-torn ground of Passchendaele or the Ypres salient, 1918", "on": card flanders-1918 }
+      - { name: king-albert-1918, shows: "King Albert I of the Belgians in uniform, about 1918" }
+  st-quentin-canal:
+    account: >-
+      The last of the four attacks (060.1), and the page leads into it and stops where the fighting of the 29th
+      starts. Rawlinson's Fourth Army, British, Australian and American, faces the main Hindenburg Line on about
+      19 km, with the French First Army to the south (060.29). The defences (060.30): north of Bellicourt the canal
+      runs underground for about 5.5 km through the tunnel, the one place tanks can cross, with the trenches west of
+      it; south of it the canal runs in a cutting over 15 m deep near Riqueval, the trenches on the German side;
+      behind, the Le Catelet-Nauroy Line and the Beaurevoir Line. The plan (060.31): Monash's Australian Corps with
+      the American II Corps under Read, the US 27th and 30th Divisions to break in over the tunnel and the Australian
+      3rd and 5th to pass through; Rawlinson adds Braithwaite's IX Corps straight across the cutting, led by the 46th
+      Division, which Monash thought doomed. The commanders and strengths as battles/st-quentin-canal-1918.yaml gives
+      them (060.52, 060.53). The bombardment (060.33): some 1,600 guns, almost a million shells, the first British
+      mustard gas. 27 September (060.32): the US 27th Division fails against The Knoll and the two farms, and Monash
+      is refused a delay. Then Spa: Bulgaria has asked for an armistice on 25 September and signs on the 29th
+      (060.34); the supreme command has spoken of a parliamentary regime since the 28th, Ludendorff has broken down
+      and Heye has called Hintze to Spa (060.37). On the 29th, from ten in the morning, Hindenburg and Ludendorff tell
+      the Kaiser and Hertling the situation is hopeless and demand an armistice at once (060.35), Ludendorff claiming
+      the front may not hold two hours (060.38, after Liddell Hart); the attacks of the last days of September have
+      convinced them (060.40). The leaders agree to a government resting on the Reichstag majority, Ludendorff meaning
+      to lay the defeat at the feet of the democratic parties (060.36); Hertling offers his resignation (060.39).
+      Nothing of the canal's outcome goes on this page or its map: that is the phase pages'.
+    files:
+      - { file: .wikipedia/Battle_of_St_Quentin_Canal.wiki, read: "Background; Prelude; Preliminary operation of 27 September" }
+      - { file: .wikipedia/Spa_Conference_(29_September_1918).wiki, read: "Context; The last major OHL conference; Decisions" }
+      - { file: .wikipedia/Armistice_of_11_November_1918.wiki, read: "Deteriorating situation for the Germans" }
+      - { file: .wikipedia/German_revolution_of_1918–1919.wiki, read: "Military collapse; Political response" }
+    disputes:
+      - { claim: "060.21", how: "The bombardment as the greatest British bombardment of the war, as the St Quentin Canal article calls it; not as the heaviest of the war, which another source says of 27 September." }
+      - { claim: "060.39", how: "Hertling's resignation on 29 September alone; the page names no day for Prince Max, which the sources give as 30 September, 3 October and October, and which 070 tells." }
+    sources:
+      - "Wikipedia: Battle of St Quentin Canal"
+      - "Wikipedia: Spa Conference (29 September 1918)"
+      - "Wikipedia: Armistice of 11 November 1918"
+      - "Wikipedia: German revolution of 1918–1919"
+    images:
+      - { name: bellicourt-tunnel-1918, shows: "An entrance of the Bellicourt tunnel of the St Quentin Canal, 1918", "on": marker bellicourt }
+      - { name: hindenburg-ludendorff-1918, shows: "Hindenburg and Ludendorff together at headquarters, 1917 or 1918" }

@@ -1,0 +1,75 @@
+- id: lys-1918
+  page: georgette
+  phases: true                 # the battle coordinator writes battles/lys-1918.yaml and the card
+- id: aisne-1918
+  page: blucher-yorck
+  phases: false
+  name: Third Battle of the Aisne
+  date: "27 May – 6 June 1918"
+  site: Chemin des Dames
+  sides:
+    - name: Germany
+      family: german
+      commanders: [Erich Ludendorff, Crown Prince Wilhelm]
+      strength: "Hart: over 4,000 guns and 17 storm divisions"
+      casualties: "Marix Evans: about 130,000 up to 6 June"
+    - name: France and Britain
+      family: french
+      commanders: [Denis Duchêne, Alexander Hamilton-Gordon]
+      casualties: "Marix Evans: about 127,000 up to 6 June. Zabecki: just over 50,000 taken prisoner and over 800 guns lost by 30 May"
+  outcome: "German advance from the Aisne to the Marne, halted on 6 June"
+- id: cantigny-1918
+  page: the-americans-in-the-line
+  phases: false
+  name: Battle of Cantigny
+  date: "28 May 1918"
+  site: Cantigny
+  sides:
+    - name: United States
+      family: american
+      commanders: []
+      strength: "Zabecki: 3,564 men of the 28th Infantry Regiment and attached companies, with French guns, tanks and aircraft"
+      casualties: "Sandler: about 1,603, 199 of them killed. Davenport: 318 killed"
+    - name: Germany
+      family: german
+      commanders: []
+      casualties: "Trout: about 1,400 killed and wounded. Zabecki: 250 taken prisoner"
+  outcome: "American victory: the village taken and held"
+- id: belleau-wood-1918
+  page: the-americans-in-the-line
+  phases: false
+  name: Battle of Belleau Wood
+  date: "6–26 June 1918"
+  site: Belleau Wood
+  sides:
+    - name: United States
+      family: american
+      commanders: [Omar Bundy, James Harbord]
+      casualties: "Stewart: about 9,777, 1,811 of them killed"
+    - name: France
+      family: french
+      commanders: [Jean Degoutte]
+    - name: Germany
+      family: german
+      commanders: []
+      strength: "Battle of Belleau Wood (Wikipedia), no author given: parts of five divisions"
+      casualties: "Stewart: estimated at over 10,000"
+  outcome: "American victory: the wood cleared on 26 June"
+- id: matz-1918
+  page: gneisenau
+  phases: false
+  name: Battle of the Matz
+  date: "9–12 June 1918"
+  site: the Matz
+  sides:
+    - name: Germany
+      family: german
+      commanders: [Erich Ludendorff]
+      strength: "Hart: 21 divisions on a front of about 23 miles"
+      casualties: "German spring offensive (Wikipedia), no author given: about 30,000"
+    - name: France
+      family: french
+      commanders: [Charles Mangin]
+      strength: "Hart: four divisions and 150 tanks in the counter-attack of 11 June"
+      casualties: "German spring offensive (Wikipedia), no author given: about 35,000 allied"
+  outcome: "French success: the German advance halted on 11 June and called off on 12 June"

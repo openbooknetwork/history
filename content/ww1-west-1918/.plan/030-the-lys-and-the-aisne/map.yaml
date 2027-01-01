@@ -1,0 +1,85 @@
+georgette:
+  bbox: [1.6, 50.35, 3.25, 51.15]
+  zones: [german-1918-04-05]
+  markers:
+    armentieres: { name: Armentières, what: "north end of the front shelled from 7 April 1918; about 50.688 N 2.881 E", basis: sourced, rank: 2 }
+    festubert: { name: Festubert, what: "south end of the front shelled from 7 April 1918; about 50.544 N 2.736 E", basis: sourced, rank: 1 }
+    estaires: { name: Estaires, what: "on the Lys behind the Portuguese line, April 1918; about 50.646 N 2.723 E", basis: sourced, rank: 1 }
+    hazebrouck: { name: Hazebrouck, what: "British supply centre behind the front, April 1918; about 50.724 N 2.539 E", basis: sourced }
+    calais: { name: Calais, what: "Channel port of British supply, a German goal, April 1918; about 50.951 N 1.858 E", basis: sourced }
+    dunkirk: { name: Dunkirk, what: "Channel port of British supply, a German goal, April 1918; about 51.034 N 2.377 E", basis: sourced }
+  unmarked:
+    Boulogne: "the third Channel port, at the frame's west edge; told in the text, and a marker would be the eighth icon"
+    Ypres: "the north end of the attack zone; the phase pages draw the front there"
+    Béthune: "the south end of the attack zone; told in the text"
+    Amiens: "where Michael stopped; off the frame, marked in section 020"
+    Beauvais: "where Foch's powers were widened on 3 April; off the frame, told in the text"
+    Lys: "the river the map shows; the Estaires marker carries it"
+blucher-yorck:
+  bbox: [2.2, 48.75, 4.3, 49.7]
+  zones: [german-1918-06-06]
+  routes:
+    - id: german-1918-05-27-aisne
+      family: german
+      stations: [Chemin des Dames, Aisne, Vesle]
+      passage: "Third_Battle_of_the_Aisne.wiki, Battle, third paragraph (line 45, no footnote of its own; Zabecki 2006 closes the next), with the Chemin des Dames ridge in the first (line 41, Hart 2008); claims 030.24, 030.26, 030.27"
+      basis: reconstruction
+      why: >-
+        The source gives the break between Reims and Soissons, the Aisne reached in under six hours and the Vesle by
+        nightfall on 27 May. The line runs south across the middle of the gap, from the ridge by Cerny-en-Laonnois to
+        the Vesle at Fismes, since no source names the crossing points. It is the advance of 27 May alone: no army or
+        corps line after that day is drawn, as rules.md says; the salient to the Marne is the zone.
+  markers:
+    chemin-des-dames: { name: Chemin des Dames, what: "the ridge broken on the morning of 27 May 1918; about 49.436 N 3.672 E (Cerny-en-Laonnois)", basis: reconstruction, why: "the sources name the ridge and give no point on it; the marker stands at Cerny-en-Laonnois, in the middle of the ridge between Soissons and Reims.", rank: 1 }
+    soissons: { name: Soissons, what: "west end of the 40 km break, 27 May 1918; about 49.381 N 3.324 E", basis: sourced }
+    reims: { name: Reims, what: "east end of the 40 km break, held by the French, 27 May 1918; about 49.258 N 4.032 E", basis: sourced }
+    vesle: { name: Vesle, what: "the Germans reach the river by nightfall, 27 May 1918; about 49.308 N 3.684 E (Fismes)", basis: reconstruction, why: "the source names the river and no place on it; the marker stands at Fismes, where the route of the advance reaches it." }
+  unmarked:
+    Paris: "in the frame's south-west corner; the distance is told in the text with both figures, and no marker takes a side"
+    Aisne: "the river the map shows; a station of the route"
+    Marne: "the river the map shows; the zone's edge carries it"
+    Château-Thierry: "on the Marne at the salient's tip; marked on the next page"
+    Flanders: "where Ludendorff meant to strike next; off the frame, told in the text"
+the-americans-in-the-line:
+  bbox: [2.3, 48.95, 3.55, 49.75]
+  zones: [german-1918-06-06]
+  routes:
+    - id: american-2nd-division-1918-06
+      family: american
+      stations: [Paris-Metz highway at Montreuil-aux-Lions, Lucy-le-Bocage, Hill 142]
+      passage: "Battle_of_Belleau_Wood.wiki, Background, last paragraph (line 34, Zabecki 2018) for the Paris-Metz highway, and Battle, first paragraph (line 39, Moskin) for Lucy and Hill 142; claim 030.37"
+      basis: reconstruction
+      why: >-
+        The source has the 2nd Division brought up along the Paris-Metz highway and holding a line from Triangle
+        Farm west to Lucy and north to Hill 142 by the night of 2 June. Where it left the highway no source says:
+        the line leaves it at Montreuil-aux-Lions, the nearest point of the highway to Lucy.
+    - id: marines-1918-06-06
+      family: american
+      stations: [Lucy-le-Bocage, Belleau Wood]
+      passage: "Battle_of_Belleau_Wood.wiki, Marines attack Belleau Wood (Moskin); claim 030.38"
+      basis: reconstruction
+      why: >-
+        At 17:00 on 6 June the 3rd Battalions of the 5th and 6th Marines advance into the wood from their line by
+        Lucy; the source gives no start point, so the line runs from Lucy-le-Bocage to the south-west edge of the wood.
+  markers:
+    cantigny: { name: Cantigny, what: "taken by the American 1st Division, 28 May 1918; about 49.663 N 2.493 E", basis: sourced }
+    chateau-thierry: { name: Château-Thierry, what: "American machine guns cover the Marne bridge, 31 May 1918; about 49.046 N 3.403 E", basis: sourced }
+    belleau-wood: { name: Belleau Wood, what: "the Marines' foothold of 6 June, cleared 26 June 1918; about 49.075 N 3.290 E", basis: sourced, rank: 2 }
+    hill-142: { name: Hill 142, what: "taken by the Marines on the morning of 6 June 1918; about 49.083 N 3.255 E", basis: reconstruction, why: "the source names the height and places it at the north end of the line from Lucy; the point is the height west of Belleau Wood and north of Champillon.", rank: 1 }
+  unmarked:
+    Lucy-le-Bocage: "the American line of 2 June; a station of the routes"
+    Triangle Farm: "the south end of the American line of 2 June; told in the text"
+    Vaux: "taken by the Germans on 1 June; told in the text"
+    Bouresches: "in the German line of 2 June; no source read gives the day it was taken, so it is told as a name in that line only"
+    Paris-Metz highway: "the road the 2nd Division came up; a station of the route"
+    Marne: "the river the map shows"
+gneisenau:
+  bbox: [2.3, 49.2, 3.5, 49.8]
+  zones: [german-1918-06-12]
+  markers:
+    matz: { name: Matz, what: "the Germans advance along the river from 9 June 1918; about 49.505 N 2.775 E", basis: reconstruction, why: "the source names the river alone; the marker stands on its middle course by Marest-sur-Matz, inside the ground the zone gives to the advance." }
+    compiegne: { name: Compiègne, what: "Mangin strikes back with tanks, 11 June 1918; about 49.418 N 2.826 E", basis: sourced, rank: 1 }
+  unmarked:
+    Amiens: "the salient Gneisenau was to link with; off the frame's north-west, marked in section 020"
+    Flanders: "where the reserves were drawn from; off the frame, told in the text"
+    Aisne: "the salient of the page before, in the frame"

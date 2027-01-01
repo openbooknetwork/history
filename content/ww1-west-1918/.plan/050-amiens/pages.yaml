@@ -1,0 +1,94 @@
+- id: foch-plan
+  title: "Foch's Plan"
+  date: "23 July – 7 August 1918"
+  when: 1918-07-23
+  tells: >-
+    On 23 July, after the victory at Soissons, General Foch discloses his plan: to free the railways through Amiens
+    from German shellfire and to reduce the Saint-Mihiel salient. He agrees to Haig's proposal to strike on the
+    Somme east of Amiens, a plan whose mastermind is Monash. In secret Rawlinson's British Fourth Army gathers more
+    than 2,000 guns and its tanks: the Canadian Corps is moved to Amiens unseen while a small detachment feigns its move to
+    Ypres, and stands beside the Australian Corps, with the British III Corps north of the Somme and Debeney's
+    French First Army on the right. Against them stands the German 2nd Army with six divisions in line. The phase
+    pages tell the battle.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11"]
+  markers: [amiens, moreuil, montdidier-1918-08]
+  battles:
+    - { id: amiens-1918, phases: true }
+- id: amiens-the-black-day
+  title: "Amiens: the black day"
+  date: "8 August 1918"
+  when: 1918-08-08
+  tells: >-
+    At 04:20 in dense fog, with no long bombardment before it, behind a creeping barrage and more than 400 tanks,
+    the Canadian and Australian Corps break the front of the German 2nd Army: the Canadians go about 13 kilometres.
+    Debeney's French First Army takes Moreuil on their right, and north of the Somme the British III Corps is held
+    short of the Chipilly spur. Ludendorff calls it the black day of the German army.
+  phase_of: amiens-1918
+  markers: []
+  battles: []
+- id: amiens-the-battle-closes
+  title: "Amiens: the battle closes"
+  date: "9–11 August 1918"
+  when: 1918-08-09
+  tells: >-
+    The infantry outruns its guns, the tanks wear out and German reinforcements arrive: by the night of 11 August
+    most attacks have stopped. Americans of the 33rd Division take the Chipilly spur, and on 10 August the Germans
+    begin to pull out of the salient won in March. Haig refuses Marshal Foch's wish to go on, and turns to a fresh
+    attack by the Third Army farther north.
+  phase_of: amiens-1918
+  markers: []
+  battles: []
+- id: albert-and-bapaume
+  title: "Albert and Bapaume"
+  date: "14–29 August 1918"
+  when: 1918-08-14
+  tells: >-
+    On 14 August at Spa, before the Kaiser and Emperor Karl, Hindenburg and Ludendorff say for the first time that
+    the victorious peace they sought cannot be had, and still plead to fight on. On 21 August Byng's British Third
+    Army attacks at Albert, taken on the 22nd; French and more British forces widen the attack, and on the 26th the
+    First Army joins it east of Arras. Fighting by day and falling back by night, the German 2nd Army gives ground,
+    and on 29 August the New Zealand Division enters Bapaume.
+  rests_on: ["050.26", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.34"]
+  markers: [spa-1918-08, albert-1918-08, bapaume-1918-08, arras-1918-08]
+  battles:
+    - { id: albert-1918, phases: false }
+- id: mont-saint-quentin
+  title: "Mont Saint-Quentin"
+  date: "31 August – 3 September 1918"
+  when: 1918-08-31
+  tells: >-
+    The Australian 2nd Division crosses the Somme in the night and at 05:00 on 31 August storms Mont Saint-Quentin,
+    the hill north of Péronne that holds the line of the Somme, against the German LI Corps. German reserves win
+    the crest back; the Australians retake it on 1 September and break into Péronne, which is theirs by 2 or
+    3 September. Forced off the Somme, the Germans fall back towards the Hindenburg Line.
+  rests_on: ["050.35", "050.36", "050.37", "050.38", "050.39", "050.40"]
+  markers: [mont-saint-quentin, peronne]
+  battles:
+    - { id: mont-saint-quentin-1918, phases: false }
+- id: the-drocourt-queant-line
+  title: "The Drocourt-Quéant Line"
+  date: "From 2 September 1918"
+  when: 1918-09-02
+  tells: >-
+    After a week of fighting east of Arras from 26 August, Currie's Canadian Corps, with a British division, breaks
+    the Drocourt-Quéant line, a German switch line in depth east of Arras, on 2 September. The supreme command
+    orders the retreat to the Hindenburg Line, from the Scarpe to the Vesle, and the salient won in the spring is
+    given up without a fight.
+  rests_on: ["050.31", "050.41", "050.42", "050.43", "050.44", "050.45", "050.46", "050.47"]
+  markers: [drocourt, queant, monchy-le-preux-1918-08, dury-1918-09]
+  battles:
+    - { id: drocourt-queant-1918, phases: false }
+- id: saint-mihiel
+  title: "Saint-Mihiel"
+  date: "12–13 September 1918"
+  when: 1918-09-12
+  tells: >-
+    The American First Army, formed under Pershing on 10 August, attacks the Saint-Mihiel salient south of Verdun on
+    12 September, with over half a million Americans in the buildup, 110,000 French and nearly 1,500 aircraft. The
+    Germans had already begun to leave it, and on 13 September the 1st and 26th Divisions meet at Vigneulles and cut
+    it off. Metz is not attacked: Foch sends the Americans towards Sedan and
+    Charleville-Mézières (then Mézières), the road to the Meuse-Argonne.
+  rests_on: ["050.48", "050.49", "050.50", "050.51", "050.52", "050.53", "050.54", "050.55", "050.56", "050.57", "050.58", "050.59"]
+  markers: [saint-mihiel, verdun, metz, vigneulles]
+  battles:
+    - { id: saint-mihiel-1918, phases: false }

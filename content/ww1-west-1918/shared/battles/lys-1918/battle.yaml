@@ -1,0 +1,26 @@
+lnglat: [2.90, 50.706]
+name: "Battle of the Lys"
+date: "9–29 April 1918"
+result: "German advance of up to 15 km, halted before Hazebrouck; the offensive called off on 29 April"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Lys_(1918)
+default_language: en
+families:
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  portuguese: { color: "#8d6e63", color_dark: "#c4a69a" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+  belgian: { color: "#e0b100", color_dark: "#ffd84d" }
+sides:
+  - name: "Germany"
+    color: german
+    commanders: ["Erich Ludendorff", "Ferdinand von Quast", "Friedrich Sixt von Armin"]
+    strength: "Edmonds: eight divisions of the 6th Army in the attack of 9 April, four of the 4th Army on 10 April"
+    casualties: "British official history: about as many as the British, 9–30 April. Marix Evans: about 109,300. Zabecki: about 86,000"
+  - name: "Britain, with Portugal and Belgium"
+    color: british
+    commanders: ["Douglas Haig", "Herbert Plumer", "Henry Horne"]
+    casualties: "Britain: British official history: about 82,000, 9–30 April. Marix Evans: about 76,300. Zabecki: about 82,040. Portugal: German spring offensive (Wikipedia), no author given: more than 7,000 in the 2nd Division on 9 April"
+  - name: "France"
+    color: french
+    commanders: ["Ferdinand Foch"]
+    casualties: "Marix Evans: about 35,000. Zabecki: about 30,000"

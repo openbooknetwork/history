@@ -1,0 +1,37 @@
+# Written by content/ww1-west-1918/.plans/michael-1918.mjs. Change it there and run it again.
+title: "Michael: the Somme and Bapaume"
+date: "24–25 March 1918"
+when: 1918-03-24
+zones: [german-1918-03-25]
+routes: []
+sources:
+  - "Wikipedia, \"Operation Michael\", citing J. E. Edmonds, Military Operations France and Belgium 1918, vol. 1 (1935)."
+  - "Wikipedia, \"German spring offensive\", citing E. Greenhalgh (2004) and P. Hart (2008)."
+  - "Wikipedia, \"Doullens Conference\"."
+  - "Australian War Memorial, \"Operation Michael: The German Offensive of March 21 1918\", 1918: Australians in France."
+bbox: [2.05, 49.52, 3.65, 50.42]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.45118, 49.93496], [3.4236, 49.92381], [3.39308, 49.91397], [3.35841, 49.90575], [3.33033, 49.89517], [3.30063, 49.85908], [3.27036, 49.83788], [3.23894, 49.819], [3.20639, 49.79181], [3.16538, 49.7687], [3.15545, 49.75951], [3.14479, 49.75511], [3.06739, 49.75845], [3.03834, 49.76195], [3.00701, 49.77269], [2.98113, 49.79002], [2.9651, 49.80931], [2.95485, 49.82514], [2.93247, 49.84406], [2.92644, 49.8618], [2.92652, 49.88353], [2.93116, 49.90314], [2.92986, 49.91991], [2.91529, 49.93496], [2.89869, 49.94672], [2.89243, 49.95563], [2.88217, 49.96019], [2.82716, 49.96304], [2.8108, 49.96833], [2.79591, 49.968], [2.74399, 49.94331], [2.71697, 49.94058], [2.70134, 49.92674], [2.68043, 49.9287], [2.65805, 49.91275], [2.64649, 49.91372], [2.63331, 49.91812], [2.59588, 49.9182], [2.54054, 49.92699], [2.51433, 49.91844], [2.46876, 49.91437], [2.43474, 49.89834], [2.39527, 49.89354], [2.34506, 49.89737], [2.29884, 49.90949], [2.2645, 49.92227], [2.22495, 49.93203], [2.16188, 49.95795], [2.12078, 49.97256], [2.08481, 49.9877], [2.0359, 50.01944], [1.94614, 50.04767], [1.9, 50.06536]], width: 450, id: somme, name: The Somme}
+    - {path: [[4.1, 49.92881], [4.06568, 49.93574], [4.04396, 49.94806], [4.00538, 49.93675], [3.96608, 49.93122], [3.92482, 49.91836], [3.8921, 49.91527], [3.82106, 49.91942], [3.77076, 49.91641], [3.6775, 49.90526], [3.64869, 49.90681], [3.61443, 49.91795], [3.58237, 49.92357], [3.55925, 49.91161], [3.53834, 49.8889], [3.48805, 49.85008], [3.47242, 49.83153], [3.45485, 49.8146], [3.39527, 49.78168], [3.37208, 49.75682], [3.365, 49.72997], [3.37827, 49.687], [3.36638, 49.66722], [3.3405, 49.65168], [3.29103, 49.63524], [3.26905, 49.62104], [3.22234, 49.61196], [3.15903, 49.5893], [3.12526, 49.58194], [3.07008, 49.58015], [3.03663, 49.56419], [3.01857, 49.56444], [3.00245, 49.56745], [2.98902, 49.56656], [2.97967, 49.55614], [2.96648, 49.51606], [2.95444, 49.50454], [2.93946, 49.50202], [2.9253, 49.5034], [2.90602, 49.49697], [2.87867, 49.47533], [2.84588, 49.44306]], width: 400, id: oise, name: The Oise}
+    - {path: [[3.165, 49.769], [3.19, 49.742], [3.233, 49.716], [3.265, 49.69], [3.293, 49.662], [3.291, 49.636]], width: 300, id: crozat-canal-water, name: The Crozat Canal}
+    - {path: [[2.745, 50.1], [2.7, 50.08], [2.672, 50.06], [2.655, 50.03], [2.652, 50.003], [2.62, 49.975], [2.57, 49.945], [2.514, 49.918]], width: 300, id: ancre-water, name: The Ancre}
+    - {path: [[2.79, 49.7], [2.7, 49.69], [2.6, 49.71], [2.545, 49.72], [2.5, 49.755], [2.483, 49.775], [2.44, 49.81], [2.39, 49.845], [2.345, 49.897]], width: 300, id: avre-water, name: The Avre}
+  units:
+    - {side: german, type: infantry, at: [2.92, 50.14], width: 14000, depth: 4500, facing: 255, id: army-17, name: 'German 17th Army under Otto von Below, in Bapaume on 25 March'}
+    - {side: german, type: infantry, at: [2.88, 49.97], width: 15000, depth: 4500, facing: 270, id: army-2, name: 'German 2nd Army under Georg von der Marwitz, pressing the right of the Third Army'}
+    - {side: german, type: infantry, at: [3.02, 49.74], width: 16000, depth: 5000, facing: 240, id: army-18, name: 'German 18th Army under Oskar von Hutier, south of the Somme'}
+    - {side: british, type: infantry, at: [2.83, 50.28], width: 7000, depth: 3000, facing: 90, id: xvii-corps, name: 'British XVII Corps of the Third Army, near its line of 21 March by Arras'}
+    - {side: british, type: infantry, at: [2.73, 50.2], width: 8000, depth: 3000, facing: 100, id: vi-corps, name: 'British VI Corps of the Third Army, the hinge of the swing'}
+    - {side: british, type: infantry, at: [2.645, 50.04], width: 9000, depth: 3000, facing: 110, id: v-corps, name: 'British V Corps of the Third Army, back beyond the Ancre; a gap of over 4 miles to VI Corps'}
+    - {side: british, type: infantry, at: [2.78, 49.83], width: 13000, depth: 4000, facing: 80, id: fifth-army, name: 'British Fifth Army under Hubert Gough, the line of the Somme lost'}
+    - {side: french, type: infantry, at: [2.86, 49.63], width: 14000, depth: 4000, facing: 45, id: french, name: 'French divisions sent by Philippe Pétain, twelve on 23 March and thirteen on 25/26 March'}
+    - {side: australian, type: infantry, at: [2.42, 50.13], width: 6000, depth: 2500, facing: 160, id: aus-divisions-3-4, name: '3rd and 4th Australian Divisions, on their way to the Amiens front'}
+  arrows:
+    - {side: german, path: [[3.02, 49.98], [2.95, 49.975], [2.905, 49.97]], width: 1400, id: army-2, name: The 2nd Army presses the Third Army’s right without pause}
+    - {side: british, path: [[2.86, 50.06], [2.8, 50], [2.73, 50.025], [2.675, 50.04]], width: 1300, id: v-corps, name: 'V Corps swings back to Curlu, the Bazentins and High Wood, then beyond the Ancre', style: dashed}
+    - {side: german, path: [[3.04, 50.15], [2.97, 50.14], [2.935, 50.14]], width: 1300, id: army-17, name: 'The 17th Army takes Bapaume, 25 March'}
+    - {side: british, path: [[2.95, 49.85], [2.87, 49.84], [2.815, 49.835]], width: 1300, id: fifth-army, name: 'The Fifth Army loses the line of the Somme, 24 March', style: dashed}
+    - {side: australian, path: [[2.37, 50.3], [2.4, 50.22], [2.415, 50.155]], width: 1200, id: aus-divisions-3-4, name: The 3rd and 4th Australian Divisions on their way from 25 March}
+markers: [bapaume, ancre-1918-03, michael-the-somme-byng, michael-the-somme-gough, michael-the-somme-marwitz, michael-the-somme-below]

@@ -1,0 +1,23 @@
+lnglat: [2.97, 50.87]
+name: "Fifth Battle of Ypres"
+date: "28 September – 2 October 1918"
+result: "Allied victory; the ground of Passchendaele won back in a day, and the advance stopped on 2 October, short of supplies"
+source: https://en.wikipedia.org/wiki/Fifth_Battle_of_Ypres
+default_language: en
+families:
+  belgian: { color: "#e0b100", color_dark: "#ffd84d" }
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+images: [passchendaele-ground-1918]
+sides:
+  - name: "Allies: the Flanders Army Group, of Belgian, British and French armies"
+    color: belgian
+    commanders: ["Albert I", "Herbert Plumer"]
+    strength: "Belgian army: 12 divisions. British Second Army: 10 divisions. French Sixth Army: 6 divisions"
+    casualties: "Belgian army: about 2,000 killed and 10,000 ill or wounded (Edmonds). British Second Army: about 4,695 (Edmonds)"
+  - name: "German Empire: 4th Army"
+    color: german
+    commanders: ["Crown Prince Rupprecht", "Friedrich Sixt von Armin"]
+    strength: "Fewer than five divisions in the area"
+    casualties: "About 10,000 taken prisoner, with 300 guns and 600 machine-guns"

@@ -1,0 +1,373 @@
+extent: [-1.5, 46.8, 25.0, 57.5]        # west, south, east, north: the Channel ports to Riga and Brest-Litovsk, Kiel to the Swiss end of the front
+land: ["France", "Belgium", "Luxembourg", "Germany", "Denmark", "Poland", "Russia", "Lithuania"]
+countries: ["France", "Belgium", "Luxembourg", "Netherlands", "Germany", "United Kingdom", "Switzerland", "Denmark", "Sweden", "Poland", "Russia", "Lithuania", "Latvia", "Belarus", "Ukraine", "Czechia", "Austria", "Slovakia", "Hungary"]
+max_zoom: 14
+families:
+  - id: entente
+    state: "The allied and associated powers as one side: the land west of the Rhine and the three bridgeheads that the armistice of 11 November gives over to their garrisons."
+    priority: 0
+    color: "#8a6d1f"
+    color_dark: "#c9a24a"
+    pattern: hatch
+    aliases: ["allies"]
+    sections: ["080"]
+  - id: german
+    state: "The German Empire and the land its armies held in the West: Luxembourg, most of Belgium and the north-east of France."
+    priority: 1
+    color: "#5c6370"
+    color_dark: "#a3acb9"
+    aliases: ["germany", "german-empire"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: british
+    state: "The British Expeditionary Force and the British government: the armies of the United Kingdom on the Western Front."
+    priority: 2
+    color: "#a06b1f"
+    color_dark: "#d19b4a"
+    aliases: ["britain", "bef", "uk"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: french
+    state: "The French Republic and its armies."
+    priority: 3
+    color: "#6a4f8f"
+    color_dark: "#a68bd0"
+    pattern: hatch
+    aliases: ["france"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: american
+    state: "The United States and the American Expeditionary Forces under Pershing."
+    priority: 4
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["usa", "aef", "us"]
+    sections: ["010", "030", "040", "050", "060", "070", "080"]
+  - id: belgian
+    state: "The kingdom of Belgium and its army under King Albert, on the Yser and in Flanders."
+    priority: 5
+    color: "#e0b100"
+    color_dark: "#ffd84d"
+    pattern: dots
+    aliases: ["belgium"]
+    sections: ["030", "060"]
+  - id: australian
+    state: "The Australian divisions and, from 1918, Monash's Australian Corps."
+    priority: 6
+    color: "#2a7f62"
+    color_dark: "#5fbf9a"
+    pattern: hatch
+    aliases: ["australia", "aif"]
+    sections: ["020", "030", "040", "050", "060"]
+  - id: canadian
+    state: "The Canadian Corps under Currie."
+    priority: 7
+    color: "#b22222"
+    color_dark: "#e8615f"
+    aliases: ["canada"]
+    sections: ["050", "060", "070", "080"]
+  - id: new-zealand
+    state: "The New Zealand Division."
+    priority: 8
+    color: "#1f5f7a"
+    color_dark: "#5ea3c4"
+    pattern: dots
+    aliases: ["nz"]
+    sections: ["020", "050", "070", "080"]
+  - id: portuguese
+    state: "The Portuguese Expeditionary Corps, whose 2nd Division held the centre of the Lys front on 9 April."
+    priority: 9
+    color: "#8d6e63"
+    color_dark: "#c4a69a"
+    pattern: hatch
+    aliases: ["portugal"]
+    sections: ["030"]
+  - id: italian
+    state: "The Italian corps in France, on the Ardre in July."
+    priority: 10
+    color: "#4e7a3f"
+    color_dark: "#83b06f"
+    aliases: ["italy"]
+    sections: ["040"]
+  - id: netherlands
+    state: "The neutral kingdom of the Netherlands, where the Kaiser goes on 10 November."
+    priority: 11
+    color: "#e8650a"
+    color_dark: "#ff8f40"
+    pattern: hatch
+    aliases: ["dutch"]
+    sections: ["080"]
+  - id: russian
+    state: "Soviet Russia, which leaves the war at Brest-Litovsk."
+    priority: 12
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russia"]
+    sections: ["010"]
+  - id: sailors
+    state: "The mutinous sailors of the High Seas Fleet and the workers' and soldiers' councils of Kiel and the ports."
+    priority: 13
+    color: "#c8102e"
+    color_dark: "#e63946"
+    pattern: cross
+    aliases: ["councils", "revolution"]
+    sections: ["080"]
+zones:
+  - id: german-1918-03
+    family: german
+    land: "The German Empire in its borders of 1914, Luxembourg, and Belgium and France behind the front of the winter of 1917 to 1918: from the sea at Nieuport along the Yser to Diksmuide, round the Ypres salient east of Passchendaele, by Messines and Armentières, east of Arras, round the Flesquières salient, in an arc west of St Quentin to La Fère and Barisis on the Oise, north of the Chemin des Dames, north of Reims, across Champagne and the Argonne, north of Verdun, round the Saint-Mihiel salient and through Lorraine and the Vosges to the Swiss border."
+    years: "January to 20 March 1918"
+    basis: "By places: Arras, St Quentin and La Fère, Barisis, the Flesquières salient, the Ypres-Béthune front, the Passchendaele ground held by the British, the Chemin des Dames held by the French and the Saint-Mihiel salient; the rest of the line of 1917 is reconstructed from where the sources set the armies."
+    claims: ["010.9", "010.10", "010.17", "010.18", "020.2", "020.3", "030.2", "030.16", "030.25", "050.49"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "020": ["the-eve-of-michael"] }
+  - id: german-1918-03-23
+    family: german
+    land: "As german-1918-03, with the Fifth Army's front won: the Germans over the Somme south of Péronne and over the Crozat canal at Jussy and beyond, the Flesquières salient still held, and the Third Army's front east of Arras almost as it was."
+    years: "23 March 1918"
+    basis: "By rivers and villages: the Somme and the Crozat canal, Tergnier to Seraucourt-le-Grand, Jussy, Aubigny, Brouchy, Cugny and Eaucourt; between them a reconstruction."
+    claims: ["020.13", "020.14", "020.16", "020.17"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["michael-st-quentin"] }
+  - id: german-1918-03-25
+    family: german
+    land: "As german-1918-03-23, with the line of the Somme lost but for the stretch between the Omignon and the Tortille, Bapaume taken, and the Third Army back on a line from Curlu on the Somme by the Bazentins and High Wood to Arras, and beyond the Ancre in the night of the 25th."
+    years: "24 and 25 March 1918"
+    basis: "By a line of places Edmonds gives for the night of 24 March, Curlu, the Bazentins, High Wood and Arras, and the Ancre for the 25th; the southern edge to the Oise is a reconstruction, drawn between the Crozat canal, crossed by 23 March (020.16), and Roye, taken early on 26 March (020.29)."
+    claims: ["020.19", "020.20", "020.23"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["michael-the-somme"] }
+  - id: german-1918-03-27
+    family: german
+    land: "As german-1918-03-25, with the salient pushed west: Albert, Bray and the Somme crossings, Roye and Montdidier taken, the line held at Colincamps on the line Hamel-Serre and round Rosières east of Amiens; Arras and Vimy Ridge still British after Mars on the 28th."
+    years: "26 to 28 March 1918"
+    basis: "By places: Colincamps, Albert, Bray, Rosières, Roye, the Bouchoir-Guerbigny line and Montdidier, about 60 km from the start; Mars gained little east of Arras. Between them a reconstruction."
+    claims: ["020.28", "020.29", "020.30", "020.31", "020.32", "020.33"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["michael-rosieres", "michael-arras"] }
+  - id: german-1918-04-05
+    family: german
+    land: "The German Empire, Luxembourg, Belgium and the north-east of France with the whole salient won by Michael: from east of Arras by Albert and the Ancre to the Somme near Le Hamel, east of Villers-Bretonneux, Hangard Wood and the Avre, to Montdidier and the Oise near Noyon; the rest of the front as in german-1918-03."
+    years: "5 April to 8 April 1918"
+    basis: "By places: Villers-Bretonneux held, Hangard Wood lost, the Avre, Montdidier, Arras and Amiens not taken, and an area of about 3,100 square kilometres; the edge between them is a reconstruction."
+    claims: ["020.35", "020.37", "020.38", "020.41", "020.42", "030.6"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["michael-villers-bretonneux"], "030": ["georgette"] }
+  - id: german-1918-04-11
+    family: german
+    land: "As german-1918-04-05, with the first break on the Lys: the front from Armentières to Festubert pushed back up to about 8 km on about 15 km, to Estaires on the Lys, Armentières taken, and Messines taken north of it."
+    years: "9 to 11 April 1918"
+    basis: "By towns and depths: Estaires, Armentières, Messines, 15 km of front and up to 8 km deep, 3 km on 6 km at Messines; the edge between them a reconstruction."
+    claims: ["030.10", "030.12", "030.13"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["lys-the-break"] }
+  - id: german-1918-04-29
+    family: german
+    land: "As german-1918-04-11, with the Lys salient at its greatest: Merville and Bailleul taken, the line stopped before Nieppe Forest and Hazebrouck, the Kemmelberg and the Scherpenberg taken, and the Passchendaele ground given up, the British back to Ypres and the Yser canal and the Belgians holding at Merckem."
+    years: "12 April to 26 May 1918"
+    basis: "By places: Merville, Nieppe Forest, Hinges Ridge, Bailleul, the Kemmelberg and the Scherpenberg, Ypres and the Yser canal, Merckem, up to 15 km deep and Hazebrouck about 10 km behind the line; between them a reconstruction."
+    claims: ["030.5", "030.8", "030.15", "030.16", "030.17", "030.18", "030.21", "030.22"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["lys-hazebrouck-and-kemmel"] }
+  - id: german-1918-06-06
+    family: german
+    land: "As german-1918-04-29, with the salient of the Aisne: from just west of Reims, which stays French, south to the Marne at Château-Thierry and its north bank, west by Vaux, Bouresches and Belleau, and north to Noyon, with Soissons inside it."
+    years: "27 May to 8 June 1918"
+    basis: "By places and rivers: a 40 km break between Reims and Soissons, the Vesle reached on 27 May, the Marne at Château-Thierry, the line Vaux-Bouresches-Belleau, a salient from west of Reims to Noyon and Château-Thierry; drawn in outline, as rules.md says, its edge between those places a reconstruction."
+    claims: ["030.27", "030.30", "030.36", "030.37", "030.50", "040.23"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["blucher-yorck", "the-americans-in-the-line"] }
+  - id: german-1918-06-12
+    family: german
+    land: "As german-1918-06-06, with the salient widened west along the Matz, about 9 miles deep on about 23 miles, between Montdidier and Noyon, and halted short of Compiègne."
+    years: "9 June to 3 July 1918"
+    basis: "By the Matz and two figures, 9 miles deep on 23 miles, and Compiègne where Mangin struck; the edge is a reconstruction."
+    claims: ["030.42", "030.43"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["gneisenau"] }
+  - id: german-1918-07-04
+    family: german
+    land: "As german-1918-06-12, with Hamel, Vaire Wood and Hamel Wood lost east of Amiens, about 2 km on about 6 km, and Vaux and Belleau Wood lost west of Château-Thierry."
+    years: "4 to 14 July 1918"
+    basis: "By places and figures: Hamel about 3 km north-east of Villers-Bretonneux, 2 km on 6 km; Vaux taken on 1 July; Belleau Wood in American hands after three weeks of June, as the page plan gives it; the edge a reconstruction."
+    claims: ["040.4", "040.18", "040.53", "030.38"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["hamel", "the-eve-of-the-marne"] }
+  - id: german-1918-07-16
+    family: german
+    land: "As german-1918-07-04, with the bridgehead south of the Marne either side of Dormans, about 6 km deep and 14 km wide; east of Reims only the French forward zone taken."
+    years: "15 to 17 July 1918"
+    basis: "By Dormans and the size of the bridgehead, 6 km by 14 km in two accounts; east of Reims the Germans no further than the forward zone. The bridgehead's outline is a reconstruction."
+    claims: ["040.29", "040.32", "040.33", "040.34"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["second-marne-the-german-attack"] }
+  - id: german-1918-07-19
+    family: german
+    land: "As german-1918-07-04, with the bridgehead south of the Marne given up and the west side of the salient pushed back to the line Berzy-le-Sec, Visigneux, Charentigny and Tigny, south-west of Soissons."
+    years: "18 and 19 July 1918"
+    basis: "By the line of villages of the evening of 19 July (Lanza's German records) and the order of 18 July to bring the troops south of the Marne back; between them a reconstruction."
+    claims: ["040.42", "040.43"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["second-marne-the-counter-attack"] }
+  - id: german-1918-08-06
+    family: german
+    land: "As german-1918-07-04, with the salient of the Aisne given up: the front on a straight line along the Vesle from Soissons, lost on 2 August, to Reims, and from Soissons along the Aisne to the old line by Noyon."
+    years: "6 August to 7 August 1918"
+    basis: "Along the Vesle from Soissons to Reims, as the sources give it; the Aisne west of Soissons as the Marne article has it."
+    claims: ["040.45", "040.47", "040.48", "040.49"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["second-marne-the-retreat"], "050": ["foch-plan"] }
+  - id: german-1918-08-08
+    family: german
+    land: "As german-1918-08-06, with the front east of Amiens pushed back on 8 August: about 13 km by the Canadians, 11 by the Australians, 8 by the French, who take Moreuil, Mézières and Fresnoy, and about 3 north of the Somme, where the Chipilly spur stays German."
+    years: "8 August 1918"
+    basis: "By the depths of the Amiens article for each corps and the French, Moreuil, Mézières and Fresnoy, the Avre and the Chipilly spur; the edge between them a reconstruction."
+    claims: ["050.12", "050.16", "050.17", "050.24"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["amiens-the-black-day"] }
+  - id: german-1918-08-12
+    family: german
+    land: "As german-1918-08-08, with the Chipilly spur and Gressaire Wood lost, the advance about 12 miles deep in all, and the Germans beginning to leave the south of the salient won in March, about Montdidier."
+    years: "9 to 20 August 1918"
+    basis: "By the 12 miles of the three days, the Chipilly spur and the withdrawal of 10 August; Montdidier's fall is drawn by the page plan, which no claim gives. A reconstruction."
+    claims: ["050.23", "050.24", "050.25", "050.27"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["amiens-the-battle-closes"] }
+  - id: german-1918-08-29
+    family: german
+    land: "As german-1918-08-12, with Albert, Bapaume and the ground east of Arras on the Scarpe lost, and the front falling back towards the Somme."
+    years: "21 to 30 August 1918"
+    basis: "By towns: Albert on the 22nd, Bapaume on the 29th, the Scarpe from the 26th, and the nightly retreats to new lines; the edge is a reconstruction."
+    claims: ["050.29", "050.32", "050.33", "050.42"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["albert-and-bapaume"] }
+  - id: german-1918-09-03
+    family: german
+    land: "As german-1918-08-29, with Mont Saint-Quentin, Péronne and the line of the Somme lost, and the Drocourt-Quéant line broken south-east of Arras."
+    years: "31 August to 3 September 1918"
+    basis: "By places: Mont Saint-Quentin, Péronne, the Somme line, the Drocourt-Quéant line between Drocourt and Quéant; the edge is a reconstruction."
+    claims: ["050.36", "050.38", "050.40", "050.41", "050.42"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["mont-saint-quentin"] }
+  - id: german-1918-09-08
+    family: german
+    land: "The German Empire, Luxembourg, Belgium and the north-east of France behind the Hindenburg Line: from the Scarpe by the Canal du Nord and the St Quentin Canal to St Quentin and La Fère, then on the Aisne heights to the Vesle and Reims; the Lys salient given up; the Saint-Mihiel salient still held; the rest of the front as in german-1918-03."
+    years: "4 to 11 September 1918"
+    basis: "By the retreat to the Hindenburg Line from the Scarpe to the Vesle, and the Hindenburg Line as the sources place it along the Canal du Nord and the St Quentin Canal. That the Lys salient was given up by then no claim gives: it is inferred from the Flanders attack of 28 September starting on the old front at Ypres and Messines."
+    claims: ["050.45", "050.46", "050.53", "060.16", "060.26", "060.30"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-drocourt-queant-line"] }
+  - id: german-1918-09-16
+    family: german
+    land: "As german-1918-09-08, with the Saint-Mihiel salient lost: the front across its base from the Meuse heights east of Verdun by Vigneulles to the Moselle at Pont-à-Mousson."
+    years: "12 to 25 September 1918"
+    basis: "By the salient as the sources give it, a triangle 56 km wide and 32 km deep, cut off at Vigneulles on 13 September, with Metz not attacked; the new front across the base is a reconstruction."
+    claims: ["050.49", "050.52", "050.53", "050.54", "050.55"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["saint-mihiel"] }
+  - id: german-1918-09-28
+    family: german
+    land: "As german-1918-09-16, with the first two attacks of the end of September: between the Meuse and the Argonne up to about 8 km to Montfaucon, Baulny and Charpentry, about 15 km in Champagne round Somme-Py, and across the Canal du Nord near Sains-lès-Marquion to Bourlon Wood, nearly 8 km."
+    years: "26 and 27 September 1918"
+    basis: "By places and depths: Montfaucon, Baulny, Charpentry, Somme-Py and 15 km, the crossing of about 2.5 km between Sains-lès-Marquion and Mœuvres, Bourlon Wood and nearly 8 km; the edge between them a reconstruction."
+    claims: ["060.8", "060.9", "060.10", "060.15", "060.18", "060.19", "060.20"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["meuse-argonne", "canal-du-nord", "st-quentin-canal"] }
+  - id: german-1918-09-29
+    family: german
+    land: "As german-1918-09-28, with the first day in Flanders, from Zandvoorde and Becelaere to Zonnebeke, Poelcappelle and Houthulst Forest and the Messines ridge, and the main Hindenburg Line broken at Bellicourt, Nauroy, Riqueval and Bellenglise."
+    years: "28 and 29 September 1918"
+    basis: "By the villages the sources name for the evening of 28 September in Flanders and for 29 September on the St Quentin Canal; between them a reconstruction."
+    claims: ["060.26", "060.42", "060.43", "060.45"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["st-quentin-canal-the-tunnel-and-the-cutting"] }
+  - id: german-1918-10-02
+    family: german
+    land: "As german-1918-09-29, with the Flanders advance at its end, east of Moorslede, Staden and Diksmuide and down the Lys to Comines, the defences round Cambrai overrun, and the breach in the Hindenburg Line 17 km wide."
+    years: "30 September to 2 October 1918"
+    basis: "By the line Moorslede-Staden-Diksmuide, the Lys to Comines, the objectives round Cambrai by 1 October and the 17 km breach; the edge a reconstruction."
+    claims: ["060.20", "060.27", "060.48"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["flanders"] }
+  - id: german-1918-10-05
+    family: german
+    land: "As german-1918-10-02, with the whole depth of the Hindenburg Line passed on about 30 km, the Beaurevoir line broken and Montbrehain and Beaurevoir taken."
+    years: "3 to 7 October 1918"
+    basis: "By Montbrehain and Beaurevoir and a front of about 30 km; the edge is a reconstruction."
+    claims: ["060.49", "060.50"]
+    reconstruction: "true"
+    sections: ["060", "070"]
+    pages: { "060": ["st-quentin-canal-beaurevoir"], "070": ["the-note-to-wilson"] }
+  - id: german-1918-10-10
+    family: german
+    land: "As german-1918-10-05, with Cambrai lost, Naves and Thun-Saint-Martin freed, and the front back on the Selle by Le Cateau, the Germans dug in north-east of Cambrai."
+    years: "8 to 16 October 1918"
+    basis: "By Cambrai, Naves, Thun-Saint-Martin and the river Selle, which the Germans held by 11 October; the edge is a reconstruction."
+    claims: ["070.22", "070.23", "070.25", "070.26"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["cambrai"] }
+  - id: german-1918-10-25
+    family: german
+    land: "The German Empire, Luxembourg and the parts of Belgium and France still held at the end of October: the Selle crossed and Le Cateau and Denain lost, the front east of the Selle and round Valenciennes towards the Sambre-Oise canal, the north of France and the Belgian coast given up towards the Metz-Bruges railway, the Kriemhilde line broken and the Argonne forest cleared, with the French on the Aisne."
+    years: "17 October to 31 October 1918"
+    basis: "By Le Cateau, the Selle, Denain, Valenciennes, the Sambre-Oise canal, the Côte de Châtillon, the Argonne forest and the Aisne. The north, Lille, Flanders and the coast, no claim places: it is inferred from the German armies going back across the land taken in 1914 towards the Metz-Bruges railway."
+    claims: ["070.18", "070.19", "070.20", "070.25", "070.28", "070.29", "070.30", "070.31"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["the-argonne-in-october", "the-selle"], "080": ["ludendorff-goes"] }
+  - id: german-1918-11-06
+    family: german
+    land: "As german-1918-10-25, with Valenciennes and Mont Houy lost, the Sambre forced from Le Quesnoy to the Sambre-Oise canal, the Forêt de Mormal cleared, and between the Meuse and the Argonne the line broken, Buzancy taken and the Meuse reached, with Sedan taken by the French."
+    years: "1 to 10 November 1918"
+    basis: "By places: Valenciennes on 2 November, Le Quesnoy and the Forêt de Mormal on the 4th, Buzancy and the Freya line, the Meuse heights, Sedan on 6 or 7 November; the edge is a reconstruction."
+    claims: ["080.13", "080.14", "080.15", "080.16", "080.17", "080.19", "080.21"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["the-fleet-refuses", "over-the-meuse", "the-sambre", "the-carriage-at-compiegne"] }
+  - id: german-1918-11-11
+    family: german
+    land: "The German Empire east of the Rhine and outside the bridgeheads, with Luxembourg and the parts of Belgium and France still held when the guns stop: Mons taken by the Canadians, the Americans across the Meuse, the front from Pont-à-Mousson to the Swiss border as in german-1918-03."
+    years: "11 November 1918"
+    basis: "By Mons and the Canadians about 8 km north-east of it, and the Americans over the Meuse from 8 November; the rest of the front is a reconstruction."
+    claims: ["080.15", "080.34"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["the-guns-stop"] }
+  - id: rhineland-1918
+    family: entente
+    land: "The German land west of the Rhine, Alsace-Lorraine with it, and the three bridgeheads of 30 km radius on the right bank at Cologne, Coblenz and Mainz, which the armistice has the German army leave within 31 days."
+    years: "11 November 1918"
+    basis: "The Rhine and three circles of 30 km round its crossings at Mainz, Coblenz and Cologne, as the text of the armistice gives them."
+    claims: ["080.32"]
+    sections: ["080"]
+    pages: { "080": ["the-guns-stop"] }
+notes: "One zone family holds land: german, the German Empire in its borders of 1914 drawn as one with the land its armies hold in the West, since a page shows a family in one zone. Each german zone is the whole front at one date, so a page takes one; a phase page shows the land held at the end of its days, and the cartographer draws the advance with routes. The Aisne page shows the salient to the Marne, german-1918-06-06, and draws the front of 27 May as a line, as rules.md says. The allied side has no zone: its land shows bare, and its families serve the routes, markers and cards. Only the guns-stop page has a second zone, rhineland-1918 of the entente family, which lies on top of the German land (priority 0). The borders of 1914 are a reconstruction from the map of that year, which no claim gives: Alsace-Lorraine, Eupen-Malmedy, North Schleswig, Posen, West and East Prussia and Memel are inside the Empire, so land holds Denmark, Poland, Russia and Lithuania. The German-held east of 1918 is not drawn: Brest-Litovsk and Riga are markers only, and the east belongs to another story. The box reaches from the Channel ports to Riga and Brest-Litovsk for the first page, and to Kiel for the fleet. Colours follow the story nearest in time, ataturk-turkish-republic, for british, french, italian and entente, and the other stories for american, portuguese, netherlands and russian; german, belgian, australian, canadian, new-zealand and sailors are new."
+read:
+  "010": "51c5fd0912acc82d82a9b2d038fb0a6d582fae7fd26bc0b93d70c22f2a33add2"
+  "020": "ed32e4949209e07b68fb83f116c0a8b893049989aed834b266132a0a8721fb28"
+  "030": "598d31a4a8225f837bbe11d072b77c3ef25dc6d24f32bfa6cc33ef60fe3464d8"
+  "040": "fb21bfa8c38b2764711a635cc389850311e8de5eed0a007d13813ea138941367"
+  "050": "9d5a6875738c8506e2d5ef0f04e9acf3e141de956a8b6cd0aa1d67fd36d9acbf"
+  "060": "68b29f249099625e05a674600e1f3e548aa2ac8cf7c3652adb4751957c2d4c83"
+  "070": "ff6ac5d6c6e26fef345970af7917fb08284dc53df08a100b0bf75d0ab2aac5dc"
+  "080": "8fa24771184e892629fc25ef5eef5a2139c16ee2c3e61686487ae47b62d5b050"

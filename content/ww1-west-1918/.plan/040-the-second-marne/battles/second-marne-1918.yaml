@@ -1,0 +1,175 @@
+id: second-marne-1918
+name: Second Battle of the Marne
+date: "15 July – 6 August 1918"
+sources:
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo106475-pdf-GOVPUB-D114-PURL-gpo106475.txt
+    gives: "McGeorge and Watson, The Marne (CMH, 2018): the German plan, the army group's strength and front, the armies on both sides of Reims, Gouraud's defence in depth, the hours of 15 July, the bridgehead, the end of the attack on 17 July, the tanks of 18 July, the retreat to the Ourcq and the Vesle, Soissons, the 45 km"
+    claims: ["040.22", "040.25", "040.26", "040.27", "040.28", "040.29", "040.32", "040.33", "040.34", "040.36", "040.40", "040.45", "040.47", "040.49", "040.50", "040.51", "040.54"]
+  - file: .wikipedia/Battle_of_Soissons_(1918).wiki
+    gives: "the salient's extent, the allied plan, the Tenth Army's order of 18 July north to south, the German Ninth Army, the lines of villages of 18 and 19 July (Lanza's German records), the order to come back over the Marne, the withdrawal from 19/20 July, Soissons on 2 August, the front on the Vesle on 6 August"
+    claims: ["040.23", "040.27", "040.30", "040.36", "040.37", "040.38", "040.39", "040.41", "040.42", "040.43", "040.45", "040.47", "040.48", "040.50"]
+  - file: .wikipedia/Second_Battle_of_the_Marne.wiki
+    gives: "the raid of 14 July, the main line four to five km back, the crossing near Dormans and the 38th Infantry, the British and Italians on the Ardre, the German losses (Hart)"
+    claims: ["040.24", "040.28", "040.29", "040.33", "040.46", "040.48", "040.52"]
+  - file: .wikipedia/German_spring_offensive.wiki
+    gives: "Hart: the three armies of 15 July, no surprise, the attack east of Reims held in the forward zone, the crossing south-west of Reims, the counter-attack on the west side, the salient given up by 7 August, Hagen cancelled"
+    claims: ["040.22", "040.25", "040.28", "040.29", "040.32", "040.33", "040.37", "040.48", "040.50"]
+  - file: .references/army.mil-rticle-208436-national-guardsmen-of-the-rainbow-division-stopped-germans-cold-in-1918-battle.txt
+    gives: "Goldenberg: Gouraud, the 42nd Division in the Fourth Army, the empty trenches of 15 July (Binding)"
+    claims: ["040.26", "040.32", "040.54"]
+  - file: .references/abmc.gov-news-events-news-wwi-battlefield-tours-aisne-marne-offensive.txt
+    gives: "ABMC: the Tenth Army's 1,500 guns and no preparatory bombardment, three French armies against the salient, the 42nd Division near Navarin Farm"
+    claims: ["040.39", "040.46", "040.54"]
+ground:
+  field: >-
+    The salient won on the Aisne in May, which runs from just west of Reims to Noyon and south to Château-Thierry on
+    the Marne (040.23), and the chalk country of Champagne east of Reims. The German attack of 15 July runs on a front
+    from Château-Thierry almost to the Argonne (040.25). West of Reims the line rests on the Marne: the Germans on the
+    north bank, the French Sixth Army on the south bank, and the crossing is made either side of Dormans (040.27,
+    040.33). East of Reims Gouraud's Fourth Army holds in depth: a thinly held front line, strong points behind it, and
+    the main line several kilometres back on a reverse slope (040.29), the American 42nd Division near Navarin Farm,
+    about 30 km east of the city (040.54). The west side of the salient faces the Forêt de Retz, where the Tenth Army
+    gathers (040.41), and the plateau south-west of Soissons (040.30); the road from Soissons to Château-Thierry and
+    the railway south from Soissons are the salient's supply line (040.37). The east side runs along the valley of the
+    Ardre south-west of Reims (040.30, 040.46). Behind the salient lie the Ourcq near Fère-en-Tardenois (040.45) and the
+    Vesle from Soissons to Reims, where the front ends on 6 August (040.48). The Marne and the Aisne are in
+    second-marne-1918-ground.geojson (Natural Earth); OpenStreetMap gave no answer for the Vesle, the Ourcq and the
+    Ardre, so the implementor draws those three as estimates along their courses of today, or leaves them out. The
+    places are drawn at their places of today: Reims about [4.03, 49.26], Château-Thierry about [3.40, 49.05], Dormans
+    about [3.64, 49.07], Soissons about [3.32, 49.38], Fère-en-Tardenois about [3.52, 49.20], Navarin Farm about
+    [4.56, 49.22], Vierzy about [3.28, 49.29], Berzy-le-Sec about [3.32, 49.33], Grand-Rozoy about [3.38, 49.24], and
+    the Forêt de Retz about [3.10, 49.25].
+  facing: >-
+    On 15 July the German Third Army faces south against the Fourth Army east of Reims, and the Seventh Army faces
+    south across the Marne against the Sixth Army (040.25, 040.27). The German Ninth Army faces west from the west side
+    of the salient against the Tenth Army, which faces east (040.27, 040.41); on 18 July the Tenth and Sixth Armies
+    attack eastward and the Fifth Army westward up the east side along the Ardre (040.30, 040.37, 040.46).
+  front: >-
+    119 km for the German attack of 15 July, Château-Thierry almost to the Argonne (CMH, 040.25); the bridgehead south
+    of the Marne about 6 km deep on about 14 km (040.33); the front shortened by about 45 km when the salient is given
+    up (Foch, through CMH, 040.49). The width of the counter-attack of 18 July is unknown.
+  basis: sourced
+sides:                         # each side from the west flank to the east
+  - name: German Empire
+    family: german
+    units:
+      - { id: ninth-army, type: army, commander: Johannes von Eben, strength: "three corps of three divisions (VII, XXXIX Reserve, XIII) and four divisions in reserve (Lanza)", claim: "040.41" }
+      - { id: seventh-army, type: army, commander: Max von Boehn, strength: "nearly half the guns of the offensive (CMH); seven divisions across the Marne (Stallings), elements of six south of it by 16 July (CMH)", claim: "040.27" }
+      - { id: third-army, type: army, commander: Karl von Einem, strength: "of the 22 divisions east of Reims, elements of at least six against the 42nd Division (CMH)", claim: "040.25" }
+  - name: France
+    family: french
+    units:
+      - { id: tenth-army, type: army, commander: Charles Mangin, strength: "twenty-two infantry and three cavalry divisions; 1,500 guns (ABMC)", claim: "040.40" }
+      - { id: i-corps, type: corps, strength: "69th and 153rd Divisions", claim: "040.38" }
+      - { id: xx-corps, type: corps, commander: General Berdoulat, strength: "American 1st, Moroccan 1st and American 2nd Divisions", claim: "040.38" }
+      - { id: moroccan-1st-division, type: infantry, strength: unknown, claim: "040.38" }
+      - { id: xxx-corps, type: corps, strength: "38th and 48th Divisions", claim: "040.38" }
+      - { id: xi-corps, type: corps, strength: "128th and 41st Divisions", claim: "040.38" }
+      - { id: tank-brigade-2, type: tanks, strength: "324 tanks, 225 on the field on 18 July (CMH)", claim: "040.40" }
+      - { id: sixth-army, type: army, commander: Jean Degoutte, strength: "154 tanks on 18 July (CMH); its divisions unknown", claim: "040.27" }
+      - { id: french-73rd-division, type: infantry, strength: unknown, claim: "040.34" }
+      - { id: fifth-army, type: army, commander: Henri Berthelot, strength: unknown, claim: "040.46" }
+      - { id: fourth-army, type: army, commander: Henri Gouraud, strength: unknown, claim: "040.26" }
+      - { id: iv-corps, type: corps, strength: unknown, claim: "040.28" }
+      - { id: xxi-corps, type: corps, strength: "French 13th and 170th Divisions, with the American 42nd behind them", claim: "040.54" }
+  - name: United States
+    family: american
+    units:
+      - { id: us-1st-division, type: infantry, strength: unknown, claim: "040.38" }
+      - { id: us-2nd-division, type: infantry, strength: unknown, claim: "040.38" }
+      - { id: us-iii-corps, type: corps, strength: unknown, claim: "040.38" }
+      - { id: us-3rd-division, type: infantry, strength: "with the 38th Infantry", claim: "040.33" }
+      - { id: us-42nd-division, type: infantry, strength: unknown, claim: "040.54" }
+  - name: Britain
+    family: british
+    units:
+      - { id: british-51st-division, type: infantry, strength: unknown, claim: "040.46" }
+      - { id: british-62nd-division, type: infantry, strength: unknown, claim: "040.46" }
+  - name: Italy
+    family: italian
+    units:
+      - { id: italian-corps, type: corps, strength: unknown, claim: "040.46" }
+phases:
+  - page: second-marne-the-german-attack
+    title: "The Second Marne: the German attack"
+    opens: >-
+      The front of 14 July (zone german-1918-07-04). East of Reims the Third Army stands north of the Fourth Army's
+      front line (040.25); the Fourth Army has emptied that line and holds its main line several kilometres behind it
+      (040.29), with the XXI Corps' 13th and 170th Divisions in front and the American 42nd Division in second-line
+      positions near Navarin Farm, about 30 km east of Reims (040.54); the IV Corps holds part of the same army's front
+      (040.28). West of Reims the Seventh Army stands on the north bank of the Marne, the Sixth Army on the south bank
+      (040.27), the American 3rd Division on the river from the outskirts of Château-Thierry to the Surmelin, west of
+      Dormans, the 38th Infantry on its right (040.33; the sector from the CMH pamphlet, govinfo gpo106475 lines
+      946-951); five divisions moved
+      by Pétain stand east of Château-Thierry (040.34, drawn as part of the Sixth Army). The French 73rd Division stands
+      south of the Marne behind the Sixth Army's line (reconstruction, from where it is attacked on 17 July, 040.34).
+      On the west side of the salient the Ninth Army faces the Tenth Army, which gathers in the Forêt de Retz (040.27,
+      040.41). The Fifth Army holds the east side of the salient along the Ardre (040.30).
+    moves:
+      - { unit: iv-corps, does: "raids the German trenches at 20:00 on 14 July and brings in 27 prisoners who give the hour of the attack", basis: sourced, claim: "040.28" }
+      - { unit: fourth-army, does: "its guns open on the German assembly areas from 23:30 on 14 July, about half an hour before the German bombardment", basis: sourced, claim: "040.32" }
+      - { unit: third-army, does: "bombards the nearly empty forward trenches from 00:10 on 15 July, attacks at 03:50, takes the forward zone and is stopped on the intact main line", basis: sourced, claim: "040.32" }
+      - { unit: us-42nd-division, does: "holds the main line against seven German attacks and by evening retakes the first-line trenches", basis: sourced, claim: "040.32" }
+      - { unit: seventh-army, does: "crosses the Marne in boats and rafts and on bridges, the first men on the south bank at 02:10, and by evening holds a bridgehead either side of Dormans, up to 6 km deep on 14 km", basis: sourced, claim: "040.33" }
+      - { unit: us-3rd-division, does: "the 38th Infantry holds its bank of the river", basis: sourced, claim: "040.33" }
+      - { unit: tenth-army, does: "keeps its preparations at Foch's order, after Pétain would have taken its reserves south of the Marne", basis: sourced, claim: "040.36" }
+      - { unit: seventh-army, does: "makes a last minor attack on the French 73rd Division on the morning of 17 July, and is driven back across the Marne by the end of the day (CMH)", basis: sourced, claim: "040.34" }
+    decides: >-
+      East of Reims the Germans get no further than the forward zone (040.29, 040.32); west of it they win a bridgehead
+      south of the Marne but no more, and by 17 July the supreme command ends the attack and Ludendorff leaves for
+      Flanders (040.34). The front drawn at the end is zone german-1918-07-16.
+  - page: second-marne-the-counter-attack
+    title: "The Second Marne: the counter-attack"
+    opens: >-
+      The front of 16 and 17 July (zone german-1918-07-16). On the west side of the salient the Tenth Army stands north
+      to south: I Corps (69th and 153rd Divisions), XX Corps (American 1st, Moroccan 1st and American 2nd Divisions),
+      XXX Corps (38th and 48th) and XI Corps (128th and 41st), the American III Corps in reserve behind them, and the
+      Sixth Army south of it (040.38); the 2nd Tank Brigade's tanks go with the Tenth Army (040.40). Facing them is the
+      Ninth Army with three corps south of the Aisne, and the right of the Seventh Army (040.41, 040.42). Seventh Army
+      troops still stand south of the Marne (040.42; CMH has them driven back on the 17th, 040.34). The Fifth Army
+      stands on the east side, the Fourth Army and the Third Army east of Reims as at the end of the attack (040.30,
+      040.32).
+    moves:
+      - { unit: tenth-army, does: "attacks at 04:35 on 18 July with no preparatory bombardment, behind a rolling barrage, tanks and then infantry", basis: sourced, claim: "040.39" }
+      - { unit: tank-brigade-2, does: "225 tanks reach the field on 18 July and go forward with the infantry", basis: sourced, claim: "040.40" }
+      - { unit: xx-corps, does: "attacks in the middle of the Tenth Army, the Moroccan 1st Division between the two American divisions", basis: sourced, claim: "040.38" }
+      - { unit: i-corps, does: "advances on the Tenth Army's north flank toward Vauxbuin", basis: reconstruction, why: "its place north of XX Corps (040.38) and the line of noon on 18 July, whose north end is Vauxbuin (040.42)" }
+      - { unit: xi-corps, does: "advances on the Tenth Army's south flank toward Chouy", basis: reconstruction, why: "its place south of XXX Corps (040.38) and the line of noon on 18 July (040.42)" }
+      - { unit: sixth-army, does: "attacks south of the Tenth Army after a half-hour preparation that does not come before the Tenth's jump-off", basis: sourced, claim: "040.39" }
+      - { unit: ninth-army, does: "is pushed back by noon to the line Vauxbuin, Missy-aux-Bois, Chaudun, Vierzy, east of Villers-Hélon, Villers-le-Petit, Chouy, Neuilly-Saint-Front, Macogny and Breuil, takes Vierzy back in the afternoon and leaves it in the evening", basis: sourced, claim: "040.42" }
+      - { unit: seventh-army, does: "is ordered on the night of 18 July to bring its troops south of the Marne back to the north bank", basis: sourced, claim: "040.42" }
+      - { unit: tenth-army, does: "attacks again from 04:00 on 19 July and by evening stands on the line Berzy-le-Sec, Visigneux, Charentigny and Tigny", basis: sourced, claim: "040.43" }
+      - { unit: ninth-army, does: "falls back to that line, and the single line of communications into the salient comes under the allied guns", basis: sourced, claim: "040.43" }
+    decides: >-
+      The supply line of the salient lies under the allied guns, and the Germans decide to withdraw by stages from the
+      night of 19 to 20 July (040.43). The front drawn at the end is zone german-1918-07-19.
+  - page: second-marne-the-retreat
+    title: "The Second Marne: the retreat to the Vesle"
+    opens: >-
+      The front of the evening of 19 July (zone german-1918-07-19): the Tenth Army on the line Berzy-le-Sec,
+      Visigneux, Charentigny and Tigny south-west of Soissons, the Sixth Army south of it (040.43), the Germans back on
+      the north bank of the Marne (040.42), the Fifth Army on the east side along the Ardre (040.30). The Ninth and
+      Seventh Armies hold the salient between them, the Ninth in Soissons (040.45).
+    moves:
+      - { unit: seventh-army, does: "begins to withdraw in the night of 19 to 20 July, leaving the southern part of the salient from 22 July by stages behind rearguards", basis: sourced, claim: "040.45" }
+      - { unit: ninth-army, does: "falls back by stages while holding Soissons", basis: sourced, claim: "040.45" }
+      - { unit: tenth-army, does: "presses east toward the plateaus north of Fère-en-Tardenois, as Foch's instruction of 20 July sets it", basis: sourced, claim: "040.45" }
+      - { unit: sixth-army, does: "follows north across the Marne toward the Ourcq at Fère-en-Tardenois, on the Tenth Army's right", basis: sourced, claim: "040.45" }
+      - { unit: us-3rd-division, does: "goes forward with the Sixth Army over the Marne", basis: reconstruction, why: "its place in the Sixth Army on the Marne (040.33) and that army's advance (040.45); no source read follows the division after 17 July" }
+      - { unit: fifth-army, does: "attacks westward down the valley of the Ardre", basis: sourced, claim: "040.46" }
+      - { unit: british-51st-division, does: "attacks down the Ardre valley with the Fifth Army", basis: sourced, claim: "040.46" }
+      - { unit: british-62nd-division, does: "attacks down the Ardre valley beside the 51st", basis: sourced, claim: "040.46" }
+      - { unit: italian-corps, does: "attacks down the Ardre valley beside the two British divisions", basis: sourced, claim: "040.46" }
+      - { unit: seventh-army, does: "makes its main stand short of the Vesle on the Ourcq near Fère-en-Tardenois", basis: sourced, claim: "040.45" }
+      - { unit: tenth-army, does: "attacks again on 1 August and takes several villages near the heights of Grand-Rozoy, which French and British divisions hold against counter-attacks", basis: sourced, claim: "040.47" }
+      - { unit: ninth-army, does: "draws the bulk of its forces back to the Vesle in the night of 1 to 2 August, and the last Germans leave Soissons on 2 August", basis: sourced, claim: "040.47" }
+    decides: >-
+      By 6 August the front runs straight along the Vesle from Soissons to Reims, and the Germans stand on the Aisne
+      and the Vesle (040.48), on a front about 45 km shorter (040.49). Hagen is cancelled on 21 July (040.50). The
+      front drawn at the end is zone german-1918-08-06.
+card:
+  site: the Marne salient from Soissons to Château-Thierry and Reims, and Champagne east of Reims
+  sides:
+    - { name: German Empire, family: german, commanders: [Erich Ludendorff, Crown Prince Wilhelm, Max von Boehn, Karl von Einem, Johannes von Eben], strength: "McGeorge and Watson (CMH): the army group of the German Crown Prince, about 650,000 men in 48 divisions with 6,353 guns, on 15 July", casualties: "Hart: about 168,000; 29,367 prisoners, 793 guns and 3,000 machine guns taken" }
+    - { name: "France, with American, British and Italian divisions", family: french, commanders: [Ferdinand Foch, Philippe Pétain, Henri Gouraud, Jean Degoutte, Charles Mangin, Henri Berthelot], strength: "McGeorge and Watson (CMH): the Tenth Army 22 infantry and 3 cavalry divisions; 478 tanks with the Tenth and Sixth Armies" }
+  outcome: "Allied victory: the German attack is stopped by 17 July, and the counter-attack from 18 July drives the Germans out of the Marne salient to the Vesle by 6 August"

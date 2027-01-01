@@ -1,0 +1,25 @@
+lnglat: [5.75, 48.95]
+name: "Battle of Saint-Mihiel"
+date: "12–16 September 1918"
+result: "American and French victory: the salient cut off at Vigneulles on 13 September, as the Germans had begun to leave it"
+source: https://www.abmc.gov/news-events/news/wwi-battlefield-tours-st-mihiel/
+default_language: en
+images: [saint-mihiel-american-infantry-1918]
+families:
+  american: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "American First Army"
+    color: american
+    commanders: ["John J. Pershing", "Hunter Liggett", "Joseph T. Dickman", "George H. Cameron"]
+    strength: "Carter: over half a million Americans in the buildup, some 3,000 guns and 1,481 aircraft; ABMC: nearly 1,500 aircraft"
+  - name: "French troops under Pershing"
+    color: french
+    commanders: []
+    strength: "Carter and the article: 110,000"
+  - name: "Army Detachment C"
+    color: german
+    commanders: ["Georg Fuchs"]
+    strength: "Carter: eight full divisions and two separate brigades on the forward face, with the Metz Group and two divisions in reserve behind it"
+    casualties: "ABMC: about 16,000 men and 443 guns"

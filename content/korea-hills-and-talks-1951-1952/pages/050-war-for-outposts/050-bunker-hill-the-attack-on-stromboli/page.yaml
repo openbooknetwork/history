@@ -1,0 +1,39 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/bunker-hill-1952.mjs. Change it there and run it again.
+title: "Bunker Hill: the Attack on Stromboli"
+date: "13 – 14 August 1952"
+when: { from: 1952-08-13, to: 1952-08-14 }
+zones: []
+routes: []
+sources:
+  - "Pat Meid and James M. Yingling, U.S. Marine Operations in Korea, vol. 5: Operations in West Korea, ch. III"
+  - "Bernard C. Nalty, Stalemate: U.S. Marines from Bunker Hill to the Hook"
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. XIII"
+bbox: [126.72161, 37.95477, 126.78761, 37.99913]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: usa, style: trench, width: 40, id: main-line, name: Main line of the US 1st Marines, path: [[126.72803, 37.95307], [126.73277, 37.95636], [126.73532, 37.959], [126.73938, 37.9607], [126.74452, 37.96355], [126.75067, 37.96499], [126.75518, 37.96606], [126.75849, 37.96845], [126.76102, 37.97704], [126.76402, 37.98406], [126.77302, 37.98958], [126.78202, 37.9951]]}
+  units:
+    - {side: usa, type: infantry, at: [126.73402, 37.96048], width: 160, depth: 130, facing: 325, id: hill-124-platoon, name: A platoon of marines on Hill 124}
+    - {side: china, type: infantry, at: [126.74779, 37.96825], width: 200, depth: 130, facing: 145, id: siberia-garrison, name: 'Chinese on Siberia, Hill 58A'}
+    - {side: china, type: infantry, at: [126.74769, 37.97423], width: 200, depth: 130, facing: 145, id: hill-120-outpost, name: Chinese outpost on Hill 120}
+    - {side: usa, type: infantry, at: [126.7378, 37.96722], width: 340, depth: 130, facing: 325, id: h-company-7th-marines, name: 'H Company, US 7th Marines, on Bunker Hill from before noon on 13 August'}
+    - {side: usa, type: infantry, at: [126.73522, 37.95596], width: 190, depth: 130, facing: 325, id: b-company, name: 'B Company, US 1st Marines: on the near slope in the night of 12 August, relieved before noon on 13 August'}
+    - {side: usa, type: infantry, at: [126.73867, 37.95788], width: 190, depth: 130, facing: 325, id: i-company, name: 'I Company, US 1st Marines: on the near slope in the night of 12 August, relieved before noon on 13 August'}
+    - {side: china, type: infantry, at: [126.73399, 37.97029], width: 420, depth: 130, facing: 145, id: night-attack-of-13-august, name: 'About a reinforced Chinese battalion, thrown back after nearly four hours'}
+    - {side: china, type: infantry, at: [126.75306, 37.97327], width: 230, depth: 130, facing: 145, id: evening-attack-of-13-august, name: 'A reinforced Chinese company, which attacks at 21:00'}
+    - {side: usa, type: infantry, at: [126.77224, 37.99222], width: 190, depth: 130, facing: 325, id: stromboli-outpost, name: 'Marine outpost on Stromboli, Hill 48A, surrounded in the night'}
+    - {side: usa, type: infantry, at: [126.77552, 37.99338], width: 190, depth: 130, facing: 325, id: stromboli-relief, name: The platoon that breaks through to Stromboli before dawn}
+    - {side: china, type: infantry, at: [126.77158, 37.99627], width: 240, depth: 130, facing: 145, id: stromboli-attack, name: 'Chinese infantry, which withdraws to the north, where the Chinese hold Hill 104'}
+  arrows:
+    - {side: china, path: [[126.77173, 37.99547], [126.77196, 37.99427], [126.77189, 37.99308]], width: 55, id: stromboli-attack, name: The Chinese attack Stromboli}
+    - {side: china, path: [[126.77294, 37.99614], [126.77628, 37.99568], [126.77821, 37.99333]], width: 55, id: stromboli-attack, name: The Chinese attack the main line behind Stromboli}
+    - {side: china, path: [[126.76987, 37.9919], [126.76913, 37.99369], [126.76996, 37.99559]], width: 55, id: stromboli-attack, name: The Chinese withdraw to the north, style: dashed}
+    - {side: usa, path: [[126.77741, 37.98824], [126.77693, 37.99052], [126.77589, 37.99265]], width: 55, id: stromboli-relief, name: A platoon breaks through to the outpost}
+    - {side: china, path: [[126.73469, 37.9698], [126.73593, 37.96872], [126.73738, 37.96754]], width: 70, id: night-attack-of-13-august, name: The Chinese attack in front}
+    - {side: china, path: [[126.73232, 37.9687], [126.73308, 37.96548], [126.7353, 37.96406], [126.73667, 37.96527]], width: 60, id: night-attack-of-13-august, name: The Chinese come at the hill from the rear}
+    - {side: china, path: [[126.75229, 37.9724], [126.75101, 37.9696], [126.75006, 37.96752], [126.74635, 37.967], [126.73962, 37.9684]], width: 60, id: evening-attack-of-13-august, name: 'A Chinese company comes by the draw east of Siberia, 21:00 on 13 August'}
+    - {side: usa, path: [[126.74948, 37.96344], [126.74569, 37.96553], [126.7406, 37.96745]], width: 55, id: h-company-7th-marines, name: H Company goes up to take over the hill}
+    - {side: usa, path: [[126.73783, 37.96624], [126.73773, 37.9621], [126.73529, 37.95682]], width: 55, id: b-company, name: B Company is relieved and leaves the hill, style: dashed}
+    - {side: usa, path: [[126.73877, 37.96676], [126.73953, 37.96321], [126.73856, 37.95864]], width: 55, id: i-company, name: I Company is relieved and leaves the hill, style: dashed}
+markers: [bunker-hill-the-attack-on-stromboli-bunker-hill, bunker-hill-the-attack-on-stromboli-stromboli]

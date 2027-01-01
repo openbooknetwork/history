@@ -1,0 +1,7 @@
+On 26 August the North Koreans counterattack in strength and drive the South Korean 36th Regiment off [Hill 983](@bloody-ridge-the-counterattack-hill-983). Only now does General [Clark Ruffner](@bloody-ridge-the-counterattack-ruffner) of the US 2nd Division send in American infantry: two companies from the 2nd Battalion of his 9th Regiment. They cannot win the hill back. Ruffner is furious and orders the 9th Regiment to attack at once.
+
+On 27 August the 2nd Battalion attacks Hill 983 again, this time from [Hill 940](@bloody-ridge-the-counterattack-hill-940). It fails, and in the evening it goes back to the village of [Worun-ri](@bloody-ridge-the-counterattack-worun-ri). The South Koreans are worn out. In ten days their regiment has lost over 1,000 men, about a quarter of them killed or missing. That day, or in the night after it, parts of the regiment break and run, and the panic spreads to some of the Americans.
+
+On 28 August the 3rd Battalion attacks along the ridge from the east. It does not even reach [Hill 773](@bloody-ridge-the-counterattack-hill-773), its first goal. After a surprise attack in the night it too falls back to Worun-ri. Hill by hill, the ridge is North Korean again.
+
+On 30 August the Americans try from the front. The 1st and 2nd Battalions climb straight north towards Hill 940. North Korean fire stops both a few hundred metres below the crest, and before dark they are ordered back. In one company a sergeant counts 22 men left. Guns fire smoke shells to hide the men who carry the wounded down the hill. The dead stay behind.

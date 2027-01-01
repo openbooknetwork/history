@@ -1,0 +1,33 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/bloody-ridge-1951.mjs. Change it there and run it again.
+title: "Bloody Ridge: The Counterattack"
+date: "26 – 30 August 1951"
+when: { from: 1951-08-26, to: 1951-08-30 }
+zones: []
+routes: []
+sources:
+  - "R. A. Gugeler, Combat Actions in Korea, US Army, ch. 16"
+  - "B. R. Gibby, Fire and Maneuver: the 2nd Infantry Division at the Punchbowl, West Point"
+  - "W. G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. V"
+  - "J. Miller, O. J. Carroll and M. E. Tackley, Korea 1951–1953, US Army, ch. VI"
+  - "Park Jae-gwang, the battle of Bloody Ridge, Encyclopedia of Korean Culture, in Korean"
+bbox: [127.99649, 38.23184, 128.0514, 38.26667]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: north-korea, type: infantry, at: [128.0105, 38.25907], width: 900, depth: 260, facing: 180, id: north-korean-reserve, name: 'North Korean reserves, who counterattack in strength on 26 August'}
+    - {side: north-korea, type: infantry, at: [128.0228, 38.25635], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-940, name: 'North Koreans on Hill 940, whose fire stops two American battalions on 30 August'}
+    - {side: north-korea, type: infantry, at: [128.034, 38.25635], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-773, name: 'North Koreans on Hill 773, by 28 August'}
+    - {side: south-korea, type: infantry, at: [128.00507, 38.24269], width: 800, depth: 260, facing: 0, id: south-korean-36th-regiment, name: 'The South Korean 36th Regiment, driven off Hill 983 on 26 August'}
+    - {side: usa, type: infantry, at: [128.01971, 38.24785], width: 440, depth: 220, facing: 0, id: us-9th-regiment-2nd-battalion, name: 'The 2nd Battalion of the US 9th Regiment, stopped below Hill 940 on 30 August; two of its companies fail against Hill 983 on 26 August'}
+    - {side: usa, type: infantry, at: [128.02589, 38.24785], width: 440, depth: 220, facing: 0, id: us-9th-regiment-1st-battalion, name: 'The 1st Battalion of the US 9th Regiment under Gaylord Bishop, stopped below Hill 940 on 30 August and ordered back'}
+    - {side: usa, type: infantry, at: [128.04625, 38.25346], width: 440, depth: 220, facing: 270, id: us-9th-regiment-3rd-battalion, name: 'The 3rd Battalion of the US 9th Regiment, which does not reach Hill 773 on 28 August'}
+  arrows:
+    - {side: north-korea, path: [[128.0105, 38.25762], [128.01039, 38.25536], [128.0105, 38.25246]], width: 150, id: north-korean-reserve, name: 'The North Koreans counterattack Hill 983, 26 August'}
+    - {side: south-korea, path: [[128.0093, 38.24975], [128.00793, 38.24722], [128.00587, 38.24414]], width: 110, id: south-korean-36th-regiment, name: 'The South Koreans are driven off Hill 983, 26 August', style: dashed}
+    - {side: south-korea, path: [[128.00507, 38.24124], [128.00621, 38.23726], [128.01022, 38.23319]], width: 110, id: south-korean-36th-regiment, name: 'Parts of the South Korean 36th Regiment break and run, 27 August or the night after it', style: dashed}
+    - {side: usa, path: [[128.02108, 38.25291], [128.01708, 38.25246], [128.01216, 38.25156]], width: 90, id: us-9th-regiment-2nd-battalion, name: 'The 2nd Battalion attacks Hill 983 from Hill 940 and fails, 27 August; that evening it goes back to Worun-ri'}
+    - {side: usa, path: [[128.01937, 38.23817], [128.01937, 38.24224], [128.01971, 38.24658]], width: 110, id: us-9th-regiment-2nd-battalion, name: 'The 2nd Battalion attacks straight north, 30 August'}
+    - {side: usa, path: [[128.02623, 38.23817], [128.02623, 38.24224], [128.02589, 38.24658]], width: 110, id: us-9th-regiment-1st-battalion, name: 'The 1st Battalion attacks straight north, 30 August'}
+    - {side: usa, path: [[128.04465, 38.25355], [128.04168, 38.25373], [128.03824, 38.25391]], width: 110, id: us-9th-regiment-3rd-battalion, name: 'The 3rd Battalion attacks along the ridge from the east, 28 August'}
+    - {side: usa, path: [[128.04625, 38.2512], [128.04511, 38.24495], [128.03882, 38.23862]], width: 90, id: us-9th-regiment-3rd-battalion, name: The 3rd Battalion falls back to Worun-ri after a surprise attack in the night, style: dashed}
+markers: [bloody-ridge-the-counterattack-hill-983, bloody-ridge-the-counterattack-hill-940, bloody-ridge-the-counterattack-hill-773, bloody-ridge-the-counterattack-worun-ri, bloody-ridge-the-counterattack-ruffner]

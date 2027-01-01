@@ -1,0 +1,37 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/bunker-hill-1952.mjs. Change it there and run it again.
+title: "Bunker Hill: the Night Climb"
+date: "11 – 12 August 1952"
+when: { from: 1952-08-11, to: 1952-08-12 }
+zones: []
+routes: []
+sources:
+  - "Pat Meid and James M. Yingling, U.S. Marine Operations in Korea, vol. 5: Operations in West Korea, ch. III"
+  - "Bernard C. Nalty, Stalemate: U.S. Marines from Bunker Hill to the Hook"
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. XIII"
+bbox: [126.72488, 37.95355, 126.76185, 37.9809]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: usa, style: trench, width: 40, id: main-line, name: Main line of the US 1st Marines, path: [[126.72803, 37.95307], [126.73277, 37.95636], [126.73532, 37.959], [126.73938, 37.9607], [126.74452, 37.96355], [126.75067, 37.96499], [126.75518, 37.96606], [126.75849, 37.96845], [126.76102, 37.97704], [126.76402, 37.98406], [126.77302, 37.98958], [126.78202, 37.9951]]}
+  units:
+    - {side: usa, type: infantry, at: [126.73402, 37.96048], width: 160, depth: 90, facing: 325, id: hill-124-platoon, name: A platoon of marines on Hill 124}
+    - {side: china, type: infantry, at: [126.74779, 37.96825], width: 200, depth: 90, facing: 145, id: siberia-garrison, name: 'Chinese on Siberia, Hill 58A'}
+    - {side: china, type: infantry, at: [126.74769, 37.97423], width: 200, depth: 90, facing: 145, id: hill-120-outpost, name: Chinese outpost on Hill 120}
+    - {side: china, type: infantry, at: [126.75453, 37.97315], width: 200, depth: 90, facing: 145, id: hill-110-outpost, name: Chinese outpost on Hill 110}
+    - {side: usa, type: infantry, at: [126.73983, 37.96658], width: 170, depth: 90, facing: 325, id: b-company, name: 'B Company, US 1st Marines: takes the hill in the night, then falls back to the near slope'}
+    - {side: usa, type: infantry, at: [126.73796, 37.96554], width: 170, depth: 90, facing: 325, id: i-company, name: 'I Company, US 1st Marines, sent up on the afternoon of 12 August'}
+    - {side: usa, type: armour, at: [126.7579, 37.96967], width: 200, depth: 100, facing: 325, id: feint-tanks, name: 'Eight tanks, four with searchlights and four with flamethrowers'}
+    - {side: usa, type: infantry, at: [126.75596, 37.96517], width: 160, depth: 90, facing: 325, id: feint-platoon, name: 'Marines of D Company, back on the main line by midnight'}
+    - {side: china, type: infantry, at: [126.73709, 37.96804], width: 320, depth: 100, facing: 145, id: attack-of-12-august, name: 'More than 350 Chinese, on the far slope from the evening of 12 August'}
+    - {side: china, type: infantry, at: [126.73829, 37.97235], width: 170, depth: 90, facing: 145, id: bunker-hill-garrison, name: 'Chinese garrison of Bunker Hill, driven off in the night'}
+  arrows:
+    - {side: usa, path: [[126.75714, 37.9688], [126.7547, 37.96668], [126.75144, 37.96674], [126.74891, 37.96788]], width: 45, id: feint-tanks, name: 'The tanks attack Siberia, to draw the eyes of the Chinese away'}
+    - {side: usa, path: [[126.75557, 37.96561], [126.75316, 37.96835], [126.75084, 37.96884], [126.74906, 37.96873]], width: 45, id: feint-platoon, name: Marines of D Company come over Hill 56A and take Siberia}
+    - {side: usa, path: [[126.74567, 37.96287], [126.74323, 37.96549], [126.74118, 37.96733], [126.73966, 37.96803]], width: 45, id: b-company, name: B Company climbs Bunker Hill in the dark}
+    - {side: usa, path: [[126.73868, 37.95866], [126.73738, 37.96202], [126.73702, 37.96369], [126.73724, 37.96487]], width: 45, id: i-company, name: I Company comes up from the main line}
+    - {side: china, path: [[126.73924, 37.9689], [126.73907, 37.97036], [126.73853, 37.97177]], width: 45, id: bunker-hill-garrison, name: The Chinese garrison is driven off the hill, style: dashed}
+    - {side: china, path: [[126.72855, 37.96683], [126.73192, 37.96727], [126.73524, 37.96729]], width: 55, id: attack-of-12-august, name: More than 350 Chinese attack from Hill 123}
+  clashes:
+    - {at: [126.73793, 37.96707], size: 110}
+    - {at: [126.74838, 37.96758], size: 100}
+markers: [bunker-hill-the-night-climb-bunker-hill, bunker-hill-the-night-climb-siberia, bunker-hill-the-night-climb-hill-56a, bunker-hill-the-night-climb-hill-123, bunker-hill-the-night-climb-hill-124]

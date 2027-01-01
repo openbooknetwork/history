@@ -1,0 +1,30 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/bloody-ridge-1951.mjs. Change it there and run it again.
+title: "Bloody Ridge: Round Both Sides"
+date: "31 August – 5 September 1951"
+when: { from: 1951-08-31, to: 1951-09-05 }
+zones: []
+routes: []
+sources:
+  - "R. A. Gugeler, Combat Actions in Korea, US Army, ch. 16"
+  - "W. G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. V"
+  - "B. R. Gibby, Fire and Maneuver: the 2nd Infantry Division at the Punchbowl, West Point"
+  - "Park Jae-gwang, the battle of Bloody Ridge, Encyclopedia of Korean Culture, in Korean"
+bbox: [127.98963, 38.24133, 128.05826, 38.29245]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: north-korea, type: infantry, at: [128.0105, 38.25364], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-983, name: 'North Koreans on Hill 983, who leave it and go north'}
+    - {side: north-korea, type: infantry, at: [128.0228, 38.25635], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-940, name: 'North Koreans on Hill 940, who fire on the Americans before Hill 773, then leave and go north'}
+    - {side: north-korea, type: infantry, at: [128.034, 38.25717], width: 440, depth: 220, facing: 90, id: north-koreans-on-hill-773, name: 'North Koreans on Hill 773, which they lose on 3 September'}
+    - {side: usa, type: infantry, at: [128.04511, 38.254], width: 440, depth: 240, facing: 270, id: us-9th-regiment-1st-battalion, name: 'The 1st Battalion of the US 9th Regiment under Gaylord Bishop, which attacks Hill 773 from the east'}
+    - {side: usa, type: infantry, at: [128.05311, 38.25717], width: 700, depth: 280, facing: 0, id: us-38th-regiment, name: 'Parts of the US 38th Regiment, attacking beside the ridge to cut it off'}
+    - {side: usa, type: infantry, at: [127.99592, 38.254], width: 800, depth: 280, facing: 0, id: us-23rd-regiment, name: 'Parts of the US 23rd Regiment, attacking beside the ridge to cut it off'}
+  arrows:
+    - {side: usa, path: [[128.04339, 38.25382], [128.03996, 38.25418], [128.03596, 38.254]], width: 110, id: us-9th-regiment-1st-battalion, name: 'The 1st Battalion takes one bunker after another, and the top of Hill 773 on 3 September'}
+    - {side: usa, path: [[128.034, 38.254], [128.02841, 38.254], [128.0228, 38.254], [128.01662, 38.25264], [128.01147, 38.25138]], width: 110, id: us-9th-regiment-1st-battalion, name: 'The 1st Battalion walks over Hills 940 and 983 almost without a fight, 5 September'}
+    - {side: north-korea, path: [[128.02646, 38.25699], [128.03252, 38.26106], [128.04373, 38.25699]], width: 110, id: north-koreans-on-hill-940, name: The North Koreans fire from Hill 940, style: fire}
+    - {side: usa, path: [[128.05311, 38.2587], [128.0514, 38.26486], [128.04682, 38.27119]], width: 150, id: us-38th-regiment, name: Parts of the US 38th Regiment attack along the hills beside the ridge}
+    - {side: usa, path: [[127.99592, 38.25554], [127.99672, 38.26214], [128.00049, 38.26893]], width: 150, id: us-23rd-regiment, name: Parts of the US 23rd Regiment attack along the hills beside the ridge}
+    - {side: north-korea, path: [[128.02337, 38.2578], [128.02452, 38.26938], [128.01994, 38.28431]], width: 110, id: north-koreans-on-hill-940, name: The North Koreans leave Hill 940 for Heartbreak Ridge, style: dashed}
+    - {side: north-korea, path: [[128.0105, 38.25509], [128.01079, 38.26757], [128.01365, 38.28431]], width: 110, id: north-koreans-on-hill-983, name: The North Koreans leave Hill 983 for Heartbreak Ridge, style: dashed}
+markers: [bloody-ridge-round-both-sides-hill-983, bloody-ridge-round-both-sides-hill-940, bloody-ridge-round-both-sides-hill-773, bloody-ridge-round-both-sides-heartbreak-ridge, bloody-ridge-round-both-sides-deshazo, bloody-ridge-round-both-sides-byers]

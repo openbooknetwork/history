@@ -12,3 +12,4 @@
 - cloud: git in the container is set to an author "Claude", so the first save, eeb78390a, names an AI as its author against `AGENTS.md`. Later saves set `GIT_AUTHOR_*` and `GIT_COMMITTER_*` to the author of the commits before. `story.tools.save` does not check it.
 - cloud: the two notes above on the author are settled: the saves fa861a1a3 and 3a3835f35 carry the author of the earlier commits, and every later one "Claude", as the user allowed.
 - plan: the launcher in the background was stopped at the two-hour limit of the cloud session, between two agents. `/build-story` starts it that way; the same session is taken up with `--session`.
+- 2027-01-01 the launcher of `build` was stopped at the two-hour limit of background commands (23:50 UTC), after the first round of the reader; resumed with `--session`.

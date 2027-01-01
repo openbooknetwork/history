@@ -1,0 +1,29 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/maryang-san-1951.mjs. Change it there and run it again.
+title: "Maryang-san: The Hinge"
+date: "7 – 8 October 1951"
+when: 1951-10-07
+zones: []
+routes: []
+sources:
+  - "Bob Breen, \"The Battle of Maryang San\", in In from the Cold, ANU Press, 2020."
+  - "Australian War Memorial, Out in the Cold: Maryang San, Operation Commando."
+  - "Herbert Fairlie Wood, Strange Battleground, official history of the Canadian Army in Korea, chapter IX."
+bbox: [126.8868, 38.10429, 126.9319, 38.1441]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: britain, type: infantry, at: [126.90107, 38.11922], width: 480, depth: 190, facing: 0, id: fusiliers, name: 'Royal Northumberland Fusiliers, a British battalion'}
+    - {side: britain, type: infantry, at: [126.9142, 38.1061], width: 480, depth: 190, facing: 0, id: borderers, name: 'King''s Own Scottish Borderers on Hill 355, under John MacDonald'}
+    - {side: australia, type: infantry, at: [126.91648, 38.13622], width: 300, depth: 150, facing: 285, id: australian-b-company, name: 'B Company of the Australians, under Henry Nicholls'}
+    - {side: australia, type: infantry, at: [126.92079, 38.13437], width: 300, depth: 150, facing: 180, id: australian-c-company, name: 'C Company of the Australians on the summit, under Jack Gerke'}
+    - {side: australia, type: infantry, at: [126.9125, 38.13562], width: 190, depth: 135, facing: 285, id: australian-platoon, name: 'The Australian platoon on Sierra, under Arthur Pembroke'}
+    - {side: china, type: infantry, at: [126.90462, 38.1381], width: 300, depth: 150, facing: 110, id: chinese-on-the-hinge, name: 'Chinese on the Hinge, driven off on 7 October'}
+    - {side: china, type: infantry, at: [126.90153, 38.12944], width: 360, depth: 160, facing: 180, id: chinese-on-hill-217, name: 'Chinese on Hill 217, who leave it in the night of 7 to 8 October'}
+    - {side: china, type: infantry, at: [126.88966, 38.13731], width: 420, depth: 190, facing: 85, id: chinese-counterattack, name: Chinese who attack the Hinge in the night of 7 to 8 October}
+  arrows:
+    - {side: australia, path: [[126.915, 38.13686], [126.91272, 38.13803], [126.90689, 38.13831]], width: 70, id: australian-b-company, name: 'B Company takes the Hinge, 7 October'}
+    - {side: china, path: [[126.89228, 38.13749], [126.89708, 38.13831], [126.9021, 38.13822]], width: 90, id: chinese-counterattack, name: The Chinese attack the Hinge three times in the night}
+    - {side: china, path: [[126.89856, 38.12962], [126.89365, 38.12998], [126.88851, 38.13143]], width: 70, id: chinese-on-hill-217, name: The Chinese leave Hill 217 in the night, style: dashed}
+    - {side: britain, path: [[126.89936, 38.1203], [126.89799, 38.12374], [126.90027, 38.12763]], width: 90, id: fusiliers, name: 'The Fusiliers occupy Hill 217 without a fight, 8 October'}
+    - {side: britain, path: [[126.91488, 38.10719], [126.92105, 38.11967], [126.91911, 38.13233]], width: 90, id: borderers, name: 'The Borderers come up to relieve the Australians, 8 October'}
+markers: [maryang-san-the-hinge-hassett]

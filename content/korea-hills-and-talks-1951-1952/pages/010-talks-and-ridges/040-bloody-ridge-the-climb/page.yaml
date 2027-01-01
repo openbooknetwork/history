@@ -1,0 +1,31 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/bloody-ridge-1951.mjs. Change it there and run it again.
+title: "Bloody Ridge: The Climb"
+date: "18 – 25 August 1951"
+when: { from: 1951-08-18, to: 1951-08-25 }
+zones: []
+routes: []
+sources:
+  - "B. R. Gibby, Fire and Maneuver: the 2nd Infantry Division at the Punchbowl, West Point"
+  - "R. A. Gugeler, Combat Actions in Korea, US Army, ch. 16"
+  - "W. G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. V"
+  - "Park Jae-gwang, the battle of Bloody Ridge, Encyclopedia of Korean Culture, in Korean"
+bbox: [127.99649, 38.22415, 128.04911, 38.26983]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: north-korea, type: infantry, at: [128.0105, 38.25364], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-983, name: 'North Koreans on Hill 983, surprised from behind on 22 August; the hill is lost by 25 August at the latest'}
+    - {side: north-korea, type: infantry, at: [128.0228, 38.25635], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-940, name: 'North Koreans on Hill 940, which the South Korean 36th Regiment takes'}
+    - {side: north-korea, type: infantry, at: [128.034, 38.25635], width: 560, depth: 220, facing: 180, id: north-koreans-on-hill-773, name: 'North Koreans on Hill 773, which the South Korean 36th Regiment takes'}
+    - {side: north-korea, type: infantry, at: [128.02509, 38.26621], width: 1100, depth: 280, facing: 180, id: north-korean-reserve, name: 'North Korean reserves behind the ridge, ready to counterattack'}
+    - {side: south-korea, type: infantry, at: [128.01994, 38.24513], width: 800, depth: 260, facing: 0, id: south-korean-36th-regiment, name: 'The South Korean 36th Regiment, dug in beyond Hills 710 and 731 after the first day'}
+    - {side: south-korea, type: infantry, at: [128.0105, 38.25979], width: 320, depth: 180, facing: 180, id: south-korean-company, name: 'A company of the South Korean 36th Regiment, behind Hill 983 on 22 August'}
+    - {side: usa, type: artillery, at: [128.03996, 38.22822], width: 900, depth: 260, facing: 0, id: us-artillery, name: 'American guns: nine battalions behind the attack by one count, seven over the whole battle by another'}
+  arrows:
+    - {side: usa, path: [[128.03996, 38.23003], [128.03939, 38.23862], [128.03767, 38.24676]], width: 200, id: us-artillery, name: American guns fire in support of the attack, style: fire}
+    - {side: south-korea, path: [[128.01708, 38.22686], [128.01639, 38.235], [128.018, 38.24351]], width: 130, id: south-korean-36th-regiment, name: 'The South Korean 36th Regiment climbs towards Hill 983 and has Hills 710 and 731, 18 August'}
+    - {side: south-korea, path: [[128.02486, 38.24532], [128.02875, 38.24658], [128.03229, 38.24948], [128.03367, 38.25282]], width: 110, id: south-korean-36th-regiment, name: The South Korean 36th Regiment turns to the eastern end of the ridge}
+    - {side: south-korea, path: [[128.03195, 38.25228], [128.02829, 38.25165], [128.02406, 38.25273]], width: 90, id: south-korean-36th-regiment, name: The South Korean 36th Regiment takes Hills 773 and 940}
+    - {side: south-korea, path: [[128.01514, 38.24649], [128.00335, 38.24857], [128.00049, 38.2549], [128.00804, 38.25907]], width: 80, id: south-korean-company, name: 'A South Korean company comes round behind Hill 983, 22 August'}
+  clashes:
+    - {at: [128.0105, 38.2568], size: 200}
+markers: [bloody-ridge-the-climb-hill-983, bloody-ridge-the-climb-hill-940, bloody-ridge-the-climb-hill-773, bloody-ridge-the-climb-hills-710-and-731, bloody-ridge-the-climb-ruffner]

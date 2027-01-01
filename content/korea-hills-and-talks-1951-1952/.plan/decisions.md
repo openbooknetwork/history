@@ -28,3 +28,4 @@
   the 5,800 killed and 5,700 captured, or 9,000 killed, of the guerrillas.
 - cloud ruling: the lower counts of the guerrillas that the brief asks for are those of Hermes's own note, over 9,000, and
   of Yang Yeong-jo, over 16,000 — claims 030.61 and 030.62 carry them, so the brief stays and `rules.md` names them.
+- 2027-01-01 ruling of the user: the saves of this run may be committed and pushed with the author "Claude", which git in the container sets. It stands over the rule of `AGENTS.md` on authors for this run; the messages still carry no line of attribution.

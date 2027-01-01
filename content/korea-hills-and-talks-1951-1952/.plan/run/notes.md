@@ -10,3 +10,4 @@
 - cloud: the first build of the story, before `map-design`, ends with "Cannot convert undefined or null to object": `story.yaml` has no map yet, and `/build-story` asks for that build all the same.
 - cloud: git in the container is set to an author "Claude", so the save eeb78390a names an AI as its author, against `AGENTS.md`. `story.tools.save` does not check the author, and `agents/cloud.md` does not say whose name a cloud save carries.
 - cloud: git in the container is set to an author "Claude", so the first save, eeb78390a, names an AI as its author against `AGENTS.md`. Later saves set `GIT_AUTHOR_*` and `GIT_COMMITTER_*` to the author of the commits before. `story.tools.save` does not check it.
+- cloud: the two notes above on the author are settled: the saves fa861a1a3 and 3a3835f35 carry the author of the earlier commits, and every later one "Claude", as the user allowed.

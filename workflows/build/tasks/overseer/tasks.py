@@ -11,6 +11,7 @@ from story.names import Names
 from story.reviews import reviewer_passed
 from story.strictbuild import strict_build
 from story.task import StoryTask
+from story.tasks.asks import AnswerAsksTask
 from story.tasks.declined import RuleDeclinedTask
 
 from ...constraints import ImagesFound, PagesInOrder
@@ -139,6 +140,16 @@ class StrictBuild(StoryTask):
         if not self.built.ok:
             self.require_action("the strict build fails", context={"lines": self.built.lines})
         return True
+
+
+class AnswerHolderAsks(AnswerAsksTask):
+    """No ask of the map keeper on a held place waits for the overseer's answer: the zones are right, and the marker's
+    point or the `holder` of the plan is at fault."""
+
+    groups = "overseer"
+    agent_name = "overseer"
+    role = "overseer"
+    validations = ("held-places",)
 
 
 class RuleDeclined(RuleDeclinedTask):

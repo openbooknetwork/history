@@ -52,11 +52,17 @@ the-danube:
       basis: reconstruction
       why: Bosworth takes the Trojan pass and Hammond the Shipka. The route follows Bosworth.
   markers:
-    peuce: { name: Peuce, what: "the island the Triballi fled to", basis: reconstruction, why: "Arrian names no site." }
+    peuce:
+      name: Peuce
+      what: "the island the Triballi fled to"
+      holder: triballi         # who holds the place on this page's day: a family of the page's zones, contested or none
+      basis: reconstruction
+      why: "Arrian names no site."
     danube:
       name: Danube
       what: "where the army crossed"
       note: "Arrian's Ister."    # what the map writes beside the icon; left out where the marker has no note
+      holder: none
       basis: sourced
   tally: 0                     # on every page, where the map design sets a tally; [low, high] where counts disagree;
                                # { <figure id>: 0 } where the design's tally lists `figures`
@@ -172,7 +178,8 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
   uv run python -m story.validators.plan_check <story> <number>
   ```
   It checks the plan files against their schemas and against each other. Run it until it prints `ok`; its lines that
-  start with `note:` are no problems. Then check the task, and put right what it lists.
+  start with `note:` are no problems. A line under `held-places` is of the drawn maps of `build`: it is yours only where
+  the `holder` it names is wrong, and else you leave it. Then check the task, and put right what it lists.
 
 ## How
 
@@ -193,7 +200,11 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
    stays off the map. Give each route the passage that gives its stations, by its author and its place in the
    work. A route's id is the story's and not your section's: name it by who moves, the year and the place, such as
    `second-army-1914-tannenberg`. The check refuses an id an earlier section has. A route two of your pages show
-   keeps its id, its family and its stations on both. A marker's `name` and each station of a route is written in
+   keeps its id, its family and its stations on both. Each marker has a `holder`: the family that holds the place on
+   this page's day, by the `land` of the page's zones where it names the place, else by the claims; `contested` where
+   both sides stand in it or it changes hands that day; `none` for a place nobody holds, or whose land the page gives
+   no zone. It is a family's `id`, and never the colour the marker will have. A place that changes hands between two
+   pages has a marker id for each holder. A marker's `name` and each station of a route is written in
    a form of `names.yaml`.
 4. **Battles.** A battle with phases is planned by its own task: its entry in `battles.yaml` has `id`, `page` and
    `phases: true` alone, and you write no phase page. The `account` of the page that holds its card leads into the

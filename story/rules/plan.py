@@ -1,5 +1,5 @@
 """The validations of `plan`: the claims of a section, the names, the map design, the rough zones, the plan of a
-section and the plan of a battle. Rule ids are those of the spec: L, N, M, S and B.
+section and the plan of a battle. Rule ids are those of the spec: L, N, M, S, B and H.
 
 The plan of a section and the plan of a battle give lines on different things, so that two agents are never asked
 for one entry. The section's validation reads the pages that are no phase pages, the three files beside them and
@@ -37,6 +37,7 @@ from story.forms.claims import Claims
 from story.forms.design import Design
 from story.forms.files import (
     FETCHED,
+    HOLDERS_UNGIVEN,
     LOSSES_UNSAID,
     PLANNED_BEFORE_M7,
     PLANNED_BEFORE_N6,
@@ -56,7 +57,7 @@ from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
 from story.validators.card_guard import authors, figure_text, places_of
 from story.validators.names_check import NamesFileError, lower_words, reading, unnamed_in, words
 from story.validators.plan_zones import Shape
-from story.zonepatches import bare
+from story.zonepatches import bare, joined
 
 ARCHITECT, NAMES, OVERSEER, SECTION = "map-architect", "names", "overseer", "section-coordinator"
 PLANNER = "zone-planner"
@@ -984,6 +985,53 @@ def a_shared_marker_has_no_note(files, section):
                     )
 
 
+CONTESTED, NOBODY = "contested", "none"  # what a `holder` says where it names no family
+
+
+def markers_have_a_holder(files, section):
+    """H1: each marker names who holds its place: a family that has a zone on the page, `contested` or `none`. Only
+    the plan can say it: a marker's colour often names who acts there. Once the maps are drawn H3 holds the zones to
+    it (story/rules/build.py)."""
+    design, plan, patches = files.design().value, files.map(section).value, files.zone_patches().value
+    if design is None or plan is None:
+        return
+    for name, entry in plan.pages.items():
+        zones = [design.zone(zone) for zone in joined(entry.zones, patches.of(name) if patches else ())]
+        families = list(dict.fromkeys(zone.family for zone in zones if zone))
+        words = [f"`{family}`" for family in families]
+        words = ", ".join([*words, f"`{CONTESTED}`"]) + f" or `{NOBODY}`"
+        for marker, its in (entry.markers or {}).items():
+            where = f"for the marker `{marker}` of the page `{name}`"
+            if its.holder is None:
+                if files.story.name not in HOLDERS_UNGIVEN:
+                    yield Fault(f"map.yaml: a `holder`, as {words}, {where}", "H1")
+            # a zone the design does not have is M2's: its family is not known, so no family is refused for it
+            elif its.holder not in (*families, CONTESTED, NOBODY) and None not in zones:
+                yield Fault(
+                    f"map.yaml: a `holder` whose zone the page lists, as {words}, in place of `{its.holder}`, {where}",
+                    "H1",
+                )
+
+
+def one_holder_for_an_id(files, section):
+    """H2: a marker id has one holder in the section, since one id is one marker with one colour. `none` clashes with
+    nothing: another page may list no zone there. P5 keeps an id within one section."""
+    plan = files.map(section).value
+    first = {}
+    for name, entry in plan.pages.items() if plan else ():
+        for marker, its in (entry.markers or {}).items():
+            if its.holder in (None, NOBODY):
+                continue
+            page, holder = first.setdefault(marker, (name, its.holder))
+            if its.holder != holder:
+                yield Fault(
+                    f"map.yaml: one holder for a marker id: `{marker}` is `{holder}` on the page `{page}`. An id of "
+                    "its own in pages.yaml and map.yaml, or the same holder, for the page "
+                    f"`{name}`, which has `{its.holder}`",
+                    "H2",
+                )
+
+
 def a_battle_in_one_section(files, section):
     """S8: a battle id stands in the battles.yaml of one section only."""
     battles = files.battles(section).value
@@ -1064,6 +1112,8 @@ validation(
         figures_name_their_claims,
         cards_hold,
         a_shared_marker_has_no_note,
+        markers_have_a_holder,
+        one_holder_for_an_id,
         a_battle_in_one_section,
         a_route_id_once,
         no_phase_page_of_a_card_alone,

@@ -175,6 +175,8 @@ it asks. Do them as `agents/winslow.md` says.
 - **`answer-brief-asks`**, in `pre-plan` and in `plan`. A coordinator asks where it finds the brief at fault, and
   waits. Answer each ask as `answer_brief_asks.md` says. No task of the two workflows changes the brief: where it
   must change, you answer `outline`, and run `outline` once, after the launcher has ended.
+- **`answer-holder-asks`**, in `build`. The map keeper asks where a drawn marker lies outside its holder's land and the
+  zones are right. Correct the point, or answer `plan` or `stands`, as `answer_holder_asks.md` says.
 - **`rule-declined`**, in `pre-plan`, `plan` and `build`. A producer that holds a failure of its review to be wrong
   declines it, and waits. Rule on each such failure as `agents/declined.md` says, with its tool: drop it, uphold
   it, or let it wait. Where the task is `BLOCKED`, a failure waits for the plan or for a person, and its message
@@ -216,6 +218,9 @@ the fault is real but lies in another producer's file, and the fix is small and 
 right in that file and rule on the failure, as `agents/declined.md` says. It has a cost: your change names no type, so
 Winslow asks every reviewer of that producer again.
 
+A second such piece is a marker's point that the map keeper asks about, on the task `answer-holder-asks`: correct it
+where it is written.
+
 One such step is a repair. The same kind of step a second time is a fault of the process: a rule that is not
 written, a check no script makes, or a job no role holds. Close it with a rule, a script or a role, and not with
 a third repair.
@@ -232,6 +237,12 @@ only for a zone the design does not give the page, or one with a rough shape alo
 then waits, and its message says "leaves land bare". No task of `build` changes a plan. Run `plan` again, where
 the section coordinator puts each line right, then `build`: change no `map.yaml` and no `zone-patches.yaml`
 yourself.
+
+**A place outside its holder's land, found in `build`.** Once every section's maps are drawn, a check holds each marker
+to the land of its `holder` in `map.yaml`. As a rule the map keeper puts the zone right. Where you answered `plan`,
+since the `holder` is wrong, `draw-zones` waits, and its message says "waits for `plan` to run again". No line of `plan`
+asks the coordinator for it, so here you do change the one word of `map.yaml`, once the launcher has ended. Then run
+`plan`, whose `check-plan` reads the change, and then `build`, as "When a plan changes" says.
 
 ## Lean by default
 

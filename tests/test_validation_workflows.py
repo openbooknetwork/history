@@ -20,10 +20,12 @@ from story.brief import Brief
 from story.constraints import MarksHold, Stands, Validated, stands, validated
 from story.disk import CONTENT
 from story.forms.files import old_form
+from story.maps import SectionMaps
 from story.zones import Zones
 from tests import early
 from tests.early import root  # noqa: F401 - the fixture
 from tests.new_form_story import BATTLE, NO_PHASES, card_alone, claim, dump, fresh, island, quote, unplanned
+from tests.test_held_places import drawn
 
 WORKFLOWS = ("outline", "pre-plan", "plan")
 OLD = "expedition-of-the-thousand"
@@ -73,6 +75,13 @@ HOLDS = {
         "answer-plan-asks": (set(), set()),
         "rule-declined": (set(), set()),
     },
+}
+
+# `build` has one validation, of the drawn maps: the one task that holds it, and those that wait for it.
+BUILD_HOLDS = {
+    "draw-zones": ({"held-places"}, set()),
+    "audit-maps": (set(), {"held-places"}),
+    "edit-story": (set(), {"held-places"}),
 }
 
 
@@ -300,9 +309,24 @@ def test_each_task_holds_the_validations_of_its_files_in_the_right_list(root, mo
 
 
 def test_every_validation_has_a_producer():
-    written = {validation for tasks in HOLDS.values() for writes, _ in tasks.values() for validation in writes}
+    holds = (*HOLDS.values(), BUILD_HOLDS)
+    written = {validation for tasks in holds for writes, _ in tasks.values() for validation in writes}
     assert written == set(rules.VALIDATIONS)
     assert set(asks.ASKED) <= set(rules.VALIDATIONS)
+
+
+def test_the_tasks_of_the_build_hold_the_held_places_and_no_other_validation(root, monkeypatch):  # noqa: F811
+    early.build(root)
+    tasks = early.load("build", early.STORY, monkeypatch, root / "content").tasks
+    held = {}
+    for task in tasks:
+        of = {kind: {one.validation for one in task._constraint_instances.get(kind, ()) if isinstance(one, base)}
+              for kind, base in ((ConstraintType.SUCCESS, Validated), (ConstraintType.CHECKABILITY, Stands))}
+        if any(of.values()):
+            held[task.get_name()] = (of[ConstraintType.SUCCESS], of[ConstraintType.CHECKABILITY])
+    assert held == BUILD_HOLDS
+    answered = {(task.role, name) for task in tasks if getattr(task, "role", None) for name in task.validations}
+    assert answered == {(role, "held-places") for role in asks.ASKED["held-places"]}
 
 
 # the asks, read alone
@@ -361,7 +385,7 @@ def test_an_ask_holds_its_line_and_nothing_else(root):  # noqa: F811
     assert (
         found.held == (line,)
         and found.faults == (line,)
-        and "`ruling` as stands, changed or outline" in waiting["fault"][0]
+        and "`ruling` as stands, changed, outline or plan" in waiting["fault"][0]
     )
 
     # an asks file that is no YAML is a line, and never an exception
@@ -377,6 +401,18 @@ def test_only_the_overseer_rules_that_the_outline_runs_again(root):  # noqa: F81
     found = rules.run("plan", story, section="020")
     (waiting,) = asks.open_to(story, "names", ("plan",))
     assert line in found.held and "the overseer alone rules `outline`" in waiting["fault"][0]
+
+
+def test_plan_is_a_ruling_on_the_held_places_alone(root):  # noqa: F811
+    """In `plan` and before it, a plan that must change is changed there. So the ruling answers nothing in another asks
+    file: the line stays with the owner, who is told."""
+    story = early.build(root, no_lakes, settle=False)
+    ask(story, "page-list-020", "P3 lakes-1914", "overseer", "plan")
+    (waiting,) = asks.open_to(story, "overseer", ("page-list",))
+    assert waiting["fault"] == [
+        "asks/page-list-020.yaml: `ruling` as stands, changed or outline: `plan` answers a line of `build` alone for "
+        "the answer to the ask on `P3 lakes-1914`"
+    ]
 
 
 # the road: each row of the spec's table
@@ -848,6 +884,81 @@ def test_the_maps_of_a_section_wait_where_a_drawing_leaves_land_bare(root, monke
     assert len(context["lacks"]) == 3
     assert all("`germany-1914` under `bare` with the reason, or an ask to the map architect, who does not give it "
                "to this page" in line for line in context["lacks"])
+
+
+def test_a_held_place_goes_to_the_map_keeper_then_to_the_overseer(root, monkeypatch):  # noqa: F811
+    """H3 in `build`: a drawn marker in the wrong zone asks the map keeper, with the line, and the audit of the maps and
+    the editor wait. An ask blocks the keeper and asks the overseer. `plan` holds the line and asks nobody, until the
+    word is changed in the plan. `changed` with the point put right leaves nothing."""
+    for name in ("lacks", "opens_atlas", "rerun_wanted", "loads"):  # the test draws its zones, and runs no generator
+        monkeypatch.setattr(Zones, name, lambda self: [])
+    monkeypatch.setattr(Zones, "standing_pairs", lambda self, fresh=False: ([], None))  # nor the engine's report
+    for name in ("lacks", "regenerate_wanted", "check_lacks"):  # nor the book's checks of the pages
+        monkeypatch.setattr(SectionMaps, name, lambda self: [])
+    key, place = "H3 allenstein tannenberg", "the marker `allenstein` in land of `russia`"
+    waits = ("audit-maps 010", "audit-maps 020", "edit-story")
+
+    def batch():
+        workflow = early.load("build", early.STORY, monkeypatch, root / "content")
+        for name in ("export-plan", "stage-zones"):  # Winslow's own work, which a check batch does not run
+            next(task for task in workflow.tasks if task.get_name() == name).run()
+        for kind in {type(task) for task in workflow.tasks if task.get_name() in ("write-texts", "build-battle")}:
+            for gate in ("can_check", "check"):  # the editor is asked nothing before its producers stand
+                monkeypatch.setattr(kind, gate, lambda self: True)
+        early.passed(workflow)
+        return early.batch(workflow)
+
+    def says_it(found):
+        return [label for label in waits if "held places" in (found[label].message or "")]
+
+    story = early.build(root, lambda files: drawn(files, holder="russia"))
+    found = batch()
+    one = found["draw-zones"]
+    assert (one.status, one.message, one.agent) == (ASKS, "the held places of the maps have 1 fault", "map-keeper")
+    assert len(one.lacks) == 1 and place in one.lacks[0]
+    assert one.context["instructions"].endswith("map_keeper/draw_zones.md")
+    assert one.context["ask"]["file"].endswith(".plan/asks/held-places.yaml")
+    assert one.context["ask"]["lines"] == [{"line": key, "to": "overseer", "lacks": one.lacks[0]}]
+    for label in waits:
+        assert (found[label].status, found[label].message) == (
+            BLOCKED, "the held places of the maps do not stand: 1 fault"), label
+    assert found["answer-holder-asks"].status in early.PASSING
+
+    # the keeper finds its zone right: it waits, and the overseer is asked
+    ask(story, "held-places", key, "overseer", file="map.yaml", entry="the marker `allenstein`")
+    found = batch()
+    one, owner = found["draw-zones"], found["answer-holder-asks"]
+    assert one.status == BLOCKED and "wait on 1 ask to overseer" in one.message
+    assert (owner.status, owner.agent) == (ASKS, "overseer")
+    assert owner.context["instructions"].endswith("overseer/answer_holder_asks.md")
+    assert [each["line"] for each in owner.context["asks"]] == [key]
+    assert says_it(found) == list(waits)
+
+    # the holder is wrong: nobody is asked, in this round and in the next
+    ask(story, "held-places", key, "overseer", "plan", file="map.yaml", entry="the marker `allenstein`")
+    for _ in range(2):
+        found = batch()
+        one = found["draw-zones"]
+        assert one.status == BLOCKED and one.message.startswith(
+            "the held places of the maps wait for `plan` to run again: the overseer answered that the plan must change"
+        ), one.message
+        assert found["answer-holder-asks"].status in early.PASSING and says_it(found) == list(waits)
+    (file,) = (story / ".plan").glob("020-*/map.yaml")
+    plan = yaml.safe_load(file.read_text())
+    plan["tannenberg"]["markers"]["allenstein"]["holder"] = "germany"
+    file.write_text(dump(plan))
+    found = batch()
+    assert found["draw-zones"].status in early.PASSING, found["draw-zones"].message
+    assert found["answer-holder-asks"].status in early.PASSING and not says_it(found)
+
+    # the point is wrong: the overseer puts it right
+    story = early.build(root, lambda files: drawn(files, holder="russia"))
+    ask(story, "held-places", key, "overseer", "changed", file="markers.yaml", entry="the marker `allenstein`")
+    found = batch()
+    assert found["draw-zones"].status == ASKS and found["draw-zones"].context["answers"][0]["ruling"] == "changed"
+    (story / "shared/markers.yaml").write_text(dump({"allenstein": {"lnglat": [20.5, 53.5], "label": "Allenstein"}}))
+    found = batch()
+    assert found["draw-zones"].status in early.PASSING and not says_it(found)
 
 
 def test_the_maps_wait_from_the_drawing_on_and_go_on_once_the_plan_is_put_right(root, monkeypatch):  # noqa: F811
@@ -1677,8 +1788,9 @@ def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, 
 
 @pytest.mark.parametrize("story", [story for story, workflows in PINNED.items() if "build" in workflows])
 def test_the_build_of_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, story):
-    """`build` holds none of the validations, and its tasks rest on story.task and story.constraints, which this
-    work changed: every task of the build of two old stories has the status and the message it had."""
+    """The one validation of `build` passes for a story of the old form, and its tasks rest on story.task and
+    story.constraints, which this work changed: every task of the build of two old stories has the status and the
+    message it had. `answer-holder-asks` was added to the record with its task: nothing is asked, and it passes."""
     if not (early.disk.ROOT / "node_modules" / ".bin" / "harita").exists():
         pytest.skip("the statuses were recorded with the book's commands installed")
     now, before = as_recorded(story, "build", monkeypatch, tmp_path)

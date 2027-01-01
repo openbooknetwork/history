@@ -12,7 +12,8 @@ none of their own.
   the sections and pages that show it.
 - The claims of type `Border` in `content/<story>/.plan/research/<number>.yaml`, one file a section, and the passages
   they quote, in the files they name.
-- `map.yaml` in each `content/<story>/.plan/<number>-<section id>/`: the zones each page lists, and its frame.
+- `map.yaml` in each `content/<story>/.plan/<number>-<section id>/`: the zones each page lists, its
+  frame, and the `holder` of each marker, the family that holds the place on the page's day.
 - `content/<story>/.plan/names.yaml`, for each zone's name, and `content/<story>/.plan/rules.md`.
 - `content/<story>/.plan/rough-zones.yaml`, where it is written: the zone planner's rough borders, each with its
   `basis`. They are notes. Draw each zone anew, as steps 1 to 5 say.
@@ -31,7 +32,7 @@ none of their own.
   awk '/^## /{p=/Generators|Zone families|Zones and markers|Shared zones/} p' agents/pages.md
   awk '/^## /{p=/basis of a drawing/} p' agents/evidence.md
   ```
-- Where the context gives `failures`, `agents/making.md`.
+- Where the context gives `failures`, `lacks`, `ask` or `answers`, `agents/making.md`.
 
 ## Writes
 
@@ -90,6 +91,8 @@ none of their own.
    check of the task refuses it. A zone's `clip` takes names that `z.countries()` lists and that `story.yaml` has
    under `countries`: the library stops on any other name, and says what to write.
 4. **Tests.** Give each zone the towns and sites its claims put inside it and outside it, as `inside` and `outside`.
+   So are the places the plan gives a holder: each is `inside` a zone of its family on the pages that show both, at the
+   site you find for it. Once the maps are drawn the check holds the zones to the drawn points.
 5. **Run.** Run the generator, then check the task. The check runs it once more, and that run must change no file.
    A generator that reads a zone file it writes grows that zone on every run: read a base outline from
    `content/<story>/.plans/zones-base/`, or draw from the world's own shapes.
@@ -104,6 +107,9 @@ as the reason.
 - Write only the files of "Writes".
 - A zone the map design gives no basis stays undrawn, and goes into your report.
 - A failure of the map auditor is put right in the generator or in `zones.yaml`.
+- A line of `lacks` on a marker and its `holder` comes once the maps are drawn. Read the claims and the zone's `land`.
+  As a rule the zone is wrong, and you change the generator. Where the marker's point or the plan's `holder` is wrong,
+  change nothing and write an ask, as `agents/making.md` says. Never bend a border to take in a wrong point.
 - Write no stage of a zone. A zone is cut once for the whole story, so a zone that loses land page by page needs an
   entry for each cut: the task `stage-zones` makes those by rule, in a block of `zones.yaml` between two lines that
   name it. Leave that block as it is. Draw each zone whole, as the map design gives it. This holds for a story
@@ -113,8 +119,8 @@ as the reason.
 
 ## Done
 
-The check of the task passes: every zone stands, a second run of the generator changes no file, and the zones
-load as the build reads them.
+The check of the task passes: every zone stands, a second run of the generator changes no file, the zones
+load as the build reads them, and each drawn marker lies in the land of its holder.
 
 Your report: the totals of `ground.yaml`, the lines sourced and estimated, in count and in km; each zone you left
 undrawn; each feature no server gave; and each zone a page lists that the map design lacks. `ground.yaml` holds each

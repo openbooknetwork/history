@@ -9,6 +9,10 @@ Each file is read through `Files`, so that a validation is judged anew once a dr
 
 import json
 
+import shapely
+from shapely.geometry import shape
+from shapely.ops import unary_union
+
 from story.forms.rough import FILE
 from story.validators.plan_zones import Shape, rings_of
 
@@ -21,7 +25,7 @@ class Shapes:
         entries, _ = files.data(files.story / "shared" / "zones.yaml")
         self.entries = entries if isinstance(entries, dict) else {}
         self.rings = files.closed()[0] if files.written(files.plan / FILE) else {}
-        self.kept = {}
+        self.kept, self.outlines = {}, {}
 
     def read(self, file):
         text = self.files.text(file)
@@ -35,17 +39,33 @@ class Shapes:
         except Exception:  # noqa: BLE001 - a drawing that does not parse is no shape, as plan_zones reads one
             return None
 
-    def drawing(self, name, seen=()):
-        found = self.read(self.own / f"{name}.geojson")
+    def geometry(self, file):
+        """A drawing as one geometry, or None. It is made of the file's own parts and not of `rings_of`, which loses
+        which ring is a hole."""
+        text = self.files.text(file)
+        if text is None:
+            return None
+        try:
+            doc = json.loads(text)
+            parts = doc["features"] if doc.get("type") == "FeatureCollection" else [doc]
+            whole = unary_union([shapely.make_valid(shape(part.get("geometry") or part)) for part in parts])
+            return None if whole.is_empty else whole
+        except Exception:  # noqa: BLE001 - as `read`
+            return None
+
+    def drawing(self, name, read=None, seen=()):
+        """A zone's drawing as `read` gives it, `self.read` or `self.geometry`: the order of the files stands once."""
+        read = read or self.read
+        found = read(self.own / f"{name}.geojson")
         entry, zone = self.entries.get(name), self.design.zone(name)
         outline = entry.get("zone") if isinstance(entry, dict) else None
         named = [outline if isinstance(outline, str) and outline != name else None, zone.same_as if zone else None]
         for other in named:
             if found is None and other and other not in seen:
-                found = self.drawing(other, (*seen, name))
+                found = self.drawing(other, read, (*seen, name))
         if found is None and zone is not None and zone.shared:
-            found = self.read(self.book / zone.shared / "zone.geojson")
-        return found or self.read(self.book / name / "zone.geojson")
+            found = read(self.book / zone.shared / "zone.geojson")
+        return found if found is not None else read(self.book / name / "zone.geojson")
 
     def rough(self, name, seen=()):
         zone = self.design.zone(name)
@@ -62,3 +82,9 @@ class Shapes:
             rough = None if drawn is not None else self.rough(name)
             self.kept[name] = (drawn if drawn is not None else rough, rough is not None)
         return self.kept[name]
+
+    def outline(self, name):
+        """A zone's drawing as one shapely geometry, or None where it has none yet, a rough shape or not."""
+        if name not in self.outlines:
+            self.outlines[name] = self.drawing(name, self.geometry)
+        return self.outlines[name]

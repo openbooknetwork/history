@@ -103,6 +103,7 @@ class Marker(Form):
     basis: Basis
     why: Text | None = None
     rank: Whole | None = None
+    holder: Slug | None = None  # optional here: H1 of story/rules/plan.py asks for it, and an older plan has none
 
     @model_validator(mode="after")
     def says_why(self, info: ValidationInfo):

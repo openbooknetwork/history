@@ -61,7 +61,8 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 - ```
   uv run python -m story.validators.plan_check <story> <number>
   ```
-  Run it after a fix of yours, until it prints `ok`. Its lines that start with `note:` are no problems.
+  Run it after a fix of yours, until it prints `ok`. Its lines that start with `note:` are no problems. A line under
+  `held-places` is of the drawn maps of `build`: it is yours only where the `holder` it names is wrong.
 
 ## How
 
@@ -73,7 +74,9 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 - **Who holds the land.** For each page, the zones its map takes agree with what the claims of the section say of
   who holds that land on the page's days. A zone that shows land as one side's, on days when the claims give it to
   another, is a failure that names the page and the claims. Where the map design gives the page that zone, say so
-  in the failure: the coordinator then asks the map architect to change the design.
+  in the failure: the coordinator then asks the map architect to change the design. The `holder` of each marker agrees
+  with the claims and with the `land` of the page's zones. `none` on a town inside a zone is a failure, and so is
+  `contested` on a place one side held.
 - **Cards.** Each figure of a card, in `battles.yaml` or in a battle's plan, names its author and stands in a source.
   The card under `shared/battles/` names no author, and ends with `*` each figure whose plan names one.
   The sides are the camps of the battle, as "Battle cards" says: allies on sides of their own, allied states merged

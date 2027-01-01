@@ -139,6 +139,17 @@ DAYS_UNGIVEN = (
     "ww1-sea-and-colonies-1914-1918",
     "ww1-south-1914-1918",
 )
+# The stories whose plan was agreed before a marker named its `holder`: a planned story is not opened again, so H1 asks
+# none of them for it. A holder one of them does give is judged as any other story's.
+HOLDERS_UNGIVEN = (
+    *PLANNED_BEFORE_N7,
+    "korea-invasion-1950",
+    "korea-pusan-perimeter",
+    "korea-road-to-war",
+    "singapore",
+    "ww1-peace-1918-1923",
+)
+
 # The stories planned before S10 held a battle's losses to its formations: a planned story is not opened again.
 LOSSES_UNSAID = (
     *PLANNED_BEFORE_N7,

@@ -1,5 +1,6 @@
-"""The validations of the early workflows: for each file `outline`, `pre-plan` and `plan` write, its form and the
-rules that read it with other files. No Winslow is in here: a constraint, a command and a test run the same code.
+"""The validations of the workflows: for each file `outline`, `pre-plan` and `plan` write, its form and the rules
+that read it with other files, and for `build` the drawn maps against the holders of the plan
+(story/rules/build.py). No Winslow is in here: a constraint, a command and a test run the same code.
 
 A validation is a name in `VALIDATIONS` with the model of its file, the path of the file, the lines of its form and
 its rule functions. `run(name, story, **params)` composes them and gives a `Found`. A rule function takes the
@@ -208,4 +209,4 @@ def each(name, story, section=None, even_old=False):
     return out
 
 
-from story.rules import collection, outline, plan, pre_plan  # noqa: F401  each module adds its validations
+from story.rules import collection, outline, plan, pre_plan, build  # noqa: F401, I001  each adds its validations

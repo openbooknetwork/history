@@ -74,7 +74,8 @@ It lists each stretch of the section's routes that leaves its land or its water.
 3. **Routes.** Draw each route through the stations `map.yaml` gives it. Keep a sea route on water and a land route on
    land along its whole length, and test it with `route_surface`: put right each stretch it lists, or say in your
    report why it stands, such as a stretch within two kilometres of a port the route calls at.
-4. **Markers.** Place each marker by the coordinates of its article. The marker ids of `pages.yaml` are frozen: the
+4. **Markers.** Place each marker by the coordinates of its article. Your point is held against the zones: take it from
+   the article and never move it to the right side of a line. The marker ids of `pages.yaml` are frozen: the
    section's writer links them, so write each as planned, in its order, and rename none. Where the plan gives one id
    to pages whose `when` differs, write that marker with its label and no note: one id has one note, and the texts
    tell each page's event. Where the page's `images` in `text.yaml` gives an image to a marker, write its name as the

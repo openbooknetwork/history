@@ -132,11 +132,11 @@ class MarksHold(Constraint):
         return True
 
 
-# The validations of the early workflows (story/rules), as constraints. A validation is one function, and the factory
-# gives it two classes: `validated(name)` for the task that writes the file, and `stands(name)` for each task that
-# reads it. Both ask the same function, so a file never passes for one and fails for the other. Each is locked to
-# its list: a rejection in a success list fails a task, and the launcher starts no agent for a failed task; a call
-# for action in a checkability list is an error of the task.
+# The validations of story/rules, as constraints. A validation is one function, and the factory gives it two
+# classes: `validated(name)` for the task that writes the file, and `stands(name)` for each task that reads it.
+# Both ask the same function, so a file never passes for one and fails for the other. Each is locked to its list:
+# a rejection in a success list fails a task, and the launcher starts no agent for a failed task; a call for
+# action in a checkability list is an error of the task.
 
 MANY = {"page-list": "the page lists", "claims": "the claims", "plan": "the plans", "battle-plan": "the battle plans",
         "overviews": "the lists of overviews", "events": "the lists of events", "draft": "the drafts",
@@ -211,11 +211,15 @@ class Validated(Constraint):
                                 context={**instructions, **lacking(found, task)})
         if found.held:
             file = from_root(asks.file_of(task.story, found.name, **found.params))
-            waits = [wait for wait in found.waits if wait.get("ruling") != asks.OUTLINE]
+            waits = [wait for wait in found.waits if wait.get("ruling") not in asks.RERUN]
             roles = ", ".join(dict.fromkeys(wait["to"] for wait in waits))
             wait = "wait" if several(found.says) else "waits"
-            said = (f"{wait} on {counted(len(waits), 'ask')} to {roles}" if waits else
-                    f"{wait} for `outline` to run again: the overseer answered that the brief must change")
+            if waits:
+                said = f"{wait} on {counted(len(waits), 'ask')} to {roles}"
+            else:
+                rulings = {one["ruling"] for one in found.waits}
+                again, what = ("outline", "brief") if asks.OUTLINE in rulings else ("plan", "plan")
+                said = f"{wait} for `{again}` to run again: the overseer answered that the {what} must change"
             task.block(f"{found.says} {said}, in {file}", context={"asks": file, "waits": first(list(found.waits))})
         return True
 

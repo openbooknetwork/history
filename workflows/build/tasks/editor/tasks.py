@@ -1,6 +1,6 @@
 """The tasks of the editor, who reads the whole story in order, as the reader does."""
 
-from story.constraints import BriefAgreed, BriefSliced, Quiet, SelfChecked, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, Quiet, SelfChecked, TypesComputed, stands
 from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask, TypesByStory
 from story.validators.names_check import NamesFileError, first_named
@@ -31,7 +31,8 @@ class EditStory(TypesByStory, Reviewer, StoryTask):
     # `fact` is a battle's. Of a text it reads a fact changed by the section's reviewers or by the story's.
     content_types = ("fact", "section-fact", "story-fact")
     dependencies = (WriteTexts, BuildBattle, *SECTION_REVIEWERS, PlaceImages)
-    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
+    # named here too: the editor waits for passed audits, and a passed audit does not wait for draw-zones
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet, stands("held-places"))
     success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):

@@ -98,6 +98,11 @@
       },
       "note": {
        "type": "string"
+      },
+      "holder": {
+       "type": "string",
+       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+       "description": "who holds the place on the page's day: a family of its zones, `contested` or `none`"
       }
      }
     }

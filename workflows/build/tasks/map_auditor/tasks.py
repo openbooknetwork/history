@@ -1,6 +1,6 @@
 """The tasks of the map auditor: one for the story's zones, and one for each section's maps."""
 
-from story.constraints import BriefAgreed, BriefSliced, Quiet, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, Quiet, TypesComputed, stands
 from story.reviews import review_context
 from story.task import StoryTask
 from winslow import Reviewer
@@ -31,7 +31,8 @@ class AuditMaps(Reviewer, SectionTask):
     agent_name = "map-auditor-{section}"
     # by name: the cartographer's module imports this one for AuditZones
     dependencies = "DrawMaps"
-    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
+    # a zone that moves for a held place moves under these maps: they are read once it stands
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet, stands("held-places"))
     success_constraints = TypesComputed
 
     def agent_context(self):

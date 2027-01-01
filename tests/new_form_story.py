@@ -370,7 +370,7 @@ def fresh():
             page("the-border", "1914-08-20", rests_on=["010.1"]),
         ],
         ".plan/010-the-march/map.yaml": {
-            "mobilisation": map_page(markers={"berlin": {"name": "Berlin", "basis": "sourced"}}),
+            "mobilisation": map_page(markers={"berlin": {"name": "Berlin", "holder": "none", "basis": "sourced"}}),
             "the-road": map_page(zones=["germany-1914"]),
             "the-border": map_page(),
         },
@@ -418,12 +418,16 @@ def fresh():
                         "name": "Tannenberg",
                         "what": "The village.",
                         "note": "It names the battle.",
+                        "holder": "germany",
                         "basis": "sourced",
                     },
-                    "allenstein": {"name": "Allenstein", "basis": "sourced"},
+                    "allenstein": {"name": "Allenstein", "holder": "germany", "basis": "sourced"},
                 },
             ),
-            "the-lakes": map_page(markers={"allenstein": {"name": "Allenstein", "basis": "sourced"}}),
+            # the page lists no zone, so its marker has no holder to name
+            "the-lakes": map_page(
+                markers={"allenstein": {"name": "Allenstein", "holder": "none", "basis": "sourced"}}
+            ),
             "after": map_page(),
             "the-end": map_page(),
         },

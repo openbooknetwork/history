@@ -41,4 +41,5 @@ a glossary's entries.
    `ruling` and `reason`. `stands`: the earlier file is right, so put the line right in your file, as the reason
    says. `changed`: the owner changed its file, and a line that is still there is yours. An answered line is not
    asked a second time. After `outline` your task waits until the brief is changed and agreed again; a line
-   that still stands on the changed brief is then yours.
+   that still stands on the changed brief is then yours. After `plan`, an answer of `build` alone, your task waits
+   until the plan is changed.

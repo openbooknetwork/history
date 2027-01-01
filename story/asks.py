@@ -9,6 +9,9 @@ validation, `.plan/asks/<validation>[-<section>[-<battle>]].yaml` (story/forms/a
 - An answer `stands` or `changed`: the line, where it still stands, is the producer's own again, with the answer.
 - An answer `outline` names the brief it was given on, by its digest. The line stays held while the brief is that
   one. Once the outline has changed the brief, the line, where it still stands, is the producer's own again.
+- An answer `plan`, on the held places of `build` alone, holds the line for as long as it stands: `plan` runs again and
+  changes the word, and the line is gone. It needs no digest, and an open ask in its place would ask the owner anew in
+  every round.
 - An ask that holds nothing gives a line of its own, in the producer's lines: an ask on no line of now, an ask to
   the wrong role, a second ask on one line. So an answered line is asked no second time.
 
@@ -25,13 +28,16 @@ from story.forms.base import Fault, read_data, read_text
 from story.forms.files import Files
 
 FOLDER = "asks"
-OUTLINE = "outline"
+OUTLINE, PLAN = "outline", "plan"
+RERUN = (OUTLINE, PLAN)  # the rulings that name a workflow that runs again: an answer, and the line is still held
+REPLANNED = ("held-places",)  # the validations of `build`, whose lines alone can wait for `plan`
 # The roles each validation's lines may be asked of. A workflow that holds the validation has an answer task for
 # each (tests/test_validation_workflows.py).
 ASKED = {
     "page-list": ("overseer",),
     "plan": ("overseer", "names", "map-architect", "zone-planner"),
     "battle-plan": ("overseer", "section-coordinator", "names"),
+    "held-places": ("overseer",),
 }
 
 
@@ -92,6 +98,11 @@ def read_asks(file, text):
                     None,
                     [f"{shown(file)}: `brief`, the digest of the brief as your context gives it, with `outline`"],
                 )
+            elif answer and answer.ruling == PLAN and file.stem not in REPLANNED:
+                answer, faults = (
+                    None,
+                    [f"{shown(file)}: `ruling` as stands, changed or outline: `plan` answers a line of `build` alone"],
+                )
             elif answer and answer.ruling != OUTLINE and answer.brief:
                 answer, faults = None, [f"{shown(file)}: no `brief` but with the ruling `outline`"]
         faults = tuple(f"{line} for the answer to the ask on `{ask.line}`" for line in faults)
@@ -142,6 +153,9 @@ def hold(found, files):
         elif ask.answer.ruling == OUTLINE and ask.answer.brief == brief_digest(files):
             held += lines
             waits.append({**said, "ruling": OUTLINE, "reason": ask.answer.reason})
+        elif ask.answer.ruling == PLAN:
+            held += lines
+            waits.append({**said, "ruling": PLAN, "reason": ask.answer.reason})
         elif ask.answer.ruling == OUTLINE:
             # the brief is no longer the one the answer was given on: the outline has run, and the line still stands
             since = "The brief has changed since this answer, and the line still stands."
@@ -178,7 +192,7 @@ def open_to(story, role, names, section=None):
         if name is None or (section and params.get("section") != section):
             continue
         for wait in rules.run(name, story, **params).waits:
-            if wait["to"] == role and wait.get("ruling") != OUTLINE:
+            if wait["to"] == role and wait.get("ruling") not in RERUN:
                 out.append(
                     {"asks": f".plan/{shown(file)}", **{key: value for key, value in wait.items() if value != []}}
                 )

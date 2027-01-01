@@ -10,11 +10,11 @@ schemas it checks that one fact stands in one file, that the pages run in time o
 that its neighbours colour, and notes the places an account names and its map does not mark and the markers that
 stand on each other at a page's opening view. Prints the notes, then ok or each problem.
 
-For a story of the new form, one whose brief has `form`, it prints first what the validations of the early
-workflows say (story/rules), under the name of each: the same function and the same lines as the tasks of
-`outline`, `pre-plan` and `plan` hold their files to. Two rules that stood here alone are theirs for such a story:
-a battle id in the `battles.yaml` of two sections (S8), and a page list with `rests_on` before its plan (P2). One
-rule has one place."""
+For a story of the new form, one whose brief has `form`, it prints first what the validations say
+(story/rules), under the name of each: the same function and the same lines as the tasks of `outline`,
+`pre-plan`, `plan` and `build` hold their files to. The one of `build`, `held-places`, speaks once the maps
+are drawn. Two rules that stood here alone are theirs for such a story: a battle id in the `battles.yaml` of
+two sections (S8), and a page list with `rests_on` before its plan (P2). One rule has one place."""
 
 import json
 import os
@@ -544,7 +544,7 @@ def validated(folder):
 
 
 def standing(story, only=()):
-    """What the validations of the early workflows say for a story of the new form, or for the sections numbered in
+    """What the validations of story.rules say for a story of the new form, or for the sections numbered in
     only: (lines to print, how many faults). Each validation with a fault has its name, its count and its lines;
     what it notes and fails nothing for follows as notes. None in place of the lines for a story they do not
     judge."""

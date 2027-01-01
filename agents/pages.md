@@ -61,14 +61,15 @@ auditor had removed.
 ## Zone families
 
 A family is one state, and its colour and pattern show who holds the land. A page shows each family in one zone,
-since two states in one family read as one state divided. Give each state on a page a family of its own, the Serbian
-lords after 1371 and the Anatolian beyliks too, or draw states whose borders the page does not need, such as the
-states that ratified a treaty, as one zone. Two zones of one state on a page are one zone. A marker's `color` names
-the family of the state that holds the place, and a route's `color` the family of the army, fleet or people that
-travel it. A battle plan's routes name the battle's families. A page lists the routes of one family in the order
-they were travelled: each gets its number, the last takes the full colour and the earlier ones shades of it.
-`./node_modules/.bin/harita check <story>` reports a family with two zones on a page, and
-`./node_modules/.bin/harita patterns` lists the families that look alike on a page.
+since two states in one family read as one state divided. Give each state on a page a family of its own, the
+Serbian lords after 1371 and the Anatolian beyliks too, or draw states whose borders the page does not need,
+such as the states that ratified a treaty, as one zone. Two zones of one state on a page are one zone. A
+marker's `color` names the family of the state that holds the place, which its `holder` in the plan's `map.yaml`
+names, and a route's `color` the family of the army, fleet or people that travel it. A battle plan's routes name
+the battle's families. A page lists the routes of one family in the order they were travelled: each gets its
+number, the last takes the full colour and the earlier ones shades of it. `./node_modules/.bin/harita check
+<story>` reports a family with two zones on a page, and `./node_modules/.bin/harita patterns` lists the families
+that look alike on a page.
 
 ## Zones and markers from page to page
 
@@ -106,7 +107,7 @@ These hold for a story whose pages each list their zones.
 - A marker's note tells the event of its own page. Markers live in one `shared/markers.yaml`, so one id has one
   note, and a page that needs a place another page marks for another event takes a marker id of its own. A place
   that pages of different `when` show under one id, such as the town a whole section turns on, has a label and no
-  note.
+  note. An id has one holder too: a place that changes hands between two pages takes a marker id for each holder.
 - A page shows seven icons at most, its battle card counted as one, and `story/validators/rules_lint.py` reports an
   eighth. A reader cannot follow more at once. Mark the places the page's event turns on, and leave a place the
   text only passes through as a name in the text, with no link and no marker. A page that needs more is two

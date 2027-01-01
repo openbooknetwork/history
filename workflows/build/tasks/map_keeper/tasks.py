@@ -1,7 +1,7 @@
 """The tasks of the map keeper. Each is one for the story."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced, MarksHold
+from story.constraints import BriefAgreed, BriefSliced, MarksHold, validated
 from story.claims import read_from
 from story.disk import first, tally
 from story.mapdesign import MapDesign
@@ -17,14 +17,15 @@ from ..overseer.tasks import ExportPlan
 
 class DrawZones(Producer, StoryTask):
     """Every zone of the map design stands, drawn by the story's zone generator or taken from another zone, and a
-    second run of the generator changes no file. It is the producer of the review cycle of the zones."""
+    second run of the generator changes no file. Once every section's maps are drawn, each place the plan gives a holder
+    lies in that holder's land too. It is the producer of the review cycle of the zones."""
 
     groups = "map-keeper"
     agent_name = "map-keeper"
     content_types = changes.DECLARED["draw-zones"]
     dependencies = ExportPlan
     checkability_constraints = (BriefAgreed, BriefSliced, PagesInOrder)
-    success_constraints = MarksHold
+    success_constraints = (MarksHold, validated("held-places"))
 
     def can_check(self):
         lists = self.page_lists.lists

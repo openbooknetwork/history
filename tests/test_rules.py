@@ -17,6 +17,7 @@ from story.atlas import Atlas
 from story.forms.base import read_data
 from story.forms.files import (
     ENDS_UNNAMED,
+    HOLDERS_UNGIVEN,
     LOSSES_UNSAID,
     OLD,
     PLANNED_BEFORE_M7,
@@ -52,9 +53,12 @@ def every(story):
 
 
 def test_the_whole_story_gets_no_line(tmp_path):
-    """The input that keeps each rule: seventeen runs of the fourteen validations, no line and no file missing."""
+    """The input that keeps each rule: eighteen runs of the fifteen validations, no line, and no file
+    missing but the first page of the maps, which nobody has drawn."""
     found = every(build(tmp_path))
-    assert len(found) == 17 and len(rules.VALIDATIONS) == 14
+    assert len(found) == 18 and len(rules.VALIDATIONS) == 15
+    missing = found.pop(("held-places",))
+    assert missing.lines == [] and missing.unwritten == "pages/010-/mobilisation/page.yaml"
     assert {key: one.lines for key, one in found.items() if one.lines or one.unwritten} == {}
     assert found[("battle-plan", "020", "tannenberg-1914")].notes == (
         "battles/tannenberg-1914.yaml: 1 of the 2 moves of the phase `tannenberg-the-ring` are reconstructions",
@@ -1582,7 +1586,13 @@ def test_a_page_is_judged_alone_and_on_its_day(tmp_path):
     def redrawn(files):
         files[ROUGH]["zones"]["germany-1914"]["design"] = marked(files[DESIGN]["zones"][0])
 
-    late = made(tmp_path, "late", IN_FRAME, from_the("1914-09-11"), redrawn, put(MAP_020, "tannenberg", "zones", []))
+    def no_zones(files):  # and so no holder either (H1)
+        page = files[MAP_020]["tannenberg"]
+        page["zones"] = []
+        for marker in page["markers"].values():
+            marker["holder"] = "none"
+
+    late = made(tmp_path, "late", IN_FRAME, from_the("1914-09-11"), redrawn, no_zones)
     assert sorted(m7(late)) == ["the-end"]
     unlisted = put(f"{P010}/map.yaml", "the-road", "zones", [])
     road = made(tmp_path, "road", IN_FRAME, from_the("1914-08-12"), redrawn, unlisted)
@@ -2840,6 +2850,115 @@ def test_a_phase_page_is_held_to_the_first_page_of_the_next_section(tmp_path):
     files = Files(build(tmp_path, late))
     assert order_of(phase_pages_run_forward(files, "010", "border-1914")) == [("B9", "overseer", "B9 tannenberg")]
     assert order_of(phase_pages_run_forward(files, "020", "tannenberg-1914")) == []
+
+
+# who holds the place of a marker
+
+
+def holders(**pages):
+    """A change: the holder of the marker `allenstein` on each page named, `None` for none. Every page lists both
+    zones, so that a family may stand on each."""
+
+    def change(files):
+        plan = files[MAP_020]
+        for name, holder in pages.items():
+            entry = plan[name.replace("_", "-")]
+            entry["zones"] = ["germany-1914", "russia-1914"]
+            marker = {"name": "Allenstein", "basis": "sourced", "holder": holder}
+            entry.setdefault("markers", {})["allenstein"] = {k: v for k, v in marker.items() if v is not None}
+
+    return change
+
+
+def held(story, *of):
+    """The lines of H1 and H2 for the section 020, and that none of them may be asked of anybody."""
+    found = [fault for fault in rules.run("plan", story, **S020).faults if fault.rule in (of or ("H1", "H2"))]
+    assert not [fault for fault in found if fault.ask or fault.key]
+    return [fault.line for fault in found]
+
+
+def test_a_marker_names_who_holds_its_place(tmp_path):
+    """H1, its first half: with no holder the line gives the families of the page's zones, in the page's order."""
+    assert held(made(tmp_path, "none", holders(tannenberg=None))) == [
+        "map.yaml: a `holder`, as `germany`, `russia`, `contested` or `none`, for the marker `allenstein` of the page "
+        "`tannenberg`"
+    ]
+    bare = made(tmp_path, "no-zones", put(MAP_020, "the-lakes", "markers", "allenstein", "holder", DROP))
+    assert held(bare) == [
+        "map.yaml: a `holder`, as `contested` or `none`, for the marker `allenstein` of the page `the-lakes`"
+    ]
+
+
+def test_a_holder_is_a_family_with_a_zone_on_the_page(tmp_path):
+    """H1, its second half. A zone that `build` added by rule counts as the page's."""
+    change = both(holders(tannenberg="russia"), put(MAP_020, "tannenberg", "zones", ["germany-1914"]))
+    line = (
+        "map.yaml: a `holder` whose zone the page lists, as `germany`, `contested` or `none`, in place of `russia`, "
+        "for the marker `allenstein` of the page `tannenberg`"
+    )
+    assert held(made(tmp_path, "lacks", change)) == [line]
+    patches = with_file(".plan/zone-patches.yaml", {"tannenberg": {"zones": ["russia-1914"]}})
+    assert held(made(tmp_path, "added", change, patches)) == []
+    # the colour of an ally, or an alias of a family, is no holder
+    assert len(held(made(tmp_path, "ally", holders(tannenberg="britain")))) == 1
+
+
+@pytest.mark.parametrize("word", ["contested", "none"])
+def test_a_place_may_be_contested_or_nobodys(tmp_path, word):
+    assert held(build(tmp_path, holders(tannenberg=word))) == []
+
+
+def test_an_id_has_one_holder_in_a_section(tmp_path):
+    """H2: one line for each later page that differs from the first page with a holder. `contested` is a holder, and
+    `none` clashes with nothing."""
+
+    def line(page, was, has, first="tannenberg"):
+        return (
+            f"map.yaml: one holder for a marker id: `allenstein` is `{was}` on the page `{first}`. An id of its own in "
+            f"pages.yaml and map.yaml, or the same holder, for the page `{page}`, which has `{has}`"
+        )
+
+    cases = [
+        (holders(tannenberg="germany", the_lakes="germany"), []),
+        (holders(tannenberg="germany", the_lakes="russia"), [line("the-lakes", "germany", "russia")]),
+        (holders(tannenberg="contested", the_lakes="russia"), [line("the-lakes", "contested", "russia")]),
+        (holders(tannenberg="germany", the_lakes="none"), []),
+        (
+            holders(tannenberg="none", the_lakes="germany", after="russia"),
+            [line("after", "germany", "russia", "the-lakes")],
+        ),
+        (
+            holders(tannenberg="germany", the_lakes="russia", after="russia"),
+            [line("the-lakes", "germany", "russia"), line("after", "germany", "russia")],
+        ),
+    ]
+    for number, (change, lines) in enumerate(cases):
+        assert held(made(tmp_path, str(number), change)) == lines
+
+
+def test_a_story_agreed_before_the_holders_is_not_asked_for_them(tmp_path):
+    """A planned story is not opened again: it gets no line for a marker with no holder. A holder it does give is
+    judged."""
+    story = made(tmp_path, "new", holders(tannenberg=None, the_lakes=None))
+    assert len(held(story)) == 2
+    assert held(shutil.copytree(story, story.with_name("singapore"))) == []
+    given = made(tmp_path, "given", holders(tannenberg="germany", the_lakes="russia", after="britain"))
+    lines = held(shutil.copytree(given, given.with_name("singapore")))
+    assert len(lines) == 3 and "in place of `britain`" in lines[0]
+
+
+def test_the_stories_planned_before_the_holders_are_these():
+    """The cap of the exempt tuple: a story planned from now on is not added, since it gets every line. Each of the
+    five has a marker with no holder, or it is exempt for nothing and comes off."""
+    added = ("korea-invasion-1950", "korea-pusan-perimeter", "korea-road-to-war", "singapore", "ww1-peace-1918-1923")
+    assert HOLDERS_UNGIVEN == (*PLANNED_BEFORE_N7, *added)
+    for name in added:
+        files = Files(BOOK / name)
+        if not files.written(files.plan / "map-design.yaml"):
+            continue  # a checkout without the story
+        plans = [files.map(section).value for section in files.sections()]
+        markers = [one for plan in plans for page in plan.pages.values() for one in (page.markers or {}).values()]
+        assert any(marker.holder is None for marker in markers), name
 
 
 def test_a_day_of_the_brief_is_kept_to_the_letter_but_in_a_story_agreed_before(tmp_path):

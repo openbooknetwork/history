@@ -50,9 +50,11 @@ the count alone.
 
 ## The validation of a file
 
-Each file of `outline`, `pre-plan` and `plan`, and of a collection's plan, has a validation in `story/rules/`: its
-form, and its rules against the files before it. No task runs a validation. A task holds it as a constraint, which
-`story/constraints.py` makes from the validation's name:
+Each file of `outline`, `pre-plan` and `plan`, and of a collection's plan, has a validation in `story/rules/`:
+its form, and its rules against the files before it. `build` has one, `held-places`, which holds the drawn
+zones and markers of the whole story to the holders of the plan, once every section's maps are drawn. No task
+runs a validation. A task holds it as a constraint, which `story/constraints.py` makes from the validation's
+name:
 
 - `success_constraints = validated("page-list")` on the task that writes the file. It asks the task's agent for
   action, with the lines under `lacks`, and never fails the task: the launcher starts an agent for

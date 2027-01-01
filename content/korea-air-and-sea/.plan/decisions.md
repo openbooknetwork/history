@@ -28,3 +28,5 @@
 - 2027-01-01 cloud ruling: the page of the Sinuiju bridge ends with Stratemeyer's judgment, and not with "sent against
   it no more" — that line looks ahead. It is a rule in `rules.md`, and the agreed brief is not opened again for it.
 - session pre-plan-20270101T193104-8a98136e: ended. 2027-01-01. Cost so far: 18.86 dollars.
+- 2027-01-01 cloud ruling: the five `thin` claims 010.16, 050.68, 060.30, 070.50 and 070.74 are dropped — Wikipedia
+  alone gives them, and each of their pages has other claims to stand on. The reasons stand in `rulings.yaml`.

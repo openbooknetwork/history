@@ -13,3 +13,4 @@
 - cloud: the two notes above on the author are settled: the saves fa861a1a3 and 3a3835f35 carry the author of the earlier commits, and every later one "Claude", as the user allowed.
 - plan: the launcher in the background was stopped at the two-hour limit of the cloud session, between two agents. `/build-story` starts it that way; the same session is taken up with `--session`.
 - 2027-01-01 the launcher of `build` was stopped at the two-hour limit of background commands (23:50 UTC), after the first round of the reader; resumed with `--session`.
+- 2027-01-02 `save --shared` leaves out the files of another story whose zone moved to `content/shared/` under a new id (`korea-pusan-perimeter/north-korea-1950` is now `shared/communist-side-1951`): it knows a moved zone by its old id alone. Saved with `--also` for the two paths.

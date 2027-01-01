@@ -54,3 +54,13 @@
   in Operation Ripper, from Mossman, ch. XVII. Add 030.123 to rests_on of across-the-han in pages.yaml. In battles.yaml,
   card operation-ripper-1951, add the corps to the South Korean strength, 030.123 to strength_claims, and the corps to
   casualties_missing, since no claim gives its losses. The battle.yaml the failure names follows the card.
+- 2027-01-01 ruling on a declined failure: check-plan-78c82ba9 on write-battle-plan-5d01c8ea, page kapyong: dropped —
+  Wikipedia alone gives the losses of the US 5th Cavalry Regiment, 10 killed and more wounded, and no claim is added, as
+  with the New Zealand count, 040.97. They cover 25 and 26 April together, and the card ends on 25 April. Wood has the
+  regiment attached at 6 p.m. on 24 April, behind the Canadians and the Middlesex battalion, and gives no loss there.
+  Its entry under casualties_missing names the source and the lack of a claim, as write_battle_plan.md asks.
+- steps research, names, map-design, rough-zones, plans, plan-check: done. 2027-01-01. The claims of five sections, the
+  names, the map design and its rough zones, five section plans, four battle plans and the cards, all checked against
+  the sources. Cost so far 150.47 usd, without the one agent that was stopped and left no record.
+- session plan-20270101T194028-69a38dcd: ended. 2027-01-01. All 41 tasks completed.
+- draft: true written into story.yaml. 2027-01-01. The build finds no image in the cloud.

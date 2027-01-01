@@ -217,25 +217,29 @@ lines:
     sure: guess
     points: [[127.7, 37.49], [127.76, 37.45], [127.85, 37.42], [127.95, 37.405], [128.05, 37.39], [128.15, 37.36], [128.27, 37.335], [128.39, 37.345], [128.47, 37.38], [128.55, 37.48], [128.66, 37.6], [128.75, 37.76], [128.83, 37.915]]
   front-0307:
-    basis: "Line Arizona, 7 March 1951, with the strip on both sides of the mouth of the Bukhan."
+    basis: "Line Arizona, 7 March 1951, with the strip on both sides of the mouth of the Bukhan; east of Route 60 south of Route 20, below Soksa-ri and Hajinbu-ri, to the pass above Gangneung."
     sure: fair
-    points: [[127.2, 37.57], [127.22, 37.59], [127.27, 37.58], [127.32, 37.57], [127.38, 37.55], [127.43, 37.52], [127.5, 37.51], [127.6, 37.53], [127.7, 37.53], [127.85, 37.53], [127.98, 37.535], [128.1, 37.52], [128.25, 37.48], [128.39, 37.457], [128.5, 37.52], [128.62, 37.63], [128.74, 37.78], [128.83, 37.915]]
+    points: [[127.2, 37.57], [127.22, 37.59], [127.27, 37.58], [127.32, 37.57], [127.38, 37.55], [127.43, 37.52], [127.5, 37.51], [127.6, 37.53], [127.7, 37.53], [127.85, 37.53], [127.98, 37.535], [128.1, 37.52], [128.25, 37.48], [128.39, 37.457], [128.47, 37.51], [128.53, 37.57], [128.62, 37.61], [128.7, 37.64], [128.76, 37.675], [128.73, 37.74]]
+  front-march-coast:
+    basis: "7 and 14 March 1951: from the mountains west of Gangneung north-east to the coast just above Jumunjin."
+    sure: guess
+    points: [[128.73, 37.74], [128.75, 37.79], [128.78, 37.86], [128.83, 37.915]]
   front-0314-seoul:
     basis: "14 March 1951: the city of Seoul alone."
     sure: guess
     points: [[126.86, 37.585], [126.9, 37.605], [126.95, 37.62], [127.0, 37.615], [127.06, 37.61], [127.1, 37.58], [127.1, 37.53]]
   front-0314-east:
-    basis: "14 March 1951: some miles above Line Arizona, short of Hongcheon."
+    basis: "14 March 1951: some miles above Line Arizona, short of Hongcheon, then along Route 20 by Soksa-ri and Hajinbu-ri."
     sure: guess
-    points: [[127.2, 37.57], [127.22, 37.61], [127.3, 37.63], [127.38, 37.63], [127.45, 37.6], [127.55, 37.61], [127.7, 37.64], [127.85, 37.655], [127.95, 37.66], [128.08, 37.62], [128.25, 37.56], [128.39, 37.52], [128.5, 37.56], [128.61, 37.66], [128.73, 37.8], [128.83, 37.915]]
+    points: [[127.2, 37.57], [127.22, 37.61], [127.3, 37.63], [127.38, 37.63], [127.45, 37.6], [127.55, 37.61], [127.7, 37.64], [127.85, 37.655], [127.95, 37.66], [128.08, 37.62], [128.25, 37.59], [128.39, 37.6], [128.48, 37.648], [128.56, 37.648], [128.64, 37.672], [128.7, 37.7], [128.73, 37.74]]
   front-0323-strip:
     basis: "23 March 1951: the west side of the strip along Route 1."
     sure: guess
     points: [[126.86, 37.585], [126.83, 37.65], [126.81, 37.73], [126.76, 37.8], [126.73, 37.855]]
   front-0323:
-    basis: "23 March 1951: the east side of the strip, Uijeongbu, above Chuncheon, and to the coast."
+    basis: "23 March 1951: the east side of the strip, Uijeongbu, above Chuncheon, then south-east along Line Idaho, some five miles above Route 20, and to the coast."
     sure: guess
-    points: [[126.79, 37.9], [126.82, 37.88], [126.84, 37.82], [126.9, 37.74], [126.95, 37.71], [127.0, 37.72], [127.03, 37.755], [127.08, 37.76], [127.15, 37.77], [127.3, 37.78], [127.42, 37.78], [127.52, 37.795], [127.62, 37.86], [127.68, 37.92], [127.75, 37.945], [127.85, 37.94], [128.0, 37.93], [128.2, 37.91], [128.4, 37.9], [128.6, 37.92], [128.8, 37.945]]
+    points: [[126.79, 37.9], [126.82, 37.88], [126.84, 37.82], [126.9, 37.74], [126.95, 37.71], [127.0, 37.72], [127.03, 37.755], [127.08, 37.76], [127.15, 37.77], [127.3, 37.78], [127.42, 37.78], [127.52, 37.795], [127.62, 37.86], [127.68, 37.92], [127.75, 37.945], [127.85, 37.94], [128.0, 37.9], [128.15, 37.84], [128.3, 37.78], [128.45, 37.73], [128.58, 37.735], [128.68, 37.78], [128.75, 37.87], [128.8, 37.945]]
   front-0402:
     basis: "2 April 1951: close to the 38th parallel, a little south of it."
     sure: guess
@@ -460,23 +464,23 @@ zones:
       - [ulleungdo]
     over: [north-korea-1950]
   south-korea-1951-03-07:
-    design: "6bd7116a"
+    design: "301f4753"
     parts:
-      - [coast-west-asan, coast-west-hwaseong, coast-west-ansan, coast-west-inchon, han-mouth, han-gimpo, han-haengju, han-seoul, han-gwangnaru, front-0307, coast-east-gangneung, coast-east-mukho, coast-south]
+      - [coast-west-asan, coast-west-hwaseong, coast-west-ansan, coast-west-inchon, han-mouth, han-gimpo, han-haengju, han-seoul, han-gwangnaru, front-0307, front-march-coast, coast-east-gangneung, coast-east-mukho, coast-south]
       - [ganghwa]
       - [jeju]
       - [ulleungdo]
     over: [north-korea-1950]
   south-korea-1951-03-14:
-    design: "bb4bff1d"
+    design: "39d55b8d"
     parts:
-      - [coast-west-asan, coast-west-hwaseong, coast-west-ansan, coast-west-inchon, han-mouth, han-gimpo, han-haengju, front-0314-seoul, han-gwangnaru, front-0314-east, coast-east-gangneung, coast-east-mukho, coast-south]
+      - [coast-west-asan, coast-west-hwaseong, coast-west-ansan, coast-west-inchon, han-mouth, han-gimpo, han-haengju, front-0314-seoul, han-gwangnaru, front-0314-east, front-march-coast, coast-east-gangneung, coast-east-mukho, coast-south]
       - [ganghwa]
       - [jeju]
       - [ulleungdo]
     over: [north-korea-1950]
   south-korea-1951-03-23:
-    design: "d664cc96"
+    design: "813c0a4e"
     parts:
       - [coast-west-asan, coast-west-hwaseong, coast-west-ansan, coast-west-inchon, han-mouth, han-gimpo, han-haengju, front-0323-strip, imjin-munsan, front-0323, coast-east-jumunjin, coast-east-gangneung, coast-east-mukho, coast-south]
       - [ganghwa]

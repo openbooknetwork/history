@@ -1,3 +1,4 @@
 - fetch-references: the fetcher's Python does not verify home.army.mil (missing issuer certificate), while curl with the system's trust store does; the overseer saved Landry.pdf with curl, verification on, and harita sources then made its text.
 - cloud, first build: `harita build --story` stops with "Cannot convert undefined or null to object" before `plan` has run, since `story.yaml` has no map keys and the story no pages; "one build of the story" at the start of a cloud session cannot be made on a story fresh from `outline`.
 - plan: the launcher was stopped by the two-hour limit on background commands while research-reviewer-030 worked; no agent outlived it. Run again with `--session plan-20270101T194028-69a38dcd`. A workflow longer than two hours needs more than one launcher run in the cloud.
+- plan: an agent stopped with its launcher leaves an empty record in `.winslow/local/agents/`; a sum of the costs has to pass over it, and that agent's cost is not known.

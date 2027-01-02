@@ -73,3 +73,6 @@
   of the maps, the editor, the reader, the story audit and the two revisions. `rules.md` and the agreed brief have MiG
   Alley drawn as an area, so the zone is not dropped, and the rule H3 is the check of this work, so the overseer does not change
   it. The user decides between the two.
+- 2027-01-02, step build: not done. 37 of 51 tasks completed, `draw-zones` asks and 13 wait for it. Session
+  build-20270101T213722-da801e4b stays open. Cost so far: 263.42 dollars, without what one agent spent
+  that was cut off at the two-hour limit.

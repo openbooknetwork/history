@@ -1,0 +1,35 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/maryang-san-1951.mjs. Change it there and run it again.
+title: "Maryang-san: Along the Ridge"
+date: "5 – 6 October 1951"
+when: 1951-10-05
+zones: []
+routes: []
+sources:
+  - "Bob Breen, \"The Battle of Maryang San\", in In from the Cold, ANU Press, 2020."
+  - "Australian War Memorial, Out in the Cold: Maryang San, Operation Commando."
+  - "Herbert Fairlie Wood, Strange Battleground, official history of the Canadian Army in Korea, chapter IX."
+bbox: [126.89422, 38.10429, 126.94674, 38.1441]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: britain, type: infantry, at: [126.90107, 38.11922], width: 480, depth: 190, facing: 0, id: fusiliers, name: 'Royal Northumberland Fusiliers, a British battalion'}
+    - {side: britain, type: infantry, at: [126.9142, 38.1061], width: 480, depth: 190, facing: 0, id: borderers, name: 'King''s Own Scottish Borderers on Hill 355, under John MacDonald'}
+    - {side: britain, type: infantry, at: [126.8981, 38.1061], width: 480, depth: 190, facing: 345, id: shropshires, name: 'King''s Shropshire Light Infantry on Hill 227, under John Barlow'}
+    - {side: australia, type: infantry, at: [126.9319, 38.12374], width: 300, depth: 150, facing: 325, id: australian-a-company, name: 'A Company of the Australians, under Jim Shelton'}
+    - {side: australia, type: infantry, at: [126.93989, 38.13867], width: 300, depth: 150, facing: 270, id: australian-b-company, name: 'B Company of the Australians, under Henry Nicholls'}
+    - {side: australia, type: infantry, at: [126.93646, 38.13433], width: 300, depth: 150, facing: 270, id: australian-d-company, name: 'D Company of the Australians, under Jack Hardiman'}
+    - {side: australia, type: infantry, at: [126.94388, 38.13125], width: 300, depth: 150, facing: 280, id: australian-c-company, name: 'C Company of the Australians, under Jack Gerke'}
+    - {side: australia, type: infantry, at: [126.9174, 38.13722], width: 190, depth: 135, facing: 250, id: australian-platoon, name: 'An Australian platoon, under Arthur Pembroke, 6 October'}
+    - {side: china, type: infantry, at: [126.92079, 38.13437], width: 420, depth: 170, facing: 160, id: chinese-on-maryang-san, name: 'Chinese on Maryang-san, at least 600 men with those on the Hinge, or about 1,200; they leave the summit on 5 October'}
+    - {side: china, type: infantry, at: [126.9125, 38.13562], width: 260, depth: 150, facing: 100, id: chinese-on-sierra, name: 'Chinese company on Sierra, driven off on 6 October'}
+    - {side: china, type: infantry, at: [126.90462, 38.1381], width: 300, depth: 150, facing: 110, id: chinese-on-the-hinge, name: Chinese on the Hinge}
+    - {side: china, type: infantry, at: [126.90153, 38.12944], width: 360, depth: 160, facing: 180, id: chinese-on-hill-217, name: 'Chinese on Hill 217, who throw the Fusiliers off'}
+  arrows:
+    - {side: australia, path: [[126.93075, 38.12483], [126.9279, 38.12781], [126.9239, 38.13125]], width: 70, id: australian-a-company, name: 'A Company attacks up a spur to draw the Chinese fire, 5 October'}
+    - {side: australia, path: [[126.93783, 38.13885], [126.93418, 38.14011], [126.9319, 38.14211], [126.92847, 38.14247]], width: 60, id: australian-b-company, name: 'B Company loses its way in the mist, 5 October', style: dashed}
+    - {side: australia, path: [[126.93441, 38.13442], [126.9311, 38.13523], [126.92767, 38.13532]], width: 80, id: australian-d-company, name: 'D Company takes the knolls along the ridge, 5 October'}
+    - {side: australia, path: [[126.94183, 38.13152], [126.93589, 38.13143], [126.92961, 38.13215], [126.92425, 38.13387]], width: 70, id: australian-c-company, name: C Company climbs to the summit in the afternoon of 5 October}
+    - {side: australia, path: [[126.91631, 38.13686], [126.915, 38.13641], [126.91363, 38.13591]], width: 50, id: australian-platoon, name: 'The platoon takes Sierra, 6 October'}
+    - {side: britain, path: [[126.89936, 38.1203], [126.89799, 38.12374], [126.90027, 38.12763]], width: 90, id: fusiliers, name: The Fusiliers get onto Hill 217 on 5 October and again on 6 October}
+    - {side: britain, path: [[126.90324, 38.12781], [126.90552, 38.12419], [126.90393, 38.12048]], width: 70, id: fusiliers, name: The Fusiliers have to leave the hill both times, style: dashed}
+markers: [maryang-san-along-the-ridge-hassett]

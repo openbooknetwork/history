@@ -1,0 +1,335 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+extent: [123.5, 32.8, 132.0, 43.2]
+land: ["North Korea", "South Korea"]
+countries: ["China", "Japan", "North Korea", "Russia", "South Korea"]
+max_zoom: 16
+families:
+  - id: un-side
+    state: "The side of the UN Command: the Republic of Korea, and the land that its army holds together with the American, British, Australian, Canadian, French and other troops of the UN Command."
+    priority: 2
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["un-command", "un", "united-nations"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: communist-side
+    state: "The Communist side: the Democratic People's Republic of Korea, and the land that its army and the Chinese army hold together."
+    priority: 3
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["communists"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: agreed-line
+    state: "The line agreed on 27 November 1951 and the strip two kilometres wide on each side of it from which both armies were to draw back. It is an agreement and no border in force, and nobody's land."
+    priority: 0
+    color: "#a39171"
+    color_dark: "#cbbb93"
+    pattern: hatch
+    aliases: ["demilitarized-zone"]
+    sections: ["030"]
+  - id: guerrillas
+    state: "The guerrillas of the south, round the Jiri mountains, far behind the front."
+    priority: 1
+    color: "#e07b24"
+    color_dark: "#ffa149"
+    aliases: ["insurgents"]
+    sections: ["030"]
+  - id: south-korea
+    state: "The South Korean army, marines and police, for routes, units and battle cards alone: the land it holds is the land of un-side."
+    priority: 4
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["south-korean", "rok"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: north-korea
+    state: "The North Korean army, for routes, units and battle cards alone: the land it holds is the land of communist-side."
+    priority: 4
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["north-korean", "dprk", "nkpa"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: china
+    state: "The Chinese army in Korea, for routes, units and battle cards alone: the land it holds is the land of communist-side."
+    priority: 4
+    color: "#a87900"
+    color_dark: "#e6b84d"
+    aliases: ["chinese", "pva"]
+    sections: ["020", "030", "040", "050"]
+  - id: usa
+    state: "The United States: the American divisions, regiments, marines and aircraft, the US 65th Regiment of the Puerto Ricans among them. Routes, units and battle cards alone."
+    priority: 4
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "united-states"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: britain
+    state: "Britain: its battalions in the Commonwealth Division, and its warships. Routes, units and battle cards alone."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "united-kingdom", "commonwealth"]
+    sections: ["010", "020", "030"]
+  - id: australia
+    state: "Australia: the 3rd Battalion of the Royal Australian Regiment in the Commonwealth Division, and the frigate Murchison. Routes, units and battle cards alone."
+    priority: 4
+    color: "#2e7d32"
+    color_dark: "#66bb6a"
+    aliases: ["australian"]
+    sections: ["010", "020"]
+  - id: canada
+    state: "Canada: its battalions in the Commonwealth Division. Routes, units and battle cards alone."
+    priority: 4
+    color: "#c2187a"
+    color_dark: "#f06bb0"
+    aliases: ["canadian"]
+    sections: ["020", "030"]
+  - id: france
+    state: "France: the French battalion with the US 2nd Division. Routes, units and battle cards alone."
+    priority: 4
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["020", "050"]
+zones:
+  - id: communist-side-1951
+    family: communist-side
+    land: "All of Korea on the mainland, north and south of the front, with Kaesong, Kumsong, Kosong and Pyongyang. What the UN side holds on the day of a page, the zone of un-side of that day, lies over it, and that land is not the Communist side's."
+    years: "July 1951 to October 1952"
+    stands: [{ from: "1951-07-10", to: "1952-10-08" }]
+    basis: "Its edge on each day is the front, which is the edge of the zone of un-side of that day. Kaesong was within the Communist lines soon after it was chosen for the talks, was still held in October and November 1951, and stayed on that side. Kumsong stayed on the Communist side, beyond the heights just south of it. That the rest of Korea north of the front is the Communist side's is inferred, since no claim lists the land behind its front. The circle of 1,000 yards round Panmunjom, neutral by the agreement of 22 October 1951, is too small to draw and belongs to neither side."
+    claims: ["010.9", "010.10", "030.3", "030.5", "050.15", "050.46", "050.90"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: un-side-1951-07-10
+    family: un-side
+    land: "All of Korea south of the front, with Seoul, Cheorwon, Ganseong, the Soyang valley, Busan, Jinju, Jeonju, Gwangju and the Jiri mountains, and the islands of Geoje, Jeju and Ulleungdo. The edge runs from the mouth of the Han up the Imjin, with Kaesong and Panmunjom outside it, then northeast to Cheorwon and along the base of the Iron Triangle, southeast to the southern rim of the Punchbowl, and northeast to the east coast north of Ganseong. Not in it: Kaesong, the hills west and north of the Imjin with Hills 355, 317, 227, 217, 210, 208, 199 and 187, Kumsong, Hill 1179, the west, north and east rims of the Punchbowl, Bloody Ridge, Heartbreak Ridge, the J Ridge, and Kosong."
+    years: "July 1951"
+    stands: [{ from: "1951-07-10", to: "1951-07-25" }]
+    basis: "Two histories give the line by places: from the Imjin to Cheorwon, along the base of the Iron Triangle, southeast to the lower edge of the Punchbowl, then north and east to the coast above Kansong, which is Ganseong; the second begins it at the mouth of the Imjin. In July the North Koreans held the high ground round the Punchbowl on the west, north and east. Cheorwon fell to the UN side in June 1951. Hill 1179 was attacked only from 26 July and taken on 30 July, so the stage ends on 25 July. The line between these places is inferred. In the west it follows the Imjin: the Communist side claimed at the talks to hold the land south of the 38th parallel and west of that river, and no claim gives a UN post beyond it before the Commonwealth Division crossed on 8 September. Seoul and the land behind the front are inferred as held, and so are Jeju and Ulleungdo; the prisoners were on Geoje. Small islands off the west coast of the north have no claim and are not drawn."
+    claims: ["010.9", "010.10", "010.12", "010.28", "010.29", "030.69", "030.79", "050.3", "020.108"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-side-1951-08-18
+    family: un-side
+    land: "As un-side-1951-07-10, with Hill 1179 at the southwest edge of the Punchbowl. Bloody Ridge with Hills 983, 940 and 773, its lower Hills 710 and 731, the J Ridge with Hills 1031 and 965, and the west, north and east rims of the Punchbowl are not in it."
+    years: "18 August 1951, before the attacks of that day"
+    stands: [{ from: "1951-08-18", to: "1951-08-18" }]
+    basis: "The front of July, with the one hill that a claim has won since: Hill 1179, taken on 30 July. The attacks on Bloody Ridge and on the J Ridge both begin on 18 August, and the zone shows the front from which they start: Hills 710 and 731 were taken only by that afternoon. Two sources begin the attack on Bloody Ridge on 17 August, and the zone follows the story's day. That the rest of the front stood as in July is inferred: rain held up the attacks round the Punchbowl until the middle of August."
+    claims: ["010.10", "010.15", "010.16", "010.28", "010.29", "010.37", "010.38"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-side-1951-08-26
+    family: un-side
+    land: "As un-side-1951-08-18, with Hills 710 and 731, and with Hills 940 and 773 of Bloody Ridge. Hill 983, the highest and westernmost peak of the ridge, is not in it, nor is the J Ridge."
+    years: "26 August 1951"
+    stands: [{ from: "1951-08-26", to: "1951-08-26" }]
+    basis: "The day the North Koreans drove the South Koreans off Hill 983, drawn as lost. The South Koreans had secured the whole ridge on 25 August. An American battalion still stood on Hill 940 on 27 August and attacked Hill 983 from there, so Hill 940 is drawn as held. Hill 773 is inferred as held with it: it was North Korean by 28 August, when an American battalion failed to reach it, and no claim gives the day it was lost. On the J Ridge the attackers took their goals and were thrown back again and again before 27 August, when they seized the hook: that the ridge was North Korean on 26 August is inferred."
+    claims: ["010.21", "010.22", "010.38", "010.39", "010.41", "010.43", "010.44", "010.46"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-side-1951-08-31
+    family: un-side
+    land: "As un-side-1951-08-18, with Hills 710 and 731 and the whole J Ridge, its hook and its stem, with Hills 1031 and 965. Not in it: Bloody Ridge with Hills 983, 940 and 773, and the west and north rims of the Punchbowl with Hills 930, 1026, 924, 702 and 602."
+    years: "31 August 1951, before the attack of that day"
+    stands: [{ from: "1951-08-31", to: "1951-08-31" }]
+    basis: "The front from which the whole US X Corps attacked on 31 August. The hook of the J Ridge fell on 27 August and the stem was cleared two days later; Hills 1031 and 965 are the goals the Korean encyclopedia gives the 8th Division there, and that both were held is inferred. All of Bloody Ridge was North Korean again: Hill 940 was attacked in vain on 30 August, and Hill 773 was taken only on 3 September. No claim has Hills 710 and 731 lost after 18 August, so that they were still held is inferred. On the northern rim Hills 1026, 924 and 602 fell from 1 to 3 September. Hill 702 fell on 31 August in one history and on 1 September in two others, and is left out as the attack had yet to begin. The ground between the J Ridge and the rim of the Punchbowl is inferred."
+    claims: ["010.17", "010.18", "010.22", "010.38", "010.47", "010.49", "010.52", "010.65", "010.70", "010.71", "010.72", "010.73"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-side-1951-09-11
+    family: un-side
+    land: "As un-side-1951-08-31, with Bloody Ridge and its Hills 983, 940 and 773, and the whole rim of the Punchbowl, with Yoke Ridge, Hills 930, 1026, 924, 702 and 602 and the northwest rim; and with the bridgehead of the Commonwealth Division on the far bank of the Imjin, over two crossings, one where the road north from Jeokseong crosses the river and one a few miles to the east. Kanmubong Ridge with Hills 673, 749, 812, 980 and 1052, and Heartbreak Ridge with Hills 894, 931 and 851, are not in it."
+    years: "11 September 1951, before the attack of that day"
+    stands: [{ from: "1951-09-11", to: "1951-09-11" }]
+    basis: "Bloody Ridge was given up by the North Koreans, and the Americans walked over Hill 983 on 5 September. The marines held the whole northern rim of the Punchbowl by 18:00 on 3 September, or by 5 September in a chronology. The northwest rim was given to the South Korean 5th Division; no scholarly source tells that fight, and that it was held by now is inferred from the history that has both divisions reach their first objectives by 3 September. The attack on Hills 673 and 749 started from Yoke Ridge on 11 September. The ground between Bloody Ridge and Heartbreak Ridge is inferred, as no claim gives the line there on this day. In the west the 28th Brigade crossed the Imjin on 8 September and set up the bridgehead, and the division moved north out of it only on 11 September, which is left to the next stage. How deep the bridgehead was is inferred."
+    claims: ["010.52", "010.54", "010.66", "010.71", "010.72", "010.73", "010.74", "010.75", "020.1", "020.2", "020.108", "020.109"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-09-13
+    family: un-side
+    land: "As un-side-1951-09-11, with Hill 673 on the eastern end of Kanmubong Ridge, Hill 868 east of Heartbreak Ridge, and Hill 702 in the south of the valley of Satae-ri; and with the ground beyond the Imjin up to the Wyoming line, from Sanggorangpo in the west, across the Samicheon, to Chung-gol in the east. West of Sanggorangpo the edge stays south of the Imjin. Not in it: Hills 355, 317, 227, 217, 210, 208, 199, 187 and 159 beyond the Wyoming line; Hills 749 and 751, Hill 812, Hills 980 and 1052, Heartbreak Ridge with Hills 894, 931 and 851, Hill 728, and the valley of Mundeung-ri."
+    years: "13 September 1951, before the attack of that day"
+    stands: [{ from: "1951-09-13", to: "1951-09-13" }]
+    basis: "Hill 673 fell on 12 September. Hill 749 was reported taken that day and was not. The French battalion stood on Hill 868 on 13 September, in positions it took over from the US 38th Regiment, and the US 23rd Regiment moved up the valley of Satae-ri from Hill 702: no claim gives the day on which these two hills were won, and they are drawn from the first day on which a claim has troops there. The 9th Regiment still waited to take Hill 728. The line between these hills is inferred. Hill 751 was won only on 14 September. In the west the Commonwealth Division moved north out of its bridgehead on 11 September and lay on the Wyoming line, from Sanggorangpo to Chung-gol, by 13 September, with the South Korean 12th Regiment on a line south of the Imjin to the west and the US 5th Cavalry at Chung-gol. The course of the line between the two places is inferred."
+    claims: ["020.5", "020.6", "020.7", "020.25", "020.27", "020.109", "020.111", "020.113"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-09-16
+    family: un-side
+    land: "As un-side-1951-09-13, with Hill 894, the southern peak of Heartbreak Ridge, and with Hills 749 and 751 on Kanmubong Ridge. Not in it: Hills 931 and 851, Hill 728, the valley of Mundeung-ri, and Hills 812, 980 and 1052."
+    years: "16 September 1951"
+    stands: [{ from: "1951-09-16", to: "1951-09-16" }]
+    basis: "Hill 894 was swept clear by the afternoon of 15 September. The attack of 16 September on Hill 931 made little headway. On Kanmubong Ridge a battalion of marines was attacked on Hill 749 in the first hours of 16 September and kept it. One history has the hill cleared by the evening of 14 September, the other secured at 18:00 on 16 September: it is drawn as held. A battalion of the 1st Marines fought its way to the summit of Hill 751 on 14 September and was still in control round it on 16 September, when the 5th Marines attacked from there. They took Hill 812 only on 17 September."
+    claims: ["020.7", "020.8", "020.13", "020.28", "020.30", "020.113"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-09-23
+    family: un-side
+    land: "As un-side-1951-09-16, with Hill 812 on Kanmubong Ridge. Not in it: Hills 931 and 851 of Heartbreak Ridge, Hills 980 and 1052 of Kanmubong Ridge, Hills 728, 867, 1024 and 1142 west of Heartbreak Ridge, and the valley of Mundeung-ri."
+    years: "23 September 1951"
+    stands: [{ from: "1951-09-23", to: "1951-09-23" }]
+    basis: "Hill 812 was taken on 17 September and held against the last attack on 20 September; Hills 980 and 1052 stayed North Korean. Americans reached the top of Hill 931 on 23 September and were thrown off, so the hill is drawn as North Korean. Hill 1024 was cleared only on 25 September, and Hill 1142 was won the next day."
+    claims: ["020.13", "020.15", "020.19", "020.32", "020.33", "020.34"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-10-03
+    family: un-side
+    land: "As un-side-1951-09-23, with Hills 1024 and 1142 west of the valley of Mundeung-ri, and with the new positions of the Canadians, roughly 2,000 yards forward of the Wyoming line, east of the Samicheon. Not in it: Hills 355, 317, 227, 217, 210, 208, 199, 187 and 159 beyond the Imjin; Hills 222, 272, 346, 287, 230, 347, 418 and 313 before the US 1st Cavalry Division; Hills 477, 292, 281 and 395 before the US 3rd Division; Hills 931 and 851 of Heartbreak Ridge, Hills 728, 867, 636 and 1005; Kumsong."
+    years: "3 October 1951, before the attack of that day"
+    stands: [{ from: "1951-10-03", to: "1951-10-03" }]
+    basis: "The front from which five divisions struck north on 3 October. Hill 1024 was cleared on 25 September and Hill 1142 won on 26 September; Hill 931 was still North Korean. Hills 199 and 222 were taken during 3 October and are left to the next stage. One account has the forward Chinese positions west of the Imjin taken on 2 October; the zone follows the story's day. Beyond the Imjin the edge is the Wyoming line, which the Commonwealth Division reached by 13 September and which lay 6,000 to 8,000 yards short of the Jamestown line. From 28 September the Canadians moved up, one regiment to positions roughly 2,000 yards forward with a second between, and on 1 October the South Korean 1st Division took over the ground west of the Samicheon. The edge of these forward positions is inferred, as no claim names a hill there. Between Chung-gol and Cheorwon the edge is the line of July, just short of the hills attacked, by inference."
+    claims: ["010.10", "020.34", "020.35", "020.56", "020.61", "020.71", "020.73", "020.74", "020.109", "020.110", "020.111", "020.114"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-10-05
+    family: un-side
+    land: "As un-side-1951-10-03, with Hills 199, 355, 210, 208, 227 and 187 beyond the Imjin, and Hill 222 before the US 1st Cavalry Division; and northwest of Cheorwon with Hills 292 and 281, and with the ground up to the Jamestown line on the right flank of the US 3rd Division. Not in it: Hill 159; Hills 477 and 395; Maryang-san, which is Hill 317, with Sierra and the Hinge, and Hill 217; Hills 272, 346, 287, 230, 347, 418 and 313; Hills 931 and 851 of Heartbreak Ridge."
+    years: "5 October 1951, before the attack of that day"
+    stands: [{ from: "1951-10-05", to: "1951-10-05" }]
+    basis: "The Australians took Hill 199 on 3 October. On 4 October the Borderers, with an Australian company beside them, took Hill 355, the Shropshires took Hill 210 and went on to Hill 227, and the Canadians took Hill 187. Hill 208, the other goal of the Shropshires, is inferred as taken with Hill 210. The Chinese fell back north to Maryang-san, whose top the Australians reached on the afternoon of 5 October: it is left to the next stage. The US 5th Cavalry kept Hill 222 alone of the hills it attacked. Hill 418, left by the Chinese in the night before 5 October, and Hill 313, taken that day, are left to the next stage too. Hill 931 was attacked only that night. The US 3rd Division took Hills 281 and 292 on 4 October, and its 65th Regiment had moved up to the Jamestown line on the right flank on 3 October without resistance; how far that ground reached is inferred. Hills 477 and 159 were taken only on 5 October and are left to the next stage. No source read gives the day on which Hill 395 was taken, so it is left to the stage of 13 October."
+    claims: ["020.43", "020.61", "020.62", "020.71", "020.74", "020.75", "020.77", "020.78", "020.81", "020.112", "020.114", "020.115", "020.116", "020.117"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-10-07
+    family: un-side
+    land: "As un-side-1951-10-05, with Maryang-san, which is Hill 317, and the knoll Sierra west of its top; Hill 159 and the Jamestown line of the Canadians, from the Samicheon to the hills of the Shropshires; Hills 418 and 313; Hill 477; and Hill 931 of Heartbreak Ridge with Hill 728 west of it. Not in it: the Hinge, Hill 217, Hills 272, 346, 230, 287 and 347, Hill 851, and Hills 636, 867 and 1005."
+    years: "7 October 1951, before the attacks of that day"
+    stands: [{ from: "1951-10-07", to: "1951-10-07" }]
+    basis: "The Australians reached the top of Maryang-san on the afternoon of 5 October and took Sierra on the morning of 6 October. They took the Hinge early on 7 October, and it is left to the next stage. The Fusiliers were thrown off Hill 217 on 5 and 6 October. Hill 418 was found empty on 5 October, and Hill 313 was taken that day. The US 23rd Regiment had the whole of Hill 931 before noon on 6 October, and the 38th took Hill 728 that day. Hill 636 and Hill 287 fell on 7 October, and Hill 867 by 7 October: all three are left to the next stage. The Canadians dug in on Hill 159 on 5 October and were on the Jamestown line late that afternoon. The South Korean 12th Regiment was on their left, but no claim gives its ground by places, so the land west of the Samicheon is left to the stage of 13 October. The US 15th Regiment took Hill 477 on 5 October. The line between these hills is inferred."
+    claims: ["020.43", "020.44", "020.62", "020.63", "020.81", "020.82", "020.83", "020.84", "020.112", "020.117"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-10-10
+    family: un-side
+    land: "As un-side-1951-10-07, with the Hinge, Hill 217, Hills 287 and 347, and Hills 636 and 867 west of the valley of Mundeung-ri. Not in it: Hills 272, 346 and 230; Hill 851 of Heartbreak Ridge, Hills 1005 and 1220, and the town of Mundeung-ri; Hills 148, 351, 261 and 350, Wolbisan and Kosong; Kumsong."
+    years: "10 October 1951, before the attacks of that day"
+    stands: [{ from: "1951-10-10", to: "1951-10-10" }]
+    basis: "The Hinge was taken early on 7 October and held that night, and Hill 217 was occupied without contact on 8 October. The US 7th Cavalry finished taking Hill 287 on 7 October and went on to Hill 347, which gave its division the high ground in the northeast of its sector: that Hill 347 was held by 10 October is inferred from that. The Chinese still held Hills 346, 230 and 272. Hill 636 fell on 7 October, and Hill 867 by that day. Hill 1005 and, on the east coast, the ground from Hill 148 to Hill 351 were taken during 10 October, and are left to the next stage. The tanks drove through Mundeung-ri that day, and no claim has them hold it."
+    claims: ["020.44", "020.46", "020.48", "020.63", "020.84", "020.85", "020.86", "020.96", "020.97"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-10-13
+    family: un-side
+    land: "As un-side-1951-10-10, with the Jamestown line on both sides of the US 1st Cavalry Division: in the west from where the Imjin meets the Han, past Panmunjom, with Kaesong outside it, to the Samicheon and the hills of the Commonwealth Division, held already; in the east from Hills 418 and 313 by Hills 477, 292 and 281, held already, and Hill 395 northwest of Cheorwon to five miles northeast of Cheorwon; with Hill 1005 west of the valley of Mundeung-ri, and with the ground from Hill 148 to Hill 351 near the east coast. Not in it: Hill 851 of Heartbreak Ridge, Hill 1220, Hills 261 and 350, Wolbisan, Hills 272, 346 and 230, and Kumsong with the heights south of it."
+    years: "13 October 1951, before the attacks of that day"
+    stands: [{ from: "1951-10-13", to: "1951-10-13" }]
+    basis: "The front from which three divisions moved out toward Kumsong on 13 October; before Kumsong it is the line of July, by inference. The day on which the Jamestown line was won is in doubt: one history has it secured by 12 October, the other has the US 1st Cavalry Division take the last of its objectives by 19 October. The stage follows the first for the four divisions beside the 1st Cavalry Division, which met only light to moderate resistance in the one history, though in another the US 3rd Division had to fight for Hill 477, and the second for the 1st Cavalry Division, before which Hills 272, 346 and 230 were still Chinese. The Canadians were on the Jamestown line on 5 October, and the US 3rd Division had Hills 281 and 292 on 4 October and Hill 477 on 5 October. No claim gives the ground of the South Korean 1st and the US 25th Divisions by hills or by an earlier day, nor the day on which Hill 395, a goal of the US 3rd Division, was taken: so they enter at this stage, and that they were held by now is inferred from the day the line was secured. The edge there is inferred from the line of un-side-1951-10-25, which ended about five miles northeast of Cheorwon. Hill 1005 and the ground from Hill 148 to Hill 351 were taken on 10 October. Hill 851 was stormed at daybreak of 13 October, and Hill 272 taken without contact that day: both are left to the next stage. Hills 261 and 350 were reached in the three days of attack that began on 12 October, and no claim gives the day of each."
+    claims: ["010.10", "020.44", "020.49", "020.56", "020.60", "020.63", "020.64", "020.65", "020.66", "020.96", "020.97", "020.100", "020.102", "030.5", "030.6", "030.48", "040.37", "050.3", "050.87", "020.112", "020.114", "020.115", "020.116", "020.117"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-side-1951-10-25
+    family: un-side
+    land: "All of Korea south of the front, with Seoul, Cheorwon, Ganseong, the Soyang valley, Busan, Jinju, Jeonju, Gwangju and the Jiri mountains, and the islands of Geoje, Jeju and Ulleungdo. The edge runs from where the Imjin meets the Han, past Panmunjom, with Kaesong outside it, to the Samicheon; along the Jamestown line with Hills 187, 159, 210, 208, 227, 217, 199, 355 and Maryang-san, which is Hill 317, with Sierra and the Hinge; with Hills 222, 272, 346, 230, 287, 347, 418 and 313, Hills 477, 292, 281 and 395 northwest of Cheorwon, to five miles northeast of Cheorwon; out in a bulge to the heights just south of Kumsong; then by Hills 1142, 1024, 867, 636, 728, 1005 and 1220, all of Heartbreak Ridge with Hills 894, 931 and 851, Hill 868, and Hills 673, 749, 751 and 812 of Kanmubong Ridge, with Bloody Ridge, the J Ridge and the whole Punchbowl behind it; and northeast by Hills 148, 261, 350 and 351 and Wolbisan to the coast south of Kosong. Not in it: Kaesong, Kumsong, the town of Mundeung-ri, Hills 980 and 1052, and Kosong."
+    years: "25 October to 4 November 1951, before the attack of that evening"
+    stands: [{ from: "1951-10-25", to: "1951-11-04" }]
+    basis: "By hills and towns, with no drawn line. The Jamestown line lay between the Samicheon and the Imjin with Hills 355, 317 and 217 in it, and ended about five miles northeast of Cheorwon. Hills 210 and 227 were taken on 4 October; the Canadians dug in on Hill 159 on 5 October and held it against the attacks of 5 and 6 November. The Chinese left Hill 272 in the night of 12 October; Hills 346 and 230 fell on 18 October. Hills 281 and 292 were taken on 4 October and Hill 477 on 5 October. Hill 395 was a goal of the same attack, no source read gives the day it was taken, and it was South Korean in October 1952: that it was held from the autumn of 1951 is inferred from the line that ran past Cheorwon to the north. The commanding heights just south of Kumsong were seized by 21 October, and tanks went into the town and came back. Hill 851 fell on 13 October and Hill 1220 on 15 October. Wolbisan was taken on the afternoon of 15 October, after Hills 261 and 350; on 18 October troops stood south of Kosong. The line in between is inferred. Hills 317 and 217 fell to the Chinese on the evening and in the night of 4 November, which ends the stage."
+    claims: ["020.19", "020.44", "020.49", "020.50", "020.55", "020.64", "020.65", "020.75", "020.97", "020.98", "020.99", "020.103", "020.104", "020.105", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.10", "030.11", "030.21", "040.37", "050.3", "050.15", "050.87", "020.112", "020.114", "020.115", "020.117"]
+    reconstruction: true
+    sections: ["030"]
+  - id: un-side-1951-11-23
+    family: un-side
+    land: "As un-side-1951-10-25, less Maryang-san, which is Hill 317, with Sierra and the Hinge, less Hill 217 and Hill 227 west of Hill 355, and less Wolbisan and Hill 351 with Hills 261 and 350 near the east coast. Hill 355 with the saddle to the west of it, Hill 159, Hill 199, Hill 210, Hill 187, Hill 281, the village of Togun-gol and Hill 148 are in it. Old Baldy, which is Hill 266, and Pork Chop Hill, which is Hill 255, are not. From 2 to 14 December 1951 the high ground of the Jiri mountains is not the UN side's: the zone guerrillas-1951-12-02 lies over it."
+    years: "23 November 1951, before the attack of that day; then 27 November 1951 to 6 June 1952, before the attack of that night"
+    stands: [{ from: "1951-11-23", to: "1951-11-23" }, { from: "1951-11-27", to: "1952-06-06" }]
+    basis: "Hill 217 fell on the evening of 4 November and Hill 317 by the night that followed, and both stayed in Chinese hands; that Sierra and the Hinge, on the same ridge, were lost with them is inferred. Hill 227 was lost by the British some days before 22 November, was no man's land on that day, and the Chinese attacked from it on 25 November: it is left out. On the east coast a first attack on Wolbisan failed on the evening of 18 November, and Wolbisan and then Hill 351 were lost in the following night; that Hills 261 and 350, in front of Wolbisan, went with them is inferred, and Hill 148 is kept, since no claim has it lost. Hill 355 was lost on the evening of 23 November and wholly American again on the morning of 25 November, so the stage has no days between 23 and 27 November. The line remained substantially unchanged from 27 November 1951, and no claim gives a change of a hill before June 1952. The US 45th Division held the line from Hill 281 to Togun-gol in early June 1952; that the same line stood there all winter is inferred. Old Baldy and Pork Chop Hill were taken only in the night of 6 June. Far behind the front, the Jiri mountains are the guerrillas' on the days of the first phase of the hunt, 2 to 14 December 1951, and by inference the UN side's on the other days of the stage, since no claim gives the ground the guerrillas held then."
+    claims: ["030.10", "030.11", "030.19", "030.21", "030.22", "030.25", "030.26", "030.27", "030.28", "030.31", "030.34", "030.36", "030.48", "030.49", "030.51", "030.57", "030.69", "040.1", "040.37", "040.40", "040.42", "040.43"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: un-side-1952-06-10
+    family: un-side
+    land: "As un-side-1951-11-23, with the outposts west of Cheorwon that the US 45th Division took: Pork Chop Hill, which is Hill 255, Old Baldy, which is Hill 266, and the other hills of the chain, all but Outpost Eerie at its western end."
+    years: "10 June 1952"
+    stands: [{ from: "1952-06-10", to: "1952-06-10" }]
+    basis: "By 7 June all but one of the eleven objectives had fallen: Pork Chop Hill in the night of 6 June and Old Baldy shortly after midnight. The last, Outpost Eerie, was attacked only on 12 June, or on 13 June in another history. The places of the other outposts are in no claim, and a narrow strip in front of the line stands for them, by inference. That Eerie lies at the western end is inferred from the history that puts the last objective eight miles west of Cheorwon."
+    claims: ["040.38", "040.40", "040.42", "040.43", "040.46", "050.1", "050.2"]
+    reconstruction: true
+    sections: ["040"]
+  - id: un-side-1952-07-17
+    family: un-side
+    land: "As un-side-1952-06-10, with Outpost Eerie west of Cheorwon, and with Hill 58A, the outpost called Siberia, in front of the marines' line east of Panmunjom. Old Baldy with its crest and Pork Chop Hill are in it. Capitol Hill east of Kumsong, and Bunker Hill, which is Hill 122, are not."
+    years: "17 July 1952, before the attack of that night; then 5 August 1952, before the attack of that night"
+    stands: [{ from: "1952-07-17", to: "1952-07-17" }, { from: "1952-08-05", to: "1952-08-05" }]
+    basis: "Outpost Eerie was taken on 12 or 13 June and the attacks on it failed; that it was still held is inferred, since no claim has it lost. The marines occupied Siberia in June, on a day no claim gives. Old Baldy was held until the Chinese took its crest in the night of 17 July, and again from early on 1 August, with the last Chinese attack broken up on 4 August: so the stage has no days between 17 July and 5 August. Before 5 August the Communist side held outposts on Capitol Hill, of which two were taken in the night that followed. The Chinese held Bunker Hill until 11 August."
+    claims: ["040.46", "040.48", "050.1", "050.2", "050.5", "050.10", "050.12", "050.16", "050.17", "050.21", "050.22"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-side-1952-08-11
+    family: un-side
+    land: "As un-side-1952-07-17, less Hill 58A, the outpost called Siberia, and with Capitol Hill east of Kumsong, and the outpost Stromboli, which is Hill 48A, northeast of Bunker Hill. Bunker Hill, which is Hill 122, and Hills 120, 110, 123 and 104 are not in it."
+    years: "11 August 1952, before the attack of that night"
+    stands: [{ from: "1952-08-11", to: "1952-08-11" }]
+    basis: "The Chinese took Siberia on 9 August and kept it after two days of fighting. The platoon that took it on the night of 11 August went back before midnight, as planned. The same night marines took Bunker Hill, which is left to the next stage. The South Korean Capital Division held Capitol Hill from 10 August, when the attacks on it stopped. Stromboli was a marine outpost when it was attacked on 13 August: that it was held on 11 August is inferred, and no claim gives the day it was occupied."
+    claims: ["050.17", "050.18", "050.22", "050.25", "050.26", "050.30", "050.31", "050.36", "050.37", "050.47"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-side-1952-08-13
+    family: un-side
+    land: "As un-side-1952-08-11, with the near slope of Bunker Hill, which is Hill 122, to the south and east of its crest, and Hill 124 that links it with the main line. The northern slope of Bunker Hill and Siberia, Hill 58A, are not in it. Stromboli is."
+    years: "13 August 1952, in its first hours"
+    stands: [{ from: "1952-08-13", to: "1952-08-13" }]
+    basis: "Marines took the hill in the night of 11 August and fell back from the ridge on 12 August to the reverse, eastern slope, which another history calls the southern; that evening the Chinese stood on the northern slope. A platoon dug in on Hill 124 that day. The attacks of the first hours of 13 August on Stromboli and on Bunker Hill failed. The edge on the crest is inferred. The Chinese left the hill by noon, which is left to the next stage."
+    claims: ["050.31", "050.34", "050.35", "050.36", "050.38", "050.39"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-side-1952-08-15
+    family: un-side
+    land: "As un-side-1952-08-13, with the whole of Bunker Hill, its crest and its northern slope. Siberia, Hill 58A, and Hills 120, 110 and 123 are not in it."
+    years: "15 to 17 August 1952"
+    stands: [{ from: "1952-08-15", to: "1952-08-17" }]
+    basis: "By noon on 13 August the Chinese had abandoned Bunker Hill, all but a few who were killed, and the attacks of 13, 15 and 16 August did not drive the marines off; some Chinese reached the crest on 16 August and withdrew. That the northern slope was held with the crest is inferred from the Chinese leaving the hill."
+    claims: ["050.39", "050.40", "050.41", "050.42"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-side-1952-09-06
+    family: un-side
+    land: "As un-side-1952-08-15, with the outpost on Finger Ridge, two miles west of Capitol Hill. Capitol Hill, Bunker Hill, Stromboli, Old Baldy and Pork Chop Hill are in it."
+    years: "6 September 1952, before the attacks of that day"
+    stands: [{ from: "1952-09-06", to: "1952-09-06" }]
+    basis: "The front before the attacks of 6 September, which overran the outpost on Finger Ridge and took the crest of Capitol Hill for a time. The South Korean Cavalry Regiment held Finger Ridge as an outpost until that day; no claim gives the day it was occupied, so it is drawn from this stage alone. One history also puts Finger Ridge two miles east of Capitol Hill, in 1953; the western place follows its account of 1952 and the outpost lost on the left of the division. Capitol Hill was held from 10 August, Bunker Hill through August and against an attack on 5 September, and Old Baldy from 1 August to 18 September."
+    claims: ["050.37", "050.42", "050.47", "050.48", "050.54", "050.55", "050.75"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-side-1952-09-17
+    family: un-side
+    land: "As un-side-1952-09-06, less Finger Ridge, and with Outpost Kelly, about a mile west of the double bend of the Imjin. Capitol Hill, Old Baldy and Pork Chop Hill are in it."
+    years: "17 and 18 September 1952, before the attacks of the evening of 18 September"
+    stands: [{ from: "1952-09-17", to: "1952-09-18" }]
+    basis: "The US 65th Regiment held Outpost Kelly against a probe in the night of 17 September and lost it in the evening of 18 September, and the Chinese took the crest of Old Baldy on 18 September, at night in one history: both are drawn as still held. No claim gives the day Outpost Kelly was occupied, so it is drawn from this stage alone. Capitol Hill was retaken on 9 September and not lost again. The outpost on Finger Ridge was overrun on 6 September, and the South Koreans struck back and had to withdraw; the two sides fought for the ridge through September, so that it was the Communist side's on these days is inferred. One history has Pork Chop Hill lost and won back in September, without a day; two others tell of no such loss, and it is drawn as held."
+    claims: ["050.2", "050.49", "050.50", "050.54", "050.56", "050.59", "050.63", "050.64", "050.75", "050.76"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-side-1952-10-08
+    family: un-side
+    land: "As un-side-1952-09-17, less Outpost Kelly. Old Baldy, Pork Chop Hill, Capitol Hill, Bunker Hill, White Horse Hill, which is Hill 395, and Arrowhead, which is Hill 281, are in it. Finger Ridge, Siberia, Maryang-san, Kaesong and Kumsong are not."
+    years: "8 October 1952"
+    stands: [{ from: "1952-10-08", to: "1952-10-08" }]
+    basis: "The Chinese held Outpost Kelly from the night of 18 September and kept it. Old Baldy was retaken, on 21 September in one history, and held into 1953. The front hardly moved between the agreement on the line and the recess. On White Horse Hill the Chinese reached the crest on the afternoon of 8 October; one history has a counter-attack take it back that night, the other only after two days of heavy fighting. The hill was South Korean in the morning and again when the battle ended on 15 October, and is drawn as held. The French battalion held Arrowhead. Finger Ridge was in South Korean hands again by the middle of October, and by the end of September in another history, with no day in any source: that it was still the Communist side's on 8 October is inferred."
+    claims: ["050.2", "050.15", "050.42", "050.50", "050.57", "050.58", "050.69", "050.78", "050.79", "050.87", "050.88", "050.89", "050.90", "050.91"]
+    reconstruction: true
+    sections: ["050"]
+  - id: agreed-line-1951-11-27
+    family: agreed-line
+    land: "A strip across Korea from where the Imjin meets the Han to the east coast south of Kosong, two kilometres wide on each side of the front of un-side-1951-11-23. Its middle is the line that was agreed. It lies over the land of both sides."
+    years: "Agreed on 27 November 1951"
+    stands: [{ from: "1951-11-27", to: "1951-11-27" }]
+    basis: "The agreement of 27 November 1951 makes the actual line of contact the military demarcation line, with both sides to withdraw two kilometres from it. Staff officers traced that line on maps, which no claim gives, so its course is inferred: it is the front of that day, the edge of un-side-1951-11-23. It was to hold only if an armistice was signed within 30 days, and lapsed, so it stands on the day of the agreement alone and is no border in force."
+    claims: ["030.41", "030.42", "030.43", "030.46", "030.48"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["a-line-agreed"] }
+  - id: guerrillas-1951-12-02
+    family: guerrillas
+    land: "The Jiri mountains, about twenty miles northwest of Jinju: the high ground alone, without the towns round it, Namwon, Hamyang and Jinju. It lies over the land of un-side-1951-11-23, and on these days the mountain mass is the guerrillas' and not the UN side's; the towns and all the land round it stay the UN side's."
+    years: "2 to 14 December 1951"
+    stands: [{ from: "1951-12-02", to: "1951-12-14" }]
+    basis: "The Jiri mountains were the core of the guerrillas' country, far behind the front, and two South Korean divisions closed in on them from the north and the south in the first phase, from 2 to 14 December. No claim gives a line round the ground the guerrillas held: the zone is the mountain mass itself, by inference. The mountains round Jeonju, where the hunt went later in December, are not drawn, since no claim says what was held there."
+    claims: ["030.51", "030.52", "030.57", "030.58", "030.69"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["war-in-the-jiri-mountains"] }
+notes: "The box holds all of Korea, so that the front of each page is seen from sea to sea, with Geoje and the Jiri mountains behind it and room for a phone held upright. Two sides hold land, as the story names them. The Communist side is one outline, all of mainland Korea, and the UN side lies over it in stages, so the front is one line on every page and no land is bare. Each army has a family of its own for routes, units and battle cards, and no land: a marker takes un-side or communist-side as its holder, `contested` for a hill between the lines such as Hill 227 in November 1951, and `none` for Panmunjom, whose neutral circle is too small to draw. A stage stands only on the days that a page or a phase opens on and those for which its land holds; the days between two stages have none. A page that tells many days shows the front of its opening day, as a rule before the attack it tells, and its routes tell the rest. The colours of the two sides, of both Koreas, and of the American and British troops are those of the Pusan story, and France and Australia have the colours of other stories. China is red in two other stories, too near the British red to tell the two apart at Maryang-san, so it is ochre here. Canada is magenta and not the purple of another story, which is too near the colour of the Communist side."
+read:
+  "010": "ce4c36ece88a01f71815d6a7a0d62d2634309a8798df0013b1a6eabc4e694181"
+  "020": "196153992a71f2a7dab96f2d5d4fe3df36ef755781f6e320ca3b315cfcaf9b18"
+  "030": "ea1ce349d0337abdb4e8f2350b2476cc8b7c9ff5f6c803efaeec95e306215739"
+  "040": "3e0b0f5f42b08f7e45cd250d50ccb413e1c1886191a8e878cf34eec4ddbc958d"
+  "050": "e38ef7b02d269a1420060d41767625bc447cd11a0d94723bdae7b204383896a4"

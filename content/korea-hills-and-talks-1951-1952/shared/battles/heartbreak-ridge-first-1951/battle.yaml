@@ -1,0 +1,31 @@
+lnglat: [128.022, 38.315]
+name: "Heartbreak Ridge: the first attacks"
+date: "13 – 27 September 1951"
+result: "The North Koreans keep Hills 931 and 851, and the attacks are called off"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "UN Command"
+    color: usa
+    commanders: []
+    forces:
+      - name: "US 2nd Division"
+        color: usa
+        commanders: ["Thomas DeShazo", "Robert Young", "James Adams"]
+        strength: "One regiment, the 23rd, in the first attack*"
+        casualties: "Over 1,670 by 26 September, over 950 of them in the 23rd Regiment*"
+      - name: "French battalion"
+        color: france
+        commanders: ["Ralph Monclar"]
+        casualties: "157 by about 20 September*"
+      - name: "South Korean 7th Division"
+        color: south-korea
+        commanders: []
+  - name: "North Korean army"
+    color: north-korea
+    commanders: ["Hong Nim"]

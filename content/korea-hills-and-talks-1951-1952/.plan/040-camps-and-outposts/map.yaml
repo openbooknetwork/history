@@ -1,0 +1,114 @@
+# Section 040, camps and outposts. The marker geoje-1952 stands on pages of different days: a label and no note.
+# A prisoner holds no land: Geoje and its compounds are the UN side's on every page.
+compound-62:
+  bbox: [128.2, 34.6, 129.3, 35.3]
+  zones: [communist-side-1951, un-side-1951-11-23]
+  markers:
+    geoje-1952: { name: "Geoje", what: "the island of the prison camp; the label stands on the middle of the island", holder: un-side, basis: sourced, rank: 1 }
+    compound-62-february:
+      name: "Compound 62"
+      what: "the compound an American battalion enters before dawn on 18 February 1952"
+      note: "Soldiers fire on rushing prisoners, 18 February 1952"
+      holder: un-side
+      basis: reconstruction
+      rank: 2
+      why: "The claims put the compound in the camp on Geoje and give no site inside it (040.1, 040.2). It stands on the ground of the camp, in the middle of the island. The camp is the UN Command's, though the prisoners ran the compound."
+  unmarked:
+    Korea: "the whole country; the frame shows its southeast corner"
+    Busan: "named only to say where the island lies"
+    Panmunjom: "the protest made there is a clause of the text, and the place is far outside the frame"
+who-wants-to-go-home:
+  bbox: [125.9, 34.4, 129.6, 38.5]
+  zones: [communist-side-1951, un-side-1951-11-23]
+  markers:
+    geoje-1952: { name: "Geoje", what: "the island of the prison camp; the label stands on the middle of the island", holder: un-side, basis: sourced, rank: 1 }
+    panmunjom-april:
+      name: "Panmunjom"
+      what: "where the UN side gives its count of the men who would go home"
+      note: "The UN side says about 70,000 will go back, 19 April 1952"
+      holder: none
+      basis: sourced
+      why: "The circle round the place is neutral and too small to draw."
+  unmarked:
+    Korea: "the whole country, which the frame shows"
+    Compound 72: "a compound of the camp on Geoje, which one marker shows; no claim gives its site"
+    Compound 86: "a compound of the camp on Geoje, which one marker shows; no claim gives its site"
+general-dodd:
+  bbox: [125.9, 34.4, 129.6, 38.5]
+  zones: [communist-side-1951, un-side-1951-11-23]
+  markers:
+    geoje-1952: { name: "Geoje", what: "the island of the prison camp; the label stands on the middle of the island", holder: un-side, basis: sourced, rank: 1 }
+    compound-76-may:
+      name: "Compound 76"
+      what: "the compound at whose gate prisoners seize General Dodd, and where they hold him until 10 May"
+      note: "Prisoners seize General Dodd at the gate, 7 May 1952"
+      holder: un-side
+      basis: reconstruction
+      rank: 2
+      why: "The claims put the compound in the camp on Geoje and give no site inside it (040.26). It stands on the ground of the camp, in the middle of the island."
+    panmunjom-may:
+      name: "Panmunjom"
+      what: "where the Communist side uses Colson's statement against the UN Command"
+      note: "The Communist side uses Colson's statement, May 1952"
+      holder: none
+      basis: sourced
+      why: "The circle round the place is neutral and too small to draw."
+  unmarked:
+    Compound 62: "named only for the deaths of February; it lies in the same camp, and a page of its own shows it"
+old-baldy-outposts:
+  bbox: [126.93, 38.16, 127.27, 38.33]
+  zones: [communist-side-1951, un-side-1951-11-23]
+  markers:
+    cheorwon-june: { name: "Cheorwon", what: "the town behind the American line, east of the outposts", holder: un-side, basis: sourced }
+    old-baldy-june:
+      name: "Old Baldy"
+      what: "Hill 266, taken in the first night and fought for to the end of June; the battle card stands here"
+      note: "Americans take it shortly after midnight, 7 June 1952"
+      holder: contested
+      basis: sourced
+      rank: 3
+      why: "The Wikipedia article on the battle gives the place, 38.2286 N 127.0036 E. The hill changes hands in the night the page opens on. The zone shows the front before that attack, so the hill lies outside the land of the UN side."
+    pork-chop-june:
+      name: "Pork Chop Hill"
+      what: "Hill 255, taken in the first night and attacked again in the night of 20 June"
+      note: "Two American platoons take it, night of 6 June 1952"
+      holder: contested
+      basis: sourced
+      rank: 2
+      why: "The Wikipedia article on the battle of 1953 gives the place, 38.2414 N 127.0194 E. The hill changes hands in the night the page opens on."
+    outpost-eerie:
+      name: "Outpost Eerie"
+      what: "the last of the eleven hills, taken in the second part of the operation"
+      note: "The last of the eleven hills, taken 12 June 1952"
+      holder: communist-side
+      basis: reconstruction
+      rank: 1
+      why: "One history puts the last objective at the southern tip of a T-shaped ridge eight miles west and slightly north of Cheorwon (040.38, 040.46). No claim gives its coordinates. The marker stands inside the bulge that rough-zones.yaml draws for the hill, about 38.27 N 127.045 E. On 6 June the hill is not yet taken."
+  unmarked:
+    Hill 281: "the western end of the line of the US 45th Division, named only to place the sector, if at all"
+    Togun-gol: "the eastern end of the line of the US 45th Division; the one history that places it contradicts itself on the sector"
+    Hill 190.8: "the captured Chinese paper names it, and no claim says where it lies or which outpost it is"
+compound-76-cleared:
+  bbox: [125.9, 34.4, 129.6, 38.5]
+  zones: [communist-side-1951, un-side-1952-06-10]
+  markers:
+    geoje-1952: { name: "Geoje", what: "the island of the prison camp; the label stands on the middle of the island", holder: un-side, basis: sourced, rank: 1 }
+    compound-76-june:
+      name: "Compound 76"
+      what: "the compound paratroopers clear on the morning of 10 June 1952"
+      note: "Paratroopers drive the prisoners out, 10 June 1952"
+      holder: un-side
+      basis: reconstruction
+      rank: 2
+      why: "The claims put the compound in the camp on Geoje and give no site inside it (040.62, 040.63). It stands on the same point as on the page of May."
+    panmunjom-june:
+      name: "Panmunjom"
+      what: "where General Harrison takes Admiral Joy's place at the head of the UN side"
+      note: "General Harrison takes Admiral Joy's place, 22 May 1952"
+      holder: none
+      basis: sourced
+      why: "The circle round the place is neutral and too small to draw."
+  unmarked:
+    Cheorwon: "named only to say that the front now holds the outposts west of it, which the page before shows"
+    Compound 77: "beside Compound 76, and no claim gives its site"
+    Compound 78: "beside Compound 76, and no claim gives its site"

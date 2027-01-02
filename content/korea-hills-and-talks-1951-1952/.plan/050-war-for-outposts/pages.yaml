@@ -1,0 +1,104 @@
+- id: old-baldy-in-the-rains
+  title: "Old Baldy in the Rains"
+  date: "17 July – 4 August 1952"
+  when: "1952-07-17"
+  until: "1952-08-04"
+  tells: "While the US 2nd Division relieves the 45th, the Chinese attack Old Baldy, Hill 266, twice in the night of 17 July. The US 23rd Regiment throws back the first attack, but the second takes the crest. By 20 July the Americans have only a part of the east finger back, and rain stops nearly everything for the rest of the month. Early on 1 August two companies of the 23rd win the crest hand to hand, and artillery breaks up another Chinese attack on 4 August."
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14"]
+  markers: [old-baldy-july-1952, pork-chop-hill-july-1952, cheorwon-july-1952]
+  battles:
+    - { id: old-baldy-july-1952, phases: false }
+- id: capitol-hill-the-outposts
+  title: "Two Outposts on Capitol Hill"
+  date: "5 – 10 August 1952"
+  when: "1952-08-05"
+  until: "1952-08-10"
+  tells: "About seven miles east of Kumsong a hill overlooks the line of the South Korean Capital Division, and the Communist side keeps outposts on it. In the night of 5 August men of the division slip up the hill, Capitol Hill, and take two of them. The enemy attacks for four days and control goes back and forth, but the South Korean 26th Regiment keeps the outposts, with 48 killed and 150 wounded. On 10 August the attacks stop."
+  rests_on: ["050.15", "050.16", "050.17", "050.18", "050.19", "050.20"]
+  markers: [capitol-hill-august-1952, kumsong-august-1952]
+  battles:
+    - { id: capitol-hill-august-1952, phases: false }
+- id: bunker-hill
+  title: "From Siberia to Bunker Hill"
+  date: "9 – 11 August 1952"
+  when: "1952-08-11"
+  tells: "East of Panmunjom the Chinese take a small outpost of the US 1st Marines, Hill 58A, called Siberia, early on 9 August. The marines fight for it for two days and lose it under shellfire, which the Chinese direct from the hills around it. So they choose a better hill beside it, Hill 122, called Bunker Hill, and plan to take it by surprise in the night of 11 August, with a show of attacking Siberia."
+  rests_on: ["050.21", "050.22", "050.23", "050.24", "050.25", "050.26", "050.27", "050.28", "050.29", "050.30", "050.37", "050.46"]
+  markers: [bunker-hill-august-1952, siberia-august-1952, stromboli-august-1952, panmunjom-august-1952]
+  battles:
+    - { id: bunker-hill-1952, phases: true }
+- id: bunker-hill-the-night-climb
+  title: "Bunker Hill: the Night Climb"
+  date: "11 – 12 August 1952"
+  when: "1952-08-11"
+  until: "1952-08-12"
+  tells: "On the night of 11 August tanks and a platoon of marines make a show of attacking Siberia, while B Company climbs Bunker Hill in the dark and takes it by surprise. On the afternoon of 12 August shellfire drives the marines from the ridge to the near slope, and more than 350 Chinese attack from the west. They are stopped, but they stay on the far slope, so each side holds half of the hill."
+  markers: []
+  phase_of: bunker-hill-1952
+  battles: []
+- id: bunker-hill-the-attack-on-stromboli
+  title: "Bunker Hill: the Attack on Stromboli"
+  date: "13 – 14 August 1952"
+  when: "1952-08-13"
+  until: "1952-08-14"
+  tells: "Just after midnight on 13 August the Chinese surround Stromboli, a marine outpost to the northeast, to draw the marines away. Then about a battalion attacks Bunker Hill for nearly four hours and is thrown back. By noon the Chinese have left the hill, and a fresh company of marines holds all of it. They come again that evening, and once more for a few minutes before dawn on 14 August, and the marines hold."
+  markers: []
+  phase_of: bunker-hill-1952
+  battles: []
+- id: bunker-hill-the-searchlight
+  title: "Bunker Hill: the Searchlight"
+  date: "15 – 17 August 1952"
+  when: "1952-08-15"
+  until: "1952-08-17"
+  tells: "Early on 15 August the searchlight of a tank finds the Chinese massing in a draw northeast of Bunker Hill, and the guns scatter them. They attack again in a thunderstorm that afternoon, and early on 16 August some of them reach the crest before they are driven off. On 17 August a fresh company takes over the hill, which the marines keep. The battle costs them 48 killed and 313 seriously wounded, and they guess the Chinese losses at about 3,200."
+  markers: []
+  phase_of: bunker-hill-1952
+  battles: []
+- id: capitol-hill-lost-and-won
+  title: "Capitol Hill Lost and Won Back"
+  date: "6 – 13 September 1952"
+  when: "1952-09-06"
+  until: "1952-09-13"
+  tells: "When the rains end the Chinese attack Capitol Hill again, on 6 September, and hold its crest for a time. The 26th and the 1st Regiment of the South Korean Capital Division take it back on 9 September, and throw back up to three companies at a time that try to return. The attacks do not end there: on 13 September five companies come at the hill by five ways."
+  rests_on: ["050.15", "050.47", "050.48", "050.49", "050.50", "050.51", "050.52"]
+  markers: [capitol-hill-september-1952, kumsong-september-1952]
+  battles:
+    - { id: capitol-hill-september-1952, phases: false }
+- id: finger-ridge
+  title: "Up and Down Finger Ridge"
+  date: "6 September – mid-October 1952"
+  when: "1952-09-06"
+  until: "1952-10"
+  tells: "On the day Capitol Hill is attacked, the enemy also overruns an outpost of the South Korean Cavalry Regiment on Finger Ridge, a long ridge two miles west of it. The regiment strikes back and has to withdraw. The two sides fight up and down the ridge for weeks, and by the middle of October the Capital Division has it again; the day is not known."
+  rests_on: ["050.54", "050.55", "050.56", "050.57", "050.58"]
+  markers: [finger-ridge-september-1952, capitol-hill-beside-finger-ridge]
+  battles:
+    - { id: finger-ridge-1952, phases: false }
+- id: outpost-kelly
+  title: "The Puerto Ricans at Outpost Kelly"
+  date: "17 – 24 September 1952"
+  when: "1952-09-17"
+  until: "1952-09-24"
+  tells: "West of the Imjin the Chinese 348th Regiment probes Outpost Kelly, held by the US 65th Regiment, the Puerto Ricans, in the night of 17 September, and takes it the next night. Platoons and then companies climb the hill to win it back and are thrown off, the last time on 24 September, when three companies attack. The regiment loses about 350 men in the week, on the hill and the outposts round it, and the hill stays Chinese."
+  rests_on: ["050.59", "050.60", "050.61", "050.62", "050.63", "050.64", "050.65", "050.66", "050.67", "050.68", "050.69", "050.70", "050.71", "050.72", "050.73", "050.74", "050.96", "050.97"]
+  markers: [outpost-kelly-september-1952, hill-105-september-1952, imjin-bend-september-1952]
+  battles:
+    - { id: outpost-kelly-1952, phases: false }
+- id: old-baldy-september
+  title: "Old Baldy Once More"
+  date: "18 – 21 September 1952"
+  when: "1952-09-18"
+  until: "1952-09-21"
+  tells: "On 18 September two Chinese companies, with artillery and two tanks, take Old Baldy once more, and the Americans fall back more than 400 yards from the crest. An attack of the US 38th Regiment around both sides fails on 20 September. The next day the infantry comes back with a platoon of tanks and takes the hill. The fight for it is not over."
+  rests_on: ["050.1", "050.2", "050.3", "050.13", "050.74", "050.75", "050.76", "050.77", "050.78", "050.79"]
+  markers: [old-baldy-september-1952, pork-chop-hill-september-1952, cheorwon-september-1952]
+  battles:
+    - { id: old-baldy-september-1952, phases: false }
+- id: the-talks-stop
+  title: "Harrison Walks Out"
+  date: "8 October 1952"
+  when: "1952-10-08"
+  tells: "At Panmunjom General Nam Il rejects the three offers the UN Command made on 28 September on the prisoners. General Harrison ends the meetings until the other side accepts one of his offers or makes one of its own, and walks out of the tent. Two days earlier the battles of White Horse Hill and of Arrowhead, the hill across the valley from it, have begun. The map shows the front: in the ten months since the two sides agreed on the line it has hardly moved."
+  rests_on: ["050.3", "050.15", "050.46", "050.80", "050.81", "050.82", "050.83", "050.84", "050.85", "050.86", "050.87", "050.88", "050.89", "050.90", "050.91"]
+  markers: [panmunjom-october-1952, kaesong-october-1952, white-horse-hill-october-1952, arrowhead-october-1952, cheorwon-october-1952, kumsong-october-1952]
+  battles: []

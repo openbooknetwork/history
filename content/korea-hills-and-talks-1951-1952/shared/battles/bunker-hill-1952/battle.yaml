@@ -1,0 +1,20 @@
+lnglat: [126.738, 37.967]
+name: "Battle of Bunker Hill"
+date: "11 – 17 August 1952"
+result: "The US marines take Bunker Hill and keep it"
+source: https://www.gutenberg.org/cache/epub/65011/pg65011.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Walter Layer", "John Selden"]
+    strength: "3,603 men in the US 1st Marines, the regiment that held this part of the line*"
+    casualties: "48 killed and 313 seriously wounded, and several hundred with light wounds*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Parts of two divisions; up to about a reinforced battalion in one attack*"
+    casualties: "About 3,200, with more than 400 known dead, a guess of the US 1st Marine Division*"

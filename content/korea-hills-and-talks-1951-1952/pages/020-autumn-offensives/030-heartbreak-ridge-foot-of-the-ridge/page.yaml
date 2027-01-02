@@ -1,0 +1,29 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/heartbreak-ridge-first-1951.mjs. Change it there and run it again.
+title: "Heartbreak Ridge: Stopped at the Foot"
+date: "13 – 15 September 1951"
+when: 1951-09-13
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, chapter V."
+  - "Bryan Gibby, Fire and Maneuver: the 2nd Infantry Division at the Punchbowl, West Point."
+bbox: [127.956, 38.266, 128.061, 38.324]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: infantry, at: [128.04, 38.2858], width: 550, depth: 280, facing: 325, id: us-23rd-regiment-3rd-battalion, name: '3rd Battalion of the US 23rd Regiment under James Adams, at the head of the column'}
+    - {side: usa, type: infantry, at: [128.0437, 38.2815], width: 550, depth: 280, facing: 325, id: us-23rd-regiment-2nd-battalion, name: '2nd Battalion of the US 23rd Regiment under James Adams, behind the 3rd'}
+    - {side: usa, type: infantry, at: [128.0045, 38.277], width: 600, depth: 280, facing: 40, id: us-9th-regiment-2nd-battalion, name: '2nd Battalion of the US 9th Regiment, waiting for its turn'}
+    - {side: france, type: infantry, at: [128.0568, 38.2945], width: 600, depth: 280, facing: 270, id: french-battalion, name: 'French battalion under Ralph Monclar, on Hill 868'}
+    - {side: north-korea, type: infantry, at: [128.0272, 38.308], width: 650, depth: 280, facing: 90, id: north-korean-1st-regiment, name: 'North Korean 1st Regiment of Hong Nim''s 6th Division, in bunkers on the spur'}
+    - {side: north-korea, type: infantry, at: [128.0218, 38.2893], width: 600, depth: 280, facing: 90, id: north-korean-6th-division, name: 'Troops of the North Korean 6th Division under Hong Nim, on Hill 894'}
+    - {side: north-korea, type: infantry, at: [128.0208, 38.2998], width: 600, depth: 280, facing: 90, id: north-korean-6th-division, name: 'Troops of the North Korean 6th Division under Hong Nim, on Hill 931'}
+    - {side: north-korea, type: infantry, at: [128.0211, 38.3157], width: 600, depth: 280, facing: 90, id: north-korean-6th-division, name: 'Troops of the North Korean 6th Division under Hong Nim, on Hill 851'}
+    - {side: north-korea, type: infantry, at: [127.962, 38.274], width: 1100, depth: 280, facing: 110, id: north-korean-12th-division, name: 'North Korean 12th Division, on the hills west of the valley of Mundeung-ri'}
+  arrows:
+    - {side: usa, path: [[128.0365, 38.288], [128.034, 38.2925], [128.0375, 38.3], [128.038, 38.306], [128.0345, 38.3078], [128.0308, 38.308]], width: 130, id: us-23rd-regiment-3rd-battalion, name: 'The 3rd Battalion goes up the valley and is stopped at the foot of the spur, 13 September'}
+    - {side: usa, path: [[128.042, 38.287], [128.0395, 38.2925], [128.042, 38.3], [128.0412, 38.305]], width: 130, id: us-23rd-regiment-2nd-battalion, name: 'The 2nd Battalion follows and digs in at the foot of the spur, 13 September'}
+    - {side: usa, path: [[128.0065, 38.2795], [128.0095, 38.2845], [128.015, 38.2882]], width: 130, id: us-9th-regiment-2nd-battalion, name: 'The 2nd Battalion of the 9th Regiment climbs the southwest shoulder and clears Hill 894, 14 and 15 September'}
+  clashes:
+    - {at: [128.0316, 38.308], size: 320}
+markers: [heartbreak-ridge-foot-of-the-ridge-hill-894, heartbreak-ridge-foot-of-the-ridge-hill-931, heartbreak-ridge-foot-of-the-ridge-hill-851, heartbreak-ridge-foot-of-the-ridge-hill-702, heartbreak-ridge-foot-of-the-ridge-satae-ri, heartbreak-ridge-foot-of-the-ridge-james-adams]

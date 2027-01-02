@@ -1,0 +1,228 @@
+# map.yaml of 050 war-for-outposts: the cartographer and the map auditor read it. By page id.
+old-baldy-in-the-rains:
+  bbox: [126.93, 38.17, 127.27, 38.33]
+  zones: [communist-side-1951, un-side-1952-07-17]
+  markers:
+    old-baldy-july-1952:
+      name: "Old Baldy"
+      what: "Hill 266, the outpost the Chinese take in the night of 17 July and lose on 1 August; the battle card stands on it"
+      note: "The crest is lost on 17 July and won back on 1 August 1952"
+      holder: contested
+      basis: sourced
+      why: "050.5, 050.10. The hill changes hands in the night the page opens."
+    pork-chop-hill-july-1952:
+      name: "Pork Chop Hill"
+      what: "Hill 255, the next outpost of the UN side"
+      note: "An outpost of the UN side since June 1952"
+      holder: un-side
+      basis: reconstruction
+      why: "050.2. Its place beside Old Baldy, in the chain of outposts west of Cheorwon, is inferred from the map design's strip of outposts."
+    cheorwon-july-1952:
+      name: "Cheorwon"
+      what: "the town behind the UN line, east of the outposts"
+      holder: un-side
+      basis: sourced
+      why: "050.3"
+
+capitol-hill-the-outposts:
+  bbox: [127.5, 38.32, 127.85, 38.5]
+  zones: [communist-side-1951, un-side-1952-07-17]
+  markers:
+    capitol-hill-august-1952:
+      name: "Capitol Hill"
+      what: "the hill above the line of the South Korean Capital Division; the battle card stands on it"
+      note: "Two outposts taken in the night of 5 August 1952"
+      holder: contested
+      basis: reconstruction
+      why: "050.16, 050.17. The place is measured from the source: about seven miles east of Kumsong, in front of the South Korean line."
+    kumsong-august-1952:
+      name: "Kumsong"
+      what: "the town on the Communist side from which the hill is measured"
+      holder: communist-side
+      basis: sourced
+      why: "050.15"
+
+bunker-hill:
+  bbox: [126.65, 37.92, 126.82, 38.02]
+  zones: [communist-side-1951, un-side-1952-08-11]
+  markers:
+    bunker-hill-august-1952:
+      name: "Bunker Hill"
+      what: "Hill 122, the Chinese outpost the marines choose as their goal; the battle card stands on it"
+      note: "The goal of the marines for the night of 11 August 1952"
+      holder: contested
+      basis: reconstruction
+      why: "050.22, 050.29, 050.31. It is Chinese until the night of 11 August and changes hands that night, so the holder is contested. West of Siberia, some 700 yards before the main line (050.35)."
+    siberia-august-1952:
+      name: "Siberia"
+      what: "Hill 58A, the small outpost the marines lost"
+      note: "Lost by the marines after two days, 9 to 10 August 1952"
+      holder: communist-side
+      basis: reconstruction
+      why: "050.21, 050.25, 050.26. A little over a quarter of a mile before the main line, four miles east of Panmunjom."
+    stromboli-august-1952:
+      name: "Stromboli"
+      what: "Hill 48A, a marine outpost northeast of Bunker Hill, which the phase pages need"
+      note: "A marine outpost northeast of Bunker Hill"
+      holder: un-side
+      basis: reconstruction
+      why: "050.36, 050.37. Some 4,500 yards northeast of Bunker Hill and 250 yards before the main line. That it was held on 11 August is inferred from its defence on 13 August."
+    panmunjom-august-1952:
+      name: "Panmunjom"
+      what: "the place of the talks, in its neutral circle"
+      note: "The talks go on here, in a neutral circle"
+      holder: none
+      basis: sourced
+      why: "050.46"
+  unmarked:
+    Hill 120: "one of the Chinese hills round Siberia, for the map of the phase pages."
+    Hill 110: "one of the Chinese hills round Siberia, for the map of the phase pages."
+
+capitol-hill-lost-and-won:
+  bbox: [127.5, 38.32, 127.85, 38.5]
+  zones: [communist-side-1951, un-side-1952-09-06]
+  markers:
+    capitol-hill-september-1952:
+      name: "Capitol Hill"
+      what: "the hill the Chinese take for a time and the South Koreans win back; the battle card stands on it"
+      note: "Lost on 6 September 1952 and won back on 9 September"
+      holder: contested
+      basis: reconstruction
+      why: "050.16, 050.48, 050.49. The crest changes hands on the day the page opens. The place is measured as about seven miles east of Kumsong."
+    kumsong-september-1952:
+      name: "Kumsong"
+      what: "the town on the Communist side from which the hill is measured"
+      holder: communist-side
+      basis: sourced
+      why: "050.15"
+
+finger-ridge:
+  bbox: [127.62, 38.34, 127.82, 38.45]
+  zones: [communist-side-1951, un-side-1952-09-06]
+  markers:
+    finger-ridge-september-1952:
+      name: "Finger Ridge"
+      what: "the long ridge with the outpost of the South Korean Cavalry Regiment; the battle card stands on it"
+      note: "Overrun on 6 September 1952, then fought over for weeks"
+      holder: contested
+      basis: reconstruction
+      why: "050.54, 050.55. Two miles west of Capitol Hill, as Hermes has it for 1952 and as Miller's left flank fits. The ridge changes hands on the day the page opens."
+    capitol-hill-beside-finger-ridge:
+      name: "Capitol Hill"
+      what: "the hill two miles to the east, attacked on the same day"
+      note: "Attacked on the same day, 6 September 1952"
+      holder: contested
+      basis: reconstruction
+      why: "050.48. The crest changes hands on the day the page opens."
+
+outpost-kelly:
+  bbox: [126.91, 38.085, 127.01, 38.145]
+  zones: [communist-side-1951, un-side-1952-09-17]
+  routes:
+    - id: third-battalion-65th-1952-outpost-kelly
+      family: usa
+      stations: ["Hill 105", "Outpost Kelly"]
+      passage: "Hermes, Truce Tent and Fighting Front, ch. XIII, Up the Hill, Down the Hill, the attack of 24 September"
+      basis: reconstruction
+      why: "The eastern arm of the attack of 24 September alone. K Company attacks from the east, and I Company, sent to take over its zone, goes to the rear of Hill 105, 800 yards east of the outpost (050.67, 050.68). That K Company came past Hill 105 is inferred from this."
+  markers:
+    outpost-kelly-september-1952:
+      name: "Outpost Kelly"
+      what: "the outpost of the US 65th Regiment; the battle card stands on it"
+      note: "Taken by the Chinese in the night of 18 September 1952"
+      holder: un-side
+      basis: sourced
+      why: "050.59, 050.63, 050.64. About a mile west of the double bend of the Imjin. On 17 September, the day the page opens, it is still held."
+    hill-105-september-1952:
+      name: "Hill 105"
+      what: "the hill behind which I Company was sent on 24 September"
+      note: "Shells scatter a company on the way here, 24 September"
+      holder: un-side
+      basis: reconstruction
+      why: "050.68. It lies 800 yards east of the outpost, toward the American line, and a company was sent behind it: that it was on the UN side is inferred from that, as no claim names its holder."
+    imjin-bend-september-1952:
+      name: "the Imjin"
+      what: "the double bend of the river, a mile east of the outpost"
+      note: "The double bend of the river"
+      holder: none
+      basis: sourced
+      why: "050.59"
+  unmarked:
+    Kyeho-dong: "three miles north of the outpost and outside the frame; the page needs only the bend of the river to place the hill."
+
+old-baldy-september:
+  bbox: [126.93, 38.17, 127.27, 38.33]
+  zones: [communist-side-1951, un-side-1952-09-17]
+  markers:
+    old-baldy-september-1952:
+      name: "Old Baldy"
+      what: "Hill 266, lost and won back in three days; the battle card stands on it"
+      note: "Lost on 18 September 1952 and won back on 21 September"
+      holder: contested
+      basis: sourced
+      why: "050.76, 050.78. The crest changes hands on the day the page opens."
+    pork-chop-hill-september-1952:
+      name: "Pork Chop Hill"
+      what: "Hill 255, the next outpost of the UN side"
+      note: "An outpost of the UN side beside Old Baldy"
+      holder: un-side
+      basis: reconstruction
+      why: "050.2. One history counts it among the hills lost and won back in September, without a day; two others tell of no loss, and it stays as held. Its place beside Old Baldy is inferred from the map design's strip of outposts."
+    cheorwon-september-1952:
+      name: "Cheorwon"
+      what: "the town behind the UN line, east of the outposts"
+      holder: un-side
+      basis: sourced
+      why: "050.3"
+  unmarked:
+    Outpost Kelly: "attacked on the same day, far to the southwest; the page before marks it."
+
+the-talks-stop:
+  bbox: [126.3, 37.6, 128.6, 38.75]
+  zones: [communist-side-1951, un-side-1952-10-08]
+  markers:
+    panmunjom-october-1952:
+      name: "Panmunjom"
+      what: "where the talks stop"
+      note: "The talks stop here on 8 October 1952"
+      holder: none
+      basis: sourced
+      why: "050.46, 050.83"
+      rank: 3
+    kaesong-october-1952:
+      name: "Kaesong"
+      what: "the first site of the talks, still on the Communist side"
+      note: "The first site of the talks, on the Communist side"
+      holder: communist-side
+      basis: sourced
+      why: "050.90"
+      rank: 1
+    white-horse-hill-october-1952:
+      name: "White Horse Hill"
+      what: "Hill 395, attacked by the Chinese since 6 October"
+      note: "Under Chinese attack from 6 October 1952"
+      holder: contested
+      basis: sourced
+      why: "050.87, 050.89. The Chinese reach the crest on the afternoon of 8 October, the day of the page."
+      rank: 3
+    arrowhead-october-1952:
+      name: "Arrowhead"
+      what: "Hill 281, held by the French battalion, across the valley from White Horse Hill"
+      note: "Held by the French battalion, attacked from 6 October 1952"
+      holder: un-side
+      basis: reconstruction
+      why: "050.88. Two miles southeast of White Horse Hill, across the valley."
+      rank: 2
+    cheorwon-october-1952:
+      name: "Cheorwon"
+      what: "the town behind the two hills"
+      holder: un-side
+      basis: sourced
+      why: "050.3"
+      rank: 1
+    kumsong-october-1952:
+      name: "Kumsong"
+      what: "the town just north of the bulge in the front"
+      holder: communist-side
+      basis: sourced
+      why: "050.15"

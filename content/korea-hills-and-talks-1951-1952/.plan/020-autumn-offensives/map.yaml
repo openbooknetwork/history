@@ -1,0 +1,189 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# Each page shows the front of its opening day, before the attack of that day, as the map design rules. What moves later
+# is in the routes and the text. The points are approximate: no source read gives coordinates, but for the grid of Hill
+# 350, so each hill is set by its bearing from the others and on the side of the front that its holder names.
+kanmubong-ridge:
+  bbox: [128.08, 38.27, 128.25, 38.42]
+  zones: [communist-side-1951, un-side-1951-09-11]
+  routes:
+    - id: 7th-marines-1951-hill-673
+      family: usa
+      stations: [Yoke Ridge, the valley west of Hill 673, Hill 673]
+      passage: "Montross, chapter IX, Resumption of Division Attack, the night of 11 to 12 September"
+      basis: reconstruction
+      why: "Montross has the marines go up the narrow valley between the two stopped battalions in the night and turn northeast onto Hill 673 from behind (020.5). The places are given, and the line between them is inferred."
+    - id: 1st-marines-1951-hill-749
+      family: usa
+      stations: [Hill 673, Hill 749]
+      passage: "Montross, chapter IX, The Fight for Hill 749, 13 to 16 September"
+      basis: reconstruction
+      why: "The 1st Marines took over the attack south of Hill 749 on 13 September, with Hill 673 won (020.5, 020.7). The line follows the ridge between the two hills, by inference."
+    - id: 5th-marines-1951-hill-812
+      family: usa
+      stations: [Hill 751, Hill 812]
+      passage: "Montross, chapter IX, 5th Marines Attack Hill 812, 16 and 17 September"
+      basis: reconstruction
+      why: "The two ends are given (020.13). Montross has the attack go along the main ridgeline, and its course is inferred."
+  markers:
+    punchbowl-september: { name: the Punchbowl, what: "the round valley behind the marines, whose northern rim they hold; about 38.285 N 128.135 E", holder: un-side, basis: sourced }
+    kanmubong-ridge: { name: Kanmubong Ridge, what: "the ridge, set on its western part by Hills 980 and 1052, which the North Koreans keep; about 38.375 N 128.125 E, west of Hill 812", note: "Its western hills stay North Korean, 20 September 1951", holder: communist-side, basis: sourced, why: "020.2, 020.14, 020.19" }
+    hill-673: { name: Hill 673, what: "the first hill, on the eastern end of the ridge; about 38.355 N 128.19 E", note: "Taken from behind, 12 September 1951", holder: communist-side, basis: sourced, why: "020.1, 020.5" }
+    hill-749: { name: Hill 749, what: "the hill of the long fight, northwest of Hill 673; about 38.366 N 128.17 E. It waits under the card's swords, so the text links it", note: "Four days from bunker to bunker, September 1951", holder: communist-side, basis: sourced, why: "020.1, 020.7" }
+    hill-812: { name: Hill 812, what: "the last hill the marines take, west of Hill 749; about 38.372 N 128.15 E", note: "Taken 17 September 1951, held on 20 September", holder: communist-side, basis: sourced, why: "020.13, 020.15" }
+  unmarked:
+    Yoke Ridge: "the start of a route, which names it"
+    Hill 751: "the start of a route, which names it"
+    Hill 980: "beside Hill 1052, where the marker of the ridge stands"
+    Hill 1052: "the marker of the ridge stands for it"
+    Heartbreak Ridge: "west of the frame: named as the battle that needs the guns, and the next page marks its hills"
+
+heartbreak-ridge:
+  bbox: [127.94, 38.24, 128.11, 38.38]
+  zones: [communist-side-1951, un-side-1951-09-13]
+  markers:
+    hill-894: { name: Hill 894, what: "the southern peak, which looks over the way up from Bloody Ridge, 1,300 yards or metres south of Hill 931; about 38.304 N 128.02 E", note: "The southern peak, held by North Koreans", holder: communist-side, basis: sourced, why: "020.20" }
+    hill-931: { name: Hill 931, what: "the highest peak, north of Hill 894; about 38.315 N 128.022 E", note: "The highest peak of the ridge", holder: communist-side, basis: sourced, why: "020.20" }
+    hill-851: { name: Hill 851, what: "the northern peak, 2,100 yards or metres north of Hill 931; about 38.333 N 128.02 E", note: "The northern peak of the ridge", holder: communist-side, basis: sourced, why: "020.20" }
+    hill-868: { name: Hill 868, what: "where the French battalion stands, a little over two miles east of Hill 931; about 38.31 N 128.06 E", note: "The French battalion stands here, 13 September 1951", holder: un-side, basis: sourced, why: "020.25" }
+    mundeung-ri: { name: Mundeung-ri, what: "the village in the valley west of the ridge, by which the North Koreans bring up men and supplies; about 38.35 N 127.99 E", note: "The valley behind the ridge feeds its defenders", holder: communist-side, basis: sourced, why: "020.20, 020.31" }
+    satae-ri: { name: Satae-ri, what: "the village in the valley east of the ridge, out of which the attack is to come; about 38.33 N 128.05 E", note: "The attack is to come from this valley", holder: communist-side, basis: reconstruction, why: "The valley is given (020.20, 020.24). No claim says who holds the village: the North Korean 6th Division holds the valley (020.23), and the US troops stand only at its southern mouth." }
+  unmarked:
+    Heartbreak Ridge: "its three peaks are marked, and the card carries its name"
+    Bloody Ridge: "the ground of the battle before, at the south edge of the frame: with the card, a seventh marker would make eight icons"
+    Hill 728: "a later goal, which the text names at most in passing"
+
+operation-commando:
+  bbox: [126.85, 38.03, 127.28, 38.34]
+  zones: [communist-side-1951, un-side-1951-10-03]
+  routes:
+    - id: 5th-cavalry-1951-hill-346
+      family: usa
+      stations: [Hill 222, Hill 346]
+      passage: "Hermes, chapter V, Advance in the West, 3 to 18 October"
+      basis: reconstruction
+      why: "The regiment kept Hill 222 on 3 October and took Hill 346 on 18 October (020.61, 020.65). The way between them is inferred."
+    - id: 7th-cavalry-1951-hill-347
+      family: usa
+      stations: [Hill 287, Hill 347]
+      passage: "Hermes, chapter V, Advance in the West, 7 October"
+      basis: reconstruction
+      why: "The regiment finished taking Hill 287 on 7 October and went on to Hill 347 (020.63). The way between them is inferred."
+    - id: 15th-infantry-1951-hill-477
+      family: usa
+      stations: [Hill 460, Hill 477]
+      passage: "Villahermosa, Honor and Fidelity, chapter 7, 3 to 5 October, pages 174 to 176"
+      basis: reconstruction
+      why: "Villahermosa has the regiment attack north along the ridge, with Hill 460 on the way to Hill 477 (020.117, 020.118). The course of the ridge is inferred."
+  markers:
+    cheorwon-october: { name: Cheorwon, what: "the town at the eastern end of the attack, behind the UN front; about 38.25 N 127.20 E. Two pages show it, so it has no note", holder: un-side, basis: sourced, why: "020.56" }
+    hill-418: { name: Hill 418, what: "a hill on the right of the 1st Cavalry Division; about 38.21 N 127.025 E", note: "Found empty, 5 October 1951", holder: communist-side, basis: reconstruction, why: "Set by its distance from Hills 347 and 313 in Hermes (020.61, 020.62)." }
+    hill-272: { name: Hill 272, what: "a hill on the left of the 1st Cavalry Division, on the eastern way up to Hill 346; about 38.15 N 126.978 E", note: "Found empty, 13 October 1951", holder: communist-side, basis: reconstruction, why: "Hermes has it open the eastern approach to Hill 346 (020.64)." }
+    hill-346: { name: Hill 346, what: "the last strong hill of the Chinese line; about 38.16 N 126.96 E. It waits under the card's swords, so the text links it", note: "Taken 18 October 1951, after two weeks", rank: 2, holder: communist-side, basis: reconstruction, why: "Set west of Hill 272 and north of the double bend of the Imjin (020.63, 020.65)." }
+    hill-477: { name: Hill 477, what: "the hill the US 3rd Division fights for; about 38.235 N 127.068 E", note: "Taken 5 October 1951, after five failed assaults", holder: communist-side, basis: reconstruction, why: "On the left of the 3rd Division, next to the 1st Cavalry Division (020.117)." }
+  unmarked:
+    the Imjin: "the river of the base map, in the west of the frame"
+    the Yeokgok: "the stream behind which the Chinese fall back, named in passing"
+    Seoul: "far south of the frame, one end of the railway"
+    Hill 222: "the start of a route, which names it"
+    Hill 313: "beside Hill 418, whose marker stands for that side"
+    Hill 287: "the start of a route, which names it"
+    Hill 347: "the end of a route, which names it"
+    Hill 230: "beside Hill 346 and taken the same day"
+    Hill 281: "taken with Hill 292, and the text passes through both"
+    Hill 292: "taken with Hill 281, and the text passes through both"
+
+maryang-san:
+  bbox: [126.83, 37.98, 127.0, 38.14]
+  zones: [communist-side-1951, un-side-1951-10-03]
+  markers:
+    hill-355-october: { name: Hill 355, what: "the first great goal, south of Maryang-san across a valley; about 38.082 N 126.92 E", note: "The first great goal, a goal of British troops", holder: communist-side, basis: sourced, why: "020.69, 020.71" }
+    maryang-san-october: { name: Maryang-san, what: "Hill 317, the steep hill north of Hill 355; about 38.108 N 126.92 E. It waits under the card's swords, so the text links it", note: "Hill 317, over the ground to the south", holder: communist-side, basis: sourced, why: "020.69" }
+    hill-217-october: { name: Hill 217, what: "the hill on the ridge west of Maryang-san, south of the Hinge; about 38.097 N 126.893 E", note: "Goal of the Northumberland Fusiliers", holder: communist-side, basis: sourced, why: "020.71, 020.82" }
+    hill-199: { name: Hill 199, what: "the goal of the Australians on the right; about 38.095 N 126.945 E", note: "The first goal of the Australians, 3 October 1951", holder: contested, basis: sourced, why: "020.71, 020.74. It changes hands on the day of the page." }
+    hill-187-october: { name: Hill 187, what: "the goal of the Canadians, on the left; about 38.05 N 126.885 E", note: "Goal of the Canadians", holder: communist-side, basis: sourced, why: "020.71, 020.78" }
+  unmarked:
+    the Imjin: "the river of the base map, in the south and east of the frame"
+    the Wyoming line: "the front of this day: the edge of the zone"
+    the Jamestown line: "the goal, which the phase pages reach"
+    Hill 208: "a goal of the Shropshires near Hill 210, which the phase pages tell"
+    Hill 210: "a goal of the Shropshires, which the phase pages tell"
+
+tanks-in-the-valley:
+  bbox: [127.9, 38.25, 128.08, 38.39]
+  zones: [communist-side-1951, un-side-1951-10-10]
+  routes:
+    - id: 72nd-tank-battalion-1951-mundeung-ri
+      family: usa
+      stations: [the valley southwest of Hill 894, Mundeung-ri]
+      passage: "Hermes, chapter V, Heartbreak Ridge, 10 October"
+      basis: reconstruction
+      why: "Hermes has the tanks go north up the valley to the town and beyond (020.46). The start is the place south of the ridge where the US 38th Regiment stood before the attack, and the line follows the stream."
+    - id: french-battalion-1951-hill-851
+      family: france
+      stations: [Hill 931, Hill 851]
+      passage: "Hermes, chapter V, Heartbreak Ridge, 11 to 13 October"
+      basis: reconstruction
+      why: "The French came on from the south, bunker by bunker, and stormed the top at daybreak on 13 October (020.48, 020.49). The line follows the crest, by inference."
+    - id: 38th-regiment-1951-hill-1220
+      family: usa
+      stations: [Hill 728, Hill 636, Hill 974, Hill 1220]
+      passage: "Hermes, chapter V, Heartbreak Ridge, 6 to 15 October"
+      basis: reconstruction
+      why: "Hermes gives the hills in this order, with Hill 974 on 12 October (020.44, 020.50). The line between them is inferred."
+  markers:
+    hill-931-october: { name: Hill 931, what: "the highest peak, American since 6 October; about 38.315 N 128.022 E", note: "American since 6 October 1951", holder: un-side, basis: sourced, why: "020.43" }
+    hill-851-october: { name: Hill 851, what: "the last peak of the ridge, 2,100 yards or metres north of Hill 931; about 38.333 N 128.02 E", note: "Stormed by French troops, 13 October 1951", holder: communist-side, basis: sourced, why: "020.48, 020.49" }
+    mundeung-ri-october: { name: Mundeung-ri, what: "the town the tanks reach, in the valley west of the ridge; about 38.35 N 127.99 E", note: "Tanks drive through, 10 October 1951", holder: communist-side, basis: sourced, why: "020.46. No claim has the tanks hold the town." }
+    hill-1220: { name: Hill 1220, what: "the last objective, northwest of the ridge; about 38.355 N 127.962 E", note: "The last hill falls, 15 October 1951", holder: communist-side, basis: sourced, why: "020.50" }
+  unmarked:
+    Heartbreak Ridge: "its peaks are marked, and the card carries its name"
+    Satae-ri: "the valley on the other side of the ridge, which the text only names to place it"
+    Hill 728: "the start of a route, which names it"
+    Hill 636: "on a route, which names it"
+    Hill 867: "taken in passing by the US 9th Regiment"
+    Hill 1005: "taken in passing by the US 9th Regiment"
+
+wolbisan:
+  bbox: [128.22, 38.55, 128.44, 38.72]
+  zones: [communist-side-1951, un-side-1951-10-10]
+  routes:
+    - id: south-korean-cavalry-1951-wolbisan
+      family: south-korea
+      stations: [Hill 148, Hill 351, Hill 350, Wolbisan]
+      passage: "Yang Yeong-jo, Encyclopedia of Korean Culture, the battle of Wolbisan, 10 to 15 October"
+      basis: reconstruction
+      why: "The article has the regiment take the ground from Hill 148 to Hill 351, reach Hills 261 and 350 and then take the mountain (020.96, 020.97, 020.98). It gives a grid for Hill 350 alone, DT 398756, and the line is inferred."
+  markers:
+    wolbisan-october: { name: Wolbisan, what: "the mountain 5 kilometres southwest of Kosong; about 38.632 N 128.292 E. It waits under the card's swords, so the text links it", note: "Taken hand to hand, 15 October 1951", holder: communist-side, basis: sourced, why: "020.95, 020.98" }
+    hill-351-october: { name: Hill 351, what: "the foothold, southeast of the mountain; about 38.605 N 128.325 E", note: "Taken as a foothold, 10 October 1951", holder: contested, basis: reconstruction, why: "020.96. It changes hands on the day of the page. Its point is set between Hill 148 near the coast and Wolbisan." }
+    kosong: { name: Kosong, what: "the town on the east coast, in North Korean hands; about 38.67 N 128.32 E", holder: communist-side, basis: sourced, why: "020.95" }
+  unmarked:
+    Hill 148: "the start of a route, which names it"
+    Hill 261: "beside Hill 350, and as far as the attacks of three days get"
+    Hill 350: "on a route, which names it"
+
+toward-kumsong:
+  bbox: [127.15, 38.22, 127.78, 38.49]
+  zones: [communist-side-1951, un-side-1951-10-13]
+  routes:
+    - id: us-24th-division-1951-kumsong
+      family: usa
+      stations: [the front south of Kumsong, the line four miles south of Kumsong]
+      passage: "Hermes, chapter V, Advance in the West, 13 to 17 October"
+      basis: reconstruction
+      why: "Hermes gives the goal, about four miles south of the town, and the day it was reached (020.100, 020.103). The start is the front of that day, which the zone draws by inference."
+    - id: south-korean-2nd-division-1951-kumsong
+      family: south-korea
+      stations: [the front southwest of Kumsong, the line southwest of Kumsong]
+      passage: "Hermes, chapter V, Advance in the West, 13 to 17 October; UN Command communique, S/2394"
+      basis: reconstruction
+      why: "Hermes has a South Korean division on each side of the Americans, and the communique has the 2nd southwest of the town (020.100). The line runs beside that of the 24th Division, by inference."
+    - id: south-korean-6th-division-1951-kumsong
+      family: south-korea
+      stations: [the front southeast of Kumsong, the line southeast of Kumsong]
+      passage: "Hermes, chapter V, Advance in the West, 13 to 17 October; UN Command communique, S/2394"
+      basis: reconstruction
+      why: "As for the 2nd Division: the communique has the 6th southeast of the town (020.100)."
+  markers:
+    kumsong-october: { name: Kumsong, what: "the town toward which the three divisions go; about 38.44 N 127.61 E", note: "Three divisions go toward it from 13 October 1951", holder: communist-side, basis: sourced, why: "020.100" }
+    cheorwon-october: { name: Cheorwon, what: "the town behind the UN front in the west, which shows how far the bulge goes forward; about 38.25 N 127.20 E. Two pages show it, so it has no note", holder: un-side, basis: sourced, why: "020.56" }

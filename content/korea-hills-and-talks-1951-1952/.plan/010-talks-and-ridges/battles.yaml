@@ -1,0 +1,65 @@
+# battles.yaml of 010 talks-and-ridges: the battle agents and the fact checker read it.
+- id: j-ridge-1951
+  page: j-ridge
+  phases: false
+  name: "Battle for the J Ridge"
+  date: "18 – 29 August 1951"
+  site: "the J Ridge, northeast of the Punchbowl"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Paik Sun-yup", "Choi Yong-hee"]
+      strength: "Men of three divisions, the 11th, the Capital and the 8th (Hermes)"
+      strength_claims: ["010.16"]
+      casualties_missing:
+        South Korean 11th Division: "No file read gives its losses."
+        South Korean Capital Division: "No file read gives its losses."
+        South Korean 8th Division: "No file read gives its losses."
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "Parts of three divisions, the 45th, 13th and 2nd (Hermes)"
+      strength_claims: ["010.19"]
+      casualties_missing:
+        North Korean 45th Division: "No file read gives its losses."
+        North Korean 13th Division: "No file read gives its losses."
+        North Korean 2nd Division: "No file read gives its losses."
+  outcome: "South Korean victory: the ridge is cleared by 29 August"
+- id: bloody-ridge-1951
+  page: bloody-ridge
+  phases: true
+- id: punchbowl-1951
+  page: punchbowl-north-rim
+  phases: false
+  name: "Battle for the northern rim of the Punchbowl"
+  date: "31 August – 3 September 1951"
+  site: "Yoke Ridge, on the northern rim of the Punchbowl"
+  sides:
+    - name: "United States and South Korea"
+      family: usa
+      commanders: ["Gerald Thomas"]
+      casualties: "Montross: 109 killed and 494 wounded"
+      casualties_claims: ["010.76"]
+      casualties_cover: [US 7th Marines, regiment of South Korean marines]
+      forces:
+        - name: "US marines"
+          family: usa
+          commanders: []
+          casualties: "US 7th Marines: 5 dead and 75 wounded (Drive North)"
+          casualties_claims: ["010.76"]
+          casualties_cover: [US 7th Marines]
+        - name: "South Korean marines"
+          family: south-korea
+          commanders: ["Kim Dae-shik"]
+          casualties: "70 dead and missing and 274 wounded (Drive North), or 103 killed and 388 wounded (Park Dong-chan)"
+          casualties_claims: ["010.76"]
+          casualties_cover: [regiment of South Korean marines]
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      casualties: "By the marines' count, 656 dead and 40 prisoners (Montross), or almost 600 dead and 40 prisoners (Drive North)"
+      casualties_claims: ["010.77"]
+      casualties_missing:
+        North Korean 1st Division: "The count holds the dead left on the ground and the prisoners, and no wounded, and does not say whose they were."
+        North Korean 2nd Division: "The count holds the dead left on the ground and the prisoners, and no wounded, and does not say whose they were."
+  outcome: "US and South Korean marines take the northern rim"

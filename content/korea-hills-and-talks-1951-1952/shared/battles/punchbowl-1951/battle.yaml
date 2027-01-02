@@ -1,0 +1,29 @@
+lnglat: [128.17, 38.324]
+name: "Battle for the northern rim of the Punchbowl"
+date: "31 August – 3 September 1951"
+result: "US and South Korean marines take the northern rim"
+source: https://www.gutenberg.org/cache/epub/65010/pg65010.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [marines-yoke-ridge-1951]
+sides:
+  - name: "United States and South Korea"
+    color: usa
+    commanders: ["Gerald Thomas"]
+    casualties: "109 killed and 494 wounded*"
+    forces:
+      - name: "US marines"
+        color: usa
+        commanders: []
+        casualties: "US 7th Marines: 5 dead and 75 wounded*"
+      - name: "South Korean marines"
+        color: south-korea
+        commanders: ["Kim Dae-shik"]
+        casualties: "70 dead and missing and 274 wounded, or 103 killed and 388 wounded*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    casualties: "By the marines' count, 656 dead and 40 prisoners, or almost 600 dead and 40 prisoners*"

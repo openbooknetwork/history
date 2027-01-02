@@ -1,0 +1,35 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/bunker-hill-1952.mjs. Change it there and run it again.
+title: "Bunker Hill: the Searchlight"
+date: "15 – 17 August 1952"
+when: { from: 1952-08-15, to: 1952-08-17 }
+zones: []
+routes: []
+sources:
+  - "Pat Meid and James M. Yingling, U.S. Marine Operations in Korea, vol. 5: Operations in West Korea, ch. III"
+  - "Bernard C. Nalty, Stalemate: U.S. Marines from Bunker Hill to the Hook"
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. XIII"
+bbox: [126.72502, 37.95529, 126.75634, 37.97893]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: usa, style: trench, width: 40, id: main-line, name: Main line of the US 1st Marines, path: [[126.72803, 37.95307], [126.73277, 37.95636], [126.73532, 37.959], [126.73938, 37.9607], [126.74452, 37.96355], [126.75067, 37.96499], [126.75518, 37.96606], [126.75849, 37.96845], [126.76102, 37.97704], [126.76402, 37.98406], [126.77302, 37.98958], [126.78202, 37.9951]]}
+  units:
+    - {side: usa, type: infantry, at: [126.73402, 37.96048], width: 160, depth: 90, facing: 325, id: hill-124-platoon, name: A platoon of marines on Hill 124}
+    - {side: china, type: infantry, at: [126.74779, 37.96825], width: 200, depth: 90, facing: 145, id: siberia-garrison, name: 'Chinese on Siberia, Hill 58A'}
+    - {side: china, type: infantry, at: [126.74769, 37.97423], width: 200, depth: 90, facing: 145, id: hill-120-outpost, name: Chinese outpost on Hill 120}
+    - {side: usa, type: infantry, at: [126.738, 37.967], width: 320, depth: 90, facing: 325, id: c-company, name: 'C Company, US 1st Marines, on the hill from early on 17 August'}
+    - {side: usa, type: infantry, at: [126.73838, 37.95915], width: 190, depth: 90, facing: 325, id: b-company, name: 'B Company, US 1st Marines: holds the hill from 15 August, and is relieved on 17 August'}
+    - {side: usa, type: infantry, at: [126.74437, 37.96215], width: 190, depth: 90, facing: 325, id: h-company-7th-marines, name: 'H Company, US 7th Marines: holds the hill until about 04:00 on 15 August'}
+    - {side: usa, type: armour, at: [126.74837, 37.9636], width: 120, depth: 90, facing: 325, id: main-line-tank, name: 'A tank with a searchlight, on the main line'}
+    - {side: china, type: infantry, at: [126.74382, 37.96924], width: 220, depth: 90, facing: 145, id: night-attack-of-15-august, name: 'Chinese infantry massed in the draw, after 01:18 on 15 August'}
+    - {side: china, type: infantry, at: [126.73594, 37.9695], width: 180, depth: 90, facing: 145, id: storm-attack-of-15-august, name: 'A Chinese company, which attacks in a thunderstorm at 16:40 on 15 August'}
+    - {side: china, type: infantry, at: [126.72996, 37.96728], width: 300, depth: 110, facing: 145, id: attack-of-16-august, name: 'A Chinese battalion, which attacks at 00:40 on 16 August'}
+  arrows:
+    - {side: usa, path: [[126.74791, 37.96412], [126.74603, 37.96649], [126.74426, 37.96866]], width: 60, id: main-line-tank, name: 'The searchlight finds the Chinese, and shells scatter them', style: fire}
+    - {side: china, path: [[126.74263, 37.96869], [126.74131, 37.96829], [126.73982, 37.96785]], width: 45, id: night-attack-of-15-august, name: The Chinese come on again until about 04:00}
+    - {side: china, path: [[126.7363, 37.96909], [126.73698, 37.96831], [126.73767, 37.96753]], width: 45, id: storm-attack-of-15-august, name: A Chinese company attacks in the thunderstorm}
+    - {side: china, path: [[126.73142, 37.96721], [126.73364, 37.9669], [126.73621, 37.96667]], width: 50, id: attack-of-16-august, name: The battalion comes from the west}
+    - {side: china, path: [[126.73826, 37.97333], [126.73868, 37.9708], [126.73879, 37.96816]], width: 50, id: attack-of-16-august, name: The battalion comes from the north}
+    - {side: usa, path: [[126.73724, 37.96581], [126.73753, 37.96232], [126.73807, 37.95975]], width: 45, id: b-company, name: 'B Company goes back to the main line, 17 August', style: dashed}
+    - {side: usa, path: [[126.73958, 37.9671], [126.74207, 37.96507], [126.74402, 37.96262]], width: 45, id: h-company-7th-marines, name: 'H Company goes back to the main line, 15 August', style: dashed}
+markers: [bunker-hill-the-searchlight-bunker-hill, bunker-hill-the-searchlight-tank]

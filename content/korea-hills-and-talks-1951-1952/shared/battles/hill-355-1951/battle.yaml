@@ -1,0 +1,26 @@
+lnglat: [126.9142, 38.1061]
+name: "Battle of Hill 355"
+date: "23 – 26 November 1951"
+result: "The UN Command keeps Hill 355 and the saddle"
+source: https://en.wikipedia.org/wiki/Battle_of_Kowang-san
+default_language: en
+images: [hill-355-canadian-mortar, hill-355-american-soldiers]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  canada: { color: "#c2187a", color_dark: "#f06bb0" }
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+sides:
+  - name: "UN Command"
+    color: usa
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Thomas Cross"]
+      - name: "Canada"
+        color: canada
+        commanders: ["Jacques Dextraze", "Réal Liboiron"]
+        casualties: "16 killed, 44 wounded and 3 missing or captured, from 22 to 26 November*"
+  - name: "China"
+    color: china
+    commanders: []
+    casualties: "742 dead counted; by estimates of the UN side 1,500 killed on Hill 355 and 2,000 dead round Hills 227 and 355*"

@@ -1,0 +1,198 @@
+# map.yaml of 010 talks-and-ridges: the cartographer and the map auditor read it. By page id.
+kaesong-talks-open:
+  bbox: [126.0, 37.5, 128.7, 38.75]
+  zones: [communist-side-1951, un-side-1951-07-10]
+  markers:
+    kaesong-july:
+      name: Kaesong
+      what: "the town of the talks, about three miles south of the 38th parallel"
+      note: "The two delegations first meet here, 10 July 1951"
+      holder: communist-side
+      basis: sourced
+      why: "010.2 and 010.9: between the front lines when it was chosen, and soon within the Communist lines."
+    han-mouth-july:
+      name: the mouth of the Han
+      what: "where the frigates came in, as close as they could to Kaesong; the icon stands on the water, off the northern bank"
+      note: "UN frigates shell the northern bank, end of July 1951"
+      holder: none
+      basis: sourced
+      why: "010.11, 010.12, 010.14. It is open water, and the two sides dispute who controls it."
+    cheorwon-july:
+      name: Cheorwon
+      what: "where the front turns east along the base of the Iron Triangle"
+      holder: un-side
+      basis: sourced
+      why: "010.10"
+    punchbowl-july:
+      name: the Punchbowl
+      what: "the round valley whose southern rim the front follows"
+      note: "The front runs along its southern rim, July 1951"
+      holder: contested
+      basis: sourced
+      why: "010.10, 010.28: the UN line is on the southern rim, and the North Koreans hold the west, north and east."
+    ganseong-july:
+      name: Ganseong
+      what: "the town on the east coast just south of the front's eastern end"
+      note: "The front meets the east coast north of the town"
+      holder: un-side
+      basis: sourced
+      why: "010.10, where the source writes Kansong."
+  unmarked:
+    the Imjin: "a river; the base map draws it, and the front follows it in the west."
+    the Iron Triangle: "named once in the text, beside Cheorwon."
+    the 38th parallel: "a line of latitude that the two sides argue over: the text says that the front crosses it, and no icon can stand for it."
+    New York: "where the Soviet proposal was made, far outside the frame."
+
+j-ridge:
+  bbox: [128.06, 38.2, 128.42, 38.47]
+  zones: [communist-side-1951, un-side-1951-08-18]
+  routes:
+    - id: eighth-division-1951-j-ridge
+      family: south-korea
+      stations: [the Soyang valley, Hill 1031]
+      passage: "Hermes, Truce Tent and Fighting Front, ch. V, The UNC Takes the Initiative; Park Dong-chan, Encyclopedia of Korean Culture, the battle of Hills 924 and 1026"
+      basis: reconstruction
+      why: "That the division struck north against the hook is given (010.20), and Hill 1031 is a goal of its attack (010.17). The start is inferred from the front of 18 August south of the ridge, and no source gives the road. The arrow comes from the south and ends on the ridge."
+    - id: i-corps-1951-j-ridge-southeast
+      family: south-korea
+      stations: [the front southeast of the J Ridge, the J Ridge]
+      passage: "Hermes, Truce Tent and Fighting Front, ch. V, The UNC Takes the Initiative"
+      basis: reconstruction
+      why: "Most of the men of the South Korean I Corps, its 11th and Capital Divisions, came from the east and southeast against the stem (010.20). The source names no place for the start: the arrow begins on the front southeast of the ridge and ends on the stem. Which division came from which side is not given."
+  markers:
+    j-ridge-hook:
+      name: "the J Ridge, the hook"
+      what: "the hook of the J, which the South Korean 8th Division attacked from the south"
+      note: "The hook falls to the South Koreans, 27 August 1951"
+      holder: communist-side
+      basis: reconstruction
+      why: "The fall of the hook is given (010.22). Its place is inferred from the attack north against it (010.20) and from the peak a little more than five miles from the northeast rim of the Punchbowl (010.18)."
+    j-ridge-stem:
+      name: "the J Ridge, the stem"
+      what: "the stem of the J, attacked from the east and southeast"
+      note: "The stem is cleared, 29 August 1951"
+      holder: communist-side
+      basis: reconstruction
+      why: "The day is given (010.22). The place is inferred from the attacks from the east and southeast (010.20): it lies on the eastern part of the ridge."
+    soyang-valley-august:
+      name: the Soyang valley
+      what: "the valley with the supply road that the ridge overlooks"
+      note: "The supply road that the ridge overlooks, August 1951"
+      holder: un-side
+      basis: sourced
+      why: "010.23. The icon stands on the valley behind the UN line."
+    punchbowl-august:
+      name: the Punchbowl
+      what: "the round valley southwest of the J Ridge and east of Bloody Ridge"
+      note: "The North Koreans hold three sides of its rim, August 1951"
+      holder: contested
+      basis: sourced
+      why: "010.28, 010.29: the UN side has the southern rim and Hill 1179, the North Koreans the west, north and east."
+  unmarked:
+    Hill 1031: "the highest peak of the ridge, where a route ends: no source says whether it stands on the hook or on the stem, and the card stands beside it."
+    Korea: "the whole country, named in passing."
+    Kaesong: "where the talks go on, far west of the frame; the opening page marks it."
+    Hill 965: "a goal of the South Korean 8th Division, named once; no source gives its place on the ridge."
+
+bloody-ridge:
+  bbox: [127.95, 38.18, 128.2, 38.35]
+  zones: [communist-side-1951, un-side-1951-08-18]
+  markers:
+    hill-983:
+      name: Hill 983
+      what: "the highest peak, at the western end of the ridge"
+      holder: communist-side
+      basis: sourced
+      why: "010.25"
+    hill-940:
+      name: Hill 940
+      what: "the middle peak, east of Hill 983"
+      holder: communist-side
+      basis: sourced
+      why: "010.25"
+    hill-773:
+      name: Hill 773
+      what: "the eastern peak, about a thousand yards east of Hill 940"
+      holder: communist-side
+      basis: sourced
+      why: "010.25; the distance is in Combat Actions in Korea."
+    hill-1179:
+      name: Hill 1179
+      what: "the mountain at the southwest edge of the Punchbowl, beside the ridge"
+      note: "Taken by the US 2nd Division, 30 July 1951"
+      holder: un-side
+      basis: sourced
+      why: "010.29"
+    punchbowl-august:
+      name: the Punchbowl
+      what: "the round valley southwest of the J Ridge and east of Bloody Ridge"
+      note: "The North Koreans hold three sides of its rim, August 1951"
+      holder: contested
+      basis: sourced
+      why: "010.28, 010.29: the UN side has the southern rim and Hill 1179, the North Koreans the west, north and east."
+
+punchbowl-north-rim:
+  bbox: [128.04, 38.22, 128.28, 38.39]
+  zones: [communist-side-1951, un-side-1951-08-31]
+  routes:
+    - id: korean-marines-1951-yoke-ridge
+      family: south-korea
+      stations: [Hill 755, Hill 924, Hill 1026]
+      passage: "Montross, Kuokka and Hicks, U.S. Marine Operations in Korea, vol. 4, ch. IX, Light Resistance at First; Drive North, the attack on Yoke Ridge"
+      basis: sourced
+      why: "010.67, 010.71, 010.73. Hill 755 lies south of Hill 702, on the ridge that runs down from it. From Hill 924 the way is west along the rim."
+    - id: seventh-marines-1951-hill-602
+      family: usa
+      stations: [the Soyang valley, Hill 702 (Punchbowl), Hill 602]
+      passage: "Montross, Kuokka and Hicks, U.S. Marine Operations in Korea, vol. 4, ch. IX, Light Resistance at First; Drive North, the attack on Yoke Ridge"
+      basis: sourced
+      why: "Drive North has the two battalions attack westwards from the Soyang valley, then north through Hill 702 to Hill 602. 010.67, 010.70, 010.72."
+  markers:
+    hill-702-punchbowl:
+      name: Hill 702 (Punchbowl)
+      what: "the hill at the eastern end of the northern rim, the first goal of the US 7th Marines"
+      note: "Taken by the US 7th Marines, 1 September 1951"
+      holder: communist-side
+      basis: sourced
+      why: "010.66, 010.70. One history has it taken on 31 August."
+    hill-924:
+      name: Hill 924
+      what: "the hill the South Korean marines took, lost and took again"
+      note: "Taken, lost at midnight and retaken, 1–2 September 1951"
+      holder: communist-side
+      basis: sourced
+      why: "010.66, 010.71"
+    hill-602:
+      name: Hill 602
+      what: "the northeastern end of the ridge, toward the Soyang"
+      note: "Taken by the US 7th Marines, 2 September 1951"
+      holder: communist-side
+      basis: sourced
+      why: "010.66, 010.72"
+    hill-1026:
+      name: Hill 1026
+      what: "the last goal of the South Korean marines, west of Hill 924"
+      note: "Taken by the South Korean marines, 3 September 1951"
+      holder: communist-side
+      basis: sourced
+      why: "010.66, 010.73"
+    punchbowl-31-august:
+      name: the Punchbowl
+      what: "the round valley inside the rim; the icon stands on the valley floor"
+      holder: contested
+      basis: sourced
+      why: "010.28: the UN line is on the southern rim, the North Koreans on the north and west."
+    punchbowl-northwest-rim-september:
+      name: "the Punchbowl, northwest rim"
+      what: "the northwest rim, given to the South Korean 5th Division"
+      note: "Northwest rim: the goal of the South Korean 5th Division"
+      holder: communist-side
+      basis: sourced
+      why: "010.75. No scholarly source tells the fight, so the page draws no route there."
+  unmarked:
+    Kaesong: "where the talks stopped, about 130 kilometres west of the frame: one frame for both would put the hills on top of each other. The opening page marks it."
+    Yoke Ridge: "the ridge the hills stand on, under the battle's card."
+    Hill 930: "the western end of the ridge, named once."
+    Hill 755: "the start of a route."
+    Hill 793: "the start in one account, named once if at all."
+    Bloody Ridge: "west of the page's fight; the pages before mark it."

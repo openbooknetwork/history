@@ -1,0 +1,21 @@
+lnglat: [127.0036, 38.2286]
+name: "Old Baldy and the outposts"
+date: "6 – 29 June 1952"
+result: "American victory: the eleven outposts taken and held through June"
+source: https://en.wikipedia.org/wiki/Battle_of_Old_Baldy
+default_language: en
+images: [old-baldy-1952]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+sides:
+  - name: "US 45th Division"
+    color: usa
+    commanders: ["David Ruffner", "Preston Murphy", "Ellis Ritchie", "Joseph Sandlin"]
+    strength: "On 6 June, units of two regiments, each from a squad to almost a company*"
+    casualties: "1,004 in all of June*"
+  - name: "Chinese army"
+    color: china
+    commanders: []
+    strength: "Elements of five regiments, with over ten battalions of artillery*"
+    casualties: "3,500 in the fight for the outposts, or 5,000 in all of June, both American estimates*"

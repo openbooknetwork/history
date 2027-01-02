@@ -1,0 +1,19 @@
+lnglat: [128.17, 38.366]
+name: "Kanmubong Ridge"
+date: "11 – 20 September 1951"
+result: "The marines take Hills 673, 749 and 812 and are ordered to stop"
+source: https://www.gutenberg.org/cache/epub/65010/pg65010.txt
+default_language: en
+images: [marines-kanmubong-september-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "US 1st Marine Division"
+    color: usa
+    commanders: ["Gerald Thomas"]
+    casualties: "22 killed and 245 wounded on 11 and 12 September; 90 killed, 714 wounded and 1 missing in four days at Hill 749; 33 killed and 235 wounded in the last three days at Hill 812*"
+  - name: "North Korean 1st Division"
+    color: north-korea
+    commanders: []
+    casualties: "30 dead counted and 22 prisoners on 11 and 12 September; 771 dead counted and 81 prisoners in four days at Hill 749; 265 dead counted and 113 prisoners in the last three days at Hill 812, all by the marines' count*"

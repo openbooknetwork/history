@@ -1,0 +1,160 @@
+id: bloody-ridge-1951
+name: "Battle of Bloody Ridge"
+date: "18 August – 5 September 1951"
+sources:
+  - file: ".references/koreanwaronline.com-history-CombatActions-BloodyRidge.txt"
+    gives: "Combat Actions in Korea, ch. 16: the three hills and the distances between them, the attacks of the three battalions of the US 9th Regiment from 27 August, the place of the US 38th Regiment, the fight for Hill 773, and the South Korean losses"
+    claims: ["010.25", "010.36", "010.41", "010.42", "010.43", "010.44", "010.46", "010.47", "010.48", "010.50", "010.52", "010.53", "010.54", "010.56"]
+  - file: ".references/athena.westpoint.edu-server-api-core-bitstreams-7064df91-aa40-4cbf-8f9f-839b98f2d8ae-content.txt"
+    gives: "Gibby, The Assault on Bloody Ridge: the North Korean works and reserves, the days of the South Korean attack, the counterattack of 26 August, and the guns"
+    claims: ["010.30", "010.32", "010.34", "010.36", "010.38", "010.39", "010.40", "010.43", "010.47", "010.50", "010.54", "010.57", "010.58"]
+  - file: ".references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+    gives: "Hermes, ch. V, pages 84 to 86: the ridge and the line of the US 2nd Division south of it, the panic of 27 August, the attack of the whole corps, the move round both sides of the ridge, and the losses of both sides"
+    claims: ["010.25", "010.34", "010.41", "010.45", "010.49", "010.50", "010.51", "010.54", "010.55", "010.57", "010.58"]
+  - file: ".references/encykorea.aks.ac.kr-Article-E0060488.txt"
+    gives: "Park Jae-gwang, in Korean: the two North Korean divisions, 25 August for the taking of the ridge, the attacks of 27, 28 and 30 August, and 3 September for the end of the battle"
+    claims: ["010.32", "010.41", "010.44", "010.46", "010.55", "010.58"]
+  - file: ".references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt"
+    gives: "Miller, Carroll and Tackley, ch. VI: the night of 27 to 28 August"
+    claims: ["010.45"]
+  - file: ".wikipedia/Battle_of_Bloody_Ridge.wiki"
+    gives: "the coordinates of the ridge, 38°15'18\" N, 128°02'16.8\" E, for the card alone"
+ground:
+  field: >-
+    An east-west ridge west of the Punchbowl with three peaks: Hill 983, the highest, in the west, Hill 940 in the
+    middle and Hill 773 in the east (010.25). Hill 940 is about 1,100 yards east of the steep draw beside Hill 983, and
+    Hill 773 about a thousand yards east of Hill 940 (Combat Actions; the claim does not carry these two distances).
+    Hills 710 and 731 are lower hills on the way up to Hill 983 (010.38). That they lie south of the ridge is inferred:
+    the attack comes from the line of the US 2nd Division, which Hermes has some two miles south of Hill 983. No source
+    read says which of the two is the western one. The North Koreans have bunkers and trenches on the ridge, and
+    shelters on its northern slope with reserves behind it (010.30). At its eastern tip the ridge ends at a road, and
+    the high ground across that road holds the main positions of the US 38th Regiment (010.50). Worun-ri, where the
+    American battalions go back to (010.44, 010.46), is south of Hill 1179. No source gives a unit by coordinates. The
+    ground tool finds no river or lake in the box of the page, and no source rests a line of this fight on water.
+  facing: >-
+    The North Koreans on the ridge face south, and the South Korean and American attacks come from the south in the
+    first two phases (010.38, 010.47). Three attacks run along the ridge instead: on 27 August from Hill 940 west
+    against Hill 983 (010.44), and on 28 August and from 31 August from the east against Hill 773 (010.46, 010.52).
+  front: "About 2,000 yards, or 1.9 km, from Hill 983 to Hill 773, added up from the two distances of Combat Actions. The front of the attack round both sides, from 31 August, is unknown."
+  water: false
+  basis: sourced
+sides:
+  # The South Koreans and the Americans fight on one side, and the card has them so. They stand apart here because each
+  # has its own family of colour. No source gives the units of a side from flank to flank.
+  - name: "South Korea"
+    family: south-korea
+    units:
+      - { id: south-korean-36th-regiment, type: infantry, strength: "one regiment; the number of men is unknown", claim: "010.34", formation: "South Korean 36th Regiment" }
+      - { id: south-korean-company, type: infantry, strength: "one company of the 36th Regiment; the number of men is unknown", claim: "010.40", formation: "South Korean 36th Regiment" }
+  - name: "United States"
+    family: usa
+    units:
+      - { id: us-9th-regiment-1st-battalion, type: infantry, strength: "unknown; its Company C has about 85 men at noon on 3 September (Combat Actions, 010.53)", claim: "010.52", formation: "US 2nd Division" }
+      - { id: us-9th-regiment-2nd-battalion, type: infantry, strength: "unknown; two companies on 26 August", claim: "010.43", formation: "US 2nd Division" }
+      - { id: us-9th-regiment-3rd-battalion, type: infantry, strength: unknown, claim: "010.46", formation: "US 2nd Division" }
+      - { id: us-23rd-regiment, type: infantry, strength: "unknown; parts of the regiment", claim: "010.50", formation: "US 2nd Division" }
+      - { id: us-38th-regiment, type: infantry, strength: "unknown; parts of the regiment", claim: "010.50", formation: "US 2nd Division" }
+      - { id: us-artillery, type: artillery, strength: "disputed: nine battalions behind the South Korean attack (Gibby), seven over the whole battle (Combat Actions)", claim: "010.36", formation: "US 2nd Division" }
+  - name: "North Korea"
+    family: north-korea
+    # Two regiments from two divisions, by Gibby. No source says which stood on which hill, so a unit is named for
+    # the hill it holds, and the reserve for its place behind the ridge.
+    units:
+      - { id: north-koreans-on-hill-983, type: infantry, strength: unknown, claim: "010.40", formation: "North Korean 12th and 24th Divisions" }
+      - { id: north-koreans-on-hill-940, type: infantry, strength: unknown, claim: "010.47", formation: "North Korean 12th and 24th Divisions" }
+      - { id: north-koreans-on-hill-773, type: infantry, strength: unknown, claim: "010.52", formation: "North Korean 12th and 24th Divisions" }
+      - { id: north-korean-reserve, type: infantry, strength: unknown, claim: "010.30", formation: "North Korean 12th and 24th Divisions" }
+phases:
+  - page: bloody-ridge-the-climb
+    title: "Bloody Ridge: The Climb"
+    opens: >-
+      On the morning of 18 August the South Korean 36th Regiment stands south of the ridge, below Hills 710 and 731, with
+      the American guns behind it (010.36, 010.38). The North Koreans hold Hills 983, 940 and 773 from bunkers behind
+      minefields, with reserves behind the ridge (010.25, 010.30, 010.31). How they are shared among the three hills is
+      not given.
+    moves:
+      - { unit: us-artillery, does: "fires in support of the attack", basis: sourced, claim: "010.36" }
+      - { unit: south-korean-36th-regiment, does: "climbs towards Hill 983 and has Hills 710 and 731 by the afternoon of 18 August; then mines and mortar shells stop it and it digs in", basis: sourced, claim: "010.38" }
+      - { unit: south-korean-36th-regiment, does: "turns to the eastern end of the ridge and takes Hill 773 and Hill 940, on days no source gives", basis: sourced, claim: "010.39" }
+      - { unit: north-koreans-on-hill-773, does: "lose the hill", basis: sourced, claim: "010.39" }
+      - { unit: north-koreans-on-hill-940, does: "lose the hill", basis: sourced, claim: "010.39" }
+      - { unit: south-korean-company, does: "comes round behind Hill 983 on 22 August and surprises its defenders; no source gives the side it came by", basis: sourced, claim: "010.40" }
+      - { unit: north-koreans-on-hill-983, does: "lose the hill, on 22 August by one account and by 25 August at the latest", basis: sourced, claim: "010.41" }
+      - { unit: south-korean-36th-regiment, does: "holds the whole ridge on 25 August", basis: sourced, claim: "010.41" }
+    decides: >-
+      The South Koreans have the whole ridge by 25 August, after a week of attacks (010.41). The reserves behind the
+      ridge are there to take it back (010.30).
+  - page: bloody-ridge-the-counterattack
+    title: "Bloody Ridge: The Counterattack"
+    opens: >-
+      On the morning of 26 August the South Korean 36th Regiment holds the ridge (010.41). North Korean reserves are
+      behind it, to the north (010.30). The US 9th Regiment has not fought here yet: its 2nd Battalion is the first to be
+      sent in (010.43). Where its other two battalions stand that morning no claim says, so they come onto the map on the
+      days they attack.
+    moves:
+      - { unit: north-korean-reserve, does: "counterattacks in strength on 26 August and drives the South Koreans off Hill 983", basis: reconstruction, why: "010.43 gives the attack, its day and the hill, and names no unit. 010.30 has the reserves behind the ridge for counterattacks, so the attack is drawn from the north" }
+      - { unit: south-korean-36th-regiment, does: "is driven off Hill 983", basis: sourced, claim: "010.43" }
+      - { unit: us-9th-regiment-2nd-battalion, does: "sends two companies against Hill 983 on 26 August and cannot win it back", basis: sourced, claim: "010.43" }
+      - { unit: us-9th-regiment-2nd-battalion, does: "attacks Hill 983 again on 27 August, from Hill 940, fails, and goes back that evening to Worun-ri", basis: sourced, claim: "010.44" }
+      - { unit: south-korean-36th-regiment, does: "breaks in parts and runs on 27 August, or in the night after it, and the panic spreads to men of the US 9th Regiment", basis: sourced, claim: "010.45" }
+      - { unit: us-9th-regiment-3rd-battalion, does: "attacks along the ridge from the east on 28 August, does not reach Hill 773, and falls back to Worun-ri after a surprise attack that night", basis: sourced, claim: "010.46" }
+      - { unit: north-koreans-on-hill-773, does: "hold the hill again by 28 August", basis: reconstruction, why: "010.46 has the American battalion fail to reach the hill that day. No source gives the day it was lost" }
+      - { unit: us-9th-regiment-1st-battalion, does: "attacks straight north against Hill 940 on 30 August, is stopped a few hundred yards below the crest and is ordered back", basis: sourced, claim: "010.47" }
+      - { unit: us-9th-regiment-2nd-battalion, does: "attacks beside the 1st Battalion on 30 August, is stopped as it is and is ordered back", basis: sourced, claim: "010.47" }
+      - { unit: north-koreans-on-hill-940, does: "stop both battalions with their fire on 30 August", basis: sourced, claim: "010.47" }
+    decides: >-
+      The ridge is North Korean again, hill by hill, and one American regiment cannot take it back (010.43, 010.44,
+      010.46, 010.47). On 28 August, by one account, General Byers decides to attack along the whole front of his corps
+      (010.49).
+  - page: bloody-ridge-round-both-sides
+    title: "Bloody Ridge: Round Both Sides"
+    opens: >-
+      On 31 August the North Koreans hold Hills 983, 940 and 773 (010.47, 010.52). The whole US X Corps begins its attack
+      (010.49). The 1st Battalion of the US 9th Regiment is at the eastern end of the ridge, before Hill 773 (010.52). The
+      US 38th Regiment has its main positions on the high ground just east of the ridge (010.50). The US 23rd
+      Regiment has moved to the west in the days before, by one history, and no source read gives the place. Nor does one
+      say where the other two battalions of the US 9th Regiment are, so those two are left off the map.
+    moves:
+      - { unit: us-9th-regiment-1st-battalion, does: "attacks Hill 773 from the east from 31 August, along the ridge, one bunker after another", basis: sourced, claim: "010.52" }
+      - { unit: north-koreans-on-hill-940, does: "fire on the battalion from Hill 940", basis: sourced, claim: "010.52" }
+      - { unit: us-9th-regiment-1st-battalion, does: "takes the top of Hill 773 on 3 September with flame throwers", basis: sourced, claim: "010.52" }
+      - { unit: north-koreans-on-hill-773, does: "lose the hill on 3 September", basis: sourced, claim: "010.52" }
+      - { unit: us-38th-regiment, does: "attacks along the hills on the eastern side of the ridge, to cut it off", basis: reconstruction, why: "010.50 has the two regiments attack on both sides and does not say which took which side. The 38th has its main positions just east of the ridge, so it is drawn there" }
+      - { unit: us-23rd-regiment, does: "attacks along the hills on the western side of the ridge, to cut it off", basis: reconstruction, why: "010.50 has the two regiments attack on both sides; the 38th is drawn in the east, which leaves the west. Drive North has the 23rd slip to the west late in August, when marines took over its part of the Kansas line, and gives no place for it" }
+      - { unit: north-koreans-on-hill-940, does: "leave the hill and go north to the next height, Heartbreak Ridge", basis: sourced, claim: "010.56" }
+      - { unit: north-koreans-on-hill-983, does: "leave the hill and go north to the next height, Heartbreak Ridge", basis: sourced, claim: "010.56" }
+      - { unit: us-9th-regiment-1st-battalion, does: "walks over Hills 940 and 983 on 5 September almost without a fight", basis: sourced, claim: "010.54" }
+    decides: >-
+      Pressed on both sides, the North Koreans give up the ridge, and on 5 September all of it is in American hands
+      (010.50, 010.54). They dig in again on Heartbreak Ridge, the next height to the north (010.56).
+card:
+  site: "Bloody Ridge, west of the Punchbowl"
+  sides:
+    - name: "United States and South Korea"
+      family: usa
+      commanders: ["Clovis Byers"]
+      casualties: "Hermes and Gibby: 2,772, of them 326 killed, 2,032 wounded and 414 missing"
+      casualties_claims: ["010.57"]
+      casualties_cover: ["US 2nd Division", "South Korean 36th Regiment"]
+      forces:
+        - name: "US 2nd Division"
+          family: usa
+          commanders: ["Clark Ruffner", "Thomas DeShazo"]
+          strength: "Three regiments, the 9th, 23rd and 38th (Hermes)"
+          strength_claims: ["010.50"]
+        - name: "South Korean 36th Regiment"
+          family: south-korea
+          commanders: []
+          strength: "One regiment (Hermes)"
+          strength_claims: ["010.34"]
+          casualties: "Combat Actions: over 1,000 in ten days, about a quarter of them killed or missing"
+          casualties_claims: ["010.42"]
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "Two regiments from two divisions (Gibby)"
+      strength_claims: ["010.32"]
+      casualties: "Hermes: over 15,000, a guess of the US 2nd Division, with 1,389 dead counted and 264 prisoners"
+      casualties_claims: ["010.58"]
+      casualties_cover: ["North Korean 12th and 24th Divisions"]
+  outcome: "US and South Korean victory: the North Koreans give up the ridge"

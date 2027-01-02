@@ -1,0 +1,35 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/heartbreak-ridge-first-1951.mjs. Change it there and run it again.
+title: "Heartbreak Ridge: From Three Sides"
+date: "16 – 22 September 1951"
+when: 1951-09-16
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, chapter V."
+  - "Bryan Gibby, Fire and Maneuver: the 2nd Infantry Division at the Punchbowl, West Point."
+bbox: [127.985, 38.28, 128.0605, 38.32]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: infantry, at: [128.0372, 38.3082], width: 500, depth: 240, facing: 270, id: us-23rd-regiment-3rd-battalion, name: '3rd Battalion of the US 23rd Regiment under James Adams, dug in at the foot of the spur'}
+    - {side: usa, type: infantry, at: [128.0388, 38.303], width: 500, depth: 240, facing: 250, id: us-23rd-regiment-2nd-battalion, name: '2nd Battalion of the US 23rd Regiment under James Adams, dug in at the foot of the spur'}
+    - {side: usa, type: infantry, at: [128.0095, 38.2838], width: 320, depth: 240, facing: 30, id: us-23rd-regiment-1st-battalion, name: '1st Battalion of the US 23rd Regiment under James Adams, C Company in front'}
+    - {side: usa, type: infantry, at: [128.0221, 38.2888], width: 500, depth: 240, facing: 10, id: us-9th-regiment-2nd-battalion, name: '2nd Battalion of the US 9th Regiment, on Hill 894'}
+    - {side: france, type: infantry, at: [128.0568, 38.2945], width: 600, depth: 240, facing: 270, id: french-battalion, name: 'French battalion under Ralph Monclar, on Hill 868'}
+    - {side: north-korea, type: infantry, at: [128.0272, 38.3084], width: 560, depth: 240, facing: 90, id: north-korean-1st-regiment, name: 'North Korean 1st Regiment of Hong Nim''s 6th Division, in bunkers on the spur until 16 September'}
+    - {side: north-korea, type: infantry, at: [127.9925, 38.3068], width: 600, depth: 240, facing: 90, id: north-korean-13th-regiment, name: 'North Korean 13th Regiment of Hong Nim''s 6th Division, fresh, sent up on 16 September'}
+    - {side: north-korea, type: infantry, at: [128.0206, 38.2998], width: 600, depth: 240, facing: 90, id: north-korean-6th-division, name: 'Troops of the North Korean 6th Division under Hong Nim, on Hill 931'}
+    - {side: north-korea, type: infantry, at: [128.0193, 38.3157], width: 600, depth: 240, facing: 90, id: north-korean-6th-division, name: 'Troops of the North Korean 6th Division under Hong Nim, on Hill 851'}
+  arrows:
+    - {side: usa, path: [[128.0354, 38.3082], [128.0335, 38.3083], [128.0313, 38.3084]], width: 100, id: us-23rd-regiment-3rd-battalion, name: 'The 3rd Battalion attacks due west up the spur, 16 September'}
+    - {side: usa, path: [[128.0365, 38.3018], [128.031, 38.3002], [128.0251, 38.2998]], width: 100, id: us-23rd-regiment-2nd-battalion, name: 'The 2nd Battalion swings southwest against Hill 931 along another spur, 16 September'}
+    - {side: usa, path: [[128.0365, 38.304], [128.027, 38.304], [128.0195, 38.3042], [128.0162, 38.3014]], width: 100, id: us-23rd-regiment-2nd-battalion, name: 'The 2nd Battalion attacks Hill 931 from the north, 21 and 22 September'}
+    - {side: usa, path: [[128.0108, 38.2855], [128.0136, 38.2874], [128.0159, 38.2893], [128.016, 38.2916], [128.0155, 38.294]], width: 100, id: us-23rd-regiment-1st-battalion, name: 'C Company passes over Hill 894 and attacks Hill 931 from the south on 16 September, and the 1st Battalion on 21 and 22 September'}
+    - {side: north-korea, path: [[127.995, 38.3068], [128.004, 38.3075], [128.014, 38.3078], [128.025, 38.3083]], width: 100, id: north-korean-13th-regiment, name: 'The 13th Regiment climbs the western side and replaces the 1st, 16 September'}
+    - {side: north-korea, path: [[128.0262, 38.3112], [128.018, 38.3118], [128.006, 38.3125], [127.9945, 38.312]], width: 100, id: north-korean-1st-regiment, name: 'The 1st Regiment leaves the ridge, 16 September', style: dashed}
+    - {side: north-korea, path: [[128.0208, 38.2968], [128.0222, 38.2946], [128.0221, 38.2925]], width: 100, id: north-korean-6th-division, name: The North Koreans attack Hill 894 again and again for two days}
+  clashes:
+    - {at: [128.03, 38.3084], size: 240}
+    - {at: [128.0236, 38.2998], size: 240}
+    - {at: [128.0221, 38.2913], size: 240}
+markers: [heartbreak-ridge-three-sides-hill-931, heartbreak-ridge-three-sides-hill-894, heartbreak-ridge-three-sides-mundeung-ri, heartbreak-ridge-three-sides-james-adams, heartbreak-ridge-three-sides-hong-nim]

@@ -1,0 +1,52 @@
+agent: story-auditor
+task: audit-story-f7209041
+round: 2
+# In both rounds: no file of a producer was changed, and no failure was written: all 15 producers pass.
+fixed: {}
+sent_back: {}
+read:
+  pages: "All 42 pages, their markers and the 20 battle cards, against the digest."
+  captures: "All 42 at 390 by 780 in the dark theme; 8 in the light theme, one or more of each section; 4 battle cards in the Text view."
+  sources: "The passages behind the main claims were read in Hermes, Gibby, Combat Actions, Wood, Breen, Montross, Meid and Yingling, Boose, FRUS document 286, S/2819, the Chinese account of Maryang-san and two Korean entries. Not every figure was opened again in its source: the others were held against the digest."
+  build: "Without --strict, as the images are found later. Every warning is of an image that waits. The placeholders tool prints ok."
+  round_2: "The changes since round 1: the title of wolbisan, and a sentence each in punchbowl-north-rim and the-question-of-the-prisoners. The three texts were read whole, the dates of 19 August and 18 December 1951 read again in their sources, and the pages captured in both themes after a new build. The other 12 producers have the fingerprints round 1 passed, and were not read again."
+settled_since_round_1:
+  - page: wolbisan
+    says: "The title was 'The Mountain by the East Sea', against names.yaml. The overseer ruled it 'The Mountain by the East Coast' (decisions.md, line 69), and the page now shows it."
+# The three below were reported in round 1. decisions.md holds no ruling on them.
+plan_faults:
+  - page: the-talks-stop
+    file: ".plan/050-war-for-outposts/map.yaml, lines 208-215, and claim 050.88"
+    says: "Both put Arrowhead two miles southeast of White Horse Hill, as Hermes does (CMH-20-3, lines 29705-29707). Villahermosa's book of 2009 has Hill 281 'just southwest of White Horse Mountain' (catalog-70-116-1, line 12677). The marker stands southwest, and pages050.mjs says why: the relief has no hill of that height to the southeast. The page is right as drawn, and its text gives no direction."
+    proposal: "Keep the marker. Make claim 050.88 name both directions, and the plan's 'why' say southwest."
+  - page: general-dodd
+    file: ".plan/040-camps-and-outposts/text.yaml, line 147"
+    says: "The plan has the text give 10 May 1952 for Dodd's release with no word of doubt, though claim 040.34 is disputed: Meid and Yingling give 12 May (pg65011, line 9797) and 11 May in their chronology. Hermes gives the hour, 21:30 on 10 May, and the Encyclopedia of Korean Culture the evening of 10 May."
+    proposal: "Keep 10 May, and add a note that Meid and Yingling give 11 or 12 May; or record why no note is needed."
+  - page: war-in-the-jiri-mountains
+    file: ".plan/030-line-and-prisoners/text.yaml, line 108"
+    says: "The text ends the operation on 15 March 1952 with no word of doubt, though claim 030.67 is disputed: the Geochang encyclopedia gives 14 March. The plan leaves a note to the writer, and the page has its two notes already."
+    proposal: "Leave as it is: Hermes and the Hamyang encyclopedia both give 15 March."
+process:
+  - "The names check does not read titles. The reader reported the same."
+  - "Battle plans on a phone: audit-battle had the hill markers of three Maryang-san pages and of heartbreak-ridge-called-off taken off, since they hid the units. Maryang-san, Hill 355, the Hinge and Hill 931 now have no label there, only the hover names of units and arrows. That is against the line of audit_story.md that each place an event turns on is on its map. The ruling was reasoned and is not reopened here. A label without an icon would meet both."
+unresolved:
+  - { page: kaesong-talks-open, question: "The first day of the warships in the mouth of the Han: 24, 25 or 26 July 1951." }
+  - { page: bloody-ridge, question: "The attack begins on 18 or 17 August 1951." }
+  - { page: bloody-ridge-the-climb, question: "Whether Hill 983 fell on 22 August 1951." }
+  - { page: bloody-ridge-round-both-sides, question: "The battle ends on 5 or 3 September 1951, and the North Korean losses are a guess." }
+  - { page: punchbowl-north-rim, question: "Whether a UN plane bombed Kaesong, why the talks broke off, and the day: 23 or 22 August 1951." }
+  - { page: kanmubong-ridge, question: "Hill 749 is secure on 16 or 14 September 1951." }
+  - { page: heartbreak-ridge-called-off, question: "The attacks are called off by 27 or 24 September 1951." }
+  - { page: maryang-san-the-first-hills, question: "Who took Hill 355 on 4 October 1951." }
+  - { page: tanks-in-the-valley, question: "The last hill falls on 15 or 14 October 1951." }
+  - { page: maryang-san-is-lost, question: "The hour the hill fell, the number of British counter-attacks, and the British losses." }
+  - { page: hills-355-and-227, question: "The day Hill 227 was lost, and the Chinese dead beyond the 742 counted." }
+  - { page: war-in-the-jiri-mountains, question: "How many guerrillas there were, how many were killed or captured, and how many of the dead were fighters." }
+  - { page: compound-62, question: "The dead, 77 or 85, and the number hurt." }
+  - { page: old-baldy-outposts, question: "Outpost Eerie falls on 12 or 13 June 1952; the Chinese losses." }
+  - { page: compound-76-cleared, question: "Whether shots were fired, and the dead: 31 or 41." }
+  - { page: finger-ridge, question: "The day the ridge was won back." }
+strict_build: "Not run: the dispatch says the images are found later."
+files_changed:
+  - "content/korea-hills-and-talks-1951-1952/.plan/reports/all-story-auditor.yaml"

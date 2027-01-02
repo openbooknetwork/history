@@ -1,0 +1,33 @@
+agent: reader
+task: read-story-acf4e7a7
+round: 3
+# The counts are of round 1. Round 2 fixed nothing and sent nothing back: the one failure, on old-baldy-september, is put right.
+# Round 3 fixed nothing and sent nothing back: it read the new title of wolbisan and the new openings of
+# punchbowl-north-rim and the-question-of-the-prisoners, and all three read well.
+fixed:
+  texts 010: 2
+  texts 020: 1
+  texts 030: 1
+  texts 040: 2
+  texts 050: 1
+sent_back:
+  texts 050: 1   # old-baldy-september: the last sentence tells March 1953, which the next story tells
+# The plan has settled two faults of round 1: the title of wolbisan, and March 1953 on old-baldy-september.
+plan_faults:
+  - page: punchbowl-north-rim
+    says: "The page opens on 19 August, after a page that ends on 5 September. The incidents at Kaesong and the break of the talks stand on a page about the Punchbowl. A link now places the step back."
+    proposal: "Leave as it is; or give the break of the talks to an earlier page."
+  - page: maryang-san
+    says: "operation-commando runs to 19 October, and the four pages after it go back to 3 October. They tell another part of the same attack."
+    proposal: "Leave as it is."
+  - page: the-question-of-the-prisoners
+    says: "war-in-the-jiri-mountains runs to 15 March 1952, and this page goes back to 18 December 1951. A link now places the step back."
+    proposal: "Leave as it is; or put the Jiri page after this one."
+  - page: compound-76-cleared
+    says: "The page tells 10 June 1952 after old-baldy-outposts, which runs to 29 June."
+    proposal: "Leave as it is; or put it before old-baldy-outposts."
+  - page: outpost-kelly
+    says: "finger-ridge runs to the middle of October 1952, past the story's last day. The pages after it go back to 17 September."
+    proposal: "Leave as it is; or put finger-ridge after old-baldy-september."
+process:
+  - "The names check does not read titles: it let 'East Sea' through in the title of wolbisan."

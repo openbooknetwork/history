@@ -1,0 +1,115 @@
+# The plan of one battle with phase pages: the battle implementor lays it out, and the battle auditor judges by it.
+id: heartbreak-ridge-first-1951
+name: "Heartbreak Ridge: the first attacks"
+date: "13 – 27 September 1951"
+sources:
+  - file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt
+    gives: "Hermes: the order of battle, the positions, the movements day by day, and the American losses"
+    claims: ["020.20", "020.22", "020.23", "020.24", "020.25", "020.27", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.39"]
+  - file: .references/athena.westpoint.edu-server-api-core-bitstreams-7064df91-aa40-4cbf-8f9f-839b98f2d8ae-content.txt
+    gives: "Gibby: the plan, the change of command, the French losses, and another day for the end"
+    claims: ["020.20", "020.22", "020.24", "020.26", "020.27", "020.28", "020.31", "020.37", "020.38", "020.39"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0013650.txt
+    gives: "the two valleys on each side of the ridge, and the North Korean division that held it"
+    claims: ["020.20", "020.23"]
+ground:
+  field: "A steep ridge that runs north and south. From south to north its peaks are Hill 894, Hill 931, the highest, and Hill 851 (020.20). The valley of Mundeung-ri lies west of it and the valley of Satae-ri east of it. Spurs run down from the crest on both sides, and the western side is the gentler one (020.31). The North Korean line rests on the crest and on bunkers along the eastern spurs (020.22, 020.27). The Americans come from Hill 702 at the southern end of the valley of Satae-ri (020.27), and from the southwest up the shoulder of Hill 894 (020.28). Hill 868, with the French battalion, is a little over two miles east of Hill 931 (020.25). Hills 1024, 1142 and 867 lie west of the valley of Mundeung-ri (020.34). Hermes, just before the passage of that claim, has Hills 867 and 1024 about three and four miles southwest of Hill 894, and Hill 1142 about 2,000 yards northwest of Hill 1024, which no claim holds. No source read gives coordinates: the points of Hills 894, 931, 851 and 868 are those of map.yaml, which has none for Hills 1024, 1142, 867 and 702. Their places are a reconstruction from these bearings, and the course of the spurs is one from the relief."
+  facing: "The North Koreans on the ridge face east to the valley of Satae-ri and south to Hill 894, once it is lost. The US 23rd Regiment faces north in the valley, then west and southwest up the spurs. The US 9th Regiment faces northeast up Hill 894, and north once it has the top. On 26 September the French battalion faces south along the crest."
+  front: "The ridge is about 3,400 yards long from Hill 894 to Hill 851 by Hermes, and about 3,400 metres by Gibby: 1,300 to Hill 931 and 2,100 more (020.20). The front of each attack is unknown."
+  water: false
+  basis: sourced
+sides:
+  - name: UN Command
+    family: usa
+    units:            # from the southwest round by the east to the north, then west of the valley of Mundeung-ri
+      - { id: us-9th-regiment-2nd-battalion, type: "infantry battalion, with tanks and heavy guns in support", strength: unknown, formation: US 2nd Division, claim: "020.28" }
+      - { id: us-23rd-regiment-1st-battalion, type: infantry battalion, commander: "James Adams, of the whole regiment", strength: unknown, formation: US 2nd Division, claim: "020.32" }
+      - { id: us-23rd-regiment-2nd-battalion, type: infantry battalion, commander: "James Adams, of the whole regiment", strength: unknown, formation: US 2nd Division, claim: "020.27" }
+      - { id: us-23rd-regiment-3rd-battalion, type: infantry battalion, commander: "James Adams, of the whole regiment", strength: unknown, formation: US 2nd Division, claim: "020.27" }
+      - { id: french-battalion, type: infantry battalion, commander: Ralph Monclar, strength: unknown, formation: French battalion, claim: "020.25" }
+      - { id: us-9th-regiment-1st-battalion, type: infantry battalion, strength: unknown, formation: US 2nd Division, claim: "020.34" }
+      - { id: south-korean-7th-division, type: infantry division, strength: unknown, formation: South Korean 7th Division, claim: "020.34" }
+  - name: North Korean army
+    family: north-korea
+    units:            # the ridge from south to north, then west of the valley of Mundeung-ri
+      - { id: north-korean-6th-division, type: "infantry, the troops of the division on the peaks, whose regiments no claim names", commander: Hong Nim, strength: unknown, formation: North Korean 6th Division, claim: "020.23" }
+      - { id: north-korean-3rd-regiment, type: infantry regiment, strength: unknown, formation: North Korean 12th Division, claim: "020.33" }
+      - { id: north-korean-15th-regiment, type: infantry regiment, commander: "Hong Nim, of the whole division", strength: unknown, formation: North Korean 6th Division, claim: "020.35" }
+      - { id: north-korean-1st-regiment, type: infantry regiment, commander: "Hong Nim, of the whole division", strength: unknown, formation: North Korean 6th Division, claim: "020.27" }
+      - { id: north-korean-13th-regiment, type: infantry regiment, commander: "Hong Nim, of the whole division", strength: unknown, formation: North Korean 6th Division, claim: "020.31" }
+      - { id: north-korean-12th-division, type: infantry division, strength: unknown, formation: North Korean 12th Division, claim: "020.23" }
+phases:
+  - page: heartbreak-ridge-foot-of-the-ridge
+    title: "Heartbreak Ridge: Stopped at the Foot"
+    opens: "Before 05:30 on 13 September the 3rd and the 2nd Battalion of the US 23rd Regiment are in column at Hill 702, at the southern end of the valley of Satae-ri, the 3rd in front (020.27). The French battalion is on Hill 868 to the east, and the US 9th Regiment waits southwest of Hill 894 for its turn at Hill 728 (020.25): that it waits southwest is inferred from its climb of the next day (020.28). The North Korean 1st Regiment is in the bunkers of the spur that runs east from the crest between Hills 931 and 851 (020.24, 020.27). Other troops of the North Korean 6th Division hold the three peaks, and the North Korean 12th Division the hills west of the valley of Mundeung-ri (020.23). The 1st Battalion of the US 23rd Regiment has no place in any claim and is not drawn."
+    moves:
+      - { unit: us-23rd-regiment-3rd-battalion, does: "after 30 minutes of shelling goes north up the valley from Hill 702, turns up the spur toward the crest, is stopped at its foot and digs in", basis: sourced, claim: "020.27" }
+      - { unit: us-23rd-regiment-2nd-battalion, does: "follows the 3rd Battalion up the valley under heavy fire and digs in at the foot of the spur", basis: sourced, claim: "020.27" }
+      - { unit: north-korean-1st-regiment, does: "holds the bunkers of the spur and stops both battalions", basis: sourced, claim: "020.27" }
+      - { unit: french-battalion, does: "stays on Hill 868", basis: sourced, claim: "020.25" }
+      - { unit: us-9th-regiment-2nd-battalion, does: "climbs the southwest shoulder of Hill 894 on 14 September, and has cleared the top by the afternoon of 15 September", basis: sourced, claim: "020.28" }
+      - { unit: north-korean-6th-division, does: "loses the top of Hill 894 and keeps Hills 931 and 851", basis: reconstruction, why: "The division held the whole ridge (020.23), Hill 894 was cleared on 15 September (020.28), and Hills 931 and 851 were still to be taken on 16 September (020.30). No claim names the troops on Hill 894 or says where they went." }
+    decides: "The plan to cut the ridge in the middle fails on the first day. The Americans have its southern peak, Hill 894, and the North Koreans keep the two others."
+  - page: heartbreak-ridge-three-sides
+    title: "Heartbreak Ridge: From Three Sides"
+    opens: "On the morning of 16 September the 3rd and the 2nd Battalion of the US 23rd Regiment are still at the foot of the eastern spur (020.27, 020.30). The 2nd Battalion of the US 9th Regiment is on top of Hill 894 (020.28), and one company of the 1st Battalion of the US 23rd Regiment comes up behind it (020.30). The North Korean 1st Regiment is in the bunkers above the spur (020.27), and other troops of the North Korean 6th Division are on Hills 931 and 851, by inference from 020.23. The North Korean 13th Regiment is in the valley of Mundeung-ri, behind the ridge: that it waits there is inferred from the way men came up (020.31). The French battalion is on Hill 868, where the claims last place it (020.25)."
+    moves:
+      - { unit: us-23rd-regiment-3rd-battalion, does: "attacks due west up the spur on 16 September and gains little", basis: sourced, claim: "020.30" }
+      - { unit: us-23rd-regiment-2nd-battalion, does: "swings southwest on 16 September and goes for Hill 931 along another spur, with little gain", basis: sourced, claim: "020.30" }
+      - { unit: us-23rd-regiment-1st-battalion, does: "sends one company north from Hill 894 against Hill 931 on 16 September, with little gain", basis: sourced, claim: "020.30" }
+      - { unit: north-korean-13th-regiment, does: "replaces the 1st Regiment on the ridge on 16 September", basis: sourced, claim: "020.31" }
+      - { unit: north-korean-1st-regiment, does: "leaves the ridge on 16 September, down its western side", basis: reconstruction, why: "020.31 has the regiment replaced that day. The way down is inferred from the valley of Mundeung-ri, by which the North Koreans brought men up." }
+      - { unit: north-korean-6th-division, does: "attacks Hill 894 again and again in the two days after its loss, and is beaten off", basis: reconstruction, why: "The counter-attacks are given (020.29), and no claim names the troops that made them. The 6th Division held the ridge (020.23)." }
+      - { unit: us-9th-regiment-2nd-battalion, does: "keeps the top of Hill 894 in two days of counter-attacks", basis: sourced, claim: "020.29" }
+      - { unit: us-23rd-regiment-1st-battalion, does: "attacks Hill 931 from the south on 21 and 22 September, with little success", basis: sourced, claim: "020.32" }
+      - { unit: us-23rd-regiment-2nd-battalion, does: "attacks Hill 931 from the north on 21 and 22 September, with little success", basis: sourced, claim: "020.32" }
+    decides: "Hill 931 stays North Korean. While the valley of Mundeung-ri is open behind the ridge, the North Koreans can send fresh troops up, and the line hardly moves."
+  - page: heartbreak-ridge-called-off
+    title: "Heartbreak Ridge: Called Off"
+    opens: "On 23 September the 1st Battalion of the US 23rd Regiment is south of Hill 931 and the 2nd Battalion north of it, as in the attacks of the two days before (020.32). The 2nd Battalion of the US 9th Regiment is still on Hill 894, by inference, since no claim has it leave. The French battalion is on Hill 868, where the claims last place it (020.25). The North Korean 3rd Regiment is by Hill 931: a company of it attacks there that day (020.33), and that the rest is beside it is inferred. The North Korean 13th Regiment is on the ridge north of Hill 931, by inference from 020.31. West of the valley of Mundeung-ri the North Korean 12th Division holds the hills (020.23), and the 1st Battalion of the US 9th Regiment and the South Korean 7th Division face Hills 1024 and 1142 (020.34): no claim gives the places they start from. No claim places the 3rd Battalion of the US 23rd Regiment after 16 September, and it is not drawn."
+    moves:
+      - { unit: us-23rd-regiment-1st-battalion, does: "reaches the top of Hill 931 on 23 September and is thrown off when its ammunition runs out", basis: sourced, claim: "020.33" }
+      - { unit: north-korean-3rd-regiment, does: "attacks the top of Hill 931 with one company on 23 September and wins it back", basis: sourced, claim: "020.33", why: "Hermes, in the passage of the claim, has the company come early in the morning and from the east." }
+      - { unit: us-9th-regiment-1st-battalion, does: "clears Hill 1024 on 25 September", basis: sourced, claim: "020.34" }
+      - { unit: south-korean-7th-division, does: "takes Hill 1142 on 26 September", basis: sourced, claim: "020.34" }
+      - { unit: north-korean-12th-division, does: "loses Hills 1024 and 1142 and keeps Hill 867", basis: reconstruction, why: "The division held the hills west of the valley (020.23), and the two hills fell on 25 and 26 September (020.34). No claim names the troops on them." }
+      - { unit: north-korean-3rd-regiment, does: "leaves Heartbreak Ridge for Hill 867, across the valley of Mundeung-ri", basis: reconstruction, why: "020.34 has a regiment go from the ridge to Hill 867 and does not name it. Hermes, in the passage, calls it the 3rd Regiment, of the 6th Division there and of the 12th Division in 020.33. That both are one regiment is inferred: his note has the 3rd Regiment on Hill 931 until the 15th relieved it on 26 September." }
+      - { unit: us-23rd-regiment-2nd-battalion, does: "gives up its place north of Hill 931 to the French battalion", basis: sourced, claim: "020.35" }
+      - { unit: french-battalion, does: "attacks Hill 931 from the north, down the ridge line, on 26 September and is thrown back", basis: sourced, claim: "020.35" }
+      - { unit: us-23rd-regiment-1st-battalion, does: "attacks Hill 931 from the south on 26 September and is thrown back", basis: sourced, claim: "020.35" }
+      - { unit: north-korean-15th-regiment, does: "holds Hill 931 on 26 September and throws both attacks back", basis: sourced, claim: "020.35" }
+    decides: "The North Koreans keep Hills 931 and 851. On 26 September Colonel Adams tells General Young that it is suicide to go on with the plan (020.36), and the attacks are called off by 27 September, or by 24 September in another account (020.37). West of the valley the UN Command has Hills 1024 and 1142."
+card:
+  site: "Hill 931, the highest peak of Heartbreak Ridge"
+  sides:
+    - name: UN Command
+      family: usa
+      commanders: []
+      forces:
+        - name: US 2nd Division
+          family: usa
+          commanders: [Thomas DeShazo, Robert Young, James Adams]
+          strength: "Hermes: one regiment, the 23rd, in the first attack"
+          strength_claims: ["020.24"]
+          casualties: "Hermes: over 1,670 by 26 September, over 950 of them in the 23rd Regiment"
+          casualties_claims: ["020.38"]
+          casualties_cover: [US 2nd Division]
+        - name: French battalion
+          family: france
+          commanders: [Ralph Monclar]
+          casualties: "Gibby: 157 by about 20 September"
+          casualties_claims: ["020.38"]
+          casualties_missing:
+            French battalion: "Gibby gives the figure for the time when General Young took over, before the attack of 26 September. No file read gives the battalion's losses in the first attacks whole, and Hermes does not say whether his total of the US 2nd Division holds them."
+        - name: South Korean 7th Division
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 7th Division: "Hermes tells that it took Hill 1142 and gives no losses."
+    - name: North Korean army
+      family: north-korea
+      commanders: [Hong Nim]
+      casualties_missing:
+        North Korean 6th Division: "No file read gives its losses in the first attacks. Hermes has a guess of the US 2nd Division alone, for 13 September to 15 October and with the Chinese in it."
+        North Korean 12th Division: "No file read gives its losses in the first attacks. Hermes has a guess of the US 2nd Division alone, for 13 September to 15 October and with the Chinese in it."
+  outcome: "The North Koreans keep Hills 931 and 851, and the attacks are called off"

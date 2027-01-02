@@ -1,0 +1,27 @@
+lnglat: [127.58, 38.37]
+name: "The advance toward Kumsong"
+date: "13 – 17 October 1951"
+result: "The UN Command reaches its line, about 6 km south of Kumsong"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+images: [24th-division-near-kumsong-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+sides:
+  - name: "UN Command"
+    color: usa
+    commanders: ["William Hoge"]
+    casualties: "710 killed, 3,714 wounded and 73 missing from 13 to 23 October*"
+    forces:
+      - name: "US 24th Division"
+        color: usa
+        commanders: []
+      - name: "South Korean 2nd and 6th Divisions"
+        color: south-korea
+        commanders: []
+  - name: "Chinese army"
+    color: china
+    commanders: []
+    casualties: "12,711 dead and some 1,000 prisoners from 13 to 23 October, by the count of the US Eighth Army*"

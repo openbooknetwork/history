@@ -1,0 +1,19 @@
+lnglat: [126.9208, 38.135]
+name: "Second Battle of Maryang-san"
+date: "4 – 7 November 1951"
+result: "Chinese victory: Maryang-san and Hill 217 stay in Chinese hands"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Maryang-san
+default_language: en
+images: [maryang-san-chinese-soldiers, maryang-san-british-soldiers]
+families:
+  china: { color: "#a87900", color_dark: "#e6b84d" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: "China"
+    color: china
+    commanders: ["Zeng Siyu"]
+    strength: "Three battalions, 57 guns and rocket launchers and 10 tanks*"
+  - name: "Britain"
+    color: britain
+    commanders: []
+    casualties: "Over 1,740 killed, wounded and captured, by the Chinese side's own claim*"

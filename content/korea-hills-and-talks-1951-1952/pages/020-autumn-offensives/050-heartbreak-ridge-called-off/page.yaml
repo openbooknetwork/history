@@ -1,0 +1,37 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/heartbreak-ridge-first-1951.mjs. Change it there and run it again.
+title: "Heartbreak Ridge: Called Off"
+date: "23 – 27 September 1951"
+when: 1951-09-23
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, chapter V."
+  - "Bryan Gibby, Fire and Maneuver: the 2nd Infantry Division at the Punchbowl, West Point."
+bbox: [127.919, 38.253, 128.06, 38.321]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: infantry, at: [128.011, 38.2922], width: 480, depth: 300, facing: 20, id: us-23rd-regiment-1st-battalion, name: '1st Battalion of the US 23rd Regiment under James Adams, south of Hill 931'}
+    - {side: usa, type: infantry, at: [128.0212, 38.3068], width: 480, depth: 300, facing: 200, id: us-23rd-regiment-2nd-battalion, name: '2nd Battalion of the US 23rd Regiment under James Adams, north of Hill 931'}
+    - {side: usa, type: infantry, at: [128.021, 38.2885], width: 500, depth: 300, facing: 0, id: us-9th-regiment-2nd-battalion, name: '2nd Battalion of the US 9th Regiment, on Hill 894'}
+    - {side: france, type: infantry, at: [128.0568, 38.2945], width: 600, depth: 300, facing: 270, id: french-battalion, name: 'French battalion under Ralph Monclar, on Hill 868'}
+    - {side: usa, type: infantry, at: [127.965, 38.26], width: 550, depth: 300, facing: 300, id: us-9th-regiment-1st-battalion, name: 1st Battalion of the US 9th Regiment}
+    - {side: south-korea, type: infantry, at: [127.9255, 38.2615], width: 900, depth: 300, facing: 0, id: south-korean-7th-division, name: South Korean 7th Division}
+    - {side: north-korea, type: infantry, at: [128.0228, 38.2996], width: 550, depth: 300, facing: 270, id: north-korean-3rd-regiment, name: 'North Korean 3rd Regiment of the 12th Division, by Hill 931'}
+    - {side: north-korea, type: infantry, at: [128.011, 38.2996], width: 550, depth: 300, facing: 180, id: north-korean-15th-regiment, name: 'North Korean 15th Regiment of Hong Nim''s 6th Division, on Hill 931 on 26 September'}
+    - {side: north-korea, type: infantry, at: [128.019, 38.3132], width: 600, depth: 300, facing: 180, id: north-korean-13th-regiment, name: 'North Korean 13th Regiment of Hong Nim''s 6th Division, on the crest'}
+    - {side: north-korea, type: infantry, at: [127.9478, 38.2694], width: 550, depth: 300, facing: 170, id: north-korean-12th-division, name: 'Troops of the North Korean 12th Division, on Hill 1024'}
+    - {side: north-korea, type: infantry, at: [127.9262, 38.2752], width: 550, depth: 300, facing: 180, id: north-korean-12th-division, name: 'Troops of the North Korean 12th Division, on Hill 1142'}
+    - {side: north-korea, type: infantry, at: [127.9665, 38.269], width: 550, depth: 300, facing: 150, id: north-korean-12th-division, name: 'Troops of the North Korean 12th Division, on Hill 867'}
+  arrows:
+    - {side: usa, path: [[128.0122, 38.2942], [128.014, 38.2964], [128.0152, 38.299]], width: 130, id: us-23rd-regiment-1st-battalion, name: The 1st Battalion reaches the top of Hill 931 on 23 September and is thrown off; on 26 September it attacks again and fails}
+    - {side: north-korea, path: [[128.021, 38.2997], [128.0188, 38.2998], [128.0162, 38.2998]], width: 130, id: north-korean-3rd-regiment, name: 'A company of the 3rd Regiment wins back the top from the east, 23 September'}
+    - {side: north-korea, path: [[128.0222, 38.3025], [128.016, 38.3035], [128.007, 38.3024], [127.997, 38.296], [127.986, 38.286], [127.978, 38.2765], [127.9712, 38.2708]], width: 130, id: north-korean-3rd-regiment, name: A regiment leaves the ridge to guard Hill 867, style: dashed}
+    - {side: usa, path: [[127.963, 38.262], [127.957, 38.2652], [127.9503, 38.2665]], width: 130, id: us-9th-regiment-1st-battalion, name: 'The 1st Battalion of the 9th Regiment clears Hill 1024, 25 September'}
+    - {side: south-korea, path: [[127.9255, 38.2632], [127.9257, 38.2675], [127.926, 38.2712]], width: 130, id: south-korean-7th-division, name: 'The South Korean 7th Division takes Hill 1142, 26 September'}
+    - {side: usa, path: [[128.0242, 38.3062], [128.031, 38.3046], [128.0385, 38.303]], width: 130, id: us-23rd-regiment-2nd-battalion, name: The 2nd Battalion gives up its place to the French, style: dashed}
+    - {side: france, path: [[128.055, 38.2975], [128.046, 38.305], [128.037, 38.309], [128.024, 38.3101], [128.0162, 38.3082], [128.0153, 38.3014]], width: 130, id: french-battalion, name: 'The French battalion attacks Hill 931 down the ridge line and is thrown back, 26 September'}
+  clashes:
+    - {at: [127.9482, 38.2669], size: 280}
+    - {at: [127.9261, 38.2725], size: 280}
+markers: [heartbreak-ridge-called-off-hill-1024, heartbreak-ridge-called-off-james-adams, heartbreak-ridge-called-off-ralph-monclar]

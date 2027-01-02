@@ -1,0 +1,35 @@
+# Written by content/korea-hills-and-talks-1951-1952/.plans/maryang-san-1951.mjs. Change it there and run it again.
+title: "Maryang-san: The First Hills"
+date: "3 – 4 October 1951"
+when: 1951-10-03
+zones: []
+routes: []
+sources:
+  - "Herbert Fairlie Wood, Strange Battleground, official history of the Canadian Army in Korea, chapter IX."
+  - "Bob Breen, \"The Battle of Maryang San\", in In from the Cold, ANU Press, 2020."
+  - "Australian War Memorial, Out in the Cold: Maryang San, Operation Commando."
+bbox: [126.88281, 38.05499, 126.96158, 38.14093]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: britain, type: infantry, at: [126.90507, 38.08394], width: 750, depth: 300, facing: 345, id: shropshires, name: 'King''s Shropshire Light Infantry, a British battalion, under John Barlow'}
+    - {side: britain, type: infantry, at: [126.92162, 38.09751], width: 750, depth: 300, facing: 325, id: borderers, name: 'King''s Own Scottish Borderers, a British battalion, under John MacDonald'}
+    - {side: australia, type: infantry, at: [126.95621, 38.12193], width: 750, depth: 300, facing: 315, id: australians, name: '3rd Battalion, Royal Australian Regiment, under Francis Hassett'}
+    - {side: australia, type: infantry, at: [126.9319, 38.11469], width: 400, depth: 260, facing: 235, id: australian-c-company, name: 'C Company of the Australians, under Jack Gerke, 4 October'}
+    - {side: canada, type: infantry, at: [126.89422, 38.05815], width: 750, depth: 300, facing: 330, id: patricias, name: 'Princess Patricia''s Canadian Light Infantry, a Canadian battalion, under J. R. Stone'}
+    - {side: china, type: infantry, at: [126.8885, 38.06674], width: 600, depth: 280, facing: 155, id: chinese-on-hill-187, name: 'Chinese on Hill 187, who lose it on 4 October'}
+    - {side: china, type: infantry, at: [126.9029, 38.09224], width: 500, depth: 280, facing: 170, id: chinese-on-hill-210, name: 'Chinese on Hill 210, who lose it on 4 October'}
+    - {side: china, type: infantry, at: [126.9142, 38.1061], width: 650, depth: 280, facing: 160, id: chinese-on-hill-355, name: 'Chinese on Hill 355, who fall back on 4 October'}
+    - {side: china, type: infantry, at: [126.94891, 38.12287], width: 500, depth: 280, facing: 135, id: chinese-on-hill-199, name: 'Chinese on Hill 199, who lose it on 3 October'}
+    - {side: china, type: infantry, at: [126.92079, 38.13437], width: 700, depth: 280, facing: 170, id: chinese-on-maryang-san, name: Chinese on Maryang-san}
+  arrows:
+    - {side: britain, path: [[126.91135, 38.0672], [126.90963, 38.07444], [126.90575, 38.08186]], width: 130, id: shropshires, name: The Shropshires advance on 3 October}
+    - {side: britain, path: [[126.90461, 38.08584], [126.90415, 38.08801], [126.90358, 38.09036]], width: 130, id: shropshires, name: The Shropshires take Hill 210 on 4 October}
+    - {side: britain, path: [[126.89845, 38.09298], [126.89548, 38.0957], [126.89593, 38.09886]], width: 110, id: shropshires, name: The Shropshires go on to Hill 227}
+    - {side: britain, path: [[126.93361, 38.07082], [126.93132, 38.08439], [126.92333, 38.09588]], width: 130, id: borderers, name: The Borderers advance on 3 October}
+    - {side: britain, path: [[126.92025, 38.09913], [126.9182, 38.10158], [126.91591, 38.10402]], width: 130, id: borderers, name: The Borderers attack Hill 355 again on 4 October}
+    - {side: australia, path: [[126.95416, 38.09072], [126.95758, 38.1052], [126.9569, 38.11949]], width: 130, id: australians, name: The Australians advance to Hill 199 on 3 October}
+    - {side: australia, path: [[126.92961, 38.11334], [126.92505, 38.11117], [126.91922, 38.10854]], width: 110, id: australian-c-company, name: 'C Company attacks the spur northeast of Hill 355, 4 October'}
+    - {side: canada, path: [[126.89297, 38.06014], [126.89148, 38.06241], [126.88988, 38.06467]], width: 130, id: patricias, name: The Patricias take Hill 187 on 4 October}
+    - {side: china, path: [[126.91329, 38.10845], [126.91249, 38.11967], [126.91877, 38.13071]], width: 110, id: chinese-on-hill-355, name: The Chinese fall back north to Maryang-san on 4 October, style: dashed}
+markers: [maryang-san-the-first-hills-hill-227]

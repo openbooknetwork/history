@@ -65,8 +65,8 @@ read:
 ```
 
 `opacity` (0.1 to 1), `smoothing` (a whole number of passes), `aliases`, `pattern`, `holds_land`, `shared`, `pages`
-and `tally` are left out where the story needs none. `read` says which claims the design was made from: write the mapping the
-context gives, with every section it holds.
+and `tally` are left out where the story needs none. `read` says which claims the design was made from: write the
+mapping the context gives, with every section it holds.
 
 - A zone with `years` has `stands`. In a span `to` is not before `from`, and no two spans of a zone overlap. A page
   may show a zone only where a span meets the days of the page, from its `when` to its `until`.

@@ -46,9 +46,31 @@ const P = {
 const route = (name, color, coordinates) => ({ type: 'Feature',
   properties: { name, style: 'solid', arrows: true, color }, geometry: { type: 'LineString', coordinates } });
 
+// the base map has no lake under 100 km2, so a page that shows the reservoir draws it from the ground file of the battle
+// east of it, as pages030.mjs does for east-of-the-reservoir
+const RESERVOIR = { file: `${STORY}/.plan/030-the-great-attack/battles/east-of-chosin-1950-ground.geojson`,
+  id: 'reservoir', name: 'The Chosin Reservoir, frozen' };
+// a ring cut to the page's frame, to keep the page light: the box is the bbox grown by its own size on each side, which
+// no screen's opening view reaches past (story/validators/view.py), so no cut edge shows
+const cut = (ring, [w, s, e, n]) => {
+  const dx = e - w, dy = n - s;
+  let out = ring.slice(0, -1);
+  for (const [axis, edge, sign] of [[0, w - dx, 1], [0, e + dx, -1], [1, s - dy, 1], [1, n + dy, -1]]) {
+    const inside = c => sign * (c[axis] - edge) >= 0;
+    out = out.flatMap((b, i) => {
+      const a = out.at(i - 1);
+      if (inside(a) === inside(b)) return inside(b) ? [b] : [];
+      const t = (edge - a[axis]) / (b[axis] - a[axis]);
+      const at = [0, 1].map(k => (k === axis ? edge : a[k] + t * (b[k] - a[k]))).map(v => +v.toFixed(5));
+      return inside(b) ? [at, b] : [at];
+    });
+  }
+  return [...out, out[0]];
+};
+
 // a marker both sides stand on, or nobody holds, has no family's colour
 const pages = {
-  'fox-hill': { dir: '010',
+  'fox-hill': { dir: '010', water: RESERVOIR,
     routes: {
       // reconstruction, the same line as marines-1950-over-toktong in pages050.mjs: from Hill 1419 south-east across two
       // valleys, the drift to the south-west up the eastern slope of Hill 1520, then east by the north of Hill 1653 to
@@ -65,7 +87,7 @@ const pages = {
       'yudam-ni-late-november': { at: P.yudam, icon: 'tent', color: 'un-held' },
       'hagaru-ri-toktong': { at: P.hagaru, icon: 'package', color: 'un-held' },
     } },
-  'hagaru-ri': { dir: '020', markers: {
+  'hagaru-ri': { dir: '020', water: RESERVOIR, markers: {
     'hagaru-ri-perimeter': { at: P.hagaru, icon: 'shield', color: 'un-held', note: 'A ring of more than 6 km, held from 28 November 1950' },
     'hagaru-ri-airstrip': { at: P.airstrip, icon: 'plane', color: 'un-held' },
     'east-hill-november': { at: P.eastHill, icon: 'mountain' },
@@ -145,6 +167,12 @@ for (const p of plan.filter(x => !x.phase_of)) {
   const file = path.join(dir, 'page.yaml');
   const kept = (fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '').match(/^sources:\n(?:  - .*\n)+/m);
   y += kept ? kept[0] : 'sources:\n' + texts[p.id].sources.map(s => `  - ${q(s)}\n`).join('');
+  if (page.water) {
+    const { file: ground, id, name } = page.water;
+    y += 'map_sources:\n  - text: "Reservoir: © OpenStreetMap contributors, ODbL"\n    url: https://www.openstreetmap.org/copyright\n' +
+      'emblem:\n  kind: battle-plan\n  water:\n' + JSON.parse(fs.readFileSync(ground, 'utf8')).features
+      .map(f => `    - { area: ${JSON.stringify(cut(f.geometry.coordinates[0], map.bbox))}, id: ${id}, name: ${q(name)} }\n`).join('');
+  }
   fs.writeFileSync(file, y);
   let m = HEAD;
   for (const id of p.markers) {

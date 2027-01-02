@@ -16,6 +16,6 @@ With the main road blocked, the regiment at Unsan has one way out. It runs east,
 
 ### Notes
 
-\* Figures: Appleman; Stewart for the more than 800.
+\* Figures: Appleman; Stewart for the more than 800; Wikipedia for the Chinese 117th Division.
 
 \*\* On 31 October, by Appleman; from 1 November, by Schnabel.

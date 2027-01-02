@@ -8,7 +8,7 @@ One army crosses at [Jian](@jian-november) and two at [Linjiang](@linjiang), hig
 
 @image chinese-volunteers-march-1950
 
-The United Nations command does not discover the march. Most of its photographic planes are over the bridges of the lower Yalu. On 8 November 79 American bombers attack those at [Sinuiju](@sinuiju-november), and by one account 550 tons of fire bombs fall on the town.\* Above it, jets fight jets for the first time.
+The United Nations command does not discover the march. Most of its photographic planes are busy with the bombing of the Yalu bridges. On 8 November 79 American bombers attack those at [Sinuiju](@sinuiju-november), and by one account 550 tons of fire bombs fall on the town.\* Above it, jets fight jets for the first time.
 
 China's leader, Mao Zedong, has approved Peng's plan. On 13 November the party committee of Peng's command, meeting at [Dayudong](@dayudong), chooses to draw the enemy in deep and destroy his units one by one.
 

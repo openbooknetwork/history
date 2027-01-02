@@ -93,3 +93,4 @@
   the brief gives it to both. Proposed by the reader and the story auditor: `fox-hill` ends with the third night.
 - session pre-plan-20270102T012136-9f9f5197: ended. The editor passed the corrected page list, and no file changed.
 - session plan-20270102T012804-68ecf7ac: ended. The fact checkers passed the corrected plans of 020, 030 and 040, and put the day of Yongwon right in 040.
+- my cut of the rivers in `.plans/chongchon-1950.mjs` went by the page's frame, and a phone shows more than the frame: the story auditor cut them again by what a screen shows, and no page is over the budget.

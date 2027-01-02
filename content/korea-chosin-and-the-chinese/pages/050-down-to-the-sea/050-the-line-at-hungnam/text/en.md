@@ -6,7 +6,7 @@ On 11 December strongpoints stand some 20 to 25 km outside the port, and the US 
 
 @image edward-almond-1950
 
-The Chinese and North Koreans make only small attacks. One likely reason is what the Chosin Reservoir has cost the Chinese. By a count taken from a Chinese telegram of 17 December, the Chinese 9th Army Group, three armies under Song Shilun, has lost 40,000 men there in three weeks. An American estimate is 37,500. Chinese losses in the whole campaign, west and east together, are put at over 30,000 or at more than 80,000.\*\* By a Chinese account hunger and cold have put many soldiers out of action. The army group needs about three months to recover.
+The Chinese and North Koreans make only small attacks. One likely reason is what the Chosin Reservoir has cost the Chinese. By a count taken from a Chinese telegram of 17 December, the Chinese 9th Army Group, three armies under Song Shilun, has lost 40,000 men there in three weeks. An American estimate is 37,500. Chinese losses in the whole campaign, west and east together, are put at over 30,000 or at more than 80,000, in counts that disagree.\*\* By a Chinese account hunger and cold have put many soldiers out of action. The army group needs about three months to recover.
 
 Among their own men the US Marines count 4,418 battle casualties since 26 October, and 7,313 others, most of them with light frostbite or indigestion.
 

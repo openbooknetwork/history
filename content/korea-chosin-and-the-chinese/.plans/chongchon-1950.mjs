@@ -52,10 +52,34 @@ const P = {
 
 // --- the water ---
 const ground = JSON.parse(fs.readFileSync(path.join(STORY, '.plan/030-the-great-attack/battles/chongchon-1950-ground.geojson'), 'utf8'));
-// A river is cut to the phase's frame and a margin: whole rivers put the page over kitap's budget of 250 KB.
-const MARGIN = 0.03;
-const cut = (pts, [w, s, e, n]) => {
-  const near = ([x, y]) => x > w - MARGIN && x < e + MARGIN && y > s - MARGIN && y < n + MARGIN;
+// Whole rivers put the page over kitap's budget of 250 KB. So a river is cut outside what any screen shows as the phase
+// opens, and its points are thinned by less than a pixel. A tall phone shows far more than the bbox: a cut at the bbox
+// leaves the rivers ending in mid-map.
+const SCREENS = [[792, 818, 40, 40], [1116, 987, 40, 40], [356, 571, 40, 156]]; // pane and padding, as story/validators/view.py
+const reach = ([w, s, e, n]) => {
+  const flat = Math.cos((s + n) / 2 * Math.PI / 180); // a degree of latitude is 1 / flat degrees of longitude on the screen
+  const half = SCREENS.map(([pw, ph, px, py]) => {
+    const k = Math.min((pw - 2 * px) / (e - w), (ph - 2 * py) * flat / (n - s));
+    return [pw / k / 2, ph * flat / k / 2];
+  });
+  const [dx, dy] = [0, 1].map(i => 1.05 * Math.max(...half.map(h => h[i])));
+  return [(w + e) / 2 - dx, (s + n) / 2 - dy, (w + e) / 2 + dx, (s + n) / 2 + dy];
+};
+// Douglas and Peucker: a point goes where the line without it passes within `by` degrees
+const thin = (pts, by) => {
+  if (pts.length < 3) return pts;
+  const [a, b] = [pts[0], pts.at(-1)], dx = b[0] - a[0], dy = b[1] - a[1], len = dx * dx + dy * dy;
+  let far = 0, at = 0;
+  pts.slice(1, -1).forEach((p, i) => {
+    const t = len ? Math.max(0, Math.min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / len)) : 0;
+    const d = Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy);
+    if (d > far) [far, at] = [d, i + 1];
+  });
+  return far <= by ? [a, b] : [...thin(pts.slice(0, at + 1), by).slice(0, -1), ...thin(pts.slice(at), by)];
+};
+const cut = (pts, bbox) => {
+  const [w, s, e, n] = reach(bbox);
+  const near = ([x, y]) => x > w && x < e && y > s && y < n;
   const runs = [];
   let run = null;
   pts.forEach((p, i) => {
@@ -64,7 +88,7 @@ const cut = (pts, [w, s, e, n]) => {
       run.push(p);
     } else run = null;
   });
-  return runs.filter(r => r.length > 1);
+  return runs.filter(r => r.length > 1).map(r => thin(r, (bbox[2] - bbox[0]) / 2500));
 };
 const river = (name, id, label, width, box) => ground.features
   .filter(f => f.properties.names.includes(name) && f.geometry.coordinates.length > 2)

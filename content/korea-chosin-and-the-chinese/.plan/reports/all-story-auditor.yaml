@@ -1,42 +1,52 @@
 task: audit-story-f7209041
-round: 1
-status: "BLOCKED: waiting for producers, draw-maps 010 to 050"
+round: 2
+status: "BLOCKED: the work of write-texts must stand unchanged for 5 minutes. The round is written."
 fixed:
-  zones: 1
-  texts 050: 2
+  battle 030 chongchon-1950: 1
+  texts 020: 1
 sent_back: {}
+earlier_rounds:
+- round: 1
+  fixed:
+    zones: 1
+    texts 050: 2
+  sent_back: {}
+  outcome: The plan faults of the 117th Division, the date of samso-ri and the water of the reservoir are put right.
+changed_files:
+- .plans/chongchon-1950.mjs
+- pages/030-the-great-attack/030-chongchon-the-first-night/page.yaml
+- pages/030-the-great-attack/040-chongchon-pressed-from-two-sides/page.yaml
+- pages/030-the-great-attack/050-chongchon-back-down-the-valley/page.yaml
+- pages/020-first-blow-and-pause/010-unsan-surrounded/page.yaml
+- pages/020-first-blow-and-pause/010-unsan-surrounded/text/en.md
 plan_faults:
-  - file: "shared/battles/unsan-1950/battle.yaml, from .plan/020-first-blow-and-pause/battles/unsan-1950.yaml"
-    wrong: "The card gives the Chinese side as the 115th and 116th Divisions, while the same plan puts the 117th Division on the map of unsan-the-night-attack."
-    source: "Claim 020.7: Wikipedia, from a Chinese army history, has the 117th attack the South Korean 15th Regiment. Appleman names the other two (020.6)."
-    proposed: "Strength: 'The 115th and 116th Divisions of the 39th Army, and by another account its 117th*', with 'Wikipedia for the Chinese 117th Division' added to the card's note on unsan-surrounded."
-  - file: ".plan/040-roads-cut-behind/pages.yaml"
-    wrong: "samso-ri is dated 28 November to 1 December, and its text stops in the night of 28 November."
-    source: "The page's own text. The reader of read-story reported it first: met a second time."
-    proposed: "Date the page 28 November 1950. The card may keep the dates of the whole block."
-  - file: ".plan/040-roads-cut-behind and .plan/050-down-to-the-sea, pages.yaml and text.yaml"
-    wrong: "fox-hill tells Davis's march and the relief of 2 December, and breakout-from-yudam-ni goes back to 1 December and tells them again."
-    source: "agents/text.md, 'No page goes back'; claims 040.10, 050.5 and 050.6. The reader of read-story reported it first: met a second time."
-    proposed: "fox-hill ends with the third night, and the relief is told on breakout-from-yudam-ni."
-  - file: ".plan/020-first-blow-and-pause/map.yaml line 219, .plan/030-the-great-attack/map.yaml line 240, .plan/040-roads-cut-behind/map.yaml line 44"
-    wrong: "They count on the base map to draw the Chosin Reservoir. It does not: the lake is missing from to-end-the-war and fox-hill, and on hagaru-ri its marker stands on plain land."
-    source: "The phone captures. audit-maps found the same on east-of-the-reservoir, where the water is now drawn on the page itself."
-    proposed: "Plan the lake's water on fox-hill and hagaru-ri as on east-of-the-reservoir, and correct the three lines."
+- file: .plan/040-roads-cut-behind and .plan/050-down-to-the-sea, pages.yaml and text.yaml
+  wrong: fox-hill tells Davis's march and the relief of 2 December, and breakout-from-yudam-ni goes back to 1 December and
+    tells them again.
+  source: 'agents/text.md, ''No page goes back''; claims 040.10, 050.5 and 050.6. The reader of read-story reported it first:
+    met a second time.'
+  proposed: fox-hill ends with the third night, and the relief is told on breakout-from-yudam-ni.
 unresolved:
-  - "The first crossing of the Yalu, 19 October or 13 to 14 October: across-the-yalu-by-night."
-  - "The end and the dead of the march under the Tiger: the-march-under-the-tiger."
-  - "The end of the 8th Cavalry's battle and its losses: unsan-the-end-of-the-battalion."
-  - "The entry and the strength of the 9th Army Group, and why the Chinese stopped in November: the-hidden-army."
-  - "The summit of Hill 1282: yudam-ni-night-on-the-ridges."
-  - "The size of the force east of the reservoir and how many came back: east-of-the-reservoir, the-road-back-to-hagaru-ri."
-  - "The day of the Middlesex attack and the hour of Keiser's order: kunu-ri-the-ridges."
-  - "The losses of the US 2nd Division: kunu-ri-the-pass."
-  - "The refugees of Chinnampo: pyongyang-given-up. Those of Hungnam, and the most on one ship: the-last-ships."
-  - "The Chinese losses at the reservoir and in the whole campaign, and the vehicles from Hungnam: the-line-at-hungnam."
-build: "Built without --strict, as the dispatch says. The check prints ok. Beside the 62 images that wait, one warning: the-chongchon-valley, chongchon-the-first-night and chongchon-pressed-from-two-sides need 259 to 260 KB before their text works, over the budget of 250 KB; the heaviest file is the chunk of 191 KB. The two phase pages carry whole rivers as water, most of it outside their frames."
+- 'The first crossing of the Yalu, 19 October or 13 to 14 October: across-the-yalu-by-night.'
+- 'The end and the dead of the march under the Tiger: the-march-under-the-tiger.'
+- 'The end of the 8th Cavalry''s battle and its losses: unsan-the-end-of-the-battalion.'
+- 'The entry and the strength of the 9th Army Group, and why the Chinese stopped in November: the-hidden-army.'
+- 'The summit of Hill 1282: yudam-ni-night-on-the-ridges.'
+- 'The size of the force east of the reservoir and how many came back: east-of-the-reservoir, the-road-back-to-hagaru-ri.'
+- 'The day of the Middlesex attack and the hour of Keiser''s order: kunu-ri-the-ridges.'
+- 'The losses of the US 2nd Division: kunu-ri-the-pass.'
+- 'The refugees of Chinnampo: pyongyang-given-up. Those of Hungnam, and the most on one ship: the-last-ships.'
+- 'The Chinese losses at the reservoir and in the whole campaign, and the vehicles from Hungnam: the-line-at-hungnam.'
+build: 'Built without --strict, as the dispatch says. The check prints ok. 62 images wait, and the build gives no other
+  warning: no page is over the budget of 250 KB.'
 process:
-  - "I saved the-line-at-hungnam at 353 words, over the hard limit of 350, and the launcher started section-writer-050 on it while I was still at work. It trimmed four sentences. My round names its trims as its own."
-  - "I first changed the unsan-1950 card and its note, then saw that the card of a battle with phase pages is the plan's. Both edits are undone, and git shows no change of mine in either."
-  - "My zone fix is typed 'fact', so the zones wait for a new pass of audit-zones-c8266302. Until it passes, the five draw-maps tasks are BLOCKED with 'the zones have no passed audit', and audit-story with them, although its round is written."
+- 'A card of a battle with phase pages is changed in the plan, and its note stands in the text of its lead page. No producer
+  was asked to follow: the card gained the 117th Division and the note did not. When a ruling changes a card''s figure,
+  the note should be named in it.'
+- The cut of the rivers in chongchon-1950.mjs was checked by the page's weight and not by a phone capture, and the battle
+  audit passed it. Drawn water is cut by what a screen shows, never by the bbox.
 unclear:
-  - "audit_story.md lists the cards among what is read and not whose they are: a card alone belongs to the texts, and the card of a battle with phase pages to the plan (story/texts.py, story/battles.py)."
+- 'audit_story.md lists the cards among what is read and not whose they are: a card alone belongs to the texts, and the
+  card of a battle with phase pages to the plan (story/texts.py, story/battles.py).'
+left:
+- "After this round was written, another agent changed the-hidden-army and to-end-the-war in texts 020. This round did not read those two sentences, and its `after` for texts 020 does not cover them: a third round reads them."

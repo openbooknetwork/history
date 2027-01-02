@@ -1,4 +1,4 @@
-On 18 December 1951, while the hunt for the guerrillas goes on in the south, the two sides at
+On 18 December 1951, while the hunt for guerrillas goes on far behind the front, the two sides at
 [Panmunjom](@panmunjom-january-1952) exchange their lists of prisoners. The UN Command names 132,474. It also holds about 37,000 people whom it now counts as interned civilians. The Communist side
 names 11,559: 7,142 South Korean soldiers and 4,417 from the other UN forces. The short list shocks the UN Command. The
 Communist side has earlier claimed over 65,000 prisoners, and South Korea alone is missing over 88,000 men.

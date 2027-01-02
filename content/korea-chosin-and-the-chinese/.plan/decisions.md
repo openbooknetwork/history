@@ -91,3 +91,4 @@
   three pages over the budget of 250 KB, and the build without `--strict` may warn of waiting images alone.
 - left to the user: `fox-hill` and `breakout-from-yudam-ni` both tell Davis's march and the relief of 2 December, since
   the brief gives it to both. Proposed by the reader and the story auditor: `fox-hill` ends with the third night.
+- session pre-plan-20270102T012136-9f9f5197: ended. The editor passed the corrected page list, and no file changed.

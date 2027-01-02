@@ -1,0 +1,83 @@
+- id: the-mines-of-wonsan
+  title: "The Mines of Wonsan"
+  date: "10 October 1950"
+  when: "1950-10-10"
+  tells: "After the landing at Inchon in September the front moves north, and a second landing is planned at Wonsan, on the east coast. The sea there is full of mines. Between 26 September and 2 October mines struck five American and South Korean ships off the coasts of Korea, and the minesweeper Magpie sank. On 8 October two American jets that had lost their way fired on an airfield in the Soviet Union. The few minesweepers now start on the way into Wonsan. The phase pages tell the sweep."
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.13", "030.14", "030.15", "030.16"]
+  markers: [wonsan-october, kalma-october, yo-do-october, ung-do-october, sin-do-october, hwangto-do-october]
+  battles: [{ id: wonsan-mines-1950, phases: true }]
+- id: wonsan-the-direct-way
+  title: "Wonsan: The Direct Way"
+  date: "10 – 11 October 1950"
+  when: "1950-10-10"
+  until: "1950-10-11"
+  tells: "The sweepers cut a channel on the direct way in, towards the south of Yo-do, with a helicopter searching ahead. Late in the day it sees one line of mines after another, five in all, straight ahead. Captain Spofford gives this way up. On 11 October the sweepers start again on the longer way, north of Yo-do, and by sunset they are about four miles from the islands. The South Korean army takes the town itself from the land."
+  phase_of: wonsan-mines-1950
+  markers: [wonsan-1010, yo-do-1010, ung-do-1010]
+  battles: []
+- id: wonsan-pirate-and-pledge
+  title: "Wonsan: Pirate and Pledge"
+  date: "12 October 1950"
+  when: "1950-10-12"
+  tells: "Pirate, Pledge and Incredible lead the way in between Yo-do and Ung-do and cut one mine after another. Pirate strikes a mine and sinks in about four minutes. Pledge stops to save her crew. North Korean guns open fire on the ships and on the men in the water, from Sin-do in most accounts. Pledge turns back for the swept water, strikes a mine too, and sinks. 13 men are missing or dead. Incredible loses her engines and is towed away."
+  phase_of: wonsan-mines-1950
+  markers: [yo-do-1012, ung-do-1012, sin-do-1012]
+  battles: []
+- id: wonsan-the-last-miles
+  title: "Wonsan: The Last Miles"
+  date: "13 – 25 October 1950"
+  when: "1950-10-13"
+  until: "1950-10-25"
+  tells: "Small wooden sweepers clear the last miles to the beaches of the Kalma peninsula, with South Korean and Japanese ones. A Japanese sweeper strikes a mine south of Yo-do and sinks, and her cook is killed. On 18 October the South Korean sweeper YMS-516 is blown apart by a magnetic mine, in a lane thought to be clear: such a mine can let as many as 12 ships pass before it goes off. The same water has to be swept again and again, while the invasion fleet steams up and down at sea. On 25 October the harbour is open. Most of the mines still lie beside the channel."
+  phase_of: wonsan-mines-1950
+  markers: [wonsan-1013, yo-do-1013, ung-do-1013, sin-do-1013, kalma-1013]
+  battles: []
+- id: kanggye-burns
+  title: "Fire Bombs on Kanggye"
+  date: "5 November 1950"
+  when: "1950-11-05"
+  tells: "China's troops have entered the war, and on 1 November MiG-15s, the Soviet jet fighters, attacked American aircraft near the Yalu with Soviet pilots. On 5 November MacArthur orders two weeks of the greatest air effort: the Korean end of the bridges on the Yalu and every factory, city and village between the border and the front are to be destroyed. The same day B-29s burn the centre of Kanggye with 170 tons of fire bombs."
+  rests_on: ["030.43", "030.44", "030.45", "030.46", "030.47", "030.48", "030.49", "030.50", "030.51", "030.52", "030.53"]
+  markers: [kanggye, sinuiju-november]
+  battles: []
+- id: jets-fight-jets
+  title: "Jets Fight Jets"
+  date: "8 November 1950"
+  when: "1950-11-08"
+  tells: "Before the bombers come to Sinuiju, American fighters attack the guns around the town. MiG-15s come up from Antung, across the Yalu, and meet the F-80 jets that cover the attack from above. Lieutenant Russell Brown claims a MiG, which the US Air Force counts as the first victory of one jet over another."
+  rests_on: ["030.54", "030.55", "030.56", "030.57", "030.58", "030.59"]
+  markers: [sinuiju-november, antung-november]
+  battles: [{ id: first-jet-battle-1950, phases: false }]
+- id: sinuiju-burns
+  title: "The Burning of Sinuiju"
+  date: "8 November 1950"
+  when: "1950-11-08"
+  tells: "Shortly before noon seventy B-29s drop fire bombs on Sinuiju, a provincial capital of over 60,000 people, and burn out 60 percent of its built-up area. Nine more bomb the two bridges over the Yalu to Antung. The bridges are damaged and still stand."
+  rests_on: ["030.44", "030.48", "030.50", "030.54", "030.60", "030.61", "030.62", "030.63", "030.64", "030.65", "030.66", "030.67", "030.68", "030.69", "030.70"]
+  markers: [sinuiju-november, antung-november, sinuiju-bridges-november]
+  battles: []
+- id: the-yalu-bridges
+  title: "The Bridges over the Yalu"
+  date: "9 – 21 November 1950"
+  when: "1950-11-09"
+  until: "1950-11-21"
+  tells: "Aircraft from three carriers attack the bridges over the Yalu until 21 November. The road bridge at Sinuiju and two bridges at Hyesanjin fall, and the railway bridge at Sinuiju stands. On the west coast Chinnampo is swept of mines and open to all shipping by 17 November."
+  rests_on: ["030.44", "030.48", "030.67", "030.68", "030.69", "030.71", "030.72", "030.73", "030.74", "030.75", "030.76", "030.77", "030.78", "030.79", "030.80", "030.81", "030.82"]
+  markers: [sinuiju-november, antung-november, hyesanjin, chinnampo]
+  battles: []
+- id: the-soviet-fighter-corps
+  title: "The Soviet Fighter Corps"
+  date: "27 November 1950"
+  when: "1950-11-27"
+  tells: "Three Soviet fighter divisions in northeast China are joined into the 64th Fighter Aviation Corps. It covers the bridges on the Yalu, the power plants and the supply lines of the Chinese troops, who are driving the United Nations armies back. The day is in doubt: 27 November stands in one account, and the report of the corps commander says only the end of November."
+  rests_on: ["030.45", "030.46", "030.83", "030.84", "030.85", "030.86", "030.87", "030.88", "030.89", "030.90"]
+  markers: [mukden, anshan, antung-november, sinuiju-november, suiho-november]
+  battles: []
+- id: the-first-sabres
+  title: "The First Sabres"
+  date: "17 December 1950"
+  when: "1950-12-17"
+  tells: "The Americans bring their newest fighter, the F-86 Sabre, which can meet the MiG-15. Flying from Gimpo, a flight of them surprises four MiG-15s near the Yalu, and Lieutenant Colonel Bruce Hinton shoots one down. The other three get away."
+  rests_on: ["030.91", "030.92", "030.93", "030.94", "030.95", "030.96", "030.97"]
+  markers: [gimpo-december, sinuiju-november]
+  battles: [{ id: first-sabre-battle-1950, phases: false }]

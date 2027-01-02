@@ -1,0 +1,166 @@
+# battles.yaml of section 060: the battle agents and the fact checker read it.
+- id: taehwa-do-1951
+  page: the-fall-of-taehwa-do
+  phases: false
+  name: The Fall of Taehwa-do
+  date: "30 November – 1 December 1951"
+  site: Taehwa-do
+  sides:
+    - name: China
+      family: china
+      commanders: []
+      strength: "Futrell: 12 Tu-2 bombers; Chinese account: 9 Tu-2 bombers"
+      strength_claims: ["060.11"]
+      casualties: "Futrell: 8 Tu-2 bombers, 3 propeller fighters and a MiG-15 shot down; Chinese account: 3 bombers shot down and 5 damaged"
+      casualties_claims: ["060.12", "060.13"]
+      casualties_cover: ["Chinese 8th Air Division and its escort"]
+      casualties_missing:
+        Chinese 50th Army: "No source read gives the losses of the troops that landed (060.20)."
+    - name: United Nations side
+      family: south-korea
+      commanders: []
+      forces:
+        - name: Korean guerrillas
+          family: south-korea
+          commanders: [Leo Adams-Acton]
+          strength: "Field: some 1,200 guerrillas and inhabitants; Canadian official history: some 750 guerrillas early in November"
+          strength_claims: ["060.19"]
+          casualties: "Field: about a quarter of the guerrillas and inhabitants got out; Chinese account: 249 put out of action"
+          casualties_claims: ["060.19", "060.20"]
+          casualties_missing:
+            Taehwa-do guerrillas: "Field counts guerrillas and inhabitants together and says only how many got out. The Chinese claim is for all of the other side, without a split."
+        - name: American Sabres
+          family: usa
+          commanders: [Benjamin Preston]
+          strength: "Futrell: 31 Sabres"
+          strength_claims: ["060.10"]
+          casualties: "Chinese account: 3 aircraft shot down and 5 damaged, by its own claim"
+          casualties_claims: ["060.14"]
+          casualties_cover: [4th Fighter-Interceptor Wing]
+        - name: British destroyers
+          family: britain
+          commanders: []
+          strength: "US Army special operations history: the destroyers Cossack and Cockade"
+          strength_claims: ["060.17"]
+          casualties: "Navy chronology: 1 man killed on Cockade"
+          casualties_claims: ["060.21"]
+          casualties_cover: [Cockade]
+          casualties_missing:
+            Cossack: "No file read gives a loss on her, and none says that she had none."
+  outcome: "Chinese troops take the island"
+- id: sunchon-meteors-1951
+  page: the-meteors-over-sunchon
+  phases: false
+  name: The Meteors over Sunchon
+  date: "1 December 1951"
+  site: Sunchon
+  sides:
+    - name: Soviet fighters
+      family: soviet
+      commanders: []
+      strength: "Australian War Memorial: some 50 MiG-15s; Futrell: more than 40; accounts from Soviet records: at least 20"
+      strength_claims: ["060.27"]
+      casualties: "Australian War Memorial: at least 1 MiG-15 shot down; Futrell: 2; Soviet records: none"
+      casualties_claims: ["060.29"]
+      casualties_cover: [176th Guards Fighter Aviation Regiment]
+    - name: Australian 77 Squadron
+      family: britain
+      commanders: [Gordon Steege]
+      strength: "Australian War Memorial: 14 Meteors"
+      strength_claims: ["060.25"]
+      casualties: "Australian War Memorial: 3 Meteors shot down"
+      casualties_claims: ["060.28"]
+      casualties_cover: [77 Squadron]
+  outcome: "Soviet victory"
+- id: davis-killed-1952
+  page: the-death-of-george-davis
+  phases: false
+  name: The Death of George Davis
+  date: "10 February 1952"
+  site: Pakchon
+  sides:
+    - name: American Sabres
+      family: usa
+      commanders: [George Davis]
+      strength: "Futrell: 18 Sabres"
+      strength_claims: ["060.38"]
+      casualties: "Y'Blood: 1 Sabre, with George Davis killed; Chinese account: 17 aircraft shot down and 9 damaged"
+      casualties_claims: ["060.40", "060.46"]
+      casualties_cover: [4th Fighter-Interceptor Wing]
+    - name: Chinese air force
+      family: china
+      commanders: [Fang Ziyi]
+      strength: "Chinese account: 36 MiG-15s"
+      strength_claims: ["060.42"]
+      casualties: "Futrell: 2 MiG-15s shot down by George Davis"
+      casualties_claims: ["060.39"]
+      casualties_missing:
+        Chinese 4th Air Division: "The figure holds only the two MiGs that Davis is credited with. .wikipedia/朝鲜战争空战.wiki says that the Chinese side gave its own loss that day as three aircraft, and .wikipedia/Zhang_Jihui.wiki that Zhang Jihui lost his aircraft and his wingman was killed. No claim holds the three aircraft or the dead wingman. Claim 060.43 has only that Zhang was hit and came down by parachute."
+  outcome: "George Davis is shot down and killed"
+- id: yang-do-1952
+  page: the-raid-on-yang-do
+  phases: false
+  name: The Raid on Yang-do
+  date: "20 February 1952"
+  site: Yang-do
+  sides:
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      strength: "Field: some 250 men in sampans"
+      strength_claims: ["060.49"]
+      casualties: "Navy chronology: 79 dead and 14 prisoners on the islands; Field: 10 sampans sunk"
+      casualties_claims: ["060.53", "060.54"]
+      casualties_missing:
+        North Korean raiding force: "The counts hold the men on the islands. No file read counts the men lost in the sampans."
+    - name: United Nations side
+      family: south-korea
+      commanders: []
+      forces:
+        - name: South Korean marines
+          family: south-korea
+          commanders: [Joseph Bartos]
+          strength: "Cagle and Manson: the 83rd Company"
+          strength_claims: ["060.50"]
+          casualties: "Navy chronology: 8 killed, 3 missing and 20 wounded"
+          casualties_claims: ["060.55"]
+          casualties_cover: [Yang-do garrison]
+        - name: American ships
+          family: usa
+          commanders: []
+          strength: "Field: the ships Endicott and Shelton"
+          strength_claims: ["060.52"]
+          casualties_missing:
+            Endicott: "No file read gives a loss on her."
+            Shelton: "The 12 wounded of the US Navy chronology fell on 22 February, two days later (060.56). No file read gives a loss on 20 February."
+        - name: New Zealand
+          family: britain
+          commanders: []
+          strength: "Field: the frigate Taupo"
+          strength_claims: ["060.52"]
+          casualties_missing:
+            Taupo: "The New Zealand navy museum has her engine room holed by a near miss and gives no loss of men (060.56)."
+  outcome: "The garrison and the ships beat off the raid"
+- id: kwaksan-1952
+  page: night-fighters-over-kwaksan
+  phases: false
+  name: Night Fighters over Kwaksan
+  date: "10 June 1952"
+  site: Kwaksan
+  sides:
+    - name: American B-29s
+      family: usa
+      commanders: []
+      strength: "Futrell: 4 B-29s; Air Force chronology: 8; history of Bomber Command: 11"
+      strength_claims: ["060.64"]
+      casualties: "Futrell: 2 B-29s lost and a third badly damaged"
+      casualties_claims: ["060.65"]
+      casualties_cover: [19th Group]
+    - name: MiGs and searchlights
+      family: soviet
+      commanders: []
+      strength: "Futrell: some 12 jet fighters; an account from the Soviet side: 4 MiG-15s"
+      strength_claims: ["060.66"]
+      casualties_missing:
+        Night fighters: "No file read gives a loss among them, and none says that they had none."
+  outcome: "Two B-29s are lost to the night fighters"

@@ -1,0 +1,93 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it.
+- id: chinese-air-force-1951
+  page: china-enters-the-air-war
+  phases: false
+  name: "The Chinese air force enters the war"
+  date: "21 January 1951"
+  site: "the Chongchon"
+  sides:
+    - name: China
+      family: china
+      commanders: [Fang Ziyi, Li Han]
+      strength: "Six MiG-15s (People's Political Consultative Daily); 16 MiGs (Futrell, Y'Blood)"
+      strength_claims: ["040.12"]
+      casualties: "One MiG shot down by the American account (Futrell, Y'Blood); the Chinese account names no loss (People's Political Consultative Daily)"
+      casualties_claims: ["040.13"]
+      casualties_cover: [4th Air Division]
+    - name: United States
+      family: usa
+      commanders: [William Bertram]
+      strength: "Two flights of F-84s (Futrell, Y'Blood); about 20 F-84s (People's Political Consultative Daily)"
+      strength_claims: ["040.12"]
+      casualties: "One F-84 shot down (Futrell, Y'Blood, People's Political Consultative Daily)"
+      casualties_claims: ["040.13"]
+      casualties_cover: [27th Fighter-Escort Wing]
+  outcome: "Each side claims a victory"
+- id: wonsan-siege-opens-1951
+  page: the-siege-of-wonsan-opens
+  phases: false
+  name: "The siege of Wonsan opens"
+  date: "16 – 24 February 1951"
+  site: "Wonsan harbour"
+  sides:
+    - name: United Nations
+      family: usa
+      commanders: []
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Allan Smith]
+          strength: "Two destroyers on 16 February, with a cruiser offshore (Cagle and Manson)"
+          strength_claims: ["040.36"]
+          casualties: "Two men wounded in Ozbourn (Cagle and Manson)"
+          casualties_claims: ["040.38"]
+          casualties_cover: [Ozbourn]
+          casualties_missing:
+            Other American ships and aircraft: "No file read gives a loss of theirs in these days, and none says that there was none. The figure holds the one ship that was hit."
+        - name: South Korea
+          family: south-korea
+          commanders: []
+          strength: "210 marines (Cagle and Manson) or 110 (Field, Boose)"
+          strength_claims: ["040.41"]
+          casualties_missing:
+            South Korean marines: "Cagle and Manson have the landing on Sin-do unopposed, and no file read gives a count of losses."
+        - name: Britain
+          family: britain
+          commanders: []
+          strength: "The cruiser Belfast, on 19 February (Field, Boose)"
+          strength_claims: ["040.39"]
+          casualties_missing:
+            Belfast: "No file read gives a loss of hers in these days."
+    - name: North Korea
+      family: north-korea
+      commanders: []
+      casualties_missing:
+        North Korean garrison and batteries of Wonsan: "No file read gives any North Korean loss of these days."
+  outcome: "The siege begins; South Korean marines take Sin-do without a fight"
+- id: sinuiju-bridge-1951
+  page: bombers-over-the-sinuiju-bridge
+  phases: false
+  name: "The bombers over the Sinuiju bridge"
+  date: "12 April 1951"
+  site: "the Yalu at Sinuiju"
+  sides:
+    - name: United States
+      family: usa
+      commanders: [James Briggs]
+      strength: "39 B-29s over the target (Futrell, Steadfast and Courageous) or 46 (US Air Force chronology), with 54 F-84s (Y'Blood) and F-86s above them (Futrell)"
+      strength_claims: ["040.62", "040.63"]
+      casualties: "Three B-29s lost (Futrell, US Air Force chronology) and seven damaged (US Air Force chronology); from six B-29s destroyed (Krylov and Tepsurkaev) to twelve (Kramarenko) by Soviet and Russian counts"
+      casualties_claims: ["040.67"]
+      casualties_cover: [19th Group, 98th Group, 307th Group]
+      casualties_missing:
+        27th Fighter-Escort Wing: "No American file read gives a loss of its F-84s. The Soviet pilot Kramarenko claims four, and the card's figure is of the B-29s alone."
+        4th Fighter-Interceptor Wing: "No file read gives a loss of its Sabres in this fight."
+    - name: Soviet Union
+      family: soviet
+      commanders: [Ivan Kozhedub]
+      strength: "About 40 MiG-15s (Russian Wikipedia); from about 50 MiGs (Y'Blood) to between 100 and 125 (US Air Force chronology)"
+      strength_claims: ["040.66"]
+      casualties: "None lost (Kramarenko); four MiGs claimed by American Sabre pilots (Futrell) and ten by B-29 gunners, seven of them later credited (Y'Blood)"
+      casualties_claims: ["040.69"]
+      casualties_cover: [324th Fighter Aviation Division]
+  outcome: "Three B-29s are lost by the American count, and the bridge still stands"

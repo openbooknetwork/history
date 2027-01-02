@@ -1,0 +1,236 @@
+# The plan of the sweep of Wonsan. Field is History of United States Naval Operations: Korea, chapter 8; Cagle and
+# Manson is The Sea War in Korea, chapter 4, in the same file; McElroy is The Mining of Wonsan Harbor; Menarchik is
+# North Korean Protective Mine Warfare; Porter is the article on the Japanese sweepers; the H-Gram is H-Gram 055-1.
+# Each point in square brackets is a reconstruction, [longitude, latitude]: no file read gives coordinates.
+id: wonsan-mines-1950
+name: "The mines of Wonsan"
+date: "10 – 25 October 1950"
+sources:
+  - file: ".references/archive.org-load-TheSeaServicesInTheKoreanWar1950-1953-TheSeaServicesInTheKoreanWar1950-1953-djvu.txt.txt"
+    gives: "Field, chapter 8, and Cagle and Manson, chapter 4: the two ways in, the lines of mines, the order of the ships on 12 October, the guns on Sin-do, the loss of the sweepers, and the sweep to the beaches"
+    claims: ["030.9", "030.11", "030.13", "030.15", "030.17", "030.18", "030.19", "030.20", "030.22", "030.23", "030.24", "030.25", "030.27", "030.28", "030.31", "030.36", "030.41"]
+  - file: ".references/web.archive.org-ory.navy.mil-about-us-leadership-director-directors-corner-h-grams-h-gram-055-h-055-1.txt"
+    gives: "The H-Gram: the sweeping force, the channel of each day, the ships that led and marked it, the fight of 12 October, the loss of the Japanese and the South Korean sweeper, and the sick on Marine Phoenix"
+    claims: ["030.7", "030.8", "030.11", "030.17", "030.18", "030.19", "030.20", "030.21", "030.22", "030.24", "030.25", "030.26", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.36", "030.37", "030.38", "030.39", "030.40"]
+  - file: ".references/web.archive.org-l-research-histories-ship-histories-danfs-p-pirate-ii-pirate-am-275-ii-report-of-loss.txt"
+    gives: "The report of Pirate's captain: the formation, the course west, the first line of mines, the sinking, and the two islands he names for the guns"
+    claims: ["030.21", "030.22", "030.23", "030.24", "030.29"]
+  - file: ".references/archive.org-download-DTIC-ADA529052-DTIC-ADA529052-djvu.txt.txt"
+    gives: "McElroy: the length of the way in, the work of each day, and the fight between Yo-do and Ung-do"
+    claims: ["030.17", "030.19", "030.21", "030.22", "030.25", "030.28", "030.30", "030.31", "030.32", "030.38", "030.41"]
+  - file: ".references/archive.org-download-DTIC-ADA539219-DTIC-ADA539219-djvu.txt.txt"
+    gives: "Menarchik: the course of both channels, the lines of mines as charted, and where Soku-semu lies"
+    claims: ["030.9", "030.24", "030.41"]
+  - file: ".references/apjjf.org-wp-content-uploads-2023-10-article-630.txt"
+    gives: "Porter: the Japanese sweepers and the loss of one, and the guns that fire on until 13 October"
+    claims: ["030.9", "030.26", "030.27", "030.28", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37"]
+  - file: ".references/gutenberg.org-cache-epub-65009-pg65009.txt.txt"
+    gives: "The Marine Corps history: the force, the five lines of mines, the magnetic mines, and the fleet that waits"
+    claims: ["030.7", "030.8", "030.9", "030.18", "030.20", "030.27", "030.28", "030.32", "030.36", "030.38", "030.39"]
+  - file: ".references/archive.org-download-DTIC-ADA507443-DTIC-ADA507443-djvu.txt.txt"
+    gives: "The US Army's study of landings: the town secured, and the channel declared clear on 25 October"
+    claims: ["030.15", "030.39", "030.40"]
+  - file: ".wikipedia/UN_offensive_into_North_Korea.wiki"
+    gives: "the islands and peninsulas that pass to the South Korean I Corps on 17 October"
+    claims: ["030.15", "030.16"]
+ground:
+  field: >-
+    The sea off Wonsan, from the 100-fathom line in the east to the landing beaches on the Kalma peninsula in the west.
+    Yo-do lies in the middle of the approach, about six miles out from the beaches, with the smaller Ung-do to its north
+    (030.11). The direct way in passes south of Yo-do, the longer one between Yo-do and Ung-do (030.11, 030.13). Sin-do
+    is almost dead ahead for ships that come in by the longer way, 4,000 yards from the tip of the Kalma peninsula
+    (030.11). Hwangto-do is in the south of the harbour (030.12), and no ship goes by it.
+
+    Points of the places, from the section's map.yaml and the story's rough zones: Wonsan [127.443, 39.153], the tip of
+    the Kalma peninsula [127.490, 39.194], Yo-do [127.630, 39.235], Ung-do [127.630, 39.285], Sin-do [127.535, 39.212],
+    Hwangto-do [127.555, 39.170]. The beaches are on the seaward side of the peninsula, about [127.510, 39.170].
+
+    The direct channel of 10 October, a reconstruction. Ten miles were swept, from the 100-fathom line to the 30-fathom
+    line (030.17), and McElroy has 28 miles from the 100-fathom line to the beaches. So the swept part ends far out at
+    sea, well east of Yo-do. Menarchik has it run west-southwest. Draw it from about [128.07, 39.30] to
+    [127.86, 39.25], and the way that was planned from there on, dashed, to [127.63, 39.20] and the beaches. The five
+    lines of mines lie across that way just past its end, from about [127.84, 39.25] to [127.76, 39.23]. No source gives
+    the distance between them.
+
+    The northern channel, a reconstruction: due west (Menarchik) from about [128.07, 39.31]. By sunset on 11 October it
+    ends about four miles from Yo-do and Ung-do (030.19), at about [127.72, 39.275]. On 12 October it goes on a little
+    south of west between the two islands. The first line of mines runs from Yo-do to Ung-do (030.22). Pirate cut it at
+    11.54 and was mined at 12.09 by her captain's report, at 8 knots or less: so she sank some two to three kilometres
+    west of that line, at about [127.603, 39.257]. The card stands there.
+
+    The last miles, a reconstruction: from there the channel turns south, passes east and south of Sin-do (Menarchik)
+    and ends at the beaches.
+
+    The ground file battles/wonsan-mines-1950-ground.geojson holds no water of the field. The tool finds four small
+    rivers of today that run into the bay, by OpenStreetMap, the Namdaecheon and the Galmacheon south of the Kalma
+    peninsula among them. No claim names them and no move rests on them: they may be left out. The tool finds none of the islands, and the
+    coast the map draws has the Kalma peninsula and the Hodo peninsula and no island. The islands are drawn as in the
+    story's rough zones.
+  facing: >-
+    The sweepers work from east to west: towards the beaches on 10 October, and west between Yo-do and Ung-do on 12
+    October (030.21). The guns on Sin-do face east, out to sea, a reconstruction from the place of the ships they hit.
+  front: >-
+    A channel 3,000 yards wide on 10 October (030.17). Between Yo-do and Ung-do on 12 October: unknown.
+  water: true
+  basis: reconstruction
+# The families are those of the card's forces. The Americans from the head of the formation of 12 October to its rear,
+# then the small wooden sweepers, the aircraft and the fleet. Redhead and Kite are two of the seven small wooden
+# sweepers: where they have a block of their own, `wooden-sweepers` is the others.
+sides:
+  - name: "United States"
+    family: usa
+    units:
+      - { id: pirate, type: "steel minesweeper", strength: "one ship with a crew of 77", claim: "030.29", formation: "Pirate" }
+      - { id: pledge, type: "steel minesweeper", strength: "one ship", claim: "030.8", formation: "Pledge" }
+      - { id: incredible, type: "steel minesweeper", strength: "one ship", claim: "030.8", formation: "other American sweepers" }
+      - { id: redhead, type: "small wooden minesweeper, marking the channel", strength: "one ship", claim: "030.21", formation: "other American sweepers" }
+      - { id: kite, type: "small wooden minesweeper, marking the channel", strength: "one ship", claim: "030.21", formation: "other American sweepers" }
+      - { id: endicott, type: "destroyer-minesweeper, for fire support", strength: "one ship", claim: "030.21", formation: "other American sweepers" }
+      - { id: wooden-sweepers, type: "small wooden minesweepers", commander: "D'Arcy Shouldice", strength: "seven ships in all; four do most of the work from 13 October", claim: "030.31", formation: "other American sweepers" }
+      - { id: helicopter, type: helicopter, strength: "one, searching ahead of the ships", claim: "030.18", formation: "cruiser helicopter" }
+      - { id: carrier-aircraft, type: "aircraft of the carriers Philippine Sea and Leyte", strength: "39 (Field, Marine Corps history) or 47 (H-Gram) against the mines on 12 October", claim: "030.20", formation: "carrier aircraft" }
+      - { id: invasion-fleet, type: "transports and landing ships, with the 1st Marine Division", strength: "about 250 ships", claim: "030.39", formation: "invasion fleet" }
+  - name: "South Korea"
+    family: south-korea
+    units:
+      - { id: rok-i-corps, type: infantry, strength: "two divisions, the 3rd and the Capital; their men are not counted", claim: "030.15", formation: "South Korean I Corps" }
+      - { id: yms-516, type: minesweeper, strength: "one ship", claim: "030.36", formation: "YMS-516" }
+      - { id: rok-sweepers, type: minesweepers, strength: "the other two of three", claim: "030.8", formation: "other South Korean sweepers" }
+  - name: "Japan"
+    family: japan
+    units:
+      - { id: ms-14, type: "minesweeper with a civilian crew", strength: "one ship", claim: "030.32", formation: "MS-14" }
+      - { id: japanese-sweepers, type: "minesweepers with civilian crews", strength: "eight in all (H-Gram) or nine (Marine Corps history), with MS-14", claim: "030.8", formation: "other Japanese sweepers" }
+  - name: "North Korea"            # from the open sea to the beaches
+    family: north-korea
+    units:
+      - { id: direct-way-mines, type: "moored mines, five lines", strength: "five lines; the mines in them are not counted", claim: "030.18", formation: unknown }
+      - { id: island-line-mines, type: "moored mines, a line from Yo-do to Ung-do", strength: "one line, a mine every 50 yards; 13 were cut", claim: "030.22", formation: unknown }
+      - { id: inner-mines, type: "moored mines, more lines past the islands", strength: "three lines, by the helicopter", claim: "030.22", formation: unknown }
+      - { id: sin-do-guns, type: "shore guns", strength: unknown, claim: "030.24", formation: "North Korean gun crews on the islands" }
+      - { id: magnetic-mines, type: "magnetic mines on the sea floor", strength: unknown, claim: "030.38", formation: unknown }
+phases:
+  - page: wonsan-the-direct-way
+    title: "Wonsan: The Direct Way"
+    opens: >-
+      Dawn on 10 October. The sweepers are at the seaward end of the direct way, far out to the east of Yo-do. Two
+      accounts have Pledge in front with Incredible and small wooden sweepers behind her, and one of them has Pirate
+      arriving only that afternoon; Field has all three steel sweepers in the lead. The plan follows the two. The
+      helicopter searches ahead. Five lines of mines, not yet seen, lie across the way. South Korean troops stand before the town on the
+      land side. The islands are northern.
+    moves:
+      - { unit: pledge, does: "sweeps west on the direct way, at the head of the others", basis: sourced, claim: "030.17" }
+      - { unit: incredible, does: "follows Pledge", basis: sourced, claim: "030.17" }
+      - { unit: wooden-sweepers, does: "follow the steel sweepers; a channel 3,000 yards wide is swept behind them", basis: sourced, claim: "030.17" }
+      - { unit: rok-i-corps, does: "enters the town from the land on 10 October", basis: sourced, claim: "030.15" }
+      - { unit: helicopter, does: "sees one line of mines, then more, five in all, straight ahead late in the day", basis: sourced, claim: "030.18" }
+      - { unit: pledge, does: "turns back with the other sweepers: the direct way is given up", basis: sourced, claim: "030.18" }
+      - { unit: pirate, does: "leads the sweep of the longer way, north of Yo-do, on 11 October", basis: reconstruction, why: "030.19 has Pirate, Pledge and Incredible sweep that day and does not say which led. Pirate led the next day (030.21)." }
+      - { unit: pledge, does: "sweeps the longer way with her", basis: sourced, claim: "030.19" }
+      - { unit: incredible, does: "sweeps the longer way with them", basis: sourced, claim: "030.19" }
+      - { unit: redhead, does: "marks the channel behind them", basis: sourced, claim: "030.19" }
+      - { unit: kite, does: "marks the channel behind them", basis: sourced, claim: "030.19" }
+    decides: >-
+      The direct way is shut by mines and given up. By sunset on 11 October the longer way is swept to about four miles
+      from Yo-do and Ung-do. The town is in South Korean hands, and the islands are not.
+  # The stagger of 12 October: to port by the report of loss, Field and McElroy, to starboard by the H-Gram.
+  - page: wonsan-pirate-and-pledge
+    title: "Wonsan: Pirate and Pledge"
+    opens: >-
+      The morning of 12 October, in the swept channel east of Yo-do and Ung-do. Pirate leads, with Pledge and then
+      Incredible staggered behind her. Redhead and Kite follow to mark the channel, and Endicott comes last. The other
+      small wooden sweepers are farther back, a reconstruction: they come up when the guns fire. A line of mines runs
+      from Yo-do to Ung-do, with more lines past it. Guns are hidden on Sin-do, and nobody on the ships knows of them.
+      On which hand the three were staggered is disputed: to port by the report of Pirate's captain and two histories,
+      to starboard by a third. Draw Pledge and Incredible behind Pirate on her port side, the south.
+    moves:
+      - { unit: carrier-aircraft, does: "bomb the minefield past Yo-do early in the morning, with little or no effect", basis: sourced, claim: "030.20" }
+      - { unit: pirate, does: "leads the formation west between Yo-do and Ung-do, into unswept water at 11.12", basis: sourced, claim: "030.21" }
+      - { unit: pirate, does: "cuts six mines of the line between the islands", basis: sourced, claim: "030.22" }
+      - { unit: pledge, does: "cuts three more", basis: sourced, claim: "030.22" }
+      - { unit: incredible, does: "cuts four more", basis: sourced, claim: "030.22" }
+      - { unit: pirate, does: "keeps straight on, strikes a mine at 12.09 and sinks in about four minutes", basis: sourced, claim: "030.23" }
+      - { unit: pledge, does: "cuts her gear, stops and puts a boat in the water for the crew of Pirate", basis: sourced, claim: "030.25" }
+      - { unit: sin-do-guns, does: "open fire on the ships and on the men in the water", basis: sourced, claim: "030.24" }
+      - { unit: pledge, does: "fires back, turns left for the swept water and strikes a mine, at 12.20 in most accounts", basis: sourced, claim: "030.25" }
+      - { unit: incredible, does: "loses her engines and is towed away", basis: sourced, claim: "030.26" }
+      - { unit: endicott, does: "fires on the guns", basis: sourced, claim: "030.26" }
+      - { unit: wooden-sweepers, does: "fire on the guns", basis: sourced, claim: "030.26" }
+      - { unit: carrier-aircraft, does: "attack the guns and silence them; by Porter they fire on until 13 October", basis: sourced, claim: "030.26" }
+    decides: >-
+      Two of the three steel sweepers are sunk and the third is out of action. 13 men are missing or dead, or 12 by one
+      count. The way between the islands is found and still not clear. Most accounts place the guns on Sin-do. The
+      report of Pirate's captain names two other islands, Rei-to and Soku-semu: no gun is drawn there.
+  - page: wonsan-the-last-miles
+    title: "Wonsan: The Last Miles"
+    opens: >-
+      13 October. The steel sweepers are gone from the field. Four small wooden sweepers, Redhead and Kite among them,
+      are in the channel between Yo-do and Ung-do, and South Korean and Japanese sweepers join them. What is left of the
+      moored mines lies between the islands and the beaches, and magnetic mines lie on the sea floor off the beaches.
+      South Korean troops hold the town. The islands are northern until 17 October.
+    moves:
+      - { unit: wooden-sweepers, does: "clear the channel of moored mines by 14 October and begin to sweep for magnetic ones", basis: sourced, claim: "030.31" }
+      - { unit: wooden-sweepers, does: "turn south past Yo-do and sweep east and south of Sin-do towards the beaches", basis: reconstruction, why: "030.31 has them reach the beaches of the Kalma peninsula by 18 October and gives no course. Menarchik has the channel go south from a point north of Yo-do and then south of Sin-do." }
+      - { unit: japanese-sweepers, does: "sweep with them", basis: sourced, claim: "030.31" }
+      - { unit: ms-14, does: "strikes a mine just south of Yo-do and sinks; the sources give 17, 18 or 19 October", basis: sourced, claim: "030.32" }
+      - { unit: rok-i-corps, does: "gains control of the islands and peninsulas on the approaches on 17 October", basis: sourced, claim: "030.16" }
+      - { unit: rok-sweepers, does: "sweep with the others", basis: sourced, claim: "030.31" }
+      - { unit: yms-516, does: "is blown apart by a magnetic mine off the beaches, on 18 October by three accounts and on 19 October by two", basis: sourced, claim: "030.36" }
+      - { unit: invasion-fleet, does: "steams up and down off the coast from 19 to 25 October", basis: sourced, claim: "030.39" }
+      - { unit: wooden-sweepers, does: "sweep the same water again and again until the channel is clear", basis: reconstruction, why: "030.38 has the sweepers pass at least 13 times over the same water, and 030.40 has the channel clear on 25 October. Neither names the ships." }
+      - { unit: invasion-fleet, does: "goes in by the swept channel on 25 October", basis: sourced, claim: "030.40" }
+    decides: >-
+      On 25 October the channel is declared clear and the harbour is open. About 225 mines have been swept, and most of
+      the others still lie beside the channel. The landing is six days late and meets no enemy.
+card:
+  site: "The sea between Yo-do and Ung-do, off Wonsan"
+  sides:
+    - name: "United Nations side"
+      family: usa
+      commanders: []
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Arthur Struble", "Allan Smith", "Richard Spofford"]
+          strength: "Three steel sweepers, seven small wooden ones and two destroyer-minesweepers (H-Gram, Marine Corps history)"
+          strength_claims: ["030.8"]
+          casualties: "13 men missing or dead and 79 wounded on two sweepers (Field); 12 dead and 92 wounded by another count (Porter). Sick with dysentery on one transport: 700 of 2,000 troops, 84 of them in hospital (H-Gram), or a sick list of 750 (Marine Corps history)"
+          casualties_claims: ["030.27", "030.28", "030.39"]
+          casualties_cover: ["Pirate", "Pledge"]
+          casualties_missing:
+            "other American sweepers": "No file read counts men lost in them. The counts of 030.27 and 030.28 hold the two ships that sank alone. Porter has Redhead badly damaged on 12 October, and gives no count."
+            "Diachenko": "The fast transport and her divers joined the fight and the rescue on 12 October (H-Gram). No file read gives a loss among them."
+            "cruiser helicopter": "It came from Rochester (Field, H-Gram) or Worcester (Cagle and Manson). No file read gives a loss of it."
+            "carrier aircraft": "No file read gives a loss among them."
+            "invasion fleet": "It did not fight. The figure of 030.39 holds the sick of one transport alone, Marine Phoenix. No file read counts the sick of the whole fleet."
+        - name: "South Korea"
+          family: south-korea
+          commanders: []
+          strength: "Three sweepers (H-Gram, Marine Corps history), and I Corps on land"
+          strength_claims: ["030.8", "030.15"]
+          casualties: "4 killed and 13 missing on one sweeper (H-Gram, Porter)"
+          casualties_claims: ["030.37"]
+          casualties_cover: ["YMS-516"]
+          casualties_missing:
+            "other South Korean sweepers": "No file read gives a loss in them."
+            "South Korean I Corps": "Its 3rd and Capital Divisions took the town from the land. No file read gives their losses there."
+        - name: "Japan"
+          family: japan
+          commanders: []
+          strength: "Eight sweepers (H-Gram), or nine (Marine Corps history)"
+          strength_claims: ["030.8"]
+          casualties: "One man killed on one sweeper, and 18 (H-Gram) or 15 (Porter) wounded"
+          casualties_claims: ["030.33", "030.34"]
+          casualties_cover: ["MS-14"]
+          casualties_missing:
+            "other Japanese sweepers": "No file read gives a loss in them."
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "About 2,000 mines (Marine Corps history) to about 3,000 (Cagle and Manson), and guns on Sin-do"
+      strength_claims: ["030.9", "030.24"]
+      casualties_missing:
+        "North Korean gun crews on the islands": "No file read gives their losses."
+        "24th Mechanized Artillery Brigade": "It defended the town against the South Korean I Corps (Wikipedia, on the offensive into North Korea). No file read gives its losses there."
+        "945th Regiment": "It defended the town with the brigade (the same article). No file read gives its losses there."
+  outcome: "The harbour is opened on 25 October, with four sweepers lost and the landing six days late"

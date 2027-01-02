@@ -1,0 +1,34 @@
+lnglat: [129.55, 40.735]
+name: "The Raid on Yang-do"
+date: "20 February 1952"
+result: "The garrison and the ships beat off the raid"
+source: https://archive.org/download/TheSeaServicesInTheKoreanWar1950-1953/TheSeaServicesInTheKoreanWar1950-1953_djvu.txt
+default_language: en
+families:
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+images: [taupo-frigate]
+sides:
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "Some 250 men in sampans*"
+    casualties: "79 dead and 14 prisoners on the islands; 10 sampans sunk*"
+  - name: "United Nations side"
+    color: south-korea
+    forces:
+      - name: "South Korean marines"
+        color: south-korea
+        commanders: ["Joseph Bartos"]
+        strength: "The 83rd Company*"
+        casualties: "8 killed, 3 missing and 20 wounded*"
+      - name: "American ships"
+        color: usa
+        commanders: []
+        strength: "The ships Endicott and Shelton*"
+      - name: "New Zealand"
+        color: britain
+        commanders: []
+        strength: "The frigate Taupo*"

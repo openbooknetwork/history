@@ -1,0 +1,133 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+# The card of a battle is an icon of its page too: its place is the `lnglat` of its battle.yaml.
+the-ship-off-busan:
+  bbox: [128.3, 34.5, 130.2, 35.8]
+  zones: [south-korea-1950-06-25]
+  routes:
+    - id: baekdusan-1950-korea-strait
+      family: south-korea
+      stations: ["Jinhae", "off Bangeojin", "the Korea Strait off Busan"]
+      passage: "Seoul Shinmun, interview with Choi Yeong-seop, 2013: out of Jinhae at 15.00, three miles east of Bangeojin at about 21.10, then toward the smoke and after the ship. US Navy chronology, 25 June 1950: the sinking 18 miles off Busan"
+      basis: reconstruction
+      why: "The deck officer gives the harbour and the place off Bangeojin where the smoke was seen, and the chronology the distance of the sinking from Busan (010.2, 010.4). Field puts the meeting northeast of Busan. The track between these places is inferred: it keeps to open water round the south of Busan, and runs from off Bangeojin south to the card."
+    - id: northern-steamer-1950-korea-strait
+      family: north-korea
+      stations: ["the sea east of Bangeojin", "the Korea Strait off Busan"]
+      passage: "Seoul Shinmun, interview with Choi Yeong-seop, 2013: smoke on the horizon to the east, and a ship that changed course again and again and kept on south"
+      basis: reconstruction
+      why: "The ship was first seen as smoke on the horizon, east of the Baekdusan off Bangeojin, and steamed south until she was sunk (010.4, 010.5). No source gives her track or her port: the line begins where she was seen and ends at the card, and is drawn without her turns."
+  markers:
+    busan-june:
+      name: "Busan"
+      what: "the one large port through which help could reach the south, almost undefended"
+      note: "The one large port for help from abroad, June 1950"
+      holder: south-korea
+      basis: sourced
+    jinhae-june:
+      name: "Jinhae"
+      what: "the navy base the Baekdusan sails from"
+      note: "The Baekdusan sails from here, 25 June 1950"
+      holder: south-korea
+      basis: sourced
+    bangeojin-june:
+      name: "Bangeojin"
+      what: "the point of the coast by Ulsan off which the Baekdusan sights the smoke, by her deck officer"
+      note: "Smoke is sighted off this coast, evening of 25 June 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    the Korea Strait: "The battle's card stands in it, where the ship was sunk, and a second icon there would say the same."
+    Ulsan: "Bangeojin, beside it, is marked. The text needs Ulsan only to say where that is."
+    the 38th parallel: "Far north of the frame: the line the invasion crosses, named once to open the story."
+    Mukho: "Far north of the frame: the coast the Baekdusan was sent to and did not reach."
+first-air-battles:
+  bbox: [126.2, 36.95, 127.7, 38.05]
+  zones: [south-korea-1950-06-27, north-korea-1950]
+  routes:
+    - id: northern-yaks-1950-gimpo
+      family: north-korea
+      stations: ["Seoul", "Gimpo"]
+      passage: "Futrell, chapter 1, \"The First Six Days of Communist Aggression\": at about noon five Yaks sweep over Seoul, headed for Gimpo"
+      basis: sourced
+  markers:
+    gimpo-june:
+      name: "Gimpo"
+      what: "the airfield near Seoul where the transports land, and the aim of both attacks"
+      note: "Transports fly Americans out to Japan, 27 June 1950"
+      holder: south-korea
+      basis: sourced
+    suwon-june:
+      name: "Suwon"
+      what: "the small airfield about 20 miles south of Seoul, the second one the transports use"
+      note: "Transports use this airfield too, 27 June 1950"
+      holder: south-korea
+      basis: sourced
+    seoul-june:
+      name: "Seoul"
+      what: "the capital, not yet fallen, over which the American fighters wait"
+      note: "American fighters wait over the city, 27 June 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Itazuke: "In Japan, far outside the frame: the base of the fighters and the first transports. A frame that held it would press Seoul and Gimpo into one point."
+    Uijeongbu: "The text names it once for the failed attack of that morning. The zones show that it is lost."
+    the Han: "The base map draws the river, and the text only says that the jets flew along it."
+the-war-goes-north:
+  bbox: [123.8, 36.6, 130.6, 42.2]
+  zones: [south-korea-1950-06-29, north-korea-1950]
+  markers:
+    pyongyang-june:
+      name: "Pyongyang"
+      what: "the northern capital, whose airfield the eighteen B-26s attack"
+      note: "Eighteen B-26s bomb the airfield, 29 June 1950"
+      holder: north-korea
+      basis: sourced
+    suwon-29-june:
+      name: "Suwon"
+      what: "the airfield MacArthur flies to on 29 June, attacked from the air that day"
+      note: "MacArthur flies in and sees the front, 29 June 1950"
+      holder: south-korea
+      basis: sourced
+    seoul-29-june:
+      name: "Seoul"
+      what: "the capital, in northern hands since 28 June, with the northern army on the bank of the Han"
+      note: "In northern hands since 28 June 1950"
+      holder: north-korea
+      basis: sourced
+    north-korean-coast:
+      name: "the coast of Korea"
+      what: "a point on open water off the east coast, between the 38th parallel and 41 degrees north, that stands for the blockade"
+      note: "Truman orders a blockade of the coast, 30 June 1950"
+      holder: none
+      basis: reconstruction
+      why: "The blockade is of the whole Korean coast and has no one place. Field sets its northern limit in the east at 41 degrees north, and Cagle and Manson at 41 degrees 51 minutes (010.48): the point lies south of both."
+  unmarked:
+    the Han: "The edge of the two zones by Seoul follows it."
+    the 38th parallel: "It is the line the bombers are now allowed to cross. The text names it, and no icon can stand for a line."
+    Washington: "Off the map: where the orders are given."
+torpedo-boats-off-jumunjin:
+  bbox: [128.2, 37.25, 129.9, 38.35]
+  zones: [south-korea-1950-07-02, north-korea-1950]
+  routes:
+    - id: northern-torpedo-boat-1950-jumunjin
+      family: north-korea
+      stations: ["Jumunjin", "the coast north of Jumunjin", "the open sea east of Jumunjin"]
+      passage: "Field, chapter 3, \"Air Strikes, Coastal Bombardment, Flank Patrols\": the boats heading north from Jumunjin, the turn to attack, and the fourth torpedo boat escaping seaward. Cagle and Manson, chapter 9, \"The Seaborne Artillery\": her escape from the Black Swan"
+      basis: reconstruction
+      why: "It is the way of the one torpedo boat that got away: north along the shore, then the turn toward the ships and out to sea (010.53, 010.54, 010.56). Field gives the directions and no positions, so the lengths are inferred. The line ends in open water inside the frame, since no source says where she went. Field has the boats heading north when they were seen, and two other accounts south: the route follows Field, as the brief does."
+  markers:
+    jumunjin:
+      name: "Jumunjin"
+      what: "the small port the boats had brought the ammunition trawlers to"
+      note: "Ammunition trawlers are brought here, by 2 July 1950"
+      holder: north-korea
+      basis: sourced
+    samcheok-july:
+      name: "Samcheok"
+      what: "the town down the coast that the northern army had reached by 30 June: it shows how far behind the front Jumunjin lies"
+      note: "Northern troops are here by 30 June 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Mukho: "Between Jumunjin and Samcheok: one town is enough to show how far the front has moved."
+    Pyongyang: "Far outside the frame: where the museum stands."

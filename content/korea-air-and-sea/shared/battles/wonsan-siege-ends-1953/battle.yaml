@@ -1,0 +1,24 @@
+lnglat: [127.44, 39.16]
+name: "The Siege of Wonsan Ends"
+date: "27 July – 1 August 1953"
+result: "Ended by the armistice: neither side had driven the other out"
+default_language: en
+images: [ships-off-wonsan-1953]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations side"
+    color: usa
+    forces:
+      - name: "American warships"
+        color: usa
+        commanders: []
+        strength: "Two destroyers and one or two cruisers in the last hours*"
+      - name: "South Korean marines"
+        color: south-korea
+        commanders: []
+  - name: "North Korean guns"
+    color: north-korea
+    commanders: []

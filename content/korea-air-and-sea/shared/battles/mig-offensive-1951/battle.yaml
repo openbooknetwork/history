@@ -1,0 +1,30 @@
+lnglat: [125.15, 39.75]
+name: "The MiG offensive of September"
+date: "September 1951"
+result: "The American attacks on the railways pulled back south of the Chongchon"
+source: https://archive.org/download/DTIC_ADA137450/DTIC_ADA137450_djvu.txt
+default_language: en
+images: [sabres-korea-september-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "American air force"
+    color: usa
+    commanders: ["Otto Weyland", "Frank Everest"]
+    strength: "28 Sabres in the fight of 9 September, 36 in that of 25 September*"
+    casualties: "Six aircraft lost in air combat in September, or five, by the American count*"
+  - name: "Communist air forces"
+    color: soviet
+    strength: "525 MiGs, by the American count*"
+    casualties: "15 MiGs in September, or 13, by the American count*"
+    forces:
+      - name: "Soviet 64th Fighter Aviation Corps"
+        color: soviet
+        commanders: ["Georgy Lobov"]
+        strength: "190 newer MiGs round Antung*"
+      - name: "Chinese air force"
+        color: china
+        commanders: []
+        strength: "32 MiGs on 25 September*"

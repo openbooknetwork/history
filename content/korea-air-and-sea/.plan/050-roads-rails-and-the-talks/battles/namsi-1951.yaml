@@ -1,0 +1,131 @@
+# The plan of Namsi, an air battle. Futrell is The United States Air Force in Korea, chapter 13; Y'Blood is MiG Alley.
+# The phases follow the American accounts, as rules.md says. No source read gives a height, a course or a clock hour.
+id: namsi-1951
+name: "Namsi"
+date: "23 October 1951"
+sources:
+  - file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt"
+    gives: "Futrell, chapter 13: the three airfields, the forces of both sides, the fight of the Sabres, the run to the target, the break to the left and the losses"
+    claims: ["050.72", "050.74", "050.75", "050.76", "050.77", "050.78", "050.79", "050.80", "050.81", "050.82", "050.83", "050.84"]
+  - file: ".references/archive.org-download-DTIC-ADA440091-DTIC-ADA440091-djvu.txt.txt"
+    gives: "Y'Blood, MiG Alley: the escort and the screen, the fight of the Sabres placed near Namsi, and the speed of the F-84s beside the MiGs"
+    claims: ["050.74", "050.75", "050.77"]
+  - file: ".references/archive.org-download-DTIC-ADA440137-DTIC-ADA440137-djvu.txt.txt"
+    gives: "Steadfast and Courageous: the MiGs near the target, and Shields's bombing and death"
+    claims: ["050.76", "050.78", "050.80"]
+  - file: ".references/archive.org-download-DTIC-ADA433340-DTIC-ADA433340-djvu.txt.txt"
+    gives: "The US Air Force chronology: its own count of the losses"
+    claims: ["050.81", "050.82", "050.83"]
+  - file: ".references/marxists.org-chinese-reference-books-szh-2003-25.txt"
+    gives: "Shen Zhihua: eight B-29s with the same escort, three of them lost, told among the fights of the Soviet air force"
+    claims: ["050.74", "050.81", "050.85"]
+  - file: ".references/lk.iccaras.ru-assets-components-dsgfileupload-files-31418050.txt"
+    gives: "Pokladov: the count of the Soviet side, which he puts on 30 October"
+    claims: ["050.81", "050.83"]
+ground:
+  field: >-
+    The sky over the northwest of North Korea, from the land south of the Yalu to the airfield of Namsi. No line rests
+    on the ground. The airfield lay three miles northeast of the town, in one 20-mile circle with those of Taechon and
+    Saamcham (050.72). The fight of the Sabres was south of the Yalu and north of the bombers by Futrell, and near Namsi
+    by Y'Blood (050.75): draw it between the river and the airfield, nearer to the airfield. The bombers were attacked on
+    the run to the target (050.76) and as they gathered to the left after it (050.79). The leading one came down at the
+    coast (050.80), and no source says at which point.
+    The point of the airfield is a reconstruction, about [125.21, 39.92], the Panghyon Airport of today in OpenStreetMap.
+    No file read gives coordinates. It is the airfield there that fits the circle: OpenStreetMap has the airfield of
+    Taechon at [125.490, 39.906], a mile south of its town as Futrell says, about 24 km east of Panghyon. The Namsi near
+    the mouth of the Yalu, where the map has a Namsi Salt Farm at [124.54, 39.82], lies some 80 km from Taechon and does
+    not fit.
+  facing: >-
+    Reconstruction. The MiGs come from the northwest, since their base was round Antung, and the Sabres face them. The
+    bombers run in from the south, since the Sabres' fight was to the north of them. Left is then west, towards the
+    nearer coast. No source gives the course of the run, so no text names one.
+  front: unknown
+  water: false
+  basis: reconstruction
+sides:                         # the Americans from the screen in the north to the last flight of bombers in the south
+  - name: "American air force"
+    family: usa
+    units:
+      - { id: sabres, type: jet fighters, strength: "34 F-86 Sabres", claim: "050.74", formation: "4th Wing" }
+      - { id: f84s, type: jet fighters, strength: "55 F-84s", claim: "050.74", formation: "49th and 136th Wings" }
+      - { id: charlie, type: heavy bombers, commander: "Thomas Shields, in the leading bomber", strength: "unknown; the three flights had 8 B-29s together", claim: "050.76", formation: "307th Wing" }
+      - { id: able, type: heavy bombers, strength: "unknown; the three flights had 8 B-29s together", claim: "050.79", formation: "307th Wing" }
+      - { id: baker, type: heavy bombers, strength: "unknown; the three flights had 8 B-29s together", claim: "050.79", formation: "307th Wing" }
+  - name: "Communist air forces"
+    family: soviet
+    units:
+      - { id: migs-north, type: jet fighters, strength: "about 100 MiGs, by the American accounts", claim: "050.75", formation: unknown }
+      - { id: migs-namsi, type: jet fighters, strength: "about 50 MiGs, by the American accounts", claim: "050.76", formation: unknown }
+phases:
+  - page: namsi-the-screen
+    title: "Namsi: The Screen Is Boxed In"
+    opens: >-
+      The 34 Sabres are ahead of the bombers as a screen, south of the Yalu. The eight B-29s, in three flights with
+      Charlie leading, are on their way to Namsi farther south, with the 55 F-84s close round them. About a hundred MiGs
+      come at the Sabres. The order of Able and Baker behind Charlie is not known: they stand side by side.
+    moves:
+      - { unit: sabres, does: "fly ahead of the bombers as a screen", basis: sourced, claim: "050.74" }
+      - { unit: migs-north, does: "come down from beyond the Yalu", basis: reconstruction, why: "The newer Soviet MiGs were based round Antung (050.55), and the fight was south of the Yalu (050.75). No source gives their way to it." }
+      - { unit: migs-north, does: "meet the Sabres south of the Yalu and box them in", basis: sourced, claim: "050.75" }
+      - { unit: sabres, does: "claim two MiGs, and cannot go to help the bombers", basis: sourced, claim: "050.83" }
+      - { unit: charlie, does: "leads the bombers on towards Namsi", basis: sourced, claim: "050.74" }
+      - { unit: able, does: "flies on towards Namsi with the other bombers", basis: sourced, claim: "050.74" }
+      - { unit: baker, does: "flies on towards Namsi with the other bombers", basis: sourced, claim: "050.74" }
+      - { unit: f84s, does: "fly close to the bombers as their escort", basis: sourced, claim: "050.74" }
+    decides: >-
+      The Sabres, the only American fighters there that can meet a MiG, are out of the fight for the bombers. The B-29s
+      have the F-84s alone.
+  - page: namsi-the-run-to-the-target
+    title: "Namsi: The Run to the Target"
+    opens: >-
+      The three flights of bombers are close to Namsi, Charlie in front, with the F-84s round them. About 50 MiGs are
+      round the whole formation. The Sabres are still held by the other MiGs to the north, and stand at the edge of the
+      map or outside it.
+    moves:
+      - { unit: charlie, does: "turns on course to the target at the head of the bombers", basis: sourced, claim: "050.76" }
+      - { unit: migs-namsi, does: "circle the formation", basis: sourced, claim: "050.76" }
+      - { unit: f84s, does: "stay with the bombers and are not drawn away", basis: sourced, claim: "050.76" }
+      - { unit: migs-namsi, does: "attack, some diving down through the bombers and one flight climbing straight up under them", basis: sourced, claim: "050.77" }
+      - { unit: f84s, does: "are too slow to keep the MiGs off", basis: sourced, claim: "050.77" }
+      - { unit: charlie, does: "has its leading bomber set on fire; Shields holds it on course and drops his bombs", basis: sourced, claim: "050.78" }
+      - { unit: able, does: "follows Charlie to the target", basis: reconstruction, why: "Charlie is the leading flight (050.76), and Able is still with the bombers as they turn left after the bombs (050.79)." }
+      - { unit: baker, does: "follows Charlie to the target", basis: reconstruction, why: "Charlie is the leading flight (050.76), and Baker is still with the bombers as they turn left after the bombs (050.79)." }
+    decides: >-
+      The MiGs get through the escort. The bombers still reach the target and bomb, but the leading one is burning.
+  - page: namsi-the-break-to-the-left
+    title: "Namsi: The Break to the Left"
+    opens: >-
+      The bombs are gone. The bombers are just past the airfield and breaking left, and the F-84s are in confusion and
+      no longer close round them. The MiGs are still among them. The leading bomber of Charlie is burning.
+    moves:
+      - { unit: charlie, does: "breaks left after the bombs", basis: sourced, claim: "050.79" }
+      - { unit: f84s, does: "fall into confusion at the turn and leave the bombers exposed", basis: sourced, claim: "050.79" }
+      - { unit: migs-namsi, does: "go on attacking the bombers as they gather", basis: sourced, claim: "050.79" }
+      - { unit: able, does: "loses a bomber as it gathers to the left", basis: sourced, claim: "050.79" }
+      - { unit: baker, does: "loses a bomber as it gathers to the left", basis: sourced, claim: "050.79" }
+      - { unit: charlie, does: "has its leading bomber reach the coast, where the crew jumps and Shields dies", basis: sourced, claim: "050.80" }
+      - { unit: f84s, does: "lose one aircraft in the battle, at a moment no source gives", basis: sourced, claim: "050.81" }
+      - { unit: able, does: "leaves with the other bombers that are left, five in all, most of them to emergency landings in Korea and Japan", basis: sourced, claim: "050.82" }
+    decides: >-
+      After twenty minutes it is over. By the American count three of the eight B-29s and one F-84 are lost, and most of
+      the five other bombers are badly damaged. The Soviet side has its own count.
+card:
+  site: "the airfield at Namsi"
+  sides:
+    - name: "American air force"
+      family: usa
+      commanders: ["Joe Kelly"]
+      strength: "Eight B-29s, 55 F-84s and 34 Sabres (Futrell, Y'Blood)"
+      strength_claims: ["050.74"]
+      casualties: "Three B-29s and one F-84 lost by the American count (Futrell, US Air Force chronology); twelve B-29s and four F-84s by a Soviet-side account (Pokladov)"
+      casualties_claims: ["050.81"]
+      casualties_cover: ["307th Wing", "49th and 136th Wings", "4th Wing"]
+    - name: "Communist air forces"
+      family: soviet
+      commanders: []
+      strength: "By American accounts about 100 MiGs against the Sabres and about 50 round the bombers (Futrell)"
+      strength_claims: ["050.75", "050.76"]
+      casualties: "Six MiGs (Futrell), or five (US Air Force chronology), by the American count; one by a Soviet-side account (Pokladov)"
+      casualties_claims: ["050.83"]
+      casualties_cover: ["Communist air forces"]
+  outcome: "The MiGs break through the escort, and three of the eight B-29s are lost by the American count"

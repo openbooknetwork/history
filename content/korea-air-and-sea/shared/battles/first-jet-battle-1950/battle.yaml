@@ -1,0 +1,19 @@
+lnglat: [124.44, 40.085]
+name: "Air battle over Sinuiju"
+date: "8 November 1950"
+result: "Disputed: the US Air Force counts one MiG-15 shot down, and Soviet records have none lost"
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [russell-brown-1950]
+sides:
+  - name: "US Air Force"
+    color: usa
+    commanders: ["Evans Stephens"]
+    strength: "Four F-80 jets in the flight that met the MiGs*"
+  - name: "Soviet fighters"
+    color: soviet
+    commanders: []
+    strength: "Eight MiG-15s*"
+    casualties: "One MiG-15 shot down, or none*"

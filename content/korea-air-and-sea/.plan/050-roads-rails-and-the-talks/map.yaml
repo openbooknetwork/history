@@ -1,0 +1,278 @@
+# The map of section 050. The phase pages of Namsi are the battle coordinator's.
+the-roads-behind-the-front:
+  bbox: [123.9, 37.8, 128.5, 40.5]
+  zones: [north-korea-1950, south-korea-1951-05-31]
+  bare:
+    mig-alley-1951: "The text does not name MiG Alley here: its page is the-mig-offensive. The land under it shows as northern."
+  routes:
+    - id: northern-trucks-1951-wonsan-pyonggang
+      family: north-korea
+      stations: ["Wonsan", "Pyonggang"]
+      passage: "Montross, Kuokka and Hicks, The East-Central Front, on Operation Strangle: the marines are to stop the traffic from Wonsan to Pyonggang"
+      basis: reconstruction
+      why: "The history gives the two ends of the road. Its course between them is inferred from the valley that joins the two towns."
+    - id: northern-trucks-1951-kojo-gimhwa
+      family: north-korea
+      stations: ["Kojo", "Gimhwa"]
+      passage: "Montross, Kuokka and Hicks, The East-Central Front, on Operation Strangle: the marines are to stop the traffic from Kojo to Kumhwa"
+      basis: reconstruction
+      why: "The history gives the two ends of the road. Its course between them is inferred. The side road that joined the two roads has no named place, and is not drawn."
+  markers:
+    pyongyang-june-1951:
+      name: "Pyongyang"
+      what: "the air force takes the three roads south and southeast of it"
+      note: "The air force takes the roads to the south, June 1951"
+      holder: north-korea
+      basis: sourced
+    yangdok:
+      name: "Yangdok"
+      what: "where the first of the two roads of the carriers starts, down the upper Nam"
+      note: "Carrier aircraft attack the road south, June 1951"
+      holder: north-korea
+      basis: sourced
+    majon-ni:
+      name: "Majon-ni"
+      what: "where the second road of the carriers starts, south along the upper Imjin"
+      note: "Carrier aircraft attack the road south, June 1951"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    wonsan-june-1951:
+      name: "Wonsan"
+      what: "where a road given to the marines starts, to Pyonggang"
+      note: "The marines attack the road to Pyonggang, June 1951"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    kojo:
+      name: "Kojo"
+      what: "where a road given to the marines starts, to Gimhwa"
+      note: "The marines attack the road to Gimhwa, June 1951"
+      holder: north-korea
+      basis: sourced
+    sinuiju-may-1951:
+      name: "Sinuiju"
+      what: "the airfield attacked on 9 May 1951"
+      note: "312 American pilots attack the airfield, 9 May 1951"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    antung-may-1951:
+      name: "Antung"
+      what: "the Chinese airfield across the Yalu, from which about 50 MiGs took off on 9 May 1951"
+      note: "About 50 MiGs take off, 9 May 1951"
+      holder: none
+      basis: sourced
+      rank: 1
+  unmarked:
+    Korea: "The whole country, which the map shows."
+    Pyonggang: "The end of a road on the map. The page has seven icons already."
+    Gimhwa: "The end of a road on the map. The page has seven icons already."
+    the Nam: "A river the text names for the course of a road."
+    the Imjin: "A river the text names for the course of a road."
+    the Yalu: "The border river between Sinuiju and Antung, which the map shows."
+the-guns-of-wonsan:
+  bbox: [127.35, 39.08, 127.75, 39.42]
+  zones: [north-korea-1950, south-korea-1951-07-17]
+  markers:
+    wonsan-july:
+      name: "Wonsan"
+      what: "the port under siege"
+      holder: north-korea
+      basis: sourced
+    hodo-pando-july-1951:
+      name: "Hodo peninsula"
+      what: "shore batteries on the north side of the harbour"
+      note: "Shore batteries open fire, 17 July 1951"
+      holder: north-korea
+      basis: sourced
+    umi-do-july-1951:
+      name: "Umi-do"
+      what: "shore batteries on the island"
+      note: "Shore batteries open fire, 17 July 1951"
+      holder: north-korea
+      basis: sourced
+    kalma-pando-july-1951:
+      name: "Kalma peninsula"
+      what: "shore batteries on the tip, and from about 18:30 new guns at the base"
+      note: "Guns on the tip, then at the base, 17 July 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Kaesong: "Far outside the close view of the harbour. The text names it once, for the talks."
+    Walke: "She struck the mine some 60 miles off the coast, far outside the close view of the harbour."
+frigates-in-the-han:
+  bbox: [126.0, 37.62, 126.8, 38.08]
+  zones: [north-korea-1950, south-korea-1951-07-17]
+  routes:
+    - id: frigates-1951-han-estuary
+      family: britain
+      stations: ["Gyodong-do", "Inson Point", "the Yesong"]
+      passage: "Admiral Dyer in Cagle and Manson, The Sea War in Korea, chapter 9: the one channel ran west along the north of Kyodong Island, turned north at Inson Point and went on to the east"
+      basis: reconstruction
+      why: "Dyer gives the course by these places and no chart of it was read. The site of Inson Point is inferred from his words: west of the anchorage, where the way along the north of the island turns north. The frigates were at the mouth of the Yesong on 28 September."
+  markers:
+    han-estuary:
+      name: "the Han estuary"
+      what: "the shallow water whose north bank the two sides dispute"
+      note: "Warships show who holds it, 25 July – 27 November 1951"
+      holder: contested
+      basis: sourced
+    han-anchorage-july-1951:
+      name: "Gyodong-do"
+      what: "the anchorage of the frigates off the island, 37°48.7' N, 126°20.6' E"
+      note: "The frigates anchor off the island, 26 July 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 1
+    yesong-mouth:
+      name: "the Yesong"
+      what: "the mouth of the river, where guns on the bank fired on Murchison"
+      note: "Guns hit Murchison, 28 and 30 September 1951"
+      holder: north-korea
+      basis: reconstruction
+      why: "The accounts have the frigate just arrived at the Yesong, by the north bank of the Han. The guns' own site is not given: the marker stands on the bank at the river's mouth."
+    yonan:
+      name: "Yonan"
+      what: "the town in the disputed land, under fire from the frigates by early August"
+      note: "Under fire from the frigates, early August 1951"
+      holder: north-korea
+      basis: sourced
+    kaesong-july-1951:
+      name: "Kaesong"
+      what: "the town of the truce talks"
+      note: "Truce talks from 10 July 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the 38th parallel: "A line of latitude just north of the towns. The text names it as the limit of the disputed land."
+    the Imjin: "The river at the east of the frame, named as the limit of the disputed land."
+    Ongjin: "West of the frame. The text names it once."
+    Inson Point: "The turn of the route, whose exact site no file gives."
+cutting-the-railways:
+  bbox: [124.0, 38.2, 127.2, 40.5]
+  zones: [north-korea-1950, south-korea-1951-07-17]
+  bare:
+    mig-alley-1951: "The text does not name MiG Alley here: its page is the-mig-offensive. The land under it shows as northern."
+  routes:
+    - id: northern-trains-1951-sinuiju-sariwon
+      family: north-korea
+      stations: ["Sinuiju", "Sonchon", "Sinanju", "Pyongyang", "Sariwon"]
+      passage: "Futrell, chapter 14, \"Working on the Railroads\": the main line from Sinuiju by Sinanju and Pyongyang to Sariwon, attacked most of all between Sonchon and Sariwon"
+      basis: sourced
+  markers:
+    pyongyang-august-1951:
+      name: "Pyongyang"
+      what: "railway bridges under attack by B-29s, and the town attacked on 30 July 1951"
+      note: "354 fighter-bombers attack the town, 30 July 1951"
+      holder: north-korea
+      basis: sourced
+    sonchon-august-1951:
+      name: "Sonchon"
+      what: "north end of the stretch attacked most, and a bridge"
+      note: "B-29s attack the railway bridge, from August 1951"
+      holder: north-korea
+      basis: sourced
+    sinanju-august-1951:
+      name: "Sinanju"
+      what: "the railway bridge over the Chongchon"
+      note: "B-29s attack the railway bridge, from August 1951"
+      holder: north-korea
+      basis: sourced
+    sunchon-august-1951:
+      name: "Sunchon"
+      what: "a railway bridge under attack by B-29s"
+      note: "B-29s attack the railway bridge, from August 1951"
+      holder: north-korea
+      basis: sourced
+    sariwon-august-1951:
+      name: "Sariwon"
+      what: "south end of the stretch attacked most"
+      note: "South end of the tracks attacked most, August 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Korea: "The whole country, which the map shows."
+    Washington: "In the United States, far off the map."
+    Sinuiju: "The north end of the railway on the map. No attack of this page falls on it."
+the-mig-offensive:
+  bbox: [123.8, 38.8, 126.7, 40.9]
+  zones: [mig-alley-1951, north-korea-1950, south-korea-1951-07-17]
+  routes:
+    - id: migs-1951-antung-pyongyang
+      family: soviet
+      stations: ["Antung", "Sinanju", "Pyongyang"]
+      passage: "Futrell, chapter 13: air battles between Sinuiju and Pyongyang in September, and MiGs as far south as Pyongyang; Shen Zhihua: the Soviet MiGs were based round Antung"
+      basis: reconstruction
+      why: "The sources give the base, the fights round Sinanju and between it and Pyongyang, and the southern reach. That the MiGs flew by these places in this order is inferred. The route has the Soviet colour for the corps based at Antung; Chinese pilots flew too."
+  markers:
+    antung-september-1951:
+      name: "Antung"
+      what: "the Chinese town round which the Soviet MiGs were based"
+      note: "Base of the Soviet MiGs, September 1951"
+      holder: none
+      basis: sourced
+      rank: 2
+    sinuiju-september-1951:
+      name: "Sinuiju"
+      what: "the Korean town across the Yalu, at the north end of MiG Alley"
+      note: "North end of MiG Alley, on the Yalu"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    sinanju-september-1951:
+      name: "Sinanju"
+      what: "the area of the air battle of 25 September 1951"
+      note: "About 100 MiGs meet 36 Sabres, 25 September 1951"
+      holder: north-korea
+      basis: sourced
+    pyongyang-september-1951:
+      name: "Pyongyang"
+      what: "how far south the MiGs hampered the attacks"
+      note: "MiGs come as far south as this, September 1951"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Yalu: "The river at the north edge of MiG Alley, which the zone shows."
+    the Chongchon: "The river at the south edge of MiG Alley, which the zone shows."
+    Kaesong: "South of the frame. The text names it for the talks."
+    Washington: "In the United States, far off the map."
+    MiG Alley: "A zone of the map, with its name in the legend."
+    Najin: "In the far northeast, more than 350 km from MiG Alley. A frame that held it would make the page's own ground too small to read."
+namsi:
+  bbox: [124.0, 39.35, 126.3, 40.5]
+  zones: [north-korea-1950, south-korea-1951-10-23]
+  bare:
+    mig-alley-1951: "The text does not name MiG Alley here: its page is the-mig-offensive. The land under it shows as northern."
+  markers:
+    namsi-airfield:
+      name: "Namsi"
+      what: "the airfield three miles northeast of the town, target of 23 October 1951"
+      note: "Target of eight B-29s, 23 October 1951"
+      holder: north-korea
+      basis: reconstruction
+      why: "Futrell puts the airfield three miles northeast of the town, within a circle of 20 miles that holds the other two. No file read gives coordinates of the town or the field: the site is inferred from that circle, as the ground of the battle's plan says."
+    taechon-airfield:
+      name: "Taechon"
+      what: "the airfield a mile south of the town"
+      note: "Airfield for jets, bombed by day 22 October 1951"
+      holder: north-korea
+      basis: sourced
+    saamcham-airfield:
+      name: "Saamcham"
+      what: "the airfield just north of the Chongchon"
+      note: "Airfield for jets, bombed by day 18 October 1951"
+      holder: north-korea
+      basis: reconstruction
+      why: "The sources put it just north of the Chongchon, within a circle of 20 miles that holds the other two airfields. Its exact site is inferred from that."
+    antung-october-1951:
+      name: "Antung"
+      what: "the Chinese town round which the Soviet MiGs were based"
+      note: "MiGs are based round the town, October 1951"
+      holder: none
+      basis: sourced
+  unmarked:
+    the Yalu: "The border river, which the map shows."
+    the Chongchon: "The river south of Saamcham, which the map shows."
+    Korea: "The whole country, which the map shows."
+    Hungnam: "On the east coast, far outside the frame. The text names it once, for the destroyer that struck a mine."

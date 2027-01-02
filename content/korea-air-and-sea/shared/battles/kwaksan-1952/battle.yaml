@@ -1,0 +1,20 @@
+lnglat: [125.08, 39.69]
+name: "Night Fighters over Kwaksan"
+date: "10 June 1952"
+result: "Two B-29s are lost to the night fighters"
+source: https://archive.org/download/DTIC_ADA137450/DTIC_ADA137450_djvu.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [b-29-night-black-underside]
+sides:
+  - name: "American B-29s"
+    color: usa
+    commanders: []
+    strength: "4, 8 or 11 B-29s*"
+    casualties: "2 B-29s lost and a third badly damaged*"
+  - name: "MiGs and searchlights"
+    color: soviet
+    commanders: []
+    strength: "Some 12 jet fighters, or 4 MiG-15s*"

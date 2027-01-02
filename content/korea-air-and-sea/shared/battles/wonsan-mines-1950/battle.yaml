@@ -1,0 +1,35 @@
+lnglat: [127.603, 39.257]
+name: "The mines of Wonsan"
+date: "10 – 25 October 1950"
+result: "The harbour is opened on 25 October, with four sweepers lost and the landing six days late"
+source: https://archive.org/download/TheSeaServicesInTheKoreanWar1950-1953/TheSeaServicesInTheKoreanWar1950-1953_djvu.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  japan: { color: "#b03a7a", color_dark: "#e07ab0" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations side"
+    color: usa
+    commanders: []
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Arthur Struble", "Allan Smith", "Richard Spofford"]
+        strength: "Three steel sweepers, seven small wooden ones and two destroyer-minesweepers*"
+        casualties: "13 men missing or dead and 79 wounded on two sweepers; 12 dead and 92 wounded by another count. Sick with dysentery on one transport: 700 of 2,000 troops, 84 of them in hospital, or a sick list of 750*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+        strength: "Three sweepers, and I Corps on land*"
+        casualties: "4 killed and 13 missing on one sweeper*"
+      - name: "Japan"
+        color: japan
+        commanders: []
+        strength: "Eight sweepers, or nine*"
+        casualties: "One man killed on one sweeper, and 18 or 15 wounded*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "About 2,000 to 3,000 mines, and guns on Sin-do*"

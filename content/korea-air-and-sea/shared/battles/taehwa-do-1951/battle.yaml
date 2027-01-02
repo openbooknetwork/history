@@ -1,0 +1,36 @@
+lnglat: [124.605, 39.44]
+name: "The Fall of Taehwa-do"
+date: "30 November – 1 December 1951"
+result: "Chinese troops take the island"
+source: https://arsof-history.org/articles/v9n1_fight_northwestern_page_1.html
+default_language: en
+families:
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+images: [tu-2-bomber-1951]
+sides:
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "12 Tu-2 bombers by the American count, 9 by the Chinese*"
+    casualties: "8 bombers, 3 propeller fighters and a MiG-15 by the American count; 3 bombers shot down and 5 damaged by the Chinese*"
+  - name: "United Nations side"
+    color: south-korea
+    forces:
+      - name: "Korean guerrillas"
+        color: south-korea
+        commanders: ["Leo Adams-Acton"]
+        strength: "Some 1,200 guerrillas and inhabitants; some 750 guerrillas early in November*"
+        casualties: "About a quarter of the guerrillas and inhabitants got out; 249 put out of action by the Chinese claim*"
+      - name: "American Sabres"
+        color: usa
+        commanders: ["Benjamin Preston"]
+        strength: "31 Sabres*"
+        casualties: "3 aircraft shot down and 5 damaged by the Chinese claim*"
+      - name: "British destroyers"
+        color: britain
+        commanders: []
+        strength: "The destroyers Cossack and Cockade*"
+        casualties: "1 man killed on Cockade*"

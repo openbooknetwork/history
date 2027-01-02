@@ -16,6 +16,7 @@ zone from it.
         pattern: hatch                   # hatch, cross or dots, left out for a plain fill
         opacity: 0.6                     # left out for the book's own
         aliases: ["england"]             # other names a battle card may give the family
+        holds_land: false                # for a name drawn over land another family holds, left out for every other
         sections: ["010", "020", "030"]  # the sections whose maps use the family
     zones:
       - id: english-normandy-1420
@@ -54,7 +55,7 @@ WHOLE_NUMBER = re.compile(r"[0-9]+")
 # What the review of the design reads (check-design): who holds which land, and when. A colour, a priority, the
 # `sections` and `pages` a zone is given to, the box and `read` stay out, so a change of them asks for no review.
 # `read` is left out since the reviewed claims files already say which claims the design was held against.
-FAMILY_FACTS = ("id", "state")
+FAMILY_FACTS = ("id", "state", "holds_land")
 ZONE_FACTS = ("id", "family", "land", "years", "stands", "basis", "claims", "same_as", "reconstruction")
 
 

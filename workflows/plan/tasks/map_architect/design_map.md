@@ -64,9 +64,9 @@ read:
   "010": "<the value of `read` in the context, for each section>"
 ```
 
-`opacity` (0.1 to 1), `smoothing` (a whole number of passes), `aliases`, `pattern`, `shared`, `pages` and `tally`
-are left out where the story needs none. `read` says which claims the design was made from: write the mapping the
-context gives, with every section it holds.
+`opacity` (0.1 to 1), `smoothing` (a whole number of passes), `aliases`, `pattern`, `holds_land`, `shared`, `pages`
+and `tally` are left out where the story needs none. `read` says which claims the design was made from: write the
+mapping the context gives, with every section it holds.
 
 - A zone with `years` has `stands`. In a span `to` is not before `from`, and no two spans of a zone overlap. A page
   may show a zone only where a span meets the days of the page, from its `when` to its `until`.
@@ -100,6 +100,8 @@ context gives, with every section it holds.
   the colour it has there. Two families whose zones can stand on one page differ clearly in colour, or one takes a
   `pattern`: the check measures the colours of the families whose zones stand in one section. A family that only a
   route or a battle card uses has no zone.
+- **A name over land another holds**, such as MiG Alley over North Korea: its family has `holds_land: false`, no quotes.
+  A check in `build` then reads the land below the zone. A family that holds any land never has the mark.
 - **Zones.** The zones the story needs, section by section. Name the shared zone that covers the same land in the
   same years, where one exists.
 - **The basis.** Each zone says in a line how the sources give its edge. Where no source gives a line and the zone is

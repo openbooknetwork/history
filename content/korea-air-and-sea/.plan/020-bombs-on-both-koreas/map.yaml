@@ -1,0 +1,128 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# Every page shows the front of its own day. The north's zone is one outline, and the south's stage lies over it.
+bombs-on-yongsan:
+  bbox: [125.0, 37.1, 128.0, 39.3]
+  zones: [north-korea-1950, south-korea-1950-07-16]
+  markers:
+    yongsan-seoul:
+      name: "Yongsan"
+      what: "the railway yard and the arsenal behind Yongsan Station in Seoul, on the north bank of the Han, which the B-29s bomb"
+      note: "Bombed by about 50 B-29s, 16 July 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.1, 020.3 and 020.8. Seoul has been in northern hands since 28 June."
+      rank: 2
+    pyongyang-july:
+      name: "Pyongyang"
+      what: "the airfield of the northern capital, which aircraft from Valley Forge strike"
+      note: "Carrier aircraft strike the airfield, 3 July 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.10. The sources agree on the airfield for 3 July; for 4 July one of them has the bridges and the railway instead, so the note gives the first day alone."
+  unmarked:
+    Seoul: "Yongsan is a district of it, and its marker stands for the city"
+    Namsan: "the hill beside Yongsan, where one witness stood: at this scale it lies under the marker of Yongsan"
+    Onjong-ni: "the second airfield by one account alone, so it stays a name in the text; a Wikipedia list of airfields links it to the one at Onchon, southwest of Pyongyang"
+    Haeju: "named once, for the other account of the second airfield"
+    Okinawa: "the base of the bombers, far south of the frame"
+    the Han: "a river of the base map, named only to place the city"
+
+the-refinery-at-wonsan:
+  bbox: [126.6, 35.9, 131.0, 39.5]
+  zones: [north-korea-1950, south-korea-1950-07-16]
+  routes:
+    - id: valley-forge-1950-wonsan
+      family: usa
+      stations: ["Pohang", "the Sea of Japan", "Wonsan"]
+      passage: "Field, chapter 5, Into the Perimeter, the morning and the afternoon of 18 July; Cagle and Manson, chapter 2, The Wonsan Oil Refinery Strikes"
+      basis: reconstruction
+      why: "Field has the carriers about 60 miles northeast of Pohang on the morning of 18 July, and Cagle and Manson have Admiral Struble send them north into the Sea of Japan once the landing at Pohang met no enemy (020.22). Valley Forge launched the strike on Wonsan at 17.00 (020.14). The line starts at sea, northeast of Pohang, and not in the town; it runs north over open water, and then west to Wonsan as the aircraft flew. No source gives the place of the launch, so the turn toward Wonsan is inferred."
+  markers:
+    wonsan-refinery:
+      name: "Wonsan"
+      what: "the oil refinery, on the curving shore on the south side of the town"
+      note: "Carrier aircraft set the refinery on fire, 18 July 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.13. Cagle and Manson place the refinery on the shoreline south of the town."
+  unmarked:
+    Pohang: "the start of the route, which names it; the landing there is a clause of the text"
+    the Sea of Japan: "the sea of the base map, and a station of the route"
+
+bombers-at-waegwan:
+  bbox: [126.6, 35.3, 131.0, 42.6]
+  zones: [north-korea-1950, south-korea-1950-08-16]
+  markers:
+    waegwan-august:
+      name: "Waegwan"
+      what: "the town on the east bank of the Nakdong, in southern hands; about 35.99 N 128.40 E. The bombed area lies across the river to the northwest, too close to the town for a marker of its own at this scale"
+      note: "98 B-29s bomb the far bank, 16 August 1950"
+      holder: south-korea
+      basis: sourced
+      why: "020.23 and 020.30. The bombs fall on the west bank, which is northern, and the town with the east bank is southern in the map design."
+      rank: 2
+    hungnam-august:
+      name: "Hungnam"
+      what: "the three chemical plants on the east coast"
+      note: "Three raids on its plants, 30 July to 3 August 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.31"
+    najin-august-1950:
+      name: "Najin"
+      what: "the port near the Soviet border that American reports call Rashin"
+      note: "Bombs miss the port, 12 August 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.33, 020.34 and 020.36"
+    no-gun-ri:
+      name: "No Gun Ri"
+      what: "the railway bridge and embankment where the refugees were killed"
+      note: "Refugees are killed here, 26 to 29 July 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.37 and 020.38. The place lay behind the northern lines by 16 August, as the map design has it."
+  unmarked:
+    the Nakdong: "a river of the base map, along which the front runs"
+    Normandy: "named for a comparison alone"
+
+napalm-on-wolmi-do:
+  bbox: [123.2, 37.0, 127.6, 40.4]
+  zones: [north-korea-1950, south-korea-1950-09-10]
+  markers:
+    wolmi-do:
+      name: "Wolmi-do"
+      what: "the island just off the harbour of Inchon, with the village on its east side"
+      note: "Burned with napalm, villagers killed, 10 September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.39, 020.43, 020.47 and 020.49. The island has a northern garrison until 15 September."
+      rank: 2
+    seoul-railway-bridge:
+      name: "Seoul"
+      what: "the steel railway bridge over the Han, the western one, which the bomber crews called the elastic bridge"
+      note: "The railway bridge falls after weeks of raids, August 1950"
+      holder: north-korea
+      basis: sourced
+      why: "020.50 to 020.52. The accounts differ on the day it fell, so the note gives the month."
+    antung-airstrip:
+      name: "Antung"
+      what: "the Chinese airstrip near the town, on the far side of the Yalu"
+      note: "Two American fighters fire on an airstrip, 27 August 1950"
+      holder: none
+      basis: sourced
+      why: "020.53. The place is Chinese, and the page gives no zone to China. The sources say only that the airstrip was near Antung, so the marker stands by the town."
+    yellow-sea-september:
+      name: "Yellow Sea"
+      what: "where the Soviet bomber went down; about 38.75 N 123.58 E"
+      note: "Carrier fighters down a Soviet bomber, 4 September 1950"
+      holder: none
+      basis: sourced
+      why: "020.57: the American State Department gives 38°45' north and 123°35' east."
+  unmarked:
+    Inchon: "the town beside Wolmi-do, whose marker stands for both"
+    Sinuiju: "named only as the place the two pilots took the airstrip for, across the river from Antung"
+    the Yalu: "a river of the base map"
+    the Yellow Sea: "its marker stands where the Soviet bomber went down"
+    Port Arthur: "west of the frame; named only as the base the Soviet aircraft came from"
+    the Han: "a river of the base map"

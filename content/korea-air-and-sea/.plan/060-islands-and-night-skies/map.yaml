@@ -1,0 +1,250 @@
+# map.yaml of section 060: the cartographer and the map auditor read it. By page id.
+the-fall-of-taehwa-do:
+  bbox: [124.2, 38.4, 127.8, 40.1]
+  zones: [north-korea-1950, south-korea-1951-11-30]
+  routes:
+    - id: chinese-bombers-1951-taehwa-do
+      family: china
+      stations: [Yongampo, Taehwa-do]
+      passage: "Chinese Academy of Social Sciences site, the third raid (30 November 1951); claims 060.10, 060.15"
+      basis: reconstruction
+      why: "The Chinese account has the bombers pass over Yongampo and out over the sea, where the Sabres attack them, and the rest fly on to Taehwa-do. It does not name the airfield they left, so the route starts at Yongampo. The line between the two places is inferred."
+    - id: chinese-50th-army-1951-taehwa-do
+      family: china
+      stations: [Ka-do, Taehwa-do]
+      passage: "US Army special operations history, the assault in small boats between the islands; US Navy chronology, 30 November 1951; claim 060.16"
+      basis: reconstruction
+      why: "The boats cross between the islands, and the guns that fire for them stand on Ka-do, which Chinese troops hold since early November. No source names the beach they left, so the start at Ka-do is inferred."
+  markers:
+    taehwa-do:
+      name: Taehwa-do
+      what: "the island the guerrillas hold until the night of 30 November, where Chinese troops land; the battle card stands on it"
+      note: "Chinese troops land and take it, night of 30 November 1951"
+      holder: contested
+      basis: sourced
+      rank: 3
+    ka-do:
+      name: Ka-do
+      what: "the island north of Taehwa-do that Chinese troops took in early November; their guns fire from it during the landing"
+      note: "Chinese guns here fire for the landing, 30 November 1951"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    yongampo-november:
+      name: Yongampo
+      what: "the town the Chinese bombers pass over before they reach the sea, where the Sabres attack them"
+      note: "Sabres attack the bombers off this coast, 30 November 1951"
+      holder: north-korea
+      basis: sourced
+    hwangto-do-november:
+      name: Hwangto-do
+      what: "the island in the south of Wonsan harbour that North Koreans raid in sampans and do not keep"
+      note: "North Koreans raid it by night, 28 to 29 November 1951"
+      holder: south-korea
+      basis: sourced
+      rank: 2
+    wonsan-november:
+      name: Wonsan
+      what: "the northern port whose harbour islands South Korean marines hold; it shows the reader where Hwangto-do lies"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+  unmarked:
+    Tan-do: "it falls with Ka-do, which lies next to it and is marked"
+    Sohwa-do: "a small island close to Taehwa-do, whose icons would cover it"
+    Sinmi-do: "lost in October, before the page's days; the text names it in passing"
+    Baengnyeong-do: "the base of the partisans' American command; the text names it in passing"
+    Cho-do: "an island still held; the next pages need it and this one names it in passing"
+    Sok-to: "an island still held, beside Cho-do; named in passing"
+    Panmunjom: "where the truce talks are held, south of the frame"
+    the Yalu: "a river the map draws"
+    the Yalu Gulf: "the water round Taehwa-do, which the marker of the island shows"
+    Korea: "the whole country, named in passing"
+    Kosong: "the east end of the front, which the edge of the zones shows"
+    Munsan: "the west end of the front, which the edge of the zones shows"
+the-meteors-over-sunchon:
+  bbox: [124.9, 37.4, 127.3, 39.8]
+  zones: [north-korea-1950, south-korea-1951-12-01]
+  routes:
+    - id: 77-squadron-1951-sunchon
+      family: britain
+      stations: [Gimpo, Sunchon]
+      passage: "Wikipedia, No. 77 Squadron RAAF, Korean War (the move to the airfield in July 1951); Anzac Portal, MiGs versus Meteors (1 December 1951); claims 060.25, 060.31, 060.32"
+      basis: reconstruction
+      why: "The squadron had its Meteors at Gimpo from July 1951, and the fight was over Sunchon. No source gives the way the sweep flew, so the line joins the two places."
+  markers:
+    sunchon-december:
+      name: Sunchon
+      what: "the town north of Pyongyang over which the MiG-15s attack the Meteors; the battle card stands on it"
+      note: "MiG-15s shoot down three Meteors, 1 December 1951"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    pyongyang-winter:
+      name: Pyongyang
+      what: "the northern capital, which shows where Sunchon lies; two pages share it, so it has no note"
+      holder: north-korea
+      basis: sourced
+    gimpo-december-1951:
+      name: Gimpo
+      what: "the airfield near Seoul where 77 Squadron has its Meteors"
+      note: "The airfield of 77 Squadron and its Meteors"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Korea: "the whole country, named in passing"
+    Kosong: "the east end of the front, which the edge of the zones shows"
+    Munsan: "the west end of the front, which the edge of the zones shows"
+the-death-of-george-davis:
+  bbox: [124.2, 38.4, 126.4, 40.4]
+  zones: [north-korea-1950, south-korea-1951-12-01]
+  routes:
+    - id: chinese-10th-regiment-1952-taegwan-dong
+      family: china
+      stations: [Antung, Taegwan-dong]
+      passage: "People's Political Consultative Daily, the Chinese 4th Air Division (10 February 1952); claim 060.42"
+      basis: reconstruction
+      why: "The Chinese account has the division based at Antung from January 1952 and the 10th Regiment fly to the sky over Taegwan-dong. The line between the two is inferred."
+    - id: chinese-12th-regiment-1952-kusong
+      family: china
+      stations: [Antung, Kusong, Taechon]
+      passage: "People's Political Consultative Daily, the Chinese 4th Air Division (10 February 1952); claims 060.42, 060.43"
+      basis: reconstruction
+      why: "The Chinese account has the 12th Regiment fly to the Kusong area and its third group, under Zhang Jihui, fight over Taechon. The line between the places is inferred."
+    - id: george-davis-1952-pakchon
+      family: usa
+      stations: [Kunu-ri, Pakchon]
+      passage: "Futrell, the air battles of February 1952 (10 February); People's Political Consultative Daily, the search for the wreck; claims 060.38, 060.39, 060.45"
+      basis: reconstruction
+      why: "Both ends have a source: Davis covered the attack on the railway near Kunu-ri, and by the Chinese account his wreck lay in Pakchon county. The course between them is not known. Futrell has him fly toward the Yalu first, and gives no place for the fight, so the line joins the two ends alone."
+  markers:
+    kunu-ri-february:
+      name: Kunu-ri
+      what: "the railway town where American fighter-bombers attack while Davis and his Sabres cover them"
+      note: "Sabres cover an attack on the railway, 10 February 1952"
+      holder: north-korea
+      basis: sourced
+    pakchon-february:
+      name: Pakchon
+      what: "the county where Chinese search parties found the wreck of Davis's Sabre; the battle card stands here"
+      note: "The Chinese find the wreck in this county, February 1952"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    taechon-february:
+      name: Taechon
+      what: "the town over which Zhang Jihui fought on 10 February, by the Chinese account"
+      note: "Zhang Jihui's group fights overhead, 10 February 1952"
+      holder: north-korea
+      basis: sourced
+    antung-february-1952:
+      name: Antung
+      what: "the Chinese town on the Yalu from whose airfield the Chinese 4th Air Division flies"
+      note: "36 Chinese MiG-15s take off, 10 February 1952"
+      holder: none
+      basis: reconstruction
+      why: "The Chinese account has the division move to Antung for the fighting that began on 30 January 1952, and has the 36 aircraft take off on 10 February without naming the airfield again."
+    pyongyang-winter:
+      name: Pyongyang
+      what: "the northern capital, whose railways are open again by December; two pages share it, so it has no note"
+      holder: north-korea
+      basis: sourced
+    cho-do:
+      name: Cho-do
+      what: "the island off the west coast that stays in United Nations hands through the winter"
+      note: "Held by the United Nations side through the winter"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Sok-to: "the island beside Cho-do, whose marker stands for both"
+    Kusong: "a place the Chinese regiments flew to, a station of a route; its icon would be the eighth"
+    Taegwan-dong: "a place the Chinese regiments flew to, a station of a route; its icon would be the eighth"
+    Samgwang-ri: "the village of the wreck, in Pakchon county, whose marker stands for it"
+    the Yalu: "a river the map draws"
+    Korea: "the whole country, named in passing"
+the-raid-on-yang-do:
+  bbox: [129.1, 40.6, 129.75, 40.88]
+  zones: [north-korea-1950, south-korea-1951-12-01]
+  routes:
+    - id: north-koreans-1952-yang-do
+      family: north-korea
+      stations: ["the mainland coast opposite", Yang-do]
+      passage: "Field, Two More Years (20 February 1952); US Navy chronology, 20 February 1952; claims 060.47, 060.49"
+      basis: reconstruction
+      why: "The sources have the sampans cross from the mainland to Yang-do and name no beach. The start is inferred at the nearest stretch of the coast."
+    - id: north-koreans-1952-east-yang-do
+      family: north-korea
+      stations: ["the mainland coast opposite", East Yang-do]
+      passage: "US Navy chronology, 20 February 1952; Field, Two More Years; claims 060.47, 060.49"
+      basis: reconstruction
+      why: "The second group of sampans makes for East Yang-do. Its beach is not named either, so the start is the same stretch of the coast."
+    - id: taupo-1952-yang-do
+      family: britain
+      stations: ["the sea to the north", "the strait off Yang-do"]
+      passage: "Field, Two More Years (20 February 1952); National Museum of the Royal New Zealand Navy, Korea and the RNZN; claim 060.52"
+      basis: reconstruction
+      why: "Field has the ships on patrol to the north and the fight in the two-mile strait, and the museum has Taupo move in between. Neither gives a position to the north, so the start is a short way off the coast at the edge of the frame."
+    - id: endicott-and-shelton-1952-yang-do
+      family: usa
+      stations: ["the sea to the north", "the strait off Yang-do"]
+      passage: "Field, Two More Years (20 February 1952); US Navy chronology, 20 February 1952; claim 060.52"
+      basis: reconstruction
+      why: "The two American ships come down with Taupo, from a position no source gives. Endicott fires on the sampans in the strait and Shelton on the guns ashore."
+  markers:
+    yang-do:
+      name: Yang-do
+      what: "the island where the raiders land and South Korean marines beat them; the battle card stands on it"
+      note: "The garrison beats the landing, 20 February 1952"
+      holder: contested
+      basis: sourced
+      rank: 2
+    east-yang-do:
+      name: East Yang-do
+      what: "the eastern island of the group, attacked at the same time; the raiders leave it by daylight"
+      note: "Attacked too; the raiders leave by daylight"
+      holder: contested
+      basis: sourced
+      rank: 1
+    songjin-february:
+      name: Songjin
+      what: "the northern port on the mainland south-west of the islands, which shows the reader where they lie"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Taehwa-do: "the island lost in December, on the other coast; named in passing"
+    Korea: "the whole country, named in passing"
+night-fighters-over-kwaksan:
+  bbox: [124.5, 37.8, 126.6, 40.0]
+  zones: [north-korea-1950, south-korea-1951-12-01]
+  routes: []
+  markers:
+    kwaksan:
+      name: Kwaksan
+      what: "the town with the railway bridges the B-29s fly against on the night of 10 June; the battle card stands on it"
+      note: "Two B-29s are lost to night fighters, 10 June 1952"
+      holder: north-korea
+      basis: sourced
+      rank: 3
+    chongju-march:
+      name: Chongju
+      what: "the west end of the stretch of railway bombed on 25 and 26 March"
+      note: "West end of the stretch bombed on 25 and 26 March 1952"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    sinanju-march:
+      name: Sinanju
+      what: "the east end of the stretch of railway bombed on 25 and 26 March, on the Chongchon"
+      note: "East end of the stretch, rebuilt by 30 March 1952"
+      holder: north-korea
+      basis: sourced
+    haeju-may:
+      name: Haeju
+      what: "the town near which partisans raid the mainland on 19 May"
+      note: "Partisans raid the coast near here, 19 May 1952"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Gimpo: "where the third, damaged B-29 landed; it lies south of the frame and the text only names it"
+    the Chongchon: "a river the map draws"
+    Korea: "the whole country, named in passing"

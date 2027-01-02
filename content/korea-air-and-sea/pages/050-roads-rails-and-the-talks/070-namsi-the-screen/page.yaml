@@ -1,0 +1,31 @@
+# Written by content/korea-air-and-sea/.plans/namsi-1951.mjs. Change it there and run it again.
+title: "Namsi: The Screen Is Boxed In"
+date: "23 October 1951"
+when: 1951-10-23
+zones: [north-korea-1950-cut-ef2c1d]
+routes: []
+sources:
+  - "Robert F. Futrell, The United States Air Force in Korea 1950-1953, chapter 13"
+  - "William T. Y'Blood, MiG Alley: The Fight for Air Superiority"
+bbox: [124.60093, 39.51291, 125.70194, 40.45374]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: fighter, at: [125.04602, 40.10093], width: 11000, depth: 7000, facing: 315, count: 5, id: sabres, name: '34 F-86 Sabres of the 4th Wing, the screen ahead of the bombers'}
+    - {side: soviet, type: fighter, at: [124.91718, 40.20044], width: 9000, depth: 6000, facing: 135, count: 3, id: migs-north, name: 'About 100 MiGs in all, by the American accounts, round the Sabres'}
+    - {side: soviet, type: fighter, at: [125.17486, 40.20044], width: 9000, depth: 6000, facing: 225, count: 3, id: migs-north, name: 'About 100 MiGs in all, by the American accounts, round the Sabres'}
+    - {side: soviet, type: fighter, at: [124.91718, 40.00142], width: 9000, depth: 6000, facing: 45, count: 3, id: migs-north, name: 'About 100 MiGs in all, by the American accounts, round the Sabres'}
+    - {side: soviet, type: fighter, at: [125.17486, 40.00142], width: 9000, depth: 6000, facing: 315, count: 3, id: migs-north, name: 'About 100 MiGs in all, by the American accounts, round the Sabres'}
+    - {side: usa, type: heavy-bomber, at: [125.21, 39.72098], width: 7500, depth: 7500, facing: 0, count: 1, id: charlie, name: 'Charlie, the leading flight of the 307th Wing, with Captain Shields in front; the three flights have eight B-29s together'}
+    - {side: usa, type: heavy-bomber, at: [125.13972, 39.62147], width: 7500, depth: 7500, facing: 0, count: 1, id: able, name: 'Able, a flight of the 307th Wing; the three flights have eight B-29s together'}
+    - {side: usa, type: heavy-bomber, at: [125.28028, 39.62147], width: 7500, depth: 7500, facing: 0, count: 1, id: baker, name: 'Baker, a flight of the 307th Wing; the three flights have eight B-29s together'}
+    - {side: usa, type: fighter, at: [125.02259, 39.67574], width: 9000, depth: 6000, facing: 0, count: 3, id: f84s, name: '55 F-84s of the 49th and 136th Wings, in all: the close escort'}
+    - {side: usa, type: fighter, at: [125.39741, 39.67574], width: 9000, depth: 6000, facing: 0, count: 3, id: f84s, name: '55 F-84s of the 49th and 136th Wings, in all: the close escort'}
+  arrows:
+    - {side: soviet, path: [[124.69463, 40.37232], [124.82347, 40.31805], [124.89375, 40.24567]], width: 1800, id: migs-north, name: The MiGs come at the Sabres}
+    - {side: soviet, path: [[124.76491, 40.4266], [124.97574, 40.34519], [125.12801, 40.25472]], width: 1800, id: migs-north, name: The MiGs come at the Sabres}
+    - {side: usa, path: [[125.10927, 39.6667], [125.10927, 39.72098], [125.10927, 39.77526]], width: 1800, id: charlie, name: The bombers fly on towards Namsi}
+  clashes:
+    - {at: [124.97574, 40.15521], size: 3500}
+    - {at: [125.1163, 40.04665], size: 3500}
+markers: [namsi-the-screen-sabres, namsi-the-screen-migs, namsi-the-screen-bombers, namsi-the-screen-f84s, namsi-airfield]

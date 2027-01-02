@@ -1,0 +1,7 @@
+On the direct way the steel-hulled Pledge leads, with Incredible and small wooden sweepers behind her. Each ship tows wires that cut the moorings of the mines, so that they float up and can be blown up by gunfire. A helicopter searches the water ahead. In the town of [Wonsan](@wonsan-1010) the 3rd and the Capital Divisions of the South Korean I Corps are moving in meanwhile.
+
+By late afternoon on 10 October the ships have swept a channel 3,000 yards wide for six to twelve miles in from the open sea. About twenty mines are destroyed, and no ship is hit. Then the helicopter reports a line of mines ahead, then a second, and in the end [five lines](@wonsan-the-direct-way-mines), all of them across the way to the beaches. To sweep through them all could take longer than the ten days that Captain Richard Spofford, who commands the sweepers, has been given.
+
+He gives up the direct way. On 11 October he sends his ships to the longer one, which Soviet ships used before the war. It passes north of [Yo-do](@yo-do-1010), between it and the smaller island of [Ung-do](@ung-do-1010), and he hopes to find fewer mines there. Now all three steel sweepers are at work, Pirate, Pledge and Incredible. Two wooden ones, Redhead and Kite, follow and mark the swept lane with buoys.
+
+The day goes well. 16 or 18 mines are destroyed, and by sunset the lane ends four or five miles from the islands. At midnight Spofford meets his captains and decides on an all-out effort in the morning.

@@ -1,0 +1,21 @@
+lnglat: [124.392, 40.115]
+name: "The bombers over the Sinuiju bridge"
+date: "12 April 1951"
+result: "Three B-29s are lost by the American count, and the bridge still stands"
+source: https://ru.wikipedia.org/wiki/Чёрный_четверг_(1951)
+default_language: en
+images: [sinuiju-bridge-bombed-1951]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["James Briggs"]
+    strength: "39 B-29s over the target, or 46, with 54 F-84s and F-86s above them*"
+    casualties: "Three B-29s lost and seven damaged by the American count; from six to twelve B-29s destroyed by Soviet and Russian counts*"
+  - name: "Soviet Union"
+    color: soviet
+    commanders: ["Ivan Kozhedub"]
+    strength: "About 40 MiG-15s by a Russian account; from about 50 to between 100 and 125 MiGs by American ones*"
+    casualties: "None lost by a Soviet pilot's account; four MiGs claimed by American Sabre pilots and ten by B-29 gunners, seven of them later credited*"

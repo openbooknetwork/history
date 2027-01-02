@@ -1,0 +1,21 @@
+lnglat: [125.933, 39.417]
+name: "The Meteors over Sunchon"
+date: "1 December 1951"
+result: "Soviet victory"
+source: https://anzacportal.dva.gov.au/node/676
+default_language: en
+families:
+  soviet: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+images: [meteor-77-squadron-gimpo]
+sides:
+  - name: "Soviet fighters"
+    color: soviet
+    commanders: []
+    strength: "Some 50 MiG-15s, more than 40, or at least 20*"
+    casualties: "At least 1 or 2 MiG-15s by the Australian and American counts, none by the Soviet count*"
+  - name: "Australian 77 Squadron"
+    color: britain
+    commanders: ["Gordon Steege"]
+    strength: "14 Meteors*"
+    casualties: "3 Meteors shot down*"

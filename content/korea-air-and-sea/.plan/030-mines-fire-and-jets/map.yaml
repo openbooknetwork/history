@@ -1,0 +1,260 @@
+# map.yaml of 030 mines-fire-and-jets: the cartographer and the map auditor read it. By page id. The phase pages of
+# wonsan-mines-1950 are drawn by the battle agents and have no entry here. A marker's point is the "about N E" of its
+# `what`; where a `what` gives none, no file read gives coordinates, and the point is the town on the base map.
+the-mines-of-wonsan:
+  bbox: [127.38, 39.08, 127.75, 39.36]
+  zones: [north-korea-1950, south-korea-1950-10-10]
+  markers:
+    wonsan-october:
+      name: "Wonsan"
+      what: "the port the second landing is aimed at; about 39.153 N 127.443 E. South Korean troops enter it by land on the day of the page"
+      note: "South Korean troops enter by land, 10 October 1950"
+      holder: contested
+      basis: sourced
+    kalma-october:
+      name: "Kalma peninsula"
+      what: "the peninsula in front of the town, with the beaches chosen for the landing; about 39.19 N 127.49 E, by the rough zones of this story"
+      note: "The beaches chosen for the American landing"
+      holder: north-korea
+      basis: sourced
+      why: "The tip of the peninsula is northern until 17 October in the map design, an inference from claim 030.16. The point stands on the tip."
+    yo-do-october:
+      name: "Yo-do"
+      what: "the island in the middle of the approach, about six miles out from the beaches; about 39.235 N 127.63 E. The direct way in passes south of it, the longer one north of it"
+      note: "The ways into the harbour pass south and north of it"
+      holder: north-korea
+      basis: sourced
+    ung-do-october:
+      name: "Ung-do"
+      what: "the smaller island north of Yo-do; about 39.285 N 127.63 E. The longer way in passes between the two"
+      note: "The longer way in passes between it and Yo-do"
+      holder: north-korea
+      basis: sourced
+    sin-do-october:
+      name: "Sin-do"
+      what: "the island between Yo-do and the Kalma peninsula, almost dead ahead for ships that come in by the longer way; about 39.212 N 127.535 E. No word here of the guns on it: they are found on a phase page"
+      note: "An island off the landing beaches"
+      holder: north-korea
+      basis: sourced
+    hwangto-do-october:
+      name: "Hwangto-do"
+      what: "the island in the southern part of the harbour; about 39.17 N 127.555 E"
+      note: "The island in the south of the harbour"
+      holder: north-korea
+      basis: reconstruction
+      why: "The US Navy chronology puts it in the southern part of the harbour and gives no coordinates (030.12). The point is that of the rough zones, a guess from the claims."
+  unmarked:
+    "Inchon": "The landing of September, on the west coast, far outside the close view of the harbour that the story's rules ask for."
+    "the Hodo peninsula": "The north side of the harbour, a name in the text at most. The base map draws it."
+    "Vladivostok": "Near the airfield that two American jets strafed by mistake, far outside the frame."
+    "Yeongdeok": "Near the place where Magpie sank, far down the coast outside the frame."
+    "the two ways in": "Neither is drawn here: both are the work of the sweepers, and the phase pages draw them."
+kanggye-burns:
+  bbox: [123.9, 39.3, 127.5, 41.6]
+  zones: [north-korea-1950, south-korea-1950-11-05]
+  markers:
+    kanggye:
+      name: "Kanggye"
+      what: "the town in the mountains that the B-29s burn; about 40.967 N 126.6 E by the Wikipedia article"
+      note: "B-29s burn the town with fire bombs, 5 November 1950"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    sinuiju-november:
+      name: "Sinuiju"
+      what: "the town on the Yalu near which the MiG-15s first attacked, on 1 November; about 40.1 N 124.4 E by the Wikipedia article. Pages of several days share this marker, so it has no note"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    "the Yalu": "The river on the border: the base map draws it."
+    "the Chongchon": "The river the front stands on: the edge of the southern zone follows it."
+    "Washington": "Where the fire bombing had been held back, off the map."
+    "Unsan": "Where Chinese and American troops first fought, a clause in the text. The land war is another story's."
+    "Chongjin": "Where the fire bombs fell the day before, outside the frame to the east."
+    "Najin": "Spared by MacArthur's order, far outside the frame."
+    "Suiho": "The dam that the order spares, a clause in the text."
+    "Mukden": "An airfield of the Soviet pilots, outside the frame. The page of the fighter corps marks it."
+    "Anshan": "As Mukden."
+jets-fight-jets:
+  bbox: [124.25, 39.99, 124.6, 40.2]
+  zones: [north-korea-1950]
+  routes:
+    - id: soviet-migs-1950-sinuiju
+      family: soviet
+      stations: ["Antung", "Sinuiju"]
+      passage: "Futrell, The United States Air Force in Korea, chapter 7, section 6, \"Air Battle at the Yalu\"; Y'Blood, MiG Alley"
+      basis: sourced
+      why: "Futrell has the MiGs come up from Antung, and Y'Blood has the Americans see eight of them across the river before they dive. The line is short and shows the crossing of the Yalu, not the turns of the fight. Shen Zhihua has the Soviet fighters based at Mukden and Anshan until about the end of the month (030.87), so the text says that they come over from Antung and not that they are based there."
+  markers:
+    sinuiju-november:
+      name: "Sinuiju"
+      what: "the town whose guns the American fighters attack; about 40.1 N 124.4 E by the Wikipedia article. The battle card stands just east of it, over the south bank. Shared with other pages, so no note"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    antung-november:
+      name: "Antung"
+      what: "the Manchurian town across the Yalu from which the MiGs come over; about 40.12 N 124.385 E, at the Chinese end of the bridges, whose Wikipedia article gives 40.1149 N 124.3915 E. Shared with other pages, so no note"
+      holder: none
+      basis: sourced
+  unmarked:
+    "the Yalu": "The river between the two towns: the base map draws it."
+sinuiju-burns:
+  bbox: [124.3, 40.04, 124.5, 40.16]
+  zones: [north-korea-1950]
+  markers:
+    sinuiju-november:
+      name: "Sinuiju"
+      what: "the town that is burned; about 40.1 N 124.4 E by the Wikipedia article. Shared with other pages, so no note"
+      holder: north-korea
+      basis: sourced
+      rank: 3
+    sinuiju-bridges-november:
+      name: "the Yalu"
+      what: "the two bridges side by side between Sinuiju and Antung, one for the railway and one older; about 40.1149 N 124.3915 E by the Wikipedia article on the older one"
+      note: "Nine B-29s bomb its two bridges; both stand, 8 November 1950"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    antung-november:
+      name: "Antung"
+      what: "the Manchurian town at the other end of the bridges, which the bombers may not touch; about 40.12 N 124.385 E. Shared with other pages, so no note"
+      holder: none
+      basis: sourced
+  unmarked:
+    "Manchuria": "The land beyond the river, a name in the text."
+    "Manpojin": "One of the towns in the count of 28 November, which the text only names, outside the frame."
+    "Hoeryong": "As Manpojin."
+    "Chosan": "As Manpojin."
+    "Huichon": "As Manpojin."
+    "Pyongyang": "Where the North Korean government came from, far outside the frame."
+    "Kanggye": "The town burned three days before, outside the frame."
+the-yalu-bridges:
+  bbox: [123.8, 38.3, 129.3, 42.0]
+  zones: [north-korea-1950, south-korea-1950-11-05]
+  routes:
+    - id: task-force-77-1950-sinuiju
+      family: usa
+      stations: ["the Sea of Japan", "Sinuiju"]
+      passage: "Field, History of United States Naval Operations: Korea, chapter 8, section 4, \"New Plans and New Problems\"; Futrell, chapter 7, section 6"
+      basis: reconstruction
+      why: "Field has the aircraft fly over 220 miles across high mountains, and the claims have the carriers in the Sea of Japan. No file read gives their position: the line starts in the sea off the east coast at about 39.9 N 128.5 E, some 220 miles from Sinuiju, and runs straight. It may not cross into Manchuria."
+    - id: task-force-77-1950-hyesanjin
+      family: usa
+      stations: ["the Sea of Japan", "Hyesanjin"]
+      passage: "Futrell, The United States Air Force in Korea, chapter 7, section 6; Cagle and Manson, The Sea War in Korea"
+      basis: reconstruction
+      why: "The carrier aircraft brought down two bridges at Hyesanjin (030.73). The line starts at the same inferred point as the one to Sinuiju and runs straight. No file read gives the day of these attacks."
+  markers:
+    sinuiju-november:
+      name: "Sinuiju"
+      what: "where the road bridge falls and the railway bridge stands; about 40.1 N 124.4 E. Shared with other pages, so no note"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    antung-november:
+      name: "Antung"
+      what: "the Manchurian end of the bridges, with the guns that may not be attacked; about 40.12 N 124.385 E. It waits under Sinuiju at this scale, and the text links it. Shared with other pages, so no note"
+      holder: none
+      basis: sourced
+      rank: 1
+    hyesanjin:
+      name: "Hyesanjin"
+      what: "the town far up the Yalu where two lighter bridges fall, today Hyesan"
+      note: "Two bridges fall to carrier aircraft, November 1950"
+      holder: north-korea
+      basis: sourced
+      why: "Held by the north as the page opens on 9 November. American troops reach the town on 21 November, the last day of the page."
+    chinnampo:
+      name: "Chinnampo"
+      what: "the port of Pyongyang on the west coast, swept of mines; about 38.736 N 125.409 E by the Wikipedia article on Nampo"
+      note: "Swept of mines and open to all ships, 17 November 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    "the Sea of Japan": "Where the carriers lie: the first station of both routes."
+    "Pyongyang": "Named as the town that Chinnampo serves. The base map has it."
+    "Uiju": "Up to which the river was frozen, a few kilometres above Sinuiju: a name in the text."
+    "the Yalu": "The river on the border: the base map draws it."
+    "the Chongchon": "The river the western front stands on: the edge of the southern zone follows it."
+the-soviet-fighter-corps:
+  bbox: [122.4, 39.3, 126.6, 42.2]
+  zones: [north-korea-1950, south-korea-1950-11-27]
+  routes:
+    - id: soviet-fighters-1950-mukden-antung
+      family: soviet
+      stations: ["Mukden", "Antung"]
+      passage: "Shen Zhihua, Mao Zedong, Stalin and the Korean War (2003, in Chinese), second afterword: the paragraph on the forming of the corps"
+      basis: sourced
+      why: "Shen has the corps move from its bases at Mukden and Anshan to the airfield of Antung at about the time it was formed (030.87). The path of the flight is not given: draw it straight."
+    - id: soviet-fighters-1950-anshan-antung
+      family: soviet
+      stations: ["Anshan", "Antung"]
+      passage: "Shen Zhihua, Mao Zedong, Stalin and the Korean War (2003, in Chinese), second afterword: the paragraph on the forming of the corps"
+      basis: sourced
+      why: "As the route from Mukden."
+  markers:
+    mukden:
+      name: "Mukden"
+      what: "the Manchurian city, today Shenyang, from whose airfield the Soviet fighters flew at first"
+      note: "A base of the Soviet fighters until about November 1950"
+      holder: none
+      basis: sourced
+    anshan:
+      name: "Anshan"
+      what: "the Manchurian city south of Mukden, the other first base of the Soviet fighters"
+      note: "A base of the Soviet fighters until about November 1950"
+      holder: none
+      basis: sourced
+    antung-november:
+      name: "Antung"
+      what: "the town on the Yalu whose airfield the Soviet fighters move to; about 40.12 N 124.385 E. Shared with other pages, so no note"
+      holder: none
+      basis: sourced
+      rank: 2
+    sinuiju-november:
+      name: "Sinuiju"
+      what: "the Korean end of the bridges the corps is to cover; about 40.1 N 124.4 E. It waits under Antung at this scale, and the text links it. Shared with other pages, so no note"
+      holder: north-korea
+      basis: sourced
+      rank: 1
+    suiho-november:
+      name: "Suiho"
+      what: "the dam and power plant on the Yalu that the corps is to cover; about 40.462 N 124.963 E by the Wikipedia article on the dam"
+      note: "The power plant the corps is to cover"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    "the Yalu": "The river on the border: the base map draws it."
+    "the Chongchon": "The river toward which the western front falls back: the edge of the southern zone follows it."
+    "Manchuria": "The land the airfields lie in, named in the text alone."
+the-first-sabres:
+  bbox: [123.8, 37.2, 127.6, 40.5]
+  zones: [north-korea-1950, south-korea-1950-12-17]
+  routes:
+    - id: sabres-1950-gimpo-sinuiju
+      family: usa
+      stations: ["Gimpo", "Sinuiju"]
+      passage: "Y'Blood, MiG Alley: the passage on 17 December 1950; Futrell, chapter 8, section 2, \"Sabres to the Rescue\""
+      basis: sourced
+      why: "Four Sabres fly from Gimpo up to the Yalu and meet the MiGs a few miles south of Sinuiju. The path between is not given: draw it straight, and end it just short of the town, at the card."
+  markers:
+    gimpo-december:
+      name: "Gimpo"
+      what: "the American air base near Seoul from which the Sabres fly; about 37.558 N 126.791 E, as in the plan of korea-invasion-1950"
+      note: "The Sabres fly from here, December 1950"
+      holder: south-korea
+      basis: sourced
+    sinuiju-november:
+      name: "Sinuiju"
+      what: "the town on the Yalu a few miles south of which the fight begins; about 40.1 N 124.4 E. The battle card stands a little south of it. Shared with other pages, so no note"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    "the Yalu": "The river the MiGs run for: the base map draws it."
+    "Washington": "Where the Sabres were promised, off the map."
+    "the Pacific": "The ocean the Sabres crossed by ship, off the map."
+    "Pyongyang": "Given up on 5 December, a clause on the state of the front. The base map has it."
+    "Wonsan": "Given up by 15 December, a clause on the state of the front."
+    "the 38th parallel": "The line the Eighth Army has drawn back to: the edge of the southern zone follows it."
+    "Seoul": "Says where Gimpo lies. The base map has it."

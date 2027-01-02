@@ -1,0 +1,21 @@
+lnglat: [126.88, 37.56]
+name: "Air battles over Gimpo"
+date: "27 June 1950"
+result: "American victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Kimpo_Airfield
+default_language: en
+images: [f-82-twin-mustang-korea]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["James Little"]
+    strength: "5 F-82s at noon and 4 F-80s in the afternoon*"
+    casualties: "No aircraft lost*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: []
+    strength: "5 Yaks at noon and 8 Il-10s in the afternoon*"
+    casualties: "7 aircraft shot down, by the American count*"

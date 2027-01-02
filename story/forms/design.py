@@ -111,6 +111,7 @@ class Family(Form):
     pattern: one_of("hatch", "cross", "dots") | None = None
     opacity: Num | None = None
     aliases: list[Text] | None = None
+    holds_land: Flag | None = None
     sections: list[Number]
 
     def alike(self, other):

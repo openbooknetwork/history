@@ -1,0 +1,147 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+the-june-offensive:
+  bbox: [127.52, 38.27, 128.0, 38.48]
+  zones: [north-korea-1952, south-korea-1953-06-05]
+  routes:
+    - id: chinese-1953-june-bukhan
+      family: china
+      stations: [Hill 973, the Bukhan]
+      passage: "Hermes, Truce Tent and Fighting Front, ch. XXI, the nine days from 10 June 1953; Miller, Korea 1951-1953, ch. X, the same attack"
+      basis: reconstruction
+      why: "Hermes and Miller have the South Korean 5th Division driven from Hill 973 on 10 June back to the Bukhan by 14 or 15 June. Miller puts the end where the river turns sharply east. The way between the two is inferred, and the line starts on the hill, since no file gives the place the Chinese came from."
+  markers:
+    kumsong-june:
+      name: Kumsong
+      what: "the town north of the bulge, behind the northern front; the bulge has its name"
+      holder: north-korea
+      basis: sourced
+    hill-973:
+      name: "Hill 973"
+      what: "the main height of the right regiment of the South Korean 5th Division, east of the Bukhan, lost on the first night"
+      note: "Taken by the Chinese, night of 10 June 1953"
+      holder: contested
+      basis: reconstruction
+      why: "Hermes gives the hill ten miles northwest of Heartbreak Ridge and six miles southeast of the Capitol Hill sector, on the main line east of the river. The point is inferred from these distances."
+      rank: 2
+    hill-882:
+      name: "Hill 882"
+      what: "the hill beside Hill 973 on the same ridge, lost on the same night"
+      note: "Taken by the Chinese, night of 10 June 1953"
+      holder: contested
+      basis: reconstruction
+      why: "Hermes names it with Hill 973, on the main ridge that leads east to the Christmas Hill area, four miles northwest of it. The point beside Hill 973 is inferred from that."
+      rank: 1
+    capitol-hill-june:
+      name: "Capitol Hill"
+      what: "the sector of the South Korean 8th Division west of the Bukhan, attacked from the night of 12 June; still southern on the day the page opens"
+      note: "The Chinese attack here from the night of 12 June 1953"
+      holder: south-korea
+      basis: reconstruction
+      why: "Hermes puts the sector six miles northwest of Hill 973. The point on the line of 10 June is inferred from that distance."
+    bukhan-june:
+      name: "the Bukhan"
+      what: "the bend where the river turns sharply east, to which the 5th Division is driven back; behind the southern line on the day the page opens"
+      note: "The South Koreans are back at the river by 15 June 1953"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Gimhwa: "the western foot of the bulge, west of the frame"
+    Mundung-ni: "the eastern end of the bulge, named for its course alone"
+    "Heartbreak Ridge": "east of the frame, named only to place the two hills"
+
+outpost-harry:
+  bbox: [127.14, 38.2, 127.52, 38.4]
+  zones: [north-korea-1952, south-korea-1953-06-05]
+  markers:
+    outpost-harry:
+      name: "Outpost Harry"
+      what: "the outpost, a hill some 400 metres in front of the American main line. The battle card stands here, and this marker waits under it, so the text links it. The report of the 15th Infantry gives the grid reference CT508422, and the Wikipedia article 38.3184 N, 127.2931 E: the two agree"
+      note: "Attacked from 10 to 18 June 1953, and held"
+      holder: contested
+      basis: sourced
+    jackson-heights-june:
+      name: "Jackson Heights"
+      what: "the height northwest of the outpost, Chinese ground by June 1953, from which some 250 Chinese are seen to come on the first evening"
+      note: "Chinese troops come off it, evening of 10 June 1953"
+      holder: north-korea
+      basis: reconstruction
+      why: "Hermes puts Outpost Harry two and a half miles southeast of Jackson Heights. The point is that distance northwest of the outpost, whose place is sourced. The line of the map design should pass south of it and leave the outpost southern."
+    cheorwon-june:
+      name: Cheorwon
+      what: "the town at the western end of the main line behind the outpost; it stands for the valley the line starts from"
+      holder: south-korea
+      basis: sourced
+    gimhwa-june:
+      name: Gimhwa
+      what: "the town at the eastern end of the same line"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    "Star Hill": "the Chinese hill some 300 to 350 metres north of the outpost, too near for an icon of its own; the text names it"
+    Kumsong: "named only for the main attack further east, outside the frame"
+
+rhee-frees-the-prisoners:
+  bbox: [125.7, 34.3, 129.9, 38.5]
+  zones: [north-korea-1952, south-korea-1953-06-18]
+  markers:
+    busan-camp-june:
+      name: Busan
+      what: "one of the four camps of the first night; the marker stands on the city, since no file gives the camp's place in it"
+      note: "Prisoners break out before dawn, 18 June 1953"
+      holder: south-korea
+      basis: sourced
+    masan-camp:
+      name: Masan
+      what: "one of the four camps of the first night; the marker stands on the town"
+      note: "Prisoners break out before dawn, 18 June 1953"
+      holder: south-korea
+      basis: sourced
+    nonsan-camp:
+      name: Nonsan
+      what: "one of the four camps of the first night; the marker stands on the town"
+      note: "Prisoners break out before dawn, 18 June 1953"
+      holder: south-korea
+      basis: sourced
+    sang-mu-dai-camp:
+      name: Sangmudae
+      what: "one of the four camps of the first night, at the army camp of that name; the marker stands by Gwangju"
+      note: "Prisoners break out before dawn, 18 June 1953"
+      holder: south-korea
+      basis: reconstruction
+      why: "No file read says where Sangmudae lies. The point by Gwangju is inferred: the UN Command's list of four camps has Busan, Masan, Nonsan and Sangmudae, the Encyclopedia of Korean Culture names Busan, Gwangju and Nonsan, and Hermes, ch. X, has the South Korean army's training centre at Gwangju from January 1952."
+    seoul-june:
+      name: Seoul
+      what: "where President Rhee gives the order and says so the same day"
+      note: "Rhee says that he gave the order, 18 June 1953"
+      holder: south-korea
+      basis: sourced
+    panmunjom-june:
+      name: Panmunjom
+      what: "where the talks are held; in the family demilitarized"
+      note: "The talks stand still from 20 June to 10 July 1953"
+      holder: none
+      basis: sourced
+  unmarked:
+    Korea: "the whole country, and a part of the name of an encyclopedia"
+    Geoje-ri: "a camp of the longer Korean list; no file read says where it lies"
+    Gaya-ri: "a camp of the longer Korean list; no file read says where it lies"
+    Gwangju: "a camp of the longer Korean list; the marker of Sangmudae stands beside it"
+
+pork-chop-in-july:
+  bbox: [126.94, 38.19, 127.09, 38.28]
+  zones: [north-korea-1952, south-korea-1953-06-18]
+  markers:
+    pork-chop-july:
+      name: "Pork Chop"
+      what: "the outpost of one company in front of the US 7th Division. The battle card stands here, and this marker waits under it, so the text links it. The Wikipedia article gives 38.2414 N, 127.0194 E"
+      note: "Attacked late in the evening of 6 July 1953"
+      holder: contested
+      basis: sourced
+    old-baldy-july:
+      name: "Old Baldy"
+      what: "the hill beside Pork Chop, Chinese since March. The Wikipedia article gives 38.2286 N, 127.0036 E"
+      note: "Chinese since the end of March 1953"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Arrowhead: "it has a line alone, by the story's rules, and lies northeast of the frame"

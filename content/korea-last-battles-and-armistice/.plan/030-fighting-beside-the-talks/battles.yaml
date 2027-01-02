@@ -1,0 +1,152 @@
+# The battles of section 030. Each has a card alone.
+- id: canadians-may-1953
+  page: the-canadians-on-hill-187
+  phases: false
+  name: "Battle of Hill 187"
+  date: "2 – 3 May 1953"
+  site: "the ridge west of Hill 187"
+  sides:
+    - name: "Canada"
+      family: canada
+      commanders: ["J. V. Allard", "E. H. Hollyer"]
+      strength: "One company on the ridge, and a patrol of 16 men from another (Wood)"
+      strength_claims: ["030.1", "030.3", "030.5"]
+      casualties: "26 killed, 27 wounded and seven taken prisoner, and of the Korean soldiers with them four killed, 14 wounded and four missing (Wood); 33 dead, 41 wounded and 11 missing by other counts (Wikipedia)"
+      casualties_claims: ["030.12"]
+      casualties_cover: ["3rd Battalion, Royal Canadian Regiment"]
+      casualties_missing:
+        "3rd Battalion, Princess Patricia's Canadian Light Infantry": "Battle_of_Hill_187.wiki gives four dead, two of them gunners, and seven wounded. No claim holds the figure."
+        "81st Field Regiment, Royal Canadian Artillery": "Its guns fired in the defence. Battle_of_Hill_187.wiki gives two dead, and no claim holds the figure."
+        "Lord Strathcona's Horse": "Tanks of its B Squadron fired in support, in Wood. No file read gives its losses."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Three groups of about 15 men, two of platoon size and a company in reserve, with patrols and wire parties (Wood)"
+      strength_claims: ["030.8"]
+      casualties_missing:
+        "the Chinese force on Hill 187": "No file read gives a count or names the unit. Hollyer recalled the losses as heavy, in Wood."
+  outcome: "The Chinese overrun a platoon's trenches and withdraw before dawn with prisoners"
+- id: kehuri-south-hill-1953
+  page: the-south-hill-of-kehuri
+  phases: false
+  name: "The South Hill of Kehuri"
+  date: "13 – 17 May 1953"
+  site: "the South Hill of Kehuri, in the Kumsong bulge"
+  sides:
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Two companies and a platoon, with over 120 mortars and guns (The Paper)"
+      strength_claims: ["030.16"]
+      casualties_missing:
+        "Chinese 67th Army": "No file read gives its losses on this hill."
+    - name: "South Korea"
+      family: south-korea
+      commanders: []
+      strength: "A company and a platoon (The Paper), close to 400 men (Guancha); up to two battalions in a counter-attack (Guancha)"
+      strength_claims: ["030.17", "030.20"]
+      casualties: "By the Chinese claim: some 260 killed or captured on 13 May (The Paper), and 1,300 dead and wounded from 14 to 17 May (Guancha)"
+      casualties_claims: ["030.19", "030.20"]
+      casualties_cover: ["South Korean 8th Division"]
+  outcome: "The Chinese take the hill and hold it"
+- id: hook-may-1953
+  page: the-dukes-on-the-hook
+  phases: false
+  name: "Third Battle of the Hook"
+  date: "28 – 29 May 1953"
+  site: "the Hook"
+  sides:
+    - name: "Britain"
+      family: britain
+      commanders: ["Joseph Kendrew"]
+      strength: "One battalion, with the guns of the Commonwealth Division (Kelly)"
+      strength_claims: ["030.26", "030.30"]
+      casualties: "24 killed, 105 wounded and 20 missing among all the UN troops (Wikipedia); in the Duke of Wellington's Regiment alone 20 killed, 86 wounded and 20 missing (Wikipedia), or 149 casualties, 28 of them killed (Kelly)"
+      casualties_claims: ["030.34"]
+      # The total of all the UN troops holds each of these, by the list in Third_Battle_of_the_Hook.wiki, under Aftermath.
+      # The list names no loss of the 1st Royal Tank Regiment, whose C Squadron fired in the defence (same file).
+      casualties_cover: ["1st Battalion, Duke of Wellington's Regiment", "1st Battalion, King's Regiment", "1st Battalion, Black Watch", "20th Field Regiment, Royal Artillery", "61st Light Regiment, Royal Artillery", "1st Royal Tank Regiment"]
+    - name: "China"
+      family: china
+      commanders: []
+      casualties: "By British estimates: 250 dead and 800 wounded (Kelly); 1,050 killed and over 800 wounded (Wikipedia)"
+      casualties_claims: ["030.35"]
+      casualties_cover: ["Chinese 120th Division or 133rd Division"]
+  outcome: "The British keep the Hook"
+- id: nevada-may-1953
+  page: the-turks-on-the-nevada-outposts
+  phases: false
+  name: "Battle of the Nevada outposts"
+  date: "28 – 29 May 1953"
+  site: "Carson, Elko and Vegas"
+  sides:
+    - name: "UN side"
+      family: turkey
+      commanders: ["Samuel T. Williams"]
+      forces:
+        - name: "Turkey"
+          family: turkey
+          commanders: ["Sırrı Acar"]
+          strength: "140 men on Vegas, 44 on Carson, 33 on Elko, 27 on Berlin and 16 on East Berlin at the start (Hermes)"
+          strength_claims: ["030.41"]
+          casualties: "150 killed and 245 wounded (Nalty); 104 killed, 324 wounded and 47 missing (Miller)"
+          casualties_claims: ["030.50"]
+          casualties_cover: ["Turkish brigade"]
+        - name: "United States"
+          family: usa
+          commanders: []
+          strength: "One company in the counter-attack (Hermes)"
+          strength_claims: ["030.45"]
+          casualties_missing:
+            "US 14th Infantry": "No file read gives the losses of its B Company. Hermes has over 150 killed and 245 wounded for the whole defence, which Nalty gives to the Turks."
+            "US 35th Infantry": "It helped the defence of Carson by fire, in Hermes. No file read gives its losses."
+            "US 1st Marine Division": "Its tanks and guns fired in support. Claim 030.74, from Meid, has one marine killed on the first night, in the action of the marine tanks. It is a figure of a part of the division on one night, and no file read gives the losses of the whole division."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Four battalions at the start, and more as the fight went on (Hermes)"
+      strength_claims: ["030.40"]
+      casualties: "By the estimates of the UN side: about 3,000 (Hermes); 2,200 killed and 1,057 wounded (Miller)"
+      casualties_claims: ["030.51"]
+      casualties_cover: ["Chinese 120th Division"]
+  outcome: "The UN side gives up Carson, Elko and Vegas"
+- id: hill-812-june-1953
+  page: hill-812
+  phases: false
+  name: "Battle of Hill 812"
+  date: "1 – 15 June 1953"
+  site: "Hill 812, northeast of the Punchbowl"
+  sides:
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "Two companies in the first attack (UN Command); about seven battalions from 7 to 15 June, as the UN Command reported (Hermes)"
+      strength_claims: ["030.53", "030.58"]
+      casualties_missing:
+        "the North Korean force on Hill 812": "No file read gives a count. Hermes says only that the North Koreans accepted their losses."
+    - name: "South Korea"
+      family: south-korea
+      commanders: []
+      casualties_missing:
+        "South Korean 12th Division": "No file read gives its losses on the hill."
+  outcome: "The North Koreans take the top of the hill and keep it"
+- id: anchor-hill-june-1953
+  page: anchor-hill-falls
+  phases: false
+  name: "Battle of Anchor Hill"
+  date: "June 1953"
+  site: "Anchor Hill, south of Kosong"
+  sides:
+    - name: "North Korea"
+      family: north-korea
+      commanders: []
+      strength: "A reinforced regiment in the first attack (UN Command)"
+      strength_claims: ["030.60"]
+      casualties_missing:
+        "the North Korean force on Anchor Hill": "No file read gives a count."
+    - name: "South Korea"
+      family: south-korea
+      commanders: []
+      casualties_missing:
+        "South Korean 15th Division": "That it held the hill is inferred from Hermes, who has it take over the position of the South Korean 5th Division, which had Anchor Hill, in late January 1953. No file read names the division that lost the hill in June, and none gives its losses: Hermes speaks only of a growing toll."
+  outcome: "The North Koreans take the hill, and the attempts to win it back are stopped"

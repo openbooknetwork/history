@@ -1,0 +1,36 @@
+# Written by content/korea-last-battles-and-armistice/.plans/triangle-hill-1952.mjs. Change it there and run it again.
+title: "Triangle Hill: Up the Two Arms"
+date: "14 – 24 October 1952"
+when: { from: 1952-10-14, to: 1952-10-24 }
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+  - "John Miller, Owen J. Carroll and Margaret E. Tackley, Korea 1951-1953 (US Army Center of Military History)."
+  - "Communiqués of the United Nations Command, October 1952, United Nations document S/2819."
+  - "\"Battle of Triangle Hill\", Wikipedia."
+bbox: [127.45158, 38.31633, 127.47734, 38.33841]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: infantry, at: [127.46394, 38.31778], width: 340, depth: 120, facing: 0, id: us-31st-3rd-battalion, name: '3rd Battalion, US 31st Regiment, under Lloyd R. Moses: back in the main line on the evening of 14 October'}
+    - {side: usa, type: infantry, at: [127.47539, 38.32321], width: 340, depth: 120, facing: 315, id: us-31st-1st-battalion, name: '1st Battalion, US 31st Regiment, under Lloyd R. Moses: back in the main line soon after midnight, in the night of 14 to 15 October'}
+    - {side: usa, type: infantry, at: [127.46274, 38.32398], width: 320, depth: 120, facing: 333, id: us-31st-2nd-battalion, name: '2nd Battalion, US 31st Regiment: takes the crest on 15 October and goes on to the foot of Pike''s Peak'}
+    - {side: usa, type: infantry, at: [127.46114, 38.32651], width: 320, depth: 120, facing: 333, id: us-17th-3rd-battalion, name: '3rd Battalion, US 17th Regiment, back from Pike''s Peak after the evening of 19 October'}
+    - {side: usa, type: infantry, at: [127.45953, 38.32904], width: 320, depth: 120, facing: 333, id: us-32nd-regiment, name: '2nd Battalion, US 32nd Regiment, on the left arm on 23 October'}
+    - {side: usa, type: infantry, at: [127.46887, 38.32353], width: 320, depth: 120, facing: 5, id: us-32nd-1st-battalion, name: '1st Battalion, US 32nd Regiment, thrown back to Sandy Ridge on 15 October'}
+    - {side: usa, type: infantry, at: [127.46944, 38.32805], width: 320, depth: 120, facing: 5, id: us-32nd-regiment, name: '3rd Battalion, US 32nd Regiment, on the right arm on 23 October'}
+    - {side: usa, type: infantry, at: [127.46978, 38.32954], width: 320, depth: 120, facing: 5, id: us-17th-2nd-battalion, name: '2nd Battalion, US 17th Regiment: takes Jane Russell Hill on 16 October'}
+    - {side: china, type: infantry, at: [127.45845, 38.33606], width: 380, depth: 120, facing: 160, id: chinese-45th-division, name: 'Infantry of the Chinese 45th Division, in the army of Qin Jiwei: three to six companies attack from Pike''s Peak on 23 October, or two in all by another account'}
+    - {side: china, type: infantry, at: [127.45318, 38.33578], width: 320, depth: 120, facing: 125, id: chinese-134th-regiment, name: 'Chinese 134th Regiment, 45th Division: two companies storm Pike''s Peak on 19 October'}
+    - {side: china, type: infantry, at: [127.47127, 38.33696], width: 380, depth: 120, facing: 185, id: chinese-135th-regiment, name: 'Chinese 135th Regiment, 45th Division: a battalion of it holds the whole hill on the morning of 14 October'}
+  arrows:
+    - {side: usa, path: [[127.4628, 38.31841], [127.46062, 38.31941], [127.46096, 38.32086], [127.46348, 38.32135]], width: 55, id: us-31st-3rd-battalion, name: The 3rd Battalion of the 31st Regiment attacks the crest on 14 October}
+    - {side: usa, path: [[127.47471, 38.32393], [127.47471, 38.32773], [127.4739, 38.33135], [127.47173, 38.33307]], width: 55, id: us-31st-1st-battalion, name: The 1st Battalion of the 31st Regiment reaches the top of Jane Russell Hill on 14 October}
+    - {side: usa, path: [[127.45913, 38.32592], [127.4549, 38.32846], [127.45341, 38.33135], [127.45581, 38.33289]], width: 55, id: us-17th-3rd-battalion, name: A company of the 17th Regiment reaches the top of Pike's Peak on 18 October}
+    - {side: china, path: [[127.47121, 38.33624], [127.47081, 38.33497], [127.4703, 38.33361]], width: 70, id: chinese-135th-regiment, name: The Chinese strike back at Jane Russell Hill on 14 October}
+    - {side: china, path: [[127.45409, 38.33524], [127.45501, 38.33452], [127.45627, 38.33361]], width: 70, id: chinese-134th-regiment, name: The Chinese win Pike's Peak back on the evening of 19 October}
+    - {side: china, path: [[127.45707, 38.33316], [127.4589, 38.33293], [127.46011, 38.3318], [127.46028, 38.33027]], width: 70, id: chinese-45th-division, name: 'The Chinese attack from Pike''s Peak on the night of 23 October, and fail'}
+    - {side: china, path: [[127.46062, 38.33551], [127.46497, 38.3347], [127.46898, 38.33334]], width: 70, id: chinese-45th-division, name: 'The Chinese attack at Jane Russell Hill on the night of 23 October, and fail'}
+  clashes: []
+markers: [triangle-hill-up-the-two-arms-hill, triangle-hill-up-the-two-arms-pikes-peak, triangle-hill-up-the-two-arms-jane-russell, triangle-hill-up-the-two-arms-sandy-ridge, triangle-hill-up-the-two-arms-moses, triangle-hill-up-the-two-arms-qin]

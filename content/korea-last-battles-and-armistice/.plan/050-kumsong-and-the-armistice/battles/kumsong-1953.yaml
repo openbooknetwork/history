@@ -1,0 +1,134 @@
+id: kumsong-1953
+name: "Battle of the Kumsong Bulge"
+date: "13 – 16 July 1953"
+sources:
+  - file: ".references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt"
+    gives: "the American army's history: the line of both sides, the blows of 13 and 14 July by division, the order to fall back, the front of 15 July and the American estimate of the Chinese losses"
+    claims: ["050.5", "050.6", "050.7", "050.12", "050.13", "050.14", "050.15", "050.19", "050.20", "050.21", "050.22", "050.24", "050.25", "050.26", "050.27", "050.28", "050.29", "050.30", "050.31", "050.36"]
+  - file: ".references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt"
+    gives: "a shorter American army history: the collapse of the Capital Division, the danger to the 6th, the new line on the south bank and the reliefs"
+    claims: ["050.13", "050.20", "050.21", "050.22", "050.26", "050.27", "050.28"]
+  - file: ".references/mod.gov.cn-gfbw-gfjy-index-16235847.txt"
+    gives: "the PLA Daily: the hour and the front of the attack, the three Chinese groups, the two divisions of the 24th Army, the peaks of Jiaoyanshan, the raid, the depth of the advance and the Chinese strength"
+    claims: ["050.8", "050.9", "050.11", "050.15", "050.16", "050.17", "050.18", "050.23", "050.24", "050.97"]
+  - file: ".references/thepaper.cn-newsDetail-forward-24008965.txt"
+    gives: "The Paper: the length of the opening fire, the raid, the depth on 14 July and the change to the defence"
+    claims: ["050.8", "050.9", "050.11", "050.18", "050.23", "050.24", "050.30"]
+  - file: ".references/news.12371.cn-2014-10-23-ARTI1414068129096299.shtml.txt"
+    gives: "a Chinese chronology: the units of the 24th Army and the regiments they attack, the American airborne troops beside the South Korean 9th Division, the US 3rd Division on its new positions, and the day Yang Yong took command"
+    claims: ["050.26", "050.27", "050.37", "050.97"]
+ground:
+  field: "The Kumsong bulge, hills and mountains that climb from some 400 metres in the west to over 1,000 in the east (050.5). The South Korean main line rests on the hills: it begins about three miles northeast of Gimhwa, runs northeast to the hills south of Kumsong, and then east for about ten miles towards the Bukhan. Jiaoyanshan commands the northeast of the bulge (050.16), and its point is that of the page's map, a reconstruction. The base of the bulge is the lower course of the Kumsong River, where it runs from west to east to the Bukhan: the line the divisions are ordered back to, and its south bank by a second American history (050.21). The ground file has the Kumsong River and the Bukhan in their course of today, from OpenStreetMap. In that course the Kumsong River first comes down from Kumsong through the middle of the bulge, from north to south, and only then turns east along the base: the upper stretch is no line that either side is said to hold. A reservoir of later years fills the valleys today, and is not drawn. No source gives the run of the front from hill to hill, and it follows the zones of the story."
+  facing: "The South Koreans face northwest on the left shoulder, north in the middle and northeast to east on the right, along the bend of the line. The Chinese come from the northwest, the north and the northeast, and push south. The facings are a reconstruction from the course of the line (050.5)."
+  front: "25 kilometres for the whole attack (PLA Daily, 050.11); unknown for each division"
+  water: true
+  basis: sourced
+sides:
+  - name: "UN Command"
+    family: south-korea
+    units:   # from west to east along the front of 13 July, then those who come up from behind
+      - { id: rok-ninth, type: "infantry, South Korean 9th Division of the US IX Corps", strength: unknown, claim: "050.7", formation: "South Korean 9th Division" }
+      - { id: rok-capital, type: "infantry, South Korean Capital Division of the US IX Corps, on the left shoulder", strength: unknown, claim: "050.12", formation: "South Korean Capital Division" }
+      - { id: rok-sixth, type: "infantry, South Korean 6th Division of the II Corps", commander: "Chung Il-kwon (II Corps)", strength: unknown, claim: "050.7", formation: "South Korean 6th Division" }
+      - { id: rok-eighth, type: "infantry, South Korean 8th Division of the II Corps", commander: "Chung Il-kwon (II Corps)", strength: unknown, claim: "050.7", formation: "South Korean 8th Division" }
+      - { id: rok-third, type: "infantry, South Korean 3rd Division of the II Corps, on the right shoulder", commander: "Chung Il-kwon (II Corps)", strength: unknown, claim: "050.14", formation: "South Korean 3rd Division" }
+      - { id: rok-fifth, type: "infantry, South Korean 5th Division of the II Corps, at the east end", commander: "Chung Il-kwon (II Corps)", strength: unknown, claim: "050.7", formation: "South Korean 5th Division" }
+      - { id: rok-seventh, type: "infantry, South Korean 7th Division, beyond the 5th to the east", strength: unknown, claim: "050.14", formation: "South Korean 7th Division" }
+      - { id: us-third, type: "infantry, US 3rd Division, brought up behind the Capital Division", commander: "Maxwell Taylor (US Eighth Army)", strength: unknown, claim: "050.27", formation: "US 3rd Division" }
+      - { id: us-airborne, type: "airborne infantry, the 187th Airborne Regimental Combat Team, attached to the US 2nd Division", commander: "Maxwell Taylor (US Eighth Army)", strength: unknown, claim: "050.26", formation: "187th Airborne Regimental Combat Team" }
+      - { id: rok-eleventh, type: "infantry, South Korean 11th Division, from reserve", commander: "Chung Il-kwon (II Corps)", strength: unknown, claim: "050.28", formation: "South Korean 11th Division" }
+  - name: "China"
+    family: china
+    units:   # from west to east
+      - { id: division-72, type: "infantry, Chinese 72nd Division of the 24th Army", strength: "a reinforced regiment in the attack (Hermes)", claim: "050.12", formation: "Chinese 72nd Division" }
+      - { id: division-74, type: "infantry, Chinese 74th Division of the 24th Army", strength: unknown, claim: "050.97", formation: "Chinese 74th Division" }
+      - { id: division-203, type: "infantry, Chinese 203rd Division of the 68th Army, in the west group", commander: "Yang Yong (20th Army Group)", strength: unknown, claim: "050.12", formation: "Chinese 203rd Division" }
+      - { id: division-130, type: "infantry, Chinese 130th Division of the 54th Army, in the west group", commander: "Yang Yong (20th Army Group)", strength: unknown, claim: "050.16", formation: "Chinese 130th Division" }
+      - { id: division-204, type: "infantry, Chinese 204th Division of the 68th Army, in the west group", commander: "Yang Yong (20th Army Group)", strength: "four battalions in the first attack (Hermes)", claim: "050.13", formation: "Chinese 204th Division" }
+      - { id: centre-group, type: "infantry, the Chinese centre group: the 67th Army with the 135th and 202nd Divisions", commander: "Yang Yong (20th Army Group)", strength: unknown, claim: "050.16", formation: "the Chinese centre group" }
+      - { id: east-group, type: "infantry, of the Chinese east group: the 60th Army, the 181st Division and the 605th Regiment", commander: "Yang Yong (20th Army Group)", strength: unknown, claim: "050.16", formation: "Chinese 60th Army with the 605th Regiment" }
+      - { id: army-21, type: "infantry, Chinese 21st Army of the east group, east of the Bukhan", commander: "Yang Yong (20th Army Group)", strength: unknown, claim: "050.16", formation: "Chinese 21st Army" }
+phases:
+  - page: kumsong-the-blow-in-the-night
+    title: "The Blow in the Night"
+    opens: "Nine in the evening of 13 July. From west to east the South Korean line has rok-ninth, rok-capital on the left shoulder, rok-sixth and rok-eighth in the middle, rok-third on the right shoulder, rok-fifth at the east end, and rok-seventh beyond it. Opposite stand division-72 before the right flank of rok-ninth, division-74 beside it before the join of rok-ninth and rok-capital, a reconstruction from the regiments it attacks (050.97), division-203 before rok-capital and division-204 before rok-sixth. division-130 stands behind these two, a reconstruction, as its group is sourced and no claim gives a blow of its own. centre-group stands before rok-eighth, a reconstruction from its place between the other two groups. east-group stands before rok-third, a reconstruction from the same order, and army-21 is east of the Bukhan. More than 1,100 Chinese guns open fire."
+    moves:
+      - { unit: division-72, does: "strikes the right flank of the South Korean 9th Division with a reinforced regiment", basis: sourced, claim: "050.12" }
+      - { unit: division-74, does: "attacks with a part of the 72nd Division against the 26th Regiment of the Capital Division and a part of the 28th Regiment of the 9th, by the Chinese accounts; by one of them the two have the hills south of Juja-dong and west of Haengjeong and Hill 424.2 after about three hours, while another has the hills south of Juja-dong and west of Haengjeong attacked at 00:00 on 14 July and gives no hour for their fall", basis: sourced, claim: "050.97" }
+      - { unit: rok-ninth, does: "pulls back at Sniper Ridge so as not to be cut off", basis: reconstruction, why: "050.12 has the South Koreans pull back at Sniper Ridge and names no division; the ridge lies west of the bulge, on the side of the 9th" }
+      - { unit: division-203, does: "strikes the Capital Division on the left shoulder of the bulge", basis: sourced, claim: "050.12" }
+      - { unit: division-204, does: "attacks the 6th Division, four battalions against one outpost of its 19th Regiment", basis: sourced, claim: "050.13" }
+      - { unit: centre-group, does: "surrounds an outpost of the 8th Division with four companies", basis: reconstruction, why: "050.14 gives the four companies and not their division; the centre group is the one in the middle by 050.16" }
+      - { unit: centre-group, does: "breaks into the front positions and goes for Jiaoyanshan", basis: sourced, claim: "050.16" }
+      - { unit: east-group, does: "attacks a company outpost of the 3rd Division with a battalion", basis: reconstruction, why: "050.14 gives the battalion and not its division; the east group is the one at the right shoulder by 050.16" }
+      - { unit: army-21, does: "attacks the 5th and 7th Divisions to keep them busy", basis: reconstruction, why: "050.14 gives these attacks with no unit; 050.16 has the 21st Army east of the Bukhan, where it holds the troops opposite" }
+    decides: "By midnight the Chinese are up to a kilometre inside the main line in some places. The line is broken into and still stands."
+  - page: kumsong-the-shoulders-give-way
+    title: "The Shoulders Give Way"
+    opens: "The first hours of 14 July. The South Korean divisions stand in the same order, from rok-ninth in the west to rok-fifth in the east, up to a kilometre behind their old front; that the loss runs along the whole front is a reconstruction from the depth in some places. division-72 and division-74 are on the hills they have taken by one Chinese account, before rok-ninth and the left of rok-capital, a reconstruction from the phase before, as the Chinese accounts differ on the hour (050.97). division-203 is in the line of rok-capital, division-204 in that of rok-sixth, centre-group on the slopes of Jiaoyanshan and east-group before rok-third. The regiments of rok-third stand with the 22nd and 23rd in front and the 18th behind."
+    moves:
+      - { unit: centre-group, does: "has the middle and the east peak of Jiaoyanshan by 00:44, by the Chinese account", basis: sourced, claim: "050.17" }
+      - { unit: division-203, does: "sends a company and a scout squad dressed as South Koreans against the command post of the White Tiger regiment of the Capital Division, which Chinese accounts alone tell", basis: sourced, claim: "050.18" }
+      - { unit: division-204, does: "is in the main line of the 19th Regiment of the 6th Division by morning, with one battalion surrounded, and then swings west in part against the Capital Division", basis: sourced, claim: "050.13" }
+      - { unit: rok-capital, does: "gives way on its right and in its centre, where some of its men withdraw into the zone of the II Corps, and falls back in order on its left", basis: sourced, claim: "050.20" }
+      - { unit: rok-sixth, does: "pulls back, with its left flank bare, so as not to be cut off", basis: sourced, claim: "050.20" }
+      - { unit: east-group, does: "breaks through the outposts of the 3rd Division into its main line, and sends four companies through the sector of the 5th Division behind the 23rd Regiment", basis: reconstruction, why: "050.19 gives the attacks and not the units; the east group is the one at the right shoulder by 050.16" }
+      - { unit: east-group, does: "attacks west with the 181st Division towards the land north of the Kumsong River", basis: sourced, claim: "050.16" }
+      - { unit: rok-third, does: "holds with its three regiments until the Chinese are behind the 23rd, and then begins to pull back", basis: sourced, claim: "050.19" }
+      - { unit: rok-eighth, does: "falls back south of the Kumsong River on the order of General Taylor, as do the Capital, 6th, 3rd and 5th Divisions", basis: sourced, claim: "050.21" }
+      - { unit: rok-fifth, does: "falls back south of the Kumsong River on the same order", basis: sourced, claim: "050.21" }
+    decides: "Both shoulders of the bulge are lost, and the divisions between them leave it. Many units lose touch and do not stop at the river. By dusk the Chinese have come as far as 9.5 kilometres, by their own accounts."
+  - page: kumsong-a-new-front
+    title: "A New Front"
+    opens: "15 July. The front lies south of the Kumsong River, a reconstruction from the order to fall back and from the units that did not stop there. From west to east it has us-airborne beside rok-ninth, us-third with what is left of rok-capital, rok-eleventh, rok-eighth and rok-fifth. rok-sixth and rok-third are out of the line behind it. The Chinese stand opposite in the order of their attack, division-72, division-74, division-203 with division-130, division-204, centre-group and east-group, a reconstruction, as no claim gives their places on this day. army-21 is still at the Bukhan, by the same inference."
+    moves:
+      - { unit: us-airborne, does: "relieves a part of the South Korean 9th Division, on its left", basis: sourced, claim: "050.26" }
+      - { unit: us-third, does: "moves from blocking positions behind the Capital Division into its front, and takes command of what is left of it", basis: sourced, claim: "050.27" }
+      - { unit: rok-capital, does: "stands on the front as a remnant under the US 3rd Division", basis: sourced, claim: "050.29" }
+      - { unit: rok-eleventh, does: "comes up from reserve and relieves the 3rd Division, or the 6th by a second American history", basis: sourced, claim: "050.28" }
+      - { unit: rok-third, does: "leaves the line", basis: sourced, claim: "050.28" }
+      - { unit: rok-sixth, does: "leaves the line", basis: sourced, claim: "050.28" }
+      - { unit: rok-eighth, does: "stays on the front, east of the 11th Division", basis: sourced, claim: "050.29" }
+      - { unit: rok-fifth, does: "stays on the front, at its east end", basis: sourced, claim: "050.29" }
+      - { unit: division-204, does: "pushes on south on 15 and 16 July, more slowly, and then digs in", basis: reconstruction, why: "050.30 has the Chinese as a whole attack on both days, slow down and dig in, and names no division" }
+      - { unit: centre-group, does: "pushes on south on 15 and 16 July, more slowly, and then digs in", basis: reconstruction, why: "As for the 204th Division: 050.30 names no division" }
+      - { unit: east-group, does: "digs in on the ground it has won", basis: reconstruction, why: "As for the 204th Division: 050.30 names no division" }
+    decides: "The bulge is gone, and a new front stands south of it. The Chinese dig in and replace heavy losses. How deep they came is in dispute: about six miles, eight miles, or 15 kilometres by the Chinese accounts. On 16 July the South Korean II Corps is ordered to win back the line of the river."
+card:
+  site: "the Kumsong bulge, between Gimhwa, Kumsong and the Bukhan"
+  sides:
+    - name: "UN Command"
+      family: south-korea
+      commanders: ["Maxwell Taylor"]
+      forces:
+        - name: "South Korea"
+          family: south-korea
+          commanders: ["Chung Il-kwon"]
+          strength: "Six divisions on the front of the attack (Hermes), or four in the bulge (PLA Daily)"
+          strength_claims: ["050.7"]
+          casualties_missing:
+            South Korean 9th Division: "No file read gives its losses in these days."
+            South Korean Capital Division: "No file read gives its losses in these days."
+            South Korean 6th Division: "No file read gives its losses in these days."
+            South Korean 8th Division: "No file read gives its losses in these days."
+            South Korean 3rd Division: "No file read gives its losses in these days."
+            South Korean 5th Division: "No file read gives its losses in these days."
+            South Korean 7th Division: "No file read gives its losses in these days."
+            South Korean 11th Division: "No file read gives its losses in these days."
+        - name: "United States"
+          family: usa
+          commanders: []
+          strength: "One division, and an airborne regiment beside the South Korean 9th Division (Hermes)"
+          strength_claims: ["050.26", "050.27"]
+          casualties_missing:
+            US 3rd Division: "No file read gives its losses in these days."
+            187th Airborne Regimental Combat Team: "No file read gives its losses in these days."
+    - name: "China"
+      family: china
+      commanders: ["Yang Yong"]
+      strength: "240,000 men (PLA Daily, The Paper), with more than 1,100 guns (PLA Daily) or 1,360 (The Paper)"
+      strength_claims: ["050.8", "050.9"]
+      casualties: "Over 28,000 in the breakthrough and its aftermath, by the US Eighth Army's estimate (Hermes)"
+      casualties_claims: ["050.31"]
+      casualties_cover: ["Chinese 72nd Division", "Chinese 74th Division", "Chinese 203rd Division", "Chinese 130th Division", "Chinese 204th Division", "the Chinese centre group", "Chinese 60th Army with the 605th Regiment", "Chinese 21st Army"]
+  outcome: "Chinese victory: the South Koreans lose the Kumsong bulge"

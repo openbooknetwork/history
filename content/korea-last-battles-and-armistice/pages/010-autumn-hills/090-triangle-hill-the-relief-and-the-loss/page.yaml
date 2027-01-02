@@ -1,0 +1,32 @@
+# Written by content/korea-last-battles-and-armistice/.plans/triangle-hill-1952.mjs. Change it there and run it again.
+title: "Triangle Hill: The Relief and the Loss"
+date: "25 October – 5 November 1952"
+when: { from: 1952-10-25, to: 1952-11-05 }
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+  - "John Miller, Owen J. Carroll and Margaret E. Tackley, Korea 1951-1953 (US Army Center of Military History)."
+  - "Andrew J. Birtle, Years of Stalemate (US Army Center of Military History)."
+  - "Encyclopedia of Korean Culture, \"Sniper Ridge\"."
+  - "Xiaobing Li, \"China's War for Korea\", in In from the Cold (ANU Press, 2020)."
+  - "\"Battle of Triangle Hill\", Wikipedia."
+  - "\"Qin Jiwei\", Wikipedia."
+bbox: [127.45158, 38.31633, 127.47734, 38.33841]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: south-korea, type: infantry, at: [127.46417, 38.31778], width: 420, depth: 120, facing: 0, id: south-korean-2nd-division, name: 'South Korean 2nd Division under Chung Il-kwon: takes the hill over from the Americans, and loses the crest on 30 October'}
+    - {side: usa, type: infantry, at: [127.47539, 38.31914], width: 340, depth: 120, facing: 0, id: us-32nd-regiment, name: 'US 32nd Regiment, relieved with the rest of the US 7th Division'}
+    - {side: china, type: infantry, at: [127.45535, 38.33497], width: 380, depth: 120, facing: 150, id: chinese-45th-division, name: 'Infantry of the Chinese 45th Division, in the army of Qin Jiwei, holding Pike''s Peak'}
+    - {side: china, type: infantry, at: [127.46371, 38.33271], width: 420, depth: 120, facing: 180, id: chinese-29th-division, name: 'Infantry of the Chinese 29th Division, by one account: gathers behind the hill from 25 October, and attacks on 30 October, in ten companies with the 45th Division'}
+    - {side: china, type: infantry, at: [127.47127, 38.33696], width: 380, depth: 120, facing: 190, id: chinese-91st-regiment, name: 'Chinese 91st Regiment, 31st Division, by one account: fresh troops on 1 November'}
+  arrows:
+    - {side: usa, path: [[127.47081, 38.32647], [127.4731, 38.32366], [127.47505, 38.32004]], width: 55, id: us-32nd-regiment, name: The Americans leave the hill, style: dashed}
+    - {side: china, path: [[127.46371, 38.33189], [127.46417, 38.32773], [127.46451, 38.3224]], width: 70, id: chinese-29th-division, name: The Chinese sweep the crest on 30 October}
+    - {side: china, path: [[127.45684, 38.33425], [127.46016, 38.33253], [127.46096, 38.32773], [127.46314, 38.32221]], width: 70, id: chinese-45th-division, name: 'Men of the 45th Division join the attack of 30 October, by one account'}
+    - {side: china, path: [[127.4711, 38.33624], [127.47075, 38.33497], [127.4703, 38.33361]], width: 70, id: chinese-91st-regiment, name: The Chinese take Jane Russell Hill on 1 November}
+    - {side: south-korea, path: [[127.46337, 38.32149], [127.46074, 38.32113], [127.46005, 38.31959], [127.46154, 38.31823]], width: 55, id: south-korean-2nd-division, name: The South Koreans are driven from the crest on 30 October, style: dashed}
+    - {side: south-korea, path: [[127.46577, 38.31841], [127.46806, 38.31941], [127.46784, 38.32086], [127.46532, 38.3214]], width: 55, id: south-korean-2nd-division, name: The South Koreans attack in vain until 5 November}
+  clashes: []
+markers: [triangle-hill-the-relief-and-the-loss-hill, triangle-hill-the-relief-and-the-loss-pikes-peak, triangle-hill-the-relief-and-the-loss-jane-russell, triangle-hill-the-relief-and-the-loss-chung, triangle-hill-the-relief-and-the-loss-qin]

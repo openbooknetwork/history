@@ -1,0 +1,326 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+# The hills stand a few hundred yards from each other, so most frames are ten to twenty-five kilometres wide.
+# A marker that two pages of different days share (cheorwon-october, hook-autumn, warsaw-autumn,
+# samicheon-valley-autumn) has no note.
+arrowhead-the-hill-across-the-valley:
+  bbox: [127.0, 38.2, 127.28, 38.36]
+  zones: [north-korea-1952, south-korea-1952-10-06]
+  markers:
+    arrowhead-october:
+      name: Arrowhead
+      what: "Hill 281, held by the French Battalion. The battle's card stands on it"
+      note: "The French hold it from 6 to 12 October."
+      holder: south-korea
+      basis: reconstruction
+      why: "The sources differ on the side of White Horse it lies on (010.4). Hermes has it two miles southeast. Miller makes it the eastern end of the US I Corps line, next to White Horse on the left of the IX Corps, so that it lies to the west. The place follows Miller, as the front of the map design does, across the Yeokgokcheon valley from White Horse."
+    white-horse-october:
+      name: White Horse
+      what: "Hill 395, the aim of the main Chinese attack, held by the South Korean 9th Division"
+      note: "The main Chinese attack, from 6 October."
+      holder: south-korea
+      basis: sourced
+    yeokgokcheon-valley:
+      name: the Yeokgokcheon
+      what: "the stream in the valley between the two hills"
+      note: "The valley between the two hills."
+      holder: none
+      basis: sourced
+    cheorwon-october:
+      name: Cheorwon
+      what: "the town the two hills guard, five miles southeast of White Horse: the old town of the war years"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Panmunjom: "the page gives the end of the talks one line, and the village lies to the southwest, outside the frame."
+white-horse-the-warning:
+  bbox: [126.98, 38.2, 127.3, 38.43]
+  zones: [north-korea-1952, south-korea-1952-10-06]
+  markers:
+    white-horse-october:
+      name: White Horse
+      what: "Hill 395, the crest of a hill mass two miles long, northwest to southeast. The battle's card stands on it"
+      note: "The main Chinese attack, from 6 October."
+      holder: south-korea
+      basis: sourced
+    pongnae-reservoir:
+      name: the Pongnae reservoir
+      what: "the reservoir north of the hill, whose water the Chinese let out"
+      note: "The Chinese let its water out to flood the river."
+      holder: north-korea
+      basis: sourced
+    yeokgokcheon-valley:
+      name: the Yeokgokcheon
+      what: "the stream behind White Horse that the Chinese mean to flood, between the South Korean 9th and the US 2nd Divisions"
+      note: "The valley between the two hills."
+      holder: none
+      basis: sourced
+    cheorwon-october:
+      name: Cheorwon
+      what: "the town whose roads the hill guards, five miles to the southeast: the old town of the war years"
+      holder: south-korea
+      basis: sourced
+    arrowhead-october:
+      name: Arrowhead
+      what: "Hill 281, which the French hold on the same evening"
+      note: "The French hold it from 6 to 12 October."
+      holder: south-korea
+      basis: reconstruction
+      why: "As on the page before: Miller's place, west of White Horse across the valley, and not Hermes's, to the southeast (010.4)."
+sniper-ridge:
+  bbox: [127.36, 38.25, 127.6, 38.41]
+  zones: [north-korea-1952, south-korea-1952-10-14]
+  routes:
+    - id: south-korean-2nd-division-1952-sniper-ridge
+      family: south-korea
+      stations: [Gimhwa, Sniper Ridge]
+      passage: "Encyclopedia of Korean Culture, \"Sniper Ridge\" (E0049082): the attack of the 3rd Battalion, 32nd Regiment, at 05.00 on 14 October"
+      basis: reconstruction
+      why: "The sources give the ridge that was attacked, 7 km north of Gimhwa, and a southern line 200 yards from the Chinese one (010.29, 010.30), and no path. The line goes north from the side of the town up to the ridge."
+    - id: chinese-15th-army-1952-sniper-ridge
+      family: china
+      stations: [Osongsan, Sniper Ridge]
+      passage: "Encyclopedia of Korean Culture, \"Sniper Ridge\" (E0049082): the 15th Army, placed round Osongsan, strikes back from that night on"
+      basis: reconstruction
+      why: "The ridge is a spur that runs from Osongsan toward Gimhwa (010.30), and the army that strikes back stands round that mountain. That it came down the spur is inferred."
+  markers:
+    sniper-ridge-october:
+      name: Sniper Ridge
+      what: "the ridge the two sides take from each other for six weeks. The battle's card stands on it"
+      note: "Taken and lost by the South Koreans on 14 October."
+      holder: contested
+      basis: sourced
+    triangle-hill-october:
+      name: Triangle Hill
+      what: "the hill a little over a mile to the southwest, which the Americans attack on the same morning"
+      note: "The Americans attack it on 14 October."
+      holder: contested
+      basis: sourced
+    gimhwa-october:
+      name: Gimhwa
+      what: "the town south of the two hills, behind the southern line"
+      holder: south-korea
+      basis: sourced
+    osongsan-october:
+      name: Osongsan
+      what: "the mountain from which the ridge runs down toward Gimhwa, in Chinese hands"
+      note: "The Chinese 15th Army stands round the mountain."
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Pinpoint Hill: "the crest of Sniper Ridge, where the card and the marker of the ridge stand."
+    Hill A: "a part of Sniper Ridge, and no source read gives its exact place."
+    Hill Y: "a part of Sniper Ridge, and no source read gives its exact place."
+    the Dolbawi ridge: "a part of Sniper Ridge, and no source read gives its exact place."
+    Shangganling: "the Chinese name of the battle, and no place of the page."
+triangle-hill-two-battalions:
+  bbox: [127.4, 38.26, 127.54, 38.365]
+  zones: [north-korea-1952, south-korea-1952-10-14]
+  markers:
+    triangle-hill-october:
+      name: Triangle Hill
+      what: "Hill 598, the point of the V, at its south end. The battle's card stands here"
+      note: "The Americans attack it on 14 October."
+      holder: contested
+      basis: sourced
+    pikes-peak:
+      name: "Pike's Peak"
+      what: "the end of the left arm, where the Chinese have caves and tunnels for whole units"
+      note: "The end of the left arm, with deep tunnels."
+      holder: north-korea
+      basis: sourced
+    jane-russell-hill:
+      name: Jane Russell Hill
+      what: "the northern of the two heights on the right arm"
+      note: "The north end of the right arm."
+      holder: contested
+      basis: sourced
+    sandy-ridge:
+      name: Sandy Ridge
+      what: "the southern of the two heights on the right arm, between Jane Russell Hill and Hill 598"
+      note: "On the right arm, next to the main peak."
+      holder: contested
+      basis: sourced
+    sniper-ridge-october:
+      name: Sniper Ridge
+      what: "the ridge a little over a mile to the northeast, the South Korean part of the plan"
+      note: "Taken and lost by the South Koreans on 14 October."
+      holder: contested
+      basis: sourced
+    gimhwa-october:
+      name: Gimhwa
+      what: "the town less than three miles south of the line that the plan is to make safer"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Panmunjom: "the page names the end of the talks in a clause, and the village lies far outside the frame."
+    Shangganling: "the Chinese name of the battle, and no place of the page."
+jackson-heights:
+  bbox: [127.16, 38.22, 127.4, 38.385]
+  zones: [north-korea-1952, south-korea-1952-10-25]
+  routes:
+    - id: us-65th-regiment-1952-jackson-heights
+      family: usa
+      stations: [Cheorwon, Jackson Heights]
+      passage: "Villahermosa, \"The Battle of Jackson Heights (October 1952)\": the move up from two miles north of Cheorwon to a sector seven miles north of it. Hermes, p. 308"
+      basis: reconstruction
+      why: "The regiment comes up to a camp two miles north of Cheorwon, and G Company goes on to the height, eight miles northeast of the town (010.59, 010.60, 010.96). The path between is not given: the line runs up the east side of the plain."
+    - id: chinese-87th-regiment-1952-jackson-heights
+      family: china
+      stations: [Hill 391, Jackson Heights]
+      passage: "Hermes, p. 308-309: the attacks from the north on the evening of 27 October"
+      basis: reconstruction
+      why: "Hermes has one company come from the north, and then one from the north and one from the south. Villahermosa has two companies from two directions, mainly the southeast. The line shows the attack from the north, where Hill 391 lies; that it came over that hill is inferred."
+  markers:
+    jackson-heights:
+      name: Jackson Heights
+      what: "the bare rock height just south of Hill 391, more than a mile in front of the main line. The battle's card stands on it"
+      note: "G Company holds it from 25 to 27 October."
+      holder: south-korea
+      basis: sourced
+    hill-391:
+      name: Hill 391
+      what: "the higher ground just north of Jackson Heights, fought over since 6 October"
+      note: "The hill above the height, to the north."
+      holder: north-korea
+      basis: reconstruction
+      why: "The place is sourced. That it is northern on 25 October follows the map design: the South Koreans drive the Chinese off on 23 October and withdraw (010.94), and no claim has the south on it after that."
+    camel-back-hill:
+      name: Camel Back Hill
+      what: "the hill with the Chinese 76-mm guns that fire on the height"
+      note: "Chinese guns fire on the height from here."
+      holder: north-korea
+      basis: reconstruction
+      why: "Hermes has it 2,800 yards to the northwest of the height, Villahermosa 2,800 metres to the northeast (010.61). The marker takes the place of Hermes."
+    cheorwon-october:
+      name: Cheorwon
+      what: "the town eight miles to the southwest: the old town of the war years"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Puerto Rico: "where the men come from, on the other side of the world."
+hook-the-marines:
+  bbox: [126.8, 37.99, 126.89, 38.05]
+  zones: [north-korea-1952, south-korea-1952-10-25]
+  routes:
+    - id: chinese-357th-regiment-1952-the-hook
+      family: china
+      stations: [Ronson, the Hook, Hill 146]
+      passage: "Meid and Yingling, ch. V: the attack of the evening of 26 October, and the ground lost by the morning of the 27th"
+      basis: reconstruction
+      why: "Ronson falls first, then the Hook, and by morning the Chinese hold the ridge from the Hook east toward Hill 146 (010.73, 010.74). No claim has Hill 146 taken: the line ends on the ridge short of the hill. The attack also came straight at the Hook and east of it."
+    - id: us-marines-1952-the-hook
+      family: usa
+      stations: [Hill 146, the Hook]
+      passage: "Meid and Yingling, ch. V, \"Counterattack\": the companies go along the ridge from the side of Hill 146 to the Hook, 27 and 28 October"
+      basis: reconstruction
+      why: "The marines attack along the top of the ridge toward the Hook. The first companies start from the crest between the Hook and Hill 146, and the line starts there, on the ridge beside the hill."
+  markers:
+    hook-autumn:
+      name: the Hook
+      what: "the ridge that juts out of the main line. The battle's card stands on it"
+      holder: contested
+      basis: sourced
+    ronson:
+      name: Ronson
+      what: "the outpost 275 yards west of the Hook, held by a squad"
+      note: "Overrun on the evening of 26 October."
+      holder: contested
+      basis: sourced
+      rank: 1
+    warsaw-autumn:
+      name: Warsaw
+      what: "the outpost about 600 yards northeast of the Hook, held by a platoon"
+      holder: contested
+      basis: sourced
+    samicheon-valley-autumn:
+      name: the Samicheon
+      what: "the valley the Hook looks over, a way from the northeast to Seoul"
+      holder: none
+      basis: sourced
+    hill-146:
+      name: Hill 146
+      what: "the eastern end of the same crest, 1,500 yards southeast of the Hook"
+      note: "The Chinese come along the ridge toward it."
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Seoul: "where the valley leads, far outside the frame."
+    the Imjin: "the river behind the Hook; its crossings lie south of the frame."
+    Reno: "the outpost of the feint, nearly two miles to the west, in one sentence of the text."
+anchor-hill-in-november:
+  bbox: [128.2, 38.55, 128.46, 38.71]
+  zones: [north-korea-1952, south-korea-1952-11-09]
+  routes:
+    - id: north-korean-battalions-1952-anchor-hill
+      family: north-korea
+      stations: [Kosong, Anchor Hill]
+      passage: "Hermes, p. 378: two North Korean battalions strike Anchor Hill, less than four miles south of Kosong. Report 57 of the United Nations Command, S/2970: the attack south of Kosong"
+      basis: reconstruction
+      why: "The sources give the hill, and Kosong to the north of it on the northern side, and no path. The line comes down from the side of Kosong."
+  markers:
+    anchor-hill-november:
+      name: Anchor Hill
+      what: "Hill 351, on which the South Korean main line rests near the sea. The battle's card stands on it"
+      note: "Lost and won back from 9 November."
+      holder: contested
+      basis: sourced
+    hill-268:
+      name: Hill 268
+      what: "a hill less than two miles south of Anchor Hill, where the North Koreans win a short foothold"
+      note: "A short foothold, lost again on 10 November."
+      holder: contested
+      basis: reconstruction
+      why: "Hermes gives the distance, less than two miles south of Anchor Hill, and no side of it."
+    hill-345:
+      name: Hill 345
+      what: "the other hill less than two miles south of Anchor Hill, where the attack does not reach the top"
+      note: "Attacks beaten off from 9 to 11 November."
+      holder: south-korea
+      basis: reconstruction
+      why: "Hermes gives the distance, less than two miles south of Anchor Hill, and no side of it."
+    kosong-november:
+      name: Kosong
+      what: "the northern town less than four miles north of Anchor Hill"
+      holder: north-korea
+      basis: sourced
+hook-the-black-watch:
+  bbox: [126.79, 37.965, 126.89, 38.045]
+  zones: [north-korea-1952, south-korea-1952-11-09]
+  routes:
+    - id: chinese-companies-1952-hook-november
+      family: china
+      stations: [Warsaw, the Hook]
+      passage: "Wood, ch. XVI: the Chinese carry their wounded back along the spur that leads to Warsaw, on the morning of 19 November"
+      basis: reconstruction
+      why: "The sources give the Hook as the aim. That the Chinese came by the spur from Warsaw is inferred from Wood, who has their wounded go back along it in the morning and Chinese fire come from the bunkers of the outpost."
+    - id: canadian-c-company-1952-the-hook
+      family: canada
+      stations: [Hill 121, the Hook]
+      passage: "Wood, ch. XVI: the move of C Company, Princess Patricia's Canadian Light Infantry, from 03.15 on 19 November"
+      basis: reconstruction
+      why: "The Canadian battalion lies in reserve about 3,000 yards south of Hill 121, and the company goes up to the Hook at first light (010.83, 010.87). Its path is not given: the line comes from the south past Hill 121."
+  markers:
+    hook-autumn:
+      name: the Hook
+      what: "the ridge the Black Watch holds from early November. The battle's card stands on it"
+      holder: contested
+      basis: sourced
+    warsaw-autumn:
+      name: Warsaw
+      what: "the outpost northeast of the Hook; on the morning of 19 November Chinese fire comes from its bunkers"
+      holder: contested
+      basis: sourced
+    samicheon-valley-autumn:
+      name: the Samicheon
+      what: "the valley the Hook looks over, a way from the northeast to Seoul"
+      holder: none
+      basis: sourced
+    hill-121-november:
+      name: Hill 121
+      what: "the hill south of the Hook where the fourth company of the Black Watch stands"
+      note: "The fourth company of the Black Watch."
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Seoul: "where the valley leads, far outside the frame."
+    the Imjin: "the river behind the Hook; its crossings lie south of the frame."

@@ -1,0 +1,63 @@
+agent: reader
+task: read-story
+round: 1
+status: "All 44 pages read, each text whole, the map of each page captured at phone size. 5 faults fixed, 3 sent back."
+fixed:
+  texts 010:
+    - page: white-horse-the-warning
+      did: "The page before runs to 12 October, and this one opened on 3 October in the present tense. The warning and the preparations are now told as past, seen from 6 October: \"told\", \"bore him out\", \"has had three days\", \"has put\"."
+    - page: triangle-hill-two-battalions
+      did: "The page before runs to 24 November, and this one went on to 5 and 8 October in the present tense. Van Fleet's letter and Clark's approval are now told as past, seen from 14 October: \"wrote\", \"had spoken\", \"approved\", \"stopped\"."
+  texts 020:
+    - page: old-baldy-lost
+      did: "The page before ends on 28 March 1953, and this one opened on 25 January in the present tense. The raid on Spud Hill is now told as past, and the page's own moment opens with \"Now, in March\"."
+  texts 050:
+    - page: kumsong-river-line
+      did: "The end, \"and the bulge is gone\", told again what the first line of the page and the page before tell: now \"The II Corps stays on the river.\""
+    - page: prisoners-go-home
+      did: "After the scene of 5 August the page stepped back to before the exchange in the present tense: now \"Before the exchange began\", \"expected\", \"said that it could\", \"were far off\", \"had few trucks\"."
+fixed_by_an_earlier_reader_session:   # it ended before it wrote a round; its edits stand in the texts
+  texts 010: [sniper-ridge]
+  texts 020: [pork-chop-in-april]
+  texts 040: [pork-chop-in-july]
+sent_back:
+  maps 040:
+    - page: rhee-frees-the-prisoners
+      says: "The note of the marker panmunjom-june, \"The talks stand still from 20 June to 10 July 1953\", tells ahead that the talks begin again on 10 July, which pork-chop-the-crest tells on its day. Say only that the talks stop here on 20 June 1953. .plans/pages040.mjs reads the note from .plan/040-last-summer/map.yaml, line 121."
+  texts 010:
+    - page: triangle-hill-two-battalions
+      says: "\"and the Chinese count the fight for the two hills as one battle, Shangganling\" tells again what sniper-ridge, the page before, has just told. End the sentence at \"the 15th Army of Qin Jiwei\"."
+  battle 050 kumsong-1953:
+    - page: kumsong-a-new-front
+      says: "The last paragraph, \"On 16 July Chung's corps is ordered to attack and win back the line of the river\", is told again as the opening of kumsong-river-line, whose event it is. End this page with the losses."
+plan_faults:
+  - "010: sniper-ridge runs to 24 November, then triangle-hill-two-battalions goes back to 5 October, and Triangle Hill ends on 5 November. Proposed: leave the order, as rules.md wants two pages, or put sniper-ridge after the last Triangle Hill page in a later plan."
+  - "020: old-baldy-lost (23 to 25 March) and vegas-reno-carson (from 26 March) follow stalin-dies, which runs to 28 March: two threads told one after the other. Proposed: leave it."
+process_faults:
+  - "boulder-city: the ground of Berlin and East Berlin, Chinese since 20 July, shows in no side's colour, as a dark hole in the map. The page has north-korea-1952-cut-ed1ad1 beside south-korea-1953-07-20, and berlin-outposts has the same cut beside south-korea-1953-07-19. The earlier session traced it to story/stages.py, which holds two cuts as one where they differ by less than SLIVER, 1 km2; this session did not check that. Proposed: a cut of its own where a page's own zone differs. The file is made by the task stage-zones, so no failure was written to a producer."
+  - "The reader was started twice for round 1: the first session fixed texts, and the review of those changes moved the fingerprints before its round was written."
+files_changed:
+  - pages/010-autumn-hills/020-white-horse-the-warning/text/en.md
+  - pages/010-autumn-hills/070-triangle-hill-two-battalions/text/en.md
+  - pages/020-winter-and-stalin/040-old-baldy-lost/text/en.md
+  - pages/050-kumsong-and-the-armistice/050-kumsong-river-line/text/en.md
+  - pages/050-kumsong-and-the-armistice/090-prisoners-go-home/text/en.md
+unclear: "read_story.md does not say who answers a fault in a marker's note that the page's script reads from the plan: it went to maps 040."
+round_2:
+  status: "The three pages sent back in round 1 read again, with the pages around them: all three faults are put right. No fault fixed, none sent back; every producer passes."
+  read: [triangle-hill-two-battalions, rhee-frees-the-prisoners, kumsong-a-new-front]
+  fixed: {}
+  sent_back: {}
+  plan_faults: "As in round 1, none new."
+round_3:
+  status: "The pages changed by the audit and the text check read again, with the pages around them, and captured at phone size. They read well. No fault fixed, none sent back; every producer passes."
+  read: [anchor-hill-falls, kumsong-bulge, kumsong-a-new-front]
+  fixed: {}
+  sent_back: {}
+  plan_faults: "As in round 1, none new."
+round_4:
+  status: "The pages changed since round 3 read again: the moved markers of Old Baldy and Kumsong, and the reordered end of Back to the River. They read well at phone size. No fault fixed, none sent back; every producer passes."
+  read: [old-baldy-lost, pork-chop-in-april, the-south-hill-of-kehuri, the-june-offensive, kumsong-river-line]
+  fixed: {}
+  sent_back: {}
+  plan_faults: "As in round 1, none new."

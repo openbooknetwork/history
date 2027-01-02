@@ -1,0 +1,129 @@
+id: triangle-hill-1952
+name: "Battle of Triangle Hill"
+date: "14 October – 5 November 1952"
+sources:
+  - file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt
+    gives: "the shape of the hill, the battalions of both sides and their places by day from 14 to 25 October, the loss of the hill and the end (Hermes, ch. XIII, p. 311-318)"
+    claims: ["010.29", "010.40", "010.41", "010.42", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50", "010.52", "010.53", "010.54", "010.55", "010.58"]
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt
+    gives: "the climb from the south and southeast, the crest won and lost on 14 October, the relief and the loss of the hill (Miller)"
+    claims: ["010.45", "010.46", "010.50", "010.52"]
+  - file: .references/digitallibrary.un.org-record-618138-files-S-2819-EN.txt
+    gives: "another day for the taking of Pike's Peak, 16 October (communiqués of the UN Command)"
+    claims: ["010.48"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0049082.txt
+    gives: "the day the South Korean 2nd Division takes over the hill (Encyclopedia of Korean Culture)"
+    claims: ["010.50"]
+  - file: .references/archive.org-download-CMHPub19-10-CMHPub19-10-djvu.txt.txt
+    gives: "the losses of the two UN divisions in the whole operation (Birtle)"
+    claims: ["010.57"]
+  - file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt
+    gives: "Chinese losses from a Chinese officer (Li)"
+    claims: ["010.58"]
+  - file: .references/news2day.co.kr-163518.txt
+    gives: "the commander of the South Korean 2nd Division"
+    claims: ["010.37"]
+  - file: .wikipedia/Battle_of_Triangle_Hill.wiki
+    gives: "the quiet days from 25 to 29 October, and the Chinese divisions and regiments of 30 October and 1 November, by this account alone"
+    claims: ["010.47", "010.49", "010.51", "010.52", "010.53"]
+  - file: .wikipedia/Battle_of_Triangle_Hill.infobox.txt
+    gives: "a lower count of the American losses"
+    claims: ["010.55"]
+  - file: .wikipedia/Qin_Jiwei.wiki
+    gives: "the commander of the Chinese 15th Army, and the Chinese last day of the battle"
+    claims: ["010.43", "010.54"]
+ground:
+  field: "Triangle Hill is a V with its point, Hill 598, at the south. Pike's Peak is at the end of the left arm. On the right arm stand Sandy Ridge, next to the point, and Jane Russell Hill north of it (010.41). Hermes calls the right arm the northeast arm, and has men fall back southeastward from Pike's Peak to Hill 598, so the left arm runs northwest. The main lines are 200 yards apart north of Gimhwa, and Sniper Ridge is a little over a mile to the northeast (010.29). The Chinese have caves and tunnels at Pike's Peak (010.42). No claim gives the length of an arm or the distance from one height to the next: those are reconstruction, from the relief. The field rests on no river."
+  facing: "The Americans, and after them the South Koreans, come from the south and face north. The Chinese come from the north and face south."
+  front: "unknown"
+  basis: sourced
+  water: false
+# Each side from west to east: the left arm first, the right arm last.
+sides:
+  - name: "UN Command"
+    family: usa
+    units:
+      - { id: us-31st-3rd-battalion, type: "infantry battalion, 3rd of the US 31st Regiment", commander: "Lloyd R. Moses, commanding the regiment", strength: "unknown", formation: "US 7th Division", claim: "010.40" }
+      - { id: us-31st-2nd-battalion, type: "infantry battalion, 2nd of the US 31st Regiment", strength: "unknown", formation: "US 7th Division", claim: "010.46" }
+      - { id: us-17th-3rd-battalion, type: "infantry battalion, 3rd of the US 17th Regiment", strength: "unknown", formation: "US 7th Division", claim: "010.48" }
+      - { id: us-32nd-regiment, type: "2nd and 3rd Battalions of the US 32nd Regiment", strength: "unknown", formation: "US 7th Division", claim: "010.49" }
+      - { id: us-31st-1st-battalion, type: "infantry battalion, 1st of the US 31st Regiment", commander: "Lloyd R. Moses, commanding the regiment", strength: "unknown", formation: "US 7th Division", claim: "010.40" }
+      - { id: us-32nd-1st-battalion, type: "infantry battalion, 1st of the US 32nd Regiment", strength: "unknown", formation: "US 7th Division", claim: "010.46" }
+      - { id: us-17th-2nd-battalion, type: "infantry battalion, 2nd of the US 17th Regiment", strength: "unknown", formation: "US 7th Division", claim: "010.47" }
+      - { id: south-korean-2nd-division, type: "infantry of the South Korean 2nd Division, in the family south-korea; by one account its 31st Regiment (010.51)", commander: "Chung Il-kwon, commanding the division", strength: "unknown", formation: "South Korean 2nd Division", claim: "010.50" }
+  - name: "China"
+    family: china
+    units:
+      - { id: chinese-45th-division, type: "infantry of the 45th Division on Pike's Peak", commander: "Qin Jiwei, commanding the 15th Army", strength: "Hermes: three to six companies in the attack from the peak on 23 October", formation: "Chinese 45th Division", claim: "010.49" }
+      - { id: chinese-134th-regiment, type: "infantry regiment of the 45th Division", strength: "Hermes: two companies in the attack of 19 October", formation: "Chinese 45th Division", claim: "010.48" }
+      - { id: chinese-135th-regiment, type: "infantry regiment of the 45th Division", strength: "Hermes: a battalion on the hill on 14 October", formation: "Chinese 45th Division", claim: "010.42" }
+      - { id: chinese-29th-division, type: "infantry of the 29th Division, by one account", strength: "Wikipedia: part of ten companies on 30 October, with the 45th Division", formation: "Chinese 29th Division", claim: "010.52" }
+      - { id: chinese-91st-regiment, type: "infantry regiment of the 31st Division, by one account", strength: "unknown", formation: "Chinese 31st Division", claim: "010.53" }
+phases:
+  - page: triangle-hill-up-the-two-arms
+    title: "Triangle Hill: Up the Two Arms"
+    opens: "On the morning of 14 October a battalion of the Chinese 135th Regiment holds the whole hill, dug in (010.42). The 3rd Battalion of the US 31st Regiment stands below the point of the V, and the 1st Battalion below the right arm, on its side to the southeast: the two tasks are sourced (010.40), and one account has the climb come from the south and southeast. Sniper Ridge, to the northeast, is attacked on the same morning by South Koreans and is not drawn as a part of this fight. The other American battalions and the Chinese 134th Regiment are not there yet."
+    moves:
+      - { unit: us-31st-3rd-battalion, does: "climbs toward Hill 598 on 14 October, stalls below the crest and is back in the main line by 21:00; another account has the Americans on Hill 598 after six hours and driven off at night", basis: sourced, claim: "010.45" }
+      - { unit: us-31st-1st-battalion, does: "climbs the right arm on 14 October, reaches the crest of Jane Russell Hill, beats off three counter-attacks and is back in the main line shortly after midnight", basis: sourced, claim: "010.45" }
+      - { unit: chinese-135th-regiment, does: "counter-attacks on the right arm and at Hill 598, and has the hill again in the night of 14 October", basis: sourced, claim: "010.45" }
+      - { unit: us-31st-2nd-battalion, does: "takes the crest of Hill 598 on 15 October and reaches the foot of Pike's Peak; the claim has fresh American troops, and its passage names the battalion", basis: sourced, claim: "010.46" }
+      - { unit: us-32nd-1st-battalion, does: "attacks Jane Russell Hill on 15 October and is thrown back to Sandy Ridge", basis: sourced, claim: "010.46" }
+      - { unit: us-17th-2nd-battalion, does: "takes Jane Russell Hill on 16 October; by one account it pulls back behind the crest on the 18th", basis: sourced, claim: "010.47" }
+      - { unit: us-17th-3rd-battalion, does: "a company of it reaches the top of Pike's Peak on 18 October; the Eighth Army's summary has the US 7th Division take the peak on the 16th", basis: sourced, claim: "010.48" }
+      - { unit: chinese-134th-regiment, does: "two companies storm the trenches on Pike's Peak on the evening of 19 October and win it back; about 06:00 on the 20th heavy guns break the attack, and they go back to their caves on the peak", basis: sourced, claim: "010.48" }
+      - { unit: us-17th-3rd-battalion, does: "is driven off Pike's Peak on the evening of 19 October, and falls back toward Hill 598 by the passage of the claim", basis: sourced, claim: "010.48" }
+      - { unit: chinese-45th-division, does: "attacks from Pike's Peak and at Jane Russell Hill after nightfall on 23 October, and fails", basis: sourced, claim: "010.49" }
+      - { unit: us-32nd-regiment, does: "holds the hill on 23 October, by the passage of the claim with the 2nd Battalion on the left arm and the 3rd on the right", basis: sourced, claim: "010.49" }
+    decides: "The Americans have Hill 598 and the right arm. The Chinese keep their caves on Pike's Peak, and the five days of the plan have become eleven."
+  - page: triangle-hill-the-relief-and-the-loss
+    title: "Triangle Hill: The Relief and the Loss"
+    opens: "On 25 October the Americans hold Hill 598, Sandy Ridge and Jane Russell Hill, and the Chinese of the 45th Division hold Pike's Peak. The South Korean 2nd Division comes up from the south to take the hill over (010.50)."
+    moves:
+      - { unit: south-korean-2nd-division, does: "takes over Hill 598 and the right arm on 25 October by two accounts, or three days before 30 October by a third", basis: sourced, claim: "010.50" }
+      - { unit: us-32nd-regiment, does: "is relieved with the rest of the US 7th Division and leaves the hill", basis: sourced, claim: "010.50" }
+      - { unit: chinese-45th-division, does: "holds Pike's Peak as the relief takes place", basis: sourced, claim: "010.50" }
+      - { unit: chinese-29th-division, does: "gathers behind the hill from 25 to 29 October, by one account, and no fight of a battalion takes place", basis: sourced, claim: "010.51" }
+      - { unit: chinese-29th-division, does: "attacks Hill 598 on 30 October after a great bombardment, by one account with the 45th Division, and sweeps the South Koreans from the crest", basis: sourced, claim: "010.52" }
+      - { unit: chinese-45th-division, does: "joins the attack of 30 October along the left arm, from Pike's Peak", basis: reconstruction, why: "One account has companies of the division in the attack (010.52). No claim gives their way. The Chinese held the peak (010.50), and the attack of 23 October came from there (010.49)." }
+      - { unit: chinese-91st-regiment, does: "takes Jane Russell Hill on 1 November; the day is agreed, and one account alone names the regiment", basis: sourced, claim: "010.53" }
+      - { unit: south-korean-2nd-division, does: "loses the crest of Hill 598 on 30 October", basis: sourced, claim: "010.52" }
+      - { unit: south-korean-2nd-division, does: "counter-attacks in vain until General Jenkins stops the attacks on 5 November", basis: sourced, claim: "010.54" }
+    decides: "The whole of Triangle Hill stays Chinese. The UN side attacks it no more after 5 November. The Chinese count the battle to 25 November, with Sniper Ridge."
+card:
+  site: "Triangle Hill"
+  sides:
+    - name: "UN Command"
+      family: usa
+      commanders: ["Reuben E. Jenkins"]
+      casualties: "Over 9,000 in the two divisions, on Triangle Hill and Sniper Ridge together (Birtle)"
+      casualties_claims: ["010.57"]
+      casualties_cover: ["US 7th Division", "South Korean 2nd Division"]
+      casualties_missing:
+        Ethiopian Battalion: "The infobox of Wikipedia's article on the battle (Battle_of_Triangle_Hill.infobox.txt) alone lists the 2nd Kagnew Battalion among the UN units. Its text gives the battalion no part, and Hermes and Miller do not name it in this battle. No claim holds its presence, and no file read gives its losses here or says whether a division's figure counts them."
+        Colombian Battalion: "Wikipedia alone has it in the battle: the infobox of the article on the battle (Battle_of_Triangle_Hill.infobox.txt) and a list in the battalion's own article (Colombian_Battalion.wiki). Neither text gives it a part, and Hermes and Miller do not name it in this battle. No claim holds its presence, and no file read gives its losses here or says whether a division's figure counts them."
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Wayne C. Smith", "Lloyd R. Moses"]
+          strength: "Two battalions of the 7th Division on the first day (Hermes), eight in the twelve days to 25 October (Hermes)"
+          strength_claims: ["010.40", "010.55"]
+          casualties: "Over 2,000 (Hermes), or 365 killed, 1,174 wounded and 1 captured (Wikipedia)"
+          casualties_claims: ["010.55"]
+          casualties_cover: ["US 7th Division"]
+        - name: "South Korea"
+          family: south-korea
+          commanders: ["Chung Il-kwon"]
+          strength: "The 2nd Division, from 25 October (Hermes, Encyclopedia of Korean Culture)"
+          strength_claims: ["010.50"]
+          casualties_missing:
+            South Korean 9th Division: "Wikipedia alone has its 30th Regiment counter-attack from 31 October. No claim holds that, and no file read gives its losses here."
+    - name: "China"
+      family: china
+      commanders: ["Qin Jiwei"]
+      strength: "A battalion on 14 October (Hermes); on 30 October three battalions (Hermes), a regiment (Miller) or ten companies (Wikipedia)"
+      strength_claims: ["010.42", "010.52"]
+      casualties: "On the two hills together: 5,200 in the 45th Division (Li), and over 19,000 in all by the estimate of the other side (Hermes)"
+      casualties_claims: ["010.58"]
+      casualties_cover: ["Chinese 45th Division", "Chinese 29th Division", "Chinese 31st Division"]
+  outcome: "The Chinese keep Triangle Hill"

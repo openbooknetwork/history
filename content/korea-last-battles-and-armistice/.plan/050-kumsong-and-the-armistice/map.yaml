@@ -1,0 +1,108 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+kumsong-bulge:
+  bbox: [127.38, 38.25, 127.95, 38.47]
+  zones: [north-korea-1952, south-korea-1953-07-13]
+  markers:
+    kumsong-july: { name: "Kumsong", what: "the town north of the bulge, behind the Chinese line; a label with no note, as three pages share it; about 38.43 N 127.61 E", holder: north-korea, basis: reconstruction, why: "050.5 has the line run over the hills south of the town. The point is the town's, and its side is inferred from that line." }
+    gimhwa-july: { name: "Gimhwa", what: "the town behind the west end of the bulge; a label with no note, as two pages share it; about 38.29 N 127.46 E", holder: south-korea, basis: sourced, why: "050.5: the bulge begins about three miles northeast of it." }
+    jiaoyanshan-july: { name: "Jiaoyanshan", what: "the height that commands the northeast of the bulge; about 38.393 N 127.63 E", note: "The height that commands the northeast of the bulge", holder: south-korea, basis: reconstruction, why: "050.16 gives its role and no place. The point is inferred from the front of the bulge in the rough zones, just behind the line south of Kumsong." }
+    kumsong-river: { name: "the Kumsong River", what: "the river at the base of the bulge; about 38.334 N 127.70 E", note: "The river at the base of the bulge", holder: none, basis: sourced, why: "050.21 has the river at the base of the bulge. It is a river, which nobody holds." }
+    bukhan-july: { name: "the Bukhan", what: "the river at the east end of the bulge; a label with no note, as two pages share it; about 38.349 N 127.781 E", holder: none, basis: sourced, why: "050.5 and 050.16 name it at the east end of the bulge. It is a river, which nobody holds." }
+  unmarked:
+    Korea: "the whole land, and no place to mark"
+    Mundung-ni: "the far southeast end of the line, outside the frame and passed through in the text"
+
+kumsong-river-line:
+  bbox: [127.38, 38.25, 127.95, 38.47]
+  zones: [north-korea-1952, south-korea-1953-07-15]
+  markers:
+    kumsong-july: { name: "Kumsong", what: "the town behind the Chinese line; a label with no note, as three pages share it; about 38.43 N 127.61 E", holder: north-korea, basis: reconstruction, why: "As on the page before: the town lies north of the line." }
+    gimhwa-july: { name: "Gimhwa", what: "the town behind the South Korean line; a label with no note, as two pages share it; about 38.29 N 127.46 E", holder: south-korea, basis: sourced, why: "050.39: the attack goes towards the river east of the town." }
+    kumsong-river-front: { name: "the Kumsong River", what: "the river the South Koreans attack towards; about 38.334 N 127.70 E", note: "High ground to the south won back by 19 or 20 July 1953", holder: none, basis: sourced, why: "050.39, 050.40 and 050.42. It is a river, which nobody holds.", rank: 1 }
+    bukhan-july: { name: "the Bukhan", what: "the river at the east end of the front; a label with no note, as two pages share it; about 38.349 N 127.781 E", holder: none, basis: sourced, why: "050.16 names it at the east end of the ground fought over. It is a river, which nobody holds." }
+
+berlin-outposts:
+  bbox: [126.785, 37.985, 126.845, 38.018]
+  zones: [north-korea-1952, south-korea-1953-07-19]
+  routes:
+    - id: chinese-1953-berlin-outposts
+      family: china
+      stations: ["Hill 139", "East Berlin", "Berlin"]
+      passage: "Meid and Yingling, US Marine Operations in Korea, volume 5, chapter IX, Fall of the Berlins: the attack at 22:30 on 19 July"
+      basis: reconstruction
+      why: "Meid has troops move in from Jersey, Detroit and Hill 139, some 700 yards north of Berlin, and strike first at East Berlin and then at Berlin. The order of the two hills is sourced. The line between the points is inferred."
+  markers:
+    berlin-outpost: { name: "Berlin", what: "the western of the two outposts; about 38.0025 N 126.815 E", note: "Held by 44 marines, and lost in the night to 20 July 1953", holder: contested, basis: reconstruction, why: "050.50 and 050.51. The point is inferred from 325 yards in front of the main line and directly north of Boulder City. It falls during this page's days." }
+    east-berlin-outpost: { name: "East Berlin", what: "the eastern of the two outposts; about 38.003 N 126.8205 E", note: "Struck first, and lost in the night of 19 to 20 July 1953", holder: contested, basis: reconstruction, why: "050.50 and 050.51. The point is inferred from Meid's 500 yards between the two; Nalty has some 300. It falls during this page's days." }
+    boulder-city: { name: "Boulder City", what: "Hill 119, in the main line directly south of the two outposts; about 37.9975 N 126.818 E", note: "Hill 119, now at the front of the marines' defence", holder: south-korea, basis: reconstruction, why: "050.50 has it directly south of the outposts and 050.55 in the main line. The point is inferred from that." }
+    vegas-july: { name: "Vegas", what: "the outpost lost in May, from which the attack of 7 July came; about 38.011 N 126.804 E", note: "Lost in May; the attack of 7 July 1953 comes from here", holder: north-korea, basis: reconstruction, why: "050.46 and 050.50. The point is inferred: Meid has Vegas command the approaches to Berlin from the north and northwest." }
+    hill-139-july: { name: "Hill 139", what: "a hill from which the Chinese come on 19 July; about 38.008 N 126.8125 E", note: "Chinese troops move in from here on 19 July 1953", holder: north-korea, basis: reconstruction, why: "050.51 names it. Meid puts it some 700 yards north of Berlin in one place and northwest in another: the point is inferred from both." }
+  unmarked:
+    Panmunjom: "west of the hills, outside the frame: one that held it would put the four hills on one point"
+    Jersey: "named as a place the attack came from; no source read gives its place beyond that"
+    Detroit: "as Jersey"
+    Hill 111: "the east end of the marines' line, named in the account alone; the next page marks it"
+
+boulder-city:
+  bbox: [126.79, 37.98, 126.86, 38.036]
+  zones: [north-korea-1952, south-korea-1953-07-20]
+  routes:
+    - id: chinese-1953-boulder-city
+      family: china
+      stations: ["Berlin", "Boulder City"]
+      passage: "Meid and Yingling, US Marine Operations in Korea, volume 5, chapter IX, Renewal of Heavy Fighting, 24–26 July"
+      basis: reconstruction
+      why: "Meid has the Chinese come at Hill 119 from Jersey and East Berlin by way of the Berlin Gate, the best approach to it, and on 26 July from Berlin to the wire. The line between the two hills is inferred."
+  markers:
+    boulder-city-attacked: { name: "Boulder City", what: "Hill 119 in the main line, where the main blow falls; about 37.9975 N 126.818 E", note: "Hill 119, attacked from 24 to 27 July 1953, and held", holder: contested, basis: reconstruction, why: "050.57 to 050.63. Both sides stand in its trenches on 24 and 25 July. The point is that of the page before.", rank: 2 }
+    hill-111: { name: "Hill 111", what: "the east end of the marines' line, where the Commonwealth Division begins; about 38.003 N 126.829 E", note: "Struck first on 24 July 1953; Australians fight here too", holder: contested, basis: reconstruction, why: "050.55, 050.57, 050.62 and 050.64. The Chinese get into its trenches. The point is inferred from the main line between Boulder City and the Hook." }
+    hook-july: { name: "the Hook", what: "the ridge the Australians hold; about 38.027 N 126.836 E", note: "Held by Australians, and not attacked directly on 24 July", holder: south-korea, basis: sourced, why: "050.64 and 050.65. The point is near the coordinates Wikipedia gives the battle, 38.029 N 126.837 E." }
+    berlin-lost: { name: "Berlin", what: "the outpost the Chinese took on 20 July; about 38.0025 N 126.815 E", note: "Chinese since 20 July 1953", holder: north-korea, basis: reconstruction, why: "050.52. The point is that of the page before." }
+    east-berlin-lost: { name: "East Berlin", what: "the outpost the Chinese took on 20 July; about 38.003 N 126.8205 E", note: "Chinese since 20 July 1953", holder: north-korea, basis: reconstruction, why: "050.52. The point is that of the page before." }
+  unmarked:
+    Hill 121: "a hill south of the Hook, named once beside it"
+    the Imjin: "named for what the truce might have cost; the river lies south of the frame"
+    Panmunjom: "the place of the talks, west of the frame; the next page marks it"
+
+armistice-signed:
+  bbox: [125.3, 37.3, 128.6, 39.3]
+  zones: [north-korea-1952, south-korea-1953-07-20]
+  markers:
+    panmunjom-signing: { name: "Panmunjom", what: "where Harrison and Nam Il sign; about 37.96 N 126.665 E", note: "Harrison and Nam Il sign here at ten, 27 July 1953", holder: none, basis: sourced, why: "050.71. No claim gives the place of the talks a holder.", rank: 2 }
+    munsan-signing: { name: "Munsan", what: "where Clark signs; about 37.86 N 126.79 E", note: "Clark signs here in the afternoon of 27 July 1953", holder: south-korea, basis: sourced, why: "050.73.", rank: 1 }
+    seoul-july: { name: "Seoul", what: "the capital of South Korea, which does not sign; a label with no note, as two pages share it; about 37.57 N 126.98 E", holder: south-korea, basis: sourced, why: "050.75: South Korea does not sign." }
+    pyongyang-july: { name: "Pyongyang", what: "the capital of North Korea, in ruins; a label with no note, as two pages share it; about 39.02 N 125.75 E", holder: north-korea, basis: sourced, why: "050.79 and 050.80." }
+  unmarked:
+    Korea: "the whole land, and no place to mark"
+    Kaesong: "a place of Peng's signing in one account alone; the next page marks the town for the prisoners"
+
+prisoners-go-home:
+  bbox: [126.48, 37.8, 126.87, 38.03]
+  zones: [demilitarized-zone-1953, north-korea-1952, south-korea-1953-07-20]
+  routes:
+    - id: prisoners-1953-big-switch-south
+      family: prisoners
+      stations: ["Kaesong", "Panmunjom", "Freedom Village"]
+      passage: "Meid and Yingling, US Marine Operations in Korea, volume 5, chapter X, Operation BIG SWITCH"
+      basis: sourced
+      why: "The three stations are Meid's: the prisoners are assembled at Kaesong, driven to Panmunjom, and taken on by ambulance or helicopter to Freedom Village."
+  markers:
+    kaesong-august: { name: "Kaesong", what: "where the prisoners who come south are gathered; about 37.97 N 126.555 E", note: "Prisoners bound for the south are gathered here", holder: north-korea, basis: sourced, why: "050.84." }
+    panmunjom-exchange: { name: "Panmunjom", what: "where the prisoners change sides; about 37.96 N 126.665 E", note: "The exchange, 5 August to 6 September 1953", holder: demilitarized, basis: sourced, why: "050.81. The demilitarized zone stands from 30 July, and the design puts Panmunjom in it." }
+    freedom-village: { name: "Freedom Village", what: "the reception camp by Munsan; about 37.86 N 126.79 E", note: "The camp near Munsan that receives those who come south", holder: south-korea, basis: reconstruction, why: "050.84 has it near Munsan and gives no point: the marker stands at Munsan." }
+  unmarked:
+    Munsan: "the marker of Freedom Village stands at it"
+    Liberty Village: "near Freedom Village, and would stand on the same point"
+
+line-of-the-armistice:
+  bbox: [124.75, 37.4, 128.6, 39.1]
+  zones: [demilitarized-zone-1953, north-gained-1953, south-gained-1953, north-korea-1952, south-korea-1953-07-20]
+  markers:
+    panmunjom-september: { name: "Panmunjom", what: "the place of the signing, in the demilitarized zone; about 37.96 N 126.665 E", note: "In the demilitarized zone", holder: demilitarized, basis: reconstruction, why: "050.77 and 050.86. That Panmunjom lies in the strip is the map design's inference. No claim gives the place of the handover inside the zone, so the note does not put it here.", rank: 2 }
+    kaesong-september: { name: "Kaesong", what: "the town south of the 38th parallel that passed to North Korea; about 37.97 N 126.555 E", note: "South of the 38th parallel, and now northern", holder: north-gained, basis: sourced, why: "050.91. The zone north-gained-1953 names it.", rank: 1 }
+    seoul-july: { name: "Seoul", what: "the capital of South Korea; a label with no note, as two pages share it; about 37.57 N 126.98 E", holder: south-korea, basis: sourced, why: "A point to read the map by." }
+    pyongyang-july: { name: "Pyongyang", what: "the capital of North Korea; a label with no note, as two pages share it; about 39.02 N 125.75 E", holder: north-korea, basis: sourced, why: "A point to read the map by." }
+    kumsong-july: { name: "Kumsong", what: "the town north of the last line in the centre; a label with no note, as three pages share it; about 38.43 N 127.61 E", holder: north-korea, basis: reconstruction, why: "050.44: the front ends the war on the Kumsong River, south of the town." }
+  unmarked:
+    the Kumsong River: "the last line in the centre, named in one clause; the edge of the zones shows it"
+    the 38th parallel: "a line and no place: the straight edge of the two hatched zones shows it"

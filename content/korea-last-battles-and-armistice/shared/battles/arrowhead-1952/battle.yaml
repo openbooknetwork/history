@@ -1,0 +1,19 @@
+lnglat: [127.1, 38.284]
+name: "Battle of Arrowhead"
+date: "6–12 October 1952"
+result: "The French hold the hill"
+source: https://en.wikipedia.org/wiki/Battle_of_Arrowhead_Hill
+default_language: en
+max_zoom: 16
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "France"
+    color: france
+    commanders: []
+    strength: "The French Battalion of the US 2nd Division*"
+  - name: "China"
+    color: china
+    commanders: ["Jiang Yonghui"]
+    strength: "A battalion and then six more companies; or two companies, two more, and a regiment by dawn*"

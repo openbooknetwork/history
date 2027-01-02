@@ -1,0 +1,21 @@
+lnglat: [126.8425, 38.0291]
+name: "First Battle of the Hook"
+date: "26–28 October 1952"
+result: "The marines win the Hook back"
+source: https://en.wikipedia.org/wiki/First_Battle_of_the_Hook
+default_language: en
+max_zoom: 16
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Leo J. Dulacki"]
+    strength: "The 1st Battalion, 7th Marines, with other companies sent up in the fight*"
+    casualties: "70 killed, 386 wounded and 39 missing*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Men of the 357th Regiment, 119th Division*"
+    casualties: "274 killed and 73 wounded, by the marines' count*"

@@ -1,0 +1,27 @@
+id: korea-last-battles-and-armistice
+title: "The Last Battles and the Armistice"
+draft: true
+languages:
+- en
+extent: [34.0, 30.0, 133.0, 59.0]
+land: [North Korea, South Korea]
+countries: [Afghanistan, Akrotiri, Armenia, Azerbaijan, Bahrain, Bangladesh, Belarus, Bhutan, China, Cyprus, Cyprus U.N. Buffer Zone, Dhekelia, Egypt, Finland, Georgia, India, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lebanon, Moldova, Mongolia, Myanmar, N. Cyprus, Nepal, North Korea, Oman, Pakistan, Palestine, Qatar, Romania, Russia, Saudi Arabia, Siachen Glacier, South Korea, Syria, Taiwan, Tajikistan, Turkey, Turkmenistan, Ukraine, United Arab Emirates, Uzbekistan]
+max_zoom: 16
+families:
+  demilitarized: {priority: 0, color: '#7d7a1e', color_dark: '#dcd86a', pattern: cross, aliases: [neutral, neutral-commission, india]}
+  south-gained: {priority: 1, color: '#0e8f83', color_dark: '#4fd6c8', pattern: hatch}
+  north-gained: {priority: 1, color: '#7b3fa0', color_dark: '#bd8fe0', pattern: hatch}
+  south-korea: {priority: 2, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [south-korean, southern, rok, un-command]}
+  north-korea: {priority: 3, color: '#7b3fa0', color_dark: '#bd8fe0', aliases: [north-korean, northern, dprk]}
+  china: {priority: 4, color: '#a8322d', color_dark: '#e88a7d', aliases: [chinese]}
+  usa: {priority: 5, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, united-states]}
+  britain: {priority: 6, color: '#b7791f', color_dark: '#f0b95a', aliases: [british]}
+  canada: {priority: 7, color: '#8e44ad', color_dark: '#c39bd3', aliases: [canadian]}
+  france: {priority: 8, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [french]}
+  colombia: {priority: 9, color: '#c2185b', color_dark: '#ff7aa8', aliases: [colombian]}
+  turkey: {priority: 10, color: '#6f153f', color_dark: '#d72d7c', aliases: [turkish]}
+  greece: {priority: 11, color: '#1f35a3', color_dark: '#6076e1', pattern: hatch, aliases: [greek]}
+  australia: {priority: 12, color: '#2e7d32', color_dark: '#66bb6a', aliases: [australian]}
+  new-zealand: {priority: 13, color: '#00796b', color_dark: '#4db6ac'}
+  soviet: {priority: 14, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [soviet-union]}
+  prisoners: {priority: 15, color: '#5b6470', color_dark: '#c3c9d4', aliases: [internees]}

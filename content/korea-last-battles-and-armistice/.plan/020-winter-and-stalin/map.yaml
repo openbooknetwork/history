@@ -1,0 +1,153 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# Each page shows the front of its opening day, as the map design rules: what moved later is in the routes and the text.
+# The points are approximate. The hills stand where the front of the design's stages leaves them on the right side.
+the-noris:
+  bbox: [126.975, 38.115, 127.02, 38.15]
+  zones: [north-korea-1952, south-korea-1952-11-09]
+  routes:
+    - id: 1st-division-1952-little-nori
+      family: south-korea
+      stations: ["Hill 69", "Little Nori"]
+      passage: "Hermes, chapter XVII, pages 380 to 382"
+      basis: reconstruction
+      why: "Hermes has the South Koreans fall back twice from Little Nori to Hill 69, 300 yards to the east, and a battalion of the 11th Regiment win its way back to Little Nori on 13 December (020.3, 020.5, 020.6). That the battalion starts from Hill 69 is inferred from the two retreats."
+  markers:
+    little-nori-1952: { name: "Little Nori", what: "the eastern half of the ridge, lost and won again from 11 to 13 December; about 38.137 N 127.000 E. It waits under the card, so the text links it", note: "Lost on 11 December 1952, won back on the 13th", holder: contested, basis: sourced, why: "020.2, 020.3, 020.5, 020.6", rank: 2 }
+    big-nori-1952: { name: "Big Nori", what: "the western half of the ridge, which the South Koreans do not win back; about 38.136 N 126.992 E", note: "Still in Chinese hands on 14 December 1952", holder: contested, basis: sourced, why: "020.2, 020.6, 020.7. The South Koreans held it before the attack of this day. No claim gives the hour of its loss: that it falls on 11 December is inferred from the attack on the ridge." }
+    hill-69-1952: { name: "Hill 69", what: "the hill 300 yards east of Little Nori to which the South Koreans fall back; about 38.137 N 127.005 E", note: "The South Koreans fall back here, 11 December 1952", holder: south-korea, basis: sourced, why: "020.3, 020.5" }
+    hill-betty-1952: { name: "Hill Betty", what: "the outpost three quarters of a mile south of Little Nori; about 38.126 N 127.001 E", note: "Attacked on 11 December 1952, and holds", holder: south-korea, basis: sourced, why: "020.2, 020.4" }
+    hill-105-1952: { name: "Hill 105", what: "the outpost about a mile south-west of Little Nori; about 38.126 N 126.988 E", note: "Given up and held again, 11 December 1952", holder: contested, basis: sourced, why: "020.2, 020.4. It changes hands twice on this day." }
+  unmarked:
+    the Imjin: "the river of the base map, on the east side of the frame"
+    Korea: "the whole country"
+
+bongam-island:
+  bbox: [128.35, 34.65, 129.2, 35.25]
+  zones: [south-korea-1952-12-14]
+  markers:
+    bongam-1952: { name: "Bongam", what: "the small island of the camp, near Geoje, now called Chubong; about 34.73 N 128.53 E", note: "Guards kill 85 interned civilians, 14 December 1952", holder: south-korea, basis: sourced, why: "020.13, 020.14, 020.16. The claims give the island and its name of today. The point is that of Chubong, just south-west of Geoje.", rank: 2 }
+    geoje-december-1952: { name: "Geoje", what: "the island of the great camp, where Compound 76 was broken in June 1952; about 34.88 N 128.62 E", note: "Troops broke Compound 76 here in June 1952", holder: south-korea, basis: sourced, why: "020.11" }
+    busan-december-1952: { name: "Busan", what: "the great port, which shows the reader where the islands lie; about 35.10 N 129.04 E. No note", holder: south-korea, basis: sourced, why: "020.70 has the prisoners of these camps come through Busan." }
+  unmarked:
+    Korea: "named in North Korea, whose government refuses a plan"
+    Moscow: "far outside the frame: its government refuses a plan"
+    Beijing: "far outside the frame: its government refuses a plan"
+
+stalin-dies:
+  bbox: [36, 33, 131, 57]
+  zones: [north-korea-1952, south-korea-1952-12-14]
+  markers:
+    moscow-march-1953: { name: "Moscow", what: "the Soviet capital, where Stalin dies; about 55.75 N 37.62 E. In the soviet colour", note: "Stalin dies, 5 March 1953", holder: none, basis: sourced, why: "020.21, 020.26. The page has no zone for the Soviet Union." }
+    beijing-march-1953: { name: "Beijing", what: "the Chinese capital, from which Mao backs the north; about 39.90 N 116.40 E. In the china colour", note: "Mao wants the war ended too, March 1953", holder: none, basis: sourced, why: "020.23, 020.26. The page has no zone for China." }
+    pyongyang-march-1953: { name: "Pyongyang", what: "the capital of Kim Il Sung; about 39.02 N 125.75 E", note: "The capital of Kim Il Sung", holder: north-korea, basis: sourced, why: "020.26" }
+    seoul-march-1953: { name: "Seoul", what: "the capital of Syngman Rhee; about 37.57 N 126.98 E", note: "The capital of Syngman Rhee", holder: south-korea, basis: sourced, why: "020.26" }
+  unmarked:
+    Korea: "the two zones show it"
+
+old-baldy-lost:
+  bbox: [126.97, 38.205, 127.05, 38.265]
+  zones: [north-korea-1952, south-korea-1952-12-14]
+  routes:
+    - id: 31st-regiment-1953-old-baldy
+      family: usa
+      stations: ["Westview", "Old Baldy"]
+      passage: "Hermes, chapter XVII, page 393"
+      basis: reconstruction
+      why: "Hermes has B Company of the 31st Regiment come from Westview, the next hill to the south-east, in the night of 23 to 24 March (020.34). The two ends are given, and the line between them is inferred. The later attacks came from the south-west and the north-east: no file names where they started, so they have no route."
+  markers:
+    old-baldy-march-1953: { name: "Old Baldy", what: "Hill 266, which the Colombians hold and lose; about 38.232 N 127.002 E. It waits under the card, so the text links it", note: "Lost to the Chinese, 23 to 25 March 1953", holder: contested, basis: sourced, why: "020.31 to 020.35. The Chinese are on the hill before the end of 23 March.", rank: 2 }
+    pork-chop-march-1953: { name: "Pork Chop", what: "Hill 255, the next outpost to the north-east, attacked at the same time; about 38.241 N 127.019 E", note: "Lost in the night, won back on 24 March 1953", holder: contested, basis: sourced, why: "020.32, 020.37, 020.38" }
+    westview-march-1953: { name: "Westview", what: "the next hill to the south-east, from which the first counter-attack comes; about 38.223 N 127.011 E", note: "The first counter-attack starts here, 23 March 1953", holder: south-korea, basis: sourced, why: "020.34. Hermes gives the direction from Old Baldy and no distance: the point is inferred." }
+  unmarked:
+    Cheorwon: "east of the frame, and named to place the hills. With the town in the frame Old Baldy and Pork Chop would stand on each other"
+    Spud Hill: "the raid of January, told in a line; it changes nothing on this map"
+    T-Bone Hill: "named only to place Spud Hill"
+
+vegas-reno-carson:
+  bbox: [126.765, 37.985, 126.83, 38.035]
+  zones: [north-korea-1952, south-korea-1953-03-26]
+  routes:
+    - id: 358th-regiment-1953-carson
+      family: china
+      stations: ["Ungok", "Carson"]
+      passage: "Meid, chapter VII, The Chinese Assault of 26 March"
+      basis: reconstruction
+      why: "Meid has two platoons come from Ungok against Carson (020.43). The two ends are given, and the line between them is inferred."
+    - id: 358th-regiment-1953-reno-west
+      family: china
+      stations: ["Hill 67", "Reno"]
+      passage: "Meid, chapter VII, The Chinese Assault of 26 March"
+      basis: reconstruction
+      why: "Meid has units of one company cross the Seoul road from Hill 67 and strike Reno from the front (020.43). The line between the two ends is inferred. The source calls the hill Arrowhead, and no text or label does."
+    - id: 358th-regiment-1953-reno-north
+      family: china
+      stations: ["Hill 190", "Reno"]
+      passage: "Meid, chapter VII, The Chinese Assault of 26 March"
+      basis: reconstruction
+      why: "Meid has part of another company come down from Hill 190, a mile to the north, round the left flank of Reno (020.43). The line is inferred. The hills from which Vegas was attacked have no name in the story, so that attack has no route: the text tells it."
+  markers:
+    vegas-march-1953: { name: "Vegas", what: "the eastern and highest of the three outposts, lost and won back; about 38.007 N 126.804 E", note: "Lost on 26 March 1953, won back by the 29th", holder: contested, basis: sourced, why: "020.42, 020.48, 020.50", rank: 3 }
+    reno-march-1953: { name: "Reno", what: "the middle outpost, farthest from the American line, lost for good; about 38.010 N 126.794 E", note: "Overrun on 26 March 1953 and not won back", holder: contested, basis: sourced, why: "020.42, 020.46, 020.47", rank: 2 }
+    carson-march-1953: { name: "Carson", what: "the western outpost, which holds; about 38.003 N 126.785 E", note: "Attacked on 26 March 1953, and holds", holder: south-korea, basis: sourced, why: "020.42, 020.45. The Chinese get into its trenches on the evening of this day, and the marines hold it throughout.", rank: 1 }
+    ungok-march-1953: { name: "Ungok", what: "the hill from which the Chinese attack Carson; about 38.006 N 126.773 E", note: "Two Chinese platoons come from here against Carson", holder: north-korea, basis: reconstruction, why: "020.43. Meid puts it about 650 yards west of the road between it and Carson. The point is inferred from that." }
+    hill-67-march-1953: { name: "Hill 67", what: "the hill from which the Chinese strike Reno from the front; about 38.013 N 126.780 E. Never labelled Arrowhead", note: "A Chinese company comes from here against Reno", holder: north-korea, basis: reconstruction, why: "020.43. Meid puts it north-west of Carson, as far off as Ungok. The point is inferred from that." }
+    hill-190-march-1953: { name: "Hill 190", what: "the hill from which the Chinese come round Reno; about 38.024 N 126.797 E", note: "A Chinese company comes from here round Reno", holder: north-korea, basis: reconstruction, why: "020.43. Meid puts it a mile north of Reno, and to the north-east. The point is inferred from that." }
+  unmarked:
+    Panmunjom: "about ten miles to the south-west, outside the frame, and named to place the outposts. With it in the frame the three outposts would stand on each other"
+    Nevada: "the American state whose cities gave the outposts their names"
+    Reno Block: "a small hill between Reno and the main line, where the relief parties stop: it would stand under the icon of Reno"
+    Berlin: "attacked in a small way, and named in passing. Section 050 tells its fight"
+    East Berlin: "as Berlin"
+    Dagmar: "attacked in a small way, and named in passing"
+
+pork-chop-in-april:
+  bbox: [126.985, 38.215, 127.06, 38.265]
+  zones: [north-korea-1952, south-korea-1953-03-31]
+  routes:
+    - id: 31st-regiment-1953-pork-chop
+      family: usa
+      stations: ["Hill 200", "Pork Chop"]
+      passage: "Marshall, book 1, All of King's Men"
+      basis: reconstruction
+      why: "Marshall has K Company walk down the road from behind Hill 200 and go up the rear slope of Pork Chop at 04:30 on 17 April (020.60). The two ends are given, and the line between them, up the south side of the hill, is inferred."
+    - id: 17th-regiment-1953-pork-chop
+      family: usa
+      stations: ["Hill 200", "Pork Chop"]
+      passage: "Marshall, book 1, Love Alone"
+      basis: reconstruction
+      why: "Marshall has E Company of the 17th Regiment go forward between the two hills, along the front of Hill 200, and attack up the face of Pork Chop and its east-running finger, with its back to Pokkae (020.63). The line swings out to the east and comes up the hill from there. Its exact course is inferred."
+  markers:
+    pork-chop-april-1953: { name: "Pork Chop", what: "Hill 255, overrun in the night of 16 April and held in the end; about 38.241 N 127.019 E. It waits under the card, so the text links it", note: "Overrun on 16 April 1953, held again by the 18th", holder: contested, basis: sourced, why: "020.56, 020.58, 020.59, 020.64", rank: 2 }
+    old-baldy-april-1953: { name: "Old Baldy", what: "Hill 266, Chinese since March, from which the rear slope of Pork Chop is watched; about 38.232 N 127.002 E", note: "Chinese since March, it looks onto Pork Chop's rear", holder: north-korea, basis: sourced, why: "020.35, 020.38" }
+    hill-200-april-1953: { name: "Hill 200", what: "the American hill just behind Pork Chop, where the companies gather; about 38.230 N 127.029 E", note: "The American companies start from here", holder: south-korea, basis: sourced, why: "020.56, 020.60. Hermes puts it a mile south-east of Pork Chop, and Marshall has a road of some hundred yards between their feet." }
+    hill-347-april-1953: { name: "Hill 347", what: "the high American hill farther back, behind which K Company waits in reserve; about 38.221 N 127.024 E", note: "K Company waits behind it, 16 April 1953", holder: south-korea, basis: reconstruction, why: "020.56. Marshall has a valley between it and the back slope of Pork Chop. The point is inferred from that." }
+    hasakkol-april-1953: { name: "Hasakkol", what: "the higher Chinese ridge across the valley, from which the Chinese come; about 38.254 N 127.014 E", note: "The Chinese cross the valley from this ridge", holder: north-korea, basis: reconstruction, why: "020.56. Marshall has the Chinese cross the valley from it to the forward slope of Pork Chop. The point, north of the hill, is inferred from that." }
+    pokkae-april-1953: { name: "Pokkae", what: "the Chinese hill to the east of the valley, at the back of the company that breaks the last attack; about 38.250 N 127.036 E", note: "Chinese-held, above the east slope of Pork Chop", holder: north-korea, basis: reconstruction, why: "020.56. Marshall has E Company attack up the east finger of Pork Chop with its back to Pokkae. The point, north-east of the hill, is inferred from that." }
+  unmarked:
+    Arsenal: "an outpost to the east that the same guns defend, named with the count of shells"
+    Dale: "as Arsenal"
+
+the-sick-go-home:
+  bbox: [126.0, 34.5, 129.6, 38.3]
+  zones: [north-korea-1952, south-korea-1953-03-31]
+  routes:
+    - id: prisoners-1953-panmunjom
+      family: prisoners
+      stations: ["Busan", "Munsan", "Panmunjom"]
+      passage: "Hermes, chapter XVIII, Operation LITTLE SWITCH"
+      basis: reconstruction
+      why: "Hermes has the prisoners who go north leave Busan by train for Munsan, and the exchange made at Panmunjom (020.70). The stations are given. No file names the railway: the line between Busan and Munsan is inferred."
+    - id: freed-prisoners-1953-munsan
+      family: prisoners
+      stations: ["Panmunjom", "Munsan"]
+      passage: "Hermes, chapter XVIII, Operation LITTLE SWITCH"
+      basis: reconstruction
+      why: "Hermes has those freed in the north brought back to Munsan for first care (020.70). The two ends are given, and the road between them is inferred."
+  markers:
+    panmunjom-april-1953: { name: "Panmunjom", what: "the place of the talks, where the sick are exchanged and the full talks begin again; about 37.956 N 126.677 E. In the demilitarized colour", note: "The sick are exchanged here from 20 April 1953", holder: none, basis: sourced, why: "020.70, 020.77. The map design gives it no holder.", rank: 3 }
+    munsan-april-1953: { name: "Munsan", what: "the railhead behind the front, where the trains arrive and the freed men are cared for; about 37.855 N 126.785 E", note: "The freed men get their first care here", holder: south-korea, basis: sourced, why: "020.70", rank: 2 }
+    busan-april-1953: { name: "Busan", what: "the port where the trains of the prisoners start; about 35.10 N 129.04 E", note: "The trains of the sick prisoners leave from here", holder: south-korea, basis: sourced, why: "020.70" }
+    geoje-april-1953: { name: "Geoje", what: "the island of the camps, with Yongcho-do beside it; about 34.88 N 128.62 E", note: "23 die on Yongcho-do nearby, 7 March 1953", holder: south-korea, basis: sourced, why: "020.74, 020.75. Yongcho-do is one of the Geoje group of camps." }
+  unmarked:
+    Yongcho-do: "beside Geoje, whose marker and note stand for the group of camps"
+    Korea: "the two zones show it"

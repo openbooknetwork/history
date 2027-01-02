@@ -1,0 +1,152 @@
+id: white-horse-1952
+name: "Battle of White Horse"
+date: "6–15 October 1952"
+prelude: "From 3 October, when a Chinese deserter gives the attack away, to the evening of the 6th no infantry attacks the hill: the South Koreans bring up guns and tanks and make ready, and on the 6th Chinese guns shell them all day."
+sources:
+  - file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt
+    gives: "Hermes, ch. XIII, p. 303-307: the ground, the South Korean positions before the attack, the course by day and by regiment on both sides, the air strikes, the end, the strengths and losses"
+    claims: ["010.10", "010.11", "010.13", "010.14", "010.15", "010.17", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28"]
+  - file: .references/encykorea.aks.ac.kr-Article-E0022107.txt
+    gives: "Encyclopedia of Korean Culture: the two ways up of the first night, the loss of the hill on the night of 11 October, the attacks of 12 to 15 October by regiment, the outposts on the ridge to the north, the losses"
+    claims: ["010.15", "010.17", "010.23", "010.24", "010.25", "010.26", "010.28"]
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt
+    gives: "Miller, p. 272-273: the first two days, the crest lost on 8 October and won back after two days, the screening positions 1,000 yards to the north, the dead counted"
+    claims: ["010.10", "010.19", "010.20", "010.21", "010.25", "010.27"]
+  - file: .wikipedia/Battle_of_White_Horse_Hill.wiki
+    gives: "The coordinates of the hill, the other day for the first Chinese hold on the crest, the Chinese commander, full control on 14 October, the two bodies the extra tanks come from (line 36, which no claim holds)"
+    claims: ["010.12", "010.17", "010.20", "010.25", "010.26"]
+ground:
+  field: >-
+    White Horse, Hill 395, the crest of a wooded hill mass about two miles long, from northwest to southeast, five
+    miles northwest of Cheorwon (010.10). A long ridge runs north from the main peak (the quote of 010.17 from the
+    Encyclopedia of Korean Culture), and the outposts that are won back at the end stand on the ridge north of the hill
+    (010.25). The Yeokgokcheon runs behind the hill, between the South Korean 9th and the US 2nd Divisions (010.15 and
+    its passage). Its shape is in battles/white-horse-1952-ground.geojson, from OpenStreetMap: it is the course of
+    today, which may differ from that of 1952. In it the stream passes the hill on the east, bends round its south and
+    comes up again on its west side. No file gives the trenches, the slopes or the line of the ridges: the relief of
+    the map shows them. The card stands at the coordinates of the Wikipedia article, 38.29 north and 127.15 east,
+    inside the bend of the stream.
+  facing: >-
+    The South Koreans on the hill face north and northwest. The Chinese come from the north, by the northwest end of
+    the hill and the ridge north of the peak (010.17, 010.22), and face south and southeast. On 12 October the South
+    Koreans attack the crest from the slope below it and face north (reconstruction, from 010.23 and 010.24).
+  front: "unknown. The hill mass is about two miles long (010.10), and no file gives the width of an attack."
+  water: true
+  basis: sourced
+sides:
+  # The Chinese, from the north. The sources give no flanks: the regiments stand in the order in which they come in.
+  # The sources count the losses of the 38th Army as one body, so it is the formation of each of its units.
+  - name: "China"
+    family: china
+    units:
+      - { id: cn-340th, type: "infantry, two battalions of the 340th Regiment, 114th Division", strength: unknown, claim: "010.17", formation: "Chinese 38th Army" }
+      - { id: cn-fresh-battalions, type: "infantry, two fresh battalions", strength: unknown, claim: "010.19", formation: "Chinese 38th Army" }
+      - { id: cn-334th, type: "infantry, two battalions of the 334th Regiment, 112th Division", strength: unknown, claim: "010.20", formation: "Chinese 38th Army" }
+      - { id: cn-342nd, type: "infantry, a battalion of the 342nd Regiment, 114th Division", strength: unknown, claim: "010.20", formation: "Chinese 38th Army" }
+      - { id: cn-335th, type: "infantry, men of the 335th Regiment, 112th Division", strength: unknown, claim: "010.22", formation: "Chinese 38th Army" }
+      # No file names the regiment that takes the crest on the night of 11 October and fights for it from the 12th.
+      - { id: cn-crest, type: "infantry, regiment not named", strength: unknown, claim: "010.23", formation: "Chinese 38th Army" }
+  # The UN side, on and behind the hill. The regiments stand in the order in which they come in.
+  - name: "UN Command"
+    family: south-korea
+    units:
+      - { id: sk-30th, type: "infantry, the South Korean 30th Regiment", strength: unknown, claim: "010.14", formation: "South Korean 9th Division" }
+      - { id: sk-28th, type: "infantry, the South Korean 28th Regiment", strength: unknown, claim: "010.14", formation: "South Korean 9th Division" }
+      - { id: sk-29th, type: "infantry, two battalions of the South Korean 29th Regiment", strength: unknown, claim: "010.14", formation: "South Korean 9th Division" }
+      # Claim 010.13 has the tanks and the guns on the flanks, and does not say whose they are. The two tank bodies are
+      # from Battle_of_White_Horse_Hill.wiki, line 36: "22 tanks from the 53rd Tank Squadron and the U.S. 73rd Tank
+      # Battalion's C Company". The article calls the second alone American, so the first is read as South Korean. It
+      # does not split the 22 tanks between them, and no claim holds the sentence: so each strength is unknown.
+      - { id: sk-tanks, type: "tanks of the South Korean 53rd Tank Squadron", strength: unknown, claim: "010.13", formation: "South Korean 53rd Tank Squadron" }
+      - { id: american-tanks, type: "tanks of the United States, C Company of the 73rd Tank Battalion, in the family usa", strength: unknown, claim: "010.13", formation: "US 73rd Tank Battalion" }
+      # No file says whose anti-aircraft guns these are, so their formation is unknown.
+      - { id: flank-guns, type: "anti-aircraft guns", strength: unknown, claim: "010.13", formation: unknown }
+      - { id: american-aircraft, type: "aircraft of the United States, in the family usa", strength: unknown, claim: "010.22", formation: "US Fifth Air Force" }
+phases:
+  - page: white-horse-the-first-two-nights
+    title: "White Horse: The First Two Nights"
+    opens: >-
+      Evening of 6 October. Two South Korean battalions stand on the hill (010.13), and the 30th Regiment is the one
+      that meets the attack (010.14). Tanks and anti-aircraft guns stand on both flanks and cover the valley (010.13).
+      A regiment and a battalion wait ready behind the hill (010.13). That the 28th Regiment is among them is a
+      reconstruction, from its attack less than two hours after the crest is lost (010.19). Two battalions of the
+      Chinese 340th Regiment have come up to the northwest end of the hill (010.17).
+    moves:
+      - { unit: cn-340th, does: "attacks three times in the night from the northwest end; one account has a battalion on the long ridge to the north and one on the main peak", basis: sourced, claim: "010.17" }
+      - { unit: sk-30th, does: "throws each of the three attacks back", basis: sourced, claim: "010.17" }
+      - { unit: sk-tanks, does: "stand on one flank of the hill and cover the valley", basis: reconstruction, why: "Tanks stand on both flanks (010.13) and come from two bodies, one South Korean and one American (the Wikipedia article, line 36). No file says which body stands on which flank: the flank it is drawn on is picked for the drawing, and no text names it." }
+      - { unit: american-tanks, does: "stand on the other flank and cover the valley", basis: reconstruction, why: "As for the South Korean tanks: both flanks have tanks (010.13), and no file says whose stand on which." }
+      - { unit: flank-guns, does: "stand on both flanks and cover the valley", basis: sourced, claim: "010.13" }
+      - { unit: cn-fresh-battalions, does: "come in on 7 October and press on to the crest", basis: sourced, claim: "010.19" }
+      - { unit: sk-30th, does: "is forced off the crest on 7 October", basis: sourced, claim: "010.19" }
+      - { unit: sk-28th, does: "attacks in the dark with two battalions, less than two hours after the crest is lost, and wins it back", basis: sourced, claim: "010.19" }
+    decides: "After two nights the crest is South Korean again. The first Chinese regiment is worn out, and so is the first South Korean one."
+  - page: white-horse-the-crest
+    title: "White Horse: The Crest"
+    opens: >-
+      8 October. The 28th Regiment holds the crest it has won back in the night (010.19). On the Chinese side two
+      battalions of the 334th Regiment and one of the 342nd relieve the worn troops north of the hill (010.20). The
+      29th Regiment is not yet on the hill (010.14), and that account does not say where it stands. One other
+      account, which no claim holds, has it on the right flank of the hill from the start. It comes into the drawing
+      with its move of 9 October.
+    moves:
+      - { unit: cn-340th, does: "is relieved and leaves the fight", basis: sourced, claim: "010.20" }
+      - { unit: cn-334th, does: "comes up north of the hill in the place of the worn troops", basis: sourced, claim: "010.20" }
+      - { unit: cn-342nd, does: "fights its way to the crest in the afternoon of 8 October, or of the 9th in one account", basis: sourced, claim: "010.20" }
+      - { unit: sk-28th, does: "loses the crest and wins it back the same night", basis: sourced, claim: "010.20" }
+      - { unit: american-aircraft, does: "strike the 335th Regiment north of the hill on 9 October", basis: sourced, claim: "010.22" }
+      - { unit: cn-335th, does: "is caught as it gathers north of the hill, and comes late to the fight", basis: sourced, claim: "010.22" }
+      - { unit: sk-29th, does: "comes up to the hill with two battalions on 9 October to help the 28th Regiment, and holds the crest early on the 10th", basis: sourced, claim: "010.21" }
+      - { unit: cn-crest, does: "comes from the north and takes the crest on the night of 11 October, by one account alone", basis: sourced, claim: "010.23" }
+      - { unit: sk-29th, does: "goes back from the crest and digs in on the slope below it", basis: reconstruction, why: "The crest falls on the night of 11 October (010.23), and the next morning the 30th Regiment attacks it by passing through the 29th (010.24): so the 29th still stands between the South Korean rear and the crest." }
+    decides: "The crest has changed hands again and again, and new regiments on both sides have not settled it. By one account the Chinese have it at the end of the night of 11 October."
+  - page: white-horse-regiment-through-regiment
+    title: "White Horse: Regiment Through Regiment"
+    opens: >-
+      Morning of 12 October. By one account the Chinese hold the crest (010.23); another has a break in the fighting on
+      this day. The 29th Regiment is dug in on the slope below the crest (reconstruction, from the attack that passes
+      through it, 010.24). The 30th Regiment stands behind it, ready to attack, and the 28th behind the 30th
+      (reconstruction, from the order in which they go in, 010.24).
+    moves:
+      - { unit: sk-30th, does: "passes through the 29th Regiment on 12 October and attacks; by one account it takes the crest and loses it again", basis: sourced, claim: "010.24" }
+      - { unit: cn-crest, does: "strikes back and takes the crest again, by the same account", basis: sourced, claim: "010.24" }
+      - { unit: sk-28th, does: "takes up the assault after the 30th Regiment", basis: sourced, claim: "010.24" }
+      - { unit: cn-crest, does: "is driven off the hill to the north by 15 October", basis: reconstruction, why: "The hill is South Korean by 15 October, and the 29th Regiment goes on to the ridge north of it (010.25). The Chinese came by the northern approaches (010.22), so they are drawn going back that way." }
+      - { unit: sk-29th, does: "wins back the outposts on the ridge north of the hill by 15 October", basis: sourced, claim: "010.25" }
+    decides: "By 15 October the hill and the outposts north of it are South Korean. The 9th Division has lost over 3,500 men, and the losses of the Chinese 38th Army are disputed."
+card:
+  site: "White Horse"
+  sides:
+    - name: "UN Command"
+      family: south-korea
+      commanders: []
+      forces:
+        - name: "South Korea"
+          family: south-korea
+          commanders: ["Kim Jong-oh"]
+          strength: "The 9th Division, with its 28th, 29th and 30th Regiments (Hermes)"
+          strength_claims: ["010.13", "010.14"]
+          casualties: "Over 3,500 (Hermes, Encyclopedia of Korean Culture)"
+          casualties_claims: ["010.26"]
+          casualties_cover: ["South Korean 9th Division"]
+          casualties_missing:
+            South Korean 53rd Tank Squadron: "No file read gives its losses at White Horse. The figure is that of the 9th Division."
+        - name: "United States"
+          family: usa
+          commanders: []
+          # The American tank company belongs here too, once a claim holds line 36 of the Wikipedia article.
+          strength: "Aircraft in support (Hermes)"
+          strength_claims: ["010.22"]
+          casualties_missing:
+            US 73rd Tank Battalion: "No file read gives the losses of its C Company at White Horse."
+            US Fifth Air Force: "No file read gives its losses over White Horse."
+            US 213th Field Artillery Battalion: "The Wikipedia article alone (Battle_of_White_Horse_Hill.wiki, line 41) has its guns fire in the first night. No claim holds that, and no file read gives its losses here."
+    - name: "China"
+      family: china
+      commanders: ["Jiang Yonghui"]
+      strength: "An estimated 15,000 infantry and 8,000 supporting troops (Hermes)"
+      strength_claims: ["010.28"]
+      casualties: "Close to 10,000 with Arrowhead, by the count of the other side (Hermes); 1,768 killed, 3,062 wounded and 562 missing, by the Chinese official history (Wikipedia)"
+      casualties_claims: ["010.27"]
+      casualties_cover: ["Chinese 38th Army"]
+  outcome: "The South Koreans hold the hill"

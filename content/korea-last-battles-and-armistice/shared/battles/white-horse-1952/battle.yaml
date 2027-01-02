@@ -1,0 +1,30 @@
+lnglat: [127.15, 38.29]
+name: "Battle of White Horse"
+date: "6–15 October 1952"
+result: "The South Koreans hold the hill"
+source: https://en.wikipedia.org/wiki/Battle_of_White_Horse_Hill
+default_language: en
+max_zoom: 16
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "UN Command"
+    color: south-korea
+    commanders: []
+    forces:
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Kim Jong-oh"]
+        strength: "The 9th Division, with its 28th, 29th and 30th Regiments*"
+        casualties: "Over 3,500*"
+      - name: "United States"
+        color: usa
+        commanders: []
+        strength: "Aircraft in support*"
+  - name: "China"
+    color: china
+    commanders: ["Jiang Yonghui"]
+    strength: "An estimated 15,000 infantry and 8,000 supporting troops*"
+    casualties: "Close to 10,000 with Arrowhead, by the count of the other side; 1,768 killed, 3,062 wounded and 562 missing, by the Chinese official history*"

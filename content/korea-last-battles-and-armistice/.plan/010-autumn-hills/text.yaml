@@ -1,0 +1,286 @@
+# text.yaml of section 010: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "October – November 1952"
+  opens: "The front across Korea has hardly moved since the end of 1951. Each side holds a main line of trenches and bunkers, with outposts on small hills in front of it. North of the line stand the Chinese and the North Koreans; south of it stands the UN Command, the American-led side, with South Korean, British, Canadian, French and other troops. The talks at Panmunjom are stuck over one question: whether a prisoner may refuse to go home. This is the first section of the story, so the reader has been told nothing. The first page explains the main line, an outpost, the UN Command, a Chinese army of about three divisions, and how a hill gets its number or its name."
+  introduces: [North Korea, South Korea, China, the United States, France, Britain, Canada, Panmunjom, Arrowhead, White Horse, Cheorwon, the Yeokgokcheon, the Pongnae reservoir, Kim Jong-oh, Jiang Yonghui, Gimhwa, Sniper Ridge, Osongsan, Triangle Hill, Chung Il-kwon, Mark Clark, James Van Fleet, Wayne C. Smith, Lloyd R. Moses, Reuben E. Jenkins, Qin Jiwei, "Pike's Peak", Jane Russell Hill, Sandy Ridge, Jackson Heights, Hill 391, Camel Back Hill, George Jackson, Puerto Rico, the Hook, Ronson, Warsaw, Hill 146, the Samicheon, the Imjin, Seoul, Leo J. Dulacki, Reno, Anchor Hill, Hill 268, Hill 345, Kosong, Hill 121]
+  hands_on: "By late November the line stands almost where it stood in October. The south has White Horse, Arrowhead, the Hook, Anchor Hill and a part of Sniper Ridge. The north has Triangle Hill, Hill 391 and the rest of Sniper Ridge, and the Americans have left Jackson Heights. Left unsettled: the talks have had no day to meet again since 8 October, and the question of the prisoners is open."
+  left_out:
+    - { event: "The losses of the French on Arrowhead, and a count of the Chinese dead there alone (010.5, 010.6).", why: "Wikipedia alone gives them, and both claims are ruled drop." }
+    - { event: "The course of White Horse from the night of 6 October to 15 October, with its losses by night and for the whole battle (010.14, 010.17 to 010.26, 010.28).", why: "The phase pages of White Horse tell it. The lead page stops before the first assault." }
+    - { event: "The course of Triangle Hill from 14 October to 5 November, with the losses of the whole operation (010.45 to 010.55, 010.57, 010.58).", why: "The phase pages of Triangle Hill tell it. The lead page stops before the assault." }
+    - { event: "The losses of the US 31st Regiment on 14 October (010.56).", why: "Wikipedia alone gives them, and the claim is ruled drop." }
+    - { event: "The fight of the South Koreans and the Chinese for Hill 391 from 6 to 23 October (010.93, 010.94, 010.95).", why: "The sources differ on nearly every day of it, and it comes before the page on Jackson Heights opens. The page says only that the hill has been fought over since early October." }
+    - { event: "Two Chinese companies seen at Warsaw at about 19.00 on 18 November, and the attack on the Hook from three sides (010.85).", why: "Wikipedia alone gives it, and the page stands without it." }
+pages:
+  arrowhead-the-hill-across-the-valley:
+    account: >-
+      It is October 1952, and the front in Korea has hardly moved
+      since the end of 1951. This is the first page of the story, so
+      it explains the words the story uses: the main line, an outpost, the UN Command, a Chinese army of about three
+      divisions, and a hill named by its height in metres or by the soldiers. Northwest of Cheorwon two hills face each
+      other across the valley of the Yeokgokcheon: White Horse, which South Koreans hold, and Arrowhead, Hill 281, which the
+      French Battalion of the US 2nd Division holds (010.1).
+
+      On the evening of 6 October the Chinese 38th Army attacks both. White Horse is the aim. The attack on Arrowhead is
+      there to pin the French down, so that no help comes from that side (010.1, 010.8). It grows through the night. One
+      account has a battalion come and then six more companies, and another has two companies, two more, and a whole regiment
+      by dawn (010.2). The French hold the hill. The Chinese come again on 9 and 12 October, fail each time, and then give up
+      (010.3). The page gives no French losses,
+      since no source that may be used has them. No count that may be used gives the Chinese losses here apart from those on
+      White Horse, so the numbers are left to the pages of that hill (010.27).
+
+      One line is for the talks. On 8 October, while the hills burn, the UN Command's delegates at Panmunjom declare a recess
+      with no day to meet again, over the question of the prisoners, and leave the tent (010.7). The map does not change: the
+      French stand on Arrowhead at the end as at the start.
+    files:
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XIII, \"The Battle for White Horse\", p. 303-307, for Hill 281; ch. XII, p. 281-282, for the meeting of 8 October (lines 27546-27575)" }
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt, read: "p. 272-273, the attack on Hills 281 and 395 (lines 5165-5245)" }
+      - { file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt, read: "p. 79, the front that stays the same after the end of 1951" }
+      - { file: .references/archive.org-download-CMHPub19-10-CMHPub19-10-djvu.txt.txt, read: "\"A Return to War: The Summer/Fall Campaigns, May-November 1952\", for the UN side leaving the talks on 8 October" }
+    passages: ["Hermes, p. 305", "Miller, p. 272-273", "Hermes, p. 282"]
+    disputes:
+      - { claim: "010.2", how: "The body gives both accounts of the strength in one sentence, and says that the attack grew through the night." }
+      - { claim: "010.4", how: "The body says \"across the valley\" and names no side of White Horse. The map follows Miller, with Arrowhead to the west." }
+      - { claim: "010.27", how: "The body gives no number here: Hermes and Miller count both hills together, the Chinese figure is given for White Horse, and the pages of White Horse give them." }
+      - { claim: "010.3", how: "The body has the attacks of 9 and 12 October from Hermes. The note may add that Miller has steady pressure until 12 October." }
+    sources:
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XII and XIII."
+      - "John Miller, Owen J. Carroll and Margaret E. Tackley, Korea 1951-1953 (US Army Center of Military History)."
+      - "Andrew J. Birtle, Years of Stalemate (US Army Center of Military History)."
+    images:
+      - { name: french-battalion-korea, shows: "men of the French Battalion in Korea, in 1952 or near it" }
+      - { name: panmunjom-tents-1952, shows: "the tents or huts of the talks at Panmunjom in 1952" }
+  white-horse-the-warning:
+    account: >-
+      White Horse, Hill 395, is the crest of a wooded hill mass about two miles long, five miles northwest of Cheorwon. It
+      looks over the valley of the Yeokgokcheon and the western way into the town. If it falls, the US IX Corps must go back
+      to the high ground south of the river and loses the roads of Cheorwon (010.10). So the hill is worth a large attack.
+
+      On 3 October the US Eighth Army learns of the attack from a Chinese deserter (010.9). Major General Kim Jong-oh, who
+      commands the South Korean 9th Division, has three days to get ready (010.11). He puts two battalions on the hill and
+      keeps a regiment and a battalion ready behind it. Tanks and anti-aircraft guns stand on both flanks to cover the
+      valley, and searchlights and flares are set out for the night (010.13). On the other side is the Chinese 38th Army
+      under Jiang Yonghui (010.12).
+
+      On 6 October the Chinese let the water out of the Pongnae reservoir, north of the hill. They hope to flood the
+      Yeokgokcheon, which runs behind the hill between the South Koreans and the US 2nd Division, and so to cut the hill off
+      from help (010.15). The river rises several feet, but at no time does it stop the South Koreans (010.16). Across the
+      valley the French on Arrowhead are to be pinned down on the same evening (010.1). The page stops here, before the first
+      assault on White Horse. The phase pages tell the fight, its end and its losses.
+    files:
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XIII, \"The Battle for White Horse\", p. 303-305, as far as the attack on Hill 281" }
+      - { file: .references/encykorea.aks.ac.kr-Article-E0022107.txt, read: "the article on White Horse Hill, for the reservoir and the first day" }
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt, read: "p. 272-273, for the place of Hill 395 on the left of the US IX Corps" }
+    passages: ["Hermes, p. 303-305"]
+    disputes:
+      - { claim: "010.15", how: "The body has the water let out on 6 October. A note says that one account has it on 9 October. The body says \"north of the hill\"; the note may give seven miles in Hermes and 5 km in the Encyclopedia of Korean Culture, and that the gates are opened in one and blown up in the other." }
+      - { claim: "010.4", how: "The body has Arrowhead \"across the valley\" and names no side." }
+      - { claim: "010.12", how: "The body names the commander once. A Seoul newspaper column and Wikipedia are all that name him, and nothing on the page turns on him." }
+    sources:
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+      - "Yang Yeong-jo, \"White Horse Hill\", Encyclopedia of Korean Culture (Academy of Korean Studies, E0022107)."
+      - "John Miller, Owen J. Carroll and Margaret E. Tackley, Korea 1951-1953 (US Army Center of Military History)."
+      - "Kim Hee-cheol, in News2day (Seoul), for the Chinese commander."
+    images:
+      - { name: white-horse-hill-1952, shows: "White Horse, Hill 395, in the war, in a photograph" }
+      - { name: kim-jong-oh, shows: "Kim Jong-oh, in a photograph of the war years" }
+  sniper-ridge:
+    account: >-
+      North of Gimhwa the two lines stand 200 yards apart, and the losses are high. The UN side wants the hills that
+      the Chinese hold: pushed off them, they would have to go back 1,250 yards (010.29). On the morning of 14 October the
+      attack begins. The Americans go for Triangle Hill. On their right the South Korean 2nd Division of Lieutenant General
+      Chung Il-kwon goes for Sniper Ridge, a little over a mile to the northeast (010.29, 010.37). The ridge is a spur that
+      runs down from the mountain Osongsan toward Gimhwa (010.30).
+
+      The South Koreans take the ridge on that first day, and the Chinese throw them off it again within hours (010.31). That
+      sets the pattern for 42 days. The two sides take the ridge from each other again and
+      again (010.32). How the next days went differs by account (010.97). On the night of 19 October the Chinese
+      drive them off the crest, and on the 20th they have it back (010.98). On 25 October the division must take over
+      Triangle Hill as well, and still fights here (010.99). From 1 to 10 November it holds a foothold. On 11 November two
+      Chinese battalions push it off the south slope, and the crest changes hands many times in the days after (010.92,
+      010.100). On 18 November the South Koreans take a part of the ridge for the fourteenth time. From then on they keep it,
+      and by 24 November the fight is over (010.32).
+
+      They hold a part, and the Chinese hold the rest (010.101). The result is disputed: a Korean encyclopedia calls it a
+      South Korean victory, the American history says only that a part of the ridge was held, and both sides claim it
+      (010.33). The Chinese count the ridge and Triangle Hill as one battle, Shangganling (010.34). The losses of the
+      division are about a regiment in the encyclopedia and some 4,700 men in a Korean newspaper (010.35).
+    files:
+      - { file: .references/encykorea.aks.ac.kr-Article-E0049082.txt, read: "the whole article on Sniper Ridge: the ridge, the first two days, 11 to 24 November, the losses" }
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XIII, \"Operation SHOWDOWN\", p. 311-312 for the plan and p. 317-318 for the ridge and its end (lines 30315-30350 and 30985-31030)" }
+      - { file: .references/digitallibrary.un.org-record-618142-files-S-2821-EN.txt, read: "the communiqués on Pinpoint Hill, 19 and 20 October" }
+      - { file: .references/digitallibrary.un.org-record-605401-files-S-2970-EN.txt, read: "Sniper Ridge, 1 to 15 November (lines 481-503)" }
+      - { file: .references/news2day.co.kr-article-20201106163742.txt, read: "the course by day, to compare alone: a newspaper column, and no claim the page turns on rests on it" }
+    passages: ["Hermes, p. 311 and 317-318", "Encyclopedia of Korean Culture, E0049082"]
+    disputes:
+      - { claim: "010.33", how: "The body gives the three judgements in one sentence, and says plainly what each side held at the end." }
+      - { claim: "010.35", how: "The card has the two Korean figures. The body gives both, and the note names the encyclopedia and the newspaper. Wikipedia's 1,906 killed, with the same wounded and missing, goes into the note. The newspaper's figure may hold the division's losses on Triangle Hill too, since it tells the two hills as one fight, and the note says so." }
+      - { claim: "010.36", how: "The card gives the two regiments as the South Korean account of the other side's losses. The newspaper's larger count stays out of the body." }
+      - { claim: "010.97", how: "The body says that the accounts differ on 15 and 16 October, and gives no hours." }
+      - { claim: "010.99", how: "The body says that the division is still fighting on the ridge on 25 October, which holds for each account." }
+      - { claim: "010.101", how: "The body says \"a part\" and names no heights." }
+    sources:
+      - "Yang Yeong-jo, \"Sniper Ridge\", Encyclopedia of Korean Culture (Academy of Korean Studies, E0049082)."
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+      - "Communiqués of the United Nations Command, 18-20 October 1952 (United Nations document S/2821)."
+      - "Report 57 of the United Nations Command, 1-15 November 1952 (United Nations document S/2970)."
+      - "Kim Hee-cheol, in News2day (Seoul), 6 November 2020."
+    images:
+      - { name: sniper-ridge-1952, shows: "Sniper Ridge or the hills north of Gimhwa in autumn 1952, in a photograph" }
+      - { name: sniper-ridge-memorial, shows: "the monument to the battle of Sniper Ridge in Cheorwon county" }
+  triangle-hill-two-battalions:
+    account: >-
+      On the same morning the Americans go for Triangle Hill, beside Sniper Ridge. General Van Fleet of the Eighth Army has
+      asked for the attack on 5 October, because so many men are lost where the lines stand 200 yards apart (010.29,
+      010.39). General Clark, the head of the UN Command, approves it on 8 October, the day the talks stop (010.39). The plan
+      is called Operation Showdown. Two battalions, one American and one South Korean, are to take both hills in five days,
+      for about 200 casualties (010.38).
+
+      Triangle Hill is shaped like a V with its point at the south. The point is Hill 598. The left arm ends in Pike's Peak.
+      On the right arm are Sandy Ridge and, north of it, Jane Russell Hill (010.41). Major General Wayne C. Smith of the US
+      7th Division gives the hill to the 31st Regiment, and its commander, Colonel Moses, expects a harder fight than the plan does. He doubles
+      the American part: one battalion for the right arm and one for the left (010.40, 010.44).
+
+      A battalion of the Chinese 45th Division waits on the hill, well dug in. It belongs to the 15th Army of Qin Jiwei. At
+      Pike's Peak there are caves and tunnels that hold whole units (010.42, 010.43). The Chinese count this hill and Sniper
+      Ridge as one battle, Shangganling (010.34). The page stops on the morning of 14 October, before the assault. The phase pages tell what became of the five days and the 200 men.
+    files:
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XIII, \"Operation SHOWDOWN\", p. 311-313, as far as the two battalions of Colonel Moses (lines 30282-30510)" }
+      - { file: .references/archive.org-download-CMHPub19-10-CMHPub19-10-djvu.txt.txt, read: "the pages on Triangle Hill before 14 October, in \"A Return to War\" (lines 745-772)" }
+      - { file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt, read: "p. 79, the Chinese tunnels and the 15th Army" }
+    passages: ["Hermes, p. 311-313"]
+    disputes:
+      - { claim: "010.43", how: "The body names Qin Jiwei once, as the commander of the army. Wikipedia alone gives it, and nothing on the page turns on it." }
+    sources:
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+      - "Andrew J. Birtle, Years of Stalemate (US Army Center of Military History)."
+      - "Xiaobing Li, \"China's War for Korea\", in In from the Cold (ANU Press, 2020)."
+      - "\"Qin Jiwei\", Wikipedia."
+    images:
+      - { name: triangle-hill-1952, shows: "Triangle Hill before or during the battle, in a photograph or on a map of the US Army" }
+      - { name: james-van-fleet, shows: "General James Van Fleet in Korea, in a photograph" }
+  jackson-heights:
+    account: >-
+      Northeast of Cheorwon the US 65th Regiment takes over a part of the line from a South Korean regiment (010.96). Most of
+      its men come from Puerto Rico and speak Spanish, and most of its officers come from the mainland and speak English
+      (010.62). On the night of 24 to 25 October its G Company, under Captain George Jackson, goes out to a bare rock height
+      more than a mile in front of the main line (010.59, 010.60). Just to the north is Hill 391, fought over since early
+      October. From Camel Back Hill, Chinese guns fire straight at the height (010.61).
+
+      The rock gives little cover. For three days shells fall on the company, and its ammunition is hit. On the evening of 27
+      October Chinese infantry attacks from two sides, and the company goes back in the dark (010.63). It has lost 87 men
+      (010.66). The height is soon named after its captain.
+
+      On the morning of the 28th F and A Companies climb back and take it. Then the shells kill or wound the officers of A
+      Company, the men leave alone and in groups, and in the evening the last officers are ordered down (010.64). On the 29th
+      C Company walks up without a shot, and its men leave too. Another regiment takes over that night (010.65). In the end 95 men of the 65th Regiment are tried by court-martial, some of them for a refusal a few days later, and 91 are found
+      guilty. By 1954 all have clemency or a pardon (010.68). The page tells this plainly and does not judge the men: it
+      names the shells, the bare rock, the loss of the officers and the two languages.
+    files:
+      - { file: .references/valerosos.com-HonorandFidelity3.txt, read: "\"The Battle of Jackson Heights (October 1952)\" and the section after it on the reasons and the courts-martial (lines 714-1000)" }
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XIII, \"Jackson Heights\", p. 307-311 (lines 29909-30280)" }
+    passages: ["Hermes, p. 307-311", "Villahermosa, \"The Battle of Jackson Heights (October 1952)\""]
+    disputes:
+      - { claim: "010.61", how: "The body names Camel Back Hill and gives no direction. The map follows Hermes, with the hill to the northwest." }
+      - { claim: "010.63", how: "The body says that the company goes back after the attack, and the note may give the two accounts of how the order came." }
+      - { claim: "010.66", how: "The body gives 87 for G Company. The card has the 17 of F and A Companies beside it." }
+      - { claim: "010.67", how: "The regiment's 97 is smaller than the two company figures together, so the body leaves it out. The note of the card may say that the counts do not fit each other." }
+      - { claim: "010.68", how: "The body says that some of the 95 were tried for another refusal, on 3 November, and does not put them all on Jackson Heights." }
+    sources:
+      - "Gilberto N. Villahermosa, Honor and Fidelity: The 65th Infantry Regiment in Korea (US Army Center of Military History, 2000)."
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+    images:
+      - { name: 65th-regiment-korea, shows: "men of the US 65th Regiment in Korea, in a photograph" }
+  hook-the-marines:
+    account: >-
+      In the west of the front a ridge juts out of the main line toward the Chinese, and its shape gives it the name the Hook.
+      It commands the valley of the Samicheon, a way from the northeast to Seoul, and the crossings of the Imjin behind it
+      (010.69). US marines hold it. The 1st Battalion of the 7th Marines, under Lieutenant Colonel Dulacki, has one company
+      on the ridge, a squad on the outpost Ronson just to the west and a platoon on the outpost Warsaw to the northeast
+      (010.71, 010.72).
+
+      For days Chinese shells level the trenches. On the evening of 26 October the infantry comes. Ronson falls within half
+      an hour, and an hour later the Chinese are in the trenches of the main line. Warsaw goes silent and is given up as lost
+      before midnight (010.73). By morning they hold a little more than a mile of the main line, most of it from the Hook
+      east along the ridge toward Hill 146 (010.74). Nearly all the marines taken prisoner are taken in the first rush. An
+      attack on the outpost Reno to the west, in the same night, is a feint (010.77).
+
+      Through 27 October company after company of marines attacks along the ridge under heavy fire. The last goes in after
+      midnight, falls back, and goes again at 03.40. By six in the morning of the 28th the Hook is theirs, and they are back in
+      both outposts the same morning (010.75, 010.76). The marines have lost 70 killed, 386 wounded and 39 missing (010.77).
+      They count 274 Chinese dead (010.78). The line is where it was.
+    files:
+      - { file: .references/gutenberg.org-cache-epub-65011-pg65011.txt.txt, read: "ch. V, the Hook: the salient and its outposts (lines 8075-8135), the attack of 26 October (8525-8665), \"Counterattack\" (8750-9050) and \"Overview\" (9055-9110)" }
+      - { file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch13.txt, read: "p. 247, the Hook and its first battle" }
+      - { file: .references/web.archive.org-web-2020id-http-publications.gc.ca-collections-collection-2009-forces-DA3-4965E.txt, read: "ch. XVI, p. 236-237, the lie of the Hook and Hill 146 (lines 9795-9825)" }
+    passages: ["Meid and Yingling, ch. V, the Hook"]
+    disputes:
+      - { claim: "010.70", how: "The body keeps the Hook and Hill 146 apart, as the two ends of one crest. One author takes them for one hill, and the text does not go into it." }
+      - { claim: "010.73", how: "The hours are from the marine history alone, so the body gives few of them, and with \"about\" or \"within\"." }
+      - { claim: "010.78", how: "The body gives the counted dead as the marines' count. The note may add their estimate of 494 more killed and 370 wounded, and the 269 dead and wounded of another account." }
+    sources:
+      - "Pat Meid and James M. Yingling, US Marine Operations in Korea, 1950-1953, volume 5 (US Marine Corps, 1972), ch. V."
+      - "Michael Kelly, \"The Samichon\", in In from the Cold (ANU Press, 2020)."
+      - "Herbert Fairlie Wood, Strange Battleground (Canadian official history, 1966), ch. XVI."
+    images:
+      - { name: marines-on-the-hook, shows: "US marines in the trenches of the Hook or of the western front in autumn 1952" }
+  anchor-hill-in-november:
+    account: >-
+      At the other end of the front, by the east coast, the armies are South Korean and North Korean. The South Korean main
+      line rests on Anchor Hill, Hill 351, less than four miles south of the northern town of Kosong (010.79).
+
+      On 9 November two North Korean battalions attack the hill and push the South Korean 5th Division off the crest. Two
+      counter-attacks, with close fighting and heavy gunfire behind them, win it back (010.80). At the same time platoons go
+      for two hills less than two miles behind it. They get a short foothold on Hill 268 and are driven off on 10 November,
+      and do not get onto Hill 345. On 11 November they come back to both hills in greater force, fight for an hour and a half
+      and withdraw (010.81).
+
+      The line has not moved. The hill matters to the story because the same hill is attacked again in the last summer of the
+      war, which a later section tells. The page gives no losses, since no source read has them.
+    files:
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XVII, p. 377-378, Anchor Hill and Hills 268 and 345 (lines 36676-36725)" }
+      - { file: .references/digitallibrary.un.org-record-605401-files-S-2970-EN.txt, read: "the fighting near Kosong, 9-10 November (lines 515-535)" }
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo84815-pdf-GOVPUB-D114-PURL-gpo84815.txt, read: "the two North Korean battalions in the lines of the South Korean 5th Division, in the pages on November 1952" }
+    passages: ["Hermes, p. 377-378"]
+    disputes:
+      - { claim: "010.81", how: "Hermes alone names the two hills. The UN Command's report has four hills attacked, and the body follows Hermes." }
+    sources:
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XVII."
+      - "Report 57 of the United Nations Command, 1-15 November 1952 (United Nations document S/2970)."
+      - "John Miller, Owen J. Carroll and Margaret E. Tackley, Korea 1951-1953 (US Army Center of Military History)."
+    images:
+      - { name: east-coast-front-1952, shows: "the eastern end of the front near Kosong, with the hills by the sea, in the war or today" }
+  hook-the-black-watch:
+    account: >-
+      In early November the Black Watch, a Scottish regiment of the British 29th Brigade, takes over the Hook from the marines
+      (010.82). Three of its companies stand along the crest and the fourth on Hill 121 to the south. A Canadian battalion,
+      Princess Patricia's Canadian Light Infantry, lies in reserve farther back (010.83). The reason the ridge matters is the
+      same as in October: it looks over the Samicheon valley (010.69).
+
+      On the evening of 18 November the Chinese attack again, and the fight runs through the night (010.84). When they get into
+      the trenches, the Scots go down into their tunnels and call their own guns onto the ridge, onto the Chinese above them
+      (010.86). A company of the Black Watch counter-attacks in the dark and cannot clear the Hook. A Canadian company is sent
+      up, and starts for the top at first light on the 19th (010.87).
+
+      When the Canadians reach the top, only the dead are left there: so their war diary, and the story follows it (010.88).
+      They stay for some days beside the Scots, who have lost heavily (010.89). One count has 107 killed, wounded and missing
+      in the Black Watch alone, and another 85 for all the Commonwealth troops (010.90). About 100 Chinese dead are counted on
+      the ridge (010.91). The Hook has been held twice in a month, and the line stands where it stood in October.
+    files:
+      - { file: .references/web.archive.org-web-2020id-http-publications.gc.ca-collections-collection-2009-forces-DA3-4965E.txt, read: "ch. XVI, p. 236-238, the Hook, the counter-attack plan and the war diary of 19 November (lines 9795-9895)" }
+      - { file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch13.txt, read: "p. 247-248, the second battle of the Hook" }
+      - { file: .references/archive.org-download-cmh-pub-20-3-CMH-20Pub-2020-3-djvu.txt.txt, read: "ch. XVII, p. 379-380, the Hook on 18 and 19 November (lines 36845-36905)" }
+    passages: ["Wood, p. 236-238", "Kelly, p. 248", "Hermes, p. 379-380"]
+    disputes:
+      - { claim: "010.84", how: "The body says that the fight runs through the night to the morning, and gives no length. The accounts end it between 04.30 and daylight." }
+      - { claim: "010.88", how: "The body follows the Canadian war diary, with the Chinese gone. A note says that the American history has the Canadians throw them out in close combat." }
+      - { claim: "010.90", how: "The body gives both counts and says whom each holds. The note names the authors, and says that the two do not fit each other." }
+      - { claim: "010.91", how: "The body gives the 100 counted dead. The 600 wounded stand on the card as the estimate of the other side." }
+      - { claim: "010.70", how: "The body does not say that the Hook is Hill 146." }
+    sources:
+      - "Herbert Fairlie Wood, Strange Battleground (Canadian official history, 1966), ch. XVI."
+      - "Michael Kelly, \"The Samichon\", in In from the Cold (ANU Press, 2020)."
+      - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XVII."
+      - "Pat Meid and James M. Yingling, US Marine Operations in Korea, 1950-1953, volume 5 (US Marine Corps, 1972)."
+    images:
+      - { name: black-watch-hook-1952, shows: "men of the Black Watch on or near the Hook, November 1952" }

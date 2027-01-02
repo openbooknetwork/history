@@ -1,0 +1,69 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it.
+- id: june-offensive-1953
+  page: the-june-offensive
+  phases: false
+  name: "The June Offensive"
+  date: "10 to 18 June 1953"
+  site: "Kumsong bulge, on both sides of the Bukhan"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Chung Il-kwon"]
+      strength: "Three divisions of the II Corps on the line and one in reserve (Hermes)"
+      strength_claims: ["040.4"]
+      casualties: "7,377 in the II Corps (Miller), or over 7,300 (Hermes)"
+      casualties_claims: ["040.15"]
+      casualties_cover: ["South Korean 3rd Division", "South Korean 5th Division", "South Korean 6th Division", "South Korean 8th Division"]
+      casualties_missing:
+        "South Korean 7th Division": "It fought in the US X Corps, and the figure is the II Corps's. No file read gives its losses."
+        "South Korean 20th Division": "It fought in the US X Corps, and the figure is the II Corps's. No file read gives its losses."
+    - name: "China"
+      family: china
+      commanders: ["Zheng Weishan"]
+      strength: "Two divisions in the main attack (Miller, Meid), or three (Birtle)"
+      strength_claims: ["040.6"]
+      casualties: "An estimated 6,628 (Miller), or over 6,600 (Hermes), by the UN side"
+      casualties_claims: ["040.16"]
+      casualties_cover: ["Chinese 60th Army with the 33rd Division", "Chinese 67th Army", "Chinese 68th Army"]
+  outcome: "The South Koreans are pushed back some three kilometres"
+- id: outpost-harry-1953
+  page: outpost-harry
+  phases: false
+  name: "Outpost Harry"
+  date: "10 to 18 June 1953"
+  site: "Outpost Harry, southeast of Jackson Heights"
+  sides:
+    - name: "UN Command"
+      family: usa
+      commanders: []
+      casualties: "102 killed, 533 wounded and 44 missing (Akers), or 553 wounded (Greek army history)"
+      casualties_claims: ["040.31"]
+      casualties_cover: ["US 15th Infantry of the 3rd Division, with its South Korean soldiers", "US 5th Regimental Combat Team", "US 39th Field Artillery", "US 10th Engineers", "Greek battalion"]
+      casualties_missing:
+        "US 64th Tank Battalion": "A platoon of it fought as a diversion in the valley east of the outpost in the night of 12 to 13 June (Akers). His table of losses does not list it, and no claim holds its losses."
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Russell F. Akers Jr."]
+          strength: "The 15th Infantry, and a battalion of the 5th Regimental Combat Team (Akers)"
+          strength_claims: ["040.19"]
+        - name: "Greece"
+          family: greece
+          commanders: ["George Koumanakos"]
+          strength: "One battalion (Akers)"
+          strength_claims: ["040.19"]
+          casualties: "15 killed, 36 wounded and 1 missing (Akers), or 6 killed and 19 wounded (Greek army history)"
+          casualties_claims: ["040.33"]
+          casualties_cover: ["Greek battalion"]
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "The 74th Division (Hermes)"
+      strength_claims: ["040.19"]
+      casualties: "By American estimates over 4,200 (US 3rd Division, in Hermes), or 1,450 killed and 3,800 wounded (Akers)"
+      casualties_claims: ["040.34"]
+      casualties_cover: ["Chinese 74th Division"]
+  outcome: "The UN side holds the outpost"
+- id: pork-chop-july-1953
+  page: pork-chop-in-july
+  phases: true

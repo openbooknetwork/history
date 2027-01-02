@@ -1,0 +1,179 @@
+# The map of section 030, by page id. Each page shows the two Koreas: the whole north, and the stage of the south that
+# stands on the day the page opens, before that day's attack. The sources give routes for the Nevada outposts alone.
+the-canadians-on-hill-187:
+  bbox: [126.82, 38.0, 126.98, 38.11]
+  zones: [north-korea-1952, south-korea-1953-03-31]
+  markers:
+    hill-187:
+      name: "Hill 187"
+      what: "the highest ground of the Canadian position, held by A Company; the ridge that runs west from it is C Company's, and the card stands there"
+      note: "High ground of the Canadian line, 2 May 1953"
+      holder: south-korea
+      basis: reconstruction
+      why: "No source gives coordinates. Wood has the hill in the north-east corner of an area that fronts on the Samicheon, between that stream and the Imjin, with C Company's ridge running west from it (030.3)."
+    hill-166:
+      name: "Hill 166"
+      what: "the hill on the Chinese side of the valley, from which the Chinese watched the Canadian positions"
+      note: "The Chinese watch the Canadian line from here, May 1953"
+      holder: north-korea
+      basis: reconstruction
+      why: "No source gives coordinates. Wood has it across the valley from the Canadian positions, on the Chinese side, with a view of the forward ones (030.4)."
+  unmarked:
+    Hill 97: "the western tip of C Company's ridge, where the platoon of Hollyer stood: the card stands on this ridge."
+    Hill 123: "the next height on the same ridge, a few hundred yards from the card."
+    the Samicheon: "the stream in front of the position: a name in the text."
+    the Imjin: "the river behind the position: a name in the text."
+
+the-south-hill-of-kehuri:
+  bbox: [127.5, 38.3, 127.85, 38.48]
+  zones: [north-korea-1952, south-korea-1953-03-31]
+  markers:
+    kehuri-south-hill:
+      name: "the South Hill of Kehuri"
+      what: "the hill of the South Korean 8th Division that the Chinese take on the evening of 13 May and hold to 17 May"
+      note: "Taken by the Chinese, night of 13 to 14 May 1953"
+      holder: contested
+      basis: reconstruction
+      why: "No source gives its place. The South Korean 6th, 8th and 5th Divisions held the line from south of Kumsong to a point east of the Bukhan, in that order, so the hill of the 8th Division lies on the middle part of that line, at the top of the bulge (030.21). It stands where the rough line of the zone planner puts it."
+    kumsong-may:
+      name: "Kumsong"
+      what: "the town north of the front, which gives the Kumsong bulge its name"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Toksan dam: "far outside the frame, north of Pyongyang: the brief gives the bombing a line, and the map does not need it."
+    Pyongyang: "far outside the frame: it says only where the dam lies."
+    Panmunjom: "far outside the frame: the text names it only for the aim of the attacks."
+    the Bukhan: "the river at the east end of the line: a name in the text."
+
+the-dukes-on-the-hook:
+  bbox: [126.64, 37.93, 126.9, 38.06]
+  zones: [north-korea-1952, south-korea-1953-05-14]
+  markers:
+    hook-may:
+      name: "the Hook"
+      what: "the ridge that the Duke of Wellington's Regiment holds through the night; the card stands on it too"
+      note: "The third Chinese attack, 28 to 29 May 1953"
+      holder: contested
+      basis: sourced
+    panmunjom-may:
+      name: "Panmunjom"
+      what: "where the truce talks are held, more than ten miles south-west of the fighting"
+      note: "The truce talks are held here, May 1953"
+      holder: none
+      basis: sourced
+
+the-turks-on-the-nevada-outposts:
+  bbox: [126.765, 37.982, 126.825, 38.022]
+  zones: [north-korea-1952, south-korea-1953-05-14]
+  routes:
+    - id: chinese-1953-may-vegas
+      family: china
+      stations: [Reno, Vegas]
+      passage: "Hermes, Truce Tent and Fighting Front, chapter XXI, The Preliminaries, pp. 462-463"
+      basis: reconstruction
+      why: "Hermes sends two battalions to the east against Vegas, and has Reno and the hills near it as the ground that threatened the outposts. That the attack on Vegas set out from Reno is inferred from the two."
+    - id: chinese-1953-may-carson
+      family: china
+      stations: ["the Chinese hills north of Carson", Carson, Elko]
+      passage: "Hermes, Truce Tent and Fighting Front, chapter XXI, The Preliminaries, pp. 462-464"
+      basis: reconstruction
+      why: "Hermes sends one battalion to the south against Carson and Elko, and has the Chinese cross from Carson to Elko six times on 29 May. He names no hill they started from: the start is drawn to the north of Carson, from the direction he gives."
+    - id: americans-1953-may-elko
+      family: usa
+      stations: ["the main line southeast of Elko", Elko, "midway between Elko and Carson"]
+      passage: "Hermes, Truce Tent and Fighting Front, chapter XXI, The Preliminaries, p. 464"
+      basis: reconstruction
+      why: "Hermes has the company come up to Elko from the southeast, win it, go west towards Carson and be stopped midway. That it left from the main line is inferred, as the outposts lay in front of that line."
+  markers:
+    vegas-may:
+      name: "Vegas"
+      what: "the largest outpost, with 140 Turks; they throw the Chinese off it more than once, and leave it by order"
+      note: "Fought for hand to hand, given up on 29 May 1953"
+      holder: contested
+      rank: 4
+      basis: sourced
+    carson-may:
+      name: "Carson"
+      what: "the outpost that falls in the night of 28 to 29 May; most of its 44 Turks die there"
+      note: "Falls in the night of 28 to 29 May 1953"
+      holder: contested
+      rank: 3
+      basis: reconstruction
+      why: "No source gives coordinates. Hermes has it on a hill 700 yards south of Reno, and has the American company go west from Elko to reach it. Miller has the outposts about 1,000 yards in front of the main line."
+    elko-may:
+      name: "Elko"
+      what: "the small outpost of 33 Turks that the American company clears on the morning of 29 May"
+      note: "Won back on 29 May 1953, given up that evening"
+      holder: contested
+      rank: 2
+      basis: reconstruction
+      why: "No source gives coordinates. Meid and Nalty have it on Hill 47, about 400 yards southeast of Carson and 765 yards in front of the main line, and the point is inferred from that. Hermes has the American company go west from it towards Carson."
+    reno-may:
+      name: "Reno"
+      what: "the outpost the marines lost in March, from which the Chinese threaten the other three"
+      note: "Held by the Chinese since 26 March 1953"
+      holder: north-korea
+      rank: 1
+      basis: sourced
+  unmarked:
+    Berlin: "the attack on it is broken off the same evening: a clause of the text."
+    East Berlin: "the same clause as Berlin."
+    Nevada: "the American state whose cities gave the outposts their names: no place on this map."
+    the Hook: "attacked at the same hour, and told on the page before this one."
+    Panmunjom: "ten miles to the south-west in Hermes, and marked on the page before. A frame that held it would set the four outposts, less than a mile apart, on top of each other."
+
+hill-812:
+  bbox: [128.05, 38.23, 128.28, 38.41]
+  zones: [north-korea-1952, south-korea-1953-05-30]
+  markers:
+    hill-812:
+      name: "Hill 812"
+      what: "the hill whose top the North Koreans take from the South Korean 12th Division and keep"
+      note: "Attacked by the North Koreans from 1 June 1953"
+      holder: contested
+      basis: reconstruction
+      why: "No source gives coordinates. Hermes has it four miles north-east of the Punchbowl in June 1953, and five miles north of it in December 1952: the marker follows the first (030.53, 030.55)."
+    punchbowl-june:
+      name: "the Punchbowl"
+      what: "the valley behind the southern line, south-west of the hill"
+      holder: south-korea
+      basis: sourced
+
+anchor-hill-falls:
+  bbox: [128.22, 38.54, 128.44, 38.72]
+  zones: [north-korea-1952, south-korea-1953-06-02]
+  markers:
+    anchor-hill-june:
+      name: "Anchor Hill"
+      what: "Hill 351, the northern end of the line of the South Korean I Corps, which the North Koreans take"
+      note: "Taken by the North Koreans, early June 1953"
+      holder: contested
+      basis: reconstruction
+      why: "No source gives coordinates. Hermes has it less than four miles south of Kosong, near the east coast (030.61)."
+    kosong-june:
+      name: "Kosong"
+      what: "the town north of the hill, on the North Korean side"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Hill 812: "marked on the page before, and far to the south-west of this frame: the text names it for the days alone."
+
+the-terms-on-the-prisoners:
+  bbox: [126.35, 37.45, 127.25, 38.1]
+  zones: [north-korea-1952, south-korea-1953-06-05]
+  markers:
+    panmunjom-8-june:
+      name: "Panmunjom"
+      what: "where the chief delegates of the two sides sign the terms on the prisoners"
+      note: "The terms on the prisoners are signed, 8 June 1953"
+      holder: none
+      basis: sourced
+    seoul-8-june:
+      name: "Seoul"
+      what: "from where President Rhee governs and fights the truce"
+      note: "President Rhee opposes the truce, June 1953"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Korea: "the whole country, and no place to mark."

@@ -1,0 +1,21 @@
+lnglat: [126.798, 38.005]
+name: "Battle of Vegas, Reno and Carson"
+date: "26 to 30 March 1953"
+result: "The marines keep Carson and win back Vegas, and the Chinese keep Reno"
+source: https://www.gutenberg.org/cache/epub/65011/pg65011.txt
+default_language: en
+images: [outpost-vegas-march-1953]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "US 1st Marine Division"
+    color: usa
+    commanders: []
+    strength: "40 or 50 men on each outpost*"
+    casualties: "1,015, of whom 116 killed, 801 wounded and 98 missing; or 118 killed, 801 wounded and 98 missing*"
+  - name: "Chinese 358th Regiment"
+    color: china
+    commanders: []
+    strength: "About 3,500*"
+    casualties: "By American estimates 2,221, or over 1,300*"

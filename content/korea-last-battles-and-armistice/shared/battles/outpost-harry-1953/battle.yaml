@@ -1,0 +1,30 @@
+lnglat: [127.2931, 38.3184]
+name: "Outpost Harry"
+date: "10 – 18 June 1953"
+result: "The UN side holds the outpost"
+source: https://en.wikipedia.org/wiki/Outpost_Harry
+default_language: en
+images: [outpost-harry-hill-1953]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  greece: { color: "#1f35a3", color_dark: "#6076e1" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "UN Command"
+    color: usa
+    casualties: "102 killed, 44 missing, and 533 or 553 wounded*"
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Russell F. Akers Jr."]
+        strength: "The 15th Infantry, and a battalion of the 5th Regimental Combat Team*"
+      - name: "Greece"
+        color: greece
+        commanders: ["George Koumanakos"]
+        strength: "One battalion*"
+        casualties: "15 killed, 36 wounded and 1 missing, or 6 killed and 19 wounded*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "The 74th Division*"
+    casualties: "By American estimates over 4,200, or 1,450 killed and 3,800 wounded*"

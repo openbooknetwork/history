@@ -1,0 +1,9 @@
+- outline: `harita sources` accepted a Word file (ray.yorksj.ac.uk, Barnes) and saved unreadable text. The researcher took it off `references.urls`; the useless file is still in `.references/`.
+- outline: `sources.yaml` has no kind for popular or press pieces; six of the brief's addresses were marked `institution`.
+- outline: `find_references.md` asks for a least number of scholarly sources in each section, and the check counts only the total.
+- cloud: the first build of `/build-story` cannot run on a story with no `pages/` yet: `harita build` ends with "Cannot convert undefined or null to object". The run went on without it.
+- plan: the story's rules asked for a day on a battle's lead page that the lead page's check refuses. The check offers the battle coordinator no ask, so it was started until the launcher stopped it. The overseer changed the brief.
+- plan: the wait for a launcher, a background command, was stopped after two hours while the launcher went on; it was started again.
+- `build` stopped on a deadlock: a zone redrawn after the pages were made merged two stages, so two built pages named a stage that is gone. `draw-zones` and `stage-zones` waited for the pages, and `draw-maps`, which writes the pages, waited for the audit of the zones. The overseer ran the section's page generator by hand. A cure in the process: `harita zones --check` in `loads()` leaves out the stages a page names, which `draw-maps` checks already.
+- `build`: `story/stages.py` holds two cuts as one where they differ by 1 km2 or less, so `boulder-city` shows the ground of Berlin and East Berlin in no side's colour. The reader and the story auditor both reported it, and no producer can fix it.
+- `build`: two writers, the story auditor and another session, changed `kumsong-a-new-front` in the same minutes. Nothing was lost.

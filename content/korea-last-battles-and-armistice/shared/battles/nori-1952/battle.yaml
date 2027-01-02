@@ -1,0 +1,20 @@
+lnglat: [126.962, 38.145]
+name: "Battle of the Noris"
+date: "11 to 14 December 1952"
+result: "Undecided: the South Koreans win back Little Nori, but not Big Nori"
+source: https://archive.org/download/cmh-pub-20-3/CMH%20Pub%2020-3_djvu.txt
+default_language: en
+images: [imjin-front-winter-1952]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "South Korean 1st Division"
+    color: south-korea
+    commanders: []
+    casualties: "About 750, 237 of them dead*"
+  - name: "Chinese 420th Regiment"
+    color: china
+    commanders: []
+    strength: "Two battalions, or a reinforced battalion*"
+    casualties: "2,290 to 2,732, by the UN side's estimate*"

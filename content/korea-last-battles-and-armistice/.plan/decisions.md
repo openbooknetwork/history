@@ -86,3 +86,17 @@
 - step plans: done, 2027-01-01. Five section plans and the four battle plans, each battle with the phase pages of the brief.
 - step plan-check: done, 2027-01-01. Every plan checked against the sources, 41 of 41 tasks. Cost so far $139.05.
 - `story.yaml` holds `draft: true` from the start of the build, which finds no images.
+- 2027-01-02 the overseer changed `pages/050-kumsong-and-the-armistice/040-kumsong-a-new-front/text/en.md`: the depth of
+  the Chinese advance stands in kilometres, about 10 (Hermes, six miles) and about 13 (Birtle, eight miles) beside 15, in
+  the body and in the note — measures are metric, and a declined failure of the text review asked for it (claim 050.24).
+- 2027-01-02 ruling on a declined failure: review-texts-305e8105 on write-texts-df76e19e, page kumsong-a-new-front:
+  dropped — The page is a phase page, so its text is the battle implementor's. The overseer put both measures into
+  kilometres in 040-kumsong-a-new-front/text/en.md, in the body and in the note.
+- 2027-01-02 the overseer ran `.plans/pages020.mjs` once, outside the order of the tasks: `stalin-dies` and
+  `old-baldy-lost` named the stage `north-korea-1952-cut-ae91a6`, which the redrawn Noris merged into
+  `north-korea-1952-cut-9a7929`. Two lines changed and nothing else.
+- cloud ruling: the card `nori-1952` stands on Little Nori, [126.962, 38.145], and the points the map keeper and the
+  cartographer drew for the Noris hold over the "about" points and the frame of `020-winter-and-stalin/map.yaml` — the
+  article's point and Hermes's Map 7 put the ridge on the west bank of the Imjin, 3 to 4 km west of the plan's points.
+- cloud ruling: the outposts Hannah, Bak, Hill 179 and Queen, lost from 25 to 28 June 1953 by Hermes, are not drawn lost
+  and get no claim — no page tells them, and the reason of the line in `ground.yaml` says so.

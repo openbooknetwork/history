@@ -1,0 +1,36 @@
+# Written by content/korea-last-battles-and-armistice/.plans/pork-chop-july-1953.mjs. Change it there and run it again.
+title: "Pork Chop Hill: Into the Trenches"
+date: "6 – 8 July 1953"
+when: { from: 1953-07-06, to: 1953-07-08 }
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. XXI."
+  - "Report 73 of the United Nations Command, 1-15 July 1953, United Nations document S/3133."
+  - "Communiqué of the United Nations Command, 8 July 1953, United Nations document S/3054."
+  - "Phil Zimmer, Infantryman's War atop Pork Chop Hill, Military Heritage, July 2016."
+bbox: [127.00911, 38.23027, 127.02969, 38.24909]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: infantry, at: [127.02169, 38.24122], width: 200, depth: 90, facing: 0, id: a-company-17, name: 'A Company, US 17th Regiment, alone on the hill at first, pressed back into its centre and east'}
+    - {side: usa, type: infantry, at: [127.01654, 38.23633], width: 200, depth: 90, facing: 0, id: b-company-17, name: 'B Company, US 17th Regiment'}
+    - {side: usa, type: infantry, at: [127.02009, 38.23633], width: 200, depth: 90, facing: 0, id: e-company-17, name: 'E Company, US 17th Regiment'}
+    - {side: usa, type: infantry, at: [127.02161, 38.23154], width: 200, depth: 90, facing: 0, id: f-company-32, name: 'F Company, US 32nd Regiment, coming from Hill 347'}
+    - {side: usa, type: armour, at: [127.02397, 38.23633], width: 200, depth: 90, facing: 0, id: carriers, name: American armoured carriers}
+    - {side: china, type: infantry, at: [127.01448, 38.24583], width: 300, depth: 110, facing: 160, id: chinese-west, name: 'Chinese 67th Division: a part of the first attack, two battalions by one account'}
+    - {side: china, type: infantry, at: [127.02432, 38.24583], width: 300, depth: 110, facing: 200, id: chinese-east, name: 'Chinese 67th Division: a part of the first attack, two battalions by one account'}
+    - {side: china, type: infantry, at: [127.0194, 38.24791], width: 400, depth: 110, facing: 180, id: chinese-reinforcements, name: 'Chinese 67th Division: fresh troops behind the first attack'}
+  arrows:
+    - {side: china, path: [[127.01448, 38.24511], [127.0146, 38.24357], [127.01563, 38.2423], [127.01803, 38.24185]], width: 55, id: chinese-west, name: The Chinese take the left finger of the hill and get a hold on a part of the crest}
+    - {side: china, path: [[127.02432, 38.24511], [127.02455, 38.24366], [127.02409, 38.24194]], width: 55, id: chinese-east, name: The Chinese take the right finger of the hill}
+    - {side: china, path: [[127.0194, 38.24719], [127.01963, 38.24502], [127.01951, 38.24267]], width: 55, id: chinese-reinforcements, name: Fresh Chinese troops come up onto the hill}
+    - {side: usa, path: [[127.01654, 38.23697], [127.01631, 38.23832], [127.01631, 38.24004]], width: 40, id: b-company-17, name: 'B Company is on the hill by 00.30, and wins back bunkers on the left'}
+    - {side: usa, path: [[127.02009, 38.23697], [127.0202, 38.23869], [127.01997, 38.2404]], width: 40, id: e-company-17, name: The first platoon of E Company comes up soon after 04.00 on 7 July}
+    - {side: usa, path: [[127.02397, 38.23697], [127.02375, 38.23869], [127.02249, 38.2404]], width: 40, id: carriers, name: The carriers bring ammunition up and take the wounded down}
+    - {side: usa, path: [[127.02031, 38.23181], [127.01768, 38.23272], [127.01505, 38.23416], [127.01391, 38.23642], [127.01437, 38.23977], [127.01688, 38.24104]], width: 40, id: f-company-32, name: F Company attacks towards the crest in the night of 7 July}
+    - {side: usa, path: [[127.01791, 38.24068], [127.01837, 38.23869], [127.01831, 38.23597], [127.01894, 38.23416], [127.02066, 38.23299]], width: 40, id: f-company-32, name: F Company is pulled back at 04.25 on 8 July, style: dashed}
+  clashes:
+    - {at: [127.01746, 38.2414], size: 90}
+    - {at: [127.02306, 38.24185], size: 90}
+markers: [pork-chop-the-first-nights-hill]

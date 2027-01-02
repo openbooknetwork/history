@@ -1,0 +1,39 @@
+# Written by content/korea-last-battles-and-armistice/.plans/white-horse-1952.mjs. Change it there and run it again.
+title: "White Horse: The Crest"
+date: "8 – 11 October 1952"
+when: { from: 1952-10-08, to: 1952-10-11 }
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front (US Army Center of Military History, 1966), ch. XIII."
+  - "Yang Yeong-jo, \"White Horse Hill\", Encyclopedia of Korean Culture (Academy of Korean Studies, E0022107)."
+  - "John Miller, Owen J. Carroll and Margaret E. Tackley, Korea 1951-1953 (US Army Center of Military History)."
+  - "Wikipedia, Battle of White Horse Hill."
+bbox: [127.13455, 38.28095, 127.16431, 38.30764]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[127.18919, 38.32974], [127.18781, 38.32976], [127.18379, 38.33109], [127.18147, 38.33028], [127.18138, 38.3286], [127.18258, 38.32765], [127.18388, 38.32722], [127.1862, 38.32764], [127.18808, 38.32731], [127.18799, 38.32652], [127.18688, 38.32594], [127.18418, 38.32623], [127.18428, 38.32446], [127.18534, 38.32366], [127.18499, 38.32264], [127.18335, 38.32294], [127.18137, 38.3226], [127.18026, 38.32303], [127.17978, 38.32429], [127.17786, 38.32488], [127.17747, 38.32254], [127.17906, 38.31978], [127.17721, 38.316], [127.17428, 38.31578], [127.17267, 38.31422], [127.17183, 38.31403], [127.16861, 38.31489], [127.16683, 38.31592], [127.16483, 38.31605], [127.1629, 38.31429], [127.16487, 38.31203], [127.1644, 38.31107], [127.16511, 38.31031], [127.16631, 38.31003], [127.16926, 38.30806], [127.16771, 38.30603], [127.16575, 38.30155], [127.16167, 38.30157], [127.15933, 38.30027], [127.1596, 38.29808], [127.16087, 38.29696], [127.16226, 38.29671], [127.16487, 38.29267], [127.16407, 38.29111], [127.16155, 38.28915], [127.16053, 38.286], [127.1588, 38.2843], [127.15611, 38.28487], [127.15531, 38.28263], [127.15182, 38.2821], [127.15186, 38.28015], [127.15109, 38.27948], [127.15012, 38.27958], [127.14712, 38.28184], [127.14643, 38.28136], [127.14688, 38.28005], [127.14555, 38.27825], [127.13474, 38.27821], [127.1337, 38.27975], [127.134, 38.28048], [127.13955, 38.28098], [127.14073, 38.28313], [127.13955, 38.28557], [127.13776, 38.28698], [127.13843, 38.28781], [127.13788, 38.28867], [127.13794, 38.29014], [127.13618, 38.29268], [127.13195, 38.29443], [127.12884, 38.29714], [127.12743, 38.29901], [127.12428, 38.29945], [127.12027, 38.29939], [127.11652, 38.29753], [127.1128, 38.2969], [127.11223, 38.29614], [127.11041, 38.29553], [127.11232, 38.29057], [127.11319, 38.29023], [127.11751, 38.29065], [127.11816, 38.2898], [127.11787, 38.28846], [127.11686, 38.28776], [127.11674, 38.28695], [127.11756, 38.28494], [127.11708, 38.28345], [127.11726, 38.28171], [127.11512, 38.27977], [127.11385, 38.28001], [127.11188, 38.28196], [127.10952, 38.28303], [127.1072, 38.28543], [127.10013, 38.28447]], width: 45, id: yeokgokcheon, name: 'The Yeokgokcheon, the stream behind the hill'}
+  units:
+    - {side: south-korea, type: infantry, at: [127.15423, 38.29], width: 420, depth: 140, facing: 0, id: sk-28th, name: 'South Korean 28th Regiment, 9th Division'}
+    - {side: south-korea, type: infantry, at: [127.14828, 38.28656], width: 420, depth: 140, facing: 0, id: sk-29th, name: 'South Korean 29th Regiment, 9th Division: two battalions, on the hill from 9 October'}
+    - {side: china, type: infantry, at: [127.14107, 38.29633], width: 400, depth: 140, facing: 150, id: cn-340th, name: 'Chinese 340th Regiment, 114th Division, worn out'}
+    - {side: china, type: infantry, at: [127.14931, 38.29769], width: 330, depth: 140, facing: 180, id: cn-342nd, name: 'Chinese 342nd Regiment, 114th Division: a battalion'}
+    - {side: china, type: infantry, at: [127.15549, 38.29905], width: 450, depth: 140, facing: 190, id: cn-334th, name: 'Chinese 334th Regiment, 112th Division: two battalions'}
+    - {side: china, type: infantry, at: [127.15172, 38.30583], width: 450, depth: 140, facing: 180, id: cn-335th, name: 'Chinese 335th Regiment, 112th Division, gathering north of the hill'}
+    - {side: china, type: infantry, at: [127.14462, 38.30312], width: 450, depth: 140, facing: 170, id: cn-crest, name: 'Chinese infantry of the 38th Army, regiment not known'}
+    - {side: usa, type: aircraft, at: [127.16122, 38.30583], width: 300, depth: 200, facing: 270, id: american-aircraft, name: 'American aircraft, US Fifth Air Force'}
+  arrows:
+    - {side: china, path: [[127.14039, 38.29724], [127.13833, 38.3004], [127.13707, 38.30538]], width: 70, id: cn-340th, name: The worn 340th Regiment is relieved on 8 October, style: dashed}
+    - {side: china, path: [[127.15675, 38.30357], [127.15629, 38.30176], [127.15572, 38.29995]], width: 70, id: cn-334th, name: The 334th Regiment comes up in its place}
+    - {side: china, path: [[127.14931, 38.29688], [127.14954, 38.2938], [127.14989, 38.29109]], width: 70, id: cn-342nd, name: 'The Chinese reach the crest in the afternoon of 8 October, or of the 9th in one account'}
+    - {side: south-korea, path: [[127.15481, 38.29081], [127.15332, 38.29172], [127.15126, 38.29063]], width: 55, id: sk-28th, name: The 28th Regiment wins the crest back the same night}
+    - {side: usa, path: [[127.15939, 38.30583], [127.1571, 38.30583], [127.15458, 38.30583]], width: 55, id: american-aircraft, name: American aircraft strike the 335th Regiment on 9 October, style: fire}
+    - {side: china, path: [[127.15149, 38.30502], [127.15126, 38.30221], [127.15103, 38.29941]], width: 70, id: cn-335th, name: The 335th Regiment comes late to the fight}
+    - {side: south-korea, path: [[127.15023, 38.28113], [127.14931, 38.28322], [127.14851, 38.28575]], width: 55, id: sk-29th, name: Two battalions of the 29th Regiment come up on 9 October}
+    - {side: south-korea, path: [[127.14599, 38.28738], [127.14554, 38.28891], [127.14851, 38.29009]], width: 55, id: sk-29th, name: The 29th Regiment has the crest early on 10 October}
+    - {side: china, path: [[127.14474, 38.30221], [127.14565, 38.29814], [127.14702, 38.29407], [127.14897, 38.29081]], width: 70, id: cn-crest, name: By one account the Chinese take the crest on the night of 11 October}
+    - {side: south-korea, path: [[127.15149, 38.28955], [127.15412, 38.28855], [127.15366, 38.2872], [127.15114, 38.28656]], width: 55, id: sk-29th, name: The 29th Regiment goes back from the crest, style: dashed}
+  clashes:
+    - {at: [127.14977, 38.29199], size: 130}
+markers: [white-horse-the-crest-hill, white-horse-the-crest-kim]

@@ -1,0 +1,37 @@
+# Written by content/korea-last-battles-and-armistice/.plans/pork-chop-july-1953.mjs. Change it there and run it again.
+title: "Pork Chop Hill: The Ride Down"
+date: "11 – 13 July 1953"
+when: { from: 1953-07-11, to: 1953-07-13 }
+zones: []
+routes: []
+sources:
+  - "Walter G. Hermes, Truce Tent and Fighting Front, US Army official history, ch. XXI."
+  - "Andrew J. Birtle, The Korean War: Years of Stalemate, US Army Center of Military History."
+  - "Communiqués of the United Nations Command, 11 and 12 July 1953, United Nations document S/3058."
+  - "Report 73 of the United Nations Command, 1-15 July 1953, United Nations document S/3133."
+  - "Phil Zimmer, Infantryman's War atop Pork Chop Hill, Military Heritage, July 2016."
+  - "Chronology of the war in Korea, July to December 1953, China Military Online."
+  - "Wikipedia, Battle of Pork Chop Hill."
+bbox: [127.00911, 38.23027, 127.02969, 38.24909]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: usa, type: infantry, at: [127.02272, 38.24086], width: 200, depth: 90, facing: 0, id: i-company-32, name: 'I Company, US 32nd Regiment, in the east of the hill'}
+    - {side: usa, type: infantry, at: [127.01643, 38.24013], width: 200, depth: 90, facing: 0, id: k-company-32, name: 'K Company, US 32nd Regiment, in the west of the hill'}
+    - {side: usa, type: infantry, at: [127.02089, 38.23633], width: 200, depth: 90, facing: 0, id: l-company-32, name: 'L Company, US 32nd Regiment'}
+    - {side: usa, type: armour, at: [127.01643, 38.23561], width: 200, depth: 90, facing: 0, id: carriers, name: American armoured carriers}
+    - {side: china, type: infantry, at: [127.01631, 38.24221], width: 280, depth: 110, facing: 150, id: chinese-west, name: 'Chinese 67th Division, on the crest and the western end'}
+    - {side: china, type: infantry, at: [127.02249, 38.24348], width: 260, depth: 110, facing: 190, id: chinese-east, name: 'Chinese 67th Division, on the north slope'}
+    - {side: china, type: infantry, at: [127.0194, 38.24701], width: 400, depth: 110, facing: 180, id: chinese-reinforcements, name: 'Chinese 67th Division: fresh troops below the north slope'}
+  arrows:
+    - {side: china, path: [[127.02066, 38.24629], [127.02031, 38.24439], [127.02043, 38.24258], [127.02157, 38.24149]], width: 55, id: chinese-reinforcements, name: The Chinese attack between 03.00 and 04.00 and overrun two platoons of I Company}
+    - {side: china, path: [[127.01483, 38.24176], [127.01425, 38.24095], [127.01494, 38.24013]], width: 55, id: chinese-west, name: By the early afternoon of 11 July the Chinese have half of the hill}
+    - {side: china, path: [[127.01871, 38.24629], [127.01883, 38.24439], [127.01917, 38.24212]], width: 55, id: chinese-reinforcements, name: 'The Chinese occupy the whole hill, nearly two days after the Americans leave'}
+    - {side: usa, path: [[127.021, 38.23688], [127.02134, 38.23851], [127.02214, 38.24022]], width: 40, id: l-company-32, name: L Company helps to win a part of the ground back}
+    - {side: usa, path: [[127.01666, 38.23615], [127.01757, 38.23796], [127.01871, 38.2404]], width: 40, id: carriers, name: The carriers drive up in the afternoon of 11 July and take the men in}
+    - {side: usa, path: [[127.0234, 38.24031], [127.02443, 38.23778], [127.02443, 38.23371]], width: 40, id: i-company-32, name: The Americans ride down to their own line, style: dashed}
+    - {side: usa, path: [[127.0202, 38.24013], [127.01917, 38.2376], [127.01871, 38.23371]], width: 40, id: l-company-32, name: The Americans ride down to their own line, style: dashed}
+    - {side: usa, path: [[127.01574, 38.23959], [127.01437, 38.2376], [127.01425, 38.23371]], width: 40, id: k-company-32, name: The Americans ride down to their own line, style: dashed}
+  clashes:
+    - {at: [127.02272, 38.24154], size: 90}
+markers: [pork-chop-the-ride-down-hill, pork-chop-the-ride-down-trudeau]

@@ -1,7 +1,9 @@
 agent: reader
 task: read-story-acf4e7a7
-round: 2
+round: 3
 # The counts are of round 1. Round 2 fixed nothing and sent nothing back: the one failure, on old-baldy-september, is put right.
+# Round 3 fixed nothing and sent nothing back: it read the new title of wolbisan and the new openings of
+# punchbowl-north-rim and the-question-of-the-prisoners, and all three read well.
 fixed:
   texts 010: 2
   texts 020: 1
@@ -10,13 +12,8 @@ fixed:
   texts 050: 1
 sent_back:
   texts 050: 1   # old-baldy-september: the last sentence tells March 1953, which the next story tells
+# The plan has settled two faults of round 1: the title of wolbisan, and March 1953 on old-baldy-september.
 plan_faults:
-  - page: wolbisan
-    says: "The title 'The Mountain by the East Sea' breaks names.md, which allows 'East Sea' only inside 'the Sea of Japan, which Koreans call the East Sea'. The reader has not met the name, and a later page says the Sea of Japan. The script takes the title from .plan/020-autumn-offensives/pages.yaml, line 149."
-    proposal: "The Mountain by the East Coast"
-  - page: old-baldy-september
-    says: "text.yaml of section 050, lines 194-195, asks for the loss of March 1953, where the brief asks only for a line that the fight is not over."
-    proposal: "Cut the loss of March 1953 from text.yaml."
   - page: punchbowl-north-rim
     says: "The page opens on 19 August, after a page that ends on 5 September. The incidents at Kaesong and the break of the talks stand on a page about the Punchbowl. A link now places the step back."
     proposal: "Leave as it is; or give the break of the talks to an earlier page."

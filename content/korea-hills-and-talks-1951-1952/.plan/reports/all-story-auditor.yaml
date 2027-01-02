@@ -1,7 +1,7 @@
 agent: story-auditor
 task: audit-story-f7209041
-round: 1
-# No file of a producer was changed, and no failure was written: all 15 producers pass.
+round: 2
+# In both rounds: no file of a producer was changed, and no failure was written: all 15 producers pass.
 fixed: {}
 sent_back: {}
 read:
@@ -9,11 +9,12 @@ read:
   captures: "All 42 at 390 by 780 in the dark theme; 8 in the light theme, one or more of each section; 4 battle cards in the Text view."
   sources: "The passages behind the main claims were read in Hermes, Gibby, Combat Actions, Wood, Breen, Montross, Meid and Yingling, Boose, FRUS document 286, S/2819, the Chinese account of Maryang-san and two Korean entries. Not every figure was opened again in its source: the others were held against the digest."
   build: "Without --strict, as the images are found later. Every warning is of an image that waits. The placeholders tool prints ok."
-plan_faults:
+  round_2: "The changes since round 1: the title of wolbisan, and a sentence each in punchbowl-north-rim and the-question-of-the-prisoners. The three texts were read whole, the dates of 19 August and 18 December 1951 read again in their sources, and the pages captured in both themes after a new build. The other 12 producers have the fingerprints round 1 passed, and were not read again."
+settled_since_round_1:
   - page: wolbisan
-    file: ".plan/020-autumn-offensives/pages.yaml, line 149"
-    says: "The title 'The Mountain by the East Sea' breaks names.yaml (line 1014), which allows 'East Sea' only inside 'the Sea of Japan, which Koreans call the East Sea'. The reader reported it too: this is the second time, and it still stands on the page."
-    proposal: "The Mountain by the East Coast. Change pages.yaml, then run pages020.mjs."
+    says: "The title was 'The Mountain by the East Sea', against names.yaml. The overseer ruled it 'The Mountain by the East Coast' (decisions.md, line 69), and the page now shows it."
+# The three below were reported in round 1. decisions.md holds no ruling on them.
+plan_faults:
   - page: the-talks-stop
     file: ".plan/050-war-for-outposts/map.yaml, lines 208-215, and claim 050.88"
     says: "Both put Arrowhead two miles southeast of White Horse Hill, as Hermes does (CMH-20-3, lines 29705-29707). Villahermosa's book of 2009 has Hill 281 'just southwest of White Horse Mountain' (catalog-70-116-1, line 12677). The marker stands southwest, and pages050.mjs says why: the relief has no hill of that height to the southeast. The page is right as drawn, and its text gives no direction."

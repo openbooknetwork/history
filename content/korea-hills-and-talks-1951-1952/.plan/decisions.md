@@ -70,3 +70,10 @@
 - cloud ruling: the plan of the page old-baldy-september no longer asks for the loss of March 1953 — the brief asks only for a line that the fight is not over, the next story tells the loss, and the reader had the sentence taken off the page.
 - 2027-01-02 session pre-plan-20270102T000851-88e542fa: ended. It read the changed title again: 9 of 9 tasks completed.
 - 2027-01-02 session plan-20270102T001513-1e699989: ended. It read the two changed plans again: 41 of 41 tasks completed.
+- cloud ruling: the page general-dodd keeps 10 May 1952 for Dodd's release, with no note — Hermes gives the hour, 21:30 on 10 May, and the Encyclopedia of Korean Culture the same evening; Meid and Yingling alone give 12 May, and 11 May in their chronology. The story auditor proposed a note: the user may still ask for one.
+- cloud ruling: the page war-in-the-jiri-mountains keeps 15 March 1952 as the end of the operation, with no note — Hermes and the Hamyang encyclopedia both give it, and the Geochang encyclopedia alone gives 14 March.
+- cloud ruling: on the page the-talks-stop the marker of Arrowhead, Hill 281, stays southwest of White Horse Hill — Villahermosa puts it there and the relief has no such hill to the southeast, where Hermes puts it. The text gives no direction. Claim 050.88 still names Hermes's direction alone.
+- cloud ruling: the order of the pages stays where a page steps back in time (punchbowl-north-rim, maryang-san, the-question-of-the-prisoners, compound-76-cleared, outpost-kelly) — the reader proposed to leave each as it is, and links place the steps back.
+- step maps, texts, phases, facts, edit, read, story, revise: done, 2027-01-02. 42 pages in 5 sections, 4 battles with 12 phase pages. All 45 tasks of `build` completed and the 13 tasks of images skipped. `harita check` prints no problem; `rules_lint`, `names_check` and `generated_check` print ok; the build without `--strict` warns of nothing but the 56 images that wait. Cost of the run $254.79.
+- 2027-01-02 session build-20270101T215000-8212a383: ended.
+- Left to do: the images, on a machine that reaches Wikimedia Commons, then the translations.

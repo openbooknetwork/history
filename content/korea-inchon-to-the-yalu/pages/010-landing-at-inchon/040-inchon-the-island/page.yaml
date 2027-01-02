@@ -1,0 +1,39 @@
+# Written by content/korea-inchon-to-the-yalu/.plans/inchon-1950.mjs. Change it there and run it again.
+title: "Inchon: The Island"
+date: "15 September 1950"
+when: 1950-09-15
+zones: []
+routes: []
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu, ch. XXV"
+  - "Lynn Montross and Nicholas A. Canzona, The Inchon-Seoul Operation"
+  - "Edwin H. Simmons, Over the Seawall: U.S. Marines at Inchon"
+bbox: [126.5905, 37.4598, 126.6195, 37.485]
+emblem:
+  kind: battle-plan
+  land:
+    - {area: [[126.601, 37.58], [126.604, 37.549], [126.601, 37.526], [126.601, 37.507], [126.608, 37.497], [126.626, 37.499], [126.629, 37.507], [126.644, 37.504], [126.64, 37.495], [126.633, 37.492], [126.621, 37.4886], [126.6142, 37.4855], [126.613, 37.4825], [126.6122, 37.4795], [126.6125, 37.4765], [126.615, 37.4735], [126.619, 37.4702], [126.624, 37.4668], [126.628, 37.462], [126.6315, 37.456], [126.6318, 37.4385], [126.6345, 37.4325], [126.637, 37.4272], [126.643, 37.425], [126.644, 37.42], [126.64, 37.414], [126.626, 37.397], [126.615, 37.379], [126.64, 37.364], [126.665, 37.389], [126.716, 37.384], [126.719, 37.377], [126.705, 37.367], [126.687, 37.343], [126.545, 37.343], [126.545, 37.477], [126.565, 37.48], [126.568, 37.484], [126.579, 37.489], [126.583, 37.49], [126.579, 37.495], [126.575, 37.502], [126.568, 37.511], [126.56, 37.58]]}
+  water:
+    - {area: [[126.601, 37.58], [126.604, 37.549], [126.601, 37.526], [126.601, 37.507], [126.608, 37.497], [126.626, 37.499], [126.629, 37.507], [126.644, 37.504], [126.64, 37.495], [126.633, 37.492], [126.621, 37.4886], [126.6142, 37.4855], [126.613, 37.4825], [126.6122, 37.4795], [126.6034, 37.478], [126.6022, 37.4795], [126.6018, 37.4812], [126.6008, 37.4818], [126.5998, 37.4806], [126.5994, 37.479], [126.5978, 37.4778], [126.5957, 37.4762], [126.5948, 37.4742], [126.5958, 37.4722], [126.597, 37.4706], [126.5985, 37.4699], [126.6024, 37.4633], [126.6016, 37.4621], [126.6024, 37.4611], [126.6038, 37.4611], [126.6045, 37.462], [126.6038, 37.463], [126.6024, 37.4633], [126.5985, 37.4699], [126.6, 37.4695], [126.6018, 37.4698], [126.6036, 37.4712], [126.6041, 37.4735], [126.604, 37.476], [126.6034, 37.478], [126.6122, 37.4795], [126.6125, 37.4765], [126.615, 37.4735], [126.619, 37.4702], [126.624, 37.4668], [126.628, 37.462], [126.6315, 37.456], [126.6318, 37.4385], [126.6345, 37.4325], [126.637, 37.4272], [126.643, 37.425], [126.644, 37.42], [126.64, 37.414], [126.626, 37.397], [126.615, 37.379], [126.64, 37.364], [126.665, 37.389], [126.716, 37.384], [126.719, 37.377], [126.705, 37.367], [126.687, 37.343], [126.545, 37.343], [126.545, 37.477], [126.565, 37.48], [126.568, 37.484], [126.579, 37.489], [126.583, 37.49], [126.579, 37.495], [126.575, 37.502], [126.568, 37.511], [126.56, 37.58]], id: tide-flats, name: The harbour at high water; at low water the flats near the shore are bare mud}
+    - {area: [[126.594, 37.58], [126.592, 37.505], [126.593, 37.488], [126.5915, 37.474], [126.593, 37.465], [126.6, 37.457], [126.611, 37.447], [126.618, 37.435], [126.62, 37.42], [126.61, 37.397], [126.598, 37.38], [126.605, 37.343], [126.545, 37.343], [126.545, 37.477], [126.565, 37.48], [126.568, 37.484], [126.579, 37.489], [126.583, 37.49], [126.579, 37.495], [126.575, 37.502], [126.568, 37.511], [126.56, 37.58]], id: channel, name: 'The channel, where the water stays when the tide is out'}
+  works:
+    - {side: neutral, path: [[126.6122, 37.4795], [126.6034, 37.478]], width: 34, id: causeway, name: The causeway from the city to Wolmi-do}
+    - {side: neutral, path: [[126.5985, 37.4699], [126.6024, 37.4633]], width: 28, id: south-causeway, name: The causeway to Sowolmi-do}
+  units:
+    - {side: usa, type: infantry, at: [126.6, 37.4796], width: 170, depth: 85, facing: 90, id: bn-3-5th, name: '3rd Battalion of the American 5th Marines under Robert Taplett, ashore at Green Beach'}
+    - {side: usa, type: armour, at: [126.6006, 37.4774], width: 150, depth: 85, facing: 180, id: marine-tanks, name: 'Nine or ten American tanks, ashore at 06:46'}
+    - {side: usa, type: infantry, at: [126.599, 37.4752], width: 200, depth: 90, facing: 180, id: g-company, name: 'G Company of the American 3rd Battalion under Robert Taplett, on Radio Hill'}
+    - {side: usa, type: infantry, at: [126.603, 37.4768], width: 170, depth: 85, facing: 90, id: h-company, name: 'H Company of the American 3rd Battalion under Robert Taplett, closing the end of the causeway'}
+    - {side: usa, type: infantry, at: [126.6014, 37.48], width: 180, depth: 85, facing: 90, id: i-company, name: 'I Company of the American 3rd Battalion under Robert Taplett, up from the reserve, on the shore that faces the city'}
+    - {side: north-korea, type: infantry, at: [126.6005, 37.4716], width: 260, depth: 95, facing: 0, id: island-garrison, name: 'North Korean garrison of Wolmi-do, about 400 men with the gunners'}
+    - {side: north-korea, type: artillery, at: [126.5964, 37.4738], width: 150, depth: 85, facing: 290, id: island-guns, name: 'North Korean coast guns, silent since the 14th'}
+    - {side: north-korea, type: infantry, at: [126.6031, 37.462], width: 140, depth: 80, facing: 340, id: islet-platoon, name: About a platoon of North Koreans on Sowolmi-do}
+    - {side: north-korea, type: infantry, at: [126.6178, 37.4765], width: 420, depth: 110, facing: 270, id: city-garrison, name: 'The North Korean garrison in the city: the rest of about 2,000 men, or about 3,000'}
+  arrows:
+    - {side: usa, path: [[126.5912, 37.4838], [126.595, 37.4824], [126.5994, 37.4803]], width: 55, id: bn-3-5th, name: The battalion lands at Green Beach at 06:33}
+    - {side: usa, path: [[126.591, 37.4806], [126.5948, 37.4793], [126.5993, 37.4778]], width: 45, id: marine-tanks, name: Landing ships bring the tanks in behind the first companies}
+    - {side: usa, path: [[126.599, 37.4745], [126.5982, 37.4705], [126.5998, 37.4668], [126.6023, 37.4631]], width: 40, id: g-company, name: 'A squad of G Company and tanks go over to Sowolmi-do, which they reach at 10:48'}
+  clashes:
+    - {at: [126.6026, 37.48], size: 110}
+    - {at: [126.6025, 37.463], size: 100}
+markers: [inchon-the-island-taplett, inchon-the-island-green-beach, inchon-the-island-sowolmi-do, inchon-the-island-causeway]

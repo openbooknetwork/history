@@ -1,0 +1,46 @@
+# Written by content/korea-inchon-to-the-yalu/.plans/seoul-recaptured-1950.mjs. Change it there and run it again.
+title: "Seoul: Into the Streets"
+date: "25 – 26 September 1950"
+when: { from: 1950-09-25, to: 1950-09-26 }
+zones: []
+routes: []
+map_sources:
+  - text: "Roads: © OpenStreetMap contributors, ODbL"
+    url: https://www.openstreetmap.org/copyright
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (Washington, 1961), chapter XXVI."
+  - "Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, volume 2, The Inchon-Seoul Operation, chapter XIII."
+  - "Joseph H. Alexander, Battle of the Barricades, US Marine Corps history."
+bbox: [126.932, 37.537, 127.02, 37.6]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[126.941, 37.5362], [126.9454, 37.5393], [126.9491, 37.5419], [126.951, 37.544], [126.9535, 37.547], [126.9553, 37.5509], [126.9574, 37.5546], [126.9597, 37.5576], [126.963, 37.5605], [126.9655, 37.5641], [126.9679, 37.5671], [126.9701, 37.5691], [126.9721, 37.57], [126.9772, 37.5703]], width: 35, id: mapo-boulevard, name: 'Mapo Boulevard, the street with the streetcar line'}
+    - {side: neutral, path: [[126.9772, 37.5703], [126.9857, 37.5703], [126.9938, 37.5706], [127.0021, 37.571], [127.0022, 37.5786], [127.0014, 37.585], [127.0061, 37.5884], [127.0123, 37.5913], [127.0173, 37.593], [127.0217, 37.5974], [127.0223, 37.6024], [127.0278, 37.6063], [127.0303, 37.6088], [127.0298, 37.6165], [127.0265, 37.6253]], width: 35, id: uijeongbu-road, name: The way out to Uijeongbu}
+    - {side: neutral, path: [[126.9666, 37.5658], [126.9597, 37.5728], [126.9524, 37.58], [126.9493, 37.5839], [126.9453, 37.5878], [126.9413, 37.5921], [126.9397, 37.5958], [126.935, 37.6039]], width: 35, id: kaesong-road, name: The road from Kaesong}
+    - {side: neutral, path: [[126.9772, 37.5703], [126.9771, 37.5753]], width: 35, id: gwanghwamun-avenue, name: The avenue to Government House}
+    - {side: neutral, path: [[126.9744, 37.5365], [126.9726, 37.5434], [126.9717, 37.5474], [126.9724, 37.5549], [126.9745, 37.5596], [126.9764, 37.5624], [126.9772, 37.5703]], width: 35, id: station-street, name: The street from the railway station to Gwanghwamun}
+    - {side: usa, path: [[126.95807, 37.55785], [126.96033, 37.55635]], width: 60, id: roadblock, name: The roadblock of the 3rd Battalion of the 1st Marines}
+  units:
+    - {side: usa, type: infantry, at: [126.9405, 37.5932], width: 650, depth: 300, facing: 140, id: 7th-marines, name: 'American 7th Marines under Homer Litzenberg, astride the road from Kaesong'}
+    - {side: usa, type: infantry, at: [126.9512, 37.5748], width: 300, depth: 260, facing: 125, id: 3rd-battalion-5th-marines, name: '3rd Battalion of the 5th Marines under Robert Taplett, on the two spurs of Hill 296'}
+    - {side: usa, type: infantry, at: [126.9485, 37.5713], width: 300, depth: 260, facing: 110, id: 2nd-battalion-5th-marines, name: '2nd Battalion of Raymond Murray''s 5th Marines, on Hill 105 North'}
+    - {side: usa, type: infantry, at: [126.9573, 37.5544], width: 480, depth: 260, facing: 30, id: 3rd-battalion-1st-marines, name: '3rd Battalion of the 1st Marines under Thomas Ridge, across Mapo Boulevard at Hill 97'}
+    - {side: usa, type: infantry, at: [126.962, 37.5498], width: 480, depth: 260, facing: 25, id: 1st-battalion-1st-marines, name: '1st Battalion of the 1st Marines under Jack Hawkins, on Hill 82'}
+    - {side: usa, type: infantry, at: [126.9652, 37.543], width: 480, depth: 260, facing: 25, id: 2nd-battalion-1st-marines, name: '2nd Battalion of Lewis Puller''s 1st Marines, in reserve'}
+    - {side: north-korea, type: infantry, at: [126.9578, 37.5705], width: 480, depth: 260, facing: 305, id: hill-296-attackers, name: 'North Korean infantry, about 200 men'}
+    - {side: north-korea, type: armour, at: [126.9638, 37.5613], width: 300, depth: 260, facing: 215, id: night-attack-force, name: 'The tanks of the North Korean 25th Brigade, about twelve'}
+    - {side: north-korea, type: infantry, at: [126.9678, 37.5665], width: 500, depth: 280, facing: 215, id: night-attack-force, name: 'Infantry of the North Korean 25th Brigade, about 700 men'}
+    - {side: north-korea, type: infantry, at: [127.0025, 37.577], width: 800, depth: 400, facing: 0, id: 18th-division, name: 'North Korean 18th Division, about 5,000 men, leaving the city'}
+  arrows:
+    - {side: usa, path: [[126.9454, 37.5393], [126.951, 37.544], [126.9535, 37.547], [126.9558, 37.5522]], width: 110, id: 3rd-battalion-1st-marines, name: 'The 3rd Battalion goes about 2,000 yards up the boulevard'}
+    - {side: usa, path: [[126.9545, 37.5398], [126.9575, 37.5443], [126.9615, 37.5479]], width: 110, id: 1st-battalion-1st-marines, name: The 1st Battalion goes forward to Hill 82}
+    - {side: usa, path: [[126.9365, 37.5655], [126.9415, 37.5672], [126.9462, 37.5702]], width: 110, id: 2nd-battalion-5th-marines, name: 'The 2nd Battalion takes Hills 88, 72 and 105 North'}
+    - {side: usa, path: [[126.9475, 37.5783], [126.9487, 37.5776], [126.9499, 37.5765]], width: 110, id: 3rd-battalion-5th-marines, name: The 3rd Battalion comes down the spurs of Hill 296}
+    - {side: north-korea, path: [[126.9638, 37.5662], [126.9592, 37.5697]], width: 110, id: hill-296-attackers, name: About 200 North Koreans strike up the spur}
+    - {side: north-korea, path: [[126.9772, 37.5703], [126.9721, 37.57], [126.9693, 37.5683]], width: 130, id: night-attack-force, name: 'The night attack comes down the boulevard, shortly before 02:00 on the 26th'}
+    - {side: north-korea, path: [[127.0019, 37.5793], [127.0014, 37.585], [127.0061, 37.5884], [127.0123, 37.5913], [127.0173, 37.593], [127.0217, 37.5974]], width: 150, id: 18th-division, name: The 18th Division starts north for Uijeongbu in the evening, style: dashed}
+  clashes:
+    - {at: [126.9546, 37.5726], size: 260}
+    - {at: [126.9607, 37.5586], size: 260}
+markers: [seoul-into-the-streets-mapo-boulevard, seoul-into-the-streets-station, seoul-into-the-streets-murray, seoul-into-the-streets-ridge, seoul-into-the-streets-puller]

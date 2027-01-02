@@ -1,0 +1,56 @@
+# Written by content/korea-inchon-to-the-yalu/.plans/seoul-recaptured-1950.mjs. Change it there and run it again.
+title: "Seoul: Barricade by Barricade"
+date: "26 September 1950"
+when: 1950-09-26
+zones: []
+routes: []
+map_sources:
+  - text: "Roads: © OpenStreetMap contributors, ODbL"
+    url: https://www.openstreetmap.org/copyright
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (Washington, 1961), chapter XXVI."
+  - "Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, volume 2, The Inchon-Seoul Operation, chapter XIII."
+  - "Joseph H. Alexander, Battle of the Barricades, US Marine Corps history."
+  - "Yi Sang-ho, \"The recapture of Seoul\", Encyclopedia of Korean Culture, in Korean."
+bbox: [126.9445, 37.5502, 126.9795, 37.585]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[126.941, 37.5362], [126.9454, 37.5393], [126.9491, 37.5419], [126.951, 37.544], [126.9535, 37.547], [126.9553, 37.5509], [126.9574, 37.5546], [126.9597, 37.5576], [126.963, 37.5605], [126.9655, 37.5641], [126.9679, 37.5671], [126.9701, 37.5691], [126.9721, 37.57], [126.9772, 37.5703]], width: 25, id: mapo-boulevard, name: 'Mapo Boulevard, the street with the streetcar line'}
+    - {side: neutral, path: [[126.9772, 37.5703], [126.9857, 37.5703], [126.9938, 37.5706], [127.0021, 37.571], [127.0022, 37.5786], [127.0014, 37.585], [127.0061, 37.5884], [127.0123, 37.5913], [127.0173, 37.593], [127.0217, 37.5974], [127.0223, 37.6024], [127.0278, 37.6063], [127.0303, 37.6088], [127.0298, 37.6165], [127.0265, 37.6253]], width: 25, id: uijeongbu-road, name: The way out to Uijeongbu}
+    - {side: neutral, path: [[126.9666, 37.5658], [126.9597, 37.5728], [126.9524, 37.58], [126.9493, 37.5839], [126.9453, 37.5878], [126.9413, 37.5921], [126.9397, 37.5958], [126.935, 37.6039]], width: 25, id: kaesong-road, name: The road from Kaesong}
+    - {side: neutral, path: [[126.9772, 37.5703], [126.9771, 37.5753]], width: 25, id: gwanghwamun-avenue, name: The avenue to Government House}
+    - {side: neutral, path: [[126.9744, 37.5365], [126.9726, 37.5434], [126.9717, 37.5474], [126.9724, 37.5549], [126.9745, 37.5596], [126.9764, 37.5624], [126.9772, 37.5703]], width: 25, id: station-street, name: The street from the railway station to Gwanghwamun}
+    - {side: north-korea, path: [[126.96019, 37.55926], [126.96181, 37.55814]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.96199, 37.56096], [126.96361, 37.55984]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.96326, 37.56261], [126.96514, 37.56179]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.96458, 37.56454], [126.96642, 37.56366]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.96609, 37.56645], [126.96791, 37.56555]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.96779, 37.56826], [126.96941, 37.56714]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.96988, 37.57], [126.97112, 37.5686]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.97296, 37.57086], [126.97304, 37.56914]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+    - {side: north-korea, path: [[126.97566, 37.57106], [126.97574, 37.56934]], width: 35, id: barricades, name: A barricade of earth-filled bags}
+  units:
+    - {side: usa, type: infantry, at: [126.9503, 37.5815], width: 230, depth: 160, facing: 140, id: d-company-7th-marines, name: 'D Company of Homer Litzenberg''s 7th Marines, cut off in the road cut'}
+    - {side: usa, type: infantry, at: [126.9589, 37.5689], width: 320, depth: 180, facing: 130, id: 3rd-battalion-5th-marines, name: '3rd Battalion of the 5th Marines under Robert Taplett, stopped on the spur'}
+    - {side: usa, type: infantry, at: [126.9663, 37.565], width: 360, depth: 170, facing: 32, id: 2nd-battalion-1st-marines, name: '2nd Battalion of Lewis Puller''s 1st Marines, across the boulevard at dark'}
+    - {side: usa, type: infantry, at: [126.9572, 37.5541], width: 360, depth: 180, facing: 30, id: 3rd-battalion-1st-marines, name: '3rd Battalion of the 1st Marines under Thomas Ridge, at Hill 97'}
+    - {side: usa, type: infantry, at: [126.9708, 37.5573], width: 320, depth: 180, facing: 60, id: 1st-battalion-1st-marines, name: '1st Battalion of the 1st Marines under Jack Hawkins, at the railway station'}
+    - {side: north-korea, type: infantry, at: [126.9567, 37.58], width: 300, depth: 170, facing: 235, id: hill-338-force, name: North Koreans on the slopes of Hill 338}
+    - {side: north-korea, type: infantry, at: [126.9468, 37.5808], width: 300, depth: 170, facing: 40, id: hill-338-force, name: North Koreans on the slopes of Hill 296}
+    - {side: north-korea, type: infantry, at: [126.9603, 37.5758], width: 260, depth: 170, facing: 310, id: prison-force, name: North Koreans with machine guns at Sodaemun Prison}
+    - {side: north-korea, type: infantry, at: [126.9627, 37.5665], width: 280, depth: 160, facing: 310, id: hill-296-defenders, name: 'About 200 North Koreans, driven from their trenches to the end of the spur'}
+    - {side: north-korea, type: infantry, at: [126.9695, 37.5685], width: 340, depth: 170, facing: 221, id: boulevard-defenders, name: North Korean infantry and guns behind the barricades}
+    - {side: north-korea, type: infantry, at: [126.9775, 37.5597], width: 320, depth: 180, facing: 210, id: station-defenders, name: 'North Korean infantry and guns, driven from the railway station'}
+  arrows:
+    - {side: usa, path: [[126.9585, 37.5561], [126.9612, 37.5589], [126.963, 37.5605], [126.9651, 37.5635]], width: 70, id: 2nd-battalion-1st-marines, name: 'The 2nd Battalion fights from barricade to barricade for about 1,200 yards'}
+    - {side: usa, path: [[126.9625, 37.5505], [126.9652, 37.5538], [126.9696, 37.5553]], width: 70, id: 1st-battalion-1st-marines, name: The 1st Battalion comes off Hill 82 to the railway station}
+    - {side: north-korea, path: [[126.973, 37.5577], [126.9756, 37.5591]], width: 60, id: station-defenders, name: The North Koreans are driven from the station, style: dashed}
+    - {side: usa, path: [[126.952, 37.5713], [126.955, 37.5704], [126.9577, 37.5695]], width: 70, id: 3rd-battalion-5th-marines, name: The 3rd Battalion fights down the spur of Hill 296}
+    - {side: usa, path: [[126.9485, 37.586], [126.9519, 37.5842], [126.954, 37.5803], [126.9557, 37.5768]], width: 60, id: d-company-7th-marines, name: D Company comes down the road from Kaesong to the prison}
+    - {side: usa, path: [[126.9544, 37.5757], [126.9523, 37.5779], [126.9509, 37.5801]], width: 60, id: d-company-7th-marines, name: 'D Company draws back 1,000 yards to the road cut', style: dashed}
+  clashes:
+    - {at: [126.9678, 37.5669], size: 130}
+    - {at: [126.9608, 37.5677], size: 130}
+    - {at: [126.9572, 37.5763], size: 130}
+markers: [seoul-barricade-by-barricade-hill-296, seoul-barricade-by-barricade-prison, seoul-barricade-by-barricade-station, seoul-barricade-by-barricade-taplett, seoul-barricade-by-barricade-puller]

@@ -11,3 +11,4 @@
 - plan: the names, the map design and its check are started while the claims they rest on are still in review, so each was done several times.
 - plan: a dropped claim stays in `research/` with no mark.
 - plan: an agent's result file is empty where the agent was cut off, so a sum of the costs has to pass over it.
+- build: the launcher reached the 2-hour limit of a background command at about 00:08 UTC on 2027-01-02, between two agents; none was cut off. Resumed with --session.

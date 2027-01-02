@@ -12,3 +12,10 @@
 - plan: a dropped claim stays in `research/` with no mark.
 - plan: an agent's result file is empty where the agent was cut off, so a sum of the costs has to pass over it.
 - build: the launcher reached the 2-hour limit of a background command at about 00:08 UTC on 2027-01-02, between two agents; none was cut off. Resumed with --session.
+- build: a marker's note is copied from the plan, so no reviewer of the build may correct it, and the plan check does not hold a note to the standing of its claim: two notes that settle a disputed claim passed every review.
+- build: the fingerprint tool prints `no change` for an edit of a battle's card, so a reviewer cannot name such a fix, and it types some changes of wording as `story-fact`.
+- build: the hover captures of `audit_pack` show no hover label, as several battle auditors report.
+- build: `units_check` passes a marker that covers a block on a phone.
+- build: a check asks for a block for a unit that the plan gives no place on the map, the North Korean 22nd Regiment at Inchon.
+- build: a section writer was started while the reviewer of its section still edited the same pages.
+- build: `write_texts.md` has the writer place every image of a page, those on the battle's card too, so images stood twice.

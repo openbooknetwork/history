@@ -1,4 +1,4 @@
-At dawn on 17 September 1950 six North Korean tanks come down the road from [Seoul](@seoul-ahead) towards
+At dawn on 17 September 1950 six more North Korean tanks come down the road from [Seoul](@seoul-ahead) towards
 [Inchon](@inchon-beachhead), where the Americans landed two days before. The infantry with them does not know how near
 the enemy is, and some sit on the tanks eating breakfast. At [Ascom City](@ascom-city), an old American supply base, an
 outpost of the American 5th Marines lets them pass. Then American tanks, recoilless rifles and rockets open fire. Within

@@ -1,0 +1,51 @@
+step: build
+task: read-story
+status: done, every producer passes
+round: 3
+read: "All 40 pages in order: each text and page.yaml, and two phone captures of each. The text captures show the top of each text or card; the rest was read in the files."
+round_2: "Read again 030 the-barricades-of-seoul, text, page.yaml and both captures, with inchon and the pages on each side
+  of it. The failure of round 1 is put right: the sentence on the roads and railways is now one short clause. Nothing
+  was fixed or sent back in round 2. The counts below are those of round 1."
+round_3: "Read again the four pages changed since round 2, each with its text, page.yaml and both captures: inchon,
+  an-army-falls-apart, seoul-into-the-streets and seoul-barricade-by-barricade. The new wordings read well, and the
+  labels of the arrows now give the distances of the texts. Nothing was fixed or sent back in round 3."
+fixed:
+  maps: 0
+  texts: 3      # section 010: inchon, waegwan-taken, gimpo-airfield
+  battle: 0
+sent_back:
+  maps: 0
+  texts: 1      # section 030: the-barricades-of-seoul
+  battle: 0
+plan_faults:
+  - "030 the-barricades-of-seoul, map: the lead page of the street fighting draws the North Korean 18th Division's
+    retreat to Uijeongbu, and the marker's note says that it leaves. That is a retreat drawn before its battle. The
+    plan orders both (030/map.yaml, route 18th-division-1950-uijeongbu and marker uijeongbu-road). Proposed: drop the
+    route and the marker from this page. The phase pages already show the way out."
+  - "030 the-barricades-of-seoul, text: the lead page runs to General Almond's announcement just before midnight on 25
+    September, and the first phase page then goes back to that morning. The plan orders it (030/pages.yaml, lines 22 and
+    23). Proposed: move the announcement to seoul-into-the-streets, between the order for a night attack and the North
+    Korean attack shortly before 02:00, and end the lead page on the defence of the city."
+  - "050: iwon-to-hyesanjin runs to 21 November, and chongju then steps back to 29 October. The reader has Americans on
+    the Yalu before the page where the Eighth Army is ordered back from it. Proposed: put chongju before
+    the-road-to-majon-ni or before iwon-to-hyesanjin."
+  - "040: killings-of-october stands before pyongyang-taken, but its map has the front of 17 October, with Hamhung
+    already behind it, and its text runs to December. The next page goes back to 14 October and tells the taking of
+    Hamhung. Proposed: put it after pyongyang-taken."
+  - "010: jangsa runs to 18 or 19 September, and inchon then steps back to 10 September. Proposed: put jangsa after
+    inchon-the-beachhead."
+  - "020 and 030: pages on fronts that fight at the same time step back. the-road-to-osan ends on 28 September, and
+    hill-282 opens on the 22nd. leave-to-go-north ends on 7 October, and back-to-daejeon opens on 27 September, then
+    over-the-parallel on the 25th. Each page opens with its date, so it can be followed."
+  - "010 inchon: the lead page tells the shelling of Wolmi-do on 13 and 14 September, which agents/text.md keeps off a
+    lead page. The story's rules ask for the napalm of 10 September there, and the page reads forward, so it was not
+    sent back."
+  - "010 inchon, card: the result has 'about six miles deep', where the texts use kilometres ('about ten kilometres
+    inland'). The plan gives the words (010/battles/inchon-1950.yaml, line 198). Proposed: 'about ten kilometres deep'."
+process:
+  - "The fingerprint tool prints 'no change' for an edit of a battle's card (shared/battles/inchon-1950/battle.yaml),
+    under `battle 010 inchon-1950` and under `maps 010`. A reviewer cannot name such a fix, so the edit was undone."
+changed_files:
+  - content/korea-inchon-to-the-yalu/pages/010-landing-at-inchon/030-inchon/text/en.md
+  - content/korea-inchon-to-the-yalu/pages/010-landing-at-inchon/070-waegwan-taken/text/en.md
+  - content/korea-inchon-to-the-yalu/pages/010-landing-at-inchon/080-gimpo-airfield/text/en.md

@@ -2,8 +2,7 @@
 it in September, most of them new conscripts with little training. [Wolmi-do](@wolmi-do), a hill of an island that
 [a causeway](@wolmi-do-causeway) ties to the city, commands the harbour with its guns.
 
-The Americans mean to land here and cut the roads and railways that feed the North Korean army in the south, which meet
-at Seoul. On 10 September their marine aircraft burn the eastern half of Wolmi-do with napalm, and fire rockets and
+The Americans mean to land here and cut the North Korean army's supply lines, which meet at Seoul. On 10 September their marine aircraft burn the eastern half of Wolmi-do with napalm, and fire rockets and
 machine guns at the houses and the people of its village. At least ten villagers are known to have been killed, and more
 are believed to have died. The survivors' count is 100 or more. No sign has been found that the Americans gave any
 warning.\*\*

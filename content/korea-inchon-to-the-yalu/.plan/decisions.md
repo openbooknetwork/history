@@ -93,3 +93,13 @@
   design, the rough zones, five section plans and three battle plans, each with a passed review. session
   plan-20270101T193306-fb9430ab: ended. Cost so far: 151.94 usd, without two agents that were cut off. `story.yaml` is a
   draft. Left to do: `build`, with `--images later`.
+- steps maps, texts, phases, facts, edit, read, story and revise: done, 2027-01-02: 40 pages in five sections, 9 of them
+  phase pages of three battles, each with a passed review; the last rounds of the reader, the story auditor and the two
+  seats have no failure. `harita check`, `rules_lint`, `names_check` and `generated_check` print `ok`, and the build
+  without `--strict` warns of waiting images alone. session build-20270101T220813-257ba490: ended, 43 tasks completed
+  and the rest skipped with the images. Cost: 289.03 usd, without two agents that were cut off.
+- step images: later: the story is a draft until they are found.
+- 2027-01-02 cloud ruling: the plan faults that the reader and the story auditor list in `reports/` stay as they are in this
+  build — none stops it, a change of the plan asks for `plan` and `build` again, and the order of the pages is the user's.
+  Two of them are faults of fact on the map: the notes of the markers `inchon-city` (about 2,000 men) and
+  `hyeongsan-river` (18 September) settle what the claims 010.28 and 010.24 call disputed; the texts have it right.

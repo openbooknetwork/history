@@ -1,0 +1,69 @@
+step: build
+task: audit-story
+status: "round 1 written, every producer passes; the task is BLOCKED, it waits for audit-battle-924d1a2b, edit-story-1ca49c0a and read-story-acf4e7a7 to read the changed arrow labels"
+round: 1
+read: "All 40 pages in order, each page.yaml, text, marker and battle card, and every claim of the digest. Passages opened
+  in the source files: the landing at Jangsa, D Company on Smith's Ridge, the close of the Kumchon Pocket, the Sunchon
+  tunnel, Chosan, Wolmi-do, Daejeon, Jeongeup, Nonsan, Chongju and the death of Green, the snow on the Orang. The other
+  claims were compared with the digest's lines. All 40 pages were captured at phone size in the dark theme, and one of
+  each section in the light."
+fixed:
+  zones: 0
+  maps: 0
+  texts: 0
+  battle: 3     # 030 seoul-recaptured-1950: three arrow labels in yards, now metric as the texts are
+sent_back:
+  zones: 0
+  maps: 0
+  texts: 0
+  battle: 0
+plan_faults:
+  - "010/map.yaml line 113, marker inchon-city: the note says 'About 2,000 North Koreans hold the port'. Claim 010.28 is
+    disputed: about 2,000 by the word of prisoners (Appleman), about 3,000 and two more companies (Kim Dae-seong). The
+    text has 'two or three thousand'. Proposed: 'Two or three thousand North Koreans hold the port'. pages010.mjs reads
+    the note from the plan."
+  - "010/map.yaml line 85, marker hyeongsan-river: the note says 'South Korean troops storm a bridge here, 18 September'.
+    Claim 010.24 is disputed: the 18th in Appleman, the river crossed on the 17th in Field. The text has '17 or 18
+    September'. Proposed: 'South Korean troops storm a bridge here, 17 or 18 September'."
+  - "040/map.yaml line 267, marker sukchon: the note writes 'about 14.00', where the texts write 14:00. Proposed:
+    'about 14:00'."
+  - "010/map.yaml lines 201 and 273, markers hill-121 and sosa: 'a mile south of the town' and 'a mile short of it',
+    where the texts use kilometres. Proposed: 'about 1.5 km'."
+  - "030/pages.yaml lines 19 to 23, the-barricades-of-seoul: the lead page runs to General Almond's announcement just
+    before midnight on 25 September, and the first phase page goes back to that morning. The map draws the 18th
+    Division's retreat too. This agrees with all-reader.yaml, which has a proposal for both."
+  - "The order of the pages steps back at jangsa to inchon, the-road-to-osan to hill-282, killings-in-the-retreat to
+    gimcheon, leave-to-go-north to back-to-daejeon, killings-of-october to pyongyang-taken, and iwon-to-hyesanjin to
+    chongju. all-reader.yaml names all but the third, with proposals. Each page opens with its date."
+  - "010/battles/inchon-1950.yaml line 198: the card's 'about six miles deep' against 'about ten kilometres' in the
+    text, as all-reader.yaml has it."
+unresolved:
+  - "The day of the landing at Jangsa, the day of the rescue and the losses: jangsa"
+  - "The garrison of Inchon, and whether a regiment from Seoul reached the city: inchon, inchon-the-beachhead"
+  - "The number of villagers killed on Wolmi-do: inchon"
+  - "The day Yeongdeungpo fell, 21 or 22 September: yeongdeungpo"
+  - "The strength of the North Korean 25th Brigade: the-ridges-before-seoul"
+  - "The dead of Daejeon, Jeonju, Seoul and Yangpyeong: killings-in-the-retreat"
+  - "Who raised the first flag on Government House, the day Seoul was free, and the civilian dead: seoul-to-government-house"
+  - "The day of the first crossing of the parallel: over-the-parallel"
+  - "The hour of the entry into Wonsan, the end of its defence and the prisoners killed there: wonsan-taken"
+  - "How much of the North Korean force at Kumchon got away: kumchon-pocket-kumchon-taken"
+  - "Who killed the people of Sinchon, how many and on which days: killings-of-october"
+  - "Who was first into Pyongyang, and who killed those buried in the prison yard: pyongyang-taken"
+  - "The counts and the day of the Sunchon tunnel, and the day the first Chinese divisions crossed: sukchon-and-sunchon"
+  - "Who entered Chosan and whether they fought, and the day Onjong fell: the-yalu-at-chosan"
+  - "The day Green died: chongju"
+  - "The day the fight on the Orang began: the-orang-river"
+  - "Whether Chongjin had fallen by 30 November: chongjin"
+build: "harita check has no fault. The build without --strict warns only of images that wait. No strict build was run, as
+  the dispatch asks, so the asset store was not checked."
+process:
+  - "A marker's note is copied from the plan, so neither the map builder nor a reviewer may correct it. The two notes that
+    settle a disputed claim passed every map review. Proposed: the plan check holds each note to the standing of its
+    claim."
+unclear: []
+changed_files:
+  - content/korea-inchon-to-the-yalu/.plans/seoul-recaptured-1950.mjs
+  - content/korea-inchon-to-the-yalu/pages/030-seoul-and-the-parallel/030-seoul-into-the-streets/page.yaml
+  - content/korea-inchon-to-the-yalu/pages/030-seoul-and-the-parallel/040-seoul-barricade-by-barricade/page.yaml
+  - content/korea-inchon-to-the-yalu/.plan/reports/all-story-auditor.yaml

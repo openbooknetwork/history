@@ -5,7 +5,7 @@ through.
 
 The North Korean divisions break up on the way. By one report the 3rd has about 1,800 men when it comes to Sangju. The
 13th is in complete disorder, and its chief of staff, its surgeon and two regimental commanders give themselves up. The
-10th leaves with about a quarter of its strength. The commander of the 2nd has 200 men with him.
+10th has about a quarter of its strength left. The commander of the 2nd has 200 men with him.
 Nearly all the tanks that came south are wrecked or left behind.
 
 @image abandoned-t34-1950

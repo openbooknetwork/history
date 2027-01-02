@@ -1,6 +1,6 @@
-Seoul has been in North Korean hands since 28 June 1950. The roads and railways that feed the North Korean army in the
-south meet here, and the American 1st Marine Division of General Oliver Smith has landed at Inchon to cut them. On 25
-September it attacks the city with three regiments side by side. On the right the 1st Marines of Colonel Lewis Puller
+Seoul has been in North Korean hands since 28 June 1950. The American 1st Marine Division of General Oliver
+Smith has landed at Inchon to cut the roads and railways that meet here. On 25 September it attacks the city with three
+regiments side by side. On the right the 1st Marines of Colonel Lewis Puller
 turn north towards [Mapo Boulevard](@mapo-boulevard), the main street in from the south-west. Ahead of them lies the
 [railway station](@seoul-station). In the centre the 5th Marines of Lieutenant Colonel Raymond Murray come over the last
 hills in the west. Their way leads past [Sodaemun Prison](@sodaemun-prison) to [Government House](@government-house),

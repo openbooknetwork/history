@@ -105,7 +105,7 @@ writePlan(page('030', 'seoul-into-the-streets', ['appleman', 'montross', 'alexan
       unit(N, [127.0025, 37.577], 800, 400, 0, '18th-division', 'North Korean 18th Division, about 5,000 men, leaving the city'),
     ],
     arrows: [
-      arrow(A, [[126.9454, 37.5393], [126.951, 37.544], [126.9535, 37.547], [126.9558, 37.5522]], 110, '3rd-battalion-1st-marines', 'The 3rd Battalion goes about 2,000 yards up the boulevard'),
+      arrow(A, [[126.9454, 37.5393], [126.951, 37.544], [126.9535, 37.547], [126.9558, 37.5522]], 110, '3rd-battalion-1st-marines', 'The 3rd Battalion goes almost 2 km up the boulevard'),
       arrow(A, [[126.9545, 37.5398], [126.9575, 37.5443], [126.9615, 37.5479]], 110, '1st-battalion-1st-marines', 'The 1st Battalion goes forward to Hill 82'),
       arrow(A, [[126.9365, 37.5655], [126.9415, 37.5672], [126.9462, 37.5702]], 110, '2nd-battalion-5th-marines', 'The 2nd Battalion takes Hills 88, 72 and 105 North'),
       arrow(A, [[126.9475, 37.5783], [126.9487, 37.5776], [126.9499, 37.5765]], 110, '3rd-battalion-5th-marines', 'The 3rd Battalion comes down the spurs of Hill 296'),
@@ -147,12 +147,12 @@ writePlan(page('040', 'seoul-barricade-by-barricade', ['appleman', 'montross', '
       unit(N, [126.9775, 37.5597], 320, 180, 210, 'station-defenders', 'North Korean infantry and guns, driven from the railway station'),
     ],
     arrows: [
-      arrow(A, [[126.9585, 37.5561], [126.9612, 37.5589], [126.963, 37.5605], [126.9651, 37.5635]], 70, '2nd-battalion-1st-marines', 'The 2nd Battalion fights from barricade to barricade for about 1,200 yards'),
+      arrow(A, [[126.9585, 37.5561], [126.9612, 37.5589], [126.963, 37.5605], [126.9651, 37.5635]], 70, '2nd-battalion-1st-marines', 'The 2nd Battalion fights from barricade to barricade for about 1,100 metres'),
       arrow(A, [[126.9625, 37.5505], [126.9652, 37.5538], [126.9696, 37.5553]], 70, '1st-battalion-1st-marines', 'The 1st Battalion comes off Hill 82 to the railway station'),
       arrow(N, [[126.973, 37.5577], [126.9756, 37.5591]], 60, 'station-defenders', 'The North Koreans are driven from the station', 'dashed'),
       arrow(A, [[126.952, 37.5713], [126.955, 37.5704], [126.9577, 37.5695]], 70, '3rd-battalion-5th-marines', 'The 3rd Battalion fights down the spur of Hill 296'),
       arrow(A, [[126.9485, 37.586], [126.9519, 37.5842], [126.954, 37.5803], [126.9557, 37.5768]], 60, 'd-company-7th-marines', 'D Company comes down the road from Kaesong to the prison'),
-      arrow(A, [[126.9544, 37.5757], [126.9523, 37.5779], [126.9509, 37.5801]], 60, 'd-company-7th-marines', 'D Company draws back 1,000 yards to the road cut', 'dashed'),
+      arrow(A, [[126.9544, 37.5757], [126.9523, 37.5779], [126.9509, 37.5801]], 60, 'd-company-7th-marines', 'D Company draws back about 900 metres to the road cut', 'dashed'),
     ],
     clashes: [clash([126.9678, 37.5669], 130), clash([126.9608, 37.5677], 130), clash([126.9572, 37.5763], 130)],
   },

@@ -1,4 +1,5 @@
-The first fifteen days of September 1950 cost the Americans more men than any other fifteen days of the war. On 16
+The first fifteen days of September 1950 cost the Americans more men than any fifteen days of the
+war so far. On 16
 September, one day after the landing at Inchon, the American Eighth Army under General Walton Walker attacks out of the
 Pusan Perimeter, the country round Busan. It is to drive north-west and join the X Corps, the force that has landed.
 About 140,000 American and South Korean soldiers face about 70,000 North Koreans.\*\* At first the attack gains little.

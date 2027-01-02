@@ -1,0 +1,20 @@
+lnglat: [128.402, 35.99]
+name: "Waegwan taken"
+date: "16 – 19 September 1950"
+result: "American victory: Waegwan is taken, and the North Korean 3rd Division breaks apart"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "Americans"
+    color: usa
+    commanders: ["John Throckmorton"]
+    strength: "2,599 in the 5th Regimental Combat Team*"
+    casualties: "207 in one battalion of the 5th Cavalry on 19 September; nine tanks and one tank dozer of the 70th Tank Battalion on 17 and 18 September*"
+  - name: "North Korean 3rd Division"
+    color: north-korea
+    commanders: []
+    strength: "About 1,200 south of Waegwan and about 1,000 on the Daegu road*"
+    casualties: "About 250 dead on Hill 268, about 300 lost from there to the river and 205 dead on Hill 300, by the American count*"

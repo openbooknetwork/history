@@ -1,0 +1,30 @@
+lnglat: [126.618, 37.474]
+name: "Landing at Inchon"
+date: "15 – 16 September 1950"
+result: "American victory: Inchon is taken, with a beachhead about six miles deep"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American and South Korean marines"
+    color: usa
+    commanders: ["Edward Almond"]
+    strength: "Nearly 70,000 in the whole X Corps; or 75,000 with the support units*"
+    forces:
+      - name: "American 1st Marine Division"
+        color: usa
+        commanders: ["Oliver Smith", "Raymond Murray", "Lewis Puller"]
+        strength: "25,040, with the South Korean marines and 2,760 American soldiers*"
+        casualties: "20 killed, one dead of wounds, one missing and 174 wounded on 15 September; four killed and 21 wounded, or two killed, one dead of wounds, one missing and 22 wounded, on the 16th*"
+      - name: "South Korean marines"
+        color: south-korea
+        commanders: []
+        strength: "2,786*"
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    strength: "About 2,000, by the word of prisoners, or about 3,000 in the city and two more companies on Wolmi-do; and six tanks on the 16th*"
+    casualties: "1,350 and 300 prisoners in the two days, by the count of the American division*"

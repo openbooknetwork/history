@@ -1,0 +1,28 @@
+lnglat: [125.26, 39.68]
+name: "Battle of Chongju"
+date: "29 October 1950"
+result: "The Australians take the ridges and hold them"
+source: https://en.wikipedia.org/wiki/Battle_of_Chongju_(1950)
+default_language: en
+families:
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images:
+  - chongju-australians-tanks
+sides:
+  - name: "27th British Commonwealth Brigade and American tanks"
+    color: australia
+    commanders: ["Basil Coad"]
+    forces:
+      - name: "Australia"
+        color: australia
+        commanders: ["Charles Green"]
+        casualties: "9 killed and 30 wounded*"
+      - name: "United States"
+        color: usa
+        casualties: "1 tank knocked out*"
+  - name: "North Korea"
+    color: north-korea
+    strength: "Infantry with dug-in tanks*"
+    casualties: "150 dead counted the next morning, then 12 killed and 10 taken prisoner*"

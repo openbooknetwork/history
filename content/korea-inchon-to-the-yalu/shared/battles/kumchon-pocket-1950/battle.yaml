@@ -1,0 +1,18 @@
+lnglat: [126.48, 38.165]
+name: "Battle of the Kumchon Pocket"
+date: "9 to 14 October 1950"
+result: "American victory"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "Americans"
+    color: usa
+    commanders: ["Hobart Gay", "Raymond Palmer", "Marcel Crombez", "William Harris"]
+    casualties: "78 in one battalion at the Yesong bridge; 29 Americans and 8 South Koreans killed, and 30 and 4 wounded, in the ambush north of Paekchon*"
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    casualties: "At Hanpo-ri about 50 killed and as many captured in a night ambush, then about 500 killed, by estimate, and 201 captured on 13 October; 36 captured north of Paekchon*"

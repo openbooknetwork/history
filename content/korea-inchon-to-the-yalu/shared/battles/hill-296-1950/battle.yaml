@@ -1,0 +1,29 @@
+lnglat: [126.936, 37.566]
+name: "Ridges West of Seoul"
+date: "22 – 25 September 1950"
+result: "American and South Korean victory: the western defences of Seoul fall on 25 September"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Seoul
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [ridges-marines-1950]
+sides:
+  - name: "Americans and South Koreans"
+    color: usa
+    commanders: []
+    forces:
+      - name: "American 5th Marines"
+        color: usa
+        commanders: ["Raymond Murray"]
+        casualties: "176 or 178 of the 206 men of D Company on 24 September. On Hill 105 South 27 killed and 72 wounded up to 24 September. No total is known*"
+      - name: "South Korean marines"
+        color: south-korea
+        commanders: []
+        casualties: "32 killed and 68 wounded in the attack of 23 September. No total is known*"
+  - name: "North Korean army"
+    color: north-korea
+    commanders: ["Wol Ki-chan", "Pak Han-lin"]
+    strength: "25th Brigade: about 2,500, more than 4,000 or 4,000 to 5,000. 78th Independent Regiment: 1,500 to 2,000*"
+    casualties: "1,750 killed, by an American estimate*"

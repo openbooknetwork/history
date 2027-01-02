@@ -1,0 +1,427 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+yeongdeungpo:
+  bbox: [126.79, 37.47, 127.0, 37.62]
+  zones: [north-korea-1950, south-korea-1950-09-21]
+  routes:
+    - id: fifth-marines-1950-haengju
+      family: usa
+      stations: ["Haengju", "the hills at the western edge of Seoul"]
+      passage: "Appleman, chapter 26; the day is in claims 020.1 and 020.2"
+      basis: reconstruction
+      why: "The sources give the crossing at Haengju on 20 September, the railway and the road along the north bank, and the line of hills faced on the evening of 21 September. The line drawn between them follows that bank by inference."
+    - id: first-marines-north-1950-yeongdeungpo
+      family: usa
+      stations: ["Hill 80", "Hill 85", "the Galcheon", "the dike by the Han north of Yeongdeungpo"]
+      passage: "Appleman, chapter 26, \"The Capture of Yongdungp'o\"; Montross and Canzona, chapter 11, \"Assault of Yongdungpo\""
+      basis: sourced
+    - id: first-marines-south-1950-yeongdeungpo
+      family: usa
+      stations: ["the Inchon road west of Yeongdeungpo", "the Galcheon", "the dikes south-west of Yeongdeungpo"]
+      passage: "Appleman, chapter 26, \"The Capture of Yongdungp'o\"; Montross and Canzona, chapter 11, \"Assault of Yongdungpo\""
+      basis: sourced
+      why: "The 2nd Battalion is stopped here, and the 3rd passes through it late in the afternoon."
+    - id: barrow-company-1950-yeongdeungpo
+      family: usa
+      stations: ["the hills west of Yeongdeungpo", "the Galcheon", "Yeongdeungpo", "the dike at the eastern side of Yeongdeungpo"]
+      passage: "Appleman, chapter 26, \"The Capture of Yongdungp'o\"; Montross and Canzona, chapter 11, \"Able Company on a Limb\""
+      basis: sourced
+      why: "It runs between the two other attacks, straight from west to east through the middle of the town."
+  markers:
+    yeongdeungpo-ridges:
+      name: "Yeongdeungpo"
+      what: "the suburb on the south bank of the Han, which the North Koreans hold on 21 September and leave in the night; it waits under the card"
+      note: "North Korean until the night of 21 September 1950"
+      holder: contested
+      basis: sourced
+      why: "Both sides stand in the town on 21 September: claims 020.9 to 020.11."
+    haengju-ridges:
+      name: "Haengju"
+      what: "where the 5th Marines crossed the Han; 37.607 N 126.809 E in .wikipedia/Second_Battle_of_Seoul.wiki"
+      note: "The 5th Marines crossed the Han here, 20 September 1950"
+      holder: south-korea
+      basis: sourced
+    kalchon-creek:
+      name: "Galcheon"
+      what: "the creek west of the town that every attack has to cross; placed in the middle of the line, where Barrow's company crosses"
+      note: "Crossed by the marines on 21 September 1950"
+      holder: none
+      basis: reconstruction
+      why: "The sources put the creek along the west edge of the town, flowing north to the Han. The point on it is chosen where the company in the centre crossed: claims 020.7 and 020.10."
+    barrows-dike:
+      name: "Barrow's dike"
+      what: "the dike at the eastern side of the town, where its top road meets the highway from Inchon to Seoul; 37.521 N 126.909 E in .wikipedia/Second_Battle_of_Seoul.wiki"
+      note: "One company holds it through the night of 21 September"
+      holder: contested
+      basis: reconstruction
+      why: "The sources give the dike by the road junction at the eastern side of the town: claim 020.11. Wikipedia alone gives a point. An American company holds it and North Koreans attack it from all round, so the page colours it for neither side."
+      rank: 2
+    seoul-ridges:
+      name: "Seoul"
+      what: "the city ahead of both regiments; a label with no note, since the next page shows it too"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Hill 80: "the start of the northern attack: the first station of its route"
+    Hill 85: "as Hill 80"
+    Inchon: "named for the road that comes from it; section 010 marks it"
+    the Han: "the river is drawn on the map itself, and Haengju marks the crossing"
+
+the-ridges-before-seoul:
+  bbox: [126.89, 37.535, 126.99, 37.6]
+  zones: [north-korea-1950, south-korea-1950-09-22]
+  routes:
+    - id: fifth-marines-south-1950-hill-105
+      family: usa
+      stations: ["the low ground south of the railway", "Hill 105 South"]
+      passage: "Appleman, chapter 26, \"Seoul's Western Rampart\"; Montross and Canzona, chapter 12, \"Three Hills Designated 105\""
+      basis: sourced
+      why: "The 1st Battalion, 22 September."
+    - id: fifth-marines-north-1950-hill-296
+      family: usa
+      stations: ["the ground west of Hill 296", "Hill 296"]
+      passage: "Appleman, chapter 26, \"Seoul's Western Rampart\"; Montross and Canzona, chapter 12, \"Three Hills Designated 105\""
+      basis: sourced
+      why: "The 3rd Battalion, 22 September. It has the top and not the southern spurs."
+    - id: south-korean-marines-1950-hill-56
+      family: south-korea
+      stations: ["the low ground west of Hill 56", "Hill 56"]
+      passage: "Appleman, chapter 26, \"Seoul's Western Rampart\"; Montross and Canzona, chapter 12, \"Attack Continued by RCT-5\""
+      basis: sourced
+      why: "22 and 23 September. The attack is stopped before the hill, so the route ends at its western foot."
+    - id: fifth-marines-centre-1950-smiths-ridge
+      family: usa
+      stations: ["Hill 56", "Smith's Ridge", "Hill 88"]
+      passage: "Appleman, chapter 26, \"Seoul's Western Rampart\"; Montross and Canzona, chapter 12, \"The Epic of Dog Company\", and chapter 13, \"Division Attack of 25 September\""
+      basis: sourced
+      why: "The 2nd Battalion: Hill 56 from the 23rd, the ridge on the 24th, Hill 88 on the 25th."
+  markers:
+    hill-296:
+      name: "Hill 296"
+      what: "the north end of the North Korean line"
+      note: "Its top is taken on 22 September, its spurs on the 25th"
+      holder: contested
+      basis: sourced
+      why: "On 22 September the Americans stand on the top and the North Koreans on the southern slopes: claim 020.26."
+    hill-105-north:
+      name: "Hill 105 North"
+      what: "the northern of the three hills of 105 metres, on a spur of Hill 296"
+      note: "Falls on the afternoon of 25 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "The sources put it north of the railway and the road, at the end of a spur south-east of Hill 296: claim 020.20. Wikipedia alone gives a point, 37.573 N 126.950 E in .wikipedia/Second_Battle_of_Seoul.wiki."
+    hill-105-center:
+      name: "Hill 105 Centre"
+      what: "the hill just north of the railway and the road into Seoul"
+      note: "Falls on the afternoon of 25 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "The railway and the road pass between this hill and Hill 105 South: claim 020.20. Wikipedia alone gives a point, 37.571 N 126.951 E in .wikipedia/Second_Battle_of_Seoul.wiki."
+    hill-105-south:
+      name: "Hill 105 South"
+      what: "the hill between the railway and the Han"
+      note: "Taken late on 22 September 1950"
+      holder: contested
+      basis: reconstruction
+      why: "It changes hands on the page's first day: claim 020.27. The sources put it between the railway and the Han: claim 020.20. Wikipedia alone gives a point, 37.569 N 126.9545 E in .wikipedia/Second_Battle_of_Seoul.wiki."
+    hill-66:
+      name: "Smith's Ridge"
+      what: "the low ridge in the centre of the line, which Appleman calls Hill 66; it stands by the card"
+      note: "Stormed by one company, 24 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "Montross and Canzona put it north of Hill 56, across a saddle: claim 020.30. No source read gives coordinates."
+      rank: 2
+    seoul-ridges:
+      name: "Seoul"
+      what: "the city behind the ridges; a label with no note, since the page before shows it too"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Hill 56: "a station of two routes; the page has seven icons with its card"
+    Hill 88: "the last station of the route in the centre"
+    the Han: "the river is drawn on the map itself"
+    Cheorwon: "where the 25th Brigade came from by train, far beyond the frame"
+
+the-road-to-osan:
+  bbox: [126.55, 35.95, 128.7, 37.5]
+  zones: [north-korea-1950, south-korea-1950-09-22]
+  routes:
+    - id: seventh-division-1950-suwon
+      family: usa
+      stations: ["Inchon", "Suwon", "Hill 113"]
+      passage: "Appleman, chapter 26, \"Securing the Southern Flank\" and \"The Blocking Force South of Seoul\""
+      basis: reconstruction
+      why: "The division landed at Inchon, entered Suwon from the north on the evening of 21 September, and attacked the hills north of Osan on 27 and 28 September. The road between Inchon and Suwon is inferred; it runs south of Yeongdeungpo, where the division covered the right of the marines."
+    - id: task-force-lynch-1950-osan
+      family: usa
+      stations: ["Dabu-dong", "Nakdong-ri", "Sangju", "Boeun", "Cheongju", "Cheonan", "Osan"]
+      passage: "Appleman, chapter 28, \"Link-up With X Corps\"; Lynch, \"Task Force Penetration\""
+      basis: sourced
+      why: "It ends at the small bridge just north of Osan, where the two forces met. It follows the east bank of the Nakdong up to Nakdong-ri."
+  markers:
+    dabu-dong-retreat:
+      name: "Dabu-dong"
+      what: "where the column starts"
+      note: "The column sets out from here, 22 September 1950"
+      holder: south-korea
+      basis: sourced
+    nakdong-ni-crossing:
+      name: "Nakdong-ri"
+      what: "the crossing of the Nakdong"
+      note: "Reached by night and waded before dawn, 23 September"
+      holder: contested
+      basis: sourced
+      why: "The column comes to the east bank at 22:30 on 22 September while North Koreans are still crossing: claim 020.42."
+    sangju-retreat:
+      name: "Sangju"
+      what: "the town the beaten North Korean divisions fall back on"
+      note: "Found empty of North Koreans, 23 September 1950"
+      holder: north-korea
+      basis: sourced
+    boeun-retreat:
+      name: "Boeun"
+      what: "where the column waits for leave to go on"
+      note: "Entered before dark on 24 September 1950"
+      holder: north-korea
+      basis: sourced
+    cheonan-retreat:
+      name: "Cheonan"
+      what: "the town the column drives through in the dark"
+      note: "Full of North Koreans as the column passes, 26 September"
+      holder: north-korea
+      basis: sourced
+    osan-retreat:
+      name: "Osan"
+      what: "just south of the bridge where the two forces meet"
+      note: "The two forces meet north of here, 27 September 1950"
+      holder: north-korea
+      basis: sourced
+    suwon-retreat:
+      name: "Suwon"
+      what: "the town whose airfield the 7th Division holds"
+      note: "Entered by the 7th Division on 21 September 1950"
+      holder: south-korea
+      basis: sourced
+  unmarked:
+    Inchon: "the start of the 7th Division's route; section 010 marks it"
+    Cheongju: "a station of the column's route, which the text passes through"
+    Hill 113: "the end of the 7th Division's route, close to Osan; the page has seven icons"
+    Hill 92: "next to Hill 113"
+    the Nakdong: "the river is drawn on the map itself, and Nakdong-ri marks the crossing"
+    Daegu: "named only to say where Dabu-dong lies"
+    Busan: "named for the land held from it; the page of the broken army marks it"
+
+hill-282:
+  bbox: [128.25, 35.865, 128.41, 35.985]
+  zones: [north-korea-1950, south-korea-1950-09-23]
+  routes:
+    - id: argylls-1950-hill-282
+      family: britain
+      stations: ["the Nakdong", "Hill 282"]
+      passage: "Appleman, chapter 28, \"Taejon Regained\""
+      basis: reconstruction
+      why: "The brigade was across the Nakdong before dawn on 22 September, and the two companies climbed the hill, on the left of the road to Seongju, before dawn on the 23rd. The way between is inferred: it stays south of the road."
+    - id: north-koreans-1950-hill-282
+      family: north-korea
+      stations: ["Hill 388", "Hill 282"]
+      passage: "Appleman, chapter 28, \"Taejon Regained\"; the citation of Major Muir"
+      basis: sourced
+      why: "Over the saddle from the south-west, through the morning."
+    - id: nineteenth-infantry-1950-seongju
+      family: usa
+      stations: ["the road from Waegwan to Gimcheon", "Seongju"]
+      passage: "Appleman, chapter 28, \"Taejon Regained\": the 1st Battalion attacked south from the highway and had the town at 02:00 on 24 September"
+      basis: reconstruction
+      why: "Appleman gives the village on the highway where the attack began, its direction and the town. The line between them is inferred. It comes in from the north edge of the map."
+  markers:
+    hill-282:
+      name: "Hill 282"
+      what: "the hill the Argylls take and lose; it stands under the card; 35.905 N 128.324 E in .wikipedia/Battle_of_Hill_282.wiki"
+      note: "Taken at dawn and lost by 15:00, 23 September 1950"
+      holder: contested
+      basis: sourced
+      why: "It changes hands twice on the page's day: claim 020.55."
+    hill-388:
+      name: "Hill 388"
+      what: "the higher hill nearly a mile to the south-west, across a saddle"
+      note: "North Koreans attack from here, 23 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman gives the distance and the direction from Hill 282, and the point is measured from them: claim 020.57."
+    seongju-retreat:
+      name: "Seongju"
+      what: "the town the brigade moves on"
+      note: "Taken by American infantry, 02:00 on 24 September 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Middlesex Hill: "the fight of the day before, which the text passes through"
+    the Nakdong: "the river is drawn on the map itself"
+
+an-army-falls-apart:
+  bbox: [126.2, 34.95, 129.6, 38.5]
+  zones: [north-korea-1950, south-korea-1950-09-23]
+  routes:
+    - id: north-korean-3rd-division-1950-pyonggang
+      family: north-korea
+      stations: ["Nakdong-ri", "Sangju", "Pyonggang"]
+      passage: "Appleman, chapter 28, \"Link-up With X Corps\" and \"The Invaders Expelled From South Korea\""
+      basis: reconstruction
+      why: "Appleman has most of the men at the crossing of Nakdong-ri from this division, its survivors at Sangju, and 1,000 to 1,800 of them at Pyonggang at the beginning of October. The way from Sangju north is inferred over the Sobaek mountains, which claim 020.72 gives as a main way out."
+    - id: north-korean-1st-division-1950-inje
+      family: north-korea
+      stations: ["Wonju", "Inje"]
+      passage: "Appleman, chapter 28, \"The Invaders Expelled From South Korea\": through Wonju and Inje"
+      basis: sourced
+      why: "No claim gives its way to Wonju, so the route begins there."
+    - id: north-korean-12th-division-1950-inje
+      family: north-korea
+      stations: ["Gigye", "Andong", "Inje"]
+      passage: "Appleman, chapter 28, \"The Invaders Expelled From South Korea\": from Kigye through Andong to Inje"
+      basis: sourced
+      why: "The three places are Appleman's; the way between Andong and Inje follows the Taebaek mountains by inference."
+  markers:
+    busan-retreat:
+      name: "Busan"
+      what: "the port behind the old perimeter"
+      holder: south-korea
+      basis: sourced
+    daegu-retreat:
+      name: "Daegu"
+      what: "the town the perimeter covered in the north-west; a label with no note, since the page of Gimcheon shows it too"
+      holder: south-korea
+      basis: sourced
+    jiri-mountains-retreat:
+      name: "Jiri mountains"
+      what: "where one of the largest groups cut off takes refuge"
+      note: "About 3,000 soldiers cut off in the south hide here"
+      holder: north-korea
+      basis: sourced
+      why: "No army from the perimeter has come here on 23 September: the zone of the south does not reach it."
+    andong-retreat:
+      name: "Andong"
+      what: "the town two North Korean divisions retreat through"
+      note: "Held by the South Korean 8th Division on 26 September"
+      holder: north-korea
+      basis: sourced
+    wonju-retreat:
+      name: "Wonju"
+      what: "on the way north through the centre"
+      note: "The North Korean 1st Division goes north by this town"
+      holder: north-korea
+      basis: sourced
+    inje-retreat:
+      name: "Inje"
+      what: "where men of the 12th Division arrive, just north of the 38th parallel"
+      note: "3,000 to 3,500 men of several divisions arrive here"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Dabu-dong: "named for the officer who gave himself up south of it; the page of the road to Osan marks it"
+    Sangju: "a station of a route; the page of the road to Osan marks it"
+    Boeun: "named for the two hundred men north of it; the page of the road to Osan marks it"
+    Seongju: "named for the 10th Division; the page of Hill 282 marks it"
+    Gigye: "the first station of the 12th Division's route"
+    Inchon: "named for the landing; section 010 marks it"
+    the Pusan Perimeter: "the zone of the south is its ground, a little grown"
+    the 38th parallel: "the line is drawn on the map itself"
+    Pyonggang: "the last station of the 3rd Division's route"
+
+killings-in-the-retreat:
+  bbox: [126.3, 35.4, 127.9, 37.75]
+  zones: [north-korea-1950, south-korea-1950-09-23]
+  markers:
+    daejeon-retreat:
+      name: "Daejeon"
+      what: "the prison, the Catholic mission and the hills where prisoners are shot"
+      note: "Prisoners shot in groups, late September 1950"
+      holder: north-korea
+      basis: sourced
+    jeonju-retreat:
+      name: "Jeonju"
+      what: "the prison"
+      note: "Prisoners killed in the prison, 26 and 27 September 1950"
+      holder: north-korea
+      basis: sourced
+    jeongeup-retreat:
+      name: "Jeongeup"
+      what: "where members of a Protestant church are burned to death"
+      note: "Church members burned to death, 27 September 1950"
+      holder: north-korea
+      basis: sourced
+    nonsan-retreat:
+      name: "Nonsan"
+      what: "where members of a Protestant church are killed"
+      note: "Church members killed, 27 and 28 September 1950"
+      holder: north-korea
+      basis: sourced
+    seoul-retreat:
+      name: "Seoul"
+      what: "where the families of soldiers and policemen are killed and political prisoners go missing"
+      note: "Families killed and prisoners missing, September 1950"
+      holder: north-korea
+      basis: sourced
+    yangpyeong-retreat:
+      name: "Yangpyeong"
+      what: "the bank of the Han where bodies are found"
+      note: "Bodies of prisoners on the bank of the Han, September 1950"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Uijeongbu: "a direction only: prisoners are thought to have been marched toward it, and no source read says that they came there"
+    Chuncheon: "as Uijeongbu"
+    the Yongdu hills: "a place inside Daejeon"
+    the Han: "the river is drawn on the map itself, and Yangpyeong marks the place on it"
+
+gimcheon:
+  bbox: [127.3, 35.78, 128.7, 36.45]
+  zones: [north-korea-1950, south-korea-1950-09-24]
+  routes:
+    - id: fifth-regimental-combat-team-1950-gimcheon
+      family: usa
+      stations: ["Waegwan", "Hill 140", "Gimcheon"]
+      passage: "Appleman, chapter 28, \"Taejon Regained\""
+      basis: sourced
+      why: "Along the highway. It is stopped before Hill 140, north of the road, through 24 September, and comes into the town from the east the next morning."
+    - id: twenty-first-infantry-1950-gimcheon
+      family: usa
+      stations: ["the highway east of Hill 140", "the ground north of the highway", "Gimcheon"]
+      passage: "Appleman, chapter 28, \"Taejon Regained\": the 21st Infantry swung to the north of the highway and joined in a pincer attack"
+      basis: reconstruction
+      why: "Appleman gives the swing north of the road and the attack from two sides, in the night of 24 to 25 September. How wide the swing was is inferred: it passes north of Hill 140."
+  markers:
+    gimcheon-retreat:
+      name: "Gimcheon"
+      what: "the town, headquarters of the North Korean front"
+      note: "Entered and cleared on 25 September 1950"
+      holder: north-korea
+      basis: sourced
+      rank: 2
+    hill-140:
+      name: "Hill 140"
+      what: "the hill north of the road from which the North Koreans stop the advance"
+      note: "Stops the American advance, 24 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman puts it north of the highway, about three miles east of the town, and the point is measured from that: claim 020.103."
+    waegwan-retreat:
+      name: "Waegwan"
+      what: "the crossing of the Nakdong behind the advance"
+      note: "Its bridge carries vehicles from 22 September 1950"
+      holder: south-korea
+      basis: sourced
+    daegu-retreat:
+      name: "Daegu"
+      what: "where the road starts; a label with no note, since the page of the broken army shows it too"
+      holder: south-korea
+      basis: sourced
+    daejeon-ahead:
+      name: "Daejeon"
+      what: "the next city on the road, and where the retreating North Koreans are going"
+      note: "The next city on the road to Seoul"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Nakdong: "the river is drawn on the map itself, and Waegwan marks the crossing"
+    Seoul: "the far end of the road, beyond the frame"
+    Suwon: "named only as a place on the road to Seoul, far beyond the frame"

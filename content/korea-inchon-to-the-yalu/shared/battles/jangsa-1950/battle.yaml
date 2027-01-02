@@ -1,0 +1,27 @@
+lnglat: [129.376, 36.284]
+name: "Landing at Jangsa"
+date: "15 – 18 September 1950"
+result: "North Korean victory: the battalion is driven back to the beach and taken off by sea"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "South Koreans and American warships"
+    color: south-korea
+    commanders: []
+    forces:
+      - name: "Miryang Guerrilla Battalion"
+        color: south-korea
+        commanders: ["Yi Myeong-heum"]
+        strength: "772*"
+        casualties: "39 dead left behind, 110 wounded and 32 men who stayed, or 139 dead, 92 wounded and many missing*"
+      - name: "American warships"
+        color: usa
+        commanders: []
+  - name: "North Korean 5th Division"
+    color: north-korea
+    commanders: []
+    strength: "A battalion of the 12th Regiment*"

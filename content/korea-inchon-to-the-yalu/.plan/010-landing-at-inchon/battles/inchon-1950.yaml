@@ -1,0 +1,198 @@
+id: inchon-1950
+name: "Landing at Inchon"
+date: "15 – 16 September 1950"
+prelude: >-
+  On 10 September American marine aircraft burn the eastern half of Wolmi-do with napalm and kill people of its village
+  (010.30, 010.31), and on 13 and 14 September American and British cruisers and American destroyers shell the island
+  until its guns are silent (010.33); no infantry fights before the morning of 15 September.
+sources:
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt
+    gives: "Appleman, ch. XXV: the landing on Wolmi-do, the two evening beaches, the garrison by the word of prisoners, the meeting of the two regiments, the beachhead line, the strength and the losses"
+    claims: ["010.26", "010.27", "010.28", "010.29", "010.37", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50", "010.51", "010.52", "010.53", "010.54", "010.55", "010.56", "010.57", "010.58"]
+  - file: .references/gutenberg.org-cache-epub-65008-pg65008.txt.txt
+    gives: "Montross and Canzona, ch. V to VII and the appendices: the moves of companies and battalions hour by hour, the North Korean posts, the tanks at Kansong-ni, the losses by day"
+    claims: ["010.28", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.44", "010.45", "010.46", "010.47", "010.48", "010.49", "010.50", "010.52", "010.54", "010.56", "010.57", "010.58"]
+  - file: .references/archive.org-download-OverTheSeawall-OverTheSeawall-djvu.txt.txt
+    gives: "Simmons: the tanks on Wolmi-do, the first boats at Red Beach, the fight at Kansong-ni"
+    claims: ["010.29", "010.38", "010.45", "010.51", "010.56"]
+  - file: .references/journal.kci.go.kr-imhc-archive-articlePdf-artiId-ART002324863.txt
+    gives: "Kim Dae-seong: the garrison as about 3,000 men, and the regiment sent from Seoul that never reached the city"
+    claims: ["010.26", "010.28", "010.53"]
+  - file: .references/archive.org-download-HistoryOfTheJustFatherlandLiberationWarOfHteKoreanPeople-KoreanWar-djvu.txt.txt
+    gives: "the North's official history: the end on Wolmi-do, the evening landings north and south of the city, the withdrawal early on 16 September, and its claim that the landing was held up for three days"
+    claims: ["010.37", "010.45", "010.49", "010.53", "010.60"]
+ground:
+  field: >-
+    The harbour and city of Inchon. Wolmi-do is a hill of about 105 metres in the harbour, half a mile or so across, tied
+    to the city by a causeway of some 600 to 900 yards that runs north-east, with a second causeway south to the islet of
+    Sowolmi-do (010.29). The North Korean garrison of the island rests on Radio Hill, its one hill, and on the shore that
+    faces the city (010.39, 010.41). Green Beach is on the island's northern arm (010.37). Red Beach is the sea wall of the
+    city north of the causeway (010.45), with Cemetery Hill on its left, behind the wall (010.46), Observatory Hill in the
+    middle of the city and the British consulate on its right flank (010.47). Blue Beach lies nearly three miles
+    south-east of Red Beach (010.49), with a road junction behind it, Hill 117 by the road to Seoul, and Hill 233 and
+    Hill 94 to the south (010.50). Appleman puts the road from Inchon to Seoul one mile inland from Blue Beach, in the
+    passage of 010.49. Kansong-ni and then Ascom City lie on that road (010.56, 010.57). The sea covers the harbour at high water, about
+    seven in the morning and 1919 in the evening, and at low water it is mud (010.34, 010.44): the first phase is drawn
+    at high water, and the second on the rising evening tide.
+    The ground file holds four basins of the port of today, from OpenStreetMap. They are no shore of 1950: the harbour
+    has been filled and dredged since, and Wolmi-do is joined to the city. The large inner basin shows where the water
+    between Wolmi-do, Sowolmi-do and the city lay, and no more. The ground tool found no shape of Wolmi-do, the causeways
+    or the mud flats. They are drawn by reconstruction from the sizes and directions above, and the coast the map draws is
+    that of today too. The hills and the beaches have no sourced coordinates in the claims, so their places are
+    reconstructed from the same directions and distances. The story's sketch of zones, rough-zones.yaml, has outlines of
+    Wolmi-do (wolmi-do-1) and of the ground behind Red Beach (red-beach-evening), marked fair and guess: the battle is
+    drawn to agree with them and with the zones made from them.
+  facing: >-
+    The marines come in from the sea. On Wolmi-do they land on the northern arm and go south and east across the island.
+    At Red Beach they face east into the city, at Blue Beach north-east to the Seoul road and south-east to the hills.
+    On 16 September they face east along the road. The North Koreans face the sea, and on the 16th their tanks come west
+    down the road.
+  front: >-
+    Wolmi-do is half a mile or so across (010.29). In the evening the two beaches lie nearly three miles apart (010.49),
+    with no line between them until the next morning (010.54). The length of the beachhead line on the evening of
+    16 September is unknown: the claims give only its depth, about six miles inland (010.57).
+  water: true
+  basis: reconstruction
+sides:
+  - name: "American and South Korean marines"   # from north to south as they land
+    family: usa
+    units:
+      - { id: bn-1-5th, type: infantry, commander: "Raymond Murray (5th Marines)", strength: "one battalion", claim: "010.45", formation: "1st Marine Division" }
+      - { id: bn-2-5th, type: infantry, commander: "Raymond Murray (5th Marines)", strength: "one battalion", claim: "010.45", formation: "1st Marine Division" }
+      - { id: supply-ships, type: landing ships, strength: "eight ships", claim: "010.48", formation: unknown }
+      - { id: bn-3-5th, type: infantry, commander: "Robert Taplett (3rd Battalion, 5th Marines)", strength: "one battalion", claim: "010.37", formation: "1st Marine Division" }
+      - { id: h-company, type: infantry, commander: "Robert Taplett (3rd Battalion, 5th Marines)", strength: "one company", claim: "010.39", formation: "1st Marine Division" }
+      - { id: i-company, type: infantry, commander: "Robert Taplett (3rd Battalion, 5th Marines)", strength: "one company", claim: "010.39", formation: "1st Marine Division" }
+      - { id: g-company, type: infantry, commander: "Robert Taplett (3rd Battalion, 5th Marines)", strength: "one company", claim: "010.39", formation: "1st Marine Division" }
+      - { id: marine-tanks, type: tanks, strength: "nine Pershing tanks (Appleman), or ten tanks of several types (Montross and Canzona)", claim: "010.38", formation: "1st Marine Division" }
+      - { id: korean-marines, type: infantry, strength: "2,786 (Appleman)", claim: "010.27", formation: "South Korean marines" }
+      - { id: bn-2-1st, type: infantry, commander: "Lewis Puller (1st Marines)", strength: "one battalion", claim: "010.50", formation: "1st Marine Division" }
+      - { id: bn-1-1st, type: infantry, commander: "Lewis Puller (1st Marines)", strength: "one battalion", claim: "010.49", formation: "1st Marine Division" }
+      - { id: bn-3-1st, type: infantry, commander: "Lewis Puller (1st Marines)", strength: "one battalion", claim: "010.50", formation: "1st Marine Division" }
+  - name: "North Korean army"                   # from Wolmi-do inland
+    family: north-korea
+    units:
+      - { id: island-garrison, type: infantry, strength: "about 400 men with the gunners (Appleman)", claim: "010.41", formation: "226th Marine Regiment" }
+      - { id: island-guns, type: coast artillery, strength: unknown, claim: "010.41", formation: "918th Artillery Regiment" }
+      - { id: islet-platoon, type: infantry, strength: "about a platoon", claim: "010.42", formation: unknown }
+      - { id: wall-trenches, type: infantry, strength: unknown, claim: "010.46", formation: unknown }
+      - { id: mortar-company, type: mortars, strength: "one company", claim: "010.46", formation: "226th Marine Regiment" }
+      - { id: observatory-guns, type: machine guns, strength: unknown, claim: "010.47", formation: unknown }
+      - { id: city-garrison, type: infantry, strength: "the rest of a garrison of about 2,000 (Appleman), or of about 3,000 in the city (Kim Dae-seong)", claim: "010.28", formation: "226th Marine Regiment" }
+      - { id: regiment-22, type: infantry, strength: "some units of one regiment", claim: "010.53", formation: "North Korean 18th Division" }
+      - { id: road-tanks, type: tanks, strength: "six T-34 tanks", claim: "010.56", formation: unknown }
+phases:
+  - page: inchon-the-island
+    title: "Inchon: The Island"
+    opens: >-
+      15 September, about half past six in the morning, near high water. The boats of the 3rd Battalion of the 5th Marines
+      are off Green Beach, on the northern arm of Wolmi-do, with G and H Companies in front and I Company in reserve
+      (010.37, 010.39). Three landing ships with the tanks follow (010.38). About 400 North Koreans hold the island in
+      trenches, caves and gun positions round Radio Hill and along the shore that faces the city (010.39, 010.41). About a
+      platoon holds the islet of Sowolmi-do (010.42). The rest of the garrison is in the city, over the causeway (010.28).
+    moves:
+      - { unit: bn-3-5th, does: "lands at Green Beach at 0633, almost unopposed", basis: sourced, claim: "010.37" }
+      - { unit: marine-tanks, does: "land behind the first companies at 0646", basis: sourced, claim: "010.38" }
+      - { unit: g-company, does: "turns right and climbs Radio Hill, where a flag flies at 0655", basis: sourced, claim: "010.39" }
+      - { unit: h-company, does: "crosses the island and closes the end of the causeway to Inchon", basis: sourced, claim: "010.39" }
+      - { unit: i-company, does: "comes up from reserve and seals North Koreans into their holes along the shore that faces the city", basis: sourced, claim: "010.39" }
+      - { unit: island-garrison, does: "gives up in many places, while about a platoon fights on with grenades at the shore", basis: sourced, claim: "010.41" }
+      - { unit: island-guns, does: "stay where they are, their gunners overrun with the garrison", basis: reconstruction, why: "010.41 has men of the artillery regiment among the 400 who held the island, and 010.40 has the whole island taken by about eight. No claim tells of the guns firing that morning; 010.33 has them silent since the 14th." }
+      - { unit: g-company, does: "sends a squad with tanks over the southern causeway, which reaches Sowolmi-do at 1048 and has the islet by 1115", basis: sourced, claim: "010.42" }
+      - { unit: islet-platoon, does: "fights on the islet and loses it", basis: sourced, claim: "010.42" }
+      - { unit: city-garrison, does: "stays in the city and makes no attack on the island", basis: sourced, claim: "010.44" }
+    decides: >-
+      The marines hold Wolmi-do, which commands the harbour, before or at eight in the morning (010.35, 010.40). By 1300 the
+      water is gone, and the battalion is alone in a sea of mud until the evening tide (010.44). By the marines' count 17 of them
+      are wounded and none killed, and 108 North Koreans are killed and 136 taken (010.43).
+  - page: inchon-the-sea-walls
+    title: "Inchon: The Sea Walls"
+    opens: >-
+      15 September, about half past five in the evening, on the rising tide, after a bombardment of three hours (010.45).
+      The boats of the 1st and 2nd Battalions of the 5th Marines are off Red Beach, north of the causeway (010.45). Those
+      of the 1st Marines are off Blue Beach, nearly three miles to the south-east, in smoke and rain (010.49). The 3rd
+      Battalion of the 5th Marines still holds Wolmi-do (010.44), with the tanks that landed there (010.38). North Koreans are in trenches and a bunker behind the wall of Red
+      Beach, a mortar company is on Cemetery Hill (010.46), and men with machine guns are on Observatory Hill (010.47). No
+      North Korean post at Blue Beach has a place in the claims.
+    moves:
+      - { unit: bn-1-5th, does: "reaches the sea wall on the left at 1733 and climbs it with ladders or goes through holes the shells made", basis: sourced, claim: "010.45" }
+      - { unit: wall-trenches, does: "hold up A Company behind the wall, which loses eight men killed and 28 wounded", basis: sourced, claim: "010.46" }
+      - { unit: bn-1-5th, does: "sends a platoon up Cemetery Hill from the south; the flare that the hill is held goes up at 1755", basis: sourced, claim: "010.46" }
+      - { unit: mortar-company, does: "gives up on Cemetery Hill", basis: sourced, claim: "010.46" }
+      - { unit: bn-2-5th, does: "lands on the right", basis: sourced, claim: "010.45" }
+      - { unit: bn-2-5th, does: "takes the right flank at the British consulate at 1845", basis: sourced, claim: "010.47" }
+      - { unit: supply-ships, does: "run in to Red Beach about 1830; some are shot at, fire wildly, and kill one marine and wound 23 of the 2nd Battalion", basis: sourced, claim: "010.48" }
+      - { unit: marine-tanks, does: "cross the causeway from Wolmi-do to the city at dusk", basis: reconstruction, why: "010.38 has them land on the island, and 010.56 has American tanks on the Seoul road the next day. Montross and Canzona, ch. VII, have them cross at dusk on the 15th; no claim holds that." }
+      - { unit: bn-1-5th, does: "has the northern half of Observatory Hill at 2000", basis: sourced, claim: "010.47" }
+      - { unit: bn-3-5th, does: "crosses the causeway from Wolmi-do at 2000 and joins the regiment in the city", basis: reconstruction, why: "010.44 leaves it on the island in the afternoon, and 010.54 has the whole regiment march through the city the next morning. Montross and Canzona, ch. VII, The Attack on D-plus 1, have it cross at 2000 on the 15th; no claim holds that." }
+      - { unit: bn-2-5th, does: "fights its way up the other half of Observatory Hill; by midnight the regiment stands on the whole hill", basis: sourced, claim: "010.47" }
+      - { unit: observatory-guns, does: "are driven off Observatory Hill", basis: sourced, claim: "010.47" }
+      - { unit: bn-2-1st, does: "lands at Blue Beach from about 1730, goes inland in the dark and holds the road junction behind the beach at 2000", basis: sourced, claim: "010.50" }
+      - { unit: bn-2-1st, does: "stands on Hill 117 by about 2200, where it can fire on the road to Seoul; it has lost one man killed and 19 wounded", basis: sourced, claim: "010.50" }
+      - { unit: bn-3-1st, does: "lands at Blue Beach and takes the west end of Hill 233 and Hill 94, south of the beach", basis: sourced, claim: "010.50" }
+      - { unit: bn-1-1st, does: "lands last, behind the other two, after many boats have gone astray", basis: reconstruction, why: "010.49 has the regiment land and many boats go astray, and names no battalion. Montross and Canzona, ch. VI, have this one in reserve; no claim holds that." }
+    decides: >-
+      Both regiments are ashore before midnight, and the 3rd Battalion has come over from Wolmi-do. The 5th Marines hold the two hills of the city over Red Beach, and the 1st
+      Marines can fire on the road by which help would come from Seoul (010.47, 010.50). The ground between the two is still
+      open (010.54).
+  - page: inchon-the-beachhead
+    title: "Inchon: The Beachhead"
+    opens: >-
+      16 September, half past one in the morning. The marines hold all they were to take on the first day (010.51). The 5th
+      Marines are on Cemetery Hill and Observatory Hill (010.46, 010.47). Their 3rd Battalion and the tanks from Wolmi-do
+      came over the causeway the evening before and are in the city, by reconstruction: no claim gives their place. The 1st Marines are on Hill 117 and on the hills
+      south of Blue Beach (010.50). The North Korean defenders are leaving the city in the night (010.53). The units of the
+      22nd Regiment have no place on the map: by Appleman some of them had come into the city and went back to Seoul after the
+      evening landing, and by Kim Dae-seong the regiment never reached it (010.53).
+    moves:
+      - { unit: city-garrison, does: "leaves Inchon in the night", basis: sourced, claim: "010.53" }
+      - { unit: regiment-22, does: "goes back towards Seoul after the evening landing, by Appleman's account", basis: sourced, claim: "010.53" }
+      - { unit: bn-2-5th, does: "marches through the quiet city in the morning and meets the 1st Marines on the road by Hill 117", basis: sourced, claim: "010.54" }
+      - { unit: bn-1-5th, does: "follows through the city", basis: reconstruction, why: "010.54 has the whole regiment march through the city, and 2nd Battalion men make the contact in its quote. Montross and Canzona, ch. VII, put this battalion behind the 2nd." }
+      - { unit: bn-3-5th, does: "follows the 2nd and the 1st Battalions through the city, and in the afternoon goes north from behind the 2nd to the hills north of the road", basis: reconstruction, why: "010.54 has the whole regiment march through the city, and 010.57 has it north of the road by evening. Montross and Canzona, ch. VII, put this battalion last in the column and send it north at 1330; no claim holds that." }
+      - { unit: korean-marines, does: "search the city from 16 September; hardly anyone in it, friend or foe, is safe, Appleman writes", basis: sourced, claim: "010.55" }
+      - { unit: road-tanks, does: "come down the Seoul road towards the city in the morning and are struck by marine aircraft at Kansong-ni; one pilot is killed", basis: sourced, claim: "010.56" }
+      - { unit: marine-tanks, does: "go forward on the road and destroy three T-34 tanks that can still fight, in the afternoon by two accounts and later in the morning by Appleman", basis: sourced, claim: "010.56" }
+      - { unit: bn-2-5th, does: "stands by evening north of the road, just short of Ascom City", basis: sourced, claim: "010.57" }
+      - { unit: bn-2-1st, does: "goes forward along the road and stands on the beachhead line by evening", basis: sourced, claim: "010.57" }
+      - { unit: bn-1-1st, does: "comes up south of the 2nd Battalion and stands on the beachhead line", basis: reconstruction, why: "010.57 has the 1st Marines on the road and south of it, and names no battalion. Montross and Canzona, ch. VII, put this one south of the 2nd." }
+      - { unit: bn-3-1st, does: "goes into reserve behind the line", basis: reconstruction, why: "It held the hills south of Blue Beach (010.50), and 010.57 has the regiment on the line by evening. Montross and Canzona, ch. VII, have this battalion form a reserve behind it." }
+    decides: >-
+      The two regiments join in the morning and a closed line runs round Inchon (010.54). By evening they stand about six
+      miles inland (010.57). The port is the marines'.
+card:
+  site: "Inchon"
+  sides:
+    - name: "American and South Korean marines"
+      family: usa
+      commanders: ["Edward Almond"]
+      strength: "Nearly 70,000 in the whole X Corps (Appleman); or 75,000 with the support units (Kim Dae-seong)"
+      strength_claims: ["010.26"]
+      forces:
+        - name: "American 1st Marine Division"
+          family: usa
+          commanders: ["Oliver Smith", "Raymond Murray", "Lewis Puller"]
+          strength: "25,040, with the South Korean marines and 2,760 American soldiers (Appleman)"
+          strength_claims: ["010.27"]
+          casualties: "20 killed, one dead of wounds, one missing and 174 wounded on 15 September; four killed and 21 wounded, or two killed, one dead of wounds, one missing and 22 wounded, on the 16th (Montross and Canzona)"
+          casualties_claims: ["010.52", "010.58"]
+          casualties_cover: ["1st Marine Division"]
+        - name: "South Korean marines"
+          family: south-korea
+          commanders: []
+          strength: "2,786 (Appleman)"
+          strength_claims: ["010.27"]
+          casualties_missing:
+            South Korean marines: "No claim gives a loss of theirs. Montross and Canzona count the losses of the 1st Marine Division by day and do not say whether the attached South Korean marines are in the count."
+    - name: "North Korean army"
+      family: north-korea
+      commanders: []
+      strength: "About 2,000, by the word of prisoners (Appleman), or about 3,000 in the city and two more companies on Wolmi-do (Kim Dae-seong); and six tanks on the 16th"
+      strength_claims: ["010.28", "010.56"]
+      casualties: "1,350 and 300 prisoners in the two days, by the count of the American division (Montross and Canzona)"
+      casualties_claims: ["010.58"]
+      casualties_missing:
+        226th Marine Regiment: "The American count is one figure for all North Koreans in the two days and gives no regiment apart. On Wolmi-do and Sowolmi-do alone 108 men were killed and 136 taken, of this regiment and the gunners together."
+        918th Artillery Regiment: "The American count gives no regiment apart, and the count for Wolmi-do holds its gunners with the infantry."
+        North Korean 18th Division: "Kim Dae-seong says that its 22nd Regiment lost heavily to bombing on the road and gives no count; the American count gives no division apart."
+  outcome: "American victory: Inchon is taken, with a beachhead about six miles deep"

@@ -1,0 +1,290 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+# Each page shows the front of its opening day, as the map design rules. What moved later is in the routes and the text.
+# The coordinates given under `what` are approximate.
+across-the-han-to-namsan:
+  bbox: [126.94, 37.5, 127.13, 37.61]
+  zones: [north-korea-1950, south-korea-1950-09-25]
+  routes:
+    - id: 32nd-infantry-1950-namsan
+      family: usa
+      stations: [the Sinsa-ri ferry, Namsan]
+      passage: "Appleman, chapter XXVI, The 32d Infantry Enters Seoul, 25 September"
+      basis: reconstruction
+      why: "Appleman gives both ends: the 2nd Battalion crosses at the ferry from 06:30, scales the cliffs of the north bank and has the summit by 15:00 (030.1, 030.2, 030.6). Its path up the ridge is inferred."
+    - id: 32nd-infantry-1950-hill-120
+      family: usa
+      stations: [the Sinsa-ri ferry, Hill 120]
+      passage: "Appleman, chapter XXVI, The 32d Infantry Enters Seoul, 25 September"
+      basis: reconstruction
+      why: "Appleman has the 1st and then the 3rd Battalion cross behind the 2nd and go east along the river bank to Hill 120 (030.8). The line follows the north bank."
+    - id: 17th-regiment-1950-hill-348
+      family: south-korea
+      stations: [the Sinsa-ri ferry, Hill 348]
+      passage: "Appleman, chapter XXVI, The 32d Infantry Enters Seoul, 25 and 26 September"
+      basis: reconstruction
+      why: "Appleman has the South Korean 17th Regiment cross behind the 3rd Battalion, go to the far right of the line and attack through the night from 21:50 towards Hill 348, which it has by mid-afternoon on the 26th (030.5, 030.14). The way between is inferred."
+  markers:
+    sinsa-ri-ferry:
+      name: the Sinsa-ri ferry
+      what: "the crossing place on the Han, on the south bank where the boats load; about 37.525 N 127.018 E"
+      note: "The 32nd Infantry crosses, 06:30 on 25 September 1950"
+      holder: south-korea
+      basis: reconstruction
+      why: "Appleman puts the ferry three miles east of the main bridges, with Namsan on the bank opposite (030.2). The point is inferred from that. The south bank was held before the crossing."
+    namsan:
+      name: Namsan
+      what: "the hill over the streets, at its higher western top; about 37.551 N 126.988 E. It waits under the card's swords, so the text links it"
+      note: "Taken by 15:00 on 25 September 1950"
+      holder: contested
+      basis: sourced
+      why: "030.6, 030.7. The hill changes hands on the page's opening day."
+    hill-120:
+      name: Hill 120
+      what: "the hill at the south-east edge of Seoul, two miles east of Namsan; about 37.549 N 127.024 E"
+      note: "Occupied in the afternoon of 25 September 1950"
+      holder: contested
+      basis: reconstruction
+      why: "Appleman gives the distance and the side of the city, and no other mark (030.8). The point is measured from Namsan. The hill changes hands on the page's opening day."
+    hill-348:
+      name: Hill 348
+      what: "the high hill over the road that runs east out of Seoul; about 37.574 N 127.094 E"
+      note: "Taken by mid-afternoon on 26 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman puts it four miles from Hill 120, and four or five miles east of the city, over the highway and the railway (030.14). The point is the high ground of that height there. On the 25th it is North Korean."
+  unmarked:
+    Seoul: "the city of the base map, whose streets fill the frame"
+    Hill 292: "beside Hill 348, whose marker stands for both"
+    the Han: "the river of the base map, across the south of the frame"
+    the attack on Namsan: "no source read says from which side the North Koreans came up before dawn on the 26th, so no route shows it"
+
+the-barricades-of-seoul:
+  bbox: [126.92, 37.53, 127.045, 37.62]
+  zones: [north-korea-1950, south-korea-1950-09-25]
+  routes:
+    - id: 18th-division-1950-uijeongbu
+      family: north-korea
+      stations: [Seoul, Uijeongbu]
+      passage: "Appleman, chapter XXVI, Battle of the Barricades, 25 September; Yi Sang-ho, The recapture of Seoul, Encyclopedia of Korean Culture, 25 September"
+      basis: reconstruction
+      why: "Both have the North Korean 18th Division leave by the road to Uijeongbu on the evening of 25 September (030.19). Neither says from which part of the city. The line starts in the north-east of Seoul, follows the road and leaves the frame."
+  markers:
+    mapo-boulevard:
+      name: Mapo Boulevard
+      what: "the main street that comes in from the south-west, with the streetcar line; about 37.545 N 126.951 E"
+      note: "The way of the 1st Marines into Seoul, 25 September 1950"
+      holder: contested
+      basis: reconstruction
+      why: "The claims give the street and its barricades (030.16, 030.21). The point is a place on it west of the railway station. Both sides stand in the street on this day."
+    seoul-station:
+      name: railway station
+      what: "the main railway station; about 37.555 N 126.971 E"
+      note: "Still North Korean on the evening of 25 September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.7 puts it a mile west of the top of Namsan. By 030.31 it falls later."
+    gwanghwamun:
+      name: Gwanghwamun
+      what: "the great crossing in the heart of the city; about 37.571 N 126.977 E"
+      note: "A barricade closes the crossing, September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.21 has the barricades at the crossings, and 030.38 has one here."
+    government-house:
+      name: Government House
+      what: "the seat of government at the north edge of the city; about 37.578 N 126.977 E"
+      note: "The goal of the 5th Marines, 25 September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.7 puts it two miles from the top of Namsan, and 030.16 has the 5th Marines pointed at it."
+      rank: 2
+    sodaemun-prison:
+      name: Sodaemun Prison
+      what: "the prison at the north-west corner of the city, on the road to Kaesong; about 37.574 N 126.956 E"
+      note: "On the road from Kaesong into Seoul"
+      holder: north-korea
+      basis: sourced
+      why: "030.34 puts it at the north-west corner of Seoul, opposite the road from Kaesong."
+    uijeongbu-road:
+      name: Uijeongbu road
+      what: "the road out of the city to the north-east; about 37.604 N 127.022 E"
+      note: "The 18th Division leaves, evening of 25 September 1950"
+      holder: north-korea
+      basis: reconstruction
+      why: "The road is given and no point on it (030.19). The marker stands where it leaves the city."
+  unmarked:
+    Seoul: "the city of the base map, whose streets fill the frame"
+    Namsan: "the page before marks it, and here it lies inside the southern zone"
+    Hill 296: "section 020 marks it. Here it is where the 5th Marines stand, and the phase pages show it"
+    Kaesong: "far north-west of the frame, the end of a road"
+    Cheorwon: "far north of the frame, where the 18th Division is bound"
+
+leave-to-go-north:
+  bbox: [126.35, 37.4, 127.55, 38.15]
+  zones: [north-korea-1950, south-korea-1950-09-27]
+  routes:
+    - id: macarthur-1950-seoul
+      family: usa
+      stations: [Gimpo, Seoul]
+      passage: "Appleman, chapter XXVI, Rhee in Seoul, 29 September"
+      basis: reconstruction
+      why: "Appleman has MacArthur land at Gimpo at 10:00 on the 29th and drive into Seoul over the pontoon bridge on the Han, to Government House (030.58). The road is inferred."
+  markers:
+    seoul-returned:
+      name: Seoul
+      what: "the city, at Government House, where MacArthur hands it back; about 37.578 N 126.977 E"
+      note: "Handed back to President Rhee, noon on 29 September 1950"
+      holder: contested
+      basis: sourced
+      why: "030.58. On 27 September, when the page opens, the two sides still fight in the city and Government House changes hands (030.38, 030.40)."
+    gimpo-airfield-september-29:
+      name: Gimpo airfield
+      what: "the airfield where MacArthur lands and from which he leaves; about 37.558 N 126.791 E"
+      note: "MacArthur lands from Tokyo, 10:00 on 29 September 1950"
+      holder: south-korea
+      basis: sourced
+      why: "030.58, 030.60"
+    parallel-38:
+      name: 38th parallel
+      what: "a point on the line of latitude 38 N, north of Seoul; about 38.0 N 127.0 E. The parallel itself is drawn as a straight line across the frame: the line that divided the two states, and not the border of today"
+      note: "The line that divided the two states"
+      holder: north-korea
+      basis: sourced
+      why: "030.54, 030.66. The line is given, and the place of the marker on it is free. On 27 September the land on both sides of it here is North Korean."
+  unmarked:
+    Government House: "the marker of Seoul stands on it"
+    the 38th parallel: "marked as parallel-38, and drawn as a line"
+    Korea: "the whole country, which the base map names"
+    Washington: "outside the map"
+    Tokyo: "outside the map"
+    Manchuria: "far north of the frame, named in the conditions of the directive"
+
+back-to-daejeon:
+  bbox: [126.5, 34.9, 128.3, 36.5]
+  zones: [north-korea-1950, south-korea-1950-09-27]
+  routes:
+    - id: 24th-division-1950-daejeon
+      family: usa
+      stations: [Okcheon, Daejeon]
+      passage: "Appleman, chapter XXVIII, Taejon Regained, 27 and 28 September"
+      basis: reconstruction
+      why: "Appleman has the 19th Infantry at Okcheon at 02:00 on the 27th, held before the heights west of the town, and in Daejeon on the afternoon of the 28th (030.68, 030.69, 030.72). The line follows the main road between the two."
+    - id: task-force-matthews-1950-gunsan
+      family: usa
+      stations: [Jinju, Hadong, Namwon, Jeongeup, Iri, Gunsan]
+      passage: "Appleman, chapter XXVIII, The 25th Division Crosses Southwest Korea, 27 to 30 September"
+      basis: reconstruction
+      why: "Appleman gives each place (030.78, 030.79, 030.80, 030.81). The line goes round the south and west of the Jiri mountains. The task force led to Namwon, and its comrades of the 24th Infantry went ahead by Jeongeup to Iri, where it joined them. A battalion of the 24th Infantry took Gunsan, and the way there from Iri is inferred."
+    - id: task-force-dolvin-1950-geum
+      family: usa
+      stations: [Jinju, Hamyang, Namwon, Jeonju, Iri, the Geum]
+      passage: "Appleman, chapter XXVIII, The 25th Division Crosses Southwest Korea, 26 to 30 September"
+      basis: reconstruction
+      why: "Appleman gives each place, and the river as the end (030.78, 030.81). The line goes round the east and north of the Jiri mountains. It sets out on 26 September, a day before the page opens. The point on the river is inferred: it lies north of Iri, and not at the mouth."
+  markers:
+    daejeon-retaken:
+      name: Daejeon
+      what: "the city where the retreating men gather; about 36.33 N 127.43 E"
+      note: "Entered by the 24th Division, 28 September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.70, 030.72. On the 27th it is North Korean."
+      rank: 2
+    okcheon:
+      name: Okcheon
+      what: "the town ten miles east of Daejeon, below the heights the North Koreans hold; about 36.30 N 127.57 E. It can wait under the card's swords, so the text links it"
+      note: "The 19th Infantry is stopped here, 27 September 1950"
+      holder: contested
+      basis: sourced
+      why: "030.68, 030.69. The Americans reach it at 02:00 on the 27th, and the North Koreans hold the heights just west of it."
+    jinju-september:
+      name: Jinju
+      what: "the town from which the two columns set out; about 35.19 N 128.08 E"
+      note: "Two columns set out from here, 26 and 27 September 1950"
+      holder: south-korea
+      basis: sourced
+      why: "030.77, 030.78"
+    hadong:
+      name: Hadong
+      what: "the first town on the western road; about 35.07 N 127.75 E"
+      note: "Reached at 17:30 on 27 September 1950"
+      holder: contested
+      basis: sourced
+      why: "030.78. It changes hands on the page's opening day."
+    namwon:
+      name: Namwon
+      what: "the town where the prisoners break out and the two columns meet; about 35.41 N 127.39 E"
+      note: "86 American prisoners are freed, 28 September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.79. On the 27th it is North Korean."
+    gunsan:
+      name: Gunsan
+      what: "the port at the mouth of the Geum; about 35.98 N 126.71 E"
+      note: "Taken without a fight, 13:00 on 30 September 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.80. On the 27th it is North Korean."
+  unmarked:
+    Gimcheon: "at the east edge of the frame, taken before the page opens; section 020 marks it"
+    the Geum: "the river of the base map. Gunsan stands at its mouth and its marker serves for both"
+    Hamyang: "a station of a route, which the text passes through"
+    Jeongeup: "a station of a route, which the text passes through"
+    Jeonju: "a station of a route, which the text passes through"
+    Iri: "a station of two routes, which the text passes through"
+    the Jiri mountains: "between the two routes; section 020 marks them"
+    Jinan: "where Dean was captured in August, before the days of the page"
+    Waegwan: "named only to say where the retreating men came from"
+
+over-the-parallel:
+  bbox: [128.0, 36.25, 129.8, 38.35]
+  zones: [north-korea-1950, south-korea-1950-09-30]
+  routes:
+    - id: 3rd-division-1950-yangyang
+      family: south-korea
+      stations: [Yeongdeok, Samcheok, Gangneung, Yangyang]
+      passage: "Appleman, chapter XXVIII, The ROK Army Arrives at the 38th Parallel, 25 to 30 September, and chapter XXIX, The ROK I Corps Captures Wonsan and Hungnam, 29 September to 2 October"
+      basis: reconstruction
+      why: "Appleman gives each place and the coast road that joins them (030.84, 030.85, 030.86, 030.91). The line follows the coast. It starts on 25 September, before the page opens."
+  markers:
+    yeongdeok-september:
+      name: Yeongdeok
+      what: "the coast town where the march starts; about 36.42 N 129.37 E"
+      note: "Taken on 25 September 1950"
+      holder: south-korea
+      basis: sourced
+      why: "030.84"
+    samcheok:
+      name: Samcheok
+      what: "the coast town where the order is dropped from a plane; about 37.44 N 129.17 E"
+      note: "Secured on the morning of 29 September 1950"
+      holder: south-korea
+      basis: sourced
+      why: "030.86, 030.87"
+    gangneung:
+      name: Gangneung
+      what: "the coast town where the order to cross arrives; about 37.75 N 128.90 E"
+      note: "The order to cross arrives, 29 September 1950"
+      holder: south-korea
+      basis: sourced
+      why: "030.86, 030.87"
+    crossing-of-the-parallel:
+      name: 38th parallel
+      what: "the place where the coast road crosses the line; about 38.0 N 128.73 E. The parallel itself is drawn as a straight line across the frame: the line that divided the two states, and not the border of today"
+      note: "Patrols cross 30 September 1950, two companies the next day"
+      holder: contested
+      basis: reconstruction
+      why: "Appleman has the patrols and the companies cross on the coast, and names no spot (030.89). The point is where the coast road meets latitude 38 N. South Korean patrols go over it on the page's opening day, and North Koreans stand north of it."
+    yangyang:
+      name: Yangyang
+      what: "the town eight miles north of the parallel; about 38.08 N 128.62 E"
+      note: "Command post of the 3rd Division, 2 October 1950"
+      holder: north-korea
+      basis: sourced
+      why: "030.91. On 30 September it is North Korean."
+      rank: 2
+  unmarked:
+    the 38th parallel: "marked as crossing-of-the-parallel, and drawn as a line"
+    Korea: "the whole country, which the base map names"
+    Wonsan: "far north of the frame, the goal of the division"
+    Seoul: "west of the frame, named only for the ceremony of the 29th"

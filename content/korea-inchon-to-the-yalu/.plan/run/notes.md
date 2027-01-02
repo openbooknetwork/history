@@ -1,0 +1,21 @@
+- outline: the review of the sources missed a wrong credit in `brief.md`: the losses at Jangsa were given to the Maeil Shinmun, whose text has none. `run/brief-sources.md` and perhaps the collection's notes still have it.
+- outline: `find-references` always waits for the article review, so the research coordinator is started twice.
+- outline: `find_references.md` asks for the same least number of scholarly sources in each section and gives no number, and no check counts them.
+- outline: a source taken off `references.urls` keeps its file in `.references/`.
+- cloud: the one build that `/build-story` asks for before the first run fails until `map-design` has written the map's fields into `story.yaml`: `Cannot convert undefined or null to object`.
+- cloud: the container's git identity is an AI's, so the first save, 88d977c7a, names one as its author, against `AGENTS.md`. The clone's own `user.name` and `user.email` are set to those of the earlier commits since. The squash at the merge drops that commit. `story.tools.save` could refuse such an identity.
+- pre-plan: `write_page_list.md` does not say that a lead page stops where its first phase page opens, which `agents/text.md` says: the list of 040 told the end of Kumchon on the lead page.
+- plan: the launcher outlives the two hours a background command of a cloud session may run. It was stopped at 21:33 UTC with `research-reviewer-010` and `research-reviewer-050` at work, whose work and cost records are lost, and was run again with `--session`. `agents/cloud.md` names the limit for the dev server alone.
+- plan: a fact checker finds a loss that no claim holds, and no task asks the researcher for it: the overseer added eleven claims through declined failures, and five later failures came from those additions.
+- plan: `story.validators.passages` reports good quotes as "Not placed" where a word is split by a hyphen at a line's end, and shows the wrong passage for some others.
+- plan: the names, the map design and its check are started while the claims they rest on are still in review, so each was done several times.
+- plan: a dropped claim stays in `research/` with no mark.
+- plan: an agent's result file is empty where the agent was cut off, so a sum of the costs has to pass over it.
+- build: the launcher reached the 2-hour limit of a background command at about 00:08 UTC on 2027-01-02, between two agents; none was cut off. Resumed with --session.
+- build: a marker's note is copied from the plan, so no reviewer of the build may correct it, and the plan check does not hold a note to the standing of its claim: two notes that settle a disputed claim passed every review.
+- build: the fingerprint tool prints `no change` for an edit of a battle's card, so a reviewer cannot name such a fix, and it types some changes of wording as `story-fact`.
+- build: the hover captures of `audit_pack` show no hover label, as several battle auditors report.
+- build: `units_check` passes a marker that covers a block on a phone.
+- build: a check asks for a block for a unit that the plan gives no place on the map, the North Korean 22nd Regiment at Inchon.
+- build: a section writer was started while the reviewer of its section still edited the same pages.
+- build: `write_texts.md` has the writer place every image of a page, those on the battle's card too, so images stood twice.

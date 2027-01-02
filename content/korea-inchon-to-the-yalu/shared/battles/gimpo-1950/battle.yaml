@@ -1,0 +1,31 @@
+lnglat: [126.795, 37.556]
+name: "Gimpo airfield"
+date: "17 – 18 September 1950"
+result: "American victory: the airfield is taken"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [gimpo-destroyed-t34]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American and South Korean marines"
+    color: usa
+    commanders: []
+    forces:
+      - name: "American 5th Marines"
+        color: usa
+        commanders: ["Raymond Murray"]
+        casualties: "In part, 4 killed and 19 wounded in the 2nd Battalion; in Ascom City three wounded of G Company, one killed and two wounded by the command post, and one killed and one wounded north of the railroad; one killed and one wounded of the engineers*"
+      - name: "American 1st Marines"
+        color: usa
+        commanders: ["Lewis Puller"]
+      - name: "South Korean marines"
+        color: south-korea
+        commanders: []
+  - name: "North Korean army"
+    color: north-korea
+    commanders: ["Wan Yong"]
+    strength: "Six tanks and about 250 men near Ascom City, and 400 to 500 men at Gimpo*"
+    casualties: "Six tanks and about 200 men near Ascom City; 18 dead in one fight in Ascom City, and 100 dead and ten prisoners on the way to Gimpo and there; of the 400 men of the 877th Air Force Unit, only five still in combat by 18 September, or 395 killed*"

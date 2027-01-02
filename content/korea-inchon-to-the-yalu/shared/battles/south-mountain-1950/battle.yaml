@@ -1,0 +1,21 @@
+lnglat: [126.9882, 37.5512]
+name: "Namsan"
+date: "25 to 26 September 1950"
+result: "American victory: the hill is taken and held"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [namsan-seoul-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "American 32nd Infantry"
+    color: usa
+    commanders: ["Charles Beauchamp", "Charles Mount"]
+    strength: "4,912 in the whole regiment, 1,802 of them South Koreans*"
+    casualties: "38 killed, 125 wounded and 12 missing in the whole regiment, as reported on 26 and 27 September*"
+  - name: "North Koreans"
+    color: north-korea
+    commanders: []
+    strength: "About 1,000 in the attack of 26 September*"
+    casualties: "394 killed and 174 captured on 26 September, by the American count*"

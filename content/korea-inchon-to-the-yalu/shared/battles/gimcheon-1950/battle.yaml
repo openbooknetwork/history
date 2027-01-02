@@ -1,0 +1,19 @@
+lnglat: [128.15, 36.135]
+name: "Battle of Gimcheon"
+date: "24 – 25 September 1950"
+result: "American victory: the town is taken on 25 September"
+source: https://en.wikipedia.org/wiki/UN_Forces_September_1950_counteroffensive
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [gimcheon-from-the-air-1950]
+sides:
+  - name: "American 24th Division"
+    color: usa
+    commanders: ["John Church"]
+    casualties: "About 100 killed or wounded in the 5th Regimental Combat Team and the units with it; 6 tanks in the whole division*"
+  - name: "North Korean army"
+    color: north-korea
+    commanders: []
+    casualties: "8 tanks; the 849th Anti-tank Regiment practically destroyed. No count of men is known*"

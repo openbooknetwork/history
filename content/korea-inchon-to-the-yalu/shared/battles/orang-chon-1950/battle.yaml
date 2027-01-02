@@ -1,0 +1,24 @@
+lnglat: [129.68, 41.36]
+name: "Battle of the Orang River"
+date: "12 – 20 November 1950"
+result: "The South Koreans are thrown back, hold, and cross the river again"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images:
+  - cruiser-rochester-korea
+sides:
+  - name: "South Korea and the United States"
+    color: south-korea
+    forces:
+      - name: "South Korea"
+        color: south-korea
+      - name: "United States"
+        color: usa
+  - name: "North Korea"
+    color: north-korea
+    strength: "About 6,000 men with eight tanks*"
+    casualties: "1,753 killed and 105 taken prisoner, in a report on 14 to 17 November*"

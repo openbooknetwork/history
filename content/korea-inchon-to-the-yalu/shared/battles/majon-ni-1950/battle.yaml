@@ -1,0 +1,27 @@
+lnglat: [127.14, 39.11]
+name: "Battle of Majon-ni"
+date: "28 October – 12 November 1950"
+result: "The marines hold the road junction"
+source: https://www.gutenberg.org/cache/epub/65009/pg65009.txt
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images:
+  - majon-ni-marines-1950
+sides:
+  - name: "American and South Korean marines"
+    color: usa
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Thomas Ridge"]
+        casualties: "In the battalion at Majon-ni 16 killed, 4 dead of wounds and 45 wounded; in the convoy of 2 November 9 killed and 15 wounded; in E Company on the road, on 7 November, 8 killed; in the convoy of 4 November 8 wounded, 16 injured and 5 vehicles destroyed; in the column of 12 November 2 killed and 4 wounded*"
+      - name: "South Korea"
+        color: south-korea
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Pak Sun-chol"]
+    strength: "Reported as 11,000, a doubtful number*"
+    casualties: "An estimated 525 killed, and 1,395 taken prisoner*"

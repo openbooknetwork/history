@@ -1,0 +1,24 @@
+number: '030'
+id: seoul-and-the-parallel
+years: September – October 1950
+first: '1950-09-25'
+last: '1950-09-30'
+pages: 8
+battles:
+- id: south-mountain-1950
+  name: Namsan
+  phases: false
+  when: '1950-09-25'
+- id: seoul-recaptured-1950
+  name: Street fighting in Seoul
+  phases: true
+  phase_pages: 3
+  when: '1950-09-25'
+  phase_days:
+  - '1950-09-25'
+  - '1950-09-26'
+  - '1950-09-27'
+- id: daejeon-retaken-1950
+  name: Daejeon retaken
+  phases: false
+  when: '1950-09-27'

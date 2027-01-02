@@ -1,0 +1,100 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it.
+- id: wonsan-1950
+  page: wonsan-taken
+  phases: false
+  name: Battle of Wonsan
+  date: "10 and 11 October 1950"
+  site: Wonsan
+  sides:
+    - name: South Korean I Corps
+      family: south-korea
+      commanders: ["Kim Paik-il", "Song Yo-chan"]
+      casualties_missing:
+        South Korean 3rd Division: "No file read gives its losses at Wonsan: Appleman, the Encyclopedia of Korean Culture and Montross and Canzona give none."
+        South Korean Capital Division: "No file read gives its losses at Wonsan, by the same three works."
+    - name: North Korean army
+      family: north-korea
+      commanders: []
+      strength: "At least 20,000 men with 12 tanks, re-formed round the city (Encyclopedia of Korean Culture)"
+      strength_claims: ["040.9"]
+      casualties_missing:
+        24th Mechanized Artillery Brigade: "No file read gives its losses. The arms that the Capital Division took on 9 October, in Appleman, are of the road south of the city, and count no men."
+        945th Regiment: "No file read gives the losses of these naval troops."
+        other units under the naval headquarters: "Appleman does not name them, and no file read gives their losses."
+  outcome: South Korean victory
+- id: kumchon-pocket-1950
+  page: kumchon-pocket
+  phases: true
+- id: pyongyang-1950
+  page: pyongyang-taken
+  phases: false
+  name: Capture of Pyongyang
+  date: "18 to 20 October 1950"
+  site: Pyongyang
+  sides:
+    - name: Americans and South Koreans
+      family: usa
+      commanders: []
+      forces:
+        - name: American 1st Cavalry Division
+          family: usa
+          commanders: ["Hobart Gay", "Marcel Crombez"]
+          casualties_missing:
+            American 1st Cavalry Division: "No file read gives its losses at Hukkyo-ri or in the city. The ten killed and thirty wounded of 15 October, in Appleman, are one battalion's at Namchonjom."
+        - name: South Korean army
+          family: south-korea
+          commanders: ["Paik Sun-yup"]
+          casualties_missing:
+            South Korean 1st Division: "No file read gives its losses on the way into the city."
+            8th Regiment of the South Korean 7th Division: "No file read gives its losses."
+    - name: North Korean army
+      family: north-korea
+      commanders: []
+      strength: "Fewer than 8,000 men of two divisions, by the Eighth Army's estimate (Appleman)"
+      strength_claims: ["040.89"]
+      casualties: "Nearly 300 killed near Kojo-dong on 19 October, by an estimate (Appleman)"
+      casualties_claims: ["040.93"]
+      casualties_missing:
+        North Korean 17th Division: "The estimate holds the men killed by American tanks in one fight near Kojo-dong, and does not say of which division they were. No file read gives the division's losses."
+        North Korean 32nd Division: "The same: the estimate is of one fight, and no file read gives the division's losses."
+  outcome: American and South Korean victory
+- id: yongyu-1950
+  page: yongyu-apple-orchard
+  phases: false
+  name: Battle of Yongyu
+  date: "21 and 22 October 1950"
+  site: Yongyu
+  sides:
+    - name: Americans, British and Australians
+      family: usa
+      commanders: []
+      forces:
+        - name: American 187th Airborne Regiment
+          family: usa
+          commanders: ["Frank Bowen"]
+          casualties: "65 battle casualties of the whole regiment, 20 to 23 October (Appleman), or 48 killed and 80 wounded (Pittman)"
+          casualties_claims: ["040.113"]
+          casualties_missing:
+            3rd Battalion, 187th Airborne Regiment: "Both figures hold the whole regiment in the whole operation, with the fights at Sukchon and Sunchon. The ninety men of I Company missing on 21 October are those of one company on one day, and no file read says how many came back."
+        - name: British battalions of the 27th Brigade
+          family: britain
+          commanders: ["Basil Coad"]
+          casualties_missing:
+            Argyll battalion: "Wikipedia alone gives a figure, in a claim ruled to be dropped. Appleman and Kelly give none."
+            Middlesex battalion: "No file read gives a loss. Appleman has it join the airborne troops after the fight."
+        - name: 3rd Battalion, Royal Australian Regiment
+          family: australia
+          commanders: ["Charles Green"]
+          casualties: "7 wounded (Appleman, Kelly)"
+          casualties_claims: ["040.139"]
+          casualties_cover: ["3rd Battalion, Royal Australian Regiment"]
+    - name: North Korean 239th Regiment
+      family: north-korea
+      commanders: []
+      strength: "About 2,500 men (Appleman, Pittman)"
+      strength_claims: ["040.124"]
+      casualties: "805 killed and 681 captured by the American battalion's own count (Appleman, Pittman); about 270 killed and more than 200 captured by the Australians (Appleman), or 150 killed and 239 captured (Kelly)"
+      casualties_claims: ["040.140", "040.138"]
+      casualties_missing:
+        North Korean 239th Regiment: "The figures are two counts by two of its enemies, each of its own fight, and no file read gives one total. Appleman has the regiment practically destroyed."
+  outcome: "American, British and Australian victory"

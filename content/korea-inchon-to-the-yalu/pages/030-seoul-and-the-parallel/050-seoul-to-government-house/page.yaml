@@ -1,0 +1,54 @@
+# Written by content/korea-inchon-to-the-yalu/.plans/seoul-recaptured-1950.mjs. Change it there and run it again.
+title: "Seoul: To Government House"
+date: "27 – 28 September 1950"
+when: { from: 1950-09-27, to: 1950-09-28 }
+zones: []
+routes: []
+map_sources:
+  - text: "Roads: © OpenStreetMap contributors, ODbL"
+    url: https://www.openstreetmap.org/copyright
+sources:
+  - "Roy E. Appleman, South to the Naktong, North to the Yalu (Washington, 1961), chapter XXVI."
+  - "Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, volume 2, The Inchon-Seoul Operation, chapters XIII and XIV, and the tables of losses."
+  - "Yi Sang-ho, \"The recapture of Seoul\", Encyclopedia of Korean Culture, in Korean."
+  - "The official North Korean history of the war, 1981."
+bbox: [126.9385, 37.554, 127.0325, 37.6155]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[126.941, 37.5362], [126.9454, 37.5393], [126.9491, 37.5419], [126.951, 37.544], [126.9535, 37.547], [126.9553, 37.5509], [126.9574, 37.5546], [126.9597, 37.5576], [126.963, 37.5605], [126.9655, 37.5641], [126.9679, 37.5671], [126.9701, 37.5691], [126.9721, 37.57], [126.9772, 37.5703]], width: 35, id: mapo-boulevard, name: 'Mapo Boulevard, the street with the streetcar line'}
+    - {side: neutral, path: [[126.9772, 37.5703], [126.9857, 37.5703], [126.9938, 37.5706], [127.0021, 37.571], [127.0022, 37.5786], [127.0014, 37.585], [127.0061, 37.5884], [127.0123, 37.5913], [127.0173, 37.593], [127.0217, 37.5974], [127.0223, 37.6024], [127.0278, 37.6063], [127.0303, 37.6088], [127.0298, 37.6165], [127.0265, 37.6253]], width: 35, id: uijeongbu-road, name: The way out to Uijeongbu}
+    - {side: neutral, path: [[126.9666, 37.5658], [126.9597, 37.5728], [126.9524, 37.58], [126.9493, 37.5839], [126.9453, 37.5878], [126.9413, 37.5921], [126.9397, 37.5958], [126.935, 37.6039]], width: 35, id: kaesong-road, name: The road from Kaesong}
+    - {side: neutral, path: [[126.9772, 37.5703], [126.9771, 37.5753]], width: 35, id: gwanghwamun-avenue, name: The avenue to Government House}
+    - {side: neutral, path: [[126.9744, 37.5365], [126.9726, 37.5434], [126.9717, 37.5474], [126.9724, 37.5549], [126.9745, 37.5596], [126.9764, 37.5624], [126.9772, 37.5703]], width: 35, id: station-street, name: The street from the railway station to Gwanghwamun}
+    - {side: north-korea, path: [[126.97564, 37.57146], [126.97576, 37.56894]], width: 60, id: barricades, name: 'The last barricade, at Gwanghwamun'}
+    - {side: neutral, path: [[126.9755, 37.5773], [126.9785, 37.5773], [126.9785, 37.5788], [126.9755, 37.5788], [126.9755, 37.5773]], width: 35, id: government-house, name: Government House}
+  units:
+    - {side: usa, type: infantry, at: [127.0005, 37.6068], width: 650, depth: 300, facing: 45, id: 7th-marines, name: '7th Marines under Homer Litzenberg, held short of Hill 224 on the 28th'}
+    - {side: usa, type: infantry, at: [126.9425, 37.5905], width: 330, depth: 270, facing: 320, id: d-company-7th-marines, name: 'D Company of Homer Litzenberg''s 7th Marines, going back up the road'}
+    - {side: usa, type: infantry, at: [126.9578, 37.5842], width: 480, depth: 270, facing: 0, id: 1st-battalion-5th-marines, name: '1st Battalion of Raymond Murray''s 5th Marines, on Hill 338 from about 19:00 on the 27th'}
+    - {side: usa, type: infantry, at: [126.977, 37.5804], width: 450, depth: 270, facing: 0, id: 3rd-battalion-5th-marines, name: '3rd Battalion of the 5th Marines under Robert Taplett, at Government House from 15:08 on the 27th'}
+    - {side: south-korea, type: infantry, at: [126.9713, 37.5785], width: 330, depth: 270, facing: 60, id: south-korean-marines, name: 'South Korean marines under Park Jeong-mo, on the roof of Government House at dawn on the 27th'}
+    - {side: usa, type: infantry, at: [127.0155, 37.5985], width: 550, depth: 280, facing: 20, id: 2nd-battalion-1st-marines, name: '2nd Battalion of Lewis Puller''s 1st Marines, on the heights over the Uijeongbu road on the 28th'}
+    - {side: usa, type: infantry, at: [127.0282, 37.5962], width: 550, depth: 280, facing: 20, id: 1st-battalion-1st-marines, name: '1st Battalion of the 1st Marines under Jack Hawkins, on the heights over the Uijeongbu road on the 28th'}
+    - {side: north-korea, type: infantry, at: [127.0095, 37.6125], width: 550, depth: 280, facing: 225, id: hill-224-force, name: North Koreans on Hill 224}
+    - {side: north-korea, type: infantry, at: [126.9592, 37.5888], width: 400, depth: 270, facing: 180, id: hill-338-force, name: North Koreans on Hill 338}
+    - {side: north-korea, type: infantry, at: [126.9808, 37.5704], width: 330, depth: 270, facing: 270, id: gwanghwamun-defenders, name: North Koreans behind the last barricade in the centre}
+    - {side: north-korea, type: infantry, at: [126.9885, 37.5695], width: 450, depth: 270, facing: 265, id: boulevard-defenders, name: The last North Korean defenders of the streets}
+    - {side: north-korea, type: infantry, at: [126.9787, 37.5585], width: 400, depth: 260, facing: 265, id: station-defenders, name: North Korean guns near the railway station}
+  arrows:
+    - {side: usa, path: [[126.9395, 37.5955], [126.9462, 37.5925], [126.949, 37.587], [126.9512, 37.5825]], width: 90, id: 7th-marines, name: 'Tanks and infantry of the 7th Marines relieve D Company, morning of the 27th'}
+    - {side: usa, path: [[126.9502, 37.581], [126.9465, 37.5845], [126.9435, 37.5885]], width: 80, id: d-company-7th-marines, name: D Company goes back up the road, style: dashed}
+    - {side: usa, path: [[126.9589, 37.5689], [126.9632, 37.5692], [126.968, 37.5707], [126.9751, 37.5702]], width: 90, id: 3rd-battalion-5th-marines, name: The 3rd Battalion goes by the Seoul Middle School to the barricade at Gwanghwamun}
+    - {side: usa, path: [[126.977, 37.5708], [126.977, 37.5735], [126.977, 37.5782]], width: 90, id: 3rd-battalion-5th-marines, name: The 3rd Battalion goes up the avenue to Government House}
+    - {side: usa, path: [[126.9655, 37.5725], [126.9645, 37.577], [126.9605, 37.5815]], width: 100, id: 1st-battalion-5th-marines, name: The 1st Battalion turns north to Hill 338}
+    - {side: usa, path: [[126.9655, 37.5641], [126.9701, 37.5686], [126.9745, 37.568], [126.984, 37.5675]], width: 100, id: 2nd-battalion-1st-marines, name: 'The 2nd Battalion drives into the heart of the city on the 27th, and raises the American flag over three consulates'}
+    - {side: usa, path: [[126.9895, 37.5735], [126.9938, 37.581], [126.999, 37.589], [127.0065, 37.5945], [127.0115, 37.597]], width: 110, id: 2nd-battalion-1st-marines, name: The 2nd Battalion sweeps the north-east of the city on the 28th}
+    - {side: usa, path: [[126.969, 37.5562], [126.972, 37.5575], [126.9746, 37.5581]], width: 100, id: 1st-battalion-1st-marines, name: The 1st Battalion is stopped near the railway station on the morning of the 27th}
+    - {side: usa, path: [[126.98, 37.5625], [127, 37.5655], [127.016, 37.5735], [127.0245, 37.5855], [127.0275, 37.5935]], width: 110, id: 1st-battalion-1st-marines, name: The 1st Battalion goes forward beside the 2nd on the 28th}
+    - {side: north-korea, path: [[126.9908, 37.5705], [126.9938, 37.5706], [127.0015, 37.571], [127.0021, 37.5716], [127.0022, 37.5786], [127.0014, 37.585], [127.0061, 37.5884], [127.0123, 37.5913], [127.0173, 37.593], [127.0217, 37.5974], [127.0223, 37.6024]], width: 110, id: boulevard-defenders, name: The last defenders leave the city in the night of the 27th, style: dashed}
+  clashes:
+    - {at: [126.9783, 37.5704], size: 150}
+    - {at: [126.9588, 37.5866], size: 200}
+    - {at: [126.9757, 37.5582], size: 180}
+markers: [seoul-to-government-house-station, seoul-to-government-house-uijeongbu-road, seoul-to-government-house-taplett, seoul-to-government-house-park]

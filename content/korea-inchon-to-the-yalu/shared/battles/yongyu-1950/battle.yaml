@@ -1,0 +1,32 @@
+lnglat: [125.6, 39.312]
+name: "Battle of Yongyu"
+date: "21 and 22 October 1950"
+result: "American, British and Australian victory"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+images: [yongyu-coad-and-green]
+families:
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+sides:
+  - name: "Americans, British and Australians"
+    color: usa
+    forces:
+      - name: "American 187th Airborne Regiment"
+        color: usa
+        commanders: ["Frank Bowen"]
+        casualties: "65 battle casualties of the whole regiment, 20 to 23 October, or 48 killed and 80 wounded*"
+      - name: "British battalions of the 27th Brigade"
+        color: britain
+        commanders: ["Basil Coad"]
+      - name: "3rd Battalion, Royal Australian Regiment"
+        color: australia
+        commanders: ["Charles Green"]
+        casualties: "7 wounded*"
+  - name: "North Korean 239th Regiment"
+    color: north-korea
+    commanders: []
+    strength: "About 2,500 men*"
+    casualties: "805 killed and 681 captured by the American battalion's own count; about 270 killed and more than 200 captured by the Australians, or 150 killed and 239 captured*"

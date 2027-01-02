@@ -1,0 +1,294 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+a-landing-far-behind-the-front:
+  bbox: [125.9, 34.7, 130.1, 38.3]
+  zones: [north-korea-1950, south-korea-1950-08-28]
+  markers:
+    inchon-plan:
+      name: Inchon
+      what: "the port of Seoul, where MacArthur wants to land; in North Korean hands since early July"
+      note: "MacArthur wants to land here, far behind the front"
+      holder: north-korea
+      basis: sourced
+    seoul-plan:
+      name: Seoul
+      what: "the capital, 18 miles inland, where the roads and railways that feed the North Korean army in the south meet"
+      note: "The supply roads of the North Korean army meet here"
+      holder: north-korea
+      basis: sourced
+    busan-perimeter:
+      name: Busan
+      what: "the port behind the perimeter, round which the American and South Korean forces are shut in"
+      note: "The port the American and South Korean forces hold"
+      holder: south-korea
+      basis: sourced
+    daegu-perimeter:
+      name: Daegu
+      what: "the city behind the western side of the perimeter, on the main road the Eighth Army is to take"
+      note: "The Eighth Army is to attack from here to the north-west"
+      holder: south-korea
+      basis: reconstruction
+      why: "The claims give the axis of the attack, from Daegu by Gimcheon and Daejeon to Suwon (010.12). That Daegu lies inside the perimeter on 28 August is the land of the zone of that day."
+    nakdong-front:
+      name: the Nakdong
+      what: "the river that is the western side of the perimeter, except for the southernmost 15 miles"
+      note: "The western side of the perimeter follows this river"
+      holder: contested
+      basis: reconstruction
+      why: "Appleman gives the river as the front and no one point on it. The marker stands on the river west of Daegu, for legibility."
+  unmarked:
+    the Pusan Perimeter: "the zone of the day shows it, and the markers of Busan, Daegu and the Nakdong stand in it"
+    Tokyo: "MacArthur's headquarters, outside the design's extent"
+    Washington: "the seat of the Joint Chiefs, outside the design's extent"
+    Gunsan: "another landing place the Joint Chiefs asked plans for; named once"
+    Waegwan: "lost in the night of 7 to 8 September; the page of the break-out marks it"
+    Pohang: "lost again on 6 September; the page of Jangsa marks it"
+    Gimcheon: "a town on the planned road of the Eighth Army; nothing happens there on this page"
+    Daejeon: "a town on the planned road of the Eighth Army; nothing happens there on this page"
+jangsa:
+  bbox: [129.05, 35.9, 129.75, 36.5]
+  zones: [north-korea-1950, south-korea-1950-09-15]
+  routes:
+    - id: miryang-battalion-1950-jangsa
+      family: south-korea
+      stations: ["the sea off Jangsa", "Jangsa", "the coastal hills behind Jangsa"]
+      passage: "Appleman, ch. XXVII, The Right Flank (night of 14 to 15 September 1950); claims 010.14, 010.17, 010.18"
+      basis: reconstruction
+      why: "Appleman has ships bring the battalion to Jangsa in the night and has it take a position in the coastal hills. No claim gives the ships' course or names the hills, so the line starts a short way off the beach and ends on the nearest high ground."
+    - id: northern-12th-regiment-1950-jangsa
+      family: north-korea
+      stations: ["the coastal hills behind Jangsa", "Jangsa"]
+      passage: "Appleman, ch. XXVII, The Right Flank (evening of 15 September 1950); claim 010.18"
+      basis: reconstruction
+      why: "Appleman has a battalion of the 12th Regiment engage the South Koreans in the hills and its fire drive them to the beach. He does not say from where it came, so the line shows the last stretch alone, from the hills to just short of the beach."
+    - id: southern-3rd-division-1950-hyeongsan
+      family: south-korea
+      stations: ["the ground south of the Hyeongsan", "the Hyeongsan"]
+      passage: "Appleman, ch. XXVII, The Right Flank (16 to 18 September 1950); claim 010.24"
+      basis: reconstruction
+      why: "Appleman has the division at the river just below Pohang and the bridge stormed on 18 September. The start is inferred from the front of 15 September, and the line ends at the river, since he has Pohang taken only on 20 September."
+  markers:
+    jangsa-beach:
+      name: Jangsa
+      what: "the beach where the South Korean battalion lands and is pressed back to the stranded ship; both sides fight there on this day"
+      note: "A South Korean battalion lands at night, 15 September"
+      holder: contested
+      basis: sourced
+    pohang-front:
+      name: Pohang
+      what: "the town the South Korean 3rd Division is to win back; North Korean since 6 September"
+      note: "North Korean since 6 September"
+      holder: north-korea
+      basis: sourced
+    hyeongsan-river:
+      name: the Hyeongsan
+      what: "the river just below Pohang, where the South Korean 3rd Division attacks and North Korean machine guns hold the dike on the north side"
+      note: "South Korean troops storm a bridge here, 18 September"
+      holder: contested
+      basis: reconstruction
+      why: "Appleman gives the river just below Pohang and no place for the bridge. The marker stands on the river south of the town."
+    yeongdeok:
+      name: Yeongdeok
+      what: "the town up the coast, in North Korean hands; Jangsa lies about midway between it and Pohang"
+      note: "A town up the coast, behind the North Korean front"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    Inchon: "on the other coast, far outside the frame; the next page shows it"
+    Miryang: "it stands in the name of the battalion alone"
+    Busan: "where the rescue ships had to come from in Field; south of the frame"
+inchon:
+  bbox: [126.5, 37.35, 126.72, 37.52]
+  zones: [north-korea-1950, south-korea-1950-09-15]
+  routes:
+    - id: x-corps-fleet-1950-inchon
+      family: usa
+      stations: ["the sea south-west of Inchon", "Flying Fish Channel", "the harbour of Inchon below Wolmi-do"]
+      passage: "Appleman, ch. XXV, Preliminary Bombardment (13 to 15 September 1950); claim 010.36"
+      basis: reconstruction
+      why: "Appleman has the main approach come from the south, through the channel. The course between is inferred from the coast and the islands, and it stops short of the island: the landings are the phase pages'."
+  markers:
+    inchon-city:
+      name: Inchon
+      what: "the city and port; a garrison of about 2,000 North Koreans holds it in the morning, and marines fight in it by the evening"
+      note: "About 2,000 North Koreans hold the port"
+      holder: contested
+      basis: sourced
+    wolmi-do:
+      name: Wolmi-do
+      what: "the island that commands the harbour; burned on 10 September, shelled on the 13th and 14th, and attacked on the morning of this day"
+      note: "Napalm kills people of its village, 10 September"
+      holder: contested
+      basis: sourced
+    wolmi-do-causeway:
+      name: "the causeway of Wolmi-do"
+      what: "the causeway of some 600 to 900 yards that ties the island to the city"
+      note: "It ties the island to the city"
+      holder: contested
+      basis: sourced
+    flying-fish-channel:
+      name: Flying Fish Channel
+      what: "the narrow channel by which the ships come up to Inchon from the south"
+      note: "The narrow way by which the ships come in"
+      holder: none
+      basis: reconstruction
+      why: "Appleman has the channel come up from the south and gives no place for the mines. The marker stands on the part of the channel inside the frame, at its southern edge."
+    red-beach:
+      name: Red Beach
+      what: "the sea wall north of the causeway where the 5th Marines are to land on the evening tide"
+      note: "The 5th Marines are to land here in the evening"
+      holder: contested
+      basis: sourced
+    blue-beach:
+      name: Blue Beach
+      what: "the shore south-east of the city where the 1st Marines are to land on the evening tide"
+      note: "The 1st Marines are to land here in the evening"
+      holder: contested
+      basis: sourced
+  unmarked:
+    Sowolmi-do: "the islet at the end of the second causeway; the first phase page takes it"
+    Green Beach: "the landing place on Wolmi-do; the first phase page opens there"
+    Seoul: "east of the frame; the city gives the port its worth, and the first page has shown it"
+waegwan-taken:
+  bbox: [128.15, 35.42, 128.8, 36.12]
+  zones: [north-korea-1950, south-korea-1950-09-16]
+  routes:
+    - id: 5th-rct-1950-waegwan
+      family: usa
+      stations: ["the river road six miles below Waegwan", "Hill 121", "Waegwan"]
+      passage: "Appleman, ch. XXVII, The 5th Regimental Combat Team Captures Waegwan (16 to 19 September 1950); claims 010.65, 010.66, 010.68"
+      basis: reconstruction
+      why: "Appleman gives the start, the river road, Hill 121 a mile south of the town and the entry. The line between them follows the east bank of the river."
+    - id: 5th-rct-1950-hill-268
+      family: usa
+      stations: ["the river road six miles below Waegwan", "Hill 268"]
+      passage: "Appleman, ch. XXVII, The 5th Regimental Combat Team Captures Waegwan (18 and 19 September 1950); claims 010.65, 010.66, 010.67"
+      basis: reconstruction
+      why: "Appleman has the 3rd Battalion on Hill 268 by the night of 18 September. Its way there from the assembly area is inferred."
+    - id: northern-3rd-division-1950-over-the-nakdong
+      family: north-korea
+      stations: ["Waegwan", "the west bank of the Nakdong"]
+      passage: "Appleman, ch. XXVII, The 5th Regimental Combat Team Captures Waegwan (19 September 1950); claim 010.69"
+      basis: reconstruction
+      why: "Appleman has about 1,500 men cross to the west side just north of Waegwan. The line is a short one over the river there, and its end on the west bank is inferred."
+    - id: northern-2nd-division-1950-over-the-nakdong
+      family: north-korea
+      stations: ["the hills west of Changnyeong", "the west bank of the Nakdong"]
+      passage: "Appleman, ch. XXVII, The 38th Infantry Crosses the Naktong (from the night of 16 September 1950); claim 010.74"
+      basis: reconstruction
+      why: "Appleman has the command post and three regiments go back over the river west of Changnyeong. He names no crossing place, so the line is drawn due west of the town."
+    - id: 38th-infantry-1950-hill-308
+      family: usa
+      stations: ["the east bank of the Nakdong west of Changnyeong", "Hill 308"]
+      passage: "Appleman, ch. XXVII, The 38th Infantry Crosses the Naktong (18 September 1950); claim 010.75"
+      basis: sourced
+  markers:
+    waegwan-breakout:
+      name: Waegwan
+      what: "the town on the Nakdong the 5th Regimental Combat Team fights for; North Korean on 16 September, entered on the 19th"
+      note: "American troops enter in the afternoon of 19 September"
+      holder: north-korea
+      basis: sourced
+    hill-268-breakout:
+      name: Hill 268
+      what: "the hill south-east of Waegwan that guards the town from the south"
+      note: "Mostly won on 18 September, the rest on the 19th"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman has the hill south-east of Waegwan and gives no distance. The place is the height of that figure in this direction from the town."
+    hill-121:
+      name: Hill 121
+      what: "the hill by the river road, a mile south of Waegwan"
+      note: "Taken on 18 September, a mile south of the town"
+      holder: north-korea
+      basis: sourced
+    daegu-breakout:
+      name: Daegu
+      what: "the city behind the front, from which the road to Waegwan runs north-west"
+      note: "The city behind the American front"
+      holder: south-korea
+      basis: sourced
+    changnyeong-breakout:
+      name: Changnyeong
+      what: "the town behind the front of the American 2nd Division"
+      note: "West of here the American 2nd Division crosses the river"
+      holder: south-korea
+      basis: sourced
+    hill-308:
+      name: Hill 308
+      what: "the hill a mile west of the Nakdong, held by a battalion of the American 38th Infantry by the evening of 18 September"
+      note: "A battalion over the river holds it, 18 September"
+      holder: north-korea
+      basis: reconstruction
+      why: "Appleman places it a mile west of the river by the road to the west, across from Changnyeong. The place is the height there that fits."
+  unmarked:
+    the Nakdong: "the river the map draws; the marked towns and hills show where it is fought over, and it would be the eighth icon"
+    Busan: "the port behind the front, south of the frame"
+    Inchon: "the landing of the day before, far outside the frame"
+    Hill 203: "a hill of the 5th Cavalry's fight on the Daegu road; the text only passes it"
+    Hill 300: "a hill of the 5th Cavalry's fight three miles south-east of Waegwan; the text only passes it"
+gimpo-airfield:
+  bbox: [126.6, 37.4, 127.04, 37.63]
+  zones: [north-korea-1950, south-korea-1950-09-17]
+  routes:
+    - id: northern-tanks-1950-ascom-city
+      family: north-korea
+      stations: ["the Seoul road east of Ascom City", "Ascom City"]
+      passage: "Appleman, ch. XXV, Capture of Kimpo Airfield and Advance to the Han River (dawn of 17 September 1950); claims 010.77, 010.78"
+      basis: reconstruction
+      why: "Appleman and the Marine Corps history have the tanks come west along the Seoul road and be destroyed just west of Ascom City. Montross and Canzona have the column form a few miles east of the place and name no spot, so the line shows the last stretch of the road."
+    - id: 5th-marines-1950-gimpo
+      family: usa
+      stations: ["Ascom City", "Gimpo airfield"]
+      passage: "Montross and Canzona, ch. VIII, The Drive to Kimpo Airfield (17 September 1950); claims 010.80, 010.81"
+      basis: reconstruction
+      why: "The history has the 2nd Battalion leave the Seoul road by a second road on the eastern edge of Ascom City and reach the southern end of the main runway. The road between is inferred from the ground."
+    - id: 1st-marines-1950-seoul-road
+      family: usa
+      stations: ["Ascom City", "Mahang-ri", "Sosa", "Hill 123"]
+      passage: "Montross and Canzona, ch. IX, Advance of RCT-1 to Sosa; Appleman, ch. XXV (17 and 18 September 1950); claims 010.86, 010.88"
+      basis: reconstruction
+      why: "Both histories have the regiment on the main road: a mile short of Sosa by the night of 17 September, and on Hill 123, a mile east of the town, by noon of the 18th. The line follows the road."
+  markers:
+    gimpo-airfield:
+      name: Gimpo airfield
+      what: "the airfield of Seoul; on the evening of 17 September the marines hold its southern part alone"
+      note: "The marines hold it by ten in the morning, 18 September"
+      holder: contested
+      basis: sourced
+    ascom-city:
+      name: Ascom City
+      what: "the sprawl of depots on the Seoul road near which six North Korean tanks are destroyed; it changes hands on 17 September"
+      note: "Six North Korean tanks are destroyed, 17 September"
+      holder: contested
+      basis: sourced
+    inchon-beachhead:
+      name: Inchon
+      what: "the city taken two days before, the marines' base"
+      note: "The marines' base since the landing"
+      holder: south-korea
+      basis: sourced
+    sosa:
+      name: Sosa
+      what: "the town on the Seoul road before which the 1st Marines are held up on 17 September"
+      note: "The 1st Marines halt a mile short of it, 17 September"
+      holder: north-korea
+      basis: sourced
+    yeongdeungpo-ahead:
+      name: Yeongdeungpo
+      what: "the suburb of Seoul south of the Han, still ahead of the 1st Marines"
+      note: "The suburb south of the Han, still ahead"
+      holder: north-korea
+      basis: sourced
+    seoul-ahead:
+      name: Seoul
+      what: "the capital across the Han, the goal of the landing"
+      note: "The capital, still in North Korean hands"
+      holder: north-korea
+      basis: sourced
+  unmarked:
+    the Han: "the river the map draws; it would be the eighth icon"
+    Soryu-li: "the outpost north of the airfield, a small piece of the day's zone; its place is inferred and the airfield's marker stands for it"
+    Mahang-ri: "a village the route of the 1st Marines runs through"
+    Hill 208: "a hill by the Seoul road that the text at most passes"
+    Hill 123: "the hill at the end of the route of the 1st Marines"
+    Japan: "where the cargo planes come from, outside the frame"

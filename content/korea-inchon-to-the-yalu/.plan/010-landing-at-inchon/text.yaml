@@ -1,0 +1,210 @@
+# text.yaml of section 010: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "August – September 1950"
+  opens: >-
+    The story opens here, so the reader has been told nothing. On 28 August 1950 the North Korean army holds Seoul,
+    Inchon and almost the whole country. The American and South Korean forces hold the Pusan Perimeter alone, the
+    country round Busan, behind the Nakdong and the mountains north of Daegu. The first page explains the perimeter,
+    the Eighth Army that holds it with the South Korean army, and the X Corps.
+  introduces: ["North Korea", "South Korea", "the United States", "Britain", "the Pusan Perimeter", "Busan", "Daegu", "the Nakdong", "Inchon", "Seoul", "Douglas MacArthur", "the Joint Chiefs of Staff", "Lawton Collins", "Forrest Sherman", "James Doyle", "Edward Almond", "the X Corps", "the 1st Marine Division", "the 7th Infantry Division", "Walton Walker", "the Eighth Army", "Roy Appleman", "James Field", "Jangsa", "Pohang", "Yeongdeok", "the Hyeongsan", "the Miryang Guerrilla Battalion", "Yi Myeong-heum", "the South Korean 3rd Division", "the North Korean 5th Division", "Wolmi-do", "Flying Fish Channel", "Red Beach", "Blue Beach", "the truth commission", "the 1st Marines", "the 5th Marines", "Waegwan", "the 5th Regimental Combat Team", "John Throckmorton", "the North Korean 3rd Division", "the American 2nd Division", "Changnyeong", "Ascom City", "Gimpo", "Raymond Murray", "Lewis Puller", "Sosa", "Yeongdeungpo", "the Han"]
+  hands_on: >-
+    On 18 September the marines hold Inchon, Ascom City and Gimpo airfield, and the 1st Marines stand just beyond Sosa on the
+    road to Yeongdeungpo. Seoul and Yeongdeungpo are North Korean. In the south Waegwan falls on 19 September, the
+    American 2nd Division has a battalion over the Nakdong, and the North Korean 3rd Division is in flight. On the
+    east coast Pohang is still North Korean and the battalion of Jangsa is gone. Left unsettled: whether
+    the North Korean army round the perimeter gets away, and how hard Seoul will be to take.
+  left_out:
+    - { event: "the North Korean losses at Jangsa, 120 to 130 killed (010.22)", why: "ruled out: one table of Wikipedia alone gives them and cites nothing." }
+    - { event: "the losses of the 5th Regimental Combat Team on 20 September, and Hill 303 taken that day (010.71, 010.72)", why: "the page ends on 19 September with Waegwan taken; the pursuit over the Nakdong is the next section's." }
+    - { event: "the 132 prisoners of the American 38th Infantry on 18 September, 32 of them nurses (010.76)", why: "a detail of the crossing in the south, which has two sentences on a page about Waegwan." }
+    - { event: "the fall of the North Korean 3rd Division from about 5,000 men to about 1,800 on the way to Sangju (010.93)", why: "it is the count of the retreat after 19 September, which the next section tells." }
+pages:
+  a-landing-far-behind-the-front:
+    account: >-
+      At the end of August 1950 the North Korean army holds almost the whole country. The American and South Korean forces
+      hold the Pusan Perimeter, the country round Busan: its western side is the Nakdong, except for the southernmost
+      15 miles, and its northern side runs through the mountains from above Waegwan to the east coast (010.1). General
+      MacArthur, who commands from Tokyo, wants to land at Inchon, which has been North Korean since early July (010.4).
+      It is the port of Seoul, 18 miles from it, and the roads and railways that feed the North Korean army in the south
+      meet at Seoul: a landing there is to cut them (010.5). The place is a bad one for ships. The tide rises over
+      thirty feet and leaves the harbour deep mud twice a day, the channel is narrow, the sea walls are 12 to 14 feet
+      high, and the landing is in the middle of a city (010.7). At the briefing in Tokyo on 23 August Admiral Doyle
+      calls it not impossible and does not recommend it; MacArthur argues for it before General Collins and Admiral
+      Sherman (010.6). On 28 August the Joint Chiefs of Staff agree with conditions: Inchon if its defences prove weak, or a good
+      beach south of it, with plans for Gunsan too (010.8). Then the North Korean army attacks the perimeter in early
+      September; Pohang is lost on 6 September, and in the night of 7 to 8 September the Americans draw back
+      below Waegwan (010.2, 010.3). On 7 September the Joint Chiefs ask MacArthur to think again, since almost
+      all the reserves are spent and no others can come for four months (010.9). On 8 September, Washington time, they
+      approve the plan (010.10). The landing falls to the X Corps, formed on 26 August under General Almond,
+      with the 1st Marine Division, the 7th Infantry Division and South Korean marines (010.11). The Eighth Army of
+      General Walker is to attack out of the perimeter one day after the landing and go north-west by Gimcheon and
+      Daejeon to join it (010.12). The change of the map: none yet. The page shows how far Inchon lies behind
+      the front.
+    files:
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt, read: "ch. XXV, The Landing at Inch'on, from MacArthur's Early Plans to the message of 8 September; ch. XXVII, The Eighth Army Plan and The Enemy Strength" }
+      - { file: .references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt, read: "the passages on the briefing of 23 August, the tides and sea walls of Inchon, and the messages of 28 August and 7 September" }
+      - { file: .references/archive.org-download-OverTheSeawall-OverTheSeawall-djvu.txt.txt, read: "Joint Chiefs Reluctant; Joint Chiefs Have a Problem" }
+      - { file: .references/gutenberg.org-cache-epub-65008-pg65008.txt.txt, read: "ch. III, Final Conference on Inchon" }
+    passages: ["Appleman, ch. XXV, pp. 488 to 496", "Appleman, ch. XXVII, The Eighth Army Plan"]
+    disputes:
+      - { claim: "010.2", how: "The sources differ only on the day the town is won back, which is after this page. The page says that Pohang was lost on 6 September and no more." }
+      - { claim: "010.6", how: "Appleman's text has 23 July for the briefing, a slip. The page gives 23 August and says nothing of it." }
+      - { claim: "010.10", how: "The page gives 8 September as the day in Washington. In Tokyo it was already the 9th, the day a Korean account gives." }
+      - { claim: "010.13", how: "If the page counts the two armies, the 70,000 North Koreans are Appleman's estimate for mid-September, against the 101,417 that American intelligence counted." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu, ch. XXV and XXVII"
+      - "James F. Schnabel, Policy and Direction: The First Year"
+      - "Edwin H. Simmons, Over the Seawall: U.S. Marines at Inchon"
+    images:
+      - { name: macarthur-almond-1950, shows: "General MacArthur in September 1950, with General Almond if a picture has both" }
+      - { name: inchon-low-tide-mud, shows: "the harbour of Inchon at low water, with its mud flats, about 1950" }
+  jangsa:
+    account: >-
+      Hours before the landing at Inchon a small one takes place on the other coast. In the night of 14 to 15 September,
+      about half past two, a South Korean guerrilla battalion lands at Jangsa, behind the North Korean 5th Division
+      (010.14). It has 772 men under Captain Yi Myeong-heum, and about nine in ten of them are students in their teens (010.16).
+      Its task is to harass the enemy's rear while the South Korean 3rd Division attacks from the south, below Pohang
+      (010.15). The landing ship Munsan runs aground off the beach; men swim ashore with wet rifles and dig into the
+      sand under fire (010.17). With the fire of the American destroyer Endicott they take the nearest of their goals. That
+      evening a battalion of the North Korean 12th Regiment engages them in the coastal hills and drives them back to
+      the beach and the stranded ship (010.18). American warships put a ring of fire round them and save them from
+      destruction (010.19). On 18 September, by Appleman, ships take off 725 men (010.20). Below Pohang the 3rd
+      Division fights at the Hyeongsan, where North Korean machine gunners hold the dike; the American battleship Missouri
+      shells them, and the bridge is stormed on 18 September (010.24). The North Korean division was weak, about 5,000
+      men (010.25), and still the battalion's landing gave the 3rd Division little help in Appleman's judgement (010.23). The
+      change of the map: none that lasts. The beach is given up, and Pohang is still North Korean when the page ends (010.2).
+    files:
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt, read: "ch. XXVII, The Right Flank, on the South Korean 3rd Division and the Miryang battalion" }
+      - { file: .references/archive.org-load-TheSeaServicesInTheKoreanWar1950-1953-TheSeaServicesInTheKoreanWar1950-1953-djvu.txt.txt, read: "Field, ch. 7, Back to the Parallel, the passage on Changsadong and the fire off Pohang" }
+      - { file: .references/imaeil.com-page-view-2020062416553946693.txt, read: "the words of the survivor, in Korean" }
+      - { file: .references/korea.kr-news-policyNewsView.do-newsId-148902404.txt, read: "the strength and the losses, in Korean; it cites no source" }
+    passages: ["Appleman, ch. XXVII, pp. 567 and 568"]
+    disputes:
+      - { claim: "010.2", how: "Field tells the capture of Pohang under 17 September, Appleman on the 20th. The page follows Appleman: the town is still North Korean on 18 September." }
+      - { claim: "010.14", how: "The page tells the landing about half past two in the night of 14 to 15 September, and says that Korean accounts give 14 September, one survivor about five in the morning." }
+      - { claim: "010.20", how: "The page gives 18 September as Appleman's day for the rescue. Field has no rescue ships before the 19th, which a clause says." }
+      - { claim: "010.21", how: "The page gives both counts, each with its source: Appleman's 39 dead left behind and 32 men who stayed, and the 139 dead and 92 wounded of a report on the South Korean government site, which cites nothing. It adds up no figures, since 725, 39 and 32 do not make 772. Of the 725 men taken off 110 were wounded: the text file misreads the number as the word no." }
+      - { claim: "010.23", how: "Appleman says that the landing came to nothing; the report on the South Korean government site says that it cut the North Korean supply road on the coast. The page gives both judgements as theirs." }
+      - { claim: "010.24", how: "Appleman has the bridge stormed on 18 September, Field the river crossed on the 17th. The page follows Appleman." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu, ch. XXVII"
+      - "James A. Field, History of United States Naval Operations: Korea, ch. 7"
+      - "Maeil Shinmun, Daegu, 24 June 2020, in Korean"
+      - "Kang Hyeon, report on the landing at Jangsa, korea.kr, 24 June 2022, in Korean"
+    images:
+      - { name: jangsa-munsan-ship, shows: "the landing ship Munsan at Jangsa, or the ship built there in its memory" }
+      - { name: jangsa-student-soldiers, shows: "South Korean student soldiers of 1950, or the memorial to those of Jangsa" }
+  inchon:
+    account: >-
+      This is the lead page of a battle with phase pages. It leads into the landing and stops where the landing starts.
+      On 15 September 1950 the invasion fleet lies off Inchon with nearly 70,000 men of the X Corps in more than 230 ships
+      (010.26, 010.11). Inchon has been North Korean since early July (010.4), and about 2,000 men hold it, by the word of
+      prisoners, most of them new conscripts with little training (010.28). Wolmi-do, a hill of an island tied to the
+      city by a causeway, commands the harbour with its guns (010.29). On 10 September American marine aircraft burned the
+      eastern half of the island with napalm, and rocketed and strafed the houses and the people of its village (010.30).
+      The South Korean truth commission verified at least ten dead and believes there were more; survivors speak of
+      100 or more (010.31). It found no sign that the Americans had warned the people, and judged that the attack
+      could not be justified (010.32). On 13 and 14 September American and British cruisers and American destroyers shelled the
+      island's guns. On the first day the guns hit back and damaged the destroyer Collett; by the end of the second they were
+      silent (010.33). The ships come up by Flying Fish Channel, narrow and twisting, where on the 13th they found mines bare at
+      low water (010.36). The tide rules the plan: it rises about 31 feet, high water comes near seven in the morning and at 1919 in the
+      evening, and at low water the harbour is mud (010.34). So the island is to be taken on the morning tide and the city
+      on the evening one, and the marines on the island will be alone for about twelve hours between (010.35). The
+      5th Marines are to land at Red Beach, north of the causeway, and the 1st Marines at Blue Beach, south-east of the
+      city (010.27, 010.45, 010.49). The change of the map: none yet, and the page ends before the first marines go ashore.
+    files:
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt, read: "ch. XXV, The Ships Load Out and Preliminary Bombardment" }
+      - { file: .references/gutenberg.org-cache-epub-65008-pg65008.txt.txt, read: "ch. IV, The Landing Force Plan; ch. V, Air and Naval Bombardments" }
+      - { file: .references/web.archive.org-ttps-jinsil.go.kr-pdf-EC-98-81-EB-AC-B8-EB-B0-B1-EC-84-9C-20MS-ED-8C-8C-EC-9D-BC-0205.txt, read: "Incheon Wolmi-do Bombing by the US Force" }
+      - { file: .references/nbcnews.com-id-wbna25999745.txt, read: "the words of the survivors of Wolmi-do" }
+    passages: ["Appleman, ch. XXV, pp. 498 to 504"]
+    disputes:
+      - { claim: "010.26", how: "The page says nearly 70,000 men, and more than 230 ships by Appleman. Korean historians count 75,000 with the support units and 261 ships." }
+      - { claim: "010.28", how: "The page says about 2,000 by the word of prisoners. Kim Dae-seong gives about 3,000 in the city and two companies on the island." }
+      - { claim: "010.29", how: "The causeway is 600 yards long in one history and 900 in another: the page gives no length, or says some 600 to 900 yards." }
+      - { claim: "010.31", how: "The page gives the commission's ten verified dead with its belief that there were more, and the 100 or more of the survivors, each as theirs." }
+      - { claim: "010.34", how: "The histories differ on the depth a landing craft needs, 23 or 25 feet. The page gives no such figure." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu, ch. XXV"
+      - "Lynn Montross and Nicholas A. Canzona, The Inchon-Seoul Operation"
+      - "South Korean Truth and Reconciliation Commission, report in English"
+      - "Associated Press, August 2008, on the findings of the commission"
+    images:
+      - { name: wolmi-do-before-landing, shows: "Wolmi-do and its causeway from the air, in September 1950" }
+      - { name: inchon-invasion-fleet, shows: "the ships of the invasion fleet off Inchon, September 1950" }
+  waegwan-taken:
+    account: >-
+      The first fifteen days of September have cost the Americans more men than any other fifteen days of the war (010.61). At
+      nine in the morning of 16 September, one day after the landing at Inchon, the Eighth Army of General Walker attacks
+      out of the perimeter, and at first gains little (010.12, 010.62). Appleman reckons about 70,000 North Koreans round the
+      perimeter, against about 140,000 men in the American and South Korean combat units (010.13). Waegwan, lost on 8 September
+      (010.3), guards a crossing of the Nakdong. The American 5th Regimental Combat Team under Lieutenant Colonel
+      Throckmorton, 2,599 men, attacks north along the east bank from about six miles below the town (010.63, 010.65).
+      About 1,200 men of the North Korean 3rd Division with tanks hold the hills before it (010.64). On 18 September the
+      Americans win all of Hill 268 but its north-east slope, and Hill 121 by the river (010.66). The next day more than 200
+      North Koreans still fight from log bunkers on Hill 268; aircraft strike them with napalm and rockets just before noon, and the
+      infantry overruns them (010.67). On the right the 5th Cavalry and part of the 7th Cavalry fight on the
+      hills along the Daegu road. One battalion loses 207 men on 19 September on Hill 300 (010.73, 010.91, 010.92), and a tank
+      company that fights beside them has lost nine tanks and a tank dozer on the 17th and 18th (010.95). That
+      afternoon, at 1415, the Americans enter Waegwan and by 1530 they are through the town (010.68). The North Korean
+      division breaks apart and flees over the river: airmen see about 1,500 men cross in the morning (010.69, 010.70). Farther
+      south the North Korean 2nd Division has been going back over the Nakdong since the night of 16 September (010.74). On the
+      18th patrols of the American 2nd Division cross due west of Changnyeong and find the far bank clear. A battalion
+      follows the same afternoon and holds Hill 308 by evening, the first lasting crossing of the break-out (010.75). The
+      change of the map: Waegwan is won, and opposite Changnyeong the Americans hold a foothold over the Nakdong.
+    files:
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt, read: "ch. XXVII, The 38th Infantry Crosses the Naktong; The 5th Regimental Combat Team Captures Waegwan; and under Encirclement Above Taegu the fight of the 5th Cavalry on the Waegwan road" }
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo126577-pdf-GOVPUB-D114-PURL-gpo126577.txt, read: "the passage on the break-out from 16 September and on Hill 268" }
+    passages: ["Appleman, ch. XXVII, pp. 549 to 554 and 563 to 565"]
+    disputes:
+      - { claim: "010.66", how: "Appleman's passage opens with 19 September for the attack on Hill 268, which Gammons repeats, but dates the same evening 18 September. The page tells the attack on the 18th and the end of it on the 19th, with no word on the slip." }
+      - { claim: "010.70", how: "The dead are told as the American count." }
+    sources:
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu, ch. XXVII"
+      - "Stephen L. Y. Gammons, The UN Offensive"
+    images:
+      - { name: waegwan-bridge-1950, shows: "the broken railway bridge over the Nakdong at Waegwan, in 1950" }
+      - { name: nakdong-crossing-1950, shows: "American soldiers crossing the Nakdong in September 1950" }
+  gimpo-airfield:
+    account: >-
+      At dawn on 17 September six North Korean tanks come down the Seoul road with infantry of the 18th Division. They do not
+      know that the marines are near: some of the men sit on the tanks at breakfast (010.77). An outpost of the 5th
+      Marines lets them pass by Ascom City. Then tanks, recoilless rifles and rockets open fire, and within about five minutes
+      all six tanks are destroyed and about 200 of the infantry are dead, for one marine lightly wounded (010.78, 010.79). The two regiments of
+      General Smith's 1st Marine Division now part (010.59, 010.80). The 5th Marines under Lieutenant Colonel Murray turn
+      north-east for Gimpo airfield, about seven miles away, while South Korean marines clear the west of Ascom City with the
+      help of one of his battalions (010.80). By six in the evening a battalion stands at the southern end of the main runway,
+      and by nightfall it holds the southern part alone and digs in there (010.81). About 400 to 500 North Koreans are left
+      to defend the field, pieces of several units under Brigadier General Wan Yong (010.82). One
+      of them, the 877th Air Force Unit, has almost ceased to fight by the 18th, and the sources tell its end in two
+      ways (010.96). Behind the advance, in Ascom City, North Koreans still fight on the 17th and in the night, and marines
+      are killed and wounded there, an engineer officer among the wounded (010.97, 010.98). In the night a few hundred
+      North Koreans at most attack at Gimpo in three places, one after the other. An outpost in the village of Soryu-li beats off the first until a
+      tank comes up, then draws back (010.83). At dawn the last attack is broken, and by ten in the morning of 18
+      September the airfield is secure (010.84). The battalion has lost four men killed and 19 wounded since Ascom City (010.85). The long
+      hard runway gives the Americans an air base near Seoul: a marine fighter lands that afternoon, and cargo planes come from Japan
+      the next day (010.90). Meanwhile the 1st Marines under Colonel Puller follow the main road. Leading troops of the
+      North Korean 18th Division, which has orders to retake Inchon, hold them up in a cutting before Sosa, and they dig in about a
+      mile short of it (010.86, 010.89). On the 18th they go through Sosa and hold a hill a mile beyond, where shells cost them
+      about 30 men; Yeongdeungpo still lies ahead (010.88). The change of the map: the
+      ground round Inchon grows to Gimpo in the north-east, and eastward past Sosa.
+    files:
+      - { file: .references/gutenberg.org-cache-epub-65008-pg65008.txt.txt, read: "ch. VIII, Destruction of NKPA Tank Column, The Drive to Kimpo Airfield and Enemy Counterattack at Kimpo; ch. IX, Marine Air Units at Kimpo and Advance of RCT-1 to Sosa" }
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo93269-pdf-GOVPUB-D114-PURL-gpo93269.txt, read: "ch. XXV, Capture of Kimpo Airfield and Advance to the Han River" }
+      - { file: .references/archive.org-download-OverTheSeawall-OverTheSeawall-djvu.txt.txt, read: "the passages on the tanks of 17 September, on Gimpo and on the road to Sosa" }
+      - { file: .references/web.archive.org-web-2020-https-www.usmcu.edu-Portals-218-KoreanWar-TrainWreckers-GhostKillers.txt, read: "the passage on the 107th Regiment and the 877th Air Force Unit, where Murray's marines fight them" }
+    passages: ["Appleman, ch. XXV, pp. 509 to 511", "Montross and Canzona, ch. VIII and IX"]
+    disputes:
+      - { claim: "010.78", how: "The units that fired disagree on who hit which tank. The page says that they were destroyed together." }
+      - { claim: "010.79", how: "Appleman counts about 250 men with the tanks, Montross and Canzona 200. The page gives about 200 dead, by the American count, and no strength, or about 250 by Appleman." }
+      - { claim: "010.83", how: "The page tells three attacks, as the Marine Corps history does. One history has four weak assaults on the outpost alone, which are part of the first." }
+      - { claim: "010.96", how: "Montross and Canzona have only five of the 400 men of the 877th Air Force Unit still in combat by 18 September, and do not say what became of the rest. Daugherty has the marines kill 395 of the 400. The page never gives the 395 as agreed: it gives both accounts, each as one account, or leaves the figures to the card and its note, which names both authors." }
+      - { claim: "010.86", how: "The North's history has its units throw the Americans back seven kilometres near Sosa on 17 September, which no other source read has. The page leaves it out, or tells it as the North's claim." }
+    sources:
+      - "Lynn Montross and Nicholas A. Canzona, The Inchon-Seoul Operation, ch. VIII and IX"
+      - "Roy E. Appleman, South to the Naktong, North to the Yalu, ch. XXV"
+      - "Edwin H. Simmons, Over the Seawall: U.S. Marines at Inchon"
+      - "Leo J. Daugherty III, Train Wreckers and Ghost Killers: Allied Marines in the Korean War"
+    images:
+      - { name: gimpo-destroyed-t34, shows: "the North Korean T-34 tanks destroyed on the Seoul road near Ascom City, 17 September 1950", "on": card gimpo-1950 }
+      - { name: gimpo-airfield-1950, shows: "Gimpo airfield in American hands in September 1950, with its aircraft" }

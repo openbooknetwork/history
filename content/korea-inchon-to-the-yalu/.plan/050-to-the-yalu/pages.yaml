@@ -1,0 +1,71 @@
+- id: the-broken-bridge
+  title: "The Broken Bridge"
+  date: "25 – 27 October 1950"
+  when: "1950-10-25"
+  until: "1950-10-27"
+  tells: "On 24 October MacArthur has ordered all his forces on to the Yalu, where until then only South Koreans were to go near the border. On the evening of the 25th two Australian companies cross the Taeryong in the dark over a broken bridge at Kujin, and hold the far bank through the night against North Korean infantry and tanks. The British Commonwealth brigade follows, and on the 27th the Middlesex battalion fights hard three miles west of the river."
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.7", "050.8", "050.9", "050.11", "050.12", "050.13", "050.15"]
+  markers: [kujin, pakchon]
+  battles: [{ id: kujin-1950, phases: false }]
+- id: the-yalu-at-chosan
+  title: "The Yalu at Chosan"
+  date: "26 October 1950"
+  when: "1950-10-26"
+  tells: "The leading troops of the South Korean 6th Division, come by Huichon, Onjong and Kojang, reach the Yalu at Chosan, where North Korean soldiers are crossing a footbridge into China. In the early hours of the same day the Chinese have taken Onjong and closed the road behind them."
+  rests_on: ["050.16", "050.17", "050.18", "050.19", "050.20", "050.21", "050.22", "050.23"]
+  markers: [chosan, kojang, onjong, huichon]
+  battles: []
+- id: night-at-kojo
+  title: "Night at Kojo"
+  date: "27 – 28 October 1950"
+  when: "1950-10-27"
+  until: "1950-10-28"
+  tells: "The American 1st Marine Division comes ashore at Wonsan from 26 October, more than two weeks after South Korean troops took the port, because the fleet had to wait while the mines were cleared. One battalion goes 39 miles down the coast to Kojo. In the night of the 27th an estimated 1,000 to 1,200 men of the North Korean 5th Division attack it and overrun some of its positions; on the morning of the 28th they draw off into the hills."
+  rests_on: ["050.25", "050.26", "050.27", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41"]
+  markers: [wonsan-marines, kojo, tongchon]
+  battles: [{ id: kojo-1950, phases: false }]
+- id: the-road-to-majon-ni
+  title: "The Road to Majon-ni"
+  date: "28 October – 12 November 1950"
+  when: "1950-10-28"
+  until: "1950-11-12"
+  tells: "Behind the front, North Korean soldiers who were passed by still fight: near Hwacheon they attacked the guards of the dam on 22 October, and South Korean police came back to the town and the dam on the 25th. From 28 October an American marine battalion holds the road junction of Majon-ni in the hills west of Wonsan, and its supply convoys are ambushed on the mountain road. South Korean marines join it on 10 November, and the last attack fails on the morning of the 12th."
+  rests_on: ["050.28", "050.42", "050.43", "050.45", "050.46", "050.47", "050.48", "050.49", "050.50", "050.51", "050.52", "050.53", "050.54", "050.55", "050.56", "050.57", "050.59", "050.60", "050.121", "050.122"]
+  markers: [majon-ni, ambush-alley, wonsan-marines, hwacheon-dam]
+  battles: [{ id: majon-ni-1950, phases: false }]
+- id: iwon-to-hyesanjin
+  title: "From Iwon to Hyesanjin"
+  date: "29 October – 21 November 1950"
+  when: "1950-10-29"
+  until: "1950-11-21"
+  tells: "The 17th Infantry of the American 7th Division lands at Iwon without a fight and marches north through the mountains in snow and hard frost, by Pungsan and Kapsan, against North Korean rearguards. On the morning of 21 November it enters Hyesanjin on the Yalu, a town already mostly destroyed from the air."
+  rests_on: ["050.61", "050.62", "050.63", "050.64", "050.65", "050.66", "050.67", "050.68", "050.69", "050.70", "050.71", "050.72", "050.73"]
+  markers: [iwon, pungsan, kapsan, hyesanjin]
+  battles: []
+- id: chongju
+  title: "The Ridges before Chongju"
+  date: "29 October – 1 November 1950"
+  when: "1950-10-29"
+  until: "1950-11-01"
+  tells: "In the west the Australians drive North Korean troops with tanks from the ridges before Chongju and hold them against attacks that night. The next evening a shell mortally wounds their commander, Lieutenant Colonel Charles Green. The American 21st Infantry goes on through the brigade and reaches Chonggo-dong, eighteen air miles from the Yalu, on 1 November; there it is halted, and then ordered back to the Chongchon."
+  rests_on: ["050.15", "050.74", "050.76", "050.77", "050.78", "050.79", "050.80", "050.81", "050.82", "050.83", "050.84", "050.85", "050.86", "050.87", "050.123"]
+  markers: [chongju, chonggo-dong, chongchon-river]
+  battles: [{ id: chongju-1950, phases: false }]
+- id: the-orang-river
+  title: "Snow on the Orang River"
+  date: "12 – 20 November 1950"
+  when: "1950-11-12"
+  until: "1950-11-20"
+  tells: "On the north-east coast the South Korean Capital Division, which took Kilchu on 5 November, meets about 6,000 North Koreans with tanks just north of the Orang River and is thrown back over it in the snow. Aircraft and naval guns help it hold, and on 20 November it crosses the river again."
+  rests_on: ["050.88", "050.89", "050.90", "050.91", "050.92", "050.93", "050.94", "050.95", "050.96", "050.97", "050.98"]
+  markers: [kilchu, orang-river]
+  battles: [{ id: orang-chon-1950, phases: false }]
+- id: chongjin
+  title: "Chongjin"
+  date: "25 – 26 November 1950"
+  when: "1950-11-25"
+  until: "1950-11-26"
+  tells: "The South Korean Capital Division follows the fire of the ships up the coast and goes round the industrial city of Chongjin on 25 November: one regiment stands five miles beyond it, one on the airfield at its western edge and one on its southern outskirts. The city falls on the 26th. In the west the great Chinese attack has begun on the night of the 25th, in the valley of the Chongchon."
+  rests_on: ["050.99", "050.100", "050.101", "050.102", "050.103", "050.104"]
+  markers: [chongjin, chongjin-airfield]
+  battles: [{ id: chongjin-1950, phases: false }]

@@ -1,0 +1,22 @@
+lnglat: [129.78, 41.78]
+name: "Capture of Chongjin"
+date: "25 – 26 November 1950"
+result: "The South Koreans take the city"
+source: https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo93269/pdf/GOVPUB-D114-PURL-gpo93269.pdf
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images:
+  - chongjin-naval-gunfire-1950
+sides:
+  - name: "South Korea and the United States"
+    color: south-korea
+    forces:
+      - name: "South Korea"
+        color: south-korea
+      - name: "United States"
+        color: usa
+  - name: "North Korea"
+    color: north-korea

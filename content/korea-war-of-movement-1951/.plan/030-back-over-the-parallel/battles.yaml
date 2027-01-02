@@ -1,0 +1,331 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it.
+# The commanders: Moore, Smith and Hoge 030.10, Ridgway and Van Fleet 030.104 and 030.105, Peng 030.7 and 030.49. Almond,
+# Milburn and Yu stand in Mossman, ch. XVI to XX, as commanders of the US X and I Corps and of the South Korean III Corps.
+- id: operation-killer-1951
+  page: operation-killer
+  phases: false
+  name: "Operation Killer"
+  date: "21 February – 6 March 1951"
+  site: Hoengseong
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: [Matthew Ridgway]
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Bryant Moore, Oliver P. Smith, Edward Almond]
+          strength: "The IX and X Corps, with the 1st Marine, 1st Cavalry, 2nd and 7th Divisions (Mossman)"
+          strength_claims: ["030.3", "030.4", "030.5"]
+          casualties: "The 1st Marine Division alone: 48 killed, 345 wounded and 2 missing (Montross)"
+          casualties_claims: ["030.17"]
+          casualties_cover: [US 1st Marine Division]
+          casualties_missing:
+            US 1st Cavalry Division: "No claim gives its losses in the operation."
+            US 2nd Division: "No claim gives its losses in the operation."
+            US 7th Division: "No claim gives its losses in the operation."
+        - name: South Korea
+          family: south-korea
+          commanders: [Yu Jae-hung]
+          strength: "The 3rd and 6th Divisions in the attack, and the III Corps on the eastern flank (Mossman)"
+          strength_claims: ["030.4", "030.5", "030.18"]
+          casualties: "One regiment in the ambush near Soksa-ri on 3 March: 59 killed, 119 wounded and 802 missing (Mossman)"
+          casualties_claims: ["030.18"]
+          casualties_missing:
+            South Korean Capital Division: "The figure holds one regiment on 3 March alone."
+            South Korean 3rd Division: "No claim gives its losses in the operation."
+            South Korean 6th Division: "No claim gives its losses in the operation."
+            South Korean 7th Division: "Mossman, ch. XVI, sends it north on the flank of the US X Corps, and no claim gives its losses."
+        - name: British 27th Brigade
+          family: commonwealth
+          commanders: []
+          casualties_missing:
+            British 27th Brigade: "Wood gives the Canadian battalion 57 casualties, 14 of them dead, from 21 February to 13 March (030.19): one battalion, and a week of Operation Ripper with it."
+    - name: China and North Korea
+      family: china
+      commanders: [Peng Dehuai]
+      casualties: "By the US IX Corps's own count 7,819 killed, 1,469 wounded and 208 captured (Mossman)"
+      casualties_claims: ["030.16"]
+      casualties_missing:
+        Chinese and North Korean armies: "The count is that of one American corps for its own sector, and no Chinese or North Korean count was found."
+      forces:
+        - name: China
+          family: china
+          commanders: []
+          strength: "The 40th, 42nd and 66th Armies, by an American estimate (Mossman)"
+          strength_claims: ["030.6"]
+          casualties_missing:
+            Chinese 40th Army: "No claim gives its losses. The count of the US IX Corps names no army."
+            Chinese 42nd Army: "No claim gives its losses. The count of the US IX Corps names no army."
+            Chinese 66th Army: "No claim gives its losses. The count of the US IX Corps names no army."
+        - name: North Korea
+          family: north-korea
+          commanders: []
+          strength: "The II, III and V Corps, by an American estimate (Mossman)"
+          strength_claims: ["030.6"]
+          casualties_missing:
+            North Korean II Corps: "No claim gives its losses."
+            North Korean III Corps: "No claim gives its losses."
+            North Korean V Corps: "No claim gives its losses."
+            North Korean 2nd Division: "No claim gives its losses in the ambush near Soksa-ri."
+  outcome: "The ground taken by 6 March; most of the Chinese and North Koreans get away"
+- id: operation-ripper-1951
+  page: across-the-han
+  phases: false
+  name: "Operation Ripper"
+  date: "7 – 21 March 1951"
+  site: Hongcheon
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: [Matthew Ridgway]
+      forces:
+        - name: United States
+          family: usa
+          commanders: [William Hoge, Edward Almond, Frank Milburn]
+          strength: "The IX and X Corps and the 25th Division of the I Corps (Mossman)"
+          strength_claims: ["030.21", "030.23"]
+          casualties: "The IX Corps from 7 to 13 March: 158 killed, 965 wounded and 35 missing (Montross)"
+          casualties_claims: ["030.34"]
+          casualties_missing:
+            US 1st Cavalry Division: "The figure is for the whole IX Corps, and for the first week alone."
+            US 24th Division: "The figure is for the whole IX Corps, and for the first week alone."
+            US 1st Marine Division: "The figure is for the whole IX Corps, and for the first week alone. Montross gives two battalions 7 killed and 86 wounded in one attack on 15 March (030.36)."
+            US 2nd Division: "It fought in the X Corps, whose losses no claim gives."
+            US 7th Division: "It fought in the X Corps, whose losses no claim gives."
+            US 25th Division: "It fought in the I Corps, whose losses no claim gives."
+        - name: South Korea
+          family: south-korea
+          commanders: [Yu Jae-hung]
+          strength: "The 5th and 6th Divisions, and the III Corps on the eastern flank (Mossman)"
+          strength_claims: ["030.23", "030.123"]
+          casualties_missing:
+            South Korean 5th Division: "No claim gives its losses."
+            South Korean 6th Division: "It was in the US IX Corps, whose figure is for the first week alone. The claim 030.39 gives one fight, without loss."
+            South Korean III Corps: "No claim gives its losses."
+        - name: British 27th Brigade
+          family: commonwealth
+          commanders: []
+          casualties: "One Canadian company on 7 March: 6 killed and 28 wounded (Wood)"
+          casualties_claims: ["030.37"]
+          casualties_missing:
+            British 27th Brigade: "The figure holds one company on one day. The Australian losses rest on Wikipedia alone, and that claim is ruled out."
+    - name: China and North Korea
+      family: china
+      commanders: [Peng Dehuai]
+      casualties: "By the US Eighth Army's own count 7,151 known dead from 1 to 15 March (Mossman)"
+      casualties_claims: ["030.33"]
+      casualties_missing:
+        Chinese and North Korean armies: "The count is American, begins before the operation and ends six days before it, and no Chinese or North Korean count was found."
+      forces:
+        - name: China
+          family: china
+          commanders: []
+          strength: "The 38th, 42nd, 50th and 66th Armies, relieved during March by the 26th, 39th and 40th (Mossman)"
+          strength_claims: ["030.24", "030.25"]
+          casualties_missing:
+            Chinese 26th Army: "No claim gives its losses."
+            Chinese 38th Army: "No claim gives its losses."
+            Chinese 39th Army: "No claim gives its losses."
+            Chinese 40th Army: "No claim gives its losses."
+            Chinese 42nd Army: "No claim gives its losses."
+            Chinese 50th Army: "No claim gives its losses."
+            Chinese 66th Army: "No claim gives its losses."
+        - name: North Korea
+          family: north-korea
+          commanders: []
+          strength: "The I, II, III and V Corps (Mossman)"
+          strength_claims: ["030.24"]
+          casualties_missing:
+            North Korean I Corps: "No claim gives its losses."
+            North Korean II Corps: "No claim gives its losses. The US X Corps counted 6,543 enemy dead from 7 to 13 March (030.35) and names no corps."
+            North Korean III Corps: "No claim gives its losses. The count of the US X Corps names no corps."
+            North Korean V Corps: "No claim gives its losses. The count of the US X Corps names no corps."
+  outcome: "Hongcheon and Chuncheon taken; the bulk of the Chinese and North Koreans gets away"
+- id: munsan-ni-drop-1951
+  page: the-drop-at-munsan
+  phases: false
+  name: "Operation Tomahawk"
+  date: "23 – 28 March 1951"
+  site: Munsan
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: [Matthew Ridgway]
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Frank Milburn, Robert Soule]
+          strength: "About 3,450 paratroopers (Futrell), with Task Force Growdon and the 3rd Division coming from the south (Mossman)"
+          strength_claims: ["030.55", "030.59", "030.66"]
+          casualties: "The airborne troops on 23 March: 19 battle casualties, and 84 hurt in the jump (Mossman)"
+          casualties_claims: ["030.62"]
+          casualties_missing:
+            US 187th Airborne Regiment: "The figure holds 23 March alone, and no claim gives the losses of the march east and of 27 and 28 March."
+            US 2nd Ranger Company: "It jumped with the regiment, and no claim gives its losses in the operation."
+            US 4th Ranger Company: "The claim 030.64 gives 1 killed and 9 wounded on one hill on 23 and 24 March, and no claim gives its losses after that."
+            US 3rd Division: "No claim gives its losses."
+            Task Force Growdon: "No claim gives its losses in men. It had six tanks knocked out (030.61)."
+        - name: South Korea
+          family: south-korea
+          commanders: [Paik Sun-yup]
+          strength: "The 1st Division (Mossman)"
+          strength_claims: ["030.65"]
+          casualties_missing:
+            South Korean 1st Division: "No claim gives its losses. It came up the road without meeting the enemy."
+    - name: China and North Korea
+      family: north-korea
+      commanders: []
+      forces:
+        - name: North Korea
+          family: north-korea
+          commanders: []
+          strength: "300 to 500 men of the 36th Regiment at Munsan, by the word of prisoners (Mossman)"
+          strength_claims: ["030.57"]
+          casualties: "By American counts 136 dead and 149 captured (Mossman), or about 200 killed and 111 captured (Futrell)"
+          casualties_claims: ["030.63"]
+          casualties_missing:
+            North Korean 19th Division: "The two counts are American, disagree, and hold the ground at Munsan alone. Mossman says that estimates went considerably higher."
+        - name: China
+          family: china
+          commanders: []
+          strength: "Parts of the 26th Army north of Uijeongbu (Mossman)"
+          strength_claims: ["030.66"]
+          casualties_missing:
+            Chinese 26th Army: "No claim gives its losses."
+  outcome: "Munsan and the road from Seoul taken; most of the North Koreans and the Chinese get away"
+- id: operation-rugged-1951
+  page: to-line-kansas
+  phases: false
+  name: "Operation Rugged"
+  date: "2 – 9 April 1951"
+  site: Line Kansas
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: [Matthew Ridgway]
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Frank Milburn, William Hoge, Edward Almond]
+          strength: "The I, IX and X Corps (Mossman)"
+          strength_claims: ["030.73", "030.77"]
+          casualties_missing:
+            US 24th Division: "No claim gives its losses in the operation."
+            US 25th Division: "No claim gives its losses in the operation."
+            US 1st Cavalry Division: "No claim gives its losses in the operation."
+            US 7th Marine Regiment: "It fought attached to the cavalry, and no claim gives its losses."
+            US X Corps: "No claim gives its losses in the operation."
+        - name: South Korea
+          family: south-korea
+          commanders: [Yu Jae-hung]
+          strength: "The I and III Corps, and the 6th Division in the US IX Corps (Mossman)"
+          strength_claims: ["030.75", "030.77", "030.80"]
+          casualties_missing:
+            South Korean 6th Division: "No claim gives its losses in the operation."
+            South Korean 3rd Division: "No claim gives its losses in the operation."
+            South Korean I Corps: "No claim gives its losses in the operation."
+        - name: British 27th Brigade
+          family: commonwealth
+          commanders: []
+          casualties_missing:
+            British 27th Brigade: "No claim gives its losses in the operation."
+    - name: China and North Korea
+      family: china
+      commanders: [Peng Dehuai]
+      forces:
+        - name: China
+          family: china
+          commanders: []
+          strength: "Parts of the 26th, 39th and 40th Armies (Mossman)"
+          strength_claims: ["030.73"]
+          casualties_missing:
+            Chinese 26th Army: "No claim gives its losses in the operation."
+            Chinese 39th Army: "No claim gives its losses in the operation."
+            Chinese 40th Army: "No claim gives its losses in the operation."
+        - name: North Korea
+          family: north-korea
+          commanders: []
+          strength: "The III Corps (Mossman)"
+          strength_claims: ["030.73"]
+          casualties_missing:
+            North Korean III Corps: "No claim gives its losses in the operation."
+  outcome: "All but two corps on Line Kansas by 9 April"
+- id: hwachon-dam-ground-1951
+  page: the-hwacheon-dam
+  phases: false
+  name: "Attack on the Hwacheon Dam"
+  date: "9 – 11 April 1951"
+  site: the Hwacheon dam
+  sides:
+    - name: United States
+      family: usa
+      commanders: [William Hoge]
+      strength: "The 7th Cavalry Regiment and the 4th Ranger Company (Mossman)"
+      strength_claims: ["030.87", "030.89", "030.90"]
+      casualties: "33 in one company on 10 April, and 4 dead and 15 wounded on the reservoir on 11 April (Finlayson)"
+      casualties_claims: ["030.94", "030.95"]
+      casualties_cover: [US 4th Ranger Company]
+      casualties_missing:
+        US 7th Cavalry Regiment: "The figure holds one company on 10 April and two on 11 April. No claim gives the losses of 9 April, or those on the western ridge on 11 April."
+    - name: China
+      family: china
+      commanders: []
+      strength: "Troops of the 39th Army (Mossman)"
+      strength_claims: ["030.93"]
+      casualties_missing:
+        Chinese 39th Army: "No claim gives its losses at the dam."
+  outcome: "Chinese victory; the Americans withdraw and the dam stays in Chinese hands"
+- id: operation-dauntless-1951
+  page: toward-the-iron-triangle
+  phases: false
+  name: "Operation Dauntless"
+  date: "11 – 22 April 1951"
+  site: Line Utah
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: [Matthew Ridgway, James Van Fleet]
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Frank Milburn, William Hoge, Oliver P. Smith]
+          strength: "The 3rd, 24th and 25th Divisions, and from 21 April the 1st Marine Division (Mossman)"
+          strength_claims: ["030.111", "030.115"]
+          casualties_missing:
+            US 3rd Division: "No claim gives its losses in the operation."
+            US 24th Division: "No claim gives its losses in the operation."
+            US 25th Division: "No claim gives its losses in the operation."
+            US 1st Marine Division: "No claim gives its losses on 21 and 22 April before the Chinese attack."
+        - name: South Korea
+          family: south-korea
+          commanders: [Chang Do-yong]
+          strength: "The 6th Division, from 21 April, and the Korean Marine regiment at the Hwacheon dam (Mossman)"
+          strength_claims: ["030.97", "030.115"]
+          casualties_missing:
+            Korean Marine regiment: "No claim gives its losses. It took the Hwacheon dam on 22 April without a fight (030.97)."
+            South Korean 6th Division: "No claim gives its losses on 21 and 22 April before the Chinese attack."
+        - name: British 27th Brigade
+          family: commonwealth
+          commanders: []
+          casualties: "The Canadian battalion on 14 April: 5 wounded (Wood)"
+          casualties_claims: ["030.122"]
+          casualties_missing:
+            British 27th Brigade: "The figure holds one battalion on one day."
+        - name: Turkey
+          family: un-battalions
+          commanders: []
+          strength: "One brigade, with the US 25th Division (Mossman)"
+          strength_claims: ["030.113"]
+          casualties_missing:
+            Turkish brigade: "No claim gives its losses in the operation."
+    - name: China
+      family: china
+      commanders: [Peng Dehuai]
+      strength: "Rear guards of the 26th and 40th Armies, and the fresh 20th Army by 22 April (Mossman)"
+      strength_claims: ["030.112", "030.116"]
+      casualties_missing:
+        Chinese 20th Army: "No claim gives its losses before its attack of 22 April."
+        Chinese 26th Army: "No claim gives its losses. The count of the whole fourth campaign (030.120) starts on 25 January and names no army."
+        Chinese 40th Army: "No claim gives its losses. The count of the whole fourth campaign (030.120) starts on 25 January and names no army."
+  outcome: "Most of Line Utah reached by 20 April; the Chinese attack of 22 April ends the advance"

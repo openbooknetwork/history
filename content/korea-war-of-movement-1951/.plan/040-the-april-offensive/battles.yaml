@@ -1,0 +1,120 @@
+# The battles of section 040.
+- id: sachang-ni-1951
+  page: the-gap-at-sachang-ri
+  phases: false
+  name: Battle of Sachang-ri
+  date: "22–23 April 1951"
+  site: Sachang-ri
+  sides:
+    - name: United Nations Command
+      family: south-korea
+      commanders: []
+      forces:
+        - name: South Korean 6th Division
+          family: south-korea
+          commanders: [Chang Do-yong]
+          casualties_missing:
+            South Korean 6th Division: "No source read gives its killed and wounded. The claims count the men who gathered again and the weapons lost."
+        - name: American artillery
+          family: usa
+          commanders: []
+          casualties_missing:
+            987th Armored Field Artillery Battalion: "The claims give the guns, radios and vehicles lost by the three American units together, and no count of men."
+            2nd Rocket Field Artillery Battery: "The claims give the guns, radios and vehicles lost by the three American units together, and no count of men."
+            Company C, 2nd Chemical Mortar Battalion: "The claims give the guns, radios and vehicles lost by the three American units together, and no count of men."
+            213th Field Artillery Battalion: "It stood in support of the division beside the New Zealand guns. Mossman has it come back on the evening of 23 April with no loss of men, and no source read counts its men for the night before."
+        - name: New Zealand artillery
+          family: commonwealth
+          commanders: []
+          casualties_missing:
+            16th New Zealand Field Regiment: "Its guns got away whole. No claim counts its men lost in this night."
+    - name: Chinese army
+      family: china
+      commanders: [Song Shilun]
+      casualties_missing:
+        Chinese 60th Division: "No source read gives its losses in this battle."
+        Chinese 118th Division: "No source read gives its losses against the South Koreans on 23 April."
+  outcome: "Chinese victory: the South Korean 6th Division breaks twice"
+- id: hwachon-marines-1951
+  page: the-marines-bend-back
+  phases: false
+  name: Battle of Hwacheon
+  date: "22–24 April 1951"
+  site: Hwacheon
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: []
+      forces:
+        - name: US 1st Marine Division
+          family: usa
+          commanders: [Oliver P. Smith, Gerald Thomas]
+          casualties: "Nearly 300 in the 1st Marines in 48 hours (Montross)"
+          casualties_claims: ["040.36"]
+          casualties_missing:
+            US 1st Marine Division: "The figure holds one of its regiments, the 1st Marines, for 48 hours. No claim that stands gives the whole division for these days."
+            92nd Armored Field Artillery Battalion: "It had four killed and eleven wounded in the fight for its howitzers on 24 April. That is one fight, and no claim gives the three days."
+        - name: Korean Marine regiment
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            Korean Marine regiment: "Neither Montross nor Mossman gives its losses."
+    - name: Chinese army
+      family: china
+      commanders: []
+      casualties_missing:
+        Chinese 120th Division: "The claims give 179 dead counted by the Americans in one fight on 24 April, and no count of the division."
+        Chinese 115th Division: "No claim that stands gives its losses."
+        Chinese 116th Division: "Mossman names it in weaker attacks of the second night and gives no losses."
+  outcome: "The marines hold for two days and fall back on orders to Line Kansas"
+- id: imjin-river-1951
+  page: the-imjin-river
+  phases: true
+- id: kapyong-1951
+  page: kapyong
+  phases: true
+- id: seoul-held-1951
+  page: the-stand-before-seoul
+  phases: false
+  name: The stand before Seoul
+  date: "28–30 April 1951"
+  site: Seoul
+  sides:
+    - name: United Nations Command
+      family: usa
+      commanders: [James Van Fleet]
+      strength: "Six regiments in the line and six more in and around Seoul (Mossman)"
+      strength_claims: ["040.106"]
+      forces:
+        - name: US I Corps
+          family: usa
+          commanders: [Frank Milburn]
+          casualties_missing:
+            US 1st Cavalry Division: "Mossman counts the US Army divisions together for 22 to 29 April, 314 killed and 1,600 wounded, and no division for these days."
+            US 25th Division: "Mossman counts the US Army divisions together for 22 to 29 April, 314 killed and 1,600 wounded, and no division for these days."
+        - name: South Korean 1st Division
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 1st Division: "No claim gives its losses in these days."
+    - name: North Koreans and Chinese
+      family: north-korea
+      commanders: [Peng Dehuai]
+      casualties: "900 to 1,000 dead seen before the South Korean 1st Division and about 1,000 before the US 25th Division, by the count of the other side (Mossman)"
+      casualties_claims: ["040.110", "040.111"]
+      casualties_missing:
+        The force before the US 25th Division: "The figure is an estimate of the dead alone, made by American patrols. No claim names the force."
+      forces:
+        - name: North Korean troops
+          family: north-korea
+          commanders: []
+          casualties_missing:
+            North Korean 8th Division: "The dead seen along the road are not divided between it and the Chinese beside it, and its wounded are not counted."
+            North Korean regiment at Haengju: "Mossman has heavy losses and gives no count."
+        - name: Chinese troops
+          family: china
+          commanders: []
+          casualties_missing:
+            Chinese regiment beside the North Korean 8th Division: "The dead seen along the road are not divided between it and the North Koreans."
+            Chinese battalion below Uijeongbu: "It attacked American cavalry on 28 April. No claim gives its losses."
+  outcome: "The attacks on Seoul are broken, and the Chinese and North Koreans draw back"

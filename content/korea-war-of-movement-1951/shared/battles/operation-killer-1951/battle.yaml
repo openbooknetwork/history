@@ -1,0 +1,40 @@
+lnglat: [127.985, 37.49]
+name: "Operation Killer"
+date: "21 February – 6 March 1951"
+result: "The ground taken by 6 March; most of the Chinese and North Koreans get away"
+source: https://en.wikipedia.org/wiki/Operation_Killer
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["Matthew Ridgway"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Bryant Moore", "Oliver P. Smith", "Edward Almond"]
+        strength: "The IX and X Corps, with the 1st Marine, 1st Cavalry, 2nd and 7th Divisions*"
+        casualties: "The 1st Marine Division alone: 48 killed, 345 wounded and 2 missing*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Yu Jae-hung"]
+        strength: "The 3rd and 6th Divisions in the attack, and the III Corps on the eastern flank*"
+        casualties: "One regiment in the ambush near Soksa-ri on 3 March: 59 killed, 119 wounded and 802 missing*"
+      - name: "British 27th Brigade"
+        color: commonwealth
+  - name: "China and North Korea"
+    color: china
+    commanders: ["Peng Dehuai"]
+    casualties: "By the US IX Corps's own count 7,819 killed, 1,469 wounded and 208 captured*"
+    forces:
+      - name: "China"
+        color: china
+        strength: "The 40th, 42nd and 66th Armies, by an American estimate*"
+      - name: "North Korea"
+        color: north-korea
+        strength: "The II, III and V Corps, by an American estimate*"

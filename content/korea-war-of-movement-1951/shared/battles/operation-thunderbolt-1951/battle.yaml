@@ -1,0 +1,41 @@
+lnglat: [127.1, 37.37]
+name: "Operation Thunderbolt"
+date: "25 January to 10 February 1951"
+result: "The UN side reaches the Han; the Chinese keep a foothold on its south bank east of Seoul"
+source: https://en.wikipedia.org/wiki/Operation_Thunderbolt_(1951)
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [ridgway-korea-1951]
+sides:
+  - name: "UN side"
+    color: usa
+    commanders: ["Matthew Ridgway"]
+    strength: "178,464 American and 223,950 South Korean troops in the whole Eighth Army, most of it on other parts of the front*"
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: []
+        casualties: "28 killed and 141 wounded in the 8th Cavalry Regiment on 26 January alone*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+      - name: "Turkish brigade"
+        color: un-battalions
+        commanders: []
+  - name: "Chinese and North Koreans"
+    color: china
+    commanders: ["Peng Dehuai"]
+    strength: "Some 290,000 against the whole Eighth Army*"
+    forces:
+      - name: "China"
+        color: china
+        commanders: []
+        casualties: "Two of the three regiments of the 112th Division in less than ten days*"
+      - name: "North Korea"
+        color: north-korea
+        commanders: []

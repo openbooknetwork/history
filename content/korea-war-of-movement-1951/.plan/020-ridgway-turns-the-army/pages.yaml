@@ -1,0 +1,85 @@
+- id: bombs-behind-the-front
+  title: "Bombs Behind the Front"
+  date: "19–24 January 1951"
+  when: "1951-01-19"
+  until: "1951-01-24"
+  tells: "A North Korean corps has slipped through the snowbound mountains around Yeongwol and Danyang, far behind the front. American aircraft bomb and strafe the village of Sansung-dong on 19 January, and the next day a cave near Danyang full of civilians, where over 200 die by the estimate of the South Korean truth commission. On 24 January the commander of the corps recalls four divisions, with about half of their 16,000 men left by American estimates. In a line: on Ganghwa Island, from 6 January, a militia helped by the police has killed villagers as helpers of the North, and the last day and the number of the dead are in doubt."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.13", "020.14", "020.15", "020.16"]
+  markers: [yeongwol-january, danyang-january, sansung-dong, gokgyegul-cave, andong-january, ganghwa-january]
+  battles: []
+- id: ridgway-goes-north
+  title: "Ridgway Goes North"
+  date: "25 January – 10 February 1951"
+  when: "1951-01-25"
+  until: "1951-02-10"
+  tells: "For two weeks Washington and MacArthur have weighed leaving Korea, until General Collins declares on 15 January that the army will stay, and a probe by an infantry regiment with tanks finds few Chinese south of Suwon. Ridgway then sends the US I and IX Corps north, step by step. The Chinese 50th and 38th Armies hold the hills south of the Han, then most fall back. On 10 February the Americans reach the river below Seoul and enter Gimpo and Inchon without a fight, while farther east the Chinese keep a foothold on the south bank."
+  rests_on: ["020.17", "020.18", "020.19", "020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.36"]
+  markers: [suwon-thunderbolt, yeoju-february, gimpo-february, inchon-february, seoul-february, yangpyeong-february]
+  battles:
+    - { id: operation-thunderbolt-1951, phases: false }
+- id: the-twin-tunnels
+  title: "The Twin Tunnels"
+  date: "31 January – 1 February 1951"
+  when: "1951-01-31"
+  until: "1951-02-01"
+  tells: "A patrol has been ambushed at two railway tunnels southeast of Chipyong-ni, so a battalion of the US 23rd Regiment and the French battalion go there on 31 January and make a ring around them. The Chinese 125th Division attacks at dawn on 1 February and is thrown back after a day of close fighting, with the help of guns and planes. The road to Chipyong-ni is open."
+  rests_on: ["020.37", "020.38", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.45", "020.46", "020.47", "020.48", "020.82"]
+  markers: [twin-tunnels, chipyong-ni-january, yeoju-february]
+  battles:
+    - { id: twin-tunnels-1951, phases: false }
+- id: the-villages-of-the-south
+  title: "The Villages of the South"
+  date: "7–12 February 1951"
+  when: "1951-02-09"
+  until: "1951-02-12"
+  tells: "Far behind the front the South Korean 11th Division hunts guerrillas in the mountains, and its orders are to leave them no food and no shelter. Its soldiers have killed 705 villagers at Sancheong and Hamyang on 7 February. From the 9th a battalion of the same division kills 719 people of Sinwon in Geochang, 517 of them on the last day in the valley of Baksan, which is 11 or 12 February. About half of the dead of Sinwon are children of 15 or younger."
+  rests_on: ["020.49", "020.50", "020.51", "020.53", "020.54", "020.55", "020.56", "020.57", "020.58", "020.59"]
+  markers: [sancheong, hamyang, sinwon, baksan-valley]
+  battles: []
+- id: disaster-at-hoengseong
+  title: "Disaster at Hoengseong"
+  date: "11–13 February 1951"
+  when: "1951-02-11"
+  until: "1951-02-13"
+  tells: "In the centre the US X Corps has pushed north since 5 February, with South Korean divisions in front and American guns and infantry behind them. On the night of 11 February divisions of three Chinese armies strike the South Korean 8th Division above Hoengseong and break it. The American support is caught on the blocked road from Changbong-ri, and a Dutch battalion holds the edge of Hoengseong until the survivors are through. By the 13th the town is lost, and the way to Wonju and to the flank of Chipyong-ni lies open."
+  rests_on: ["020.60", "020.61", "020.62", "020.63", "020.64", "020.65", "020.66", "020.67", "020.68", "020.69", "020.70", "020.71", "020.72", "020.73", "020.99", "020.109", "020.111"]
+  markers: [hoengseong-february, changbong-ri, hongcheon-february, wonju-february, chipyong-ni-february]
+  battles:
+    - { id: hoengsong-1951, phases: false }
+- id: alone-at-chipyong-ni
+  title: "Alone at Chipyong-ni"
+  date: "13 February 1951"
+  when: "1951-02-13"
+  tells: "After the loss of Hoengseong the 23rd Regiment and the French battalion stand alone at Chipyong-ni, in a tight ring of low hills around the town, with higher hills outside it in Chinese reach. A gap of twelve miles lies between them and the troops before Wonju. The corps wants to pull them back to Yeoju, but Ridgway orders them to hold the town, because it bars the way into the Han valley. How many Chinese came against it is in doubt. The page stops before the first attack of the night, which the phase pages tell."
+  rests_on: ["020.48", "020.68", "020.76", "020.77", "020.78", "020.79", "020.80", "020.81", "020.82", "020.83", "020.84", "020.99"]
+  markers: [chipyong-ni-february, hill-397, goksu-ri, yeoju-february, wonju-february, hoengseong-13-february]
+  battles:
+    - { id: chipyong-ni-1951, phases: true }
+- id: chipyong-ni-the-first-night
+  title: "The First Night"
+  date: "13–14 February 1951"
+  when: "1951-02-13"
+  until: "1951-02-14"
+  tells: "Just after 22:00 on 13 February fire falls on Company C in the north of the ring, and the first assault follows at about 23:30. Then the Chinese attack Company G in the south, the French in the west and the 3rd Battalion in the east. After a last attack on the 3rd Battalion at 06:30 and one on the French an hour later they draw back into the hills. The ring has held. The defenders have lost about a hundred, and Freeman is wounded in the leg but stays."
+  phase_of: chipyong-ni-1951
+  markers: []
+  battles: []
+- id: chipyong-ni-the-second-night
+  title: "The Second Night and the Tanks"
+  date: "14–15 February 1951"
+  when: "1951-02-14"
+  until: "1951-02-15"
+  tells: "By day cargo planes from Japan drop supplies into the ring. After dark the Chinese attack again in the north and the east, and hardest in the south, off Hill 397, where Company G loses the last of its hill at about 03:00 on 15 February. The Rangers and Company B fight all day to get it back, and have it by about 16:30. Colonel Crombez leaves his infantry south of Goksu-ri and breaks through to the ring with 23 tanks at about 17:15, or at 17:00 by another account. The Chinese leave the hills in the evening and the night. The losses of both sides are told here, and the Chinese ones are in dispute."
+  phase_of: chipyong-ni-1951
+  markers: []
+  battles: []
+- id: the-guns-before-wonju
+  title: "The Guns Before Wonju"
+  date: "14–16 February 1951"
+  when: "1951-02-14"
+  until: "1951-02-16"
+  tells: "The Chinese who won at Hoengseong come on toward Wonju on 14 February and push into the line northwest of the town. Seen from the air in the river valley, their columns are broken up by the massed guns of the US X Corps and by planes, and by mid-afternoon the movement has stopped. The fighting fades out by the 16th. With Chipyong-ni held as well, the Chinese drive in the centre has failed."
+  rests_on: ["020.33", "020.61", "020.98", "020.99", "020.100", "020.101", "020.102", "020.103", "020.104", "020.105", "020.106", "020.107", "020.108", "020.109", "020.113"]
+  markers: [wonju-february, hoengseong-14-february, seom-river, chipyong-ni-february]
+  battles:
+    - { id: wonju-1951, phases: false }

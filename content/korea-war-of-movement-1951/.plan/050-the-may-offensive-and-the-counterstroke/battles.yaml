@@ -1,0 +1,213 @@
+# battles.yaml of section 050: the battle agents and the fact checker read it.
+- id: hyon-ni-1951
+  page: one-road-through-hyeon-ri
+  phases: true
+- id: soyang-river-1951
+  page: the-soyang-river
+  phases: false
+  name: "Battle of the Soyang River"
+  date: "16–21 May 1951"
+  site: "Hangye"
+  sides:
+    - name: "UN side"
+      family: usa
+      commanders: []
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Edward Almond", "Clark Ruffner"]
+          strength: "Two regiments and a task force of tanks in line on fifteen miles (Mossman)"
+          strength_claims: ["050.30"]
+          casualties: "72 killed, 158 wounded and 190 missing in the 23rd Infantry and its attachments alone, by 18 May (Mossman)"
+          casualties_claims: ["050.37"]
+          casualties_missing:
+            US 2nd Division: "The figure holds the 23rd Infantry and its attachments by 18 May. No file read gives the loss of the 9th Infantry or of the whole division."
+            US 3rd Division: "No file read gives its losses of these days."
+            US 1st Marine Division: "The claims give the 7 killed and 19 wounded of one battalion in one night (050.51), and the division's losses for all of May (050.81). No file read gives those of this battle."
+        - name: "French battalion"
+          family: un-battalions
+          commanders: []
+          casualties_missing:
+            French battalion: "No file read gives its losses."
+        - name: "Netherlands battalion"
+          family: un-battalions
+          commanders: []
+          casualties_missing:
+            Netherlands battalion: "No file read gives its losses."
+        - name: "South Korea"
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            South Korean 5th Division: "Its units stood on the right flank of the US 2nd Division and fell back with it. No file read gives their losses."
+            South Korean 7th Division: "Its 3rd Regiment stood by Pungam-ri when the US 15th Regiment attacked through it on 19 May (Mossman, chapter XXV). No file read gives the division's losses."
+    - name: "China"
+      family: china
+      commanders: ["Peng Dehuai"]
+      strength: "One division of the 15th Army and two of the 12th on the first evening (Mossman)"
+      strength_claims: ["050.31"]
+      casualties: "By American counts some 800 dead at Hill 800, and 2,228 killed and 1,400 wounded before the 23rd Infantry (Mossman)"
+      casualties_claims: ["050.41", "050.38"]
+      casualties_missing:
+        Chinese 31st Division: "The figure is one American regiment's estimate for three divisions together, by 18 May."
+        Chinese 35th Division: "As the 31st Division: one American regiment's estimate for three divisions together."
+        Chinese 181st Division: "As the 31st Division: one American regiment's estimate for three divisions together."
+        Chinese 34th Division: "Mossman, chapters XXV and XXVI, has it attack on 18 and 20 May. No file read gives its losses."
+        Chinese 44th Division: "Mossman, chapter XXV, has it break the line near Hill 975 in the night of 17 May. No file read gives its losses."
+        Chinese 45th Division: "Mossman, chapter XXV, has its regiments attack Hill 800. The 800 dead are those of one night on one hill."
+        Chinese 180th Division: "The claims give the 112 dead and 82 prisoners the US Marines counted after one night (050.51), and no loss for the battle."
+  outcome: "The UN line bends and holds; the Chinese halt on 21 May"
+- id: yongmun-san-1951
+  page: yongmun-san
+  phases: false
+  name: "Battle of Yongmun-san"
+  date: "17–20 May 1951"
+  site: "Nasan"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Chang Do-yong", "Song Dae-hu"]
+      strength: "The 6th Division, with the three battalions of its 2nd Regiment in the outposts (Encyclopedia of Korean Culture)"
+      strength_claims: ["050.55", "050.58"]
+      casualties: "5 killed and 200 wounded on 20 May alone (Encyclopedia of Korean Culture)"
+      casualties_claims: ["050.61"]
+      casualties_missing:
+        South Korean 6th Division: "The figure is of 20 May alone. The same source says that the two days before brought many wounded, and gives no total."
+    - name: "China"
+      family: china
+      commanders: []
+      strength: "Three divisions of the 63rd Army (Encyclopedia of Korean Culture)"
+      strength_claims: ["050.54"]
+      casualties: "4,912 killed and 9 captured on 20 May alone, by the South Korean count (Encyclopedia of Korean Culture)"
+      casualties_claims: ["050.60"]
+      casualties_missing:
+        Chinese 187th Division: "The figure is the South Korean count for the three divisions together on 20 May alone. No Chinese count was found."
+        Chinese 188th Division: "As the 187th Division: one day's count for three divisions together."
+        Chinese 189th Division: "As the 187th Division: one day's count for three divisions together."
+  outcome: "South Korean victory: the outposts hold, and the division strikes back"
+- id: un-counteroffensive-1951
+  page: the-counterstroke
+  phases: false
+  name: "The May Counteroffensive"
+  date: "20–28 May 1951"
+  site: "Jiam-ri"
+  sides:
+    - name: "UN side"
+      family: usa
+      commanders: ["James Van Fleet"]
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Frank Milburn", "William Hoge", "Edward Almond"]
+          casualties: "341 killed, 2,011 wounded and 195 missing in all units of the IX Corps, for the whole of May (Mossman)"
+          casualties_claims: ["050.80"]
+          casualties_missing:
+            US 7th Division: "The figure is of the whole IX Corps, with its South Korean divisions, and for all of May."
+            US 24th Division: "As the 7th Division: a figure of the whole corps for all of May."
+            US 1st Cavalry Division: "No file read gives its losses in the counterstroke."
+            US 25th Division: "No file read gives its losses in the counterstroke."
+            US 2nd Division: "No file read gives its losses in the counterstroke."
+            US 3rd Division: "No file read gives its losses in the counterstroke."
+            US 1st Marine Division: "Montross gives 75 killed, 8 dead of wounds and 731 wounded for all of May (050.81), and no figure for these days."
+            US 187th Airborne Regiment: "Mossman, chapter XXVI, has it attack up Route 24. No file read gives its losses."
+        - name: "South Korea"
+          family: south-korea
+          commanders: ["Paik Sun-yup", "Chang Do-yong"]
+          casualties_missing:
+            South Korean 1st Division: "No file read gives its losses. Mossman has it enter Munsan on 21 May."
+            South Korean 2nd Division: "Its losses are inside the figure of the US IX Corps for all of May, and no file read gives them apart."
+            South Korean 6th Division: "Its losses are inside the figure of the US IX Corps for all of May, and no file read gives them apart."
+            South Korean 5th Division: "Mossman, chapter XXVI, has it take over the ground between Route 24 and the road by Hyeon-ri from the US 9th Infantry on 25 May. No file read gives its losses."
+            South Korean 7th Division: "Mossman, chapter XXVI, has its 3rd Regiment attack from Pungam-ri on 22 May. No file read gives its losses."
+            South Korean 8th Division: "Mossman, chapter XXVI, has it attached to the US 3rd Division in the advance. No file read gives its losses."
+            South Korean 9th Division: "As the 8th Division: attached to the US 3rd Division. No file read gives its losses."
+            South Korean I Corps: "No file read gives its losses. Its troops entered Yangyang on 26 May."
+    - name: "Communist side"
+      family: china
+      commanders: []
+      casualties: "An estimated 105,000 from 15 to 31 May, by the US Eighth Army (Montross)"
+      casualties_claims: ["050.82"]
+      casualties_missing:
+        Chinese and North Korean armies: "The estimate is the other side's, and counts from 15 May, with the days of the Chinese attack."
+      forces:
+        - name: "China"
+          family: china
+          commanders: ["Peng Dehuai"]
+          casualties: "More than 8,000 of the 12,000 men of the 180th Division (Li), or over 7,000 (Wikipedia); at least 25,000 by the Hwacheon reservoir on 26 to 28 May (Encyclopedia of Korean Culture)"
+          casualties_claims: ["050.73", "050.82"]
+          casualties_cover: [Chinese 180th Division]
+          casualties_missing:
+            Chinese 60th Army: "The figure holds its 180th Division alone."
+            Chinese 20th Army: "No file read gives its losses."
+            Chinese 12th Army: "No file read gives its losses in the withdrawal."
+            Chinese 15th Army: "No file read gives its losses in the withdrawal."
+            Chinese 27th Army: "No file read gives its losses in the withdrawal."
+            Chinese 63rd Army: "No file read gives its losses in the withdrawal."
+            Chinese 64th Army: "No file read gives its losses in the withdrawal."
+        - name: "North Korea"
+          family: north-korea
+          commanders: []
+          casualties_missing:
+            North Korean I Corps: "Mossman, chapter XXVI, has it fall back before the US I Corps. No file read gives its losses."
+            North Korean II Corps: "Mossman, chapter XXVI, has it withdraw by Hyeon-ri and Inje. No file read gives its losses."
+            North Korean V Corps: "Mossman, chapter XXVI, has its 12th Division hold the road to Inje on 26 May. No file read gives its losses."
+  outcome: "UN victory: Kapyong, Chuncheon, Hwacheon and Inje retaken"
+- id: iron-triangle-1951
+  page: the-iron-triangle
+  phases: false
+  name: "Operation Piledriver"
+  date: "3–13 June 1951"
+  site: "the Iron Triangle"
+  sides:
+    - name: "UN side"
+      family: usa
+      commanders: ["James Van Fleet"]
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Frank Milburn", "William Hoge"]
+          strength: "The 1st Cavalry, 3rd, 25th and 7th Divisions (Mossman)"
+          strength_claims: ["050.87"]
+          casualties_missing:
+            US 1st Cavalry Division: "No file read gives the losses of any division in the operation."
+            US 3rd Division: "No file read gives the losses of any division in the operation."
+            US 25th Division: "No file read gives the losses of any division in the operation."
+            US 7th Division: "No file read gives the losses of any division in the operation."
+        - name: "South Korea"
+          family: south-korea
+          commanders: []
+          strength: "The 2nd and 6th Divisions, in the US IX Corps (Mossman)"
+          strength_claims: ["050.87"]
+          casualties_missing:
+            South Korean 2nd Division: "No file read gives the losses of any division in the operation."
+            South Korean 6th Division: "No file read gives the losses of any division in the operation."
+            South Korean 9th Division: "Mossman, chapter XXVI, has it attached to the US 3rd Division, for the attack of the US I Corps. No file read gives the losses of any division in the operation."
+    - name: "China"
+      family: china
+      commanders: ["Peng Dehuai"]
+      casualties_missing:
+        Chinese troops in the Iron Triangle: "No file read gives their losses. No file read but the Chinese Wikipedia article names the army, and its claims are ruled out (050.90 and 050.91)."
+  outcome: "UN advance: Cheorwon and Gimhwa taken, Pyonggang left empty"
+- id: dosol-san-1951
+  page: dosol-san
+  phases: false
+  name: "Battle of Dosol-san"
+  date: "4–19 June 1951"
+  site: "Dosol-san"
+  sides:
+    - name: "South Korea"
+      family: south-korea
+      commanders: ["Kim Dae-sik"]
+      strength: "The Korean Marine regiment, three battalions (Montross)"
+      strength_claims: ["050.97", "050.102"]
+      casualties: "About 700 killed and wounded (Encyclopedia of Korean Culture), more than 500 of them by about 12 June (Montross)"
+      casualties_claims: ["050.105"]
+      casualties_cover: [Korean Marine regiment]
+    - name: "North Korea"
+      family: north-korea
+      commanders: ["Choe Am-lin"]
+      strength: "About 4,200 men (Encyclopedia of Korean Culture), or an estimated regiment met at first (Montross)"
+      strength_claims: ["050.99"]
+      casualties: "2,263 killed and 44 captured, by the South Korean count (Encyclopedia of Korean Culture)"
+      casualties_claims: ["050.106"]
+      casualties_cover: [North Korean 12th Division, North Korean 32nd Division]
+  outcome: "South Korean victory: all 24 heights taken"

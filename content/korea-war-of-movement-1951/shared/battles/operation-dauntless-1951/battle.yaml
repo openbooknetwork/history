@@ -1,0 +1,35 @@
+lnglat: [127.2, 38.13]
+name: "Operation Dauntless"
+date: "11 – 22 April 1951"
+result: "Most of Line Utah reached by 20 April; the Chinese attack of 22 April ends the advance"
+source: https://en.wikipedia.org/wiki/Operation_Dauntless
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["Matthew Ridgway", "James Van Fleet"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Frank Milburn", "William Hoge", "Oliver P. Smith"]
+        strength: "The 3rd, 24th and 25th Divisions, and from 21 April the 1st Marine Division*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Chang Do-yong"]
+        strength: "The 6th Division, from 21 April, and the Korean Marine regiment at the Hwacheon dam*"
+      - name: "British 27th Brigade"
+        color: commonwealth
+        casualties: "The Canadian battalion on 14 April: 5 wounded*"
+      - name: "Turkey"
+        color: un-battalions
+        strength: "One brigade, with the US 25th Division*"
+  - name: "China"
+    color: china
+    commanders: ["Peng Dehuai"]
+    strength: "Rear guards of the 26th and 40th Armies, and the fresh 20th Army by 22 April*"

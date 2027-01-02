@@ -1,0 +1,433 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id. The phase pages of hyon-ni-1951
+# are drawn by the battle agents and have no entry here. The coordinates in a `what` are those the article
+# Battle_of_the_Soyang_River.wiki or UN_May–June_1951_counteroffensive.wiki prints beside the place, or Hwacheon_Dam.wiki.
+one-road-through-hyeon-ri:
+  bbox: [127.7, 37.55, 128.75, 38.2]
+  zones: [south-korea-1951-05-16, north-korea-1950]
+  routes:
+    - id: chinese-armies-1951-to-the-soyang
+      family: china
+      stations: [Chuncheon, Naepyeong-ri, Gwandae-ri]
+      passage: "Mossman, chapter XXV, The Search for the Enemy and The Offensive Resumed"
+      basis: reconstruction
+      why: "Mossman has five armies move east by 16 May into the area along the Soyang between Chuncheon and Inje, the last two round Gwandae-ri. He gives no roads, so the line follows the far bank of the river eastward and stays north of the front."
+  markers:
+    hwacheon-dam-may:
+      name: "the Hwacheon dam"
+      what: "the dam American planes opened with torpedoes; about 38.117 N 127.779 E"
+      note: "American planes torpedo its gates, 1 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.1. The land of the zone names the dam as not in the south's."
+    inje:
+      name: Inje
+      what: "the town north of the front where the North Korean V Corps gathers; the north end of the one road"
+      note: "North Korean troops gather to attack, 16 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.5 and 050.11"
+    hyeon-ri:
+      name: Hyeon-ri
+      what: "the village in the middle of the III Corps's one road, and the site of the battle card; about 37.943 N 128.316 E"
+      note: "The one road of two South Korean divisions runs here"
+      holder: south-korea
+      basis: sourced
+      why: "050.8"
+      rank: 2
+    omachi-pass:
+      name: "the Omachi pass"
+      what: "the pass on the road between Hyeon-ri and Sangnam-ri, the corps's only way back"
+      note: "The only way back from Hyeon-ri"
+      holder: south-korea
+      basis: reconstruction
+      why: "The Encyclopedia of Korean Culture names the pass as the corps's supply route and only way back (050.8), and gives no point. It stands on the road between the two villages, whose places are known."
+      rank: 1
+    sangnam-ri:
+      name: Sangnam-ri
+      what: "the village where the one road comes out of the mountains in the south-west; about 37.875 N 128.257 E"
+      note: "South-west end of the corps's road"
+      holder: south-korea
+      basis: sourced
+      why: "050.8: Mossman's Sangam-ni"
+    hajinbu-ri:
+      name: Hajinbu-ri
+      what: "the village on Route 20, far behind the corps; five miles east of Soksa-ri by Mossman"
+      note: "On Route 20, far behind the front"
+      holder: south-korea
+      basis: sourced
+      why: "050.23 and 050.29. Mossman, chapter XXV, The Battle Shifts East, has it five miles east of Soksa-ri."
+  unmarked:
+    "Seoul": "named for the attack of April; west of the frame"
+    "the Soyang": "the river the map shows; the next page marks it"
+    "Chuncheon": "the west end of the Chinese move; the route passes it, and a later page marks the town"
+    "Gwandae-ri": "where the last two Chinese armies gather; the route ends there"
+    "Naepyeong-ri": "a station of the route"
+    "Gangseon-ri": "the coast end of the South Korean line, which the edge of the zone shows"
+the-soyang-river:
+  bbox: [127.75, 37.55, 128.6, 38.02]
+  zones: [south-korea-1951-05-18, north-korea-1950]
+  routes:
+    - id: chinese-181st-division-1951-putchaetful
+      family: china
+      stations: [Hill 1051, Putchaetful]
+      passage: "Mossman, chapter XXV, The 2d Division: the gap between Hill 1051 and Hill 914, and the valley that leads south-east to Route 24 at Putchaetful"
+      basis: sourced
+    - id: us-3rd-division-1951-pungam-ri
+      family: usa
+      stations: [Seoul, Hoengseong, Pungam-ri]
+      passage: "Mossman, chapter XXV, The Battle Shifts East; Montross, chapter VI, on the 70-mile ride from south-east of Seoul"
+      basis: reconstruction
+      why: "Mossman has the division's headquarters move from the Seoul area to Hoengseong with the 15th Regiment, and that regiment attack at Pungam-ri on 19 May. He gives no road between the three, so the line joins them."
+  markers:
+    soyang-river:
+      name: "the Soyang"
+      what: "the river the Chinese crossed, north of the 2nd Division's line; near Naepyeong-ri"
+      note: "The Chinese cross it in the evening of 16 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.2 and 050.30: the Chinese armies lay along the river, and the front was south of Naepyeong-ri."
+    hill-800:
+      name: Hill 800
+      what: "the hill the 3rd Battalion, 38th Infantry, held under its own shells; the left end of the new line"
+      note: "Held under its own guns' fire, night of 18 to 19 May"
+      holder: south-korea
+      basis: reconstruction
+      why: "050.35 and 050.40. No file gives a point. Mossman has it west of Hill 1051 in the line of the 38th Infantry, ten miles or more from the main road by Gugeler, and the zone puts it at the left of the line."
+    jaun-ri:
+      name: Jaun-ri
+      what: "the village on Route 24 below which the Chinese mined the road; about 37.867 N 128.018 E"
+      note: "The Chinese mine the road half a mile south, 18 May"
+      holder: contested
+      basis: sourced
+      why: "050.34 and 050.36: the US 23rd Infantry leaves it on 18 May with the Chinese in the hills to the west, and they pick over its vehicles by dark."
+      rank: 2
+    hangye:
+      name: Hangye
+      what: "the village on Route 24 where the new line crosses the road; about 37.806 N 127.991 E"
+      note: "The new American line crosses Route 24, 18 May 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.35"
+    pungam-ri:
+      name: Pungam-ri
+      what: "the village that was the deepest point of the Chinese by 18 May, retaken on 19 May; about 37.714 N 128.184 E"
+      note: "Deepest Chinese advance by 18 May; retaken on the 19th"
+      holder: north-korea
+      basis: sourced
+      why: "050.46"
+    soksa-ri:
+      name: Soksa-ri
+      what: "the village on Route 20 lost in the night of 19 May and retaken by the US 3rd Division on 21 May; about 37.638 N 128.495 E"
+      note: "Lost in the night of 19 May, retaken on 21 May"
+      holder: south-korea
+      basis: sourced
+      why: "050.29. It was still southern on 18 May, the day the page opens."
+  unmarked:
+    "Seoul": "where the US 3rd Division comes from; west of the frame, and a route comes from it"
+    "Hill 1051": "where the Chinese broke the line; the route starts there"
+    "Putchaetful": "where the French battalion stood; the route ends there"
+    "Naepyeong-ri": "named for the front of 16 May; the river's marker stands near it"
+    "Chuncheon": "named for the Marines' fight on its road; a later page marks it"
+yongmun-san:
+  bbox: [127.3, 37.5, 127.75, 37.85]
+  zones: [south-korea-1951-05-18, north-korea-1950]
+  routes:
+    - id: chinese-63rd-army-1951-nasan
+      family: china
+      stations: [the Bukhan, Bangha-ri, Nasan]
+      passage: "Encyclopedia of Korean Culture, E0039489, the text: the company found in the valley of Bangha-ri on 17 May, the crossings at dusk, and the attack on the outposts"
+      basis: reconstruction
+      why: "The entry gives the river, the valley and the hill, and no path between them: the line joins them in the order of the days."
+    - id: chinese-189th-division-1951-ureop-san
+      family: china
+      stations: [the Cheongpyeong reservoir, Ureop-san]
+      passage: "Encyclopedia of Korean Culture, E0039489, the text: the reserve division sent against Ureop-san on the left front"
+      basis: reconstruction
+      why: "The entry names the target alone. That the division came from the reservoir is inferred: the outposts lay just south of it, and Ureop-san was their left."
+    - id: south-korean-6th-division-1951-nasan
+      family: south-korea
+      stations: [Yongmun-san, Nasan]
+      passage: "Encyclopedia of Korean Culture, E0039489, the text: the division joins up with its 2nd Regiment on 20 May and strikes back"
+      basis: reconstruction
+      why: "The division's defence was on Yongmun-san and its 2nd Regiment held Nasan: the line joins the two, and the entry gives no road."
+  markers:
+    yongmun-san:
+      name: Yongmun-san
+      what: "the mountain, 1,157 metres, where the South Korean 6th Division prepared its main defence"
+      note: "Main defence of the South Korean 6th Division"
+      holder: south-korea
+      basis: sourced
+      why: "050.52"
+    cheongpyeong-reservoir:
+      name: "the Cheongpyeong reservoir"
+      what: "the lake on the Bukhan in front of the outposts"
+      note: "One regiment holds the hills to its south, May 1951"
+      holder: contested
+      basis: sourced
+      why: "050.55 and 050.56: the outposts lie south of it and the Chinese come over the river it is part of."
+    bukhan-river-may:
+      name: "the Bukhan"
+      what: "the river the Chinese cross at dusk on 17 May, by the valley of Bangha-ri"
+      note: "The Chinese start to cross at dusk, 17 May 1951"
+      holder: contested
+      basis: reconstruction
+      why: "050.56. The source has them cross in many places, and names the valley of Bangha-ri alone: the marker stands on the river there."
+    nasan:
+      name: Nasan
+      what: "the hill of the 1st Battalion, in the middle of the outposts, and near the battle card"
+      note: "Held hand to hand, night of 19 to 20 May 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.58"
+    ureop-san:
+      name: Ureop-san
+      what: "the hill on the left front that the Chinese reserve division attacks"
+      note: "The Chinese send in their reserve, 19 May 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.57"
+  unmarked:
+    "Seoul": "named for the direction alone; west of the frame"
+    "Hill 353": "the 3rd Battalion's hill; no file gives its place"
+    "Hill 427": "the 2nd Battalion's hill; no file gives its place"
+    "Bangha-ri": "a station of the route"
+    "Sachang-ri": "where the division broke in April; off the frame, and marked in the section before"
+the-counterstroke:
+  bbox: [127.4, 37.7, 128.3, 38.22]
+  zones: [south-korea-1951-05-20, north-korea-1950]
+  routes:
+    - id: us-21st-infantry-1951-jiam-ri
+      family: usa
+      stations: [Kapyong, Jiam-ri]
+      passage: "Mossman, chapter XXVI: the road that leaves Route 17 at Kapyong and runs north-east to Jiam-ri"
+      basis: sourced
+    - id: us-17th-infantry-1951-hwacheon
+      family: usa
+      stations: [Chuncheon, Jiam-ri, Hwacheon]
+      passage: "Mossman, chapter XXVI: north from Chuncheon on 25 May, the meeting near Jiam-ri on 26 May, and up Route 17 into Hwacheon on 27 May"
+      basis: sourced
+    - id: us-2nd-division-1951-inje
+      family: usa
+      stations: [Hangye, Jaun-ri, Inje]
+      passage: "Mossman, chapter XXVI: the 2nd Division up Route 24 from Hangye, and Task Force Baker into Inje on 27 May"
+      basis: sourced
+    - id: chinese-armies-1951-hwacheon
+      family: china
+      stations: [Naepyeong-ri, Hwacheon]
+      passage: "Mossman, chapter XXVI: the columns air observers saw at noon on 25 May"
+      basis: reconstruction
+      why: "Mossman has troops of the 12th and 15th Armies come out of the X Corps's ground, pass south of the Hwacheon reservoir and head north-west for Hwacheon. Where they started is inferred from the place these armies attacked from, round Naepyeong-ri. The line runs south of the reservoir."
+  markers:
+    kapyong-may:
+      name: Kapyong
+      what: "the town the US 24th Division takes on 23 May"
+      note: "Taken by American tanks and infantry, 23 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.68. The page opens on 20 May, before the town is won."
+    chuncheon-may:
+      name: Chuncheon
+      what: "the town American tanks enter on 24 May and hold from 25 May"
+      note: "American tanks drive in, late on 24 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.69"
+    jiam-ri:
+      name: Jiam-ri
+      what: "the village near which the two American regiments meet on 26 May, and the site of the battle card; about 37.98 N 127.606 E"
+      note: "Two American regiments meet and shut the trap, 26 May"
+      holder: north-korea
+      basis: sourced
+      why: "050.70"
+    hwacheon-may:
+      name: Hwacheon
+      what: "the road centre the IX Corps wanted, entered on 27 May"
+      note: "American infantry enter at 14:00, 27 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.75: the US Army history gives the hour, and the South Korean account has 28 May, which the text tells."
+      rank: 2
+    hwacheon-reservoir-may:
+      name: "the Hwacheon reservoir"
+      what: "the lake south of which the Chinese columns escape, later named Paroho"
+      note: "Chinese columns pass south of it to get away, May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.76 and 050.77"
+      rank: 1
+    inje-retaken:
+      name: Inje
+      what: "the town the US 2nd Division's tanks enter on 27 May; a marker of its own, since the page on Hyeon-ri has another event for the town"
+      note: "American tanks enter at 14:30, 27 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.78"
+  unmarked:
+    "Hyeon-ri": "retaken at dusk on 27 May; the first page of the section marks it, and it stands at the edge of the frame"
+    "Yangyang": "retaken by the South Koreans on 26 May; on the coast, off the frame"
+    "Hajinbu-ri": "where the deepest Chinese units turn back; south-east of the frame"
+    "Hangye": "the start of a route"
+the-iron-triangle:
+  bbox: [127.0, 38.05, 127.8, 38.47]
+  zones: [south-korea-1951-06-03, north-korea-1950]
+  routes:
+    - id: us-3rd-division-1951-cheorwon
+      family: usa
+      stations: [the Hantan, Cheorwon]
+      passage: "Mossman, chapter XXVII, Operation Piledriver: the 3rd Division on Route 33"
+      basis: reconstruction
+      why: "Mossman gives the road and the goal, and no starting place. The division starts from the front of 3 June, north of the crossing of the Hantan, and the line follows Route 33 from there."
+    - id: us-25th-division-1951-gimhwa
+      family: usa
+      stations: [Yeongpyeong, Gimhwa]
+      passage: "Mossman, chapter XXVII, Operation Piledriver: the 25th Division astride Route 3; chapter XXVI, Counterattack, for its road of May toward the valley of Yeongpyeong"
+      basis: reconstruction
+      why: "Mossman gives the road and the goal. That it starts by Yeongpyeong is inferred from the road centre the division was sent toward in May."
+    - id: us-7th-division-1951-gimhwa
+      family: usa
+      stations: [Hwacheon, Gimhwa]
+      passage: "Mossman, chapter XXVII, Operation Piledriver: the South Korean 2nd and US 7th Divisions along Route 17, which leads north-west from Hwacheon into the Iron Triangle"
+      basis: sourced
+    - id: tank-patrol-1951-cheorwon-pyonggang
+      family: usa
+      stations: [Cheorwon, Pyonggang]
+      passage: "Mossman, chapter XXVII, Operation Piledriver: patrols up each side of the Iron Triangle on 13 June"
+      basis: sourced
+    - id: tank-patrol-1951-gimhwa-pyonggang
+      family: usa
+      stations: [Gimhwa, Pyonggang]
+      passage: "Mossman, chapter XXVII, Operation Piledriver: patrols up each side of the Iron Triangle on 13 June"
+      basis: sourced
+  markers:
+    jail-ri:
+      name: Jail-ri
+      what: "the village the Canadians took and left on 30 May, with the mountain Kakhul-bong above it"
+      note: "Canadians take it and are pulled back, 30 May 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.84. The land of the zone names it as not in the south's."
+    cheorwon-june:
+      name: Cheorwon
+      what: "the western foot of the Iron Triangle, the goal of the US 3rd Division"
+      note: "In American hands by 11 June 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.92. The page opens on 3 June, before the town is won."
+    gimhwa-june:
+      name: Gimhwa
+      what: "the eastern foot of the Iron Triangle, the goal of the US 25th Division"
+      note: "In American hands by 11 June 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.92"
+    pyonggang-june:
+      name: Pyonggang
+      what: "the top of the Iron Triangle, and not Pyongyang, the northern capital"
+      note: "Tanks find it empty and turn back, 13 June 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.93"
+    hwacheon-june:
+      name: Hwacheon
+      what: "the town the attack along Route 17 starts from; a marker of its own, since the page before shows it in Chinese hands"
+      note: "The attack up Route 17 starts here, June 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.87 and the land of the zone"
+  unmarked:
+    "the Iron Triangle": "its three corners are marked"
+    "Pyongyang": "named only to set it apart from Pyonggang; far off the frame"
+    "Kakhul-bong": "the mountain above Jail-ri, which carries the event"
+    "the Hantan": "a station of a route"
+dosol-san:
+  bbox: [127.92, 38.05, 128.28, 38.34]
+  zones: [south-korea-1951-06-03, north-korea-1950]
+  routes:
+    - id: korean-marines-1951-daeam-san
+      family: south-korea
+      stations: [Yanggu, Hill 1122, Hill 1218, Daeam-san]
+      passage: "Montross, chapter VII, KMC Regiment Launches Night Attack"
+      basis: reconstruction
+      why: "Montross has the main range run north-east from Yanggu to Daeam-san, with Hill 1122, then Hill 1218, then Daeam-san in order along its back. No file gives a point for the two hills, so they stand on that ridge in that order, and the line is the ridge and no road. Where Dosol-san lies in the order no file says."
+  markers:
+    yanggu:
+      name: Yanggu
+      what: "the burnt-out town the US 7th Marines held from 31 May, south-west of the mountain"
+      note: "In the US Marines' hands since 31 May 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.96"
+    dosol-san:
+      name: Dosol-san
+      what: "the mountain, 1,148 metres, that gives the battle its name; the site of the card"
+      note: "All 24 heights are won on 19 June 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.97 and 050.104: 19 June is the story's day, and the text tells of 20 June. On 4 June the North Koreans hold it."
+      rank: 2
+    daeam-san:
+      name: Daeam-san
+      what: "the key height, 1,316 metres"
+      note: "The key height, lost after the night attack of June"
+      holder: north-korea
+      basis: sourced
+      why: "050.101"
+      rank: 1
+    punchbowl:
+      name: "the Punchbowl"
+      what: "the ring of mountains north of the battle"
+      note: "The ring of mountains the advance aims for"
+      holder: north-korea
+      basis: sourced
+      why: "050.109"
+  unmarked:
+    "Hill 1122": "the hill won in the night attack; no file gives its point, and the route passes it"
+    "Hill 1218": "as Hill 1122"
+    "Inje": "the next town to the east; earlier pages mark it"
+malik-speaks:
+  bbox: [126.4, 37.45, 128.65, 38.55]
+  zones: [south-korea-1951-06-23, north-korea-1950]
+  markers:
+    kaesong-june:
+      name: Kaesong
+      what: "the town where the talks open"
+      note: "Cease-fire talks open here on 10 July 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.119. The land of the south's zone names it as not in it. Two accounts have it between the lines and one north of the front (050.121), and the text says so."
+    cheorwon-held:
+      name: Cheorwon
+      what: "the western foot of the Iron Triangle, behind the UN line; a marker of its own, since it changed hands"
+      note: "On the UN side of the front, June 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.92 and 050.120"
+    gimhwa-held:
+      name: Gimhwa
+      what: "the eastern foot of the Iron Triangle, behind the UN line; a marker of its own, since it changed hands"
+      note: "On the UN side of the front, June 1951"
+      holder: south-korea
+      basis: sourced
+      why: "050.92 and 050.120"
+    punchbowl-rim:
+      name: "the Punchbowl"
+      what: "the ring of mountains whose southern rim the front follows"
+      note: "The front follows its southern rim, June 1951"
+      holder: north-korea
+      basis: sourced
+      why: "050.120. The land of the zone leaves its floor out of the south's."
+    seoul-june:
+      name: Seoul
+      what: "the capital, behind the UN line"
+      note: "Behind the UN line as talk of a cease-fire begins"
+      holder: south-korea
+      basis: sourced
+      why: "050.120"
+  unmarked:
+    "the Iron Triangle": "its two southern corners are marked"
+    "the 38th parallel": "a line of latitude named in Malik's words, and no place to mark"
+    "Korea": "the whole country"
+    "Chodo-ri": "the coast end of the front, which the edge of the zone shows"
+    "the Imjin": "the river of the west end of the front; the map shows it"
+    "Moscow": "far off the frame, named for the Soviet government"
+    "Washington": "far off the frame, named for the American government"

@@ -1,0 +1,32 @@
+lnglat: [127.94, 37.315]
+name: "Wonju and Hill 247"
+date: "7–13 January 1951"
+result: "The North Koreans take Wonju and are stopped at Hill 247"
+source: https://en.wikipedia.org/wiki/First_and_second_battles_of_Wonju
+default_language: en
+images: [second-division-south-of-wonju]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["Edward Almond"]
+    forces:
+      - name: "US 2nd Division"
+        color: usa
+        commanders: ["Robert McClure", "Paul Freeman"]
+      - name: "French battalion"
+        color: un-battalions
+        commanders: ["Ralph Monclar"]
+      - name: "Netherlands battalion"
+        color: un-battalions
+        commanders: ["Marinus den Ouden"]
+      - name: "South Korean army"
+        color: south-korea
+  - name: "North Korean army"
+    color: north-korea
+    commanders: ["Pang Ho-san", "Choe Hyon"]
+    casualties: "200 killed on 8 January, 2,000 killed or wounded on 10 January, and over 1,100 killed on 11 and 12 January*"

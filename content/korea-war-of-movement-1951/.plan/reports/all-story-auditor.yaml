@@ -1,0 +1,61 @@
+task: audit-story-f7209041
+round: 1
+fixed:
+  maps 020: 3
+  maps 050: 1
+  battle 040 imjin-river-1951: 1
+  texts 010: 1
+  texts 050: 2
+sent_back: {}
+plan_faults:
+- file: content/korea-war-of-movement-1951/shared/battles/chipyong-ni-1951/battle.yaml
+  fault: 'The Chinese strength reads "No more than six regiments in the attack, 32,000 men, or three regiments with
+    about 3,000 men", as if the six regiments were the 32,000. They are two accounts. Mossman has no more than six
+    regiments in the attack; Li has 32,000 Chinese troops and no count of regiments in the attack (020.84). The card
+    is the plan''s, so it stands as it was. Proposed answer: "32,000 men in all; or no more than six regiments in the
+    attack, or three with about 3,000 men*".'
+- file: the section plans of 020 and 040, pages alone-at-chipyong-ni and the-imjin-river
+  fault: 'Both pages hold the card of a battle with phase pages, and both have no route, so neither map shows the
+    Chinese coming to the field, though the texts tell it ("Battle plans" in agents/pages.md; 020.85, 040.40). Seen in the
+    built maps; the section plans were not read, so a reason may stand there. Proposed answer: for the Imjin one
+    route of the 63rd Army to the river between Gorangpo and the mouth of the Hantan (040.40); for Chipyong-ni leave
+    it, unless a source gives a way for the Chinese.'
+- file: content/korea-war-of-movement-1951/.plan, the notes of four markers in the maps of 020 and 050
+  fault: 'andong-january, hill-397 and jaun-ri counted in miles where the texts use kilometres, and hongcheon-february
+    named Operation Roundup, which no text explains. The scripts now set these notes over the plan''s, which keeps the
+    old words.'
+unresolved:
+- 'The dead of the National Defence Corps, and the day of its end: national-defence-corps.'
+- 'The British losses north of Seoul, and which Chinese army cut the rearguard off: british-rearguard.'
+- 'The dead of the cave near Danyang, and the last day and the dead on Ganghwa: bombs-behind-the-front.'
+- 'The day 517 people of Sinwon were shot, and the count of the children: the-villages-of-the-south.'
+- 'The Chinese force and losses at Chipyong-ni, and why the Chinese left: alone-at-chipyong-ni, chipyong-ni-the-second-night.'
+- 'The hour of the attack at Sachang-ri, and the Chinese divisions in it: the-gap-at-sachang-ri.'
+- 'How near the relief column came to Hill 235: imjin-river-hill-235.'
+- 'The Chinese divisions, the Chinese losses and the Australian losses at Kapyong: kapyong, kapyong-the-night-at-the-ford, kapyong-hill-677.'
+- 'Which Chinese unit closed the road behind Hyeon-ri, and the day the III Corps was dissolved: hyeon-ri-the-pass-is-lost, hyeon-ri-into-the-mountains.'
+- 'How many Chinese got away in May: the-counterstroke.'
+- 'The day the last of Dosol-san was taken: dosol-san.'
+- 'Why Moscow spoke in June: malik-speaks.'
+build: 'harita check: ok, 70 image placeholders wait. Built without --strict, as the dispatch says. After the fix of the
+  Imjin water no warning is left but those of images. No --no-store build was made.'
+checked: 'All 44 pages and all 25 cards were read against the digest. Every page was captured at 390 by 780 in the dark
+  theme and eight pages, from all sections, in the light one. Passages were opened in the source files for a selection of
+  the claims, and not for every one; the other figures were checked against the digest alone.'
+unclear:
+- 'audit_story.md lists the cards among the work to judge, but does not say that the card of a battle with phase pages is
+  the plan''s and a card alone belongs to the texts of its section. story/battles.py and story/texts.py say it.'
+files_changed:
+- content/korea-war-of-movement-1951/.plans/pages020.mjs
+- content/korea-war-of-movement-1951/.plans/pages050.mjs
+- content/korea-war-of-movement-1951/.plans/imjin-river-1951.mjs
+- content/korea-war-of-movement-1951/pages/020-ridgway-turns-the-army/010-bombs-behind-the-front/markers.yaml
+- content/korea-war-of-movement-1951/pages/020-ridgway-turns-the-army/010-bombs-behind-the-front/routes/north-korean-10th-division-1951-andong.geojson
+- content/korea-war-of-movement-1951/pages/020-ridgway-turns-the-army/050-disaster-at-hoengseong/markers.yaml
+- content/korea-war-of-movement-1951/pages/020-ridgway-turns-the-army/060-alone-at-chipyong-ni/markers.yaml
+- content/korea-war-of-movement-1951/pages/040-the-april-offensive/040-imjin-river-the-crossing/page.yaml
+- content/korea-war-of-movement-1951/pages/040-the-april-offensive/050-imjin-river-hill-235/page.yaml
+- content/korea-war-of-movement-1951/pages/050-the-may-offensive-and-the-counterstroke/050-the-soyang-river/markers.yaml
+- content/korea-war-of-movement-1951/shared/battles/goyang-british-1951/battle.yaml
+- content/korea-war-of-movement-1951/shared/battles/soyang-river-1951/battle.yaml
+- content/korea-war-of-movement-1951/shared/battles/un-counteroffensive-1951/battle.yaml

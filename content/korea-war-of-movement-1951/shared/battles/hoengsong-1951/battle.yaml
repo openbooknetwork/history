@@ -1,0 +1,40 @@
+lnglat: [127.97, 37.54]
+name: "Battle of Hoengseong"
+date: "11 to 13 February 1951"
+result: "Chinese and North Korean victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Hoengsong
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  un-battalions: { color: "#5b6470", color_dark: "#b4bfca" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "US X Corps"
+    color: south-korea
+    commanders: ["Edward Almond"]
+    forces:
+      - name: "South Korea"
+        color: south-korea
+        commanders: []
+        casualties: "About 9,800, of them 7,465 dead or missing in the 8th Division*"
+      - name: "United States"
+        color: usa
+        commanders: []
+        casualties: "About 1,900*"
+      - name: "Netherlands battalion"
+        color: un-battalions
+        commanders: ["Marinus den Ouden"]
+        casualties: "About 100*"
+  - name: "Chinese and North Koreans"
+    color: china
+    commanders: ["Peng Dehuai"]
+    forces:
+      - name: "China"
+        color: china
+        commanders: []
+        strength: "Four armies, the 39th, 40th, 42nd and 66th*"
+      - name: "North Korea"
+        color: north-korea
+        commanders: []

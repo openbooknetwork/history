@@ -1,0 +1,37 @@
+lnglat: [127.3, 38.03]
+name: "Operation Rugged"
+date: "2 – 9 April 1951"
+result: "All but two corps on Line Kansas by 9 April"
+source: https://en.wikipedia.org/wiki/Operation_Rugged
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  commonwealth: { color: "#5b7d1c", color_dark: "#a4cf5a" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "United Nations Command"
+    color: usa
+    commanders: ["Matthew Ridgway"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Frank Milburn", "William Hoge", "Edward Almond"]
+        strength: "The I, IX and X Corps*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Yu Jae-hung"]
+        strength: "The I and III Corps, and the 6th Division in the US IX Corps*"
+      - name: "British 27th Brigade"
+        color: commonwealth
+  - name: "China and North Korea"
+    color: china
+    commanders: ["Peng Dehuai"]
+    forces:
+      - name: "China"
+        color: china
+        strength: "Parts of the 26th, 39th and 40th Armies*"
+      - name: "North Korea"
+        color: north-korea
+        strength: "The III Corps*"

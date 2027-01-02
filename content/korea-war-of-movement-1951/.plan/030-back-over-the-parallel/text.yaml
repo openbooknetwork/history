@@ -1,0 +1,308 @@
+# text.yaml of section 030: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "21 February – 22 April 1951"
+  opens: "On 21 February 1951 the front runs along the south bank of the Han at Seoul, between Hoengseong and Wonju, and south of Pyeongchang to the east coast above Jumunjin. The Chinese and the North Koreans hold Seoul. Their attack of February has been stopped at Chipyong-ni and before Wonju, and they have begun to go back. The reader has been told how Ridgway brought the Eighth Army north again, and who he, MacArthur and Peng are; a few words say so again, since a reader may open any page first."
+  introduces: [Bryant Moore, Oliver P. Smith, William Hoge, Harry S. Truman, James Van Fleet, Joseph Martin, Line Arizona, Line Kansas, Line Utah, the Iron Triangle, Pyonggang, Cheorwon, Gimhwa, Sinuiju, the Yesong, the Bukhan, the Hantan, the Hwacheon reservoir, the Hwacheon dam, Yangyang, Tokyo, Washington]
+  hands_on: "On 22 April 1951 the south and its allies hold Seoul and a line above the 38th parallel, from the Imjin over a bulge toward the Iron Triangle to the coast above Yangyang. Van Fleet commands the Eighth Army, and Ridgway is in Tokyo in the place of MacArthur. The Chinese have brought fresh armies to the front. Left unsettled: the great attack that Peng has promised his generals begins that evening, and the next section opens with it."
+  left_out:
+    - { event: "The US 1st Marine Division's losses in one attack near Hongcheon on 15 March (030.36).", why: "A detail of one hill. The plan of the card names it, and the text has the corps's losses." }
+    - { event: "A South Korean battalion surprises a Chinese one above the Hongcheon River on 19 March (030.39).", why: "A single small fight that changes nothing on the map." }
+    - { event: "The Australian losses at Maehwa-san (030.38).", why: "Ruled out: it rests on Wikipedia alone." }
+    - { event: "The American losses of the whole of Operation Ripper (030.40).", why: "Ruled out: it rests on Wikipedia alone." }
+    - { event: "The 4th Ranger Company's losses on Hill 205 (030.64).", why: "A detail of one company, part of which is in the figure for 23 March." }
+    - { event: "Sixteen US Marine aircraft are shot down from 1 to 21 April (030.121).", why: "The war in the air is another story of the collection." }
+pages:
+  operation-killer:
+    account: >-
+      On 21 February 1951 two American corps attack north, the IX Corps from Wonju toward Hoengseong and the X Corps
+      toward Pyeongchang. Ridgway has chosen the name, Operation Killer, and the name is the aim: to cut off and
+      destroy the Chinese and the North Koreans east of the Han, south of a line from Yangpyeong to the hills above
+      Pyeongchang. South Korean divisions and the British 27th Brigade attack beside the
+      Americans.
+
+      Peng decided on 17 February to go back to the 38th parallel behind a few defensive fights, by a Chinese
+      historian's account. By the morning of the attack the enemy has had at least three days to leave. The weather
+      then helps him. On 21 February it turns warm, and rain falls for four days. Rivers run fast and full of ice, low
+      bridges are washed out and roads turn to mud. The troops are kept supplied from the air. On 24 February General Moore,
+      who commands the IX Corps, dies of a heart attack after his helicopter falls into the Han, and the Marine general
+      Smith takes his place for a time.
+
+      The rear guards fight hard in places. They hold the British brigade at a pass north-west of Hoengseong until
+      27 February. Near Soksa-ri in the east a South Korean regiment runs into an ambush on 3 March and loses almost a
+      thousand men. US Marines clear Hoengseong on 2 March, and by 6 March the two corps are on or near their line.
+      They have the ground. Most of the enemy has got away north, and the main aim has failed.
+
+      The map shows the two thrusts and the front of 21 February, from which they start.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XVI, \"The Killer Operation\" (lines 26767-27660): the plan, the weather, the death of Moore, the line of 6 March" }
+      - { file: ".references/gutenberg.org-cache-epub-65010-pg65010.txt.txt", read: "the passages on Operation Killer, from line 3050: the Marines at Hoengseong, and their losses" }
+      - { file: ".references/web.archive.org-web-2020id-http-publications.gc.ca-collections-collection-2009-forces-DA3-4965E.txt", read: "\"The First Encounters\": the Canadians and the Australians, 21 to 28 February" }
+      - { file: ".references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt", read: "the end of the fourth campaign: the decision of Peng on 17 February" }
+    passages: ["Mossman, ch. XVI, \"The Killer Operation\"", "Montross, on Operation Killer", "Wood, \"The First Encounters\""]
+    disputes:
+      - { claim: "030.1", how: "The page opens on 21 February, as the histories have it. A note says that some date the operation from 20 February, the day it was planned." }
+      - { claim: "030.10", how: "The body has 24 February, by Mossman and the US Marine history. No note is needed for the one study that has the 23rd." }
+      - { claim: "030.13", how: "The body has the two corps on or near their line by 6 March. A note says that other accounts have the goals reached by the end of February." }
+      - { claim: "030.16", how: "The card's note says that the count is that of the US IX Corps itself." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XVI."
+      - "Lynn Montross and others, US Marine Operations in Korea, vol. IV, The East-Central Front."
+      - "Herbert Fairlie Wood, Strange Battleground (Canadian official history), \"The First Encounters\"."
+      - "Xiaobing Li, \"China's War for Korea\", In from the Cold (ANU Press), ch. 3."
+    images:
+      - { name: operation-killer-mud-1951, shows: "American troops or vehicles on a muddy road or at a washed-out bridge during Operation Killer, February or March 1951" }
+      - { name: hoengseong-marines-1951, shows: "US Marines near Hoengseong, late February or early March 1951", "on": marker hoengseong-march }
+  across-the-han:
+    account: >-
+      On 7 March 1951 the Eighth Army attacks again, in Operation Ripper. Its first aim is the same as in February: to
+      destroy enemy troops and supplies and to hinder a new offensive. Its second is Seoul. The army will not attack
+      the city. The US 25th Division crosses the Han to the east of it before daylight, on both sides of the mouth of
+      the Bukhan, after a heavy bombardment, and reaches the north bank almost unopposed. From there it threatens to
+      surround the troops who hold Seoul, so that they leave by themselves. The next page tells that they do.
+
+      The main attack is in the centre. Four divisions of the US IX Corps, three American and one South Korean, climb
+      north side by side, and the US X Corps goes forward on their right. The Chinese and the North Koreans leave small
+      rear guards, which sometimes fight hard and more often fire from far off and go. Behind them the Chinese change
+      the armies at the front. In the first week the IX Corps loses 1,158 men, 158 of them killed.
+
+      On 15 March US Marines enter Hongcheon and find it ruined and undefended. Small bombs dropped by American aircraft
+      lie in its streets and go off when they are touched. On 21 March American tanks enter Chuncheon and find neither
+      troops nor supplies. By the end of the month the army stands at or close to the 38th parallel, 25 to 30 miles
+      north of where it began. The bulk of the enemy is again out of reach.
+
+      The map shows the crossing east of Seoul, the way of the Marines to Hongcheon and that of the tanks to Chuncheon.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XVII, \"Operation Ripper\" (lines 28008-29740), but for \"Seoul Retaken\"" }
+      - { file: ".references/gutenberg.org-cache-epub-65010-pg65010.txt.txt", read: "the passages on Operation Ripper: Hongcheon on 15 March, and the losses of 7 to 13 March" }
+      - { file: ".references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo92564-pdf-GOVPUB-D114-PURL-gpo92564.txt", read: "the passages on Operation Ripper" }
+      - { file: ".references/web.archive.org-web-2020id-http-publications.gc.ca-collections-collection-2009-forces-DA3-4965E.txt", read: "\"The First Encounters\": Hill 532 on 7 and 8 March" }
+    passages: ["Mossman, ch. XVII, \"Operation Ripper\"", "Montross, on Operation Ripper"]
+    disputes:
+      - { claim: "030.30", how: "The body has American tanks in the town on 21 March. A note says that one account has American cavalry there on 19 March, and another has the town secured on 22 March." }
+      - { claim: "030.33", how: "The card's note says that the count is the US Eighth Army's own, and that it starts on 1 March, before the operation." }
+      - { claim: "030.34", how: "The body says that the figure is for the first week and for one corps." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XVII."
+      - "Lynn Montross and others, US Marine Operations in Korea, vol. IV, The East-Central Front."
+      - "US Army, The Korean War: Restoring the Balance, 25 January–8 July 1951."
+      - "Herbert Fairlie Wood, Strange Battleground (Canadian official history), \"The First Encounters\"."
+    images:
+      - { name: han-crossing-march-1951, shows: "men of the US 25th Division crossing the Han by boat or bridge, 7 March 1951", "on": marker han-crossing-march }
+      - { name: hongcheon-ruins-1951, shows: "the ruined town of Hongcheon, or US Marines in it, March 1951" }
+  seoul-retaken:
+    account: >-
+      On the afternoon of 14 March 1951 five patrols of the South Korean 1st Division enter Seoul. They meet no enemy.
+      One of them climbs to the dome of the capitol and raises the South Korean flag. The defenders have gone because
+      the American crossing of 7 March, east of the city, threatened to surround them, and because the Chinese command
+      then ordered its troops back to the north of the 38th parallel. Airmen saw columns leave on 12 March. On 16 March a
+      regiment of the South Korean division moves through the city to the hills beyond it.
+
+      It is the fourth time in nine months that Seoul has changed hands, and it is the last. The city lies in ruins
+      after the bombing, the shelling and the fires of the winter. Power and water are cut. About 200,000 people are
+      left of 1.5 million, and there is too little food even for them. The government stays in Busan for the time being,
+      and the authorities try to keep the people who fled from coming back yet.
+
+      The Chinese have given up the city and not the war. On the same 14 March, by a Chinese historian's account, Peng
+      tells his generals that the next campaign will be the decisive battle. Three fresh armies have crossed the Yalu at
+      Sinuiju in the last two weeks of February and gather north-west of Seoul, just above the parallel. More are still
+      coming in. By the same historian the Chinese in Korea grow from 450,000 in January to 950,000 by the middle of
+      April.
+
+      The map shows Seoul on the southern side of the front, and the way of the fresh armies from the Yalu.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XVII, \"Operation Ripper\": the enemy buildup (lines 28689-29230) and \"Seoul Retaken\" (lines 29300-29520)" }
+      - { file: ".references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt", read: "the end of the fourth campaign and the plan of the fifth: the words of Peng, and the numbers" }
+      - { file: ".references/gutenberg.org-cache-epub-65010-pg65010.txt.txt", read: "the passage on Seoul in the middle of March: the ruins and the people" }
+    passages: ["Mossman, ch. XVII, \"Seoul Retaken\"", "Li, ch. 3, on the plan of the fifth campaign"]
+    disputes:
+      - { claim: "030.41", how: "The body has the afternoon of 14 March. A note says that other accounts have the South Koreans in the city in the night that followed, or on 15 March." }
+      - { claim: "030.49", how: "The body gives the words as a Chinese historian reports them. A note says that he alone gives the day, and that his own reference for the speech carries another date." }
+      - { claim: "030.50", how: "The body names no army of the second group, on which the accounts differ. It says that more are still coming in." }
+      - { claim: "030.52", how: "The body gives the two numbers as the Chinese historian's. A note says that he follows the memoir of a Chinese general." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XVII."
+      - "Xiaobing Li, \"China's War for Korea\", In from the Cold (ANU Press), ch. 3."
+      - "Lynn Montross and others, US Marine Operations in Korea, vol. IV, The East-Central Front."
+    images:
+      - { name: seoul-capitol-march-1951, shows: "the capitol in Seoul, damaged, in March 1951, with the South Korean flag if it can be had", "on": marker seoul-march }
+      - { name: seoul-ruins-march-1951, shows: "the ruins of Seoul or its people among them, spring 1951" }
+  the-drop-at-munsan:
+    account: >-
+      North of Seoul the North Korean I Corps stands west of Uijeongbu with the Imjin at its back. Its road home runs
+      through Munsan, and Ridgway means to close it. From 09:00 on 23 March 1951 about 3,450 American paratroopers, two
+      Ranger companies with them, jump at Munsan in Operation Tomahawk. By a mistake of the aircraft most of one
+      battalion comes down in the wrong place. Before nightfall the Americans hold the ground they came for.
+
+      Few enemies are there. Most of the North Korean corps went back over the river well before, and the paratroopers
+      meet a few hundred men of one regiment. Prisoners say that they were warned of the drop two days earlier. A column
+      of tanks, Task Force Growdon, left the front above Seoul shortly after 07:00. No position on the road holds it up,
+      but mines do: it lifts or explodes over 150. Its head reaches Munsan that evening and its tail the next morning.
+      Behind it comes the South Korean 1st Division, which takes over at Munsan on 24 March.
+
+      To the east the US 3rd Division has entered Uijeongbu undefended, and the Chinese 26th Army stops it in the hills
+      just beyond. So the paratroopers turn east on the evening of 24 March, to take the heights on the road behind those Chinese.
+      Rain, landslides and want of fuel hold them back. They take Hill 228 on 27 March and the heights across the road on
+      28 March, after a day's fight. The Chinese have been pulling back since 25 March, and they get away too.
+
+      The map shows the tanks' way up to Munsan, and the two ways that meet on the road north of Uijeongbu.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XVIII, \"Advance to the Parallel\" (lines 29857-30610)" }
+      - { file: ".references/archive.org-download-DTIC-ADA137450-DTIC-ADA137450-djvu.txt.txt", read: "the passage on the drop at Munsan (pages 351-354 of the book): the aircraft, the numbers, the prisoners" }
+      - { file: ".references/arsof-history.org-articles-v6n2-buffaloes-in-korea-page-1.txt", read: "the jump at Munsan and the march east" }
+    passages: ["Mossman, ch. XVIII, \"Advance to the Parallel\"", "Futrell, p. 351-354"]
+    disputes:
+      - { claim: "030.53", how: "The body has 23 March. No note is needed for the one pamphlet that has the 22nd." }
+      - { claim: "030.59", how: "The body says that evening and gives no hour." }
+      - { claim: "030.62", how: "The card's note says that the 19 are battle casualties of 23 March, 1 killed and 18 wounded by the US Air Force history, and that the history of the Rangers names a Ranger killed that day." }
+      - { claim: "030.63", how: "The card gives both American counts, and its note names the author of each." }
+      - { claim: "030.68", how: "The body has the heights taken on 27 and 28 March, and gives no day for the meeting with the US 3rd Division." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XVIII."
+      - "Robert F. Futrell, The United States Air Force in Korea, p. 351-354."
+      - "Charles H. Briscoe, \"Buffaloes in Korea\", Veritas 6/2 (2010)."
+    images:
+      - { name: munsan-paratroopers-1951, shows: "men of the US 187th Airborne Regiment jumping or landing at Munsan, 23 March 1951", "on": card munsan-ni-drop-1951 }
+      - { name: task-force-growdon-1951, shows: "American tanks on the road to Munsan, 23 or 24 March 1951", "on": route task-force-growdon-1951-munsan }
+  to-line-kansas:
+    account: >-
+      At the start of April 1951 the Eighth Army is back near the 38th parallel, a line of latitude and not a river or a ridge. Ridgway and MacArthur agree to go over it, and only a little way. The
+      goal is Line Kansas, a line of ground picked because it can be held when the enemy strikes. It follows the south
+      bank of the Imjin, runs two to six miles above the parallel to the Hwacheon reservoir and along its southern
+      shore, and comes down to the east coast near Yangyang. It is also a base for going on toward the Iron Triangle,
+      the country between three towns farther north where the Chinese gather troops and supplies.
+
+      The attack is Operation Rugged. Each corps starts when it is ready, between 2 and 5 April. Parts of three Chinese
+      armies stand between the Imjin and the reservoir, and one North Korean corps from there to the sea. They fight
+      only to delay and fall back. The US 25th Division takes the heights over the Hantan on 5 April. The British 27th
+      Brigade and the South Korean 6th Division are on the line on 6 April. Below the reservoir the US 1st Cavalry
+      Division is slowed by stronger resistance, which the next page explains.
+
+      By 9 April all but two corps are on the line. The US X Corps and the South Korean III Corps are still short of it
+      in the eastern mountains, held up by the ground and the want of roads more than by the enemy. They come up later
+      in April.
+
+      The map shows the front of 2 April, and the way of four forces toward the line.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XVIII, the last part, on the plan of Line Kansas, and ch. XIX, \"Operation Rugged\", \"The Advance to Line Kansas\" (lines 31288-31560)" }
+      - { file: ".references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt", read: "ch. XIX, \"The Crossroads\": the crossing of the parallel, and Line Kansas" }
+      - { file: ".references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo92564-pdf-GOVPUB-D114-PURL-gpo92564.txt", read: "the passages on Operation Rugged" }
+    passages: ["Mossman, ch. XIX, \"The Advance to Line Kansas\"", "Schnabel, ch. XIX, \"The Crossroads\""]
+    disputes:
+      - { claim: "030.70", how: "The body has the corps start one after another between 2 and 5 April. A note says that other accounts give 1 April or 3 April as the first day." }
+      - { claim: "030.79", how: "The body says that the last two corps come up later in April. A note says that the accounts end between 17 and 20 April." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XVIII and XIX."
+      - "James F. Schnabel, Policy and Direction: The First Year (US Army Center of Military History), ch. XIX."
+      - "US Army, The Korean War: Restoring the Balance, 25 January–8 July 1951."
+    images:
+      - { name: thirty-eighth-parallel-sign-1951, shows: "American, South Korean or British troops crossing the 38th parallel, with a sign at the road if it can be had, spring 1951" }
+  the-hwacheon-dam:
+    account: >-
+      The Bukhan runs out of the Hwacheon reservoir through a dam with eighteen gates. The dam lies just beyond Line
+      Kansas, and the Chinese hold it. At midnight on 8 April 1951 Chinese troops and Korean workers of its power plant
+      begin to open the gates. They have no power, and can open four fully and six a little. The river below rises by as
+      much as seven feet. It destroys one floating bridge far downstream, and the Americans take up those at Chuncheon.
+      More water could cut the roads behind the US IX Corps, so its commander, General Hoge, wants the gates closed and
+      put out of use at once.
+
+      By land there is one way to the dam, a narrow ridge in a loop of the river. On the afternoon of 9 April a battalion
+      of the US 7th Cavalry Regiment attacks it. Fire from the ridge and from bunkers over the river stops it, and stops
+      it again on 10 April. It has almost no artillery in reach, and the mist keeps the aircraft away.
+
+      Before dawn on 11 April the American 4th Ranger Company paddles over the reservoir in assault boats and lands
+      unseen on a second ridge, east of the dam. After daylight the Chinese pin it down, and it uses up most of its
+      ammunition against their attacks. One more company comes over to help. The Chinese still hold everywhere, and in
+      the night the Americans go back over the water. They had too few boats and guns and too little time, and surprise
+      was lost. The Chinese have already closed some of the gates, and the river is falling.
+
+      The map shows the two ways to the dam, by the ridge and over the water, both of which end short of it.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XIX, \"Operation Rugged\", on the Hwacheon dam (lines 31550-32195)" }
+      - { file: ".references/arsof-history.org-articles-v6n2-that-dam-page-1.txt", read: "the whole article" }
+    passages: ["Mossman, ch. XIX, on the Hwacheon dam", "Finlayson, \"That Dam\""]
+    disputes:
+      - { claim: "030.83", how: "The body has as much as seven feet. A note says that the US Marine history has a wall of water ten feet high." }
+      - { claim: "030.84", how: "The body has one floating bridge destroyed and others taken up. A note says that the US Marine history has only temporary damage." }
+      - { claim: "030.88", how: "The body says the battalion and names no company." }
+      - { claim: "030.97", how: "The body does not tell it. The last page of the section has the dam taken on 22 April." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XIX."
+      - "Kenneth Finlayson, \"That Dam\", Veritas 6/2 (2010)."
+    images:
+      - { name: hwacheon-dam-1951, shows: "the Hwacheon dam from the air or the ground, 1951", "on": card hwachon-dam-ground-1951 }
+      - { name: bukhan-floating-bridge-1951, shows: "an American floating bridge on the Bukhan or at Chuncheon, spring 1951", "on": marker chuncheon-april }
+  macarthur-relieved:
+    account: >-
+      At 01:00 on 11 April 1951, in Washington, the White House calls in reporters and announces that President Truman
+      has relieved General MacArthur of his commands. In Tokyo, where MacArthur has his headquarters, it is the afternoon of the same day.
+
+      The two men disagree on what the war is for. Truman wants it kept to Korea and is ready for talks. MacArthur wants
+      victory, and says so in public, against an order to clear such statements with Washington first. On 24 March, as
+      Truman was about to propose talks, MacArthur offered to meet the enemy commander himself and hinted that the war
+      might be carried to China. Truman dropped his own statement. On 5 April the Republican leader Joseph Martin read
+      out in the House of Representatives a letter in which MacArthur wrote that there was no substitute for victory.
+      Truman heard his chief advisers, military and civilian, between 6 and 9 April. All agreed that MacArthur should go,
+      and he then told them that he had already decided it.
+
+      The news outruns the order. The first message is held up, a rumour in Washington hurries the announcement, and
+      MacArthur learns of it from a radio report that an aide has heard. Ridgway, whose command post is at Yeoju, gets his
+      place. He flies to Tokyo on 12 April to meet MacArthur, and moves there on 14 April. That day General Van Fleet
+      takes over the Eighth Army. Ridgway tells his commanders to avoid any step that might widen the war.
+
+      The map shows Yeoju and Tokyo, and the journey of Ridgway between them.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XIX, \"Operation Rugged\", on the relief of MacArthur and the change of command (lines 32196-32780)" }
+      - { file: ".references/archive.org-download-DTIC-ADA353574-DTIC-ADA353574-djvu.txt.txt", read: "ch. XX, \"The Relief of MacArthur\"" }
+      - { file: ".references/encykorea.aks.ac.kr-Article-E0042143.txt", read: "the passage on MacArthur, Truman and the letter read on 5 April, in Korean" }
+    passages: ["Mossman, ch. XIX, on the relief of MacArthur", "Schnabel, ch. XX, \"The Relief of MacArthur\""]
+    disputes:
+      - { claim: "030.98", how: "The body has the announcement at 01:00 on 11 April in Washington, and the afternoon of that day in Tokyo. A note says that Truman gave the order on 10 April, the date some accounts use." }
+    sources:
+      - "James F. Schnabel, Policy and Direction: The First Year (US Army Center of Military History), ch. XX."
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XIX."
+      - "O Gi-pyeong, \"The Korean War\", Encyclopedia of Korean Culture (in Korean)."
+    images:
+      - { name: truman-1951, shows: "Harry S. Truman, about 1951" }
+      - { name: macarthur-ridgway-korea-1951, shows: "MacArthur with Ridgway in Korea, spring 1951", "on": marker tokyo-april }
+      - { name: van-fleet-ridgway-1951, shows: "James Van Fleet, with Ridgway if it can be had, April 1951", "on": marker yeoju-april }
+  toward-the-iron-triangle:
+    account: >-
+      The Iron Triangle is the ground between Cheorwon and Gimhwa in the south and Pyonggang in the north, twenty to
+      thirty miles above the 38th parallel. Pyonggang is a town and not Pyongyang, the northern capital. Roads and
+      railways meet there, and the Chinese gather troops and supplies. On 11 April 1951, the day MacArthur is relieved,
+      the US I and IX Corps push on toward it from Line Kansas, in Operation Dauntless. They are to threaten the triangle
+      and not to take it. If the enemy strikes, they go back to Line Kansas.
+
+      Rear guards of two Chinese armies give way slowly in the hills. The US 25th Division needs four days to get over the
+      Hantan and into the heights beyond, and the US 24th gains scarcely a mile in three days. By 20 April most of the
+      first goal, Line Utah, is reached, but for the left, where the Turkish brigade is held up. To the west some
+      thirty miles of the Imjin are held by separate strongpoints with gaps between them.
+
+      The signs of an attack grow. From about 9 April the Chinese burn grass and brush, and the smoke hides their
+      movements. American intelligence expects the blow between 20 April and 1 May, and on 21 April it cannot say that it
+      is near. That day the second stage begins. The South Korean 6th Division and the US Marines go forward two to five
+      miles almost without a fight, and on 22 April Korean marines take the Hwacheon dam without one. Airmen see columns
+      marching south all day. The advance is still going on when evening comes.
+
+      The Chinese count this as the end of their fourth campaign, and put its cost since 25 January at 53,000 men,
+      42,000 of them Chinese.
+
+      The map shows the three towns, and the ways of three American divisions, two toward the triangle and the Marines to Hwacheon.
+    files:
+      - { file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt", read: "ch. XX, \"Toward the Iron Triangle\" (lines 32781-33700)" }
+      - { file: ".references/gutenberg.org-cache-epub-65010-pg65010.txt.txt", read: "the passages on the smoke, on Hwacheon on 18 April and on the advance of 21 April" }
+      - { file: ".references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo92564-pdf-GOVPUB-D114-PURL-gpo92564.txt", read: "the passages on Operation Dauntless" }
+      - { file: ".references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt", read: "the end of the fourth campaign: its losses" }
+    passages: ["Mossman, ch. XX, \"Toward the Iron Triangle\"", "Montross, on April 1951 before the Chinese offensive"]
+    disputes:
+      - { claim: "030.113", how: "The body has most of the line reached by 20 April. A note says that one US Army pamphlet has it reached by 11 April." }
+      - { claim: "030.97", how: "The body has the dam taken on 22 April. A note says that one US Army pamphlet has a dam at the reservoir taken about 16 April." }
+      - { claim: "030.79", how: "The body does not tell it again. The page on Line Kansas has it." }
+      - { claim: "030.120", how: "The body gives the count as the Chinese army's own. A note says that a Chinese historian reports it." }
+    sources:
+      - "Billy C. Mossman, Ebb and Flow, November 1950–July 1951 (US Army Center of Military History), ch. XX."
+      - "Lynn Montross and others, US Marine Operations in Korea, vol. IV, The East-Central Front."
+      - "US Army, The Korean War: Restoring the Balance, 25 January–8 July 1951."
+      - "Xiaobing Li, \"China's War for Korea\", In from the Cold (ANU Press), ch. 3."
+    images:
+      - { name: iron-triangle-hills-1951, shows: "American or Turkish troops or tanks in the hills below the Iron Triangle, April 1951" }

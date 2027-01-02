@@ -1,0 +1,21 @@
+lnglat: [128.1, 38.235]
+name: "Battle of Dosol-san"
+date: "4–19 June 1951"
+result: "South Korean victory: all 24 heights taken"
+source: https://encykorea.aks.ac.kr/Article/E0015727
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+images: [korean-marines-dosol-san-1951]
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Kim Dae-sik"]
+    strength: "The Korean Marine regiment, three battalions*"
+    casualties: "About 700 killed and wounded, more than 500 of them by about 12 June*"
+  - name: "North Korea"
+    color: north-korea
+    commanders: ["Choe Am-lin"]
+    strength: "About 4,200 men, or an estimated regiment met at first*"
+    casualties: "2,263 killed and 44 captured, by the South Korean count*"

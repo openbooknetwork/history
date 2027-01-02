@@ -1,0 +1,35 @@
+lnglat: [127.606, 37.98]
+name: "The May Counteroffensive"
+date: "20–28 May 1951"
+result: "UN victory: Kapyong, Chuncheon, Hwacheon and Inje retaken"
+source: https://en.wikipedia.org/wiki/UN_May%E2%80%93June_1951_counteroffensive
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "UN side"
+    color: usa
+    commanders: ["James Van Fleet"]
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["Frank Milburn", "William Hoge", "Edward Almond"]
+        casualties: "341 killed, 2,011 wounded and 195 missing in all units of the IX Corps, for the whole of May*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Paik Sun-yup", "Chang Do-yong"]
+  - name: "Chinese and North Koreans"
+    color: china
+    commanders: []
+    casualties: "An estimated 105,000 from 15 to 31 May, by the US Eighth Army*"
+    forces:
+      - name: "China"
+        color: china
+        commanders: ["Peng Dehuai"]
+        casualties: "More than 8,000 of the 12,000 men of the 180th Division, or over 7,000; at least 25,000 by the Hwacheon reservoir on 26 to 28 May*"
+      - name: "North Korea"
+        color: north-korea
+        commanders: []

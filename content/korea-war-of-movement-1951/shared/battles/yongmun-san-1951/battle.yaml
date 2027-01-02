@@ -1,0 +1,20 @@
+lnglat: [127.51, 37.67]
+name: "Battle of Yongmun-san"
+date: "17–20 May 1951"
+result: "South Korean victory: the outposts hold, and the division strikes back"
+source: https://encykorea.aks.ac.kr/Article/E0039489
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Chang Do-yong", "Song Dae-hu"]
+    strength: "The 6th Division, with the three battalions of its 2nd Regiment in the outposts*"
+    casualties: "5 killed and 200 wounded on 20 May alone*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "Three divisions of the 63rd Army*"
+    casualties: "4,912 killed and 9 captured on 20 May alone, by the South Korean count*"

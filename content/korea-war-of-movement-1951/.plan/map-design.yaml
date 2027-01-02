@@ -1,0 +1,327 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+# west, south, east, north: from the Yalu and the islands of the west coast to Tokyo, and from Jeju to the Tumen
+extent: [123.5, 32.8, 140.8, 43.2]
+land: ["North Korea", "South Korea"]
+countries: ["China", "Japan", "North Korea", "Russia", "South Korea"]
+max_zoom: 16
+families:
+  - id: south-korea
+    state: "The Republic of Korea and its army, and the land that its army and its American, British and other allies under the United Nations command hold together."
+    priority: 0
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["southern", "south-korean", "rok", "un-side"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: north-korea
+    state: "The Democratic People's Republic of Korea and its army, and the land that it and its Chinese ally hold together, north and south of the 38th parallel."
+    priority: 1
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["northern", "north-korean", "dprk", "nkpa"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: china
+    state: "The People's Republic of China: the armies that fight in Korea beside the North Koreans. It has routes, units and the markers of its camps, and no zone of its own."
+    priority: 1
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    aliases: ["chinese", "pva", "ccf"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: usa
+    state: "The United States: its army, Marines and aircraft in Korea. It has routes, units and markers, and no zone of its own."
+    priority: 0
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "americans", "united-states"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: commonwealth
+    state: "Britain, Canada, Australia and New Zealand: the British 27th and 29th Brigades and the battalions and guns that fight with them. They have routes and units alone."
+    priority: 0
+    color: "#5b7d1c"
+    color_dark: "#a4cf5a"
+    aliases: ["british", "britain", "canadian", "australian", "new-zealand"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: un-battalions
+    state: "The single battalions and brigades of France, the Netherlands, Belgium with Luxembourg, the Philippines and Turkey, attached to American divisions or the British. They have routes and units alone."
+    priority: 0
+    color: "#5b6470"
+    color_dark: "#b4bfca"
+    aliases: ["french", "dutch", "belgian", "philippine", "turkish"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: civilians
+    state: "Civilians on the move and the conscripts of the National Defence Corps: the refugees and the marches south. For routes and markers alone."
+    priority: 0
+    color: "#a87900"
+    color_dark: "#e6b84d"
+    aliases: ["refugees", "conscripts"]
+    sections: ["010", "020", "040"]
+zones:
+  - id: north-korea-1950
+    family: north-korea
+    land: "All of Korea on the mainland, from the Yalu and the Tumen to the front, with the islands close to its coast that no stage of south-korea names. What the south and its allies hold on the day of a page, the zone of south-korea of that day, lies over it, and that land is not the north's."
+    years: "From December 1950"
+    stands: [{ from: "1950-12-13" }]
+    basis: "Its edge on each day is the front, which is the edge of the zone of south-korea of that day. That all the land behind the front is the North Korean and Chinese side's is inferred: the Eighth Army gave up Pyongyang on 5 December 1950 and Chinese troops were there on 6 December, the last American troops left Hungnam on 24 December, and the Chinese had prison camps along the Yalu from that winter. The two armies hold the land together and no claim divides it between them, so it is one zone. No claim says who held the small islands off the west coast north of the Han, and they go with the land opposite; Ganghwa is in the zones of south-korea."
+    claims: ["010.5", "010.6", "010.7", "010.9", "010.55", "010.87", "020.15"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+
+  # The land the south and its allies hold, one zone for each stage of the front, whole and right on its days.
+  - id: south-korea-1950-12-13
+    family: south-korea
+    land: "Korea south of the lower Han and the Imjin in the west and, from there, of a line through Yeongpyeong, Hwacheon and Inje to the east coast at Yangyang: these four towns, Seoul, Uijeongbu, Munsan, Chuncheon, Kapyong, Hongcheon, Wonju, Samcheok, Daegu and Busan, with Ganghwa, Jeju, Geoje and Ulleungdo; and, apart from it, the small beachhead round the port of Hungnam on the north-east coast. Not in it: Kaesong and Pyongyang."
+    years: "13 to 22 December 1950"
+    stands: [{ from: "1950-12-13", to: "1950-12-22" }]
+    basis: "By mid-December the Eighth Army held a vague line along the south bank of the Imjin, through Yeongpyeong, Hwacheon and Inje, to Yangyang, in one US Army history. The towns on the line are drawn as southern, by inference. That it already stood on 13 December is inferred too: no source read gives the front on that day, and the western corps were still falling back by stages through 22 December, so troops north of the line are not drawn. Small North Korean attacks came from Hwacheon toward Chuncheon on days that no claim gives. By 23 December the South Korean front lay almost exactly on the 38th parallel, so the stage ends on the day before. Mao names the area of Kaesong on 13 December as the place to strike, and no claim says who held the town, so it is left out. The X Corps loaded at Hungnam from 11 December, and the last troops left the beachhead on 24 December; how wide it was no claim gives, so its size is a guess. That Ganghwa was southern is inferred from the southern police and militia who acted there in January, and Jeju from the camps of the National Defence Corps there. Geoje and Ulleungdo are inferred, since no claim has northern troops on them."
+    claims: ["010.1", "010.118", "010.120", "010.13", "010.6", "010.8", "010.9", "020.14", "020.15"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1950-12-31
+    family: south-korea
+    land: "As south-korea-1950-12-13, without Hungnam, Yeongpyeong, Hwacheon and Inje. The edge runs from the mouth of the Imjin up its south bank to opposite Gorangpo, and along the 38th parallel north of Dongducheon and Chuncheon to the east coast by Yangyang. Munsan, Paju, Deokjeong, Dongducheon, Chilbong-san, Uijeongbu, Kapyong, Chuncheon and Seoul are in it."
+    years: "31 December 1950, before the attack at dusk"
+    stands: [{ from: "1950-12-31", to: "1950-12-31" }]
+    basis: "The front before the attack that opened at 17:00 or just after dark. The US 25th and the South Korean 1st Division stood along the lower bank of the Imjin, the South Korean 6th and the US 24th Division across Routes 33 and 3, and the South Korean 2nd, 5th and 8th Divisions above Chuncheon. East of them the line is that of 23 December, at the parallel to Yangyang, when the middle of the South Korean front lay about eight miles north of Chuncheon. Hwacheon and Inje, on the line of mid-December, are inferred as given up with the move to the parallel, and Yeongpyeong with them: the Chinese account has the attack break in between Gorangpo and Yeongpyeong. Its exact course between these places is inferred. Hungnam was left on 24 December. The islands as in the stage before."
+    claims: ["010.118", "010.120", "010.34", "010.35", "010.36", "010.8", "010.9", "020.14", "020.15"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1951-01-01
+    family: south-korea
+    land: "As south-korea-1950-12-31, less a wedge south of the Imjin from Gorangpo, about eight miles deep, with Dongducheon, Deokjeong and Chilbong-san. Munsan, Paju, Uijeongbu, Kapyong, Chuncheon and Seoul are still in it."
+    years: "1 January 1951"
+    stands: [{ from: "1951-01-01", to: "1951-01-01" }]
+    basis: "The front in the evening of the first day of the attack. By daylight the deepest thrust was about eight miles south of the river, Chilbong-san was taken at noon, and Chinese troops had taken Deokjeong. Dongducheon, which lies north of both, is inferred as lost with them. The two western corps were ordered back at noon; that Munsan and Paju were still southern that evening is inferred, since the Chinese account has the line at Paju on 2 January. Chuncheon fell on 2 January, and Kapyong after that day's success. Chinese troops also cut the road behind the South Korean 2nd Division by noon, and no claim gives ground they held there, so it is not drawn."
+    claims: ["010.118", "010.34", "010.38", "010.40", "010.43", "010.46", "010.47", "010.48", "010.49", "020.14", "020.15"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1951-01-03
+    family: south-korea
+    land: "Korea south of a bridgehead round the north of Seoul with Goyang and the hills east of it toward Samha-ri, and south of a line from the Han east of Seoul, below Kapyong and Chuncheon, to the east coast: Seoul, Gimpo, Yeongdeungpo, Inchon, Suwon, Hongcheon, Hoengseong, Wonju and Samcheok, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Munsan, Paju, Byeokje-ri, Uijeongbu, Bugok-ri, Kapyong and Chuncheon."
+    years: "3 January 1951"
+    stands: [{ from: "1951-01-03", to: "1951-01-03" }]
+    basis: "The bridgehead before the withdrawal of that night. The British 29th Brigade held the ground east of Goyang, with the US 25th Division on its left, and won back what it had lost by the afternoon. The Chinese account has an American battalion thrown back at Byeokje-ri, north of Goyang, that day. The line of the bridgehead is inferred from these places. Munsan, Paju and Uijeongbu are inferred as lost: the Chinese stood at Paju and north-east of Uijeongbu on 2 January, and the western corps had been ordered back from the line. Bugok-ri, west of Uijeongbu, is where the Chinese claim two British companies. Chuncheon fell on 2 January, and Kapyong after it by the Chinese account; a Chinese column was seen south-west of Kapyong. East of there no claim gives the front of this day: that Hongcheon was still southern, and the edge to the coast, are inferred. Seoul and its bridges were given up in the night and on 4 January."
+    claims: ["010.118", "010.33", "010.46", "010.47", "010.48", "010.66", "010.68", "010.72", "010.73", "010.79", "010.80", "010.86", "010.87", "020.14", "020.15"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1951-01-07
+    family: south-korea
+    land: "Korea south of a line from the west coast by Pyeongtaek and Anseong, across the Han below Yeoju, by the hills about four and a half miles south of Wonju, and by Jecheon and Yeongwol to the east coast at Samcheok: these towns but Yeoju and Wonju, with Danyang, Andong, Daegu and Busan, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Seoul, Inchon, Suwon, Yeoju, Hoengseong, Wonju, Hill 247 and Pyeongchang."
+    years: "7 January 1951"
+    stands: [{ from: "1951-01-07", to: "1951-01-07" }]
+    basis: "The line near the 37th parallel where the retreat ended, from Pyeongtaek by Anseong to Samcheok, with Jecheon on it by the Chinese account. The two western corps were on it on 7 January. The east was still moving back that day, and is drawn on the line it was moving to, by inference. Wonju was given up that day, and by evening the US 23rd Infantry held a line four and a half miles below it, so Hill 247, two and a half miles south of the town, is out. Hoengseong and Wonju were then in North Korean hands. The Chinese held Suwon on 7 January. Inchon was left after its port was blown up by 03:00 on 5 January, and the North Koreans took it on 8 January by the Chinese account: that it was not southern on 7 January is inferred. Yeoju is out, since the claims have a battalion put there only on 12 January. Yeongwol, which the South Korean 7th Division had reached by 8 January, is inferred as southern, and Pyeongchang, north of it, as northern. South Korean militia and police were killing villagers on Ganghwa from 6 January, so the island is southern."
+    claims: ["010.101", "010.111", "010.112", "010.117", "010.118", "010.87", "010.91", "010.93", "010.99", "020.14", "020.15", "020.2", "020.23"]
+    reconstruction: true
+    sections: ["010"]
+  - id: south-korea-1951-01-19
+    family: south-korea
+    land: "As south-korea-1951-01-07, with Yeoju, Hill 247 and the hills round it, and the ground to the Jinwi north of Pyeongtaek. Danyang, Yeongwol, Jecheon, Andong, Yecheon and Sansung-dong are in it. Wonju, Hoengseong and Suwon are not."
+    years: "19 to 22 January 1951"
+    stands: [{ from: "1951-01-19", to: "1951-01-22" }]
+    basis: "The front as it stood after the fight for Hill 247 and the return of the probe to Suwon, which went back to the Jinwi. Yeoju had an American battalion from 12 January. Who held Hill 247 at the end is told in two ways: one account has it captured by 12 January, and the US Army history has the troops in a good position in the hills round it. That it was southern is inferred. Wonju was entered again on 23 January in the US Army history, so it is still out, though the North Korean V Corps was ordered back from 17 January. Parts of the North Korean II Corps were behind the front: in sight of Danyang by 16 January and within a few miles of Andong by 18 January, having come through the gap between Jecheon and Yeongwol. No claim gives ground that they held, so they are not drawn. The truth commission found no enemy in Sansung-dong. No claim gives Ganghwa as lost after the killings of 6 to 8 or 9 January, and it stays southern by inference."
+    claims: ["010.105", "010.106", "010.111", "010.112", "010.118", "020.1", "020.14", "020.15", "020.19", "020.2", "020.23", "020.6", "020.61", "020.8"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1951-01-25
+    family: south-korea
+    land: "As south-korea-1951-01-19, with Osan, the line from there to Yeoju, and Wonju. Suwon, Gimnyangjang and Hoengseong are not in it."
+    years: "25 January 1951"
+    stands: [{ from: "1951-01-25", to: "1951-01-25" }]
+    basis: "The day the advance to the Han began, from a line through Osan to Yeoju. That this ground was southern at the start is inferred from the line. Suwon was taken the next day. An American battalion entered Wonju again on 23 January and set up a patrol base there, in the US Army history; the army's brochure has 2 February, and the zone follows the history. Gimnyangjang is inferred as northern, since it lies ahead of that line."
+    claims: ["010.118", "020.14", "020.15", "020.19", "020.20", "020.21", "020.22", "020.23", "020.61"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1951-01-31
+    family: south-korea
+    land: "As south-korea-1951-01-25, with Suwon and its airfield and Gimnyangjang, to a line a few miles north of Suwon and from there east to the Han above Yeoju; and a tongue of land from Yeoju north to the two railway tunnels south-east of Chipyong-ni. Chipyong-ni, Yangpyeong, Hoengseong, Inchon, Yeongdeungpo, Gwanak-san, Pyeongchang and Gangneung are not in it."
+    years: "31 January and 1 February 1951"
+    stands: [{ from: "1951-01-31", to: "1951-02-01" }]
+    basis: "By places, with no line. Suwon was taken on 26 January. The North Korean 8th Division and the Chinese 50th and 38th Armies stood south of the Han from the coast to the river on 29 January, so the edge north of Suwon and that of Gimnyangjang are inferred. The US 23rd Regiment's battalion and the French made their ring at the tunnels on 31 January and held it through 1 February; that the ground behind them to Yeoju was southern is inferred. Chipyong-ni was reached on 3 February. Hoengseong was taken on 2 February by the army's brochure, and the history gives no day, so it is out. Pyeongchang is inferred as not yet southern: the US 7th Division attacked toward it from 26 January and took it on a day its book does not give, but two of its regiments were still on the roads that lead up to the town on 5 February. Gangneung was ordered taken only on 2 February."
+    claims: ["010.118", "020.109", "020.110", "020.111", "020.14", "020.15", "020.22", "020.23", "020.24", "020.25", "020.39", "020.40", "020.41", "020.45", "020.48", "020.61"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1951-02-09
+    family: south-korea
+    land: "As south-korea-1951-01-31, with the ground north to Gwanak-san, south of the Han opposite Seoul; with the Twin Tunnels, Chipyong-ni, Hoengseong and the hills north of it; with Pyeongchang and the ground along Route 60 north of it, to within three miles of Changdong-ri. Not in it: Inchon, Gimpo, Yeongdeungpo and the south bank of the Han at Seoul, the ground south of the Han east of Seoul, four to seven miles deep, to four miles below Yangpyeong, and Yangpyeong, Hongcheon, Changdong-ri and Gangneung. Sancheong, Hamyang, Geochang and Sinwon lie far behind the front, in it."
+    years: "9 February 1951"
+    stands: [{ from: "1951-02-09", to: "1951-02-09" }]
+    basis: "Gwanak-san was taken on 9 February, and the Han was reached and Gimpo and Inchon entered only the next day. The Chinese bridgehead south of the Han east of Seoul is given for 9 and 10 February, about fifteen miles wide. The US 23rd Regiment was at Chipyong-ni from 3 February. Hoengseong was in American hands before 5 February, when the attack toward Hongcheon began, so the edge north of it is inferred. The mountains in the south are southern, since the South Korean 11th Division hunted guerrillas there; the ground of the guerrillas is given by no claim and is not drawn. Pyeongchang lay behind the front by 8 February, when a South Korean regiment that had moved north from it stood within three miles of Changdong-ri. On the coast the South Koreans took Gangneung on a day that no claim gives: a battalion still fought for a hill before the town on 6 February, and by nightfall on 11 February the division stood beyond Jumunjin. That the town was not yet southern on 9 February is inferred, and so is the edge from Route 60 to the coast, between Samcheok and Gangneung."
+    claims: ["010.111", "010.118", "020.109", "020.111", "020.112", "020.14", "020.15", "020.27", "020.28", "020.29", "020.30", "020.32", "020.48", "020.49", "020.50", "020.53", "020.60", "020.61"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1951-02-11
+    family: south-korea
+    land: "As south-korea-1951-02-09, with Gimpo and its airfield, Inchon, Yeongdeungpo and the south bank of the Han opposite Seoul; with Changbong-ri and the hills nine to ten miles north and north-west of Hoengseong; and, in the mountains, with the ground to five miles above Route 20 and, on the coast, Gangneung and Jumunjin, to three miles above Jumunjin. Pyeongchang is in it. Still not in it: Seoul, Hongcheon, Yangpyeong and the Chinese bridgehead south of the Han east of Seoul."
+    years: "11 February 1951, before the attack of that night"
+    stands: [{ from: "1951-02-11", to: "1951-02-11" }]
+    basis: "American troops reached the Han opposite Seoul on 10 February, from Gimpo airfield to the edge of Yeongdeungpo and beyond, and entered Inchon that day. That Yeongdeungpo itself is drawn as southern is inferred. A patrol that crossed to Seoul was driven back. At nightfall on 11 February the South Korean regiments stood nine miles north and ten miles north-west of Hoengseong, and the American guns near Changbong-ri. The Chinese 38th Army held on south of the Han after the 50th had gone, until 18 February. Pyeongchang lay behind the front by 8 February, and the North Koreans who took it attacked only from late afternoon on 15 February. On the coast the South Korean Capital Division took Gangneung, then Jumunjin, and by nightfall on 11 February stood three miles above Jumunjin, with a regiment in the mountains five miles above Route 20. The edge between Route 60 and those mountains is inferred."
+    claims: ["010.111", "010.118", "020.107", "020.109", "020.111", "020.14", "020.15", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.62", "030.32"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1951-02-13
+    family: south-korea
+    land: "As south-korea-1951-02-11, less Hoengseong, Changbong-ri and the hills above them, to a front two miles north of Wonju that reaches from three miles east to eight miles west of the town; less the ground between there and Chipyong-ni, with Chuam-ni and the Twin Tunnels, and Goksu-ri. Chipyong-ni is in it as an island: the town with a ring of low hills about a mile across. Wonju, Yeoju, Jecheon, Yeongwol, Pyeongchang, Gangneung and Jumunjin are in it. Mangmi-san with Hill 397 is not."
+    years: "13 and 14 February 1951"
+    stands: [{ from: "1951-02-13", to: "1951-02-14" }]
+    basis: "Hoengseong was lost on 13 February. The defence before Wonju is given by units and miles for that day. The attack of 14 February made holes in it that were won back before noon. Chipyong-ni is an island since a gap of twelve miles lay between it and the nearest troops before Wonju, and both roads south were cut or about to be cut: Route 24A appeared blocked at Goksu-ri, and Route 24 about to be cut at Chuam-ni. Two American companies were still at Chuam-ni, between Chipyong-ni and Wonju, when a Chinese regiment attacked them around 05:00 on 14 February, and they lost 212 men. Chuam-ni is left out all the same: it was the post of two companies in the gap, with no front on either side of it, and that they gave it up that day is inferred from the attack and the losses, since no claim gives their withdrawal. That the ground round the ring was the Chinese side's is inferred from this, and the Twin Tunnels, three or four miles to the south-east, go with it. Freeman left the higher hills outside the ring to the Chinese. The Chinese still held ground south of the Han east of Seoul, until 18 February. Pyeongchang was taken by the North Koreans in attacks that began only in the late afternoon of 15 February, after this stage. North of it the South Korean 7th and 9th Divisions were ordered back near noon on 14 February: the ground there is drawn as it was before that order, as in the stage before, and how much of it was still held by evening no claim gives. Gangneung and the coast as in the stage before."
+    claims: ["010.118", "020.100", "020.101", "020.105", "020.107", "020.109", "020.111", "020.113", "020.14", "020.15", "020.33", "020.39", "020.68", "020.69", "020.76", "020.78", "020.79", "020.80", "020.85"]
+    reconstruction: true
+    sections: ["020"]
+  - id: south-korea-1951-02-21
+    family: south-korea
+    land: "As south-korea-1951-02-13, with the whole south bank of the Han from Seoul up to below Yangpyeong, and with the Twin Tunnels, Goksu-ri, Mangmi-san and the ground between Chipyong-ni and Wonju, so that Chipyong-ni is no island; less Pyeongchang. The edge runs from there south of Pyeongchang, and then north-east to the coast just above Jumunjin. Wonju, Jecheon, Yeongwol, Gangneung and Jumunjin are in it. Not in it: Seoul, Yangpyeong, Hoengseong, Hongcheon and Pyeongchang."
+    years: "21 February 1951"
+    stands: [{ from: "1951-02-21", to: "1951-02-21" }]
+    basis: "The front from which Operation Killer began. Its two thrusts started from Wonju and toward Pyeongchang, and it was to clear the land south of a line from Yangpyeong, three miles above Hoengseong and six miles above Pyeongchang. The Chinese 38th Army gave up its positions south of the Han on 18 February. The Chinese left the hills round Chipyong-ni on 15 February, and the withdrawal had begun at least three days before the attack: that the ground between Chipyong-ni and Wonju was southern by then is inferred. The North Koreans took Pyeongchang between late afternoon on 15 February and early morning on 18 February, on a day that no claim gives, and came within eight miles of Yeongwol. They lost most of their gains to South Korean counterattacks and withdrew, and by the evening of 18 February the South Korean III Corps reported no contact. Who stood in the town from 18 to 21 February no claim gives. That it was not southern is inferred from Operation Killer, which still gave the US 7th Division the town to clear, and the edge just south of it is inferred from the counterattacks. Hoengseong was cleared on 2 March. On the coast Gangneung and Jumunjin were southern by 11 February, and no claim gives either as lost after that: that both were still held is inferred. The rest of the South Korean III Corps was let back on 16 February to a line from Pyeongchang to Gangneung, and the edge between the two is inferred from that line."
+    claims: ["010.118", "020.107", "020.111", "020.113", "020.114", "020.14", "020.15", "020.33", "020.95", "030.12", "030.2", "030.3", "030.5", "030.7"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-03-07
+    family: south-korea
+    land: "Korea south of the Han from its mouth to east of Seoul, with a strip one to two miles deep on its north bank on both sides of the mouth of the Bukhan; and from there south of a line by Yangpyeong, three miles above Hoengseong and six miles above Pyeongchang, then south of Route 20 in the mountains, and to the east coast just above Jumunjin: Gimpo, Inchon, Yeongdeungpo, Yangpyeong, Chipyong-ni, Hoengseong, Wonju, Pyeongchang, Gangneung and Jumunjin, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Seoul, Hongcheon, Chuncheon and Kapyong."
+    years: "7 March 1951"
+    stands: [{ from: "1951-03-07", to: "1951-03-07" }]
+    basis: "The line is Line Arizona, the goal of Operation Killer: the US IX Corps stood near or just above it by the evening of 6 March, and the US X Corps had most of its goals by 7 March. Hoengseong was cleared on 2 March. The strip north of the Han is the first day's gain of the US 25th Division. That Pyeongchang was southern is inferred from the line, which runs six miles above it, and from the US 7th Division, which advanced to the town in the days from 24 to 26 February. East of Arizona the edge to the coast is inferred: the South Korean III Corps, in the mountains east of the US X Corps, reached Route 20 only by dark on 13 March, so it is drawn south of that road. Gangneung and Jumunjin were southern by 11 February, and no claim gives either as lost. Seoul was given up by the Chinese side only a week later."
+    claims: ["010.118", "020.111", "020.114", "020.14", "020.15", "030.12", "030.123", "030.13", "030.2", "030.21", "030.41"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-03-14
+    family: south-korea
+    land: "As south-korea-1951-03-07, with Seoul, and with the ground some miles north of Line Arizona toward Hongcheon and on both sides of the lower Bukhan, and in the mountains east of the US X Corps with the ground up to Route 20, which runs by Soksa-ri and Hajinbu-ri. Hongcheon, Chuncheon, Kapyong, Goyang and Uijeongbu are not in it."
+    years: "14 March 1951"
+    stands: [{ from: "1951-03-14", to: "1951-03-14" }]
+    basis: "Patrols of the South Korean 1st Division found Seoul empty of enemy troops on the afternoon of 14 March and raised the flag; larger forces followed on 16 March. The city is drawn as southern from 14 March, the story's day, though other accounts have the night that followed or 15 March. Only the city is drawn, since no claim has troops beyond it that day. Marines entered Hongcheon on 15 March, so the edge stays short of it. How far the advance from Line Arizona had come by 14 March is inferred from that day. East of the US X Corps the South Korean III Corps reached Route 20, and at some points passed above it, by dark on 13 March, so the edge there is the road. Soksa-ri and Hajinbu-ri, which stand on it, mark its course: that the corps stood at these two places is inferred."
+    claims: ["010.118", "020.14", "020.15", "030.123", "030.13", "030.21", "030.23", "030.27", "030.41", "030.43", "030.44", "050.25"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-03-23
+    family: south-korea
+    land: "Korea south of a line from the Imjin at Munsan, by Uijeongbu and above Chuncheon to the east coast: Seoul, Goyang, Munsan, Uijeongbu, Hongcheon, Chuncheon, Pyeongchang, Gangneung and Jumunjin, with Ganghwa, Jeju, Geoje and Ulleungdo. The ground from Seoul to Munsan is a strip along Route 1. Not in it: the hills just north and north-west of Uijeongbu, Gorangpo, Dongducheon, Kapyong, Hwacheon and Inje."
+    years: "23 March 1951"
+    stands: [{ from: "1951-03-23", to: "1951-03-23" }]
+    basis: "The evening of the drop. The US 187th Airborne Regiment landed at Munsan that morning, the tank column that drove up Route 1 reached it at 18:30, and the South Korean 1st Division came up the road on 24 March: that the strip along the road was southern by evening is inferred, and its width is a guess. The US 3rd Division entered Uijeongbu, undefended, about 09:00, and the Chinese 26th Army held the hills just north and north-west of the town. Hongcheon was entered on 15 March. Chuncheon was entered on 21 March and had a patrol base on the next day; another account has it secured on 22 March. Kapyong is left out, since no claim gives the day it was won. The edge between Uijeongbu and Chuncheon, and from there to the coast, is inferred: in the mountains the US X Corps and the South Korean III Corps were on the line set for them, Line Idaho, by 17 March, and the whole army stood at or close to the 38th parallel by the end of March."
+    claims: ["010.118", "020.111", "020.14", "020.15", "030.123", "030.27", "030.30", "030.32", "030.43", "030.53", "030.56", "030.59", "030.65", "030.66"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-04-02
+    family: south-korea
+    land: "Korea south of the lower Imjin in the west and, from there to the east coast, of a line close to the 38th parallel, a little south of it: Munsan, Uijeongbu, the heights on Route 33 ten miles north of it, Dongducheon, Kapyong, Chuncheon, Gangneung and Jumunjin, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Kaesong, Gorangpo, the Hantan, Hwacheon and its reservoir, Inje and Yangyang."
+    years: "2 April 1951"
+    stands: [{ from: "1951-04-02", to: "1951-04-02" }]
+    basis: "By the end of March the Eighth Army had moved 25 to 30 miles north and stood at or close to the 38th parallel. Operation Rugged began on 2 April, and its corps started one after another until 5 April. The heights east of Route 33 were taken on 28 March. The line along the Imjin in the west is inferred from Munsan, taken over on 24 March, and from the corps that stood fast along the river in the attack. Dongducheon and Kapyong are inferred from the line, which lies north of both. Yangyang, where the next line reached the coast, is left to a later stage."
+    claims: ["010.118", "020.111", "020.14", "020.15", "030.32", "030.65", "030.68", "030.70", "030.72", "030.74", "030.76", "030.80"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-04-09
+    family: south-korea
+    land: "Korea south of Line Kansas: the lower bank of the Imjin, then a line two to six miles above the 38th parallel to the Hwacheon reservoir and along its southern shore. East of the reservoir the edge lies south of Line Kansas in the mountains, and comes up to it near the coast, just short of Yangyang. The heights over the Hantan, Kapyong and Chuncheon are in it. Not in it: Cheorwon, Gimhwa, Hwacheon and the dam, Inje and the town of Yangyang."
+    years: "9 April 1951"
+    stands: [{ from: "1951-04-09", to: "1951-04-09" }]
+    basis: "By 9 April all corps were on Line Kansas but the US X Corps and the South Korean III Corps in the eastern mountains, which came up to it only from 14 to 17 April. How far below it these two stood is inferred. The heights over the Hantan were taken on 5 April. The Chinese held the dam and the ridges to it, and stopped the cavalry there on 9 and 10 April. The South Korean I Corps was on Line Kansas near the coast, and held positions around Yangyang from 10 April, so the town comes in with the next stage, which begins on that day. Inje is inferred as northern, in the sector of the corps that had not come up. The islands as in the stages before."
+    claims: ["010.118", "020.14", "020.15", "030.72", "030.74", "030.75", "030.77", "030.79", "030.80", "030.87", "030.88", "030.93"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-04-11
+    family: south-korea
+    land: "As south-korea-1951-04-09, with Yangyang on the east coast."
+    years: "10 to 13 April 1951"
+    stands: [{ from: "1951-04-10", to: "1951-04-13" }]
+    basis: "Line Kansas as in the stage before. The South Korean I Corps held positions around Yangyang from 10 April, and the stage begins on that day. The attack on the Hwacheon dam failed on 11 April, and the troops went back over the reservoir that night. The advance toward Line Utah opened on 11 April, and the first division reached that line on 14 April, so nothing beyond Line Kansas is drawn. Another account has Line Utah reached by 11 April, and the zone follows the US Army history."
+    claims: ["010.118", "020.14", "020.15", "030.108", "030.113", "030.72", "030.77", "030.79", "030.80", "030.90", "030.91"]
+    reconstruction: true
+    sections: ["030"]
+  - id: south-korea-1951-04-22
+    family: south-korea
+    land: "Korea south of the Imjin in the west, with Jeokseong, Castle Hill, Seolma-ri, Hill 235 and Gamak-san and, north of the river inside its bend, Hill 194; then a bulge up to eleven miles above Line Kansas with the crossings of the Hantan and Yultong, short of Cheorwon and Gimhwa; then a line with Sachang-ri, Hwacheon and the dam, along the Hwacheon reservoir, with Inje, to the coast above Yangyang. Hwaak-san, Horseshoe Ridge, Kapyong and Chuncheon are in it. Not in it: Gorangpo, Cheorwon, Gimhwa, Pyonggang and the north shore of the reservoir."
+    years: "22 April 1951, before the attack of that evening"
+    stands: [{ from: "1951-04-22", to: "1951-04-22" }]
+    basis: "The front before the attack that opened the spring offensive. In the west it is the Imjin, where the South Korean 1st Division, the British 29th Brigade and the US 3rd Division stood; the Belgians held Hill 194 north of it. Line Utah arched eleven miles above Line Kansas and was reached from 14 to 20 April, but for the left of the US 25th Division. The South Korean 6th Division and the marines went two to five miles farther on 21 April. Hwacheon and the dam were taken on 22 April. The Chinese struck the 6th Division in the evening; that Sachang-ri was still southern is inferred from that. Yultong is where the Philippine battalion stood. The US X Corps was on Line Kansas by 17 April. Inje is inferred as southern, since the North Koreans went through it only on 24 April. The islands as in the stages before."
+    claims: ["010.118", "020.14", "020.15", "030.111", "030.113", "030.114", "030.115", "030.119", "030.72", "030.79", "030.80", "030.97", "040.15", "040.23", "040.24", "040.31", "040.42", "040.43", "040.45", "040.51", "040.73", "040.8", "040.9"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: south-korea-1951-04-23
+    family: south-korea
+    land: "Korea south of the Imjin in the west, less the hills by the river held by the Chinese: Castle Hill, Jeokseong, Hill 194, Hill 257 and Gamak-san. Hill 235 and Seolma-ri are in it as an island. From the ridge west of Route 11 the edge runs close to Line Kansas, by the hills south of Sachang-ri and north of Kapyong, then north-east along a bent line to Hwacheon and the dam, and by the reservoir and Inje to the coast above Yangyang. Hill 504, Hill 677, Kapyong, Horseshoe Ridge, Hill 902, Chuncheon, Hwacheon, the dam and Inje are in it. Not in it: Yultong, Sachang-ri and Hwaak-san."
+    years: "23 April 1951, before the attack after dark"
+    stands: [{ from: "1951-04-23", to: "1951-04-23" }]
+    basis: "By places, with no line. On the Imjin Castle Hill was lost near dawn, the Fusiliers lost Hill 152 and ground on Hill 257, and Chinese troops went onto Gamak-san and cut off the Gloucesters early in the afternoon. The Belgians left Hill 194 in the evening. Jeokseong, in front of the hills the Gloucesters gave up, is inferred as lost. The South Korean 6th Division broke at Sachang-ri in the night before; it was to go up to Line Kansas at Hwaak-san and never moved, so that mountain is out. The marines were on their bent line from near the dam to the south-west by late afternoon, and left Hwacheon and the dam only early on 24 April. Van Fleet ordered the two western corps back to Line Kansas that morning: that the bulge beyond it, with Yultong, was given up by evening is inferred, though the Philippine battalion had won its ground back early that day. Inje was lost on 24 April."
+    claims: ["010.118", "020.14", "020.15", "030.72", "030.80", "040.10", "040.14", "040.15", "040.16", "040.22", "040.23", "040.30", "040.31", "040.33", "040.42", "040.51", "040.52", "040.53", "040.54", "040.55", "040.73", "040.78", "040.9"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-04-24
+    family: south-korea
+    land: "As south-korea-1951-04-23, less Seolma-ri but for Hill 235, which is in it as an island; less about three miles of ground south-west of the Gloucesters; less Hwacheon, the dam, Horseshoe Ridge and Hill 902, to Line Kansas; less the upper Kapyong valley down to the ford; less Inje. Hill 504, Hill 677, Kapyong, Chuncheon and Yangyang are in it."
+    years: "24 April 1951"
+    stands: [{ from: "1951-04-24", to: "1951-04-24" }]
+    basis: "The Gloucesters drew together on Hill 235, cut off. The South Korean 12th Regiment was pressed back about three miles by the evening. The Chinese entered Hwacheon and the ground at the dam in the early light, and the marines fell back to Line Kansas: that Horseshoe Ridge and Hill 902 were left with it is inferred. The North Koreans went through Inje by the middle of the morning. At Kapyong the Chinese came down the valley in the night to the ford. The Australians held Hill 504 until the middle of the afternoon, so it is drawn as held, and was the Chinese side's by night; the Canadians held Hill 677. The line between these places is inferred."
+    claims: ["010.118", "020.14", "020.15", "030.72", "030.80", "040.23", "040.31", "040.33", "040.34", "040.56", "040.57", "040.61", "040.75", "040.78", "040.84", "040.85", "040.89", "040.90"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-04-28
+    family: south-korea
+    land: "Korea south of the No Name Line: from the Han north-west of Seoul in an arch above the city, four miles south of Uijeongbu, north-east over the Bukhan and below Chuncheon, to the east coast just above Yangyang. Seoul, Gimpo, Inchon, Yongmun-san, Hongcheon and Yangyang are in it, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Haengju, Munsan, Uijeongbu, Kapyong, Hill 504, Hill 677, Chuncheon, Hwacheon and Inje."
+    years: "28 to 30 April 1951"
+    stands: [{ from: "1951-04-28", to: "1951-04-30" }]
+    basis: "Van Fleet laid out the line on 26 April: it took in the forts above Seoul, ran north-east over the Bukhan and below Chuncheon and met the coast just above Yangyang. The army stood on it by 28 April in the west and the marines on its eastern part by 30 April, while another account has the whole withdrawal done by 28 April: the east is drawn as done. Uijeongbu was left on 27 April, for a line that crossed Route 3 four miles south of it. North Koreans gathered near Haengju on 28 April to cross the Han, so it is out, by inference. Kapyong was taken only on 23 May, so it is out, with the two hills above it. Inje as in the stage before: won back on 25 April, and the division went back below it. Hongcheon and Yongmun-san are inferred from the line."
+    claims: ["010.118", "020.14", "020.15", "040.100", "040.101", "040.102", "040.103", "040.106", "040.107", "040.109", "040.23", "050.52", "050.68", "050.69"]
+    reconstruction: true
+    sections: ["040"]
+  - id: south-korea-1951-05-16
+    family: south-korea
+    land: "As south-korea-1951-04-28 from Seoul to the south of Chuncheon, with the hills south of the Cheongpyeong reservoir; then a front by Hill 800 and Hill 1051, south of Naepyeong-ri, and along the near side of the Soyang to south of Inje, and on to the coast at Gangseon-ri north of Yangyang. Yongmun-san, Nasan, Ureop-san, Hangye, Jaun-ri, Pungam-ri, Sangnam-ri, the Omachi pass, Hyeon-ri, Soksa-ri, Hajinbu-ri and Yangyang are in it. Not in it: Uijeongbu, Kapyong, Chuncheon, Gwandae-ri, Inje, Hwacheon and the dam."
+    years: "16 May 1951, before the attack of that afternoon"
+    stands: [{ from: "1951-05-16", to: "1951-05-16" }]
+    basis: "In the east the South Korean 5th and 7th Divisions lay close to the Soyang south-west of Inje, and the III and I Corps were to hold between the lower bank of the Soyang south of Inje and Gangseon-ri on the coast. Inje lay on the Communist side, and the Chinese 27th and 20th Armies stood round Gwandae-ri west of it. The US 2nd Division held fifteen miles south of Naepyeong-ri; Hill 1051 and Hill 800 were in its line. In the west and centre the front is that of 28 April, by inference, and outposts beyond it are not drawn, but for the South Korean 2nd Regiment south of the Cheongpyeong reservoir. Kapyong and Chuncheon were taken only on 23 and 24 May."
+    claims: ["010.118", "020.14", "020.15", "040.101", "040.102", "050.11", "050.2", "050.30", "050.32", "050.40", "050.5", "050.55", "050.58", "050.6", "050.68", "050.69", "050.7", "050.8"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-05-17
+    family: south-korea
+    land: "As south-korea-1951-05-16, less the ground of the South Korean 5th and 7th Divisions from the Soyang south to the road, with the Omachi pass and the road just above Sangnam-ri, and less Hill 1051. Hyeon-ri, with the road north of it, is in it, joined to the rest by the mountains to its east and south-east alone. Hill 800, Hangye, Jaun-ri, Pungam-ri, Soksa-ri, Hajinbu-ri and Yangyang are in it."
+    years: "17 May 1951"
+    stands: [{ from: "1951-05-17", to: "1951-05-17" }]
+    basis: "The two divisions were broken in the night, and Almond let them fall back around midnight. A Chinese company held the Omachi pass at 04:00 and its battalion at 07:00; the US Army history has the block on the road just above Sangnam-ri. Hill 1051 was lost by 09:30. The South Korean 3rd and 9th Divisions crowded together at Hyeon-ri from about 13:00 and failed to open the road, with North Korean divisions pressing from the north. They broke away into the heights east of the road on 18 May, so that side is inferred as open. How far south the Chinese were between Hill 1051 and the pass that day is inferred. The III and I Corps were called back to the No Name Line that morning, and later in the day to line Waco, twelve to eighteen miles south of it. No claim gives where the I Corps stood by evening: the coast is drawn as on 16 May, by inference, since the withdrawal was all but complete only on 19 May."
+    claims: ["010.118", "020.14", "020.15", "050.126", "050.13", "050.14", "050.15", "050.16", "050.17", "050.18", "050.19", "050.20", "050.22", "050.32", "050.33", "050.7"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-05-18
+    family: south-korea
+    land: "Korea south of a line that is that of 16 May from Seoul to the left of the US 2nd Division, with Yongmun-san, Nasan and Ureop-san; then from Hill 800 south-east through Hangye and past Route 24, round a bulge that reaches south to Pungam-ri, and back north-east, north of Soksa-ri and Hajinbu-ri, to the coast just above Yangyang. Hill 800, Hangye, Soksa-ri, Hajinbu-ri and Yangyang are in it. Not in it: Hill 1051, Jaun-ri, Pungam-ri, Sangnam-ri, the Omachi pass and Hyeon-ri."
+    years: "18 May 1951"
+    stands: [{ from: "1951-05-18", to: "1951-05-18" }]
+    basis: "The US 2nd Division bent back that day to a line from Hill 800 south-east through Hangye and on past Route 24. Jaun-ri is inferred as lost: the Chinese filled the hills west of Route 24 and mined the road half a mile below it, and the US 23rd Infantry could not clear it. Pungam-ri was the deepest point the Chinese had reached by 18 May. The two South Korean divisions broke away from Hyeon-ri that day toward Soksa-ri and Hajinbu-ri, which were still southern: Soksa-ri was lost in the night of 19 May. The edge between Pungam-ri and the coast is inferred. On the coast the South Korean I Corps was on its way back to line Waco, twelve to eighteen miles south of the No Name Line, which ended just above Yangyang. The withdrawal was all but complete on 19 May, and no source read gives the day the corps left Yangyang: that the town was still southern on 18 May is inferred. East of Seoul Chinese troops tried to cross the Bukhan at dusk on 17 May, and the South Korean 2nd Regiment still held its outposts."
+    claims: ["010.118", "020.14", "020.15", "040.101", "050.126", "050.16", "050.17", "050.22", "050.23", "050.29", "050.32", "050.34", "050.35", "050.36", "050.40", "050.46", "050.55", "050.56", "050.58"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-05-20
+    family: south-korea
+    land: "As south-korea-1951-05-18, with Pungam-ri, and less Hill 800, Soksa-ri and the coast with Yangyang. The edge runs north of Hajinbu-ri and then north-east to the coast just above Jumunjin. Nasan, Yongmun-san, Hangye, Hajinbu-ri, Jumunjin and Gangneung are in it. Not in it: Uijeongbu, Kapyong, Chuncheon, Jaun-ri, Soksa-ri, Hyeon-ri, Inje, Yangyang and Hwacheon."
+    years: "20 May 1951"
+    stands: [{ from: "1951-05-20", to: "1951-05-20" }]
+    basis: "The day the US I and IX Corps opened their attack, drawn before its gains, since no claim gives the ground won that day. The US 15th Regiment took Pungam-ri back on 19 May. Hill 800 was given up on order the same day. A Chinese regiment took Soksa-ri in the night of 19 May, and it was won back on 21 May. Hajinbu-ri is inferred as still southern: the scattered South Korean divisions gathered near it, and were attacked there on 21 May. On the coast the South Korean I Corps had all but completed its withdrawal to line Waco on 19 May, and was ordered back from there only late on 21 May. Line Waco lay twelve to eighteen miles south of the No Name Line, which met the coast just above Yangyang, so Yangyang is out; that the line met the coast just above Jumunjin is inferred from that distance. None of the III Corps stopped on line Waco, so the edge inland of the coast is inferred. The South Korean 2nd Regiment kept its hills in the night of 19 to 20 May. Kapyong was taken on 23 May, and Chuncheon was entered on 24 May. The line between these places is inferred."
+    claims: ["010.118", "020.111", "020.14", "020.15", "040.101", "050.126", "050.127", "050.23", "050.25", "050.29", "050.42", "050.46", "050.58", "050.59", "050.64", "050.68", "050.69", "050.78"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-06-03
+    family: south-korea
+    land: "Korea south of a line from the lower Imjin by the hills south of Jail-ri, short of Cheorwon and Gimhwa, north of Hwacheon and the Hwacheon reservoir, just north of Yanggu and Inje to the east coast north of Yangyang: Seoul, Munsan, Uijeongbu, Kapyong, Jiam-ri, Chuncheon, Hwacheon with the dam and the reservoir, Yanggu, Inje, Hyeon-ri, Soksa-ri and Yangyang, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Kaesong, Jail-ri and Kakhul-bong, Cheorwon, Gimhwa, Pyonggang, Dosol-san, Daeam-san and the Punchbowl."
+    years: "3 and 4 June 1951"
+    stands: [{ from: "1951-06-03", to: "1951-06-04" }]
+    basis: "By the places won by the end of May: Kapyong on 23 May, Chuncheon on 25 May, Jiam-ri on 26 May, Yangyang on 26 May, Inje and Hyeon-ri on 27 May, Hwacheon on 27 or 28 May, and Yanggu on 31 May. Soksa-ri was won back on 21 May. The Canadians took Jail-ri on 30 May and were pulled back the same day. Cheorwon and Gimhwa were the goals of the attack that began on 3 June. Dosol-san, attacked from 4 June, was held by the North Korean 12th Division, and Daeam-san was the height it still had to lose. The west, with Munsan and Uijeongbu, is inferred from the attack up Routes 33 and 3, which started north of them. The dam and the north shore of the reservoir are inferred: a South Korean division was to attack above its western half. The Punchbowl and the edge to the coast are inferred from the line reached by the end of June."
+    claims: ["010.118", "020.14", "020.15", "050.101", "050.120", "050.128", "050.29", "050.68", "050.69", "050.70", "050.75", "050.78", "050.84", "050.87", "050.88", "050.96", "050.97", "050.99"]
+    reconstruction: true
+    sections: ["050"]
+  - id: south-korea-1951-06-23
+    family: south-korea
+    land: "Korea south of the front of the end of June: from the mouth of the Imjin north-east to the middle of the Iron Triangle, east to the southern rim of the Punchbowl, and north-east to the coast at Chodo-ri. Seoul, Munsan, Jail-ri, Cheorwon, Gimhwa, Hwacheon with its reservoir, Yanggu, Dosol-san, Daeam-san, Inje and Yangyang are in it, with Ganghwa, Jeju, Geoje and Ulleungdo. Not in it: Kaesong, Pyonggang and the floor of the Punchbowl."
+    years: "From 23 June 1951"
+    stands: [{ from: "1951-06-23" }]
+    basis: "The course is given for the end of June, and is inferred to be that of 23 June, since no claim has it move in between. Cheorwon and Gimhwa were reached between 8 and 11 June. Pyonggang was found empty on 13 June and was not held: the Chinese held the high ground north-east and north-west of it, and the ground between lay in no man's land, which is not drawn apart. Dosol-san was won on 19 or 20 June, and Daeam-san, the key height of that fight, is inferred with it. Jail-ri is inferred from the front, which lies north of it. Kaesong is put between the lines by two accounts and north of the front by a third, so it is left out."
+    claims: ["010.118", "020.14", "020.15", "050.101", "050.104", "050.120", "050.121", "050.92", "050.93", "050.94"]
+    reconstruction: true
+    sections: ["050"]
+notes: "Every page shows two zones: north-korea-1950, and the one stage of south-korea that stands on the day the page opens. The south's stage has the lower priority and cuts the north's, so the front is drawn once. A stage shows the front of its own days: days on which no page opens have no stage. A phase page that opens on a day with a stage of its own takes that stage: 13 and 14 February, 22, 23 and 24 April, 16, 17 and 18 May. The land of the two Communist armies is one zone in the colour of North Korea, and Chinese units and routes take the family china. The box reaches east to Tokyo, which section 030 marks, and is that of the story of the invasion of 1950. South Korea and the United States have the colours of the other Korean stories. North Korea has the purple of the story of the Pusan Perimeter, and not the red of the invasion, since China has the red it has in the story of the road to war. The British have red in the Pusan Perimeter and green here, since red would read as Chinese on the Imjin and at Kapyong."
+read:
+  "010": "9c2214bde28bd6fb2a362753ebbb8830e01baab319088ad9c7e5b3e0cb52e13e"
+  "020": "ccc72fb12c5d1c34609e16193f85bc57a2b33e04e43f7dae77a058a994aa8f18"
+  "030": "2f00326b7c630a91aad92ae504a906dbd9741bf5c6f8b19c94748c0a7b408c4f"
+  "040": "93a342b29a971ab8c78e46d35d40369b0cd2bf6cf2c9e8e7ff29ec10678e2f1a"
+  "050": "df9ae6b8212ad1ae26a6ffb2d29e0b81aa5a72324a2c9ea63ac1c1789b01849a"

@@ -1,0 +1,28 @@
+lnglat: [128.316, 37.943]
+name: "Battle of Hyeon-ri"
+date: "16–21 May 1951"
+result: "Chinese and North Korean victory; the South Korean III Corps is broken and then dissolved"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Soyang_River
+default_language: en
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Yu Jae-hung"]
+    strength: "The 3rd and 9th Divisions of the III Corps, with the 7th and 5th Divisions on their left*"
+    casualties: "1,200 captured, by the claim of a North Korean prisoner; all remaining guns and more than 300 vehicles left behind*"
+  - name: "Chinese and North Koreans"
+    color: china
+    commanders: []
+    forces:
+      - name: "China"
+        color: china
+        commanders: ["Peng Dehuai"]
+        strength: "Three divisions against the South Korean 7th Division*"
+      - name: "North Korea"
+        color: north-korea
+        commanders: []
+        strength: "The 6th and 12th Divisions of the V Corps*"

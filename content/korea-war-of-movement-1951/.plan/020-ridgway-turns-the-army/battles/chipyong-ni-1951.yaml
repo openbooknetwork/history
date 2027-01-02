@@ -1,0 +1,150 @@
+id: chipyong-ni-1951
+name: Battle of Chipyong-ni
+date: "13 to 15 February 1951"
+sources:
+  - file: .references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt
+    gives: "Mossman, ch. XV: the ground, the ring by battalion, the Chinese regiments by prisoners, both nights, the tanks and the losses"
+    claims: ["020.79", "020.80", "020.81", "020.84", "020.85", "020.87", "020.88", "020.89", "020.90", "020.91", "020.92", "020.93", "020.94", "020.95", "020.96", "020.97", "020.98"]
+  - file: .references/archive.org-download-combat-actions-in-korea-Combat-20Actions-20in-20Korea-djvu.txt.txt
+    gives: "Gugeler, the chapters on Chipyong-ni and on the tanks: the hill of Company G, the road cut, the second night and the run of the tanks"
+    claims: ["020.79", "020.81", "020.82", "020.87", "020.89", "020.90", "020.91", "020.92", "020.93", "020.94"]
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo92564-pdf-GOVPUB-D114-PURL-gpo92564.txt
+    gives: "Restoring the Balance: the number of the defenders, and a count of the losses of both sides"
+    claims: ["020.83", "020.96", "020.97"]
+  - file: .references/press-files.anu.edu.au-downloads-press-n5114-pdf-ch03.txt
+    gives: "Li: the numbers of both sides, and what the battle meant to the Chinese"
+    claims: ["020.83", "020.84", "020.98"]
+  - file: .references/home.army.mil-wood-1317-8465-9614-Landry.txt
+    gives: "Landry: the other count of the wounded"
+    claims: ["020.96"]
+  - file: .wikipedia/Battle_of_Chipyong-ni.wiki
+    gives: "the memoir of Xu Guofu: the Chinese force, its losses and the order to withdraw; the coordinates of the field"
+    claims: ["020.84", "020.95", "020.97"]
+ground:
+  field: >-
+    The town lies in the middle of a ring of low hills close to it. In the north-west the line leaves the hills and
+    crosses rice fields (020.79). Higher hills stand outside the ring, one to two miles out: Hill 397, the top of Mangmi-san,
+    a mile to the south; Hill 248 to the south-west; Hill 345 to the north-west; Hill 348 to the north; Hill 506 to the
+    north-east; Hill 319 to the south-east (020.80; Mossman has the distance of one to two miles, and no claim holds it).
+    In the south the western road, Route 24A, leaves the ring by a road cut. Company G holds the low hill on the east side
+    of it, and the French line begins on the west side (020.81). About a mile south of the town the same road goes through a
+    second, deep road cut below Hill 397, and farther south it passes Goksu-ri (020.92), four miles from the town by the
+    section's map.yaml. The two road cuts are not the same place. A stream runs through the town by Mossman, and no line
+    rests on it: no water is drawn, and no ground file stands.
+  facing: >-
+    The ring faces outward on all sides: the 1st Battalion north, the 3rd Battalion east, the 2nd Battalion with Company G
+    south, the French battalion west. The Chinese face inward from the hills. At Goksu-ri the Chinese face south, toward
+    the US 5th Cavalry Regiment.
+  front: "The ring is about a mile across (020.79). The run of the tanks from below Goksu-ri is about six miles (020.92)."
+  water: false
+  basis: sourced
+sides:
+  # The ring clockwise from the north, then the reserve inside it, then the relief from the south.
+  - name: Americans and French
+    family: usa
+    units:
+      - { id: us-1st-battalion, type: infantry, strength: "one battalion, without Company B", claim: "020.81", formation: US 23rd Infantry Regiment }
+      - { id: us-3rd-battalion, type: infantry, strength: "one battalion", claim: "020.81", formation: US 23rd Infantry Regiment }
+      - { id: us-2nd-battalion, type: infantry, strength: "one battalion, with Company G drawn apart", claim: "020.81", formation: US 23rd Infantry Regiment }
+      - { id: company-g, type: infantry, strength: "one company", claim: "020.81", formation: US 23rd Infantry Regiment }
+      - { id: french-battalion, type: infantry, commander: Ralph Monclar, strength: "one battalion", claim: "020.81", formation: French battalion }
+      - { id: company-b, type: infantry, strength: "one company", claim: "020.81", formation: US 23rd Infantry Regiment }
+      - { id: ranger-company, type: infantry, strength: "one company", claim: "020.81", formation: US 23rd Infantry Regiment }
+      - { id: crombez-tanks, type: armour, commander: "Marcel Crombez, US 5th Cavalry Regiment", strength: "23 tanks, with 160 infantrymen riding on them", claim: "020.92", formation: US 5th Cavalry Regiment }
+      - { id: us-5th-cavalry-infantry, type: infantry, strength: "two battalions", claim: "020.92", formation: US 5th Cavalry Regiment }
+  # Clockwise from the north. No claim says which division attacked where, so the units are named by the side they came from.
+  - name: China
+    family: china
+    units:
+      - { id: chinese-north, type: infantry, strength: unknown, claim: "020.87", formation: unknown }
+      - { id: chinese-east, type: infantry, strength: unknown, claim: "020.87", formation: unknown }
+      - { id: chinese-south, type: infantry, strength: unknown, claim: "020.87", formation: unknown }
+      - { id: chinese-west, type: infantry, strength: unknown, claim: "020.87", formation: unknown }
+      - { id: chinese-goksu-ri, type: infantry, strength: "one regiment", claim: "020.85", formation: Chinese 126th Division }
+phases:
+  - page: chipyong-ni-the-first-night
+    title: "The First Night"
+    opens: >-
+      The evening of 13 February, just before 22:00. Colonel Freeman commands from the town. The ring is closed:
+      us-1st-battalion stands on the north, with Company C in it, us-3rd-battalion on the east, us-2nd-battalion on the
+      south, company-g on the low hill beside the road cut at the south-west end of that line, and french-battalion on the
+      west, from the road cut on (sourced, 020.81). company-b and ranger-company are in reserve (020.81), close behind the
+      northern line. The Chinese hold the higher hills outside (020.79). chinese-north, chinese-east, chinese-south and
+      chinese-west stand one on each side of the ring, below those hills (reconstruction, from the places they attacked,
+      020.87). The units of the relief and chinese-goksu-ri are not on this page.
+    moves:
+      - { unit: chinese-north, does: "fires on Company C just after 22:00 and attacks it at about 23:30", basis: sourced, claim: "020.87" }
+      - { unit: chinese-south, does: "attacks Company G after the assault in the north; by another account its first shots fall at about 22:00", basis: sourced, claim: "020.87" }
+      - { unit: chinese-west, does: "attacks the French line at two points", basis: sourced, claim: "020.87" }
+      - { unit: chinese-east, does: "attacks near the centre of the 3rd Battalion", basis: sourced, claim: "020.87" }
+      - { unit: chinese-east, does: "attacks the 3rd Battalion again at 06:30 and fails", basis: sourced, claim: "020.88" }
+      - { unit: chinese-west, does: "attacks the French again about an hour later and fails", basis: sourced, claim: "020.88" }
+      - { unit: chinese-east, does: "draws back into the hills in the morning", basis: sourced, claim: "020.88" }
+      - { unit: chinese-west, does: "draws back into the hills in the morning", basis: sourced, claim: "020.88" }
+      - { unit: chinese-north, does: "draws back into the hills by the morning", basis: sourced, claim: "020.88" }
+      - { unit: chinese-south, does: "draws back into the hills by the morning", basis: sourced, claim: "020.88" }
+      - { unit: company-g, does: "still has its hill in the morning", basis: reconstruction, why: "It loses the last of this hill only in the second night (020.90)." }
+    decides: >-
+      The ring holds on every side. The defenders have lost about a hundred, and Freeman is wounded in the leg but stays in
+      command (020.88). The Chinese keep the hills around, so the town stays cut off.
+  - page: chipyong-ni-the-second-night
+    title: "The Second Night and the Tanks"
+    opens: >-
+      14 February by day. The ring stands as on the evening before, with the same units in the same places (reconstruction,
+      from 020.88 and 020.90). The Chinese are in the hills around (020.88), and chinese-south is on Hill 397 (020.90). In
+      the afternoon two dozen cargo planes from Japan drop supplies over three hours (020.89). chinese-goksu-ri stands at
+      Goksu-ri, on the road south (020.85). us-5th-cavalry-infantry and crombez-tanks come into the picture on
+      15 February, south of Goksu-ri (020.92).
+    moves:
+      - { unit: chinese-south, does: "comes off Hill 397 after dark against Company G, the hardest attack of the night", basis: sourced, claim: "020.90" }
+      - { unit: chinese-north, does: "attacks Companies A and C next", basis: sourced, claim: "020.90" }
+      - { unit: chinese-east, does: "attacks Companies I and K after that", basis: sourced, claim: "020.90" }
+      - { unit: chinese-south, does: "has the whole of the hill of Company G at about 03:00 on 15 February", basis: sourced, claim: "020.90" }
+      - { unit: company-g, does: "loses the last of its hill at about 03:00", basis: sourced, claim: "020.90" }
+      - { unit: company-g, does: "falls back a short way toward the town", basis: reconstruction, why: "Mossman, ch. XV, has the company on a low ridge a quarter of a mile behind its old line by daylight. No claim holds it." }
+      - { unit: ranger-company, does: "goes south from the reserve and fights for the lost hill on 15 February", basis: sourced, claim: "020.91" }
+      - { unit: company-b, does: "goes south from the reserve, fights for the lost hill all day with tanks and planes, and has it back by about 16:30", basis: sourced, claim: "020.91" }
+      - { unit: us-5th-cavalry-infantry, does: "fights south of Goksu-ri on 15 February and stays there", basis: sourced, claim: "020.92" }
+      - { unit: crombez-tanks, does: "sets out at 15:45 past Goksu-ri and through the deep road cut below Hill 397", basis: sourced, claim: "020.92" }
+      - { unit: chinese-goksu-ri, does: "fires on the tanks as they pass Goksu-ri", basis: sourced, claim: "020.92" }
+      - { unit: crombez-tanks, does: "enters the ring from the south at about 17:15, or at 17:00 by another account", basis: sourced, claim: "020.93" }
+      - { unit: chinese-south, does: "runs from Hill 397 as the tanks come", basis: sourced, claim: "020.95" }
+      - { unit: chinese-north, does: "leaves its hills in the evening and the night of 15 February", basis: sourced, claim: "020.95" }
+      - { unit: chinese-east, does: "leaves its hills in the evening and the night of 15 February", basis: sourced, claim: "020.95" }
+      - { unit: chinese-west, does: "leaves its hills in the evening and the night of 15 February", basis: sourced, claim: "020.95" }
+    decides: >-
+      The lost hill is taken back, the tanks open the way in from the south, and the Chinese leave the hills around the
+      town. The accounts differ on the reason: Mossman has them run as the tanks come, and Xu Guofu has an order to
+      withdraw, given when the Chinese learned how strong the garrison was (020.95). The town is held, and Ridgway feels
+      that the army has its confidence back (020.98).
+card:
+  site: Chipyong-ni, in a ring of low hills around the town
+  sides:
+    - name: Americans and French
+      family: usa
+      commanders: []
+      strength: "About 5,000 (Restoring the Balance), or 6,000 (Li)"
+      strength_claims: ["020.83"]
+      casualties: "52 killed, 250 wounded and 42 missing in the ring (Mossman), or 259 wounded (Landry), or 404 in all (Restoring the Balance)"
+      casualties_claims: ["020.96"]
+      casualties_cover: [US 23rd Infantry Regiment, French battalion]
+      forces:
+        - name: United States
+          family: usa
+          commanders: [Paul Freeman, John Chiles, Marcel Crombez]
+          casualties: "In the relief column, 12 killed, about 40 wounded and 19 missing of the infantry on the tanks, and 3 tank men killed (Mossman)"
+          casualties_claims: ["020.94"]
+          casualties_missing:
+            US 5th Cavalry Regiment: "The figure holds the company on the tanks and the dead of the tank crews. No claim gives the losses of its two battalions south of Goksu-ri."
+        - name: French battalion
+          family: un-battalions
+          commanders: [Ralph Monclar]
+    - name: China
+      family: china
+      commanders: [Xu Guofu]
+      strength: "No more than six regiments in the attack (Mossman), 32,000 men (Li), or three regiments with about 3,000 men (the memoir of Xu Guofu, as Wikipedia gives it)"
+      strength_claims: ["020.84"]
+      casualties: "By the American count, 4,946 at the ring and over 500 by the tanks (Mossman), or at least 5,000 by captured papers (Restoring the Balance); a little over 900 in three regiments (the memoir of Xu Guofu, as Wikipedia gives it)"
+      casualties_claims: ["020.97"]
+      casualties_cover: [Chinese 115th Division, Chinese 116th Division, Chinese 119th Division, Chinese 120th Division, Chinese 126th Division]
+  outcome: "American and French victory: the town is held"

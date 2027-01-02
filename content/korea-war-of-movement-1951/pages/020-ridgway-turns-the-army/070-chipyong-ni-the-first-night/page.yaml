@@ -1,0 +1,43 @@
+# Written by content/korea-war-of-movement-1951/.plans/chipyong-ni-1951.mjs. Change it there and run it again.
+title: "The First Night"
+date: "13–14 February 1951"
+when: { from: 1951-02-13, to: 1951-02-14 }
+zones: []
+routes: []
+sources:
+  - "Billy C. Mossman, Ebb and Flow, November 1950 – July 1951, US Army official history, chapter XV."
+  - "Russell A. Gugeler, Combat Actions in Korea, US Army, \"Chipyong-ni\" and \"Task Force Crombez\"."
+bbox: [127.61153, 37.45374, 127.66247, 37.494]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[127.61436, 37.39358], [127.61368, 37.40715], [127.6151, 37.42062], [127.62002, 37.43158], [127.62681, 37.44334], [127.6327, 37.45238], [127.63564, 37.45962], [127.63326, 37.4646], [127.63259, 37.46794], [127.63417, 37.47183], [127.637, 37.475]], width: 35, id: route-24a, name: 'Route 24A, the western road south'}
+  units:
+    - {side: usa, type: infantry, at: [127.63632, 37.48215], width: 1150, depth: 180, facing: 355, id: us-1st-battalion, name: '1st Battalion of the US 23rd Infantry, with Companies A and C in the line', bow: 140}
+    - {side: usa, type: infantry, at: [127.64606, 37.47554], width: 950, depth: 180, facing: 90, id: us-3rd-battalion, name: 3rd Battalion of the US 23rd Infantry, bow: 130}
+    - {side: usa, type: infantry, at: [127.64175, 37.46849], width: 620, depth: 180, facing: 155, id: us-2nd-battalion, name: 2nd Battalion of the US 23rd Infantry, bow: 60}
+    - {side: un-battalions, type: infantry, at: [127.6284, 37.47364], width: 1150, depth: 180, facing: 255, id: french-battalion, name: The French battalion under Ralph Monclar, bow: 130}
+    - {side: usa, type: infantry, at: [127.63553, 37.46722], width: 300, depth: 180, facing: 180, id: company-g, name: 'Company G, on the low hill beside the road cut'}
+    - {side: usa, type: infantry, at: [127.63417, 37.47934], width: 300, depth: 170, facing: 355, id: company-b, name: 'Company B, in reserve'}
+    - {side: usa, type: infantry, at: [127.63892, 37.47934], width: 300, depth: 170, facing: 355, id: ranger-company, name: 'The Ranger company, in reserve'}
+    - {side: china, type: infantry, at: [127.63632, 37.49083], width: 950, depth: 240, facing: 180, id: chinese-north, name: Chinese troops north of the ring}
+    - {side: china, type: infantry, at: [127.65794, 37.475], width: 950, depth: 240, facing: 270, id: chinese-east, name: Chinese troops east of the ring}
+    - {side: china, type: infantry, at: [127.6419, 37.46125], width: 750, depth: 240, facing: 340, id: chinese-south, name: Chinese troops south of the ring}
+    - {side: china, type: infantry, at: [127.61606, 37.47391], width: 1050, depth: 240, facing: 80, id: chinese-west, name: Chinese troops west of the ring}
+  arrows:
+    - {side: china, path: [[127.63802, 37.48947], [127.63779, 37.48676], [127.63723, 37.48414]], width: 90, id: chinese-north, name: 'The first assault, on Company C at about 23:30'}
+    - {side: china, path: [[127.63847, 37.46333], [127.63723, 37.46433], [127.63598, 37.46586]], width: 80, id: chinese-south, name: The attack on Company G}
+    - {side: china, path: [[127.61787, 37.47735], [127.62172, 37.47735], [127.62545, 37.47663]], width: 80, id: chinese-west, name: 'The attacks on the French line, at two points'}
+    - {side: china, path: [[127.61855, 37.4703], [127.62285, 37.47039], [127.62704, 37.4712]], width: 80, id: chinese-west, name: 'The attacks on the French line, at two points'}
+    - {side: china, path: [[127.65613, 37.47663], [127.65228, 37.47672], [127.64866, 37.47618]], width: 90, id: chinese-east, name: 'The attacks on the 3rd Battalion, the last at 06:30'}
+    - {side: china, path: [[127.63417, 37.48423], [127.63349, 37.48676], [127.63394, 37.48938]], width: 50, id: chinese-north, name: Back into the hills by the morning, style: dashed}
+    - {side: china, path: [[127.63451, 37.46586], [127.63474, 37.46297], [127.63734, 37.46089]], width: 50, id: chinese-south, name: Back into the hills by the morning, style: dashed}
+    - {side: china, path: [[127.62534, 37.47391], [127.62172, 37.47428], [127.61798, 37.474]], width: 50, id: chinese-west, name: Back into the hills in the morning, style: dashed}
+    - {side: china, path: [[127.64866, 37.47382], [127.65228, 37.47337], [127.65613, 37.47364]], width: 50, id: chinese-east, name: Back into the hills in the morning, style: dashed}
+  clashes:
+    - {at: [127.63711, 37.48378], size: 180}
+    - {at: [127.63575, 37.46568], size: 140}
+    - {at: [127.62591, 37.47654], size: 180}
+    - {at: [127.62704, 37.47111], size: 180}
+    - {at: [127.64809, 37.47609], size: 180}
+markers: [chipyong-ni-the-first-night-chipyong-ni, chipyong-ni-the-first-night-hill-397, chipyong-ni-the-first-night-monclar]

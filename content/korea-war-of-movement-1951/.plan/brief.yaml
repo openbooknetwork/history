@@ -1,0 +1,156 @@
+form: 2
+max_pages: 50
+sections:
+- number: "010"
+  id: seoul-lost
+  years: "December 1950 – January 1951"
+  first: "1950-12-13"
+  last: "1951-01-07"
+  pages: 7
+  battles:
+  - id: imjin-1950
+    name: "Chinese break through at the Imjin"
+    phases: false
+    when: "1950-12-31"
+  - id: goyang-british-1951
+    name: "British rearguard north of Seoul"
+    phases: false
+    when: "1951-01-03"
+  - id: wonju-january-1951
+    name: "Wonju and Hill 247"
+    phases: false
+    when: "1951-01-07"
+- number: "020"
+  id: ridgway-turns-the-army
+  years: "January 1951 – February 1951"
+  first: "1951-01-19"
+  last: "1951-02-14"
+  pages: 9
+  battles:
+  - id: operation-thunderbolt-1951
+    name: "Operation Thunderbolt"
+    phases: false
+    when: "1951-01-25"
+  - id: twin-tunnels-1951
+    name: "The Twin Tunnels"
+    phases: false
+    when: "1951-01-31"
+  - id: hoengsong-1951
+    name: "Hoengseong"
+    phases: false
+    when: "1951-02-11"
+  - id: chipyong-ni-1951
+    name: "Chipyong-ni"
+    phases: true
+    phase_pages: 2
+    when: "1951-02-13"
+    phase_days:
+    - "1951-02-13"
+    - "1951-02-14"
+  - id: wonju-1951
+    name: "Wonju"
+    phases: false
+    when: "1951-02-14"
+- number: "030"
+  id: back-over-the-parallel
+  years: "February 1951 – April 1951"
+  first: "1951-02-21"
+  last: "1951-04-11"
+  pages: 8
+  battles:
+  - id: operation-killer-1951
+    name: "Operation Killer"
+    phases: false
+    when: "1951-02-21"
+  - id: operation-ripper-1951
+    name: "Operation Ripper: across the Han"
+    phases: false
+    when: "1951-03-07"
+  - id: munsan-ni-drop-1951
+    name: "Operation Tomahawk: the drop at Munsan"
+    phases: false
+    when: "1951-03-23"
+  - id: operation-rugged-1951
+    name: "Operation Rugged: over the 38th parallel to Line Kansas"
+    phases: false
+    when: "1951-04-02"
+  - id: hwachon-dam-ground-1951
+    name: "The Hwacheon Dam: the attack by land"
+    phases: false
+    when: "1951-04-09"
+  - id: operation-dauntless-1951
+    name: "Operation Dauntless: toward the Iron Triangle"
+    phases: false
+    when: "1951-04-11"
+- number: "040"
+  id: the-april-offensive
+  years: "April 1951 – April 1951"
+  first: "1951-04-22"
+  last: "1951-04-28"
+  pages: 10
+  battles:
+  - id: sachang-ni-1951
+    name: "The South Korean 6th Division breaks"
+    phases: false
+    when: "1951-04-22"
+  - id: hwachon-marines-1951
+    name: "The marines west of Hwacheon"
+    phases: false
+    when: "1951-04-22"
+  - id: imjin-river-1951
+    name: "The Imjin River"
+    phases: true
+    phase_pages: 2
+    when: "1951-04-22"
+    phase_days:
+    - "1951-04-22"
+    - "1951-04-23"
+  - id: kapyong-1951
+    name: "Kapyong"
+    phases: true
+    phase_pages: 3
+    when: "1951-04-23"
+    phase_days:
+    - "1951-04-23"
+    - "1951-04-24"
+    - "1951-04-24"
+  - id: seoul-held-1951
+    name: "The stand before Seoul"
+    phases: false
+    when: "1951-04-28"
+- number: "050"
+  id: the-may-offensive-and-the-counterstroke
+  years: "May 1951 – June 1951"
+  first: "1951-05-16"
+  last: "1951-06-23"
+  pages: 10
+  battles:
+  - id: hyon-ni-1951
+    name: "Hyeon-ri"
+    phases: true
+    phase_pages: 3
+    when: "1951-05-16"
+    phase_days:
+    - "1951-05-16"
+    - "1951-05-17"
+    - "1951-05-18"
+  - id: soyang-river-1951
+    name: "The Soyang River"
+    phases: false
+    when: "1951-05-18"
+  - id: yongmun-san-1951
+    name: "Yongmun-san"
+    phases: false
+    when: "1951-05-18"
+  - id: un-counteroffensive-1951
+    name: "The counterstroke to Hwacheon"
+    phases: false
+    when: "1951-05-20"
+  - id: iron-triangle-1951
+    name: "Operation Piledriver: the Iron Triangle"
+    phases: false
+    when: "1951-06-03"
+  - id: dosol-san-1951
+    name: "Dosol-san"
+    phases: false
+    when: "1951-06-04"

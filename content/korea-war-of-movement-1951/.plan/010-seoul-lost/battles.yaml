@@ -1,0 +1,131 @@
+# The battles of section 010. Each has a card alone.
+- id: imjin-1950
+  page: new-years-eve-on-the-imjin
+  phases: false
+  name: "Chinese break through at the Imjin"
+  date: "31 December 1950 – 2 January 1951"
+  site: "the Imjin near Gorangpo"
+  sides:
+    - name: "United Nations Command"
+      family: south-korea
+      commanders: [Matthew Ridgway]
+      strength: "Chinese account: over 200,000 on the main lines"
+      strength_claims: ["010.52"]
+      forces:
+        - name: "South Korean army"
+          family: south-korea
+          commanders: [Paik Sun-yup, Chang Do-yong]
+          casualties: "Chinese account: over 3,200 of the 2nd and 5th Divisions killed, wounded or captured"
+          casualties_claims: ["010.44"]
+          casualties_cover: ["South Korean 2nd Division", "South Korean 5th Division"]
+          casualties_missing:
+            "South Korean 1st Division": "No file read gives a number. A study of the South Korean army says only that it lost many men and much equipment (010.42)."
+            "South Korean 6th Division": "Mossman gives the men gathered by 3 January, about 6,000 or half the strength (010.41). That is no count of the losses, since more came in later."
+            "South Korean 8th Division": "No file read gives its losses. Mossman has it on the front above Chuncheon (010.34), and then coming piecemeal out of the mountains."
+        - name: "US Eighth Army"
+          family: usa
+          commanders: []
+          casualties_missing:
+            "US 24th Division": "No file read gives its losses in these days. Wikipedia's 481 is for two divisions and two weeks, and its claim is dropped."
+            "US 9th Field Artillery Battalion": "Mossman gives four howitzers lost (010.113) and no count of men."
+        - name: "British 27th Brigade"
+          family: commonwealth
+          commanders: []
+          casualties_missing:
+            "British 27th Brigade": "Mossman gives none. Wikipedia alone has four or five Australians wounded (010.50)."
+    - name: "China and North Korea"
+      family: china
+      commanders: [Peng Dehuai]
+      strength: "Chinese account: over 310,000 in the first line"
+      strength_claims: ["010.51"]
+      forces:
+        - name: "Chinese army"
+          family: china
+          commanders: [Han Xianchu]
+          strength: "Eighth Army estimate, in Mossman: 174,000"
+          strength_claims: ["010.51"]
+          casualties_missing:
+            "Chinese 38th Army": "No file read gives its losses. The Chinese figure, over 5,800 dead and wounded, is for all the Chinese armies to 8 January (010.53)."
+            "Chinese 39th Army": "No file read gives its losses. The Chinese figure is for all the Chinese armies to 8 January (010.53)."
+            "Chinese 40th Army": "No file read gives its losses. The Chinese figure is for all the Chinese armies to 8 January (010.53)."
+            "Chinese 42nd Army": "No file read gives its losses. The Chinese figure is for all the Chinese armies to 8 January (010.53)."
+            "Chinese 50th Army": "The Chinese account has it in the right column, with the 38th, 39th and 40th Armies (010.35). No file read gives its losses. The Chinese figure is for all the Chinese armies to 8 January (010.53)."
+            "Chinese 66th Army": "No file read gives its losses. The Chinese figure is for all the Chinese armies to 8 January (010.53)."
+        - name: "North Korean army"
+          family: north-korea
+          commanders: []
+          strength: "Eighth Army estimate, in Mossman: 65,800"
+          strength_claims: ["010.51"]
+          casualties_missing:
+            "North Korean I Corps": "No file read gives its losses. Li's 8,500 is for both armies in the whole offensive, to 8 January (010.53)."
+            "North Korean II Corps": "No file read gives its losses. Li's 8,500 is for both armies in the whole offensive, to 8 January (010.53)."
+            "North Korean V Corps": "No file read gives its losses. Li's 8,500 is for both armies in the whole offensive, to 8 January (010.53)."
+  outcome: "Chinese and North Korean victory"
+- id: goyang-british-1951
+  page: british-rearguard
+  phases: false
+  name: "British rearguard north of Seoul"
+  date: "3–4 January 1951"
+  site: "the hills east of Goyang, near Samha-ri"
+  sides:
+    - name: "British 29th Brigade"
+      family: commonwealth
+      commanders: [Thomas Brodie, Tony Blake, Donald Astley-Cooper]
+      strength: "A company and part of a second in the rearguard, with a dozen tanks (Mossman) or ten (Hussars' museum)"
+      strength_claims: ["010.71"]
+      casualties: "In the night, 250 to 300 men and at least ten tanks (Mossman); 157 Ulster Rifles and 42 Hussars killed or captured, with 10 tanks (Hussars' museum); a whole battalion, a tank squadron and 31 tanks (Chinese account)"
+      casualties_claims: ["010.75"]
+      casualties_missing:
+        "British 29th Brigade": "The figures hold the losses of the rearguard in the night alone. Those of the day fight of 3 January stand in Wikipedia alone, and that claim is dropped."
+    - name: "Chinese army"
+      family: china
+      commanders: []
+      casualties_missing:
+        "Chinese 39th Army": "No file read gives its losses in this fight. The count of dead before the Fusiliers stands in Wikipedia alone, and that claim is dropped."
+        "Chinese 50th Army": "No file read gives its losses in this fight."
+  outcome: "The rearguard is lost, and the rest of the brigade gets away"
+- id: wonju-january-1951
+  page: wonju-and-hill-247
+  phases: false
+  name: "Wonju and Hill 247"
+  date: "7–13 January 1951"
+  site: "Wonju and the hills south of it"
+  sides:
+    - name: "United Nations Command"
+      family: usa
+      commanders: [Edward Almond]
+      forces:
+        - name: "US 2nd Division"
+          family: usa
+          commanders: [Robert McClure, Paul Freeman]
+          casualties_missing:
+            "US 2nd Division": "No file read gives its losses in these days. Wikipedia's 600 is for more units and more days, and its claim is dropped."
+        - name: "French battalion"
+          family: un-battalions
+          commanders: [Ralph Monclar]
+          casualties_missing:
+            "French battalion": "Wikipedia alone gives a figure, and its claim is dropped."
+        - name: "Netherlands battalion"
+          family: un-battalions
+          commanders: [Marinus den Ouden]
+          casualties_missing:
+            "Netherlands battalion": "No file read gives its losses in these days."
+        - name: "South Korean army"
+          family: south-korea
+          commanders: []
+          casualties_missing:
+            "South Korean 8th Division": "No file read gives its losses in these days."
+    - name: "North Korean army"
+      family: north-korea
+      commanders: [Pang Ho-san, Choe Hyon]
+      casualties: "American count and estimate, in Mossman: 200 killed on 8 January, 2,000 killed or wounded on 10 January, and over 1,100 killed on 11 and 12 January"
+      casualties_claims: ["010.100", "010.107"]
+      casualties_missing:
+        "North Korean 6th Division": "The American figures are of single days at Hill 247 and name no division."
+        "North Korean 12th Division": "The American figures are of single days at Hill 247 and name no division. It fought the South Korean 8th Division too."
+        "North Korean 27th Division": "The American figures are of single days at Hill 247 and name no division."
+        "North Korean 7th Division": "Mossman names it in the V Corps and has Pang use at least parts of all his divisions, and gives no losses by division."
+        "North Korean 28th Division": "Mossman names it in the V Corps and has Pang use at least parts of all his divisions, and gives no losses by division."
+        "North Korean 43rd Division": "Mossman names it in the V Corps and has Pang use at least parts of all his divisions, and gives no losses by division."
+        "North Korean 10th Division": "Mossman has part of it meet the US 2nd Division as it passed Wonju, and gives no losses for that."
+  outcome: "The North Koreans take Wonju and are stopped at Hill 247"

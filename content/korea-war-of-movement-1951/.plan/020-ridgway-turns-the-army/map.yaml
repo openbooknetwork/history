@@ -1,0 +1,188 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# Each page shows the front of its opening day, as the map design rules. What moved later is in the routes and the text.
+# A marker takes the colour of its holder on the opening day, which `holder` gives.
+bombs-behind-the-front:
+  bbox: [126.25, 36.45, 129.0, 37.9]
+  zones: [north-korea-1950, south-korea-1951-01-19]
+  routes:
+    - id: north-korean-2nd-division-1951-danyang
+      family: north-korea
+      stations: [the gap between Jecheon and Yeongwol, the mountains in sight of Danyang]
+      passage: "Mossman, Ebb and Flow, ch. XI, Withdrawal to Line D"
+      basis: reconstruction
+      why: "Mossman gives the gap, about fifteen miles wide between Jecheon and Yeongwol (020.2), and has the leading troops of the division within sight of Danyang by 16 January (020.1). The path through the mountains is inferred. The line stops short of the town, which stayed southern."
+    - id: north-korean-10th-division-1951-andong
+      family: north-korea
+      stations: [the gap between Jecheon and Yeongwol, the mountains east of Danyang, the hills a few miles north of Andong]
+      passage: "Mossman, Ebb and Flow, ch. XI, Withdrawal to Line D"
+      basis: reconstruction
+      why: "Mossman has the division within a few miles of Andong by 18 January (020.1). That it came by the same gap and passed east of Danyang is inferred. The line stops short of the town, which stayed southern."
+  markers:
+    yeongwol-january: { name: Yeongwol, what: "the town at the east end of the gap, with the South Korean 7th Division in the heights north-east of it", note: "South Korean troops hold the heights by it, January 1951", holder: south-korea, basis: sourced, why: "020.2" }
+    danyang-january: { name: Danyang, what: "the town that the leading North Korean troops have in sight", note: "North Koreans come within sight of it, 16 January 1951", holder: south-korea, basis: sourced, why: "020.1" }
+    sansung-dong: { name: Sansung-dong, what: "the village in Yecheon that is bombed and strafed", note: "Bombed and strafed by American aircraft, 19 January 1951", holder: south-korea, basis: sourced, why: "020.6, 020.7. The truth commission found no North Korean troops in the village (020.8)." }
+    gokgyegul-cave: { name: the Gokgyegul cave, what: "the cave at Yeongchun, near Danyang, where civilians shelter", note: "Bombed with civilians inside, 20 January 1951", holder: south-korea, basis: sourced, why: "020.9. It leads Danyang where the two icons meet, since the page turns on it.", rank: 2 }
+    andong-january: { name: Andong, what: "the town that the North Korean 10th Division was sent to reach", note: "North Koreans come within a few miles, 18 January 1951", holder: south-korea, basis: sourced, why: "020.1" }
+    ganghwa-january: { name: Ganghwa, what: "the island in the west where militia kill villagers", note: "Militia kill villagers, from 6 January 1951", holder: south-korea, basis: sourced, why: "020.14, 020.15. The note gives the first day alone, since the last is in dispute." }
+  unmarked:
+    the 37th parallel: "a line of latitude that the text names to place the front"
+    Jecheon: "the west end of the gap, which the routes start from"
+    Yecheon: "the county of Sansung-dong, whose marker stands for it"
+    Yeongchun: "the place of the cave, whose marker stands for it"
+    Hakga-san: "the mountain near Sansung-dong, named only for the North Korean troops by it"
+    Pyeongchang: "where the recalled corps gathers after 24 January; the text names it in passing"
+    Seokmo: "a small island by Ganghwa, whose marker stands for it"
+    Jumun: "a small island by Ganghwa, whose marker stands for it"
+
+ridgway-goes-north:
+  bbox: [126.5, 37.05, 127.8, 37.68]
+  zones: [north-korea-1950, south-korea-1951-01-25]
+  routes:
+    - id: us-25th-division-1951-han
+      family: usa
+      stations: [Osan, Suwon, Gwanak-san, the Han west of Yeongdeungpo]
+      passage: "Mossman, Ebb and Flow, ch. XII, Operation Thunderbolt, and ch. XIII, Advance to the Han, 25 January to 10 February"
+      basis: reconstruction
+      why: "The division's 35th Infantry took Suwon on 26 January (020.22), the division took Gwanak-san on 9 February (020.27), and its regiments reached the Han between Gimpo airfield and Yeongdeungpo on 10 February (020.28). The stations are given, and the line between them is inferred."
+    - id: us-1st-cavalry-division-1951-yangji
+      family: usa
+      stations: [the line between Osan and Yeoju, Yangji-ri, the hills a few miles south of the Han]
+      passage: "Mossman, Ebb and Flow, ch. XII, Operation Thunderbolt, and ch. XIII, The IX Corps Finds a Bridgehead"
+      basis: reconstruction
+      why: "The 8th Cavalry fought in the heights above Yangji-ri on 26 January (020.34), and the IX Corps met the bridgehead on 9 and 10 February (020.32, 020.33). The way between them is inferred. The line ends south of the bridgehead, which the Chinese kept."
+    - id: task-force-allen-1951-gimpo
+      family: usa
+      stations: [the road between Inchon and Yeongdeungpo, Gimpo airfield]
+      passage: "Mossman, Ebb and Flow, ch. XIII, Advance to the Han, 10 February"
+      basis: reconstruction
+      why: "Mossman has the eastern of its two columns leave the road at noon and go due north to the airfield (020.29). The point on the road is inferred."
+  markers:
+    suwon-thunderbolt: { name: Suwon, what: "the town and airfield taken on the second day", note: "Taken with its airfield, 26 January 1951", holder: north-korea, basis: sourced, why: "020.22. It is still northern on the day the page opens." }
+    yeoju-february: { name: Yeoju, what: "the town on the Han at the east end of the line the advance starts from", holder: south-korea, basis: sourced, why: "020.21, 020.23. No note: pages of three days show it." }
+    gimpo-february: { name: Gimpo airfield, what: "the airfield entered without a fight", note: "Entered without a fight, 10 February 1951", holder: north-korea, basis: sourced, why: "020.29. It is still northern on the day the page opens." }
+    inchon-february: { name: Inchon, what: "the port whose garrison has gone", note: "Entered by land and from the sea, 10 February 1951", holder: north-korea, basis: sourced, why: "020.30. It is still northern on the day the page opens." }
+    seoul-february: { name: Seoul, what: "the city over the river, which Ridgway does not aim at", note: "A patrol over the ice is driven back, 10 February 1951", holder: north-korea, basis: sourced, why: "020.31" }
+    yangpyeong-february: { name: Yangpyeong, what: "the town on the Han; the east end of the Chinese foothold on the south bank is four miles below it", note: "The Chinese keep the south bank below it, 10 February", holder: north-korea, basis: sourced, why: "020.32. The marker stands at the town, since the foothold has no name of its own." }
+  unmarked:
+    Osan: "a start of a route, on the line the advance leaves"
+    Gimnyangjang: "one of the two places of the hardest fighting on 26 January; the text names it"
+    Yangji-ri: "a station of a route, which names it"
+    Gwanak-san: "a station of a route, which names it"
+    Yeongdeungpo: "on the south bank opposite Seoul, whose marker stands by it"
+    the Han: "the river of the base map"
+    Korea: "the whole country, which needs no marker"
+    the Jinwi: "the river the probe of January went back to; the base map has it or the text alone names it"
+    Daegu: "far south of the frame; General Collins speaks there"
+    Washington: "off the map"
+    Japan: "off the frame"
+
+the-twin-tunnels:
+  bbox: [127.42, 37.25, 127.92, 37.58]
+  zones: [north-korea-1950, south-korea-1951-01-31]
+  routes:
+    - id: us-23rd-infantry-1951-twin-tunnels
+      family: usa
+      stations: [the road east of Yeoju, the Twin Tunnels]
+      passage: "Mossman, Ebb and Flow, ch. XIII, Roundup Preparations, 31 January; Chilcote, The Battle of the Twin Tunnels, ch. III"
+      basis: reconstruction
+      why: "Freeman sent his 3rd Battalion and the French battalion to the tunnels on 31 January (020.40). Chilcote has them march up the road from the south, the French on its left. The start of the line is inferred."
+    - id: chinese-125th-division-1951-twin-tunnels
+      family: china
+      stations: [the hills north of the Twin Tunnels, the Twin Tunnels]
+      passage: "Mossman, Ebb and Flow, ch. XIII, Roundup Preparations, 1 February"
+      basis: reconstruction
+      why: "Two regiments attacked from the north and the north-east or east near dawn, and the third from the west and south-west after daylight (020.42). One line shows the first blow. Where it starts is inferred."
+  markers:
+    twin-tunnels: { name: the Twin Tunnels, what: "the two railway tunnels, with the ring of the two battalions round them; it waits under the card's swords, so the text links it", note: "Two battalions make a ring here, 31 January 1951", holder: south-korea, basis: sourced, why: "020.39, 020.41. Gugeler has three miles south-east of Chipyong-ni and Mossman four miles south of it. The map follows Gugeler, as the map design does." }
+    chipyong-ni-january: { name: Chipyong-ni, what: "the town to the north-west that the Americans reach two days after the fight", note: "Reached by the US 23rd Infantry, 3 February 1951", holder: north-korea, basis: sourced, why: "020.48. An id of its own, since the town changes hands before the next page that shows it." }
+    yeoju-february: { name: Yeoju, what: "the town on the Han behind the two battalions", holder: south-korea, basis: sourced, why: "020.23. No note: pages of three days show it." }
+  unmarked:
+    Korea: "the whole country, which needs no marker"
+    Hill 453: "the south-west part of the ring, a mile across, which the marker of the tunnels stands for"
+
+the-villages-of-the-south:
+  bbox: [127.55, 35.28, 128.2, 35.82]
+  zones: [south-korea-1951-02-09]
+  markers:
+    sancheong: { name: Sancheong, what: "the county of the villages Gahyeon and Banggok", note: "335 villagers killed in two places, 7 February 1951", holder: south-korea, basis: sourced, why: "020.50, 020.51: 123 at Gahyeon and 212 at Banggok" }
+    hamyang: { name: Hamyang, what: "the county of the villages Jeomchon and Seoju", note: "370 villagers killed in two places, 7 February 1951", holder: south-korea, basis: sourced, why: "020.50, 020.51: 60 at Jeomchon and 310 at Seoju" }
+    sinwon: { name: Sinwon, what: "the district in Geochang whose people are killed", note: "719 people killed, from 9 February 1951", holder: south-korea, basis: sourced, why: "020.53, 020.57" }
+    baksan-valley: { name: the valley of Baksan, what: "the valley in Sinwon of the last and largest killing", note: "517 people shot, 11 or 12 February 1951", holder: south-korea, basis: sourced, why: "020.55. It lies in Sinwon, so its icon may stand on that of Sinwon, and it leads.", rank: 2 }
+  unmarked:
+    Geochang: "the county of Sinwon, whose marker stands for it"
+    Gahyeon: "a village that the marker of Sancheong stands for"
+    Banggok: "a village that the marker of Sancheong stands for"
+    Jeomchon: "a village that the marker of Hamyang stands for"
+    Seoju: "a village that the marker of Hamyang stands for"
+    Tallyang-gol: "a stream valley in Sinwon, whose marker stands for it"
+
+disaster-at-hoengseong:
+  bbox: [127.5, 37.25, 128.3, 37.78]
+  zones: [north-korea-1950, south-korea-1951-02-11]
+  routes:
+    - id: chinese-198th-division-1951-hoengseong
+      family: china
+      stations: [Hongcheon, Changbong-ri, the road three miles below Changbong-ri]
+      passage: "Mossman, Ebb and Flow, ch. XIV, The ROK 8th Division Destroyed, night of 11 February"
+      basis: reconstruction
+      why: "Mossman has the division come down Route 29 from below Hongcheon (020.64), pass the Americans at Changbong-ri and block the road behind them, near a bridge three miles farther south (020.66). The line follows the road."
+    - id: chinese-117th-division-1951-hoengseong
+      family: china
+      stations: [the hills between Hongcheon and Chipyong-ni, the road just north of Hoengseong]
+      passage: "Mossman, Ebb and Flow, ch. XIV, The ROK 8th Division Destroyed, and From the Road Junction to Hoengsong, 11 and 12 February"
+      basis: reconstruction
+      why: "The 117th and the 120th Divisions came from the north-west (020.64), and Mossman has the 117th reach Route 29 between the road junction and Hoengseong. One line stands for the two. Its course over the hills is inferred."
+    - id: support-force-21-1951-hoengseong
+      family: usa
+      stations: [Changbong-ri, Hoengseong, Wonju]
+      passage: "Mossman, Ebb and Flow, ch. XIV, From the Road Junction to Hoengsong, 12 and 13 February"
+      basis: sourced
+  markers:
+    hoengseong-february: { name: Hoengseong, what: "the town behind the front, lost on 13 February", note: "Held by the Dutch until just before 01:00, 13 February 1951", holder: south-korea, basis: sourced, why: "020.61, 020.67, 020.68. It is southern on the day the page opens." }
+    changbong-ri: { name: Changbong-ri, what: "the place on Route 29 where the American guns and infantry stand", note: "American guns cut off in the night, 12 February 1951", holder: south-korea, basis: sourced, why: "020.62, 020.66" }
+    hongcheon-february: { name: Hongcheon, what: "the goal of the southern attack, from where the Chinese come down the road", note: "The goal of Operation Roundup, from 5 February 1951", holder: north-korea, basis: sourced, why: "020.60" }
+    wonju-february: { name: Wonju, what: "the town where the X Corps falls back to", holder: south-korea, basis: sourced, why: "020.69. No note: pages of three days show it." }
+    chipyong-ni-february: { name: Chipyong-ni, what: "the town on the flank that the loss of Hoengseong lays open", holder: south-korea, basis: sourced, why: "020.48. No note: pages of three days show it." }
+  unmarked:
+    Pyeongchang: "in the mountains east of the frame, behind the front"
+    Gangneung: "on the east coast, far outside the frame"
+    Jumunjin: "on the east coast, far outside the frame"
+
+alone-at-chipyong-ni:
+  bbox: [127.45, 37.24, 128.1, 37.6]
+  zones: [north-korea-1950, south-korea-1951-02-13]
+  markers:
+    chipyong-ni-february: { name: Chipyong-ni, what: "the town in its ring; it waits under the card's swords, so the text links it", holder: south-korea, basis: sourced, why: "020.48, 020.79. No note: pages of three days show it.", rank: 2 }
+    hill-397: { name: Hill 397, what: "the top of Mangmi-san, a mile south of the town, outside the ring", note: "Looks down on the town from a mile to the south", holder: north-korea, basis: sourced, why: "020.79, 020.80. Freeman left the higher hills to the Chinese." }
+    goksu-ri: { name: Goksu-ri, what: "the place on the western road south, which the Chinese seem to have cut", note: "The western road south seems cut here, 13 February 1951", holder: north-korea, basis: sourced, why: "020.78. Mossman has it four miles south of Chipyong-ni." }
+    yeoju-february: { name: Yeoju, what: "the town fifteen miles south where the corps wants to pull the regiment back to", holder: south-korea, basis: sourced, why: "020.76. No note: pages of three days show it." }
+    wonju-february: { name: Wonju, what: "the town whose defence is the nearest friendly line", holder: south-korea, basis: sourced, why: "020.78. No note: pages of three days show it." }
+    hoengseong-13-february: { name: Hoengseong, what: "the town lost in the first hours of the day", note: "Lost to the Chinese in the night, 13 February 1951", holder: contested, basis: sourced, why: "020.68. The Dutch left just before 01:00 and the Chinese came in, so it changes hands this day." }
+  unmarked:
+    Juam-ri: "on the eastern road south, in the gap toward Wonju; the text names it"
+    Mangmi-san: "the mountain of Hill 397, whose marker stands for it"
+    the Han: "the river of the base map"
+
+the-guns-before-wonju:
+  bbox: [127.45, 37.24, 128.15, 37.6]
+  zones: [north-korea-1950, south-korea-1951-02-13]
+  routes:
+    - id: chinese-120th-division-1951-wonju
+      family: china
+      stations: [Hoengseong, the Seom north-west of Wonju, the hills north-west of Wonju]
+      passage: "Mossman, Ebb and Flow, ch. XV, The West Shoulder, 13-14 February"
+      basis: reconstruction
+      why: "Mossman has the Chinese come out of the area of Hoengseong and hit the US 38th Infantry north-west of Wonju, and has most of them seen in several columns crossing the Seom (020.101, 020.103). One line stands for the columns. It stops before the defences, since most turned away before reaching them."
+  markers:
+    wonju-february: { name: Wonju, what: "the town that the X Corps defends", holder: south-korea, basis: sourced, why: "020.100. No note: pages of three days show it." }
+    hoengseong-14-february: { name: Hoengseong, what: "the town the Chinese come from", note: "In Chinese hands since 13 February 1951", holder: north-korea, basis: sourced, why: "020.68. An id of its own, since the town changed hands on the day before." }
+    seom-river: { name: the Seom, what: "the river north-west of Wonju where the Chinese columns are seen from the air", note: "Columns seen from the air crossing it, 14 February 1951", holder: none, basis: reconstruction, why: "020.103. Mossman gives the river and the side of Wonju, and the point on it is inferred." }
+    chipyong-ni-february: { name: Chipyong-ni, what: "the ring that holds out at the same time", holder: south-korea, basis: sourced, why: "020.98. No note: pages of three days show it." }
+  unmarked:
+    Juam-ri: "between Chipyong-ni and Wonju; the text tells in a line what happened there"
+    Jecheon: "south-east of the frame; the North Koreans push toward it"
+    Pyeongchang: "east of the frame, in the mountains"
+    Yeongwol: "south-east of the frame, in the mountains"
+    Gangneung: "on the east coast, far outside the frame"
+    the Han: "the river of the base map"
+    the 38th parallel: "north of the frame, a line of latitude"

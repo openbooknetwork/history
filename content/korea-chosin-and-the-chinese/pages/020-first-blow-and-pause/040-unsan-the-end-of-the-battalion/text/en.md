@@ -1,4 +1,4 @@
-On the morning of 3 November the American 3rd Battalion still holds its ring beside the Kuryong, but no aircraft come. The last rations go to the wounded. Chinese fire keeps everyone down, and in the night the attacks begin again, closer each time. The men crawl out to take weapons and ammunition from the dead, for their own is almost gone.
+In the west, on the morning of 3 November, the American 3rd Battalion still holds its ring beside the Kuryong, but no aircraft come. The last rations go to the wounded. Chinese fire keeps everyone down, and in the night the attacks begin again, closer each time. The men crawl out to take weapons and ammunition from the dead, for their own is almost gone.
 
 At daylight on 4 November about 200 men can still fight, and about 250 are wounded. Those who can walk decide to try to escape. The battalion's surgeon, Captain Clarence Anderson, offers to stay with the wounded and surrender them. That afternoon Chinese phosphorus shells cover the ring with smoke. To the east lies an open field where the Chinese have no positions. Within five minutes the 200 men are out.
 

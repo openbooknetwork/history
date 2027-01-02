@@ -77,3 +77,5 @@
 - `draft: true` is in `story.yaml`: the build finds its images later.
 - steps maps, texts, phases and facts: a first pass of each is done, 2027-01-01, as the first two hours of `build` ended.
   Cost so far 270.05 dollars, without the agents cut off at a time limit.
+- steps edit, read, story and revise: a first pass of each is done, 2027-01-02. The launcher ended with no task left. Cost
+  so far 312.76 dollars. Left: three pages over the page budget, and the faults of the plan in `reports/`.

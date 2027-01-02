@@ -81,18 +81,18 @@ lines:
     kind: estimate
     why: 'the open sea off China, clear of Korea: the coast cuts it'
     from: [124.14, 39.78]
-    to: [123.2, 31.5]
+    to: [123.2, 27]
     points: 5
-    km: 931.8
+    km: 1432.2
   - 'n': 12
     kind: estimate
     why: >-
-      the edge of the box of the story and a little beyond it, and the border of China with Russia: the clip to China cuts it, and no claim gives a change of
-      that border since 1950
-    from: [123.2, 31.5]
+      well beyond the edge of the box of the story, since the first page shows far more of China on a tall phone, and the border of China with Russia: the clip
+      to China cuts it, and no claim gives a change of that border since 1950
+    from: [123.2, 27]
     to: [130.5319, 42.5308]
-    points: 6
-    km: 4202.2
+    points: 7
+    km: 7663.9
   - 'n': 13
     kind: estimate
     why: 'the open sea: the coast cuts it'
@@ -1048,10 +1048,10 @@ lines:
 zones:
   china-1950:
     lines: [2, 3, 4, 5, 7, 11, 12]
-    edge_km: 6183
+    edge_km: 10145
     sourced_km: 609
-    estimated_km: 4334
-    other_km: 1240
+    estimated_km: 5991
+    other_km: 3545
     inside: {beijing: ok, antung: ok, jian: ok, linjiang: ok}
     outside: {sinuiju: ok, manpo: ok, chunggang: ok, chosan: ok, hyesanjin: ok}
   north-korea-1950:
@@ -1282,4 +1282,4 @@ totals:
   sourced_lines: 18
   estimated_lines: 116
   sourced_km: 3073
-  estimated_km: 14190
+  estimated_km: 18152

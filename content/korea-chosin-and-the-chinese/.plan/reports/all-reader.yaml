@@ -1,0 +1,23 @@
+task: read-story-acf4e7a7
+round: 2
+fixed: 0
+sent_back: {}
+earlier_rounds:
+  - round: 1
+    fixed: 0
+    sent_back:
+      maps 020: 1
+      maps 030: 1
+      maps 040: 2
+      texts 020: 2
+      texts 030: 1
+      texts 040: 3
+      battle 040 kunu-ri-1950: 1
+    outcome: "All eleven are put right in round 2."
+plan_faults:
+  - "fox-hill (27) tells Davis's march over the mountains and the relief of Fox Hill on 2 December; breakout-from-yudam-ni (35) plans and tells the same march. Proposed: fox-hill ends with the third night, and the relief is told on page 35."
+  - "samso-ri (29) still shows the date 28 November to 1 December, from .plan/040-roads-cut-behind/pages.yaml, while its text now stops on 28 November and pages 31 to 34 tell the block from the 29th. Proposed: date the page 28 November; the card may keep the dates of the whole block."
+unclear:
+  - "The task lets the reader cut a clause that spoils, but the fingerprint tool types such a cut as story-fact where the clause holds a name, and a change of miles to km in a map note as fact. Both were tried in round 1, undone and sent back."
+process:
+  - "Round 1: the check of 00:35:27 left build-battle-006c106b (yudam-ni-1950) ACTION_REQUIRED, for a generator rerun that changed 030-chongchon-the-first-night/page.yaml, a page of another battle. The next check passed it with no file changed. Likely cause, not proven: two battles' generator reruns checked at the same time."

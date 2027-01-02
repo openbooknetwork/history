@@ -93,7 +93,7 @@ writePlan(page(`110-${P1}`, 'The Night East of the Reservoir', '27 – 28 Novemb
     arrows: [
       arrow(CN, [[127.2525, 40.5365], [127.2535, 40.532], [127.2515, 40.5268]], 150, 'lake-road-force', 'The Chinese attack Company A from the north, soon after midnight'),
       arrow(CN, [[127.284, 40.5229], [127.277, 40.5209], [127.27, 40.5197]], 150, 'eastern-force', 'The Chinese attack from the east between two companies, and take a knob of high ground'),
-      arrow(CN, [[127.311, 40.4795], [127.302, 40.4755], [127.293, 40.4735], [127.285, 40.476]], 150, 'inlet-force', 'The Chinese break into the camp at the inlet about 01:00'),
+      arrow(CN, [[127.311, 40.4795], [127.302, 40.4755], [127.293, 40.4735], [127.285, 40.476]], 150, 'inlet-force', 'The Chinese break into the camp at the inlet about 01.00'),
       arrow(CN, [[127.306, 40.452], [127.295, 40.4525], [127.2845, 40.4515]], 130, 'hill-1221-force', 'Chinese infantry takes the empty Hill 1221 in the night'),
       arrow(US, [[127.279, 40.4708], [127.281, 40.4742]], 90, 'rear-guns', 'The guns in the rear pull in to the infantry in the morning'),
     ],

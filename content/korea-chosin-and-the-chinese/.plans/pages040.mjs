@@ -66,7 +66,7 @@ const pages = {
       'hagaru-ri-toktong': { at: P.hagaru, icon: 'package', color: 'un-held' },
     } },
   'hagaru-ri': { dir: '020', markers: {
-    'hagaru-ri-perimeter': { at: P.hagaru, icon: 'shield', color: 'un-held' },
+    'hagaru-ri-perimeter': { at: P.hagaru, icon: 'shield', color: 'un-held', note: 'A ring of more than 6 km, held from 28 November 1950' },
     'hagaru-ri-airstrip': { at: P.airstrip, icon: 'plane', color: 'un-held' },
     'east-hill-november': { at: P.eastHill, icon: 'mountain' },
     'chosin-reservoir-south': { at: P.reservoirSouth, icon: 'snowflake' },
@@ -110,7 +110,7 @@ const pages = {
     } },
   'road-from-kunu-ri': { dir: '050', markers: {
     'kunu-ri-late-november': { at: P.kunuri, icon: 'shield', color: 'un-held', note: 'The US 2nd Division covers the retreat, 29 November 1950' },
-    'sunchon-late-november': { at: P.sunchon, icon: 'flag', color: 'un-held', note: "The Eighth Army's new line is to run through here" },
+    'sunchon-late-november': { at: P.sunchon, icon: 'flag', color: 'un-held', note: "The end of the US 2nd Division's way out to the south" },
     'sunchon-road-pass': { at: P.pass, icon: 'mountain', color: 'north-korea' },
     'second-division-command-post': { at: P.commandPost, icon: 'tent', color: 'un-held', label: 'US 2nd Division command post' },
     'anju-late-november': { at: P.anju, icon: 'signpost', color: 'un-held' },

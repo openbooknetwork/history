@@ -2,7 +2,7 @@ Far behind the front in the west, on the Korean bank of the Yalu, the North Kore
 
 On 31 October a North Korean major takes charge of them all and orders a long march. An old French priest says it will kill him. "Then let them march till they die. That is a military order," the major answers. The prisoners call him the Tiger.
 
-By one count 758 prisoners set out, and by others there are more. They have about 120 miles to go, through sleet and snow, to [Chunggang-jin](@chunggang-jin).
+By one count 758 prisoners set out, and by others there are more. They have about 190 km to go, through sleet and snow, to [Chunggang-jin](@chunggang-jin).
 
 On 1 November some soldiers, too weak to go on, sit down by the road. The Tiger blames their officers, and shoots one of them, Lieutenant Cordus Thornton, in the back of the head in front of the other prisoners. In one night ten soldiers freeze to death. The Tiger has them buried, together with eight others who are too weak to march.
 

@@ -12,7 +12,7 @@
 // of the town as phase 1 opens; the sides the Chinese close in from round the ring. Ours too: the line of each road
 // between its known points, the way of the group from the ring to Yongbyon between the points the plan gives, and the
 // sides its pursuers stand on. No source gives a front: every width and depth is chosen to read on the map, and no text
-// gives one. The ring of 200 yards is smaller than its block.
+// gives one. The ring, about 180 m wide, is smaller than its block.
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -80,7 +80,7 @@ writePlan(page('020-unsan-the-night-attack', 'Unsan: The Night Attack', '1–2 N
       unit(C, 'infantry', 3700, 3600, 2400, 700, 225, 'chinese-117th', 'The Chinese 117th Division'),
       unit(C, 'infantry', 3400, -3000, 2400, 700, 145, 'chinese-116th', 'The Chinese 116th Division'),
       unit(C, 'infantry', -2500, 1300, 620, 380, 270, 'chinese-roadblock-east', 'Chinese troops of the 116th Division, who cut the last road at 02.30 on 2 November'),
-      unit(C, 'infantry', -2450, -250, 620, 380, 270, 'chinese-roadblock-west', 'Chinese troops, who cut the road half a mile west of the fork'),
+      unit(C, 'infantry', -2450, -250, 620, 380, 270, 'chinese-roadblock-west', 'Chinese troops, who cut the road about 800 m west of the fork'),
       unit(C, 'infantry', -8750, -4300, 1700, 400, 180, 'chinese-343rd', 'The Chinese 343rd Regiment, across the main road'),
     ],
     arrows: [
@@ -128,7 +128,7 @@ writePlan(page('030-unsan-the-ring', "Unsan: The Ring at the Camel's Head Bend",
       arrow(C, [[-2710, -2500], [-2950, -2500], [-3200, -2500]], 110, 'chinese-round-the-ring', 'The Chinese attack the ring six times in the night of 2 to 3 November'),
       arrow(C, [[-3400, -3340], [-3400, -3100], [-3400, -2860]], 110, 'chinese-round-the-ring', 'The Chinese attack the ring six times in the night of 2 to 3 November'),
       arrow(C, [[-3450, -1660], [-3430, -1900], [-3400, -2140]], 110, 'chinese-round-the-ring', 'The Chinese attack the ring six times in the night of 2 to 3 November'),
-      arrow(A, [[-3760, -2990], [-4300, -3900], [-5700, -4900], [-7500, -5600]], 100, 'us-ring-tanks', 'The last three tanks leave the ring after dusk on 2 November and are abandoned three miles away', 'dashed'),
+      arrow(A, [[-3760, -2990], [-4300, -3900], [-5700, -4900], [-7500, -5600]], 100, 'us-ring-tanks', 'The last three tanks leave the ring after dusk on 2 November and are abandoned about 5 km away', 'dashed'),
       arrow(A, [[-2580, -900], [-2850, -1400], [-3180, -2120]], 90, 'us-2nd-battalion', 'About 50 men of the 2nd Battalion break through to the ring in the night'),
       arrow(A, [[-9620, -4650], [-9350, -4650], [-9060, -4600]], 150, 'us-5th-cavalry-1st-battalion', 'The 1st Battalion of the 5th Cavalry attacks the ridge, 2 November'),
       arrow(A, [[-9620, -3080], [-9350, -3250], [-9060, -3700]], 150, 'us-5th-cavalry-2nd-battalion', 'The 2nd Battalion of the 5th Cavalry attacks the ridge, 2 November'),

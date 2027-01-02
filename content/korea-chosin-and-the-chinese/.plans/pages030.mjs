@@ -131,7 +131,9 @@ const pages = {
           [127.2587, 40.5176], [127.2562, 40.5235], P.faith]),
     },
     markers: {
-      'faiths-battalion': { at: P.faith, icon: 'tent', color: 'un-held' },
+      'faiths-battalion': { at: P.faith, icon: 'tent', color: 'un-held',
+        // the plan's note has the distance in miles
+        note: 'The northern camp, about 6 km from the guns, 27 November' },
       'pungnyuri-inlet': { at: P.inlet, icon: 'tent', color: 'un-held' },
       'hudong-ni': { at: P.hudong, icon: 'tent', color: 'un-held' },
       // written once, with the page of Yudam-ni

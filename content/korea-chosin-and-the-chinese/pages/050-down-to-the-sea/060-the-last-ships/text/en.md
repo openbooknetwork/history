@@ -2,7 +2,7 @@ In the east the troops of X Corps, an American and South Korean force, are taken
 
 Major General Edward Almond, who commands X Corps, lets aboard as many as there is room for. Hyun Bong-hak, a Korean doctor on his staff, has pressed him to do so. The South Korean General Kim Paik-il and the American Colonel Edward Forney, who runs the loading, are said to have pressed him too.\*
 
-Landing ships take 5,000 people and more at a time. At least 12,000 stand on one cargo ship, and over 14,000 on the freighter Meredith Victory.\* The freighter reaches [Busan](@busan-december) on 24 December, finds the port full and is sent on to Geoje island.
+Landing ships take 5,000 people and more at a time. The fullest ship carries at least 12,000 by one count. By another it is the freighter Meredith Victory, with over 14,000.\* The freighter reaches [Busan](@busan-december) on 24 December, finds the port full and is sent on to Geoje island.
 
 @image meredith-victory-refugees-1950
 

@@ -146,7 +146,7 @@ const pages = [
           [128.215, 41.290], P.hyesanjin]),
     }, markers: {
       'chongju': m(P.chongju, 'target', 'Chongju', 'The Americans come halfway to it, 24 November 1950'),
-      'taechon': m(P.taechon, 'target', 'Taechon', 'The South Koreans stop four miles short, 24 November 1950'),
+      'taechon': m(P.taechon, 'target', 'Taechon', 'The South Koreans stop about 6 km short, 24 November 1950'),
       'hagaru-ri-november': m(P.hagaruRi, 'flag', 'Hagaru-ri', 'Held by the US marines since 15 November 1950'),
       'iwon': m(P.iwon, 'anchor', 'Iwon', 'The US 7th Division lands from 29 October 1950'),
       'hyesanjin': m(P.hyesanjin, 'flag', 'Hyesanjin', 'Americans on the Yalu since 21 November 1950'),

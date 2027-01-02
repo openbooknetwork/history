@@ -6,7 +6,7 @@ Lieutenant Colonel Thomas Ridge must hold a ring of more than 6 km. For this he 
 
 At about 22.30 the Chinese 58th Division attacks from the south-west.\*\* It breaks into the middle of the line, and a few men reach the airstrip.\*\*\* Engineers, who work part of the night under floodlights, drive them off and go back to work. Other Chinese stop to loot, and by 6.30 the line is whole again. Meanwhile, at 1.30, a smaller attack takes East Hill.
 
-That day Major Reginald Myers leads about 250 service troops up the icy slope. About 75 of them get to a line just below the top, and the Chinese keep the crest. On the 30th a marine company, just arrived with a British and American column, fails too. Towards midnight the Chinese attack in the south-west and on East Hill again. The south-west holds, and British marines help to win back lost ground on the hill at daybreak.
+That day Major Reginald Myers leads about 250 service troops up the icy slope. About 75 of them get to a line just below the top, and the Chinese keep the crest. On the 30th a marine company attacks the crest and fails too. Towards midnight the Chinese attack in the south-west and on East Hill again. The south-west holds, and the ground lost on the hill is won back at daybreak.
 
 Ridge's battalion loses about 315 men. The losses of the service troops are never fully counted. The Americans put the Chinese dead of the two nights at 1,500 or more.
 

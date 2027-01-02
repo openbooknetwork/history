@@ -1,6 +1,6 @@
-In the east, beyond the mountains, X Corps, the American and South Korean force under Major General Edward Almond, fights a war of its own. Its troops are spread from the [Chosin Reservoir](@chosin-reservoir-27-november), the lake that Koreans call Changjin, to the north-east coast. There South Koreans have held [Chongjin](@chongjin) since 26 November 1950.
+In the east, beyond the mountains, stands X Corps, the American and South Korean force under Major General Edward Almond. Its troops are spread from the [Chosin Reservoir](@chosin-reservoir-27-november), a mountain lake, to the north-east coast. There South Koreans have held [Chongjin](@chongjin) since 26 November 1950.
 
-West of the lake is the village of [Yudam-ni](@yudam-ni-november). Five ridges shut in its valley. The 7th Marines, a regiment of the US 1st Marine Division, have held it since the 25th, almost without a fight. One mountain road leads back over Toktong Pass to [Hagaru-ri](@hagaru-ri-27-november), fourteen miles away. That is the marines' base, with their supplies and a half-built airstrip.
+West of the lake is the village of [Yudam-ni](@yudam-ni-november). Five ridges shut in its valley. The 7th Marines, a regiment of the US 1st Marine Division, have held it since the 25th, almost without a fight. One mountain road leads back over Toktong Pass to [Hagaru-ri](@hagaru-ri-27-november), about 23 km away. That is the marines' base, with their supplies and a half-built airstrip.
 
 @image marines-road-to-yudam-ni-1950
 

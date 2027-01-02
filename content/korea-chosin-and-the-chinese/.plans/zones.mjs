@@ -59,8 +59,8 @@ const NORTH = z.region(PAR,
 const SOUTH = z.region(PAR, est('the open sea round South Korea and its islands, Baengnyeong, Heuksan, Jeju and Ulleung inside: the coast cuts it', [
   [131.5, 38], [132.2, 37.6], [132.0, 37.0], [130.2, 36.8], [129.9, 35.6], [129.1, 34.8], [128.6, 34.3], [127.6, 33.7], [127.2, 33.0], [125.9, 33.0], [124.8, 34.0], [124.9, 35.5], [125.7, 36.8], [125.2, 37.4], [124.0, 37.6], [124.0, 38]]));
 const CHINA = z.region(TUMEN, ...YALU, MOUTH,
-  est('the open sea off China, clear of Korea: the coast cuts it', [end(MOUTH), [123.9, 39.4], [123.4, 38.0], [123.2, 35.0], [123.2, 31.5]]),
-  est('the edge of the box of the story and a little beyond it, and the border of China with Russia: the clip to China cuts it, and no claim gives a change of that border since 1950', [[123.2, 31.5], [113.5, 31.5], [113.5, 45.0], [131.9, 45.0], [131.6, 42.8], start(TUMEN)]));
+  est('the open sea off China, clear of Korea: the coast cuts it', [end(MOUTH), [123.9, 39.4], [123.4, 38.0], [123.2, 35.0], [123.2, 27.0]]),
+  est('well beyond the edge of the box of the story, since the first page shows far more of China on a tall phone, and the border of China with Russia: the clip to China cuts it, and no claim gives a change of that border since 1950', [[123.2, 27.0], [105.0, 27.0], [105.0, 50.0], [136.0, 50.0], [136.0, 44.5], [131.6, 42.8], start(TUMEN)]));
 
 // ---------------------------------------------------------------------------------------------------------------
 // The sea off North Korea, cut where a front of some day reaches the coast

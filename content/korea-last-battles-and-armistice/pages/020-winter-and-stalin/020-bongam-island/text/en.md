@@ -8,9 +8,9 @@ On 14 December the guards order six compounds, with about 3,600 people, to end t
 
 The shooting kills 85 internees. Another 113 are taken to hospital, and over 100 are lightly hurt. Four South Koreans are badly wounded.\*
 
-The Soviet Union brings the shooting before the United Nations as mass murder by the Americans. On 22 December the General Assembly rejects its draft by 45 votes to 5. The Red Cross also criticises the methods of the UN Command.
+The Soviet Union brings the shooting before the United Nations as mass murder by the Americans. On 22 December the General Assembly rejects the Soviet draft resolution by 45 votes to 5. The Red Cross also criticises the methods of the UN Command.
 
-The armistice talks have been stopped since October over one question: whether a prisoner may refuse to go home. Since 3 December there has been a plan from India, which the General Assembly adopted by 54 votes to 5. Under it no prisoner may be forced, and a commission of four states outside the war is to look after the men. Moscow has denounced the plan, and China and North Korea refuse it.
+The armistice talks have been stopped since October over one question: whether a prisoner may refuse to go home. On 3 December the General Assembly adopted a plan from India by 54 votes to 5. Under it no prisoner may be forced, and a commission of four states outside the war is to look after the men. Moscow has denounced the plan, and China and North Korea refuse it.
 
 ### Notes
 

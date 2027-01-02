@@ -10,7 +10,7 @@ In the night an American company comes over from [Westview](@westview-march-1953
 
 Pork Chop, lost in the first night, has been American again since the morning of 24 March. Now the Chinese on Old Baldy can see its rear slope and the way up to it. Even so, on 30 March General Maxwell Taylor of the US Eighth Army calls off one more attack. The line, he judges, can be held without Old Baldy.
 
-The Colombians have 95 killed, 97 wounded and 30 missing. The US 7th Division has over 300 dead, wounded and missing on the two hills together. The Americans put the Chinese loss at some hundreds.\*\*\*
+The Colombians have 95 killed, 97 wounded and 30 missing. Old Baldy and Pork Chop together have cost the US 7th Division, to which the 31st Regiment belongs, over 300 dead, wounded and missing. The Americans put the Chinese loss at several hundred.\*\*\*
 
 ### Notes
 

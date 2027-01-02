@@ -6,7 +6,7 @@ The South Koreans take the ridge that day, and within hours the Chinese throw th
 
 @image sniper-ridge-1952
 
-So it goes on for six weeks. The accounts differ on who has the ridge on 15 and 16 October. On the night of the 19th the Chinese drive the South Koreans off the crest, and on the 20th the South Koreans win it back. From 25 October Chung's division must take over Triangle Hill as well, with the fight here still going on. In early November it clings to a foothold. On the 11th two Chinese battalions push it off the southern slope, and for a week the crest changes hands again and again.
+So it goes on for six weeks. The accounts differ on who has the ridge on 15 and 16 October. On the night of the 19th the Chinese drive the South Koreans off the crest, and on the 20th the South Koreans win it back. From 25 October Chung's division must take over a second hill as well, with the fight here still going on. In early November it clings to a foothold. On the 11th two Chinese battalions push it off the southern slope, and for a week the crest changes hands again and again.
 
 On 18 November the South Koreans take a part of the ridge for the fourteenth time, and now they keep it. The Chinese attacks grow fewer, and by the 24th the fight is over.
 

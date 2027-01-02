@@ -4,7 +4,7 @@ The Americans kept Pork Chop in a hard fight in April 1953. Since then their eng
 
 @image pork-chop-hill-trenches-1953
 
-Now an armistice is near. The line between the two sides is to follow the front, and the Chinese want the best ground they can get before the fighting ends. On 6 July they strike two South Korean outposts on Arrowhead, Hill 281, where a French battalion stood in October 1952. On the same evening they come for Pork Chop.
+The truce talks at Panmunjom stand still, but an armistice is near. The line between the two sides is to follow the front, and the Chinese want the best ground they can get before the fighting ends. On 6 July they strike two South Korean outposts on Arrowhead, Hill 281, where a French battalion stood in October 1952. On the same evening they come for Pork Chop.
 
 It is dark, and it rains hard. A Company of the US 17th Regiment is in the trenches. Against it stands the Chinese 67th Division. Heavy gunfire falls on the hill, and behind it the Chinese infantry come out of the rain. How many there are is disputed, but it is far more than one company.
 

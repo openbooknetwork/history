@@ -6,7 +6,7 @@ On the night of 24 to 25 October 1952 its G Company goes out to a height more th
 
 For three days shells fall on the men. On the 27th one of them blows up most of their mortar ammunition. That evening Chinese infantry attacks from two sides, and the company goes back in the dark.\*\* It has lost 87 men.
 
-On the morning of the 28th F and A Companies climb up and take the height again. Then shells kill or wound every officer of A Company on the hill. The men slip away, alone or in groups, and most refuse to go back to what they see as certain death. In the evening the last officers are ordered down. On the 29th C Company walks up without a shot. The dead of both sides are still lying there, and its men leave too. That night another regiment takes over.
+On the morning of the 28th F and A Companies climb up and take the height again. Then shells kill or wound every officer of A Company on the hill. The men slip away, alone or in groups, and most refuse to go back to what they see as certain death. In the evening the last officers are ordered down. On the 29th C Company walks up without a shot. The dead of both sides are still lying there, and its men leave too. That night another regiment takes over from the 65th.
 
 In the months that follow, 95 men of the regiment are tried by court-martial, some of them for refusing to go on with a patrol on 3 November. The courts find 91 guilty. By 1954 every one of these has been given clemency or a pardon.
 

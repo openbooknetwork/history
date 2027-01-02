@@ -6,9 +6,9 @@ In all 6,670 people go north: 5,194 North Korean soldiers, 1,030 Chinese soldier
 
 The camps are not at peace. On Yongcho-do, an island near [Geoje](@geoje-april-1953), North Korean prisoners refused on 7 March to hand over one of their number, and threw stones. The guards fired into the compound, killing 23 prisoners and wounding 60.
 
-The armistice talks have been stopped since October 1952 over the prisoners who do not want to go home. The way back has opened with an offer that Zhou Enlai, the foreign minister of China, made on 30 March. Kim Il Sung, the leader of North Korea, has backed it. Those who wish to go home should go once the fighting stops, and a neutral state should take the rest. Zhou still holds that these men have been frightened out of going home.
+An offer from Zhou Enlai, the foreign minister of China, has opened the way back to the armistice talks, which stopped in October 1952 over the prisoners who do not want to go home. On 30 March he proposed that those who wish to go home should go once the fighting stops, and that a neutral state should take the rest. Kim Il Sung, the leader of North Korea, has backed him. Zhou still holds that the rest have been frightened out of going home.
 
-On 26 April the full delegations meet at Panmunjom again, and General Nam Il presents a plan of the Communist side in six points.\*\* The men who refuse to go home would be sent to a neutral state, and their own side could speak to them there for six months. He does not say which state. The UN Command wants the men to stay in Korea. The two sides are talking again, but this question is open.
+On 26 April the full delegations meet at Panmunjom again, and General Nam Il, the chief delegate of the Communist side, presents its plan in six points.\*\* The men who refuse to go home would be sent to a neutral state, and their own side could speak to them there for six months. He does not say which state. The UN Command wants the men to stay in Korea. The two sides are talking again, but this question is open.
 
 ### Notes
 

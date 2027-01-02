@@ -1,4 +1,4 @@
-In the west of the front a ridge juts out of the main line toward the Chinese. Its shape gives it its name, [the Hook](@hook-autumn). A corner like this is hard to defend, but cannot be given up. It commands the valley of [the Samicheon](@samicheon-valley-autumn), a way from the northeast to Seoul, and looks over the crossings of the Imjin behind it.
+In the west of the front a ridge juts out of the main line toward the Chinese. Its shape gives it its name, [the Hook](@hook-autumn). A corner like this is hard to defend, but cannot be given up. It commands the valley of [the Samicheon](@samicheon-valley-autumn), a way from the northeast to Seoul, and looks over the crossings of the Imjin River behind it.
 
 US marines hold it in October 1952. Lieutenant Colonel Leo J. Dulacki's battalion of the 7th Marines has a company on the ridge and two outposts in front: a squad on [Ronson](@ronson), just to the west, and a platoon on [Warsaw](@warsaw-autumn), to the northeast.
 

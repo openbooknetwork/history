@@ -10,7 +10,7 @@ American troops take over the guard, but hundreds more get out. The people of th
 
 @image freed-prisoners-june-1953
 
-Kim Il Sung, the leader of North Korea, and Peng Dehuai, who commands the Chinese troops in Korea, send Clark a letter. They ask whether he can control the South Korean government and army. Clark writes to his own chiefs that for now the answer must be no. At [Panmunjom](@panmunjom-june), on 20 June, the Communist delegates charge the UN Command with plotting with Rhee. The talks stop until 10 July.
+Kim Il Sung, the leader of North Korea, and Peng Dehuai, who commands the Chinese troops in Korea, send Clark a letter. They ask whether he can control the South Korean government and army. Clark writes to his own chiefs that for now the answer must be no. At [Panmunjom](@panmunjom-june), on 20 June, the Communist delegates charge the UN Command with plotting with Rhee. The talks stop.
 
 ### Notes
 

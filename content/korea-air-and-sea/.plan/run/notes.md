@@ -13,3 +13,4 @@
 - 2027-01-01: an answer `stands` gives the line back to the map keeper, who may change nothing by that same answer: the launcher then starts the keeper until it gives up.
 - 2027-01-01: five battle cards had `pattern` on a family, as the map design has it. `plan` and every task of `build` up to the reviews completed with them, and only `harita check` and `harita build` refuse the key.
 - 2027-01-01: `content/shared/zones/apart.yaml` keeps the entries of a zone that later takes another story's drawing, and the build warns of each.
+- 2027-01-02: the Winslow server loads the code of `story/` once, as it starts. After the change of H3 it went on checking by the old code, and refused `holds_land` in the map design as a part it does not know: two map architects ran for nothing. `agents/cloud.md` forbids `keep-server.sh restart` outright, and says nothing of a change of the code with no agent at work.

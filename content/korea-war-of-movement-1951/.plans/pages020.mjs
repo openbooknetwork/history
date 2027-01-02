@@ -63,7 +63,7 @@ const pages = {
       // town, where it ran into American patrols on 9 January (Mossman); there it turns south-east for Andong, over the
       // way of the 2nd Division, between Danyang and the cave, and along the mountains; it stops about five miles north
       // of the town
-      'north-korean-10th-division-1951-andong': ['The North Korean 10th Division comes within a few miles of Andong, 18 January 1951',
+      'north-korean-10th-division-1951-andong': ['The North Korean 10th Division comes within a few kilometres of Andong, 18 January 1951',
         [[128.245, 37.255], [128.250, 37.190], [128.258, 37.140], [128.285, 37.095], [128.375, 37.030], [128.465, 36.950], [128.545, 36.850], [128.635, 36.755], [128.690, 36.640]]],
     },
     markers: {
@@ -153,7 +153,10 @@ const NOTES = {
   hamyang: 'South Korean soldiers kill 370 villagers, 7 February 1951',
   sinwon: 'South Korean soldiers kill 719 people, from 9 February 1951',
   'baksan-valley': 'Soldiers shoot 517 people of Sinwon, 11 or 12 February 1951',
-  'hill-397': 'Looks down on Chipyong-ni from a mile to the south',
+  'hill-397': 'Looks down on Chipyong-ni from about 1.5 km to the south',
+  'andong-january': 'North Koreans come within a few kilometres, 18 January 1951',
+  // the text does not name Operation Roundup
+  'hongcheon-february': "The goal of the US X Corps's attack of 5 February 1951",
   'seom-river': 'Chinese columns are seen from the air, 14 February 1951',
 };
 

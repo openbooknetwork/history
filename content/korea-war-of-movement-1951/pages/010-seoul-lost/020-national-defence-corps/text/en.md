@@ -1,6 +1,6 @@
 South Korea needs men to fight the Chinese, and in December 1950 it raises the National Defence Corps. The law passes on 16 December, and the next day the call goes out to men from 17 to 39.\* About 500,000 are called up, but there is neither money nor supplies for them.
 
-In January 1951, when the front falls back, the men of [Seoul](@seoul-winter) and the provinces are marched south toward [Daegu](@daegu-december) and [Busan](@busan-conscripts). They walk for about 15 days, below freezing point and without enough clothing. They get one ball of rice a day, and sleep under straw sacks. The corps has camps in the south-east, among them [Masan](@masan), [Gimhae](@gimhae) and [Jinju](@jinju).
+In January 1951 the men of [Seoul](@seoul-winter) and the provinces are marched south toward [Daegu](@daegu-december) and [Busan](@busan-conscripts). They walk for about 15 days, below freezing point and without enough clothing. They get one ball of rice a day, and sleep under straw sacks. The corps has camps in the south-east, among them [Masan](@masan), [Gimhae](@gimhae) and [Jinju](@jinju).
 
 @image defence-corps-conscripts
 

@@ -8,7 +8,7 @@ Rear guards of two Chinese armies give way slowly in the hills. The US 25th Divi
 
 Since about 9 April smoke has drifted over the front. The Chinese are burning grass and brush to hide their movements. American intelligence expects an attack by 1 May, but on the 21st it cannot say that it is near. That day the second stage begins. The South Korean 6th Division and the US Marines go forward 3 to 8 km, almost without a fight.
 
-For the Chinese their fourth campaign ends here. By their own count it has cost them and the North Koreans 53,000 men since 25 January, 42,000 of them Chinese.\*\*\*
+The Chinese count the fighting since 25 January as their fourth campaign, and for them it ends here. By their own count it has cost them and the North Koreans 53,000 men, 42,000 of them Chinese.\*\*\*
 
 On 22 April Korean Marines take the Hwacheon dam without a fight. But prisoners taken that afternoon belong to a fresh Chinese army, and all day airmen see columns marching south. When evening comes the advance is still going on.
 

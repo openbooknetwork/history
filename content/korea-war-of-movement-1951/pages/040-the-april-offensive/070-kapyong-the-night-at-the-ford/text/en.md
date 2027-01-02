@@ -1,4 +1,4 @@
-After dark on 23 April the South Korean 6th Division breaks again. From about 20:00 its men pour down both valleys and through the lines of the brigade. At about 21:00 the Middlesex battalion and the New Zealand guns come back down the crowded road and take places behind the Australians.
+After dark on 23 April the South Korean 6th Division breaks again. From about 20:00 its men pour down the two valleys that meet above Kapyong, and through the lines of the brigade. At about 21:00 the Middlesex battalion and the New Zealand guns come back down the crowded road and take places behind the Australians.
 
 The first Chinese come down the valley from the north-east, mixed with the last of the South Koreans. Which division they belong to is disputed. Between about 21:30 and 22:00 they reach the five American tanks in front of the low ridge. The officer who leads these tanks is mortally wounded, and the tanks fall back to the [ford](@kapyong-the-night-at-the-ford-ford).
 

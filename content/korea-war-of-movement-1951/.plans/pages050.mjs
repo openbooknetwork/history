@@ -208,7 +208,9 @@ const pages = {
 
 // Notes set here in place of the plan's. Mossman, ch. XXV, has the crossing of 16 May north-west of Gwandae-ri, over
 // 20 km from this marker by Naepyeong-ri, where the armies lay along the river (050.2, 050.13).
-const NOTES = { 'soyang-river': 'Chinese armies gather along it by 16 May 1951' };
+// The plan's note on Jaun-ri counts in miles, and the texts in kilometres.
+const NOTES = { 'soyang-river': 'Chinese armies gather along it by 16 May 1951',
+  'jaun-ri': 'The Chinese mine the road just south of it, 18 May 1951' };
 
 // the plan's zones, then those the patches add, then each zone's stage in its place
 const zonesOf = id => {

@@ -36,15 +36,29 @@ const ground = JSON.parse(fs.readFileSync(`${PLAN}/battles/imjin-river-1951-grou
 const round6 = n => Math.round(n * 1e5) / 1e5;
 // The corners of the course are rounded, and it is drawn in short pieces: drawn whole, the sharp turn by Hill 152 fills
 // into a false lake.
+// A point less than 8 m off the line between its neighbours is left out: it shows at no zoom, and a phone loads it.
+const OFF = 8;
+function thin(pts) {
+  if (pts.length < 3) return pts;
+  const m = ([x, y]) => [x * 87700, y * 111000], a = m(pts[0]), b = m(pts.at(-1));
+  const d = [b[0] - a[0], b[1] - a[1]], len2 = d[0] ** 2 + d[1] ** 2 || 1;
+  let far = 0, at = 0;
+  pts.slice(1, -1).forEach((p, i) => {
+    const q = m(p), s = Math.max(0, Math.min(1, ((q[0] - a[0]) * d[0] + (q[1] - a[1]) * d[1]) / len2));
+    const off = Math.hypot(q[0] - a[0] - s * d[0], q[1] - a[1] - s * d[1]);
+    if (off > far) { far = off; at = i + 1; }
+  });
+  return far < OFF ? [pts[0], pts.at(-1)] : [...thin(pts.slice(0, at + 1)).slice(0, -1), ...thin(pts.slice(at))];
+}
 function course(i) {
   let pts = ground[i].geometry.coordinates;
   for (let n = 0; n < 2; n++) pts = [pts[0], ...pts.slice(1).flatMap((b, k) => {
     const a = pts[k];
     return [0.25, 0.75].map(s => [a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s]);
   }), pts.at(-1)];
-  pts = pts.map(p => p.map(round6)).filter(([x, y]) => x > 126.80 && x < 127.11 && y > 37.87 && y < 38.07);
+  pts = thin(pts.map(p => p.map(round6)).filter(([x, y]) => x > 126.80 && x < 127.11 && y > 37.87 && y < 38.07));
   const pieces = [];
-  for (let k = 0; k < pts.length - 1; k += 24) pieces.push(pts.slice(k, k + 26));
+  for (let k = 0; k < pts.length - 1; k += 12) pieces.push(pts.slice(k, k + 14));
   return pieces.filter(x => x.length > 1);
 }
 const river = (i, width, id, name) => course(i).map(path => ({ path, width, id, name }));

@@ -1,0 +1,32 @@
+task: read-story-acf4e7a7
+round: 1
+fixed:
+  texts 010: 1
+  texts 040: 1
+  battle 040 kapyong-1951: 1
+sent_back:
+  texts 030: 1
+plan_faults:
+- 'The page order steps back in time. 010: national-defence-corps opens on 16 December after a page that ends on
+  24 December and runs on to April, and seoul-given-up opens on 3 January after british-rearguard has ended on 4
+  January with the brigade out of Seoul. 020: the-guns-before-wonju opens on 14 February after the siege of Chipyong-ni
+  has ended on the 15th. 030: seoul-retaken opens on 14 March after across-the-han has ended on 21 March in Chuncheon.
+  050: the-soyang-river, yongmun-san and the-counterstroke each go back to 16 to 18 May, and dosol-san to 31 May
+  after the page that ends on 13 June. Each page gives its date and place at once, so the reader can follow. Proposed
+  answer: leave the order, since these are fights in different places at the same time.'
+- 'Two pages tell the second flight of the South Korean 6th Division on the evening of 23 April: the-gap-at-sachang-ri
+  to its end, and kapyong-the-night-at-the-ford as its opening. Proposed answer: leave it, since the second needs
+  it as its cause and gives it two sentences.'
+unclear:
+- The limits allow only story-wording for a text, but the tool names story-fact for a clause that only explains
+  a term, with no new date or figure, so such a fix goes back to the writer.
+files_changed:
+- content/korea-war-of-movement-1951/pages/010-seoul-lost/020-national-defence-corps/text/en.md
+- content/korea-war-of-movement-1951/pages/040-the-april-offensive/030-the-imjin-river/text/en.md
+- content/korea-war-of-movement-1951/pages/040-the-april-offensive/070-kapyong-the-night-at-the-ford/text/en.md
+later_rounds:
+- round: 2
+  fixed: {}
+  sent_back: {}
+  note: 'texts 030, toward-the-iron-triangle: the failure of round 1 is put right. The page now says what the fourth
+    campaign is and when it began. No producer has an open failure.'

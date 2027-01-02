@@ -8,7 +8,7 @@ The Belgian battalion of Lieutenant Colonel Albert Crahay, with a detachment fro
 
 @image centurion-hussars-1951
 
-To the northeast, at [Yultong](@yultong), a Philippine battalion fights the same night: it loses ground at about midnight and wins it back early in the morning.
+To the northeast, at [Yultong](@yultong), a Philippine battalion fights a battle of its own the same night.
 
 The brigade is meant to stay here only a short time, so it has laid no mines and no barbed wire. It has been warned that the Chinese may reach the river tonight, but it expects no attack before dawn. Behind it lies the way to Seoul.
 

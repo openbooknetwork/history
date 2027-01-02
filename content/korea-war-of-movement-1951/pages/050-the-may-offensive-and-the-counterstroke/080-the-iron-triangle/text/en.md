@@ -1,6 +1,6 @@
 The Chinese offensive of May has failed, but by the American account most of the large Chinese units have got away. On 27 May 1951 General James Van Fleet, who commands the US Eighth Army, draws up Operation Piledriver to go after them. His goal is the base of the Iron Triangle, the ground between Cheorwon, Gimhwa and Pyonggang where the spring offensives gathered their men and supplies. From there he can cut the roads that lead out of it.
 
-The Chinese mean to hold on. On 30 May a Canadian battalion attacks [Jail-ri](@jail-ri) in driving rain. It takes the village, but on Kakhul-bong, the mountain beside it, a single machine gun stops the leading men 6 m below the peak. That afternoon the battalion is pulled back, with 6 killed and 25 wounded.\*\*
+The Chinese mean to hold on. On 30 May a Canadian battalion attacks [Jail-ri](@jail-ri) in driving rain. It takes the village, but on Kakhul-bong, the mountain beside it, a single machine gun stops the leading men within 6 m of the peak. That afternoon the battalion is pulled back, with 6 killed and 25 wounded.\*\*
 
 @image royal-canadian-regiment-may-1951
 

@@ -64,3 +64,19 @@
   the sources. Cost so far 150.47 usd, without the one agent that was stopped and left no record.
 - session plan-20270101T194028-69a38dcd: ended. 2027-01-01. All 41 tasks completed.
 - draft: true written into story.yaml. 2027-01-01. The build finds no image in the cloud.
+- steps maps, texts, phases, facts, edit, read, story, revise: done. 2027-01-02. 44 pages, 10 of them phase pages, built
+  without images. `harita check`, `rules_lint`, `names_check` and `generated_check` print ok, and the build without
+  `--strict` warns of nothing but the 70 images that wait. The story passes `story`. Cost of the run 277.90 usd, without
+  two agents that were stopped with their launcher and left no record.
+- step images: left for a machine that reaches Wikimedia Commons, with `--images later`.
+- session build-20270101T220910-c5c64631: ended. 2027-01-02. All 45 tasks of the run completed; the tasks of the images
+  are skipped.
+- cloud ruling: the page order stands where a page opens on an earlier day than the last one ended — the fights are in
+  different places at the same time, and each page gives its date and place at once, as the reader found.
+- cloud ruling: the second flight of the South Korean 6th Division on 23 April stays on two pages — the page of Kapyong
+  needs it as its cause and gives it two sentences.
+- cloud ruling: three faults of the plan that the story auditor found are left for the owner, with the answers it
+  proposes in `reports/all-story-auditor.yaml` — each needs `plan` and `build` again, and `build` runs again for the
+  images in any case. They are: the card of Chipyong-ni joins two accounts of the Chinese strength, six regiments by
+  Mossman and 32,000 men by Li, as if they were one; the lead pages of Chipyong-ni and the Imjin have no route of the
+  Chinese coming to the field; the plan keeps old words in four marker notes that the built pages have put right.

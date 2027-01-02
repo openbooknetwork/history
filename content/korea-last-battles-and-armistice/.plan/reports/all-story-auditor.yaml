@@ -1,0 +1,49 @@
+agent: story-auditor
+task: audit-story
+round: 2
+round_2: "One sentence of anchor-hill-falls changed since round 1, by check-texts-80b457b5. It is right: S/3039 of 16 June 1953 has the part won back, S/3117 of 19 October has 7 June, so 'a later one' of round 1 had the order of the two reports wrong. Nothing else changed, nothing fixed, nothing sent back. What follows is round 1, and its open and plan faults still wait for a ruling."
+status: "All 44 pages, 25 cards and 9 phase maps read against the digest, with the source passages opened for the details the digest does not quote. Every page captured at phone size in the dark theme, eight in the light theme, at least one of each section. 4 faults fixed, none sent back, 1 map fault left open that no producer can fix."
+fixed:
+  maps 030: 1
+  texts 030: 1
+  texts 050: 1
+  battle 050 kumsong-1953: 1
+sent_back: {}
+open_faults:
+  - page: boulder-city
+    file: story/stages.py
+    wrong: "The ground of Berlin and East Berlin, Chinese since 20 July, shows in no side's colour: a dark hole in the middle of the map. The reader reported it too, so this is its second time: a fault of the process."
+    cause: "Measured: the hole is 0.811 km2. stages.py holds two cuts as one where they differ by 1 km2 or less (SLIVER), so the page shows the northern zone cut by south-korea-1953-07-19 beside south-korea-1953-07-20. The record .plan/stages.yaml shows it."
+    also: "The same rule leaves holes of 0.5 to 0.8 km2 on stalin-dies, the-sick-go-home and armistice-signed, in frames too wide to show them, and on five pages outside their frame."
+    proposed: "Give a page its own cut where the hole lies inside its frame, or merge two cuts only where the land left is the same, then run stage-zones and redraw boulder-city. No failure was written: the map keeper may write no stage, and a pocket drawn larger than its basis would only hide the fault."
+plan_faults:
+  - file: .plan/040-last-summer/map.yaml
+    wrong: "old-baldy-july stands at 38.2286 N 127.0036 E, and Old Baldy at 38.232 N 127.002 E in .plan/020-winter-and-stalin/map.yaml: one hill at two points, some 400 m apart."
+    against: "The plan of 040 takes its point from the Wikipedia article, and calls the same hill sourced in both files."
+    proposed: "One point for both, the article's, unless the line round Old Baldy in zones.mjs needs the other."
+  - file: .plan/050-kumsong-and-the-armistice/map.yaml
+    wrong: "Kumsong is given as about 38.43 N 127.61 E, and pages 040 and 050 follow. pages030.mjs has the town at 38.4206 N 127.5945 E, some 1.7 km away."
+    against: "OpenStreetMap, node 2521015414, as pages030.mjs names it."
+    proposed: "The OpenStreetMap point on all pages."
+unresolved:
+  - "How deep the Chinese came at Kumsong: kumsong-a-new-front"
+  - "The day Anchor Hill fell, and whether a part was won back in mid-June 1953: anchor-hill-falls"
+  - "The strength of the first attack on Arrowhead: arrowhead-the-hill-across-the-valley"
+  - "The day the Chinese first held the crest of White Horse, and its loss on 11 October: white-horse-the-crest"
+  - "The losses on both sides at White Horse, Sniper Ridge and Triangle Hill: their last pages"
+  - "The losses of the Commonwealth troops on the Hook in November 1952, and how the last Chinese went: hook-the-black-watch"
+  - "How the fight for the Noris ended: the-noris"
+  - "How the last men left Pork Chop: pork-chop-the-ride-down"
+  - "How much ground each side gained: line-of-the-armistice"
+build: "The check prints ok. The build without --strict passes, and every warning is of an image that waits, as the dispatch has the images found later. No strict build was run."
+files_changed:
+  - .plans/pages030.mjs
+  - pages/030-fighting-beside-the-talks/060-anchor-hill-falls/markers.yaml
+  - pages/030-fighting-beside-the-talks/060-anchor-hill-falls/page.yaml
+  - pages/030-fighting-beside-the-talks/060-anchor-hill-falls/text/en.md
+  - shared/battles/anchor-hill-june-1953/battle.yaml
+  - pages/050-kumsong-and-the-armistice/010-kumsong-bulge/text/en.md
+  - pages/050-kumsong-and-the-armistice/040-kumsong-a-new-front/text/en.md
+process_faults:
+  - "Another session changed the first note of kumsong-a-new-front at 01:26:54 UTC, while this audit was editing the same file. The wording is good and stands, but two writers in one file can lose work."
+unclear: "audit_story.md does not say where a fault goes that is neither a producer's nor the plan's, such as one of story/stages.py."

@@ -6,9 +6,7 @@ Three South Korean divisions attack side by side, the 11th, the 8th and the 5th.
 
 The three divisions move forward slowly, and the resistance they meet varies. By 19 July, or by the 20th in another account, they have the high ground south of the river. The 6th Division takes over the sector of the 5th.\*\*\* The South Koreans also try to cross and dig in on the north bank, but there the Chinese fight back harder and harder. After 20 July the attempts are given up.
 
-No one tries to win back the old line of the bulge. The armistice is near, and the front is safe without those hills, so they are not worth more lives. The Chinese tell of the same days as a defence, in which their 20th Army Group, under Yang Yong, beats off one counter-attack after another.
-
-The II Corps stays on the river, and the bulge is gone.
+The II Corps stays on the river. No one tries to win back the old line of the bulge. The armistice is near, and the front is safe without those hills, so they are not worth more lives. The Chinese tell of the same days as a defence, in which their 20th Army Group, under Yang Yong, beats off one counter-attack after another.
 
 ### Notes
 

@@ -4,7 +4,7 @@ Early in June 1953, in the same days as the fight for Hill 812 further south, th
 
 @image south-korean-troops-1953
 
-The South Koreans go back up the slope to retake it, as they did in November. The North Koreans accept their own losses and send in more men to hold what they have won. The South Korean losses grow with each attempt, until the UN Command, the American-led side, orders the attacks to stop. By its own report the fighting ends on the morning of 7 June. No count of the dead is known for either side.
+The South Koreans go back up the slope to retake it, as they did in November. The North Koreans accept their own losses and send in more men to hold what they have won. The South Korean losses grow with each attempt, until the UN Command, the American-led side, orders the attacks to stop. By one of its reports the fighting ends on the morning of 7 June, and by another a part of the hill is won back on 15 June. No count of the dead is known for either side.
 
 Anchor Hill stays in North Korean hands, and the line near the coast now runs behind it.
 

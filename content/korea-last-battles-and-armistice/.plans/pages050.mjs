@@ -22,7 +22,7 @@ const readIf = f => (fs.existsSync(f) ? read(f) : null) ?? {};
 const P = {
   // the plan's points: the hills are inferred there from the distances and directions of the marine histories
   // Vegas and the Hook stand at their points of pages020.mjs, pages030.mjs and zones.mjs, so that no hill moves between pages
-  kumsong: [127.61, 38.43], gimhwa: [127.46, 38.29], jiaoyanshan: [127.63, 38.393],
+  kumsong: [127.5945, 38.4206], gimhwa: [127.46, 38.29], jiaoyanshan: [127.63, 38.393],
   berlin: [126.815, 38.0025], eastBerlin: [126.8205, 38.003], boulderCity: [126.818, 37.9975], vegas: [126.804, 38.007],
   hill139: [126.8125, 38.008], hill111: [126.829, 38.003], hook: [126.8425, 38.0291], munsan: [126.79, 37.86],
   // the plan's points for the two rivers, put on the nearest point of the courses of .plan/ground/ (OpenStreetMap)

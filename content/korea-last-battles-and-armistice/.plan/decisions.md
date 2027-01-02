@@ -100,3 +100,9 @@
   article's point and Hermes's Map 7 put the ridge on the west bank of the Imjin, 3 to 4 km west of the plan's points.
 - cloud ruling: the outposts Hannah, Bak, Hill 179 and Queen, lost from 25 to 28 June 1953 by Hermes, are not drawn lost
   and get no claim — no page tells them, and the reason of the line in `ground.yaml` says so.
+- 2027-01-02 cloud ruling: Kumsong stands at [127.5945, 38.4206] on every page, the town's point in OpenStreetMap, and Old
+  Baldy at [127.0036, 38.2286], its article's point, on its card too — the story audit found each place at two points.
+  The generators of 020, 040 and 050 hold over the "about" points of the plans of those sections.
+- 2027-01-02 cloud ruling: the dark hole of 0.8 km2 at Berlin and East Berlin on `boulder-city` stays — its cause is the
+  limit SLIVER in `story/stages.py`, which every story shares, and a pocket drawn larger than its basis would hide it.
+  Left for the owner: a cut of its own for a page whose hole lies inside its frame.

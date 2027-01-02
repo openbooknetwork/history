@@ -4,12 +4,10 @@ At the west end American [airborne troops](@kumsong-a-new-front-airborne), flown
 
 The troops of [Yang Yong](@kumsong-a-new-front-yang-yong) push on south on 15 and 16 July, but more slowly. Then they dig in on the ground they have won and replace their heavy losses.
 
-The bulge is gone, and the Chinese line is straight. The depth of the Chinese advance is in dispute: about 10 kilometres by one American account and about 13 by another, and 15 by the Chinese ones.\* So are the losses, since each side counts the other's. The US Eighth Army puts the Chinese losses at over 28,000 in the breakthrough and its aftermath. The Chinese claim over 28,000 of the enemy killed, wounded and captured in five days, and over 53,000 in the whole battle.\*\*
-
-On 16 July Chung's corps is ordered to attack and win back the line of the river.
+The bulge is gone, and the Chinese line is straight. The depth of the Chinese advance is in dispute: about 10 kilometres by one American account and about 13 by another, and 10 or 15 by Chinese ones.\* So are the losses, since each side counts the other's. The US Eighth Army puts the Chinese losses at over 28,000 in the breakthrough and its aftermath. The Chinese claim over 28,000 of the enemy killed, wounded and captured in five days, and over 53,000 in the whole battle.\*\*
 
 ### Notes
 
-\* Hermes for 10 kilometres, Birtle for 13; the *PLA Daily* and *The Paper* for 15 kilometres.
+\* Hermes for 10 kilometres, Birtle for 13; the *PLA Daily* and *The Paper* for 15; a July 1953 telegram in the *PLA Daily* for 10.
 
 \*\* Hermes for the American estimate; the *PLA Daily* for both Chinese figures.

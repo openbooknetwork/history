@@ -1,6 +1,6 @@
-On 25 January 1953 the US 31st Regiment raids Spud Hill, on the side of T-Bone Hill, west of Cheorwon. Generals and about a dozen reporters are there, with a printed programme. The raid fails: 77 men are hit, no prisoner is taken, and a newspaper story suggests that it was a show for the visitors.
+On 25 January 1953 the US 31st Regiment raided Spud Hill, on the side of T-Bone Hill, west of Cheorwon. Generals and about a dozen reporters were there, with a printed programme. The raid failed: 77 men were hit, no prisoner was taken, and a newspaper story suggested that it was a show for the visitors.
 
-In March the same regiment, under Colonel William Kern, holds [Old Baldy](@old-baldy-march-1953) (Hill 266) and the next hill, [Pork Chop](@pork-chop-march-1953) (Hill 255). On Old Baldy, last fought over in September 1952, stands a company of its Colombian Battalion, which Lieutenant Colonel Alberto Ruiz Novoa commands.
+Now, in March, the same regiment, under Colonel William Kern, holds [Old Baldy](@old-baldy-march-1953) (Hill 266) and the next hill, [Pork Chop](@pork-chop-march-1953) (Hill 255). On Old Baldy, last fought over in September 1952, stands a company of its Colombian Battalion, which Lieutenant Colonel Alberto Ruiz Novoa commands.
 
 At about nine in the evening of 23 March a battalion of the Chinese 141st Division attacks Old Baldy behind heavy shelling, while one Colombian company is relieving another. Pork Chop is attacked at the same time. The Chinese get into the trenches, and the Colombians, short of ammunition, fall back down the south-eastern slope.
 

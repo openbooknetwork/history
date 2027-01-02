@@ -23,7 +23,7 @@ const P = {
   // the article's point, 2.3 miles northwest of Outpost Harry, where Hermes has two and a half (040.20)
   jackson: [127.254, 38.333],
   porkChop: [127.0194, 38.2414], oldBaldy: [127.0036, 38.2286], panmunjom: [126.665, 37.96],
-  cheorwon: [127.203, 38.254], gimhwa: [127.46, 38.29], kumsong: [127.61, 38.43],
+  cheorwon: [127.203, 38.254], gimhwa: [127.46, 38.29], kumsong: [127.5945, 38.4206],
   seoul: [126.978, 37.566], busan: [129.04, 35.10], masan: [128.568, 35.197], nonsan: [127.10, 36.20],
   // Sangmudae: no file says where it lies; by Gwangju is inferred, as map.yaml says
   gwangju: [126.85, 35.16],
@@ -40,7 +40,7 @@ const P = {
 const route = (name, color, coords) => ({ type: 'Feature', properties: { name, style: 'solid', arrows: true, color },
   geometry: { type: 'LineString', coordinates: coords } });
 
-// A marker whose holder is `contested` has no colour of a family.
+// A marker whose holder is `contested` has no colour of a family. A `note` here stands in place of the plan's.
 const pages = {
   'the-june-offensive': { dir: '010',
     routes: {
@@ -70,7 +70,8 @@ const pages = {
       'nonsan-camp': { at: P.nonsan, icon: 'unlink', color: 'south-korea' },
       'sang-mu-dai-camp': { at: P.gwangju, icon: 'unlink', color: 'south-korea' },
       'seoul-june': { at: P.seoul, icon: 'landmark', color: 'south-korea' },
-      'panmunjom-june': { at: P.panmunjom, icon: 'ban', color: 'demilitarized' },
+      // the plan's note gives 10 July too, the day the talks begin again, which pork-chop-the-crest tells on its day
+      'panmunjom-june': { at: P.panmunjom, icon: 'ban', color: 'demilitarized', note: 'The talks stop here, 20 June 1953' },
     } },
   'pork-chop-in-july': { dir: '040',
     markers: {
@@ -111,10 +112,11 @@ for (const p of plan.filter(x => !x.phase_of)) {
   let m = HEAD;
   for (const id of p.markers) {
     const d = page.markers[id], own = map.markers[id];
+    const note = d.note || own.note;
     const image = (texts[p.id].images || []).find(i => i.on === `marker ${id}`);
     m += `${id}:\n  lnglat: [${d.at.join(', ')}]\n  icon: ${d.icon}\n` + (d.color ? `  color: ${d.color}\n` : '') +
       (image ? `  image: ${image.name}\n` : '') + `  label: ${q(own.name)}\n` +
-      (own.note ? `  note: ${q(own.note)}\n` : '') + (own.rank ? `  rank: ${own.rank}\n` : '');
+      (note ? `  note: ${q(note)}\n` : '') + (own.rank ? `  rank: ${own.rank}\n` : '');
   }
   fs.writeFileSync(path.join(dir, 'markers.yaml'), m);
   for (const [id, f] of Object.entries(routes)) {

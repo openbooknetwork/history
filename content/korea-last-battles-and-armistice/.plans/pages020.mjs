@@ -17,8 +17,8 @@ const q = s => JSON.stringify(s);
 const read = f => yaml.load(fs.readFileSync(f, 'utf8'), { schema: yaml.CORE_SCHEMA });
 const readIf = f => (fs.existsSync(f) ? read(f) : {}) ?? {};
 
-// Places. Pork Chop and Panmunjom stand at their articles' points. Old Baldy stands at the plan's point, which its
-// battle card shares; its article has it some 400 metres to the south-east. The other hills stand where map.yaml
+// Places. Pork Chop, Old Baldy and Panmunjom stand at their articles' points, and the battle card of Old Baldy shares
+// its point. The other hills stand where map.yaml
 // infers them, which are the points the zone generator tests. Bongam stands on Chubong, its name of today, at the point
 // of that island's article.
 // The Noris stand on the two crests of the ridge at their article's point, 38.146 N 126.96 E, on the west bank of the
@@ -28,7 +28,7 @@ const P = {
   littleNori: [126.962, 38.145], bigNori: [126.960, 38.147], hill69: [126.9651, 38.145], betty: [126.957, 38.1367], hill105: [126.947, 38.137],
   bongam: [128.524, 34.761], geoje: [128.62, 34.88], busan: [129.04, 35.10],
   moscow: [37.62, 55.75], beijing: [116.40, 39.90], pyongyang: [125.75, 39.02], seoul: [126.98, 37.57],
-  baldy: [127.002, 38.232], porkchop: [127.0194, 38.2414], westview: [127.011, 38.223],
+  baldy: [127.0036, 38.2286], porkchop: [127.0194, 38.2414], westview: [127.011, 38.223],
   vegas: [126.804, 38.007], reno: [126.794, 38.010], carson: [126.785, 38.003], ungok: [126.773, 38.006], hill67: [126.780, 38.013], hill190: [126.797, 38.024],
   hill200: [127.029, 38.230], hill347: [127.024, 38.221], hasakkol: [127.014, 38.254], pokkae: [127.036, 38.250],
   panmunjom: [126.665, 37.96], munsan: [126.785, 37.855],

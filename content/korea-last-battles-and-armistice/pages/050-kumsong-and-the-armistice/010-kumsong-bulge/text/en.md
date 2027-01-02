@@ -4,7 +4,7 @@ Syngman Rhee, the president of South Korea, has given way. He has fought the tru
 
 The Chinese mean to strike all the same. In June, by two Chinese accounts, General Peng Dehuai, who commands their troops in Korea, asked Mao Zedong, the leader of China, to put off the signing. Peng wanted one more blow at the South Koreans, and Mao agreed. General Mark Clark, the head of the UN Command, the American-led side, believes that they want above all to give the South Koreans a "bloody nose".\*\* Better ground to defend is a second reason, and a show of strength before the truce a third.
 
-Their target is the Kumsong bulge, where the front stands out to the north, just south of [Kumsong](@kumsong-july). It begins about five kilometres northeast of [Gimhwa](@gimhwa-july) and ends in high mountains near [the Bukhan River](@bukhan-july). [Jiaoyanshan](@jiaoyanshan-july) is the height that commands its northeast, and the [Kumsong River](@kumsong-river) runs along its base.
+Their target is the Kumsong bulge, where the front stands out to the north, just south of [Kumsong](@kumsong-july). It begins about five kilometres northeast of [Gimhwa](@gimhwa-july) and ends in high mountains near [the Bukhan River](@bukhan-july). [Jiaoyanshan](@jiaoyanshan-july) is the height that commands its northeast, and the [Kumsong River](@kumsong-river) runs along the base of the bulge.
 
 By the evening of 13 July troops of five Chinese armies stand before it. A Chinese army is about three divisions. Yang Yong, who leads them, has been in command for two days. The Chinese count 240,000 men, three times the defenders, and more than 1,100 guns.
 

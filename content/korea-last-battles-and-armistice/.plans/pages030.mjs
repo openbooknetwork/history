@@ -24,7 +24,7 @@ const P = {
   reno: [126.794, 38.010], carson: [126.791, 38.005], elko: [126.794, 38.0027], vegas: [126.804, 38.007],
   hill812: [128.1885, 38.345],
   punchbowl: [128.14, 38.285],     // Wikipedia, Battle of the Punchbowl
-  anchor: [128.325, 38.619],
+  anchor: [128.330, 38.619],       // as in pages010.mjs and zones.mjs: no source gives the point
   kosong: [128.318, 38.668],       // Wikipedia, Kosong County
   seoul: [126.978, 37.566],        // Wikipedia, Seoul
 };

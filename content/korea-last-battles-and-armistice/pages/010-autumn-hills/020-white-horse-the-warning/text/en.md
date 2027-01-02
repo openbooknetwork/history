@@ -1,10 +1,10 @@
-On 3 October 1952 a Chinese deserter tells the Americans where his side will attack next: at [White Horse](@white-horse-october), Hill 395. Other reports bear him out.
+On 3 October 1952 a Chinese deserter told the Americans where his side would attack next: at [White Horse](@white-horse-october), Hill 395. Other reports bore him out.
 
 The hill is worth a large attack. It is the crest of a wooded height about two miles long, five miles northwest of [Cheorwon](@cheorwon-october), and it looks over the valley of [the Yeokgokcheon](@yeokgokcheon-valley) and the western way into the town. If it falls, the UN Command, the American-led side in the war, must pull back to the high ground south of the stream, and loses the roads of Cheorwon.
 
 @image white-horse-hill-1952
 
-The South Korean 9th Division holds the hill, under Major General Kim Jong-oh. He has three days to get ready. He puts two battalions on White Horse, and keeps a regiment and one more battalion waiting behind it. Extra tanks and anti-aircraft guns go to both sides of the hill, where they can fire into the valley. For the night there are searchlights and flares. Against him comes the Chinese 38th Army, about three divisions, under Jiang Yonghui.
+The South Korean 9th Division holds the hill, under Major General Kim Jong-oh. He has had three days to get ready. He has put two battalions on White Horse, and keeps a regiment and one more battalion waiting behind it. Extra tanks and anti-aircraft guns go to both sides of the hill, where they can fire into the valley. For the night there are searchlights and flares. Against him comes the Chinese 38th Army, about three divisions, under Jiang Yonghui.
 
 @image kim-jong-oh
 

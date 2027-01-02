@@ -79,3 +79,15 @@
   Cost so far 270.05 dollars, without the agents cut off at a time limit.
 - steps edit, read, story and revise: a first pass of each is done, 2027-01-02. The launcher ended with no task left. Cost
   so far 312.76 dollars. Left: three pages over the page budget, and the faults of the plan in `reports/`.
+- session build-20270101T215414-d24b4b64: ended. 47 tasks completed and 13 skipped, those of the images, the strict build
+  and the list. The plan is corrected after it, so `pre-plan`, `plan` and `build` run again.
+- cloud ruling: the card of `unsan-1950` names the Chinese 117th Division as another account's (claim 020.7, `doubt`) —
+  the story auditor found it on the map of the night attack and not on the card.
+- cloud ruling: `samso-ri` is dated 28 November alone in `pages.yaml`, and its `tells` no longer runs to 1 December — its
+  text stops in the night of the 28th. The reader and the story auditor both found it.
+- cloud ruling: `fox-hill` and `hagaru-ri` draw the water of the reservoir, in `map.yaml` of 040 — the base map has no
+  lake of its size, which the story auditor found. Two lines that counted on the base map are corrected in 020 and 030.
+- I changed `.plans/chongchon-1950.mjs` myself: each river is cut to its phase's frame with a margin. Whole rivers put
+  three pages over the budget of 250 KB, and the build without `--strict` may warn of waiting images alone.
+- left to the user: `fox-hill` and `breakout-from-yudam-ni` both tell Davis's march and the relief of 2 December, since
+  the brief gives it to both. Proposed by the reader and the story auditor: `fox-hill` ends with the third night.

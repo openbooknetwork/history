@@ -52,13 +52,27 @@ const P = {
 
 // --- the water ---
 const ground = JSON.parse(fs.readFileSync(path.join(STORY, '.plan/030-the-great-attack/battles/chongchon-1950-ground.geojson'), 'utf8'));
-const river = (name, id, label, width) => ground.features
+// A river is cut to the phase's frame and a margin: whole rivers put the page over kitap's budget of 250 KB.
+const MARGIN = 0.03;
+const cut = (pts, [w, s, e, n]) => {
+  const near = ([x, y]) => x > w - MARGIN && x < e + MARGIN && y > s - MARGIN && y < n + MARGIN;
+  const runs = [];
+  let run = null;
+  pts.forEach((p, i) => {
+    if (near(p) || (i && near(pts[i - 1])) || (i + 1 < pts.length && near(pts[i + 1]))) {
+      if (!run) runs.push(run = []);
+      run.push(p);
+    } else run = null;
+  });
+  return runs.filter(r => r.length > 1);
+};
+const river = (name, id, label, width, box) => ground.features
   .filter(f => f.properties.names.includes(name) && f.geometry.coordinates.length > 2)
-  .map(f => ({ path: f.geometry.coordinates, width, id, name: label }));
-const water = w => [
-  ...river('Cheongcheon River', 'chongchon-river', 'The Chongchon', w),
-  ...river('Guryong River', 'kuryong-river-water', 'The Kuryong', w * 0.7),
-  ...river('Taeryong', 'taeryong-river', 'The Taeryong', w * 0.7),
+  .flatMap(f => cut(f.geometry.coordinates, box).map(pts => ({ path: pts, width, id, name: label })));
+const water = (w, box) => [
+  ...river('Cheongcheon River', 'chongchon-river', 'The Chongchon', w, box),
+  ...river('Guryong River', 'kuryong-river-water', 'The Kuryong', w * 0.7, box),
+  ...river('Taeryong', 'taeryong-river', 'The Taeryong', w * 0.7, box),
   { path: [[126.087, 39.931], [126.12, 39.926], [126.155, 39.922], [126.20, 39.924], [126.25, 39.93], [126.32, 39.94]],
     width: w * 0.6, id: 'paengnyong-river', name: 'The Paengnyong; its course is approximate' },
 ];
@@ -87,7 +101,7 @@ writePlan(page('030-chongchon-the-first-night', 'The Chongchon: The First Night'
   bbox: [125.94, 39.845, 126.27, 40.005],
   emblem: {
     kind: 'battle-plan',
-    water: water(260),
+    water: water(260, [125.94, 39.845, 126.27, 40.005]),
     units: [
       unit('us', 'infantry', [126.052, 39.934], 2200, 850, 315, 'us-9th-2nd-battalion', 'US 9th Infantry under Charles Sloane, 2nd Battalion: drawn in from the far north by day'),
       unit('us', 'infantry', [126.024, 39.917], 2200, 850, 315, 'us-9th-3rd-battalion', 'US 9th Infantry under Charles Sloane, 3rd Battalion: pressed back towards the river in the night'),
@@ -132,7 +146,7 @@ writePlan(page('040-chongchon-pressed-from-two-sides', 'The Chongchon: Pressed f
   bbox: [125.53, 39.79, 126.27, 39.995],
   emblem: {
     kind: 'battle-plan',
-    water: water(380),
+    water: water(380, [125.53, 39.79, 126.27, 39.995]),
     units: [
       unit('sk', 'infantry', [125.640, 39.846], 3200, 1400, 330, 'south-korean-1st-division', 'South Korean 1st Division under Paik Sun-yup, about 8 km behind its old line'),
       unit('us', 'infantry', [125.735, 39.886], 2600, 1400, 0, 'us-35th-infantry', 'US 25th Division: the 35th Infantry, west of the Kuryong'),
@@ -184,7 +198,7 @@ writePlan(page('050-chongchon-back-down-the-valley', 'The Chongchon: Back down t
   bbox: [125.5, 39.665, 126.12, 39.92],
   emblem: {
     kind: 'battle-plan',
-    water: water(360),
+    water: water(360, [125.5, 39.665, 126.12, 39.92]),
     units: [
       unit('us', 'infantry', [125.532, 39.746], 3000, 1200, 330, 'us-24th-division', 'US 24th Division, in the bridgehead west of the Taeryong and by Pakchon'),
       unit('sk', 'infantry', [125.624, 39.820], 2200, 1170, 0, 'south-korean-1st-division', 'South Korean 1st Division under Paik Sun-yup, covering the withdrawal'),

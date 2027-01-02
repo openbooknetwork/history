@@ -66,3 +66,5 @@
 - step plan-check: done, 2027-01-01. Every plan passed its fact check, and `plan_check` prints ok. Cost so far $127.23.
 - 2027-01-01 session plan-20270101T194001-06f26848: ended, all 41 tasks done.
 - Left to do: the workflow `build`, with `--images later`.
+- cloud ruling: the title of the page wolbisan is "The Mountain by the East Coast", and was "The Mountain by the East Sea" — names.yaml allows "East Sea" only inside "the Sea of Japan, which Koreans call the East Sea", and the reader and the story auditor both reported the title. `plan` and `build` run again for it.
+- cloud ruling: the plan of the page old-baldy-september no longer asks for the loss of March 1953 — the brief asks only for a line that the fight is not over, the next story tells the loss, and the reader had the sentence taken off the page.

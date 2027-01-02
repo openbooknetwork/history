@@ -14,3 +14,4 @@
 - plan: the launcher in the background was stopped at the two-hour limit of the cloud session, between two agents. `/build-story` starts it that way; the same session is taken up with `--session`.
 - 2027-01-01 the launcher of `build` was stopped at the two-hour limit of background commands (23:50 UTC), after the first round of the reader; resumed with `--session`.
 - 2027-01-02 `save --shared` leaves out the files of another story whose zone moved to `content/shared/` under a new id (`korea-pusan-perimeter/north-korea-1950` is now `shared/communist-side-1951`): it knows a moved zone by its old id alone. Saved with `--also` for the two paths.
+- 2027-01-02 `names_check` does not read page titles: it let "East Sea" through in the title of wolbisan, which the reader and the story auditor then found.

@@ -106,3 +106,9 @@
 - 2027-01-02 cloud ruling: the dark hole of 0.8 km2 at Berlin and East Berlin on `boulder-city` stays — its cause is the
   limit SLIVER in `story/stages.py`, which every story shares, and a pocket drawn larger than its basis would hide it.
   Left for the owner: a cut of its own for a page whose hole lies inside its frame.
+- session build-20270101T223200-0bb48e41: ended
+- step maps: done, 2027-01-02. The shared map of 23 zones and the maps of five sections, audited.
+- step texts: done, 2027-01-02. The texts of 44 pages.
+- step phases: done, 2027-01-02. The 11 phase pages of four battles, audited.
+- step facts, edit, read, story, revise: done, 2027-01-02. 45 of 45 tasks, the image tasks and `strict-build` skipped. 59
+  images wait. Cost of the whole run: $275.41.

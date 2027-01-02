@@ -69,13 +69,15 @@ def km_to(land, lng, lat):
 def misplaced(files):
     """H3: a marker that lies in a zone lies in the land its page shows of its holder, or within EDGE km of it. The
     zones run under each other, and the one of the lowest priority number shows: so a place that lies in its holder's
-    zone under another's is a fault too. The distance is to the land and not to the nearest edge, which for a port is
-    the coast."""
+    zone under another's is a fault too. A zone of a family with `holds_land: false` is a name drawn over the land of
+    others, so the land below it counts as what shows. The distance is to the land and not to the nearest edge, which
+    for a port is the coast."""
     design = files.design().value
     if design is None:
         return
     shapes, patches = Shapes(files, design), files.zone_patches().value
     priority = {family.id: family.priority for family in design.families}
+    names = {family.id for family in design.families if family.holds_land is False}
     for section in files.sections():
         planned, pages = files.map(section).value, own(files, section)
         for name, entry in planned.pages.items() if planned else ():
@@ -91,7 +93,7 @@ def misplaced(files):
             # a page with a zone that is not drawn, or not the design's, cannot say whose land a place is in
             if any(zone is None or zone.family not in priority or shapes.outline(zone.id) is None for zone in listed):
                 continue
-            listed.sort(key=lambda zone: priority[zone.family])
+            listed = sorted((zone for zone in listed if zone.family not in names), key=lambda z: priority[z.family])
             shown = {}
             for marker, holder in held.items():
                 point = point_of(files, folder, marker)

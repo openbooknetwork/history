@@ -188,3 +188,32 @@ def test_a_changed_point_is_judged_anew(tmp_path):
     own.unlink()
     shared.write_text(dump({"allenstein": {"label": "Allenstein"}}))
     assert found(folder) == []
+
+
+def named(files, family="germany"):
+    """The family's zones are a name over the land of others, and hold none."""
+    families = files[".plan/map-design.yaml"]["families"]
+    next(one for one in families if one["id"] == family)["holds_land"] = False
+
+
+def test_a_zone_that_is_a_name_alone_hides_no_land(tmp_path):
+    """Germany's zone lies on top of Russia's, which runs on below: the place is Russia's."""
+    under = (GERMANY, (19.0, 53.0, 21.0, 54.5))
+    assert len(found(story(tmp_path / "a", holder="russia", zones=under))) == 1
+    assert found(story(tmp_path / "b", named, holder="russia", zones=under)) == []
+
+
+def test_a_name_alone_holds_no_marker(tmp_path):
+    """A marker may not take the name for its holder: the land below is what shows."""
+    under = (GERMANY, (19.0, 53.0, 21.0, 54.5))
+    (said,) = found(story(tmp_path / "a", named, holder="germany", zones=under))
+    assert said == line((19.5, LAT), "germany", "`russia-1914`, and the page shows no land of that family")
+
+
+def test_a_family_marked_as_holding_land_is_judged(tmp_path):
+    def holds(files):
+        named(files)
+        files[".plan/map-design.yaml"]["families"][0]["holds_land"] = True
+        files[".plan/map-design.yaml"]["families"][1]["holds_land"] = True
+
+    assert len(found(story(tmp_path, holds, holder="russia", zones=(GERMANY, (19.0, 53.0, 21.0, 54.5))))) == 1

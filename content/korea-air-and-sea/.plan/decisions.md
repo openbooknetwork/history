@@ -76,3 +76,9 @@
 - 2027-01-02, step build: not done. 37 of 51 tasks completed, `draw-zones` asks and 13 wait for it. Session
   build-20270101T213722-da801e4b stays open. Cost so far: 263.42 dollars, without what one agent spent
   that was cut off at the two-hour limit.
+- session build-20270101T213722-da801e4b: ended. 2027-01-02. It is not finished: the build starts again below.
+- 2027-01-02 cloud ruling: the rule H3 is changed, in place of the ruling above that leaves it to the user — the user left
+  the choice to the overseer. A family of `map-design.yaml` may have `holds_land: false`, for a name drawn over land another
+  family holds, and H3 then reads the land below. MiG Alley has the mark. The four markers pass, a marker that names
+  such a family as its holder is still a fault, and `tests/test_held_places.py` tests both. `plan` runs again for the
+  review of the design, then `build`.

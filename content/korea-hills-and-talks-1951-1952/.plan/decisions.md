@@ -68,3 +68,5 @@
 - Left to do: the workflow `build`, with `--images later`.
 - cloud ruling: the title of the page wolbisan is "The Mountain by the East Coast", and was "The Mountain by the East Sea" — names.yaml allows "East Sea" only inside "the Sea of Japan, which Koreans call the East Sea", and the reader and the story auditor both reported the title. `plan` and `build` run again for it.
 - cloud ruling: the plan of the page old-baldy-september no longer asks for the loss of March 1953 — the brief asks only for a line that the fight is not over, the next story tells the loss, and the reader had the sentence taken off the page.
+- 2027-01-02 session pre-plan-20270102T000851-88e542fa: ended. It read the changed title again: 9 of 9 tasks completed.
+- 2027-01-02 session plan-20270102T001513-1e699989: ended. It read the two changed plans again: 41 of 41 tasks completed.

@@ -1,0 +1,203 @@
+id: kunu-ri-1950
+name: "US 2nd Division on the road from Kunu-ri"
+date: "29 – 30 November 1950"
+sources:
+  - file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+    gives: "Mossman, Ebb and Flow, chapters V and VI: the line north and east of Kunu-ri, the loss of the town, the attempts on the pass, the attack along the ridges, the run down the road, the western road and the losses"
+    claims: ["040.34", "040.55", "040.56", "040.57", "040.59", "040.60", "040.61", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.74", "040.81"]
+  - file: ".references/archive.org-download-combat-actions-in-korea-Combat-20Actions-20in-20Korea-djvu.txt.txt"
+    gives: "Gugeler, Artillery at Kunu-ri: the 400 to 500 men of the 9th Infantry, the halt and the start again at dusk, the guns left at the ford and the dead by the road"
+    claims: ["040.61", "040.64", "040.68", "040.69", "040.73"]
+  - file: ".references/archive.org-download-CMHPub19-8-CMHPub19-8-djvu.txt.txt"
+    gives: "Stewart, The Chinese Intervention: fire from the heights east and west of the road, the air attacks, and the losses in men and guns"
+    claims: ["040.67", "040.68", "040.71", "040.74"]
+  - file: ".references/news.sina.com.cn-world-2000-06-20-99220.txt"
+    gives: "a Chinese chronology: the 40th Army takes Kunu-ri, and its claim of a battalion destroyed there"
+    claims: ["040.55", "040.74"]
+  - file: ".references/cssn.cn-jsx-deleted-2022.12.31-12.54.32-jsx-sxzl-202208-t20220803-5450926.shtml.txt"
+    gives: "Liu Yuanyuan: the 113th Division holds Samso-ri and Yongwon until 1 December"
+    claims: ["040.65"]
+  - file: ".references/dergipark.org.tr-tr-download-article-file-4555627.txt"
+    gives: "Akça: the losses of the Turkish brigade around Kunu-ri"
+    claims: ["040.58"]
+  - file: ".wikipedia/Battle_of_the_Ch'ongch'on_River.wiki"
+    gives: "read beside the histories: the other account of the Middlesex Battalion, the other hour of the order to drive through, and later counts of the losses"
+    claims: ["040.58", "040.65", "040.66", "040.70", "040.71"]
+ground:
+  field: >-
+    Kunu-ri and the road south from it to Sunchon. Two fields lie on that road. The northern one is the town. The
+    Chongchon valley road comes down to it from the north and the Tokchon road from the east, through Kaechon, five
+    miles away (040.55, 040.56). Just south of the town a low ridge lies between the Kaechon river and the next
+    stream: the rear guard stands on it from the night of 29 November (040.59). The southern field is the road
+    itself. It runs from the division's command post, six miles below the town, to a pass four miles farther on, a
+    quarter of a mile long, just above the village and station of Yongwon (040.60, 040.34, 040.68). Ridges line the
+    road on both sides, and the Chinese fire from the heights east and west of it (040.64, 040.67).
+    PLACES, all reconstruction. No source gives coordinates but Wikipedia, which has Kunu-ri at [125.84, 39.71]. The
+    map of today, OpenStreetMap, puts a quarter Kunu at [125.900, 39.700] in the city of Kaechon, and the old town of
+    Kaechon at [125.970, 39.675], which is the five miles of 040.56. So draw Kunu-ri at about [125.890, 39.702] and
+    the Kaechon of 1950 at about [125.970, 39.675]. The railway south of it has the station Yongwon at
+    [125.863, 39.582], 10.3 miles down the line, which fits the ten miles of 040.34. The US Army history has the road
+    follow the railway in general for the first six miles below the town. The line of the road, from the railway:
+    [125.893, 39.694], [125.905, 39.685], [125.911, 39.675], [125.912, 39.660], [125.904, 39.649], [125.909, 39.639],
+    [125.897, 39.629], [125.887, 39.618], [125.876, 39.611], [125.864, 39.602], [125.869, 39.589], [125.863, 39.582],
+    [125.859, 39.567]. On it the command post is at about [125.897, 39.629], six miles down, and the pass at about
+    [125.869, 39.589], just north of the station. The low ridge is at about [125.890, 39.688].
+    The western road goes from the low ridge by [125.820, 39.677] and [125.751, 39.656] to Anju.
+    WATER. kunu-ri-1950-ground.geojson has the Chongchon and two streams of today, from OpenStreetMap: the one named
+    남천강 passes just south of Kunu-ri and is the Kaechon river of the histories, and the one named 조롱강 runs about a
+    mile south of it. That they are the two streams of the histories is inferred from their course. The Chongchon in
+    the file ends at 125.72 E, short of Anju. The small stream at the ford just south of the pass is not in the file,
+    and no shape of it was found: draw none, or an estimate.
+  facing: >-
+    At the town the Americans, the South Koreans and the Turks face north and east, and the Chinese come south and
+    west (040.55, 040.56). On the road the division attacks and then drives south, and the Chinese on the heights
+    fire on it from both sides (040.64, 040.67). The Middlesex Battalion faces north, towards the pass (040.65).
+  front: "unknown at the town. On the road: four miles from the command post to the pass (040.60, 040.34)"
+  water: true
+  basis: reconstruction
+sides:
+  - name: "United States"        # at the town from north to east, then down the road from north to south
+    family: usa
+    units:
+      - { id: us-23rd-infantry, type: infantry, commander: "Paul Freeman, 23rd Infantry", strength: "unknown; two battalions block the valley road at noon on 29 November", formation: "US 2nd Division", claim: "040.56" }
+      - { id: us-38th-infantry, type: infantry, commander: "George Peploe, 38th Infantry", strength: unknown, formation: "US 2nd Division", claim: "040.56" }
+      - { id: division-command-post, type: headquarters, commander: "Laurence Keiser, US 2nd Division", strength: unknown, formation: "US 2nd Division", claim: "040.60" }
+      - { id: us-9th-infantry, type: infantry, commander: "Charles Sloane, 9th Infantry", strength: "400 to 500 men (Gugeler, Mossman)", formation: "US 2nd Division", claim: "040.64" }
+      - { id: division-scouts, type: cavalry, strength: "unknown; the military police patrol, then the reconnaissance company", formation: "US 2nd Division", claim: "040.61" }
+      - { id: rifle-company, type: infantry, strength: "no more than 75 men, with tanks (Mossman)", formation: "US 2nd Division", claim: "040.61" }
+      - { id: light-tanks, type: armour, strength: "two light tanks (Mossman)", formation: "US 2nd Division", claim: "040.68" }
+      - { id: leading-guns, type: artillery, strength: "two battalions, the 17th and the 37th Field Artillery", formation: "US 2nd Division", claim: "040.74" }
+      - { id: last-guns, type: artillery, strength: "two battalions (Mossman)", formation: "US 2nd Division", claim: "040.69" }
+      - { id: division-engineers, type: engineers, strength: unknown, formation: "US 2nd Division", claim: "040.69" }
+      - { id: aircraft, type: aircraft, strength: unknown, formation: unknown, claim: "040.68" }
+  - name: "South Korea"
+    family: south-korea
+    units:
+      - { id: south-korean-3rd-regiment, type: infantry, strength: unknown, formation: "South Korean 3rd Regiment", claim: "040.56" }
+  - name: "Turkey"
+    family: turkey
+    units:
+      - { id: turkish-brigade, type: infantry, commander: "Tahsin Yazıcı, Turkish brigade", strength: unknown, formation: "Turkish brigade", claim: "040.56" }
+  - name: "Britain"
+    family: britain
+    units:
+      - { id: middlesex-battalion, type: infantry, strength: "one battalion", formation: "Middlesex Battalion", claim: "040.65" }
+  - name: "China"                # from north to east, then the heights along the road
+    family: china
+    units:
+      - { id: chinese-40th-army, type: infantry, commander: "Wen Yucheng, 40th Army", strength: unknown, formation: "Chinese 40th Army", claim: "040.55" }
+      - { id: chinese-38th-army, type: infantry, strength: unknown, formation: "Chinese 38th Army at Kunu-ri", claim: "040.55" }
+      - { id: chinese-113th-division, type: infantry, strength: "two regiments, with perhaps 30 to 40 machine guns and ten mortars (Mossman)", formation: "Chinese 113th Division", claim: "040.67" }
+phases:
+  - page: kunu-ri-the-town
+    title: "Kunu-ri Is Given Up"
+    opens: >-
+      The morning of 29 November. North of Kunu-ri two battalions of the 23rd Infantry block the Chongchon road. To
+      the north-east stand the 38th Infantry and the South Korean 3rd Regiment, and the Turkish brigade is at Kaechon,
+      five miles east (the line of noon, 040.56). The command post is on the road six miles south of the town
+      (040.60). Four miles farther south the Chinese hold the pass above Yongwon (040.34). The Chinese 40th Army is
+      north of the town and the 38th Army east of it (040.55).
+    moves:
+      - { unit: division-scouts, does: "go down the road from the command post, the military police first and then the reconnaissance company, and fail to clear the pass", basis: sourced, claim: "040.61" }
+      - { unit: rifle-company, does: "follows with tanks and fails at the pass too", basis: sourced, claim: "040.61" }
+      - { unit: chinese-113th-division, does: "holds the pass; by dusk the Americans take the Chinese there for a battalion", basis: reconstruction, why: "040.61 gives the fight and the size and names no division. Two regiments of this division are on the heights along the road the next day (040.67)." }
+      - { unit: chinese-40th-army, does: "comes down the Chongchon valley on the town from the north", basis: sourced, claim: "040.55" }
+      - { unit: chinese-38th-army, does: "comes along the Tokchon road from the east, passes south of Kaechon and takes the pass on the road to Kunu-ri under fire", basis: sourced, claim: "040.57" }
+      - { unit: turkish-brigade, does: "leaves Kaechon in the afternoon and breaks up; its men are scattered from the pass to the command post", basis: sourced, claim: "040.57" }
+      - { unit: us-23rd-infantry, does: "draws back through the town in the night; its rear guard throws back four attacks at the edge of the town from about midnight, and the regiment then stands on the low ridge to the south", basis: sourced, claim: "040.59" }
+      - { unit: us-38th-infantry, does: "draws back in the night to the low ridge south of the town", basis: sourced, claim: "040.59" }
+      - { unit: south-korean-3rd-regiment, does: "draws back south past the town in the night, and gathers in small groups along the road near the command post", basis: reconstruction, why: "No claim holds it. The US Army history (Mossman, chapter VI) has the 40th Army strike it, its 1st Battalion break away as the last rear guard near 4 in the morning, and its main body gather along the supply road not far from division headquarters. The way it took is inferred." }
+    decides: >-
+      The town is lost and the flank to the east is open. The division now has the Chinese behind its rear guard in the
+      north and on its own road in the south.
+  - page: kunu-ri-the-ridges
+    title: "The Ridges beside the Road"
+    opens: >-
+      The morning of 30 November. The 23rd Infantry stands on the low ridge south of Kunu-ri as rear guard, with the
+      Chinese in the town (040.59, 040.66). The 9th Infantry is half a mile below the command post (040.64). The
+      South Korean 3rd Regiment is behind it, by the command post (the US Army history has it gather along the road near
+      there in the night; it goes into the attack from there, 040.64). The Chinese hold the heights on both sides of the road and the pass (040.64, 040.67), and the Middlesex
+      Battalion is south of the pass (040.65).
+    moves:
+      - { unit: us-9th-infantry, does: "attacks south along the ridges on both sides of the road and is stopped", basis: sourced, claim: "040.64" }
+      - { unit: south-korean-3rd-regiment, does: "takes up the attack, wins one hill and fails twice at the next; the gain is just under three quarters of a mile", basis: sourced, claim: "040.64" }
+      - { unit: chinese-113th-division, does: "stops both attacks with fire from the heights", basis: reconstruction, why: "040.64 has the attacks stopped and names no Chinese unit. 040.67 has two regiments of this division on the heights along the road that afternoon." }
+      - { unit: middlesex-battalion, does: "tries the pass from the south, is stopped by mortars and machine guns before 10.30, and takes position near Yongwon; this is the American account, and by another it did not attack on this day", basis: sourced, claim: "040.65" }
+      - { unit: chinese-40th-army, does: "presses the rear guard just below Kunu-ri by noon", basis: reconstruction, why: "040.66 has the Chinese press the rear guard and names no army. The 40th Army came down on the town from the north (040.55) and took it by the Chinese account (040.74)." }
+      - { unit: us-23rd-infantry, does: "holds the low ridge as rear guard", basis: sourced, claim: "040.66" }
+      - { unit: us-38th-infantry, does: "comes down the road from the guns north of the command post to the command post and gets on its trucks", basis: reconstruction, why: "No claim holds the move. The US Army history (Mossman, chapter VI) has it sent in the night from behind the 23rd Infantry to the artillery north of the command post, and in the morning to the headquarters area. Its trucks are the first to set off down the road at about one (040.67)." }
+      - { unit: division-command-post, does: "decides to run the division through, in the belief that the block is short and that the British are attacking from the south", basis: sourced, claim: "040.66" }
+    decides: >-
+      The road is not open. With the rear guard pressed in the north, the whole division is sent down it all the same:
+      the order comes at about 12.45, or at 10 by another account (040.66).
+  - page: kunu-ri-the-pass
+    title: "The Run through the Pass"
+    opens: >-
+      About one in the afternoon of 30 November. The trucks of the 38th Infantry stand at the command post at the head
+      of the column (040.67). Behind them on the road are the guns, the engineers and the rest of the 9th Infantry
+      (reconstruction from 040.69: they are the last units of the column at dark). The 23rd Infantry is on the low
+      ridge south of Kunu-ri (040.59, 040.66). Two regiments of the Chinese 113th Division hold the heights on both
+      sides of the road (040.67). The Middlesex Battalion is near Yongwon, south of the pass (040.65).
+    moves:
+      - { unit: us-38th-infantry, does: "drives south at the head of the column under fire; men jump for the ditches at each halt and units come apart", basis: sourced, claim: "040.67" }
+      - { unit: chinese-113th-division, does: "fires on the road from the heights on both sides with machine guns and mortars", basis: sourced, claim: "040.67" }
+      - { unit: aircraft, does: "beat down the fire at the pass from about 4.30, after wrecked trucks have closed it for over an hour", basis: sourced, claim: "040.68" }
+      - { unit: light-tanks, does: "push the wrecks aside in the pass, and the column moves again as it grows dark", basis: sourced, claim: "040.68" }
+      - { unit: middlesex-battalion, does: "covers the troops as they come out of the pass", basis: sourced, claim: "040.65" }
+      - { unit: leading-guns, does: "go down the road; one battalion loses a howitzer on it and the other ten", basis: sourced, claim: "040.74" }
+      - { unit: chinese-113th-division, does: "comes down from the heights after dark and attacks the last units", basis: reconstruction, why: "040.69 has the Chinese come down after dark and names no unit. This division is the one that 040.67 puts on those heights." }
+      - { unit: last-guns, does: "are attacked after dark with the road blocked by their own vehicles; the men leave the guns and make for Sunchon across the hills", basis: sourced, claim: "040.69" }
+      - { unit: division-engineers, does: "leave their vehicles and take to the hills", basis: sourced, claim: "040.69" }
+      - { unit: us-9th-infantry, does: "has its last men cut off with the guns; they take to the hills", basis: sourced, claim: "040.69" }
+      - { unit: us-23rd-infantry, does: "leaves at dusk by the western road through Anju, after its artillery has fired off all its shells and left its guns", basis: sourced, claim: "040.70" }
+    decides: >-
+      The head of the column gets through the pass, and its last units are cut off and lose their vehicles (040.68,
+      040.69). The division has lost 64 guns in the whole battle (040.71). The 23rd Infantry gets out by the road that
+      the division did not take (040.70).
+card:
+  site: "the pass above Yongwon, on the road from Kunu-ri to Sunchon"
+  sides:
+    - name: "United Nations command"
+      family: usa
+      commanders: []
+      forces:
+        - name: "United States"
+          family: usa
+          commanders: ["Laurence Keiser", "Paul Freeman", "George Peploe", "Charles Sloane"]
+          strength: "The 2nd Division, with 400 to 500 men left in the regiment that attacks on 30 November (Gugeler)"
+          strength_claims: ["040.64"]
+          casualties: "4,940 in the 2nd Division from 15 to 30 November, in the whole battle on the Chongchon and not on the road alone (Mossman); almost 4,500 for the same days (Stewart); 4,037 in a later count (Wikipedia); beside them 140 in three rifle companies of the 24th Infantry, cut off near Kunu-ri: 1 killed, 30 wounded and 109 missing (Mossman)"
+          casualties_claims: ["040.71", "040.81"]
+          casualties_cover: ["US 2nd Division"]
+          casualties_missing:
+            "3rd Battalion, 24th Infantry, of the US 25th Division": "The figure of 1 killed, 30 wounded and 109 missing is of its Companies I, K and L alone (040.81). It does not hold the battalion's headquarters group, which was attacked inside Kunu-ri and withdrew on its own, and no claim gives that group's losses."
+        - name: "South Korea"
+          family: south-korea
+          commanders: []
+          strength: "One regiment"
+          strength_claims: ["040.56", "040.64"]
+          casualties_missing:
+            "South Korean 3rd Regiment": "No claim gives its losses at Kunu-ri or on the road."
+        - name: "Turkey"
+          family: turkey
+          commanders: ["Tahsin Yazıcı"]
+          casualties: "767 in the battles around Kunu-ri from 26 November: 218 dead, 94 missing and 455 wounded (Akça); 936 in another count (Wikipedia)"
+          casualties_claims: ["040.58"]
+          casualties_cover: ["Turkish brigade"]
+        - name: "Britain"
+          family: britain
+          commanders: []
+          strength: "One battalion"
+          strength_claims: ["040.65"]
+          casualties_missing:
+            "Middlesex Battalion": "No claim gives its losses at the pass."
+    - name: "China"
+      family: china
+      commanders: ["Wen Yucheng"]
+      strength: "Parts of the 40th and 38th Armies at Kunu-ri; two regiments of the 113th Division on the road, with perhaps 30 to 40 machine guns and ten mortars (Mossman)"
+      strength_claims: ["040.55", "040.67"]
+      casualties_missing:
+        "Chinese 40th Army": "No source read gives its losses at Kunu-ri (040.74)."
+        "Chinese 38th Army at Kunu-ri": "No source read gives its losses at Kunu-ri (040.74)."
+        "Chinese 113th Division": "No file read gives the division's own losses (040.36)."
+  outcome: "Chinese victory; the US 2nd Division gets out, broken"

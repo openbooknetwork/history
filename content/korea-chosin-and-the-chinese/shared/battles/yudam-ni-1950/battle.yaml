@@ -1,0 +1,20 @@
+lnglat: [127.112, 40.48]
+name: "Battle of Yudam-ni"
+date: "27 – 30 November 1950"
+result: "The marines hold Yudam-ni but are cut off from Hagaru-ri"
+source: https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Homer Litzenberg", "Raymond Murray"]
+    strength: "Two regiments of marines, with 48 howitzers and no more than one tank*"
+    casualties: "About 120 killed and wounded in one company on Hill 1282 in the first night, and 15 killed and 67 wounded in the two that came to its help; no total*"
+  - name: "China"
+    color: china
+    commanders: ["Song Shilun"]
+    strength: "The 59th and 79th Divisions and all but one regiment of the 89th; or two regiments of the 89th*"
+    casualties: "Roughly 500 dead on Northwest Ridge, by the marines' count, and about 400 men lost by one battalion on Hill 1282; no total*"

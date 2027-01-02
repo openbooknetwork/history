@@ -1,0 +1,655 @@
+# The rough zones: borders once, then the zones made of them. West and east coasts, the parallel and the Yalu are cut
+# where a front of some day meets them, and numbered from south to north, from west to east or upstream.
+lines:
+  west-coast-1:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[124.6, 38], [124.88, 38.42], [124.93, 38.62]]
+  west-coast-2:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[124.93, 38.62], [124.98, 38.74], [125.1, 38.85]]
+  west-coast-3:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125.1, 38.85], [125.2, 39.15]]
+  west-coast-4:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125.2, 39.15], [125.32, 39.3], [125.32, 39.43]]
+  west-coast-5:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125.32, 39.43], [125.38, 39.55]]
+  west-coast-6:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125.38, 39.55], [125.28, 39.54]]
+  west-coast-7:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125.28, 39.54], [125.12, 39.57]]
+  west-coast-8:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125.12, 39.57], [125, 39.6]]
+  west-coast-9:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[125, 39.6], [124.8, 39.68]]
+  west-coast-10:
+    basis: "The west coast of Korea from the 38th parallel to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[124.8, 39.68], [124.72, 39.55], [124.58, 39.57], [124.4, 39.75], [124.15, 39.8]]
+  parallel-1:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[124.6, 38], [125.6, 38]]
+  parallel-2:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[125.6, 38], [126.47, 38]]
+  parallel-3:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[126.47, 38], [127.25, 38]]
+  parallel-4:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[127.25, 38], [127.45, 38]]
+  parallel-5:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[127.45, 38], [127.6, 38]]
+  parallel-6:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[127.6, 38], [127.81, 38]]
+  parallel-7:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[127.81, 38], [128.4, 38]]
+  parallel-8:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[128.4, 38], [128.5, 38]]
+  parallel-9:
+    basis: "The 38th parallel, from the sea west of Ongjin to the east coast south of Yangyang."
+    sure: sure
+    points: [[128.5, 38], [128.78, 38]]
+  east-coast-1:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[128.78, 38], [128.71, 38.09], [128.65, 38.18]]
+  east-coast-2:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[128.65, 38.18], [128.4, 38.62], [128.15, 38.82], [127.88, 39.02]]
+  east-coast-3:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.88, 39.02], [127.62, 39.16]]
+  east-coast-4:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.62, 39.16], [127.57, 39.45], [127.56, 39.67]]
+  east-coast-5:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.56, 39.67], [127.575, 39.76], [127.59, 39.785]]
+  east-coast-6:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.59, 39.785], [127.64, 39.79], [127.675, 39.79]]
+  east-coast-7:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.675, 39.79], [127.74, 39.79], [127.87, 39.82]]
+  east-coast-8:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.87, 39.82], [127.93, 39.85]]
+  east-coast-9:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[127.93, 39.85], [128.02, 39.94], [128.22, 40], [128.42, 40.12], [128.75, 40.26], [128.98, 40.4], [129.22, 40.62], [129.33, 40.7]]
+  east-coast-10:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[129.33, 40.7], [129.5, 40.78]]
+  east-coast-11:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[129.5, 40.78], [129.76, 40.84], [129.72, 41.45], [129.84, 41.72], [129.95, 41.83]]
+  east-coast-12:
+    basis: "The east coast of Korea from the 38th parallel to the mouth of the Tumen, a little offshore."
+    sure: fair
+    points: [[129.95, 41.83], [130.02, 42.02], [130.32, 42.15], [130.7, 42.28]]
+  yalu-1:
+    basis: "The Yalu from its mouth to the lake on Mount Paektu, the border of China and Korea."
+    sure: fair
+    points: [[124.15, 39.8], [124.34, 40.07], [124.44, 40.15], [124.72, 40.31], [124.96, 40.46], [125.3, 40.63], [125.55, 40.74], [125.74, 40.83]]
+  yalu-2:
+    basis: "The Yalu from its mouth to the lake on Mount Paektu, the border of China and Korea."
+    sure: fair
+    points: [[125.74, 40.83], [125.8, 40.855], [125.86, 40.88]]
+  yalu-3:
+    basis: "The Yalu from its mouth to the lake on Mount Paektu, the border of China and Korea."
+    sure: fair
+    points: [[125.86, 40.88], [126.05, 40.95], [126.3, 41.19], [126.53, 41.36], [126.62, 41.62], [126.78, 41.72], [126.9, 41.795], [127.05, 41.68], [127.15, 41.53], [127.6, 41.42], [127.95, 41.44], [128.1, 41.39]]
+  yalu-4:
+    basis: "The Yalu from its mouth to the lake on Mount Paektu, the border of China and Korea."
+    sure: fair
+    points: [[128.1, 41.39], [128.18, 41.415], [128.26, 41.5]]
+  yalu-5:
+    basis: "The Yalu from its mouth to the lake on Mount Paektu, the border of China and Korea."
+    sure: fair
+    points: [[128.26, 41.5], [128.3, 41.6], [128.14, 41.75], [128.08, 42]]
+  tumen:
+    basis: "The border from Mount Paektu down the Tumen to the point where China, Korea and Russia meet."
+    sure: fair
+    points: [[128.08, 42], [128.35, 42.02], [128.93, 42.03], [129.2, 42.25], [129.5, 42.39], [129.74, 42.45], [129.9, 42.75], [129.92, 42.98], [130.1, 42.98], [130.25, 42.9], [130.25, 42.72], [130.45, 42.6], [130.6, 42.42]]
+  tumen-mouth:
+    basis: "The lower Tumen, the border of Korea and Russia to the sea."
+    sure: fair
+    points: [[130.6, 42.42], [130.63, 42.33], [130.7, 42.28]]
+  china-russia:
+    basis: "The border of China and Russia north from the Tumen to the edge of the map."
+    sure: fair
+    points: [[130.6, 42.42], [130.52, 42.55], [130.42, 42.72], [130.6, 42.82], [131.02, 42.86], [131.12, 42.95], [131.15, 43.07], [131.22, 43.2]]
+  map-edge-china:
+    basis: "The edge of the map's extent: north, west and south, round China."
+    sure: sure
+    points: [[131.22, 43.2], [115.5, 43.2], [115.5, 32.8], [120.9, 32.8]]
+  china-coast:
+    basis: "The coast of China from Jiangsu to the mouth of the Yalu, a little offshore."
+    sure: fair
+    points: [[120.9, 32.8], [120.6, 33.6], [120.3, 34.3], [119.4, 34.75], [119.35, 35.05], [119.8, 35.58], [120.4, 35.95], [121, 36.4], [122, 36.78], [122.6, 36.95], [122.75, 37.4], [122.2, 37.52], [121.4, 37.65], [120.75, 37.88], [120.1, 37.55], [119.2, 37.2], [119.3, 37.75], [118.8, 38.15], [118, 38.35], [117.75, 38.65], [117.85, 39.05], [118.55, 38.98], [119.1, 39.2], [119.5, 39.75], [120.8, 40.45], [121.2, 40.85], [121.9, 40.78], [122.15, 40.5], [121.9, 40.15], [121.3, 39.8], [121.5, 39.45], [121.05, 39], [121.1, 38.7], [121.8, 38.85], [122.4, 39.2], [123.2, 39.62], [124.15, 39.8]]
+  south-korea-coast:
+    basis: "The coast of South Korea with its near islands, from west of Ongjin round Geoje to the east coast."
+    sure: fair
+    points: [[124.6, 38], [124.6, 37.88], [125.1, 37.6], [125.9, 37.2], [125.95, 36.6], [126.3, 36.05], [125.9, 35.5], [125.75, 35], [125.35, 34.68], [125.9, 34.1], [126.7, 34.05], [127.35, 33.95], [127.9, 34.35], [128.5, 34.5], [128.8, 34.72], [129.1, 35], [129.4, 35.3], [129.53, 35.65], [129.63, 36.05], [129.48, 36.5], [129.45, 37.05], [129.25, 37.42], [129, 37.78], [128.78, 38]]
+  jeju:
+    basis: "The island of Jeju."
+    sure: sure
+    points: [[126.14, 33.28], [126.27, 33.18], [126.57, 33.21], [126.85, 33.29], [126.98, 33.46], [126.9, 33.56], [126.6, 33.57], [126.3, 33.49], [126.14, 33.36], [126.14, 33.28]]
+  ulleung:
+    basis: "The island of Ulleung."
+    sure: sure
+    points: [[130.78, 37.5], [130.82, 37.45], [130.9, 37.45], [130.94, 37.5], [130.91, 37.56], [130.83, 37.56], [130.78, 37.5]]
+  strip-08:
+    basis: "8 October: the inland edge of the strip of coast from Yangyang to a point short of Wonsan."
+    sure: guess
+    points: [[128.4, 38], [128.41, 38.08], [128.41, 38.17], [128.37, 38.32], [128.3, 38.46], [128.17, 38.6], [128.02, 38.73], [127.86, 38.84], [127.78, 38.94], [127.88, 39.02]]
+  front-19:
+    basis: "19 October: from the west coast by the north edge of Pyongyang across the peninsula and round Hamhung."
+    sure: guess
+    points: [[125.2, 39.15], [125.45, 39.13], [125.7, 39.11], [125.85, 39.1], [126.1, 39.06], [126.45, 39.05], [126.95, 39.25]]
+  flank-east:
+    basis: "The west edge of the east coast zone, from the mountains inland of Wonsan to the country west of Hamhung."
+    sure: guess
+    points: [[126.95, 39.25], [127.12, 39.48], [127.24, 39.8]]
+  hamhung-west:
+    basis: "The edge west of Hamhung, up to the road to the reservoir."
+    sure: guess
+    points: [[127.24, 39.8], [127.26, 39.92], [127.27, 40.02]]
+  hamhung-19:
+    basis: "19 October: the edge just north of Hamhung."
+    sure: guess
+    points: [[127.27, 40.02], [127.37, 40.02], [127.47, 40.03]]
+  hamhung-north:
+    basis: "The edge north of Hamhung, to the head of the coast strip."
+    sure: guess
+    points: [[127.47, 40.03], [127.58, 40.04], [127.7, 40.04]]
+  hamhung-sea:
+    basis: "The edge from the hills north-east of Hamhung down to the coast."
+    sure: guess
+    points: [[127.7, 40.04], [127.84, 39.96], [127.93, 39.85]]
+  chongchon-unsan-oct:
+    basis: "25 to 27 October: from the mouth of the Chongchon west of Pakchon to the hills just north of Unsan."
+    sure: guess
+    points: [[125.38, 39.55], [125.46, 39.66], [125.5, 39.8], [125.62, 39.93], [125.74, 39.985], [125.83, 40.01], [125.9, 40]]
+  onjong-kojang-25:
+    basis: "25 October: round Onjong, with a narrow strip up the road to Kojang."
+    sure: guess
+    points: [[125.9, 40], [125.95, 40.06], [125.96, 40.12], [125.89, 40.25], [125.82, 40.4], [125.81, 40.57], [125.89, 40.585], [125.9, 40.42], [125.97, 40.27], [126.07, 40.15], [126.2, 40.23]]
+  onjong-lost-26:
+    basis: "26 October: the edge south and east of Onjong, with Huichon behind it."
+    sure: guess
+    points: [[125.9, 40], [126, 40.02], [126.08, 40.06], [126.13, 40.15], [126.2, 40.23]]
+  huichon-yongwon:
+    basis: "25 to 27 October: round Huichon and Yongwon and back through the mountains."
+    sure: guess
+    points: [[126.2, 40.23], [126.33, 40.22], [126.41, 40.1], [126.45, 39.95], [126.6, 39.9], [126.63, 39.78], [126.61, 39.58], [126.72, 39.38], [126.95, 39.25]]
+  kojang-chosan-pocket:
+    basis: "26 October: the thin pocket on the road from Kojang to the Yalu at Chosan."
+    sure: guess
+    points: [[125.74, 40.83], [125.76, 40.77], [125.79, 40.7], [125.8, 40.63], [125.81, 40.56], [125.83, 40.535], [125.87, 40.535], [125.89, 40.56], [125.88, 40.63], [125.87, 40.7], [125.85, 40.77], [125.84, 40.82], [125.86, 40.88]]
+  sudong-25:
+    basis: "25 to 27 October: the road to just north of Sudong."
+    sure: guess
+    points: [[127.27, 40.02], [127.28, 40.1], [127.3, 40.15], [127.35, 40.15], [127.38, 40.1], [127.47, 40.03]]
+  chongju-kusong-31:
+    basis: "31 October: from the coast west of Chongju to Kusong."
+    sure: guess
+    points: [[125, 39.6], [125.03, 39.75], [125.11, 39.85], [125.14, 39.97], [125.18, 40.03], [125.29, 40.04], [125.4, 39.98]]
+  chonggo-kusong-01:
+    basis: "1 November: the coastal road to the outskirts of Chonggo-dong, and the road about ten miles north of Kusong."
+    sure: guess
+    points: [[124.8, 39.68], [124.71, 39.84], [124.7, 39.93], [124.8, 39.93], [124.95, 39.87], [125.08, 39.9], [125.14, 40], [125.17, 40.12], [125.24, 40.14], [125.3, 40.08], [125.33, 40.01], [125.4, 39.98]]
+  taechon-unsan-bulge:
+    basis: "31 October and 1 November: north of Taechon, back south of the gap, and the bulge round Unsan."
+    sure: fair
+    points: [[125.4, 39.98], [125.5, 39.97], [125.62, 39.935], [125.73, 39.915], [125.775, 39.93], [125.79, 39.97], [125.82, 40], [125.88, 39.995], [125.9, 39.95], [125.93, 39.88]]
+  kunuri-31:
+    basis: "31 October: from the Kuryong over the Chongchon and east of Kunu-ri."
+    sure: guess
+    points: [[125.93, 39.88], [125.98, 39.81], [126.06, 39.76], [126.12, 39.66], [126.15, 39.55]]
+  kunuri-01:
+    basis: "1 and 2 November: the South Koreans pushed back to Won-ni, north-east of Kunu-ri."
+    sure: fair
+    points: [[125.93, 39.88], [125.95, 39.82], [125.98, 39.77], [126.03, 39.73], [126.08, 39.65], [126.15, 39.55]]
+  sunchon-flank:
+    basis: "Early November: the east flank of the Eighth Army, from south-east of Kunu-ri into the mountains."
+    sure: guess
+    points: [[126.15, 39.55], [126.25, 39.42], [126.5, 39.28], [126.95, 39.25]]
+  junction-31:
+    basis: "31 October and 1 November: the road to the valley junction south of Sudong."
+    sure: fair
+    points: [[127.27, 40.02], [127.3, 40.07], [127.33, 40.095], [127.39, 40.095], [127.43, 40.06], [127.47, 40.03]]
+  chongju-ipsok-02:
+    basis: "2 November: round Chongju and Taechon, then south of the Turtle Head Bend by Yongsan-dong and Ipsok."
+    sure: guess
+    points: [[125.12, 39.57], [125.13, 39.73], [125.26, 39.77], [125.38, 39.84], [125.42, 39.95], [125.5, 39.97], [125.6, 39.93], [125.7, 39.92], [125.77, 39.9], [125.82, 39.885], [125.88, 39.895], [125.93, 39.88]]
+  sudong-02:
+    basis: "2 and 3 November: the road to just south of Sudong."
+    sure: fair
+    points: [[127.27, 40.02], [127.28, 40.07], [127.3, 40.115], [127.34, 40.12], [127.39, 40.1], [127.43, 40.06], [127.47, 40.03]]
+  pakchon-corner:
+    basis: "3 to 5 November: the north-west corner of the bridgehead, round Pakchon."
+    sure: fair
+    points: [[125.38, 39.55], [125.46, 39.64], [125.49, 39.72], [125.53, 39.76], [125.6, 39.765], [125.68, 39.72]]
+  bridgehead-east:
+    basis: "3 to 9 November: the bridgehead north-east of Anju, and the hills north-east of Kunu-ri."
+    sure: fair
+    points: [[125.68, 39.72], [125.78, 39.725], [125.88, 39.745], [125.95, 39.755], [126, 39.74], [126.05, 39.66], [126.15, 39.55]]
+  chinhung-05:
+    basis: "5 November, and 6 to 8 December: the road by Sudong to Chinhung-ni at the foot of the pass."
+    sure: fair
+    points: [[127.27, 40.02], [127.265, 40.11], [127.28, 40.17], [127.3, 40.185], [127.33, 40.18], [127.36, 40.13], [127.41, 40.07], [127.47, 40.03]]
+  bridgehead-west-07:
+    basis: "7 to 9 November: the bridgehead without Pakchon."
+    sure: guess
+    points: [[125.38, 39.55], [125.48, 39.6], [125.58, 39.66], [125.68, 39.72]]
+  hills-07:
+    basis: "7 to 9 November: as far as the southern ends of Hills 891 and 987."
+    sure: fair
+    points: [[127.27, 40.02], [127.26, 40.11], [127.27, 40.18], [127.285, 40.2], [127.32, 40.2], [127.34, 40.17], [127.37, 40.12], [127.41, 40.07], [127.47, 40.03]]
+  chongju-road-24:
+    basis: "24 November: more than halfway from Kasan to Chongju, and four miles short of Taechon."
+    sure: fair
+    points: [[125.28, 39.54], [125.3, 39.68], [125.38, 39.77], [125.5, 39.86], [125.62, 39.91]]
+  chongju-25:
+    basis: "25 and 26 November: round Chongju, and three miles short of Taechon."
+    sure: fair
+    points: [[125.12, 39.57], [125.12, 39.7], [125.2, 39.745], [125.3, 39.76], [125.4, 39.8], [125.5, 39.875], [125.62, 39.91]]
+  kuryong-24:
+    basis: "24 to 26 November: across the Kuryong, south of Unsan."
+    sure: fair
+    points: [[125.62, 39.91], [125.73, 39.935], [125.85, 39.935], [125.95, 39.95]]
+  valley-tokchon-24:
+    basis: "24 and 25 November: across the Chongchon valley, north of Tokchon and round Yongwon."
+    sure: guess
+    points: [[125.95, 39.95], [126.08, 39.975], [126.17, 39.97], [126.25, 39.93], [126.36, 39.9], [126.5, 39.89], [126.59, 39.86], [126.64, 39.8]]
+  gap-24:
+    basis: "24 and 25 November: the south end of the gap in the mountains, near the latitude of Hamhung."
+    sure: guess
+    points: [[126.64, 39.8], [126.95, 39.76], [127.24, 39.8]]
+  somin-pukchang-26:
+    basis: "26 November: bent back at Somin-dong to face east, and down to Pukchang-ni."
+    sure: guess
+    points: [[125.95, 39.95], [126.05, 39.94], [126.15, 39.89], [126.21, 39.85], [126.21, 39.79], [126.19, 39.73], [126.25, 39.67], [126.34, 39.63], [126.37, 39.54], [126.45, 39.44], [126.55, 39.36]]
+  gap-26:
+    basis: "26 to 30 November: the south end of the gap in the mountains, wider where the South Korean corps is gone."
+    sure: guess
+    points: [[126.55, 39.36], [126.95, 39.48], [127.24, 39.8]]
+  front-27:
+    basis: "27 November: from Kasan by Yongsan-dong and Ipsok to the ring of the 38th Infantry, by Wawon to Pukchang-ni."
+    sure: guess
+    points: [[125.28, 39.54], [125.32, 39.66], [125.42, 39.76], [125.55, 39.84], [125.66, 39.91], [125.75, 39.905], [125.86, 39.895], [125.97, 39.91], [126.06, 39.9], [126.12, 39.87], [126.12, 39.82], [126.08, 39.77], [126.12, 39.73], [126.16, 39.68], [126.24, 39.65], [126.33, 39.63], [126.37, 39.54], [126.45, 39.44], [126.55, 39.36]]
+  front-28:
+    basis: "28 November: the bridgehead by Pakchon and Yongbyon, Pugwon and Wawon, and back west of Samso-ri."
+    sure: fair
+    points: [[125.38, 39.55], [125.45, 39.64], [125.485, 39.74], [125.56, 39.79], [125.68, 39.82], [125.77, 39.85], [125.86, 39.845], [125.93, 39.8], [126, 39.77], [126.08, 39.745], [126.13, 39.71], [126.11, 39.675], [126.03, 39.655], [125.985, 39.62], [125.98, 39.56], [126.01, 39.51], [126.1, 39.46]]
+  sunchon-east-28:
+    basis: "28 to 30 November: east of Sunchon into the mountains."
+    sure: guess
+    points: [[126.1, 39.46], [126.25, 39.4], [126.4, 39.37], [126.55, 39.36]]
+  front-29:
+    basis: "29 November: the bridgehead at Pakchon, Kunu-ri, Kaechon, and the road south to just below the command post."
+    sure: fair
+    points: [[125.38, 39.55], [125.45, 39.64], [125.485, 39.74], [125.56, 39.785], [125.64, 39.77], [125.72, 39.735], [125.82, 39.73], [125.9, 39.74], [125.98, 39.73], [126.01, 39.7], [125.99, 39.67], [125.95, 39.64], [125.95, 39.6], [125.9, 39.59]]
+  yongwon-bite:
+    basis: "29 and 30 November: the pass on the Sunchon road, Yongwon and Samso-ri, held by the Chinese."
+    sure: fair
+    points: [[125.9, 39.59], [125.89, 39.56], [125.9, 39.53], [125.95, 39.52], [126.02, 39.49], [126.1, 39.46]]
+  front-30:
+    basis: "30 November: south of the Chongchon, by Anju and the road to the ridge below Kunu-ri, and down the road."
+    sure: fair
+    points: [[125.38, 39.55], [125.49, 39.59], [125.58, 39.635], [125.66, 39.65], [125.76, 39.655], [125.85, 39.675], [125.91, 39.685], [125.94, 39.67], [125.95, 39.63], [125.94, 39.6], [125.9, 39.59]]
+  walker-line-01:
+    basis: "1 December: the line ordered through Sukchon, Sunchon and Songchon."
+    sure: fair
+    points: [[125.32, 39.43], [125.5, 39.45], [125.65, 39.455], [125.8, 39.45], [125.95, 39.455], [126.05, 39.41], [126.14, 39.32], [126.24, 39.28], [126.32, 39.2], [126.55, 39.14], [126.95, 39.25]]
+  road-west:
+    basis: "The west side of the road from Majon-dong by Funchilin Pass to Koto-ri."
+    sure: guess
+    points: [[127.27, 40.02], [127.25, 40.12], [127.24, 40.22], [127.24, 40.3]]
+  road-east:
+    basis: "The east side of the road from Koto-ri down to the plain of Hamhung."
+    sure: guess
+    points: [[127.36, 40.3], [127.36, 40.22], [127.37, 40.13], [127.41, 40.07], [127.47, 40.03]]
+  hagaru-24:
+    basis: "24 November: Hagaru-ri, the south end of the reservoir and its lower east side."
+    sure: guess
+    points: [[127.24, 40.3], [127.2, 40.36], [127.2, 40.4], [127.235, 40.42], [127.245, 40.48], [127.3, 40.48], [127.31, 40.42], [127.33, 40.36], [127.36, 40.3]]
+  yudam-25:
+    basis: "25 and 26 November: over Toktong Pass to Yudam-ni, and the east side of the reservoir beyond the inlet."
+    sure: fair
+    points: [[127.24, 40.3], [127.2, 40.36], [127.13, 40.4], [127.06, 40.45], [127.05, 40.5], [127.1, 40.52], [127.16, 40.5], [127.19, 40.44], [127.235, 40.42], [127.245, 40.48], [127.24, 40.57], [127.3, 40.58], [127.33, 40.52], [127.31, 40.43], [127.33, 40.36], [127.36, 40.3]]
+  yudam-27:
+    basis: "27 November: the ring of hills at Yudam-ni, the pass road, and the camps east of the reservoir without Hill 1221."
+    sure: fair
+    points: [[127.24, 40.3], [127.2, 40.36], [127.13, 40.4], [127.065, 40.44], [127.05, 40.475], [127.055, 40.515], [127.1, 40.52], [127.145, 40.51], [127.14, 40.47], [127.19, 40.44], [127.235, 40.42], [127.245, 40.48], [127.24, 40.57], [127.3, 40.58], [127.33, 40.52], [127.28, 40.485], [127.265, 40.462], [127.3, 40.455], [127.31, 40.42], [127.33, 40.36], [127.36, 40.3]]
+  koto-head:
+    basis: "28 November to 5 December: the head of the held road, just north of Koto-ri."
+    sure: fair
+    points: [[127.24, 40.3], [127.27, 40.31], [127.33, 40.31], [127.36, 40.3]]
+  coast-strip-west:
+    basis: "The inland edge of the coast strip from north-east of Hamhung to the country of Pukchong."
+    sure: guess
+    points: [[127.7, 40.04], [127.95, 40.06], [128.12, 40.15], [128.2, 40.27]]
+  coast-strip-pukchong:
+    basis: "The inland edge of the coast strip at Pukchong, where no road north is held."
+    sure: guess
+    points: [[128.2, 40.27], [128.32, 40.33], [128.45, 40.37]]
+  coast-strip-iwon:
+    basis: "The inland edge of the coast strip from Pukchong by Iwon to above Songjin."
+    sure: guess
+    points: [[128.45, 40.37], [128.62, 40.42], [128.85, 40.55], [129.05, 40.72], [129.2, 40.79]]
+  songjin-end:
+    basis: "The end of the coast strip, just beyond Songjin."
+    sure: guess
+    points: [[129.2, 40.79], [129.29, 40.77], [129.33, 40.7]]
+  hyesan-west:
+    basis: "21 November to 1 December: the west side of the road from Pukchong to Hyesanjin on the Yalu."
+    sure: guess
+    points: [[128.2, 40.27], [128.07, 40.7], [128.17, 41.08], [128.1, 41.39]]
+  hyesan-east:
+    basis: "21 November to 1 December: the east side of the road from Pukchong to Hyesanjin on the Yalu."
+    sure: guess
+    points: [[128.26, 41.5], [128.4, 41.08], [128.28, 40.75], [128.45, 40.37]]
+  chongjin-strip:
+    basis: "26 November to 1 December: the inland edge of the coast road from Songjin to five miles beyond Chongjin."
+    sure: guess
+    points: [[129.2, 40.79], [129.24, 41], [129.48, 41.3], [129.54, 41.65], [129.68, 41.84], [129.82, 41.88], [129.95, 41.83]]
+  kilchu-05:
+    basis: "5 December: the coast road as far as Kilchu."
+    sure: guess
+    points: [[129.2, 40.79], [129.24, 40.95], [129.32, 41.01], [129.41, 40.98], [129.45, 40.88], [129.5, 40.78]]
+  kyomipo-koksan:
+    basis: "5 and 6 December: from Kyomipo to a point short of Koksan, and on east in front of Gimhwa; east of Koksan no claim gives it."
+    sure: guess
+    points: [[125.6, 38.79], [125.72, 38.8], [125.95, 38.82], [126.25, 38.83], [126.48, 38.8], [126.6, 38.73], [126.7, 38.58], [126.92, 38.56], [127.15, 38.5], [127.38, 38.42], [127.5, 38.35], [127.53, 38.27]]
+  chinnampo-05:
+    basis: "5 December: round Chinnampo on the north bank of the Taedong, to Kyomipo."
+    sure: fair
+    points: [[125.1, 38.85], [125.28, 38.82], [125.42, 38.79], [125.5, 38.75], [125.6, 38.79]]
+  taedong-06:
+    basis: "6 December: the lower bank of the Taedong, with Chinnampo across it given up."
+    sure: fair
+    points: [[124.93, 38.62], [125.15, 38.66], [125.38, 38.69], [125.5, 38.71], [125.6, 38.79]]
+  wonsan-edge:
+    basis: "5 to 8 December: round Wonsan and up inland of the coast to west of Hamhung."
+    sure: guess
+    points: [[127.62, 39.16], [127.5, 39.08], [127.38, 39.08], [127.32, 39.18], [127.33, 39.4], [127.28, 39.62], [127.24, 39.8]]
+  yangyang:
+    basis: "The ground round Yangyang, north of the 38th parallel."
+    sure: guess
+    points: [[128.5, 38], [128.495, 38.015], [128.49, 38.03], [128.483, 38.045], [128.48, 38.06], [128.48, 38.075], [128.485, 38.09], [128.492, 38.105], [128.5, 38.12], [128.52, 38.145], [128.545, 38.165], [128.57, 38.18], [128.6, 38.19], [128.625, 38.19], [128.65, 38.18]]
+  haeju-gimhwa:
+    basis: "8 December: the line from Haeju by Singye and Ichon to Gimhwa."
+    sure: fair
+    points: [[125.6, 38], [125.62, 38.06], [125.74, 38.1], [126.02, 38.27], [126.33, 38.46], [126.53, 38.54], [126.72, 38.54], [126.9, 38.53], [127.05, 38.47], [127.18, 38.4], [127.45, 38.33], [127.53, 38.27]]
+  gimhwa-east:
+    basis: "5 to 8 December: the end of the held ground in the east, from Gimhwa back to the parallel."
+    sure: guess
+    points: [[127.53, 38.27], [127.525, 38.2], [127.52, 38.12], [127.49, 38.05], [127.45, 38]]
+  hwacheon:
+    basis: "8 October, and 5 to 8 December: the piece in the centre round Hwacheon, north of the 38th parallel."
+    sure: guess
+    points: [[127.6, 38], [127.603, 38.03], [127.605, 38.06], [127.607, 38.085], [127.615, 38.11], [127.63, 38.13], [127.65, 38.145], [127.675, 38.153], [127.7, 38.157], [127.725, 38.155], [127.75, 38.148], [127.772, 38.135], [127.788, 38.118], [127.798, 38.095], [127.803, 38.065], [127.807, 38.03], [127.81, 38]]
+  line-a:
+    basis: "11 to 14 December: line A, from the Yesong by Sibyon-ni, Cheorwon and Hwacheon to Yangyang."
+    sure: fair
+    points: [[126.47, 38], [126.48, 38.13], [126.57, 38.27], [126.69, 38.34], [126.9, 38.32], [127.21, 38.29], [127.42, 38.22], [127.71, 38.15], [127.95, 38.13], [128.17, 38.13], [128.4, 38.17], [128.65, 38.18]]
+  beachhead-11:
+    basis: "11 to 14 December: the strongpoints from below Yonpo airfield to Oro-ri and round to the coast."
+    sure: fair
+    points: [[127.56, 39.67], [127.47, 39.7], [127.39, 39.75], [127.34, 39.82], [127.33, 39.9], [127.35, 39.98], [127.39, 40.03], [127.45, 40.045], [127.55, 40.03], [127.65, 40.01], [127.75, 39.96], [127.83, 39.9], [127.87, 39.82]]
+  hungnam-last-23:
+    basis: "23 and 24 December: the last arc, about a mile outside Hungnam."
+    sure: fair
+    points: [[127.59, 39.785], [127.58, 39.8], [127.577, 39.815], [127.58, 39.83], [127.59, 39.843], [127.604, 39.852], [127.62, 39.855], [127.637, 39.852], [127.652, 39.844], [127.664, 39.832], [127.672, 39.815], [127.675, 39.79]]
+  yudam-ring-28:
+    basis: "28 and 29 November: the ring at Yudam-ni, with Hills 1426, 1294, 1276, 1282 and the near side of 1240."
+    sure: fair
+    points: [[127.06, 40.472], [127.065, 40.458], [127.085, 40.447], [127.105, 40.44], [127.125, 40.446], [127.135, 40.46], [127.14, 40.475], [127.14, 40.488], [127.134, 40.499], [127.12, 40.51], [127.105, 40.507], [127.09, 40.498], [127.075, 40.49], [127.06, 40.472]]
+  yudam-ring-30:
+    basis: "30 November: the smaller ring, without Hill 1426 and with the line to Hill 1167 and the road south."
+    sure: fair
+    points: [[127.085, 40.465], [127.088, 40.45], [127.095, 40.435], [127.11, 40.425], [127.13, 40.428], [127.137, 40.445], [127.14, 40.465], [127.15, 40.482], [127.165, 40.498], [127.155, 40.508], [127.14, 40.505], [127.12, 40.51], [127.105, 40.498], [127.092, 40.482], [127.085, 40.465]]
+  yudam-south-01:
+    basis: "1 December: the ground south of the village, with Hills 1276 and 1419 and the eastern slopes of Hill 1542."
+    sure: fair
+    points: [[127.095, 40.455], [127.095, 40.44], [127.1, 40.425], [127.115, 40.415], [127.135, 40.418], [127.15, 40.43], [127.155, 40.445], [127.147, 40.457], [127.135, 40.475], [127.12, 40.49], [127.1, 40.488], [127.1, 40.47], [127.095, 40.455]]
+  camel-ring:
+    basis: "2 and 3 November: the ring of the 3rd Battalion at the Camel's Head Bend, larger than it was."
+    sure: fair
+    points: [[125.83, 39.953], [125.828, 39.958], [125.824, 39.962], [125.818, 39.965], [125.81, 39.966], [125.802, 39.965], [125.796, 39.962], [125.792, 39.958], [125.79, 39.953], [125.792, 39.948], [125.796, 39.944], [125.802, 39.941], [125.81, 39.94], [125.818, 39.941], [125.824, 39.944], [125.828, 39.948], [125.83, 39.953]]
+  fox-hill:
+    basis: "28 November to 1 December: Fox Hill below its top, larger than it was."
+    sure: fair
+    points: [[127.186, 40.412], [127.185, 40.415], [127.182, 40.418], [127.177, 40.42], [127.172, 40.421], [127.167, 40.42], [127.162, 40.418], [127.159, 40.415], [127.158, 40.412], [127.159, 40.409], [127.162, 40.406], [127.167, 40.404], [127.172, 40.403], [127.177, 40.404], [127.182, 40.406], [127.185, 40.409], [127.186, 40.412]]
+  hagaru-ring:
+    basis: "28 November to 6 December: Hagaru-ri with its airstrip and East Hill, larger than it was."
+    sure: fair
+    points: [[127.28, 40.383], [127.278, 40.391], [127.272, 40.397], [127.263, 40.401], [127.252, 40.403], [127.241, 40.401], [127.232, 40.397], [127.226, 40.391], [127.224, 40.383], [127.226, 40.375], [127.232, 40.369], [127.241, 40.365], [127.252, 40.363], [127.263, 40.365], [127.272, 40.369], [127.278, 40.375], [127.28, 40.383]]
+  hudong-ring:
+    basis: "28 and 29 November: the camp at Hudong-ni, larger than it was."
+    sure: fair
+    points: [[127.288, 40.446], [127.287, 40.45], [127.283, 40.454], [127.278, 40.456], [127.272, 40.457], [127.266, 40.456], [127.261, 40.454], [127.257, 40.45], [127.256, 40.446], [127.257, 40.442], [127.261, 40.438], [127.266, 40.436], [127.272, 40.435], [127.278, 40.436], [127.283, 40.438], [127.287, 40.442], [127.288, 40.446]]
+  inlet-ring:
+    basis: "28 to 30 November: the camp at the Pungnyuri inlet, larger than it was."
+    sure: fair
+    points: [[127.308, 40.503], [127.306, 40.508], [127.302, 40.513], [127.296, 40.516], [127.288, 40.517], [127.28, 40.516], [127.274, 40.513], [127.27, 40.508], [127.268, 40.503], [127.27, 40.498], [127.274, 40.493], [127.28, 40.49], [127.288, 40.489], [127.296, 40.49], [127.302, 40.493], [127.306, 40.498], [127.308, 40.503]]
+  faith-ring:
+    basis: "28 November: the camp of Faith's battalion north of the inlet, larger than it was."
+    sure: fair
+    points: [[127.298, 40.553], [127.296, 40.558], [127.292, 40.563], [127.286, 40.566], [127.278, 40.567], [127.27, 40.566], [127.264, 40.563], [127.26, 40.558], [127.258, 40.553], [127.26, 40.548], [127.264, 40.543], [127.27, 40.54], [127.278, 40.539], [127.286, 40.54], [127.292, 40.543], [127.296, 40.548], [127.298, 40.553]]
+  koto-ring:
+    basis: "6 and 8 December: Koto-ri, cut off, larger than it was."
+    sure: fair
+    points: [[127.326, 40.287], [127.324, 40.294], [127.318, 40.3], [127.31, 40.304], [127.3, 40.305], [127.29, 40.304], [127.282, 40.3], [127.276, 40.294], [127.274, 40.287], [127.276, 40.28], [127.282, 40.274], [127.29, 40.27], [127.3, 40.269], [127.31, 40.27], [127.318, 40.274], [127.324, 40.28], [127.326, 40.287]]
+  songjin-ring:
+    basis: "8 December: the port of Songjin, larger than it was."
+    sure: fair
+    points: [[129.26, 40.672], [129.255, 40.687], [129.242, 40.7], [129.223, 40.709], [129.2, 40.712], [129.177, 40.709], [129.158, 40.7], [129.145, 40.687], [129.14, 40.672], [129.145, 40.657], [129.158, 40.644], [129.177, 40.635], [129.2, 40.632], [129.223, 40.635], [129.242, 40.644], [129.255, 40.657], [129.26, 40.672]]
+zones:
+  china-1950:
+    design: "ca009daa"
+    parts:
+      - [yalu-1, yalu-2, yalu-3, yalu-4, yalu-5, tumen, china-russia, map-edge-china, china-coast]
+  north-korea-1950:
+    design: "0b34c2c4"
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, west-coast-7, west-coast-8, west-coast-9, west-coast-10, yalu-1, yalu-2, yalu-3, yalu-4, yalu-5, tumen, tumen-mouth, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11, east-coast-12, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9]
+  south-korea-1950:
+    design: "38269fd2"
+    parts:
+      - [parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, south-korea-coast]
+      - [jeju]
+      - [ulleung]
+  un-held-1950-10-08:
+    design: "e2f03c1e"
+    over: [north-korea-1950]
+    parts:
+      - [parallel-8, parallel-9, east-coast-1, east-coast-2, strip-08]
+      - [parallel-6, hwacheon]
+  un-held-1950-10-19:
+    design: "4489f98b"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, front-19, flank-east, hamhung-west, hamhung-19, hamhung-north, hamhung-sea, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8]
+  un-held-1950-10-25:
+    design: "46098ccb"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongchon-unsan-oct, onjong-kojang-25, huichon-yongwon, flank-east, hamhung-west, sudong-25, hamhung-north, hamhung-sea, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8]
+  un-held-1950-10-26:
+    design: "7e3f596c"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongchon-unsan-oct, onjong-lost-26, huichon-yongwon, flank-east, hamhung-west, sudong-25, hamhung-north, hamhung-sea, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8]
+      - [kojang-chosan-pocket, yalu-2]
+  un-held-1950-10-31:
+    design: "94508582"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, west-coast-7, west-coast-8, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongju-kusong-31, taechon-unsan-bulge, kunuri-31, sunchon-flank, flank-east, hamhung-west, junction-31, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+  un-held-1950-11-01:
+    design: "49857a55"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, west-coast-7, west-coast-8, west-coast-9, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chonggo-kusong-01, taechon-unsan-bulge, kunuri-01, sunchon-flank, flank-east, hamhung-west, junction-31, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+  un-held-1950-11-02:
+    design: "c1c933f5"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, west-coast-7, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongju-ipsok-02, kunuri-01, sunchon-flank, flank-east, hamhung-west, sudong-02, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+      - [camel-ring]
+  un-held-1950-11-03:
+    design: "f3f62f83"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, pakchon-corner, bridgehead-east, sunchon-flank, flank-east, hamhung-west, sudong-02, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+      - [camel-ring]
+  un-held-1950-11-05:
+    design: "48646db6"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, pakchon-corner, bridgehead-east, sunchon-flank, flank-east, hamhung-west, chinhung-05, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+  un-held-1950-11-07:
+    design: "ccecf3ae"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, bridgehead-west-07, bridgehead-east, sunchon-flank, flank-east, hamhung-west, hills-07, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+  un-held-1950-11-24:
+    design: "ad1457fe"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongju-road-24, kuryong-24, valley-tokchon-24, gap-24, hamhung-west, road-west, hagaru-24, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+  un-held-1950-11-25:
+    design: "c20f525c"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, west-coast-7, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongju-25, kuryong-24, valley-tokchon-24, gap-24, hamhung-west, road-west, yudam-25, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, songjin-end, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+  un-held-1950-11-26:
+    design: "d761f36a"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, west-coast-7, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, chongju-25, kuryong-24, somin-pukchang-26, gap-26, hamhung-west, road-west, yudam-25, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, chongjin-strip, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11]
+  un-held-1950-11-27:
+    design: "392174d3"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, west-coast-6, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, front-27, gap-26, hamhung-west, road-west, yudam-27, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, chongjin-strip, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11]
+  un-held-1950-11-28:
+    design: "3efa7838"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, front-28, sunchon-east-28, gap-26, hamhung-west, road-west, koto-head, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, chongjin-strip, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11]
+      - [yudam-ring-28]
+      - [fox-hill]
+      - [hagaru-ring]
+      - [hudong-ring]
+      - [inlet-ring]
+      - [faith-ring]
+  un-held-1950-11-29:
+    design: "7087fcb7"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, front-29, yongwon-bite, sunchon-east-28, gap-26, hamhung-west, road-west, koto-head, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, chongjin-strip, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11]
+      - [yudam-ring-28]
+      - [fox-hill]
+      - [hagaru-ring]
+      - [hudong-ring]
+      - [inlet-ring]
+  un-held-1950-11-30:
+    design: "bbc4f106"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, west-coast-5, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, front-30, yongwon-bite, sunchon-east-28, gap-26, hamhung-west, road-west, koto-head, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, chongjin-strip, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11]
+      - [yudam-ring-30]
+      - [fox-hill]
+      - [hagaru-ring]
+      - [inlet-ring]
+  un-held-1950-12-01:
+    design: "f2a71c82"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, west-coast-3, west-coast-4, parallel-1, parallel-2, parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, walker-line-01, flank-east, hamhung-west, road-west, koto-head, road-east, hamhung-north, coast-strip-west, hyesan-west, yalu-4, hyesan-east, coast-strip-iwon, chongjin-strip, east-coast-1, east-coast-2, east-coast-3, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10, east-coast-11]
+      - [yudam-south-01]
+      - [fox-hill]
+      - [hagaru-ring]
+  un-held-1950-12-05:
+    design: "38a2940e"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, west-coast-2, parallel-1, parallel-2, parallel-3, parallel-4, chinnampo-05, kyomipo-koksan, gimhwa-east]
+      - [parallel-6, hwacheon]
+      - [wonsan-edge, hamhung-west, road-west, koto-head, road-east, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, kilchu-05, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9, east-coast-10]
+      - [hagaru-ring]
+      - [parallel-9, east-coast-1, yangyang]
+  un-held-1950-12-06:
+    design: "9679d748"
+    over: [north-korea-1950]
+    parts:
+      - [west-coast-1, parallel-1, parallel-2, parallel-3, parallel-4, taedong-06, kyomipo-koksan, gimhwa-east]
+      - [parallel-6, hwacheon]
+      - [wonsan-edge, hamhung-west, chinhung-05, hamhung-north, coast-strip-west, coast-strip-pukchong, coast-strip-iwon, songjin-end, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8, east-coast-9]
+      - [hagaru-ring]
+      - [koto-ring]
+      - [parallel-9, east-coast-1, yangyang]
+  un-held-1950-12-08:
+    design: "0877bca7"
+    over: [north-korea-1950]
+    parts:
+      - [parallel-2, parallel-3, parallel-4, haeju-gimhwa, gimhwa-east]
+      - [parallel-6, hwacheon]
+      - [wonsan-edge, hamhung-west, chinhung-05, hamhung-north, hamhung-sea, east-coast-4, east-coast-5, east-coast-6, east-coast-7, east-coast-8]
+      - [koto-ring]
+      - [parallel-9, east-coast-1, yangyang]
+      - [songjin-ring]
+  un-held-1950-12-11:
+    design: "72d0ae8a"
+    over: [north-korea-1950]
+    parts:
+      - [parallel-3, parallel-4, parallel-5, parallel-6, parallel-7, parallel-8, parallel-9, east-coast-1, line-a]
+      - [beachhead-11, east-coast-5, east-coast-6, east-coast-7]
+  un-held-1950-12-23:
+    design: "f3f57ff0"
+    over: [north-korea-1950]
+    parts:
+      - [hungnam-last-23, east-coast-6]
+      - [parallel-9, east-coast-1, yangyang]

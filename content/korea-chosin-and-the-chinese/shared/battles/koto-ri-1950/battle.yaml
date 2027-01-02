@@ -1,0 +1,28 @@
+lnglat: [127.265, 40.352]
+name: "Hagaru-ri to Koto-ri"
+date: "6 – 7 December 1950"
+result: "The Americans and British reach Koto-ri"
+source: https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir
+default_language: en
+images: [column-hagaru-koto-ri-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Americans and British"
+    color: usa
+    commanders: []
+    strength: "About 10,000 troops and more than 1,000 vehicles*"
+    forces:
+      - name: "American marines and soldiers"
+        color: usa
+        commanders: ["Oliver Smith", "Homer Litzenberg", "Raymond Murray"]
+        casualties: "616 in the US 1st Marine Division, or 603: 103 dead, 493 wounded and 7 missing*"
+      - name: "41 Independent Commando of the Royal Marines"
+        color: britain
+        commanders: ["Douglas Drysdale"]
+  - name: "Chinese 26th Army"
+    color: china
+    commanders: ["Song Shilun"]
+    casualties: "Over 1,200 killed in the counterattacks at Hagaru-ri, by the American count*"

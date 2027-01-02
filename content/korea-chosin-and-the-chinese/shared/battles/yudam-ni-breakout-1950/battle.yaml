@@ -1,0 +1,26 @@
+lnglat: [127.145, 40.43]
+name: "Breakout from Yudam-ni"
+date: "1 – 4 December 1950"
+result: "The marines break out to Hagaru-ri"
+source: https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir
+default_language: en
+images: [marines-yudam-ni-road-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Americans and British"
+    color: usa
+    commanders: []
+    forces:
+      - name: "American marines"
+        color: usa
+        commanders: ["Homer Litzenberg", "Raymond Murray", "Raymond Davis", "Robert Taplett"]
+        casualties: "About 1,500 brought into Hagaru-ri, a third of them not from battle*"
+      - name: "41 Independent Commando of the Royal Marines"
+        color: britain
+        commanders: ["Douglas Drysdale"]
+  - name: "Chinese 9th Army Group"
+    color: china
+    commanders: ["Song Shilun"]

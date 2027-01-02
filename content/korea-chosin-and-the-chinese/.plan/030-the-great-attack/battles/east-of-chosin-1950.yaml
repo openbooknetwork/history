@@ -1,0 +1,107 @@
+id: east-of-chosin-1950
+name: "East of the Chosin Reservoir"
+date: "27 November – 1 December 1950"
+sources:
+  - file: ".references/archive.org-download-DTIC-ADA232745-DTIC-ADA232745-djvu.txt.txt"
+    gives: "Mossman: the camps at dark on 27 November, the two ways the Chinese came, the attacks of both nights, the march to the inlet, and the column of 1 December"
+    claims: ["030.95", "030.98", "030.99", "030.100", "030.101", "030.102", "030.104", "030.105", "030.106", "030.107", "030.109", "030.111", "030.112", "030.113", "030.114", "030.115", "030.116"]
+  - file: ".references/archive.org-download-DTIC-ADA471198-DTIC-ADA471198-djvu.txt.txt"
+    gives: "Berquist: how each camp lay, the empty Hill 1221, the fight at the inlet, the tries of the tanks, and the last night"
+    claims: ["030.96", "030.98", "030.100", "030.101", "030.102", "030.105", "030.107", "030.108", "030.109", "030.110", "030.111", "030.115", "030.116"]
+  - file: ".references/archive.org-download-combat-actions-in-korea-Combat-20Actions-20in-20Korea-djvu.txt.txt"
+    gives: "Gugeler: the first night in the northern camp, the strength and the losses of Faith's battalion, and the roadblock of 1 December"
+    claims: ["030.95", "030.97", "030.99", "030.112", "030.113", "030.114", "030.118"]
+  - file: ".references/archive.org-download-DTIC-ADB006731-DTIC-ADB006731-djvu.txt.txt"
+    gives: "Coombs: the hour of the main attack in the north, and the losses of the tanks"
+    claims: ["030.99", "030.102", "030.107"]
+  - file: ".references/archive.org-download-CMHPub19-8-CMHPub19-8-djvu.txt.txt"
+    gives: "Stewart: the losses of the force, and the men brought in over the ice"
+    claims: ["030.106", "030.109", "030.114", "030.117", "030.120"]
+  - file: ".references/news.sina.com.cn-world-2000-06-20-99220.txt"
+    gives: "the Chinese account: the 80th Division and the main force of the 81st on the evening of 30 November, and the end on 1 December"
+    claims: ["030.108", "030.113"]
+ground:
+  field: "The east shore of the Chosin Reservoir and the one road along it, which runs north from Hagaru-ri by Hudong-ni, climbs over the lower slopes of Hill 1221, turns round the Pungnyuri inlet and goes on north. Three American camps lie on that road. The northern one lies across it, ten miles north of Hagaru-ri by the road, with high ground to its east. The second lies four miles south of it, on the south side of the inlet where the road makes its hairpin turn, with slopes rising to the east. The tanks are at Hudong-ni, another four miles south, and Hill 1221 stands just north of them, above the road. The miles are along a winding road and are longer than the straight lines between the places. The reservoir with its inlet is in the ground file, in its outline of today; the small rivers that run into it are not. The reservoir is frozen, and men cross it on foot."
+  facing: "In the northern camp Company A faces north, and Companies C and B bend south to face east. At the inlet the infantry faces east. The Chinese come down the lake road from the north and off the high ground from the east. On 1 December the American column heads south."
+  front: "About eight miles of road from the northern camp to Hudong-ni, with the camp at the inlet half way (Mossman, 030.95); the width of each camp is unknown"
+  water: true
+  basis: sourced
+sides:
+  - name: "United States"
+    family: usa
+    units:   # from north to south along the road; in the northern camp from the left, which faces north, to the right, which faces east
+      - { id: company-a, type: "infantry, Company A of Faith's battalion, west of the road", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.96" }
+      - { id: company-c, type: "infantry, Company C of Faith's battalion, east of the road", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.96" }
+      - { id: company-b, type: "infantry, Company B of Faith's battalion, on the right, bent south", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.96" }
+      - { id: faiths-battalion, type: "infantry, the 1st Battalion, 32nd Infantry: the three companies above as one body, for the second phase", commander: "Don Faith", strength: "1,053 (Gugeler)", formation: "American 31st Regimental Combat Team", claim: "030.118" }
+      - { id: third-battalion, type: "infantry, the 3rd Battalion, 31st Infantry, at the inlet", commander: "William Reilly", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.95" }
+      - { id: forward-battery, type: "artillery, a battery of the 57th Field Artillery Battalion behind the infantry at the inlet", commander: "Raymond Embree", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.96" }
+      - { id: rear-guns, type: "artillery, the headquarters and a battery of the 57th Field Artillery Battalion, with anti-aircraft guns, about a mile south-west of the infantry", commander: "Raymond Embree", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.96" }
+      - { id: tank-company, type: "tanks, the 31st Tank Company, with the rear command post at Hudong-ni", commander: "Henry Hodes, with the tanks on 28 November", strength: unknown, formation: "American 31st Regimental Combat Team", claim: "030.95" }
+  - name: "China"
+    family: china
+    units:   # from north to south
+      - { id: lake-road-force, type: "infantry, the part of the Chinese 80th Division that came down the lake road", strength: unknown, formation: "Chinese 80th Division", claim: "030.98" }
+      - { id: eastern-force, type: "infantry, the part of the Chinese 80th Division that came off the high ground against the northern camp", strength: unknown, formation: "Chinese 80th Division", claim: "030.98" }
+      - { id: inlet-force, type: "infantry, the part of the Chinese 80th Division that struck the camp at the inlet from the east", strength: unknown, formation: "Chinese 80th Division", claim: "030.98" }
+      - { id: inlet-roadblock, type: "infantry, the roadblock at the head of the inlet, between the two camps", strength: unknown, formation: "Chinese 80th Division", claim: "030.105" }
+      - { id: late-regiments, type: "infantry, the main force of the Chinese 81st Division, come up by 30 November", strength: unknown, formation: "Chinese 81st Division", claim: "030.108" }
+      - { id: hill-1221-force, type: "infantry on Hill 1221, a regiment of the Chinese 81st Division by Wikipedia alone", strength: unknown, formation: "Chinese 81st Division", claim: "030.101" }
+      - { id: hudong-ni-force, type: "infantry in Hudong-ni on 1 December, its division not named", strength: unknown, formation: unknown, claim: "030.113" }
+phases:
+  - page: the-night-east-of-the-reservoir
+    title: "The Night East of the Reservoir"
+    opens: "About 22:00 on 27 November, in the dark. The northern camp lies across the road in a horseshoe: company-a west of the road, facing north, then company-c and company-b east of it, bending south to face the high ground. Four miles south, third-battalion is on the south side of the inlet, with two companies facing east on the nearer slopes and forward-battery behind them; rear-guns are about a mile to the south-west, behind a ridge. tank-company is at Hudong-ni. Hill 1221, between the inlet and Hudong-ni, is empty. lake-road-force is on the road north of the northern camp, and eastern-force and inlet-force are in the high ground east of the two camps; how near they stand at this hour is a reconstruction from the attacks that follow."
+    moves:
+      - { unit: lake-road-force, does: "feels its way along the northern camp with patrols from about 22:00, and soon after midnight attacks Company A from the north", basis: sourced, claim: "030.99" }
+      - { unit: eastern-force, does: "attacks from the east soon after midnight, between Companies B and C, and takes and keeps a knob of high ground there", basis: sourced, claim: "030.99" }
+      - { unit: company-a, does: "holds its ground west of the road until dawn", basis: sourced, claim: "030.99" }
+      - { unit: company-c, does: "loses the knob and holds on beside it until dawn", basis: sourced, claim: "030.99" }
+      - { unit: company-b, does: "holds the right of the camp until dawn", basis: sourced, claim: "030.99" }
+      - { unit: inlet-force, does: "comes in from the east about 01:00 and overruns the command post of the infantry battalion and the guns of one battery, then is stopped among the other battery and draws off at dawn", basis: sourced, claim: "030.100" }
+      - { unit: third-battalion, does: "is pushed back towards the guns, and has the lost guns again at dawn", basis: sourced, claim: "030.100" }
+      - { unit: rear-guns, does: "pull back in the morning into the camp of the infantry at the inlet", basis: reconstruction, why: "no claim tells it; Berquist has Embree order it on the morning of 28 November and Mossman has infantry and guns in one tight ring after the night, and 030.108 has one camp there later" }
+      - { unit: hill-1221-force, does: "takes the empty Hill 1221 and cuts the road above Hudong-ni", basis: sourced, claim: "030.101" }
+      - { unit: inlet-roadblock, does: "cuts the road between the two camps", basis: sourced, claim: "030.101" }
+    decides: "Both camps stand at dawn, but the road is cut between them and behind them. The force is in three pieces, and its way out to Hagaru-ri is shut at Hill 1221."
+  - page: the-road-back-to-hagaru-ri
+    title: "The Road Back to Hagaru-ri"
+    opens: "The morning of 28 November. faiths-battalion holds the northern camp, with eastern-force on the knob at its east side and lake-road-force to the north. third-battalion, forward-battery and rear-guns are in one ring on the south side of the inlet, with inlet-force in the high ground to the east. inlet-roadblock is at the head of the inlet, between the camps. hill-1221-force holds Hill 1221 and the road below it. tank-company is at Hudong-ni. late-regiments and hudong-ni-force are not there yet."
+    moves:
+      - { unit: tank-company, does: "drives up the road from Hudong-ni from about 10:00 on 28 November and is stopped at Hill 1221, about a mile above the village", basis: sourced, claim: "030.102" }
+      - { unit: lake-road-force, does: "attacks the northern camp again in the night of 28 to 29 November", basis: sourced, claim: "030.104" }
+      - { unit: inlet-force, does: "attacks the camp at the inlet again in the same night", basis: sourced, claim: "030.104" }
+      - { unit: faiths-battalion, does: "marches south before dawn on 29 November with its wounded in the trucks", basis: sourced, claim: "030.105" }
+      - { unit: inlet-roadblock, does: "stops the battalion at the head of the inlet at daylight, and is broken by two companies that go round it through the hills", basis: sourced, claim: "030.105" }
+      - { unit: faiths-battalion, does: "crosses the ice of the inlet in a line led by Faith, after MacLean is hit there and taken, and kills about sixty Chinese", basis: sourced, claim: "030.106" }
+      - { unit: tank-company, does: "tries again on 29 November, falls back after about four hours, and is called back to Hagaru-ri on the afternoon of 30 November", basis: sourced, claim: "030.107" }
+      - { unit: late-regiments, does: "join the 80th Division in the attack on the camp at the inlet in the night of 30 November, which overruns part of its edge about 03:00", basis: sourced, claim: "030.108" }
+      - { unit: faiths-battalion, does: "leads the column south at 13:00 on 1 December, with some 600 wounded in the trucks", basis: sourced, claim: "030.109" }
+      - { unit: third-battalion, does: "follows at the rear of the column", basis: sourced, claim: "030.109" }
+      - { unit: forward-battery, does: "destroys its howitzers before the column leaves", basis: sourced, claim: "030.109" }
+      - { unit: rear-guns, does: "destroy their howitzers before the column leaves", basis: sourced, claim: "030.109" }
+      - { unit: hill-1221-force, does: "stops the column at the hairpin turn under Hill 1221, after a destroyed bridge has held it for some two hours", basis: sourced, claim: "030.111" }
+      - { unit: faiths-battalion, does: "breaks the roadblock before dark, in attacks led by Faith and Jones, and Faith is mortally wounded", basis: sourced, claim: "030.112" }
+      - { unit: hudong-ni-force, does: "stops the trucks with its fire at Hudong-ni about 21:00, and the column is wrecked there", basis: sourced, claim: "030.113" }
+      - { unit: faiths-battalion, does: "scatters, and most of those who get away go over the frozen reservoir to Hagaru-ri", basis: sourced, claim: "030.114" }
+    decides: "The force east of the reservoir is destroyed on the road, short of Hagaru-ri. Its survivors come in over the ice."
+card:
+  site: "the road along the east side of the Chosin Reservoir, at the Pungnyuri inlet"
+  sides:
+    - name: "United States"
+      family: usa
+      commanders: ["Allan MacLean", "Don Faith"]
+      strength: "Mossman and Stewart: about 2,500 men; Berquist: 3,300"
+      strength_claims: ["030.115"]
+      casualties: "Stewart: 1,000 of 2,500 killed, wounded, captured or left to die of wounds; Mossman: a few more than 1,000 of about 2,500 came back, 385 of them fit to fight"
+      casualties_claims: ["030.117", "030.116"]
+      casualties_cover: ["American 31st Regimental Combat Team"]
+    - name: "China"
+      family: china
+      commanders: ["Song Shilun"]
+      strength: "Berquist: the 80th Division and a regiment of another; the Chinese account: also the main force of the 81st by 30 November"
+      strength_claims: ["030.98", "030.108"]
+      casualties_missing:
+        Chinese 80th Division: "No file read gives its losses with a source. Stewart says that it was virtually destroyed and gives no count (030.120)."
+        Chinese 81st Division: "No file read gives its losses in this fight."
+  outcome: "Chinese victory; the American force east of the reservoir is destroyed"

@@ -1,0 +1,21 @@
+lnglat: [127.172, 40.411]
+name: "Battle of Fox Hill"
+date: "28 November – 2 December 1950"
+result: "The marines hold the hill until they are relieved"
+source: "https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
+default_language: en
+images: [william-barber-marine]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["William Barber", "Raymond Davis"]
+    strength: "240 officers and men in the company on the hill*"
+    casualties: "118 in the company: 26 killed, 3 missing and 89 wounded*"
+  - name: "China"
+    color: china
+    commanders: ["Dai Kelin"]
+    strength: "About a company in the first attack, about three companies in the third night*"
+    casualties: "About 450 dead in the first night, by an estimate of the marines; up to 500 by their guesses*"

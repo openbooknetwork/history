@@ -1,0 +1,32 @@
+lnglat: [125.6, 39.7]
+name: "Battle of Pakchon"
+date: "5–6 November 1950"
+result: "The brigade gets away to the south, and the Chinese withdraw in the night"
+source: https://www.awm.gov.au/visit/exhibitions/korea/operations/pakchon
+default_language: en
+images: [australians-pakchon-1950]
+families:
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "British Commonwealth brigade and American guns"
+    color: britain
+    commanders: ["Basil Coad"]
+    forces:
+      - name: "Britain"
+        color: britain
+        commanders: []
+      - name: "Australia"
+        color: britain
+        commanders: ["Floyd Walsh"]
+        casualties: "12 killed and 64 wounded, or 12 killed and 70 wounded*"
+      - name: "United States"
+        color: usa
+        commanders: []
+        casualties: "2 killed and 18 wounded in Battery C, and 17 wounded in the rest of the battalion*"
+  - name: "China"
+    color: china
+    commanders: []
+    strength: "About a division passes round the town, by air reports*"
+    casualties: "By a British estimate, 300 by ground fighting and 600 to 1,000 from the air*"

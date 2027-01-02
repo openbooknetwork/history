@@ -1,0 +1,20 @@
+lnglat: [126.31, 39.76]
+name: "Battle of Tokchon"
+date: "25 – 26 November 1950"
+result: "Chinese victory; the right wing of the Eighth Army is broken"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Ch%27ongch%27on_River
+default_language: en
+images: [south-korean-soldiers-november-1950]
+families:
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "South Korea"
+    color: south-korea
+    commanders: ["Yu Jae-hung"]
+    strength: "II Corps, with two divisions in the line and one in reserve*"
+    casualties: "Most of the 7th and 8th Divisions, by a Chinese claim*"
+  - name: "China"
+    color: china
+    commanders: ["Li Tianyou"]
+    strength: "Forces of the 38th and 42nd Armies*"

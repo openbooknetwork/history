@@ -1,0 +1,9 @@
+In the east, the US marines at [Yudam-ni](@yudam-ni-road-west-yudam-ni) move off soon after 8.00 on 27 November. The road west leaves the valley between two ridges, and whoever holds the heights can fire on it. So two companies of the 7th Marines go ahead along the ridges, one on each side. Between them the 2nd Battalion, 5th Marines, under Lieutenant Colonel [Harold Roise](@yudam-ni-road-west-roise), takes the road.
+
+On the heights it is easy at first. Company G is on Hill 1426, on [Southwest Ridge](@yudam-ni-road-west-southwest-ridge), at 8.45. Company H has [Hill 1403](@yudam-ni-road-west-hill-1403), at the end of Northwest Ridge, by the middle of the morning. Neither meets any resistance on the way. Then Company G tries to go on, and comes under fire from a peak about 450 m farther along.
+
+Roise's men are fired on too, from a long spur of Northwest Ridge beside the road. One company climbs round over the slopes of Hill 1403 to reach its flank. At 11.15 aircraft hit the spur with rockets and bombs. Most of the Chinese there leave to the west, and the company takes the spur in the afternoon.
+
+Just beyond it the road forks below [Sakkat Mountain](@yudam-ni-road-west-sakkat). The Chinese have dug trenches in tiers across the eastern slope, and their fire meets the marines head-on. At 14.30 Roise breaks off the attack. It has gained about 1.4 km, or 1.6 km by other accounts, and the pass he was sent to take is about 16 km from Yudam-ni.
+
+At dusk the marines dig in. Ten companies, all short of men, are spread over the ridges round the village, with wide gaps between them. Companies E and F of Roise's battalion are on Northwest Ridge, and his Company D is across the road on Southwest Ridge. Two more battalions of the 5th Marines are in the valley. Two companies of the 7th Marines stand alone on the road back to Hagaru-ri, the only way out.

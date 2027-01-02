@@ -1,0 +1,107 @@
+# battles.yaml of section 050: the battle agents and the fact checker read it.
+- id: yudam-ni-breakout-1950
+  page: breakout-from-yudam-ni
+  phases: false
+  name: "Breakout from Yudam-ni"
+  date: "1 – 4 December 1950"
+  site: "The road from Yudam-ni over Toktong Pass to Hagaru-ri"
+  sides:
+    - name: "Americans and British"
+      family: usa
+      commanders: []
+      forces:
+        - name: "American marines"
+          family: usa
+          commanders: ["Homer Litzenberg", "Raymond Murray", "Raymond Davis", "Robert Taplett"]
+          casualties: "About 1,500 brought into Hagaru-ri, a third of them not from battle (Montross and Canzona)"
+          casualties_claims: ["050.10"]
+          casualties_missing:
+            5th Marines: "No figures by regiment are available for the breakout. The 1,500 are those brought in from both regiments, and leave out the dead and missing. The count of 1,140 battle casualties is for the whole 1st Marine Division from 30 November, with the troops at Hagaru-ri."
+            7th Marines: "The same holds as for the 5th Marines. The loss of 118 in Company F is for the days on Fox Hill from 28 November."
+            11th Marines: "The artillery that came with the two regiments. No file read gives its losses on the road."
+        - name: "41 Independent Commando of the Royal Marines"
+          family: britain
+          commanders: ["Douglas Drysdale"]
+          casualties_missing:
+            41 Independent Commando: "No file read gives its losses on the road on 3 and 4 December."
+    - name: "Chinese 9th Army Group"
+      family: china
+      commanders: ["Song Shilun"]
+      casualties_missing:
+        Chinese 79th Division: "No file read gives the loss of a Chinese division in this fight. The marines counted 342 dead on Hill 1520 and estimated 200 on the eastern flank, and name no division for them."
+        Chinese 59th Division: "No file read gives its loss. A Chinese account names it in the fight and gives no count."
+  outcome: "The marines break out to Hagaru-ri"
+- id: koto-ri-1950
+  page: hagaru-ri-to-koto-ri
+  phases: false
+  name: "Hagaru-ri to Koto-ri"
+  date: "6 – 7 December 1950"
+  site: "The road from Hagaru-ri to Koto-ri"
+  sides:
+    - name: "Americans and British"
+      family: usa
+      commanders: []
+      strength: "About 10,000 troops and more than 1,000 vehicles (Montross and Canzona)"
+      strength_claims: ["050.30"]
+      forces:
+        - name: "American marines and soldiers"
+          family: usa
+          commanders: ["Oliver Smith", "Homer Litzenberg", "Raymond Murray"]
+          casualties: "616 in the US 1st Marine Division (Montross and Canzona), or 603: 103 dead, 493 wounded and 7 missing (Mossman)"
+          casualties_claims: ["050.35"]
+          casualties_cover: [US 1st Marine Division]
+          casualties_missing:
+            provisional battalion of US Army soldiers: "No file read gives its losses on these two days."
+        - name: "41 Independent Commando of the Royal Marines"
+          family: britain
+          commanders: ["Douglas Drysdale"]
+          casualties_missing:
+            41 Independent Commando: "No file read gives its losses on these two days."
+    - name: "Chinese 26th Army"
+      family: china
+      commanders: ["Song Shilun"]
+      casualties: "Over 1,200 killed in the counterattacks at Hagaru-ri, by the American count (Mossman)"
+      casualties_claims: ["050.33"]
+      casualties_missing:
+        Chinese 76th Division: "The American count is for one night at Hagaru-ri and names no division. No file read gives the division's loss on the road."
+        Chinese 77th Division: "The same holds as for the 76th Division."
+  outcome: "The Americans and British reach Koto-ri"
+- id: funchilin-pass-1950
+  page: funchilin-pass
+  phases: false
+  name: "Funchilin Pass"
+  date: "8 – 11 December 1950"
+  site: "Funchilin Pass and Hill 1081"
+  sides:
+    - name: "Americans and British"
+      family: usa
+      commanders: []
+      strength: "About 14,000 gathered at Koto-ri (Montross and Canzona)"
+      strength_claims: ["050.61"]
+      forces:
+        - name: "American marines and soldiers"
+          family: usa
+          commanders: ["Oliver Smith", "Homer Litzenberg", "Donald Schmuck", "Armistead Mead"]
+          casualties: "347 in the US 1st Marine Division: 75 dead, 16 missing and 256 wounded (Montross and Canzona)"
+          casualties_claims: ["050.60"]
+          casualties_cover: [US 1st Marine Division]
+          casualties_missing:
+            provisional battalion of US Army soldiers: "One killed and four wounded near Hill 1457 are for 8 December alone."
+            US 3rd Division: "Task Force Dog stood at Chinhung-ni, and a company of the 65th Infantry was attacked three times at Sudong. No file read gives their losses there. X Corps counted 403 for the whole division from 27 November to 10 December."
+            2nd Battalion of the US 31st Infantry: "It held Koto-ri with the 1st Marines and marched down with them at the rear. No file read gives its losses from 8 to 11 December."
+        - name: "41 Independent Commando of the Royal Marines"
+          family: britain
+          commanders: ["Douglas Drysdale"]
+          casualties_missing:
+            41 Independent Commando: "No file read gives its losses on these days."
+    - name: "Chinese 9th Army Group"
+      family: china
+      commanders: ["Song Shilun"]
+      casualties: "530 dead counted on Hill 1081, by the American count (Montross and Canzona)"
+      casualties_claims: ["050.49"]
+      casualties_missing:
+        Chinese 60th Division: "The American count is for one hill. Every other figure for the division rests on Wikipedia alone and is ruled out."
+        Chinese 89th Division: "Parts of it harassed the road, and no file read gives their loss."
+        Chinese 76th Division: "No file read gives its loss from 8 to 11 December."
+        Chinese 77th Division: "No file read gives its loss from 8 to 11 December."
+  outcome: "The Americans and British cross the pass and reach the plain"

@@ -1,0 +1,27 @@
+lnglat: [126.06, 39.912]
+name: "Battle of the Chongchon"
+date: "25 – 28 November 1950"
+result: "Chinese victory; the Eighth Army falls back down the Chongchon"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Ch%27ongch%27on_River
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United Nations command"
+    color: usa
+    commanders: ["Walton Walker"]
+    strength: "130,000 on the whole western front*"
+    forces:
+      - name: "United States"
+        color: usa
+        commanders: ["John Coulter", "Laurence Keiser", "William Kean"]
+        casualties: "4,940 of the 2nd Division from 15 to 30 November, about 4,500 of them since the 25th; or almost 4,500 from 15 to 30 November; both with the road south of Kunu-ri*"
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+  - name: "China"
+    color: china
+    commanders: ["Li Tianyou"]
+    strength: "230,000 on the whole western front*"

@@ -1,0 +1,62 @@
+task: audit-story-f7209041
+round: 3
+status: COMPLETED
+fixed: {}
+sent_back: {}
+earlier_rounds:
+- round: 1
+  fixed:
+    zones: 1
+    texts 050: 2
+  sent_back: {}
+  outcome: The plan faults of the 117th Division, the date of samso-ri and the water of the reservoir are put right.
+- round: 2
+  fixed:
+    battle 030 chongchon-1950: 1
+    texts 020: 1
+  sent_back: {}
+  changed_files:
+  - .plans/chongchon-1950.mjs
+  - pages/030-the-great-attack/030-chongchon-the-first-night/page.yaml
+  - pages/030-the-great-attack/040-chongchon-pressed-from-two-sides/page.yaml
+  - pages/030-the-great-attack/050-chongchon-back-down-the-valley/page.yaml
+  - pages/020-first-blow-and-pause/010-unsan-surrounded/page.yaml
+  - pages/020-first-blow-and-pause/010-unsan-surrounded/text/en.md
+  outcome: Both fixes stand.
+changed_files: []
+plan_faults:
+- file: .plan/040-roads-cut-behind and .plan/050-down-to-the-sea, pages.yaml and text.yaml
+  wrong: fox-hill tells Davis's march and the relief of 2 December, and breakout-from-yudam-ni goes back to 1 December and
+    tells them again.
+  source: 'agents/text.md, ''No page goes back''; claims 040.10, 050.5 and 050.6. The reader of read-story reported it first:
+    met a second time.'
+  proposed: fox-hill ends with the third night, and the relief is told on breakout-from-yudam-ni.
+unresolved:
+- 'The first crossing of the Yalu, 19 October or 13 to 14 October: across-the-yalu-by-night.'
+- 'The end and the dead of the march under the Tiger: the-march-under-the-tiger.'
+- 'The end of the 8th Cavalry''s battle and its losses: unsan-the-end-of-the-battalion.'
+- 'The entry and the strength of the 9th Army Group, and why the Chinese stopped in November: the-hidden-army.'
+- 'The summit of Hill 1282: yudam-ni-night-on-the-ridges.'
+- 'The size of the force east of the reservoir and how many came back: east-of-the-reservoir, the-road-back-to-hagaru-ri.'
+- 'The day of the Middlesex attack and the hour of Keiser''s order: kunu-ri-the-ridges.'
+- 'The losses of the US 2nd Division: kunu-ri-the-pass.'
+- 'The refugees of Chinnampo: pyongyang-given-up. Those of Hungnam, and the most on one ship: the-last-ships.'
+- 'The Chinese losses at the reservoir and in the whole campaign, and the vehicles from Hungnam: the-line-at-hungnam.'
+- 'Whether the Chinese 26th Army was at the reservoir by 24 November: to-end-the-war.'
+build: 'Built without --strict, as the dispatch says. The check prints ok. 62 images wait, and the build gives no other
+  warning: no page is over the budget of 250 KB.'
+process:
+- 'A card of a battle with phase pages is changed in the plan, and its note stands in the text of its lead page. No producer
+  was asked to follow: the card gained the 117th Division and the note did not. When a ruling changes a card''s figure,
+  the note should be named in it.'
+- The cut of the rivers in chongchon-1950.mjs was checked by the page's weight and not by a phone capture, and the battle
+  audit passed it. Drawn water is cut by what a screen shows, never by the bbox.
+unclear:
+- 'audit_story.md lists the cards among what is read and not whose they are: a card alone belongs to the texts, and the
+  card of a battle with phase pages to the plan (story/texts.py, story/battles.py).'
+read_again:
+- 'the-hidden-army, the photographic planes: true to Mossman, page 55, ''committed mainly in support of the attacks on the
+  Yalu bridges'', as of 8 November.'
+- 'to-end-the-war, the 9th Army Group: the wording holds for both accounts. Mossman has the 26th Army assembled north and
+  north-east of the reservoir; the Chinese account of 20 June 2000, line 32, has its main force still on the march on 27
+  November.'

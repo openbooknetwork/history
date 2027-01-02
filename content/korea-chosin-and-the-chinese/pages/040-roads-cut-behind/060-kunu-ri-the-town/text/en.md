@@ -1,0 +1,9 @@
+In the west, on the morning of 29 November 1950, Major General [Laurence Keiser](@keiser-1129) sends men to open the road behind his US 2nd Division. Chinese troops hold it at a [pass](@sunchon-road-pass-1129) about 6 km south of his command post. The military police and then the division's scouts fail to clear it. A rifle company of no more than 75 men follows with tanks, and it fails too.
+
+The front lies to the north. At noon two battalions of the US 23rd Infantry under Colonel [Paul Freeman](@freeman-1129) block the valley road above [Kunu-ri](@kunu-ri-1129). The US 38th Infantry and a South Korean regiment stand to the north-east. The Turkish brigade under Brigadier General [Tahsin Yazıcı](@yazici-1129) is at [Kaechon](@kaechon-1129), 8 km east of the town.
+
+Early in the afternoon the Chinese 40th and 38th Armies close in on this arc. Chinese troops bring the road between the Turks and Kunu-ri under fire. The Turkish brigade withdraws and breaks up, so the east side of the town is open.
+
+Late in the day General Walton Walker, back from Tokyo, orders his whole Eighth Army south to a line about 30 km below Kunu-ri, through Sukchon, Sunchon and Songchon. The commander of the neighbouring American I Corps has offered Keiser the road west to Anju. But in the evening a report says that the Chinese have cut it too. The report is wrong, and Keiser does not have it checked.
+
+The Americans now give up Kunu-ri. At about midnight a Chinese battalion reaches the edge of the town. A rear guard throws back four attacks and then leaves. The 23rd and the 38th Infantry take position on a low ridge to the south. In the same night Keiser's own corps orders him to take the road to Sunchon, since three divisions already have to use the one from Anju. So the 2nd Division must go out by the road that the Chinese hold.

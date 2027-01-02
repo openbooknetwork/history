@@ -1,0 +1,321 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+# west, south, east, north: from Beijing to Tokyo, which two pages mark, and from Busan and Geoje to Chongjin
+extent: [115.5, 32.8, 140.8, 43.2]
+land: ["China", "North Korea", "South Korea"]
+countries: ["China", "Japan", "North Korea", "Russia", "South Korea"]
+max_zoom: 16
+families:
+  - id: un-held
+    state: "The ground north of the 38th parallel that the United Nations command holds, with its American, South Korean, British Commonwealth and Turkish troops: one zone for each stage of the front."
+    priority: 0
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    pattern: hatch
+    aliases: ["un", "united-nations", "un-command"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: north-korea
+    state: "North Korea: the land north of the 38th parallel that its own army and, from October 1950, the Chinese armies in Korea hold together. Also the North Korean army on routes and battle cards."
+    priority: 1
+    color: "#7b3fa0"
+    color_dark: "#bd8fe0"
+    aliases: ["north-korean", "northern", "dprk", "nkpa"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: south-korea
+    state: "South Korea in its own land south of the 38th parallel. Also the South Korean army on routes and battle cards, in the north too."
+    priority: 2
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["south-korean", "southern", "rok"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: china
+    state: "China in its own land behind the Yalu. Also the Chinese People's Volunteers on routes and battle cards: the ground they hold in Korea is drawn with that of North Korea."
+    priority: 3
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    pattern: dots
+    aliases: ["chinese", "volunteers", "cpv", "pva"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: usa
+    state: "The United States: the divisions of the Eighth Army and X Corps, the marines, the aircraft and the ships. For routes, units and battle cards: the ground its troops hold is drawn as that of the United Nations command."
+    priority: 4
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["american", "americans", "united-states"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: britain
+    state: "The British Commonwealth troops: the brigade at Pakchon with its Australians, the Middlesex Battalion on the road from Kunu-ri, and the Royal Marines. For routes, units and battle cards alone."
+    priority: 4
+    color: "#4f6d1f"
+    color_dark: "#a9cf5f"
+    aliases: ["british", "commonwealth", "australia"]
+    sections: ["020", "040", "050"]
+  - id: turkey
+    state: "The Turkish brigade. For routes, units and battle cards alone."
+    priority: 4
+    color: "#d2691e"
+    color_dark: "#ffa149"
+    aliases: ["turkish", "turks"]
+    sections: ["030", "040"]
+  - id: civilians
+    state: "Civilians and prisoners on the move: the march under the Tiger and the refugees of December. For routes and markers alone."
+    priority: 4
+    color: "#a87900"
+    color_dark: "#e6b84d"
+    aliases: ["refugees", "prisoners"]
+    sections: ["010", "020", "050"]
+zones:
+  - id: china-1950
+    family: china
+    land: "China in the box: all its land north and west of the Yalu, with Beijing, Antung, Changdian, Jian and Linjiang."
+    years: "1950"
+    stands: [{ from: "1950-10-08" }]
+    basis: "The edge towards Korea is the border on the Yalu, which the claims give as the northern border of North Korea, with Antung and Jian as the crossing places on the Chinese side. Mao's order is signed in Peking, the older name of Beijing. The rest of the border is that of today, which is inferred: no claim gives a change."
+    claims: ["010.1", "010.5", "010.13", "010.14", "010.30", "020.88"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: north-korea-1950
+    family: north-korea
+    land: "All Korea north of the 38th parallel up to the Yalu. What the United Nations command holds on the day of a page, the zone of un-held of that day, lies over it, and that land is not this zone's."
+    years: "1950"
+    stands: [{ from: "1950-10-08" }]
+    basis: "The south edge is the 38th parallel and the north edge the Yalu. On each day the front is the edge of the un-held stage of that day, which says how it is drawn. North Korean and Chinese troops hold this ground together, so it is one zone. That all of it outside the un-held stages is theirs is inferred: no claim lists the land behind the front, and the mountains between the Eighth Army and X Corps, where pilots saw no enemy, had no troops of either side that a claim names."
+    claims: ["010.6", "010.8", "010.14", "010.20", "010.30", "020.109", "020.111", "050.102"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+  - id: south-korea-1950
+    family: south-korea
+    land: "All Korea south of the 38th parallel, with Kaesong, Seoul, Samcheok, Busan, Geoje, Jeju and the other islands."
+    years: "1950"
+    stands: [{ from: "1950-10-08" }]
+    basis: "The north edge is the 38th parallel. Two American regiments held the area of Kaesong by the evening of 8 October, some men within small arms range of the parallel, and South Korean patrols had crossed it on the east coast on 30 September. At the other end of the story the Chinese account has the United Nations command pushed back to the south of the parallel, and the next attack came on 31 December. By 23 December the Eighth Army stood on the lower banks of the Han and the Imjin and, farther east, at the parallel. No claim says who held what lay between those rivers and the parallel then, or Kaesong, so that ground stays with the south by inference. That the whole of the south was the south's from 8 October to 24 December is inferred: no claim gives a place there as northern."
+    claims: ["010.6", "010.8", "050.74", "050.99", "050.102", "050.106", "050.112", "050.113"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050"]
+
+  # The ground the United Nations command holds north of the 38th parallel, whole and right on the days of each stage.
+  - id: un-held-1950-10-08
+    family: un-held
+    land: "A strip of the east coast north of the 38th parallel, with Yangyang, up to a point short of Wonsan; and, apart from it, a piece in the centre from the parallel north of Chuncheon up to Hwacheon, with the town. Wonsan and Pyongyang are not in it, nor the mountains between the two pieces."
+    years: "8 October 1950"
+    stands: [{ from: "1950-10-08", to: "1950-10-08" }]
+    basis: "Two South Korean divisions had their command posts at Yangyang on 2 October and stood at the south edge of Wonsan on 9 October, so on the 8th they were on the coast between the two. How far they had come that day, and the width of the strip, are inferred. In the centre another division crossed the parallel from near Chuncheon on 6 October and entered Hwacheon late on the afternoon of the 8th, so the stage shows the front of that evening there; the width of that piece is inferred. A further division crossed on the 7th, but no claim says where or how far it had come, so its ground is not drawn. In the west the American division had only patrols over the parallel, and its attack began on 9 October, so nothing is drawn there."
+    claims: ["010.6", "010.7", "010.8", "010.9", "010.10", "010.80"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-held-1950-10-19
+    family: un-held
+    land: "The south of North Korea from the 38th parallel to a line from the west coast by the north edge of Pyongyang to the east coast north of Hamhung, with Pyongyang, Chinnampo, Yangyang, Wonsan, Hungnam and Hamhung. Kunu-ri, Huichon, Onjong and Unsan are not in it."
+    years: "19 to 22 October 1950"
+    stands: [{ from: "1950-10-19", to: "1950-10-22" }]
+    basis: "Pyongyang was entered on 19 October, and Wonsan was secured on the 11th. The line between the two cities is inferred, and so is Chinnampo, down the river from Pyongyang. The South Koreans took Hamhung and its port, Hungnam, on 17 October. The front moved north on each of these days, and the stage shows it as the Chinese cross. It ends before the night of 23 October, when South Koreans entered Huichon."
+    claims: ["010.7", "010.10", "010.23", "010.76", "020.43"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-held-1950-10-25
+    family: un-held
+    land: "As the stage of 19 October, with the country north to the Chongchon and beyond it: Anju, Pakchon, Sunchon, Kunu-ri, Yongbyon, Yongsan-dong, Ipsok, Unsan to the hills just north of the town, Tokchon, Yongwon, Huichon, Onjong, and a narrow strip along the road from Onjong north to Kojang; in the east Hungnam, Hamhung, Majon-dong and Sudong. The hills north of Unsan, the road eight miles west of Onjong, Pukchin, Chosan, Funchilin Pass and the reservoir are not in it."
+    years: "25 October 1950"
+    stands: [{ from: "1950-10-25", to: "1950-10-25" }]
+    basis: "By places, with no line. South Koreans entered Huichon in the night of 23 October, passed through Onjong in the night of the 24th and stopped late on the 25th at Kojang. Another division passed through Unsan that day and was stopped by Chinese in the hills just north of it. West of Onjong a battalion was destroyed eight miles out. Onjong was lost only in the night that followed, at 3.30 to 6.00 in the American history, so it is in the stage. Three Chinese armies lay on the edge of the mountains from north-west of Huichon to above Unsan, which gives the line between the places. In the east the South Koreans met the Chinese on the road south of the reservoir; the Marine history has them north of Sudong when they met the Chinese and were pushed back, and they attacked near the village on 28 October, so Sudong is in the stage by inference: no claim gives the day it was lost. Wikipedia has the meeting at Funchilin Pass. Hamhung and Hungnam were taken on 17 October. A South Korean division reached Tokchon at midnight on 23 October and turned north from it. The country behind the front, with Anju, Pakchon, Sunchon, Kunu-ri, Yongbyon and Yongwon, is inferred."
+    claims: ["010.7", "010.10", "010.20", "010.23", "010.24", "010.27", "010.43", "010.46", "010.76", "010.79", "020.43", "020.44", "020.117"]
+    reconstruction: true
+    sections: ["010"]
+    pages: { "010": ["south-koreans-at-unsan"] }
+  - id: un-held-1950-10-26
+    family: un-held
+    land: "As the stage of 25 October, without Onjong; and, cut off from the rest behind the Chinese, a pocket on the road from Kojang to Chosan on the Yalu, with both places. Unsan, Yongsan-dong, Ipsok, Yongbyon, Huichon, Tokchon, Hungnam, Hamhung, Majon-dong and Sudong are still in it. Songjin is not."
+    years: "26 and 27 October 1950"
+    stands: [{ from: "1950-10-26", to: "1950-10-27" }]
+    basis: "Onjong was lost in the early morning of 26 October, which cut off the South Korean regiment at Kojang. On the same day its leading platoon reached the Yalu at Chosan. The American history has only the platoon go there, and the Korean encyclopedia a battalion, so the pocket is drawn as a thin road between the two places, and its width is inferred. The regiment started south on 29 October, after this stage. Unsan was nearly surrounded, and its road to the south cut for a day and opened again on the 27th: it is drawn as held. Two regiments went west from Huichon and looked down on Onjong on 28 October, so Huichon is held; how close to Onjong the edge lay is inferred. In the east the South Koreans attacked near Sudong on 28 October, so the village is kept by inference: no claim gives the day it was lost. The stage ends before 28 October, when they took Songjin."
+    claims: ["010.23", "010.27", "010.28", "010.30", "010.31", "010.33", "010.34", "010.37", "010.47", "010.50", "010.76", "010.77", "010.79", "020.43", "020.117"]
+    reconstruction: true
+    sections: ["010"]
+    pages: { "010": ["onjong-and-chosan"] }
+  - id: un-held-1950-10-31
+    family: un-held
+    land: "North Korea from the 38th parallel to the Chongchon, with Pyongyang, Chinnampo, Sunchon and Kunu-ri; north of the river Anju, Pakchon, Chongju, Taechon, Kusong, Yongbyon, Yongsan-dong, Ipsok, and a bulge to Unsan with the town, the river approaches just north of it and the near bank of the Samtan east of it; in the east Wonsan, Hungnam, Hamhung, Majon-dong and the road north of it to the valley junction about four miles south of Sudong, and the coast to Iwon and Songjin. Onjong, Kojang, Chosan, Huichon, Tokchon, Yongwon, Chonggo-dong, Sudong and the hills north, west and south-west of Unsan are not in it."
+    years: "31 October 1950"
+    stands: [{ from: "1950-10-31", to: "1950-10-31" }]
+    basis: "By places, with no line. Unsan stuck out as a northern bulge, with a gap of fifteen air miles to the Americans on its west, and the 8th Cavalry and a South Korean regiment held the town and the ground east of the Samtan until the night of 1 November. The command post of the American division was at Yongsan-dong, and Ipsok and Yongbyon were with the South Koreans. In the west the Commonwealth brigade took Chongju on 30 October, and an American regiment went through it that evening and on to the west. Another came from Taechon and captured Kusong just after noon on the 31st, so the stage shows the front of that afternoon. How far west of Chongju the first had come on this day is inferred: it reached Chonggo-dong only on 1 November. Taechon was left only on 3 November. The regiment from Kojang was broken by the morning of 30 October. Huichon is left out by inference, since the two regiments sent from it were beaten and the South Korean corps next to Unsan was broken through on the 31st: no source read names the day it was lost. Tokchon is left out by inference, and Yongwon with it: a South Korean division was ordered to take Tokchon from 8.00 on 1 November and met Chinese already in the area, and no source read names the day they came. The South Koreans had fought near Sudong to 30 October, and with the quiet days of 31 October and 1 November the Marine history tells that they went back from near it to a valley junction about four miles south. It names no day, so that Sudong was already left is inferred. American troops landed at Iwon on 29 October, and the South Koreans had taken Songjin on the 28th; the coast between Hamhung, Iwon and Songjin is inferred. Hamhung and Hungnam were taken on 17 October."
+    claims: ["010.34", "010.38", "010.42", "010.54", "010.57", "010.76", "010.77", "010.78", "010.79", "020.1", "020.2", "020.3", "020.5", "020.42", "020.44", "020.60", "020.104", "020.112", "020.113", "020.114", "020.117", "020.118", "050.71"]
+    reconstruction: true
+    sections: ["010"]
+  - id: un-held-1950-11-01
+    family: un-held
+    land: "North Korea from the 38th parallel to the Chongchon, with Pyongyang, Chinnampo, Sunchon, and Kunu-ri with the ground north-east of it to the vicinity of Won-ni; north of the river Anju, Pakchon, Chongju and the coastal road west to the outskirts of Chonggo-dong, Taechon, Kusong and the road about ten miles north of it, Yongbyon, Yongsan-dong, Ipsok, and a bulge to Unsan with the town, the river approaches just north of it and the near bank of the Samtan east of it; in the east Wonsan, Hungnam, Hamhung, Majon-dong and the road north of it to the valley junction about four miles south of Sudong, and the coast to Iwon and Songjin. Onjong, Kojang, Chosan, Huichon, Tokchon, Yongwon, Sinuiju, Sudong and the hills north, west and south-west of Unsan are not in it."
+    years: "1 November 1950"
+    stands: [{ from: "1950-11-01", to: "1950-11-01" }]
+    basis: "The day, before the night attack at Unsan. By places, with no line. Unsan stuck out as a northern bulge, with a gap of fifteen air miles to the Americans on its west, and the 8th Cavalry and a South Korean regiment held the town and the ground east of the Samtan until the night of 1 November. The Chinese blocked the main road six air miles south of the town by noon, a block too small to draw at this scale. The command post of the American division was at Yongsan-dong, and Ipsok and Yongbyon were with the South Koreans. In the west an American battalion reached the outskirts of Chonggo-dong by noon and was ordered to halt, and the foremost troops of another regiment were about ten miles north of Kusong at midday. Both were ordered back towards the Chongchon only an hour before midnight, so the ground is theirs for the day; the edge between the two roads is inferred. Taechon was left only on 3 November. South of the Chongchon the Chinese had pushed a South Korean division back to the vicinity of Won-ni, about four miles north-east of Kunu-ri; one of its regiments came there only at 23.00. Huichon is left out by inference, since the two regiments sent from it were beaten and the South Korean corps next to Unsan was broken through on the 31st: no source read names the day it was lost. Tokchon is left out by inference, and Yongwon with it: a South Korean division was ordered to take Tokchon from 8.00 on 1 November and met Chinese already in the area, and no source read names the day they came. The South Koreans had fought near Sudong to 30 October, and with the quiet days of 31 October and 1 November the Marine history tells that they went back from near it to a valley junction about four miles south. It names no day, so that Sudong was already left is inferred. American troops landed at Iwon on 29 October, and the South Koreans had taken Songjin on the 28th; the coast between Hamhung, Iwon and Songjin is inferred. Hamhung and Hungnam were taken on 17 October."
+    claims: ["010.34", "010.38", "010.42", "010.54", "010.57", "010.76", "010.77", "010.78", "010.79", "020.1", "020.2", "020.3", "020.5", "020.42", "020.44", "020.60", "020.104", "020.112", "020.113", "020.114", "020.115", "020.117", "020.118", "050.71"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-held-1950-11-02
+    family: un-held
+    land: "As the stage of 1 November, with Kunu-ri, but without Unsan and the bulge round it, Kusong with the road north of it, and the coastal road west of Chongju; the front runs south of the Turtle Head Bend, with Yongsan-dong, Ipsok, Yongbyon, Taechon and Pakchon still held, and the road from Pakchon to Chongju with the town. Cut off from the rest, a small ring just north of the Nammyon at the Camel's Head Bend, south-west of Unsan. In the east Majon-dong and the road to just south of Sudong. Tokchon, Yongwon, Huichon, Kusong, Chonggo-dong and Sudong are not in it."
+    years: "2 November 1950"
+    stands: [{ from: "1950-11-02", to: "1950-11-02" }]
+    basis: "Both battalions at Unsan were forced back before midnight on 1 November, and at 2.30 on 2 November the last road from the town was cut. The 3rd Battalion stayed in a ring 200 yards wide near its bridge over the Nammyon; it is drawn larger than it was, so that it can be seen. The Chinese held the ridge at the Turtle Head Bend against the attack from the south. Men who escaped came in at Ipsok by noon. The line west of the Kuryong to Taechon is inferred. Two American regiments went back from beyond Chongju and Kusong in the night of 1 to 2 November. The Australians stayed in Chongju and left it on this day, by Wikipedia, so the town is in the stage for the first part of the day, and the road to it is inferred. Tokchon stays out by inference, as on 1 November. In the east the marines relieved the South Koreans in the morning and dug in less than a mile south of Sudong."
+    claims: ["010.76", "010.77", "010.78", "010.79", "020.4", "020.12", "020.14", "020.15", "020.17", "020.19", "020.42", "020.44", "020.45", "020.60", "020.104", "020.112", "020.113", "020.114", "020.115", "020.116", "020.118"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-held-1950-11-03
+    family: un-held
+    land: "North Korea from the 38th parallel to the Chongchon, with Pyongyang, Chinnampo, Sunchon and Kunu-ri with the hills just north-east of it; a shallow bridgehead north of the river, with Anju behind it, from Pakchon to the ground north-east of Anju with Hill 123; cut off from the rest, the ring at the Camel's Head Bend south-west of Unsan; in the east Wonsan, Hungnam, Hamhung, Majon-dong, the road to just south of Sudong, and the coast to Iwon and Songjin. Chongju, Taechon, Yongsan-dong, Ipsok, Yongbyon, Tokchon and Sudong are not in it."
+    years: "3 November 1950"
+    stands: [{ from: "1950-11-03", to: "1950-11-03" }]
+    basis: "On 3 November the bridgehead was held by an American regiment north of the Chongchon and north-east of Anju and by the Commonwealth brigade round Pakchon, and the Chinese entered Taechon. Kunu-ri was held against the attack of 4 November on Hill 622, three miles north-east of it. The South Korean division was still drawing back to the south side, which it reached before noon on the 4th, so Yongsan-dong, Ipsok and Yongbyon are left out by inference, as the ground it was leaving. Tokchon is left out by inference too: South Korean troops sent to take it on 1 November met Chinese already in the area and could not, the Chinese gave it up only from 7 November, and no source read names the day they came. The Australians had left Chongju on 2 November. The ring of the 3rd Battalion held through this day, and its men left it on the 4th; it is drawn larger than it was. In the east the marines stood south of Sudong, which they entered on the 4th, and the Chinese attacked them there in the first hours of the 3rd."
+    claims: ["010.76", "010.77", "010.79", "020.4", "020.23", "020.24", "020.45", "020.47", "020.50", "020.58", "020.59", "020.60", "020.61", "020.96", "020.104", "020.116"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-held-1950-11-05
+    family: un-held
+    land: "As the stage of 3 November, with the bridgehead from Pakchon to Hill 123 and Anju, and Kunu-ri; without the ring at the Camel's Head Bend; in the east the road from Majon-dong by Sudong to Chinhung-ni at the foot of Funchilin Pass. Hills 891 and 987 above Chinhung-ni are not in it."
+    years: "5 November 1950"
+    stands: [{ from: "1950-11-05", to: "1950-11-05" }]
+    basis: "The day the Chinese came in behind the brigade at Pakchon. The town is in the stage, since the brigade was there when the day began, though it went back over the Taeryong and south towards the Chongchon before the night. The American line farther east was restored on 5 November, and Hill 123 was struck only in the night that followed. The men who could walk left the ring near Unsan on 4 November. The marines went through Sudong to Chinhung-ni on the 4th, and did not take the two hills beyond on the 5th."
+    claims: ["010.76", "010.77", "020.24", "020.50", "020.51", "020.59", "020.61", "020.62", "020.63", "020.64", "020.73", "020.74", "020.76", "020.104"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-held-1950-11-07
+    family: un-held
+    land: "North Korea from the 38th parallel to the Chongchon, with Pyongyang, Chinnampo, Sunchon, Kunu-ri and Anju, and the shallow bridgehead north of the river with Hill 123; in the east Wonsan, Hungnam, Hamhung, Majon-dong, Sudong, Chinhung-ni and the southern ends of Hills 891 and 987, and the coast to Iwon and Songjin. Pakchon, Tokchon, Koto-ri and the reservoir are not in it."
+    years: "7 to 9 November 1950"
+    stands: [{ from: "1950-11-07", to: "1950-11-09" }]
+    basis: "The Chinese broke off on 6 November and the bridgehead stood. Hill 123 was virtually overrun in the night of 5 November; that it was held again is inferred, since the attack ended and the dead near the hill were counted two days later. Pakchon is left out, since the brigade had left it on the 5th; the Chinese gave it and Tokchon up one after the other from 7 November, and no claim gives the day on which United Nations troops came back. In the east the Chinese were gone on the morning of 7 November, and the marines took the southern ends of the two hills. They came to Koto-ri on the 10th, after this stage. The page on the 9th Army Group opens on these days and runs on to 19 November, when the marines were already at Hagaru-ri."
+    claims: ["010.76", "010.77", "020.50", "020.52", "020.58", "020.59", "020.64", "020.67", "020.68", "020.76", "020.79", "020.96", "020.97", "020.98", "020.104"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-held-1950-11-24
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to a front north of the Chongchon, with Pyongyang, Chinnampo, Sunchon, Anju, Kasan, Pakchon, Yongbyon, Yongsan-dong, Ipsok, Kunu-ri, Kaechon, Wawon, Kujang-dong, Somin-dong, Tokchon, Yongdong-ni, Yongwon near Tokchon, Maengsan and Pukchang-ni. In the east Yangyang, Wonsan, Hungnam, Hamhung, Majon-dong, Sudong, Chinhung-ni, Funchilin Pass, Koto-ri, Hagaru-ri and the south end of the reservoir with its lower east side, the road from Iwon to Hyesanjin on the Yalu, and the coast to Songjin. Between the two parts the mountains are left open from the front to the latitude of Hamhung. Chongju, Taechon, Kusong, Unsan, Onjong, Huichon, Yudam-ni and Chongjin are not in it."
+    years: "24 November 1950"
+    stands: [{ from: "1950-11-24", to: "1950-11-24" }]
+    basis: "By places, with no line. By the evening the Americans were more than halfway to Chongju and the South Korean 1st Division within four miles of Taechon, and the Chinese account has its armies from north-west of Chongju by Kusong, Taechon and Unsan to north of Tokchon and north-east of Yongwon. That gives the edge. By 21 November, by the Sina account, the United Nations troops in the west had come forward to a line from Kasan and Yongsan-dong to Tokchon and Yongwon, so these four are held. The other places behind the edge, such as Yongbyon, Ipsok, Kujang-dong and Maengsan, are inferred: most were held on the next day. In the east the marines held Koto-ri since 10 November and Hagaru-ri since the 15th, and the Americans Hyesanjin since the 21st. Marines were relieved on the east side of the reservoir on 25 November, so its lower part is theirs by inference. They took Yudam-ni on the 25th, and the South Koreans had Chongjin only on the 26th. The gap between the two parts was at least 20 air miles wide in one history and forty miles in another; where it closes in the south is inferred. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.45", "020.50", "020.96", "020.97", "020.98", "020.100", "020.101", "020.102", "020.103", "020.104", "020.105", "020.109", "020.111", "020.119", "030.4", "030.21", "030.23", "030.63", "030.64", "030.93", "050.102"]
+    reconstruction: true
+    sections: ["020"]
+  - id: un-held-1950-11-25
+    family: un-held
+    land: "As the stage of 24 November, with Chongju in the west and, in the east, the road over Toktong Pass to Yudam-ni, and the east side of the reservoir by Hudong-ni to the Pungnyuri inlet and the northernmost position of the marines. Kasan, Tokchon, Yongdong-ni, Yongwon near Tokchon, Maengsan and Kujang-dong are in it. Taechon, Unsan, Kusong and Chongjin are not."
+    years: "25 November 1950"
+    stands: [{ from: "1950-11-25", to: "1950-11-25" }]
+    basis: "The front at dark, as the great attack opens: Chongju, empty, entered that afternoon; the South Korean 1st Division three miles short of Taechon, which the Chinese held; the American 25th Division astride the Kuryong, within a day's advance of Unsan; the 2nd Division across the Chongchon valley, twenty miles north of Kunu-ri; and the South Korean II Corps from the Paengnyong to east of Yongdong-ni. Yongwon, which the Chinese account has taken on the 26th, was on the line that the Sina account gives for 21 November, with Kasan, Yongsan-dong and Tokchon. It is drawn near Yongdong-ni by inference, as no claim says how the two lie or that they are one place. Yudam-ni was taken on this day after the marines came over Toktong Pass, and an American battalion relieved the marines on the east side of the reservoir. Chongjin was closed round on the 25th and had next day, so it is left out. The gap in the mountains is as in the stage before."
+    claims: ["010.6", "010.76", "010.77", "020.45", "020.50", "020.97", "020.98", "020.102", "020.103", "020.104", "020.105", "020.111", "020.119", "030.4", "030.8", "030.9", "030.10", "030.21", "030.22", "030.23", "030.24", "030.63", "030.64", "030.93", "030.95", "050.102"]
+    reconstruction: true
+    sections: ["030"]
+  - id: un-held-1950-11-26
+    family: un-held
+    land: "In the west as the stage of 25 November, with Chongju, Kasan, Pakchon, Yongsan-dong, Ipsok, Yongbyon, Kujang-dong, Somin-dong, Wawon, Kunu-ri, Pukchang-ni and Sunchon, but without Tokchon, Yongdong-ni, Yongwon near Tokchon and Maengsan: the front bends back at Somin-dong to face east, along the high ground west of the road to Tokchon. In the east as the stage of 25 November, with Yangyang, Wonsan, Hungnam, Hamhung, Majon-dong, Sudong, Chinhung-ni, Funchilin Pass, Koto-ri, Hagaru-ri, Toktong Pass, Yudam-ni, the east side of the reservoir, Hyesanjin and Songjin, and now Chongjin with the coast road to it."
+    years: "26 November 1950"
+    stands: [{ from: "1950-11-26", to: "1950-11-26" }]
+    basis: "The front of the South Korean II Corps folded near noon. By dark the Chinese fully controlled the Tokchon area and had come south to Maengsan, and the Chinese account has Tokchon and Yongwon taken that day. Maengsan is disputed, since Wikipedia has a South Korean headquarters break out of it on the 27th: the stage follows Mossman. An American regiment bent its line back on Somin-dong by 18.00. Pukchang-ni, where the corps commander meant to stand, is held; the line from there to Somin-dong is inferred. South Korean troops took Chongjin on this day and stood five miles beyond it. The gap in the mountains is as on the 24th, and wider where the corps is gone. The marines had gone through Sudong on 4 November and held Koto-ri and Hagaru-ri since, so the road from Hamhung to the reservoir is held, with Funchilin Pass on it by inference. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.45", "020.50", "020.97", "020.98", "020.103", "020.104", "020.105", "020.111", "020.119", "030.7", "030.8", "030.9", "030.10", "030.11", "030.13", "030.14", "030.24", "030.30", "030.31", "030.52", "030.63", "030.64", "030.93", "050.102", "050.115"]
+    reconstruction: true
+    sections: ["030"]
+  - id: un-held-1950-11-27
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to a front north of the Chongchon, with Pyongyang, Chinnampo, Sunchon, Anju, Kasan, Pakchon, Yongsan-dong, Ipsok, Yongbyon, Kujang-dong and the ground halfway from it to Somin-dong, Pugwon, Kunu-ri, Kaechon, Sinnim-ni, Wawon, Samso-ri, Yongwon on the Sunchon road and Pukchang-ni. In the east Yangyang, Wonsan, Hungnam, Hamhung, the road from there by Majon-dong, Sudong, Chinhung-ni and Funchilin Pass to Koto-ri, Hagaru-ri, Hudong-ni, the Pungnyuri inlet and the position of Faith's battalion north of it, Toktong Pass with Fox Hill, and Yudam-ni with the ridges round it: Hills 1403, 1426, 1294, 1276, 1282 and 1240; Iwon, Hyesanjin, Songjin and Chongjin. Chongju, Taechon, Somin-dong, Tokchon, Maengsan, Sakkat Mountain and Hill 1221 are not in it."
+    years: "27 November 1950"
+    stands: [{ from: "1950-11-27", to: "1950-11-27" }]
+    basis: "The day, before the night attacks. In the west the 25th Division was back on a line through Ipsok by 18.30, the 38th Infantry held a ring midway between Kujang-dong and Somin-dong at dusk, the South Korean 1st Division had been driven back about five miles along the Taeryong, and the 24th Division drew back from Chongju. Yongsan-dong fell only near dawn on the 28th. The Turks stood just east of Wawon in Mossman; Wikipedia has them enter it that night. In the east the marines' posts at dusk give the ring at Yudam-ni, and they had gained about 1,500 yards to the west and stopped before Sakkat Mountain. Hills 1167 and 1384, which the marines left empty, are not in the land. The force east of the reservoir stood in three camps along the road; that evening the Chinese seized Hill 1221, which was empty, and the roads were cut in the night, so the road ground is drawn as held for the day. Kasan, on the line of 21 November, is kept by inference, as no claim gives it lost. The line between the camps and behind the front is inferred. The marines had gone through Sudong on 4 November and held Koto-ri and Hagaru-ri since, so the road from Hamhung to Koto-ri is held, with Funchilin Pass on it by inference. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.45", "020.50", "020.97", "020.98", "020.103", "020.104", "020.105", "020.111", "020.119", "030.9", "030.11", "030.13", "030.20", "030.34", "030.36", "030.37", "030.38", "030.43", "030.53", "030.63", "030.64", "030.72", "030.73", "030.79", "030.91", "030.93", "030.95", "030.96", "030.101", "040.2", "040.28", "050.102", "050.115"]
+    reconstruction: true
+    sections: ["030"]
+  - id: un-held-1950-11-28
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to the Chongchon and a bridgehead beyond it, with Pyongyang, Chinnampo, Sunchon, Anju, Pakchon, Yongbyon, Pugwon, Kunu-ri, Kaechon, Sinnim-ni, Wawon and Yongwon on the Sunchon road; the Chinese reach in from the east to Samso-ri and the hills round it, which are not in it. In the east, cut off from each other: Yudam-ni with Hills 1426, 1294, 1276, 1282 and the near side of 1240; Fox Hill below its top; Hagaru-ri with its airstrip and East Hill; Hudong-ni; the camp at the Pungnyuri inlet and the camp of Faith's battalion north of it. Then Koto-ri with the road south by Funchilin Pass, Chinhung-ni and Sudong to Hamhung, Hungnam and Wonsan, with Yangyang farther down the coast, and Iwon, Hyesanjin, Songjin and Chongjin. Chongju, Kasan, Yongsan-dong, Ipsok, Kujang-dong, Pukchang-ni, Tokchon, Hill 1403 and Hill 1221 are not in it."
+    years: "28 November 1950"
+    stands: [{ from: "1950-11-28", to: "1950-11-28" }]
+    basis: "By nightfall the American I Corps held the bridgehead from west of the Taeryong by Pakchon to opposite Pugwon, and the 2nd Division had come down to Pugwon and Kunu-ri. Wawon and Pugwon were lost only soon after midnight, and the Turks were at Wawon until dark and then at Sinnim-ni. Yongsan-dong was taken near dawn; South Koreans won back its crossroads that day to cover the withdrawal, and it is left out, since the line ordered lay behind it. Kasan is left out by inference, since the bridgehead ordered ran from the mouth of the river to Pakchon. Yongbyon is in by inference: an American regiment gathered there, and the Chinese closed on it on this day. Ipsok and Kujang-dong are out by inference from the same withdrawal. The Chinese were at Samso-ri in the morning, and passed Pukchang-ni on this day. The Chinese accounts have the 113th Division take Yongwon on the other road to Sunchon after it, with no day, and the American history has Chinese in the pass there on the 29th, so that place is held on this day by inference and changes with the next stage. In the east the Chinese cut the roads in the night of the 27th. Hill 1403 was given up at 4.00, and on Fox Hill they took the top. East Hill fell only at 1.30 on the 29th, and Faith's battalion left its camp before dawn on the 29th. That Koto-ri still had its road to the south is inferred, as no claim has it cut by then. Each ring is drawn larger than it was, so that it can be seen. Hills 1294 and 1276 were marine posts at dusk on the 27th, and the marines still had both on 30 November, so they are held on this day by inference. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.50", "020.103", "020.104", "020.105", "020.111", "020.119", "030.20", "030.38", "030.39", "030.40", "030.41", "030.42", "030.43", "030.55", "030.56", "030.63", "030.73", "030.75", "030.77", "030.78", "030.79", "030.80", "030.91", "030.92", "030.95", "030.101", "030.105", "030.107", "030.122", "040.1", "040.3", "040.6", "040.12", "040.14", "040.18", "040.28", "040.30", "040.33", "040.34", "040.40", "050.102", "050.115"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: un-held-1950-11-29
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to the Chongchon, with Pyongyang, Chinnampo, Sunchon, Anju with the road east to Kunu-ri, the bridgehead at Pakchon, Kunu-ri, Kaechon, and the road south from Kunu-ri to the command post of the 2nd Division and the ground just beyond; the Chinese hold Samso-ri, the pass on the Sunchon road and Yongwon just below it, which are not in it. In the east, cut off from each other: Yudam-ni with Hills 1426, 1294, 1276, 1282 and the near side of 1240; Fox Hill below its top; Hagaru-ri with its airstrip and the slope of East Hill up to just below its crest; Hudong-ni; the camp at the Pungnyuri inlet. Then Koto-ri with the road south by Funchilin Pass, Chinhung-ni and Sudong to Hamhung, Hungnam and Wonsan, with Yangyang farther down the coast, and Iwon, Hyesanjin, Songjin and Chongjin. Yongbyon, Pugwon, Wawon, Sinnim-ni, Hell Fire Valley and the northern camp east of the reservoir, and the crest of East Hill, are not in it."
+    years: "29 November 1950"
+    stands: [{ from: "1950-11-29", to: "1950-11-29" }]
+    basis: "Wawon and Pugwon were lost soon after midnight. At Sinnim-ni the Turks were surrounded in the night and drew back to Kaechon after daylight; they left Kaechon in the afternoon, so it is in the stage for the first part of the day. Kunu-ri was given up in the night of 29 November, and a Chinese battalion came to its edge only around midnight. The Chinese held the pass four miles south of the command post, which was six miles below Kunu-ri, and the village and station of Yongwon lie just below the pass; the Chinese accounts have them take that Yongwon too. The road by Anju was still open in the evening. The I Corps was ordered to give up its bridgehead north of the Chongchon late in the afternoon, and its two divisions were back before midnight on a first line that began three miles above the river. That Pakchon was held until then, and so for the day, is inferred from the bridgehead of the 28th. Yongbyon is left out by inference, as the Chinese had closed on it on the 28th. In the east East Hill was lost at 1.30; Myers's men then attacked it and reached the military crest, just below the top, where he set up defences at dusk, while the Chinese kept the topographical crest, so the stage has the slope as it was at the day's end. Faith's battalion marched south to the inlet before dawn. The Chinese held the heights along the road from Koto-ri to Hagaru-ri and cut Drysdale's column in Hell Fire Valley. Each ring is drawn larger than it was. Hills 1294 and 1276 were marine posts at dusk on the 27th, and the marines still had both on 30 November, so they are held on this day by inference. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.50", "020.103", "020.104", "030.39", "030.41", "030.43", "030.57", "030.58", "030.63", "030.73", "030.78", "030.80", "030.82", "030.105", "030.107", "030.122", "040.3", "040.6", "040.8", "040.18", "040.20", "040.33", "040.34", "040.44", "040.46", "040.55", "040.56", "040.57", "040.59", "040.60", "040.61", "040.62", "040.63", "040.78", "050.102", "050.115"]
+    reconstruction: true
+    sections: ["040"]
+  - id: un-held-1950-11-30
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to south of the Chongchon, with Pyongyang, Chinnampo, Sukchon, Sunchon and Songchon, Anju and the road east from it to just below Kunu-ri, and the road from the low ridge south of Kunu-ri to the command post of the 2nd Division. The road north from Sunchon is held to just short of Yongwon. Kunu-ri, Kaechon, Pakchon and all the north bank of the Chongchon, the pass on the Sunchon road, Yongwon below it and Samso-ri are not in it. In the east, cut off from each other: Yudam-ni with Hills 1294, 1276 and 1282, the near side of 1240 and the line from it east to Hill 1167, and the ground on both sides of the road about 4,000 yards south of the village; Fox Hill below its top; Hagaru-ri with its airstrip and the lower slope of East Hill; the camp at the Pungnyuri inlet. Then Koto-ri with the road south by Funchilin Pass, Chinhung-ni and Sudong to Hamhung, Hungnam and Wonsan, with Yangyang farther down the coast, and Iwon, Hyesanjin, Songjin and Chongjin. Hill 1426, Hudong-ni and the crest of East Hill are not in it."
+    years: "30 November 1950"
+    stands: [{ from: "1950-11-30", to: "1950-11-30" }]
+    basis: "Kunu-ri was given up in the night of the 29th, and two American regiments then stood on a low ridge south of it. The 2nd Division held its road as far as half a mile below its command post until it drove through in the afternoon, and one regiment left by Anju at dusk. Chinese fire closed the pass, and the Chinese accounts have their 113th Division hold Samso-ri and Yongwon until 1 December. The American history differs on Yongwon: by 10.30 a British battalion had taken position near it to cover the troops coming through the pass. The village is left out by inference, as in the Chinese accounts, and the road is held up to it, as in the American. Late on the 29th the whole army was ordered back to a line through Sukchon, Sunchon and Songchon. All troops of the I Corps were below the Chongchon by 14.30 on the 30th, so Pakchon and the north bank are left out. An American regiment covered Anju until past midnight, so the town is held. In the east the tanks and the headquarters at Hudong-ni were called back to Hagaru-ri in the afternoon, so it is left out. The marines attacked East Hill, failed to take the crest and dug in on the slope. At Yudam-ni the marines drew in their ring by daylight, to be ready to break out: they gave up Hill 1426 and went back nearly a mile, to a line from Hill 1294 to Hill 1282, held on from Hill 1240 east to Hill 1167, and still had Hill 1276 south of the village. One battalion moved to both sides of the road about 4,000 yards south of it. No claim gives the hour, so the stage shows the ring as it was after the move. Fox Hill and the inlet camp were still held. Each ring is drawn larger than it was. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.50", "020.103", "020.104", "030.63", "030.73", "030.78", "030.80", "030.83", "030.84", "030.107", "030.108", "030.122", "040.3", "040.9", "040.21", "040.35", "040.59", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.70", "040.78", "040.79", "040.80", "050.102", "050.114", "050.115"]
+    reconstruction: true
+    sections: ["040"]
+  - id: un-held-1950-12-01
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to a line through Sukchon, Sunchon and Songchon, with Pyongyang, Chinnampo and Yongyu. In the east, cut off from each other: Yudam-ni with Hills 1276 and 1419, the eastern slopes of Hill 1542 and the ground on both sides of the road about 4,000 yards south of the village; Fox Hill below its top; Hagaru-ri with its airstrip and the lower slope of East Hill. Then Koto-ri with the road south by Funchilin Pass, Chinhung-ni and Sudong to Hamhung, Hungnam and Wonsan, with Yangyang farther down the coast, and Iwon, Hyesanjin, Songjin and Chongjin. Anju, Kunu-ri, Samso-ri, Hills 1294, 1282, 1240 and 1167 at Yudam-ni, Toktong Pass, Hell Fire Valley, Hudong-ni and the camp at the Pungnyuri inlet are not in it."
+    years: "1 December 1950"
+    stands: [{ from: "1950-12-01", to: "1950-12-01" }]
+    basis: "The line in the west is the one Walker ordered late on 29 November; that the army stood on it by this day is inferred. The regiment that covered Anju stayed there until past midnight on 30 November and reached Yongyu, its place in reserve, on 1 December, so Anju is left out; no source read gives the hour the Chinese came in. At Yudam-ni the marines began to pull out at 8.00 and held the ground south of the village that the claims name: Hill 1419 was secured in the evening and the eastern slopes of Hill 1542 were reached at nightfall. Hill 1276 and the ground on both sides of the road about 4,000 yards south of the village were theirs on 30 November, and no claim gives either lost by this day. Hills 1294, 1282 and 1240 and the line from there east to Hill 1167, held the day before, are left out by inference from the withdrawal: no claim gives the hour each was left. Fox Hill was reached only on 2 December. At Hagaru-ri the slope of East Hill was won back at daybreak. Faith's force left the inlet at 13.00 and was destroyed in the evening, so its camp is left out. Hyesanjin and Chongjin are kept by inference. Almond ordered the troops at Hyesanjin back to Hamhung on 30 November, and the greater part of their division was there by dark on 5 December; the South Koreans, who had taken Chongjin on 26 November, had their rearmost troops at Kilchu on the 5th. No claim gives the day on which either town was left. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "020.50", "020.103", "020.104", "030.63", "030.109", "030.113", "030.122", "040.10", "040.22", "040.25", "040.35", "040.39", "040.63", "040.70", "040.80", "050.1", "050.4", "050.6", "050.14", "050.102", "050.114", "050.115"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-held-1950-12-05
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to a line about fifteen miles south of Pyongyang, which curves east from Kyomipo on the lower bank of the Taedong to a point short of Koksan, with Kyomipo, and with Cheorwon and Gimhwa far behind the line; Chinnampo with the lower bank of the Taedong below it; and, as a piece of its own in the centre, the ground from the parallel up to Hwacheon, with the town. In the east, cut off, Hagaru-ri with its airstrip and the lower slope of East Hill; then Koto-ri with the road south by Funchilin Pass, Chinhung-ni and Sudong to Hamhung, Hungnam and Wonsan; the coast road north-east from Hungnam by Iwon and Songjin to Kilchu; and Yangyang on the coast just north of the 38th parallel. Pyongyang, Koksan, Sunchon, Yudam-ni, Toktong Pass, Hyesanjin and Chongjin are not in it."
+    years: "5 December 1950"
+    stands: [{ from: "1950-12-05", to: "1950-12-05" }]
+    basis: "The Eighth Army left Pyongyang on the morning of 5 December, when the rear guard blew up the last bridges; the Chinese were in the city on the 6th. On the 3rd Walker had ordered his units to go fifteen miles behind it from the morning of the 4th, to a line from Kyomipo on the lower bank of the Taedong to a point short of Koksan. That they stood on it by this day, and where the ground they held ended in the east, is inferred. The last ships left Chinnampo in the evening in the US Army history, so the port is in the stage; other accounts have the work done by late on the 4th or by the 6th. The last marines from Yudam-ni came into Hagaru-ri on the 4th, and left Toktong Pass behind them. In the north-east the South Korean I Corps was on its way back down the coast, with its nearest troops at Songjin and its rearmost at Kilchu, so Chongjin is left out. The coast road from Songjin by Iwon to Hungnam, by which they were to come, is held by inference, as no claim gives it lost. Hyesanjin is left out, since the greater part of the American 7th Division was back in the area of Hamhung and Hungnam by dark. South Koreans entered Hwacheon on 8 October and went on to take Cheorwon on the 10th and Gimhwa on the 11th, the Chorwon and Kumwha of the quote. All three are kept by inference, as no claim gives any of them lost by this day. No claim says who held the ground between Gimhwa and Hwacheon or from Hwacheon to Yangyang, so Hwacheon is a piece of its own, and its width is inferred. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "010.80", "020.50", "030.63", "040.20", "040.22", "040.39", "050.1", "050.19", "050.20", "050.22", "050.23", "050.25", "050.29", "050.32", "050.69", "050.71", "050.102", "050.107", "050.114", "050.115"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-held-1950-12-06
+    family: un-held
+    land: "In the west as the stage of 5 December, with Kyomipo, Cheorwon and Gimhwa, without Chinnampo; and, as a piece of its own in the centre, the ground from the parallel up to Hwacheon, with the town. In the east, cut off from each other, Hagaru-ri with its airstrip and East Hill, and Koto-ri; then Chinhung-ni and the road by Sudong to Hamhung, Hungnam and Wonsan; the coast road north-east from Hungnam by Iwon to Songjin; and Yangyang on the coast just north of the 38th parallel. Pyongyang, Koksan, Kilchu, Hell Fire Valley, Hill 1081 and Funchilin Pass are not in it."
+    years: "6 December 1950"
+    stands: [{ from: "1950-12-06", to: "1950-12-06" }]
+    basis: "Enemy troops were moving into Chinnampo on 6 December, and the Chinese were in Pyongyang. At Hagaru-ri the marines attacked East Hill at 9.00 and Chinese resistance there collapsed at about 11.00; the town was given up shortly after noon on the 7th. The road from there to Koto-ri is left out, as the column fought for it all day with Chinese divisions in the mountains beside it. Funchilin Pass is left out by inference: the Chinese 60th Division had been relieved and went south to hold it, and no claim gives the day it came. Chinhung-ni was held by a marine battalion until the 7th. The line in the west, from Kyomipo to a point short of Koksan, is as on the 5th, by inference: Walker's units were to leave it on the 8th. In the north-east the rearmost South Koreans were at Kilchu on the 5th and on their way back, so Kilchu is left out by inference, and the coast from Songjin down is kept by inference, as no claim gives it lost. South Koreans entered Hwacheon on 8 October and went on to take Cheorwon on the 10th and Gimhwa on the 11th, the Chorwon and Kumwha of the quote. All three are kept by inference, as no claim gives any of them lost by this day. Hwacheon is a piece of its own, as on the 5th, and its width is inferred. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "010.80", "020.50", "050.20", "050.22", "050.28", "050.29", "050.31", "050.32", "050.36", "050.38", "050.42", "050.51", "050.63", "050.69", "050.71", "050.102", "050.107", "050.108", "050.115"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-held-1950-12-08
+    family: un-held
+    land: "In the west North Korea from the 38th parallel to a line from Haeju on the coast by Singye and Ichon to Gimhwa, with these four places, and with Sibyon-ni and Cheorwon behind it; and, as a piece of its own in the centre, the ground from the parallel up to Hwacheon, with the town. In the east, cut off, Koto-ri; then Chinhung-ni and the road by Sudong to Hamhung, Hungnam and Wonsan; Yangyang on the coast just north of the 38th parallel; and the port of Songjin. Kyomipo, Koksan, Iwon, Hagaru-ri, Funchilin Pass and Hill 1081 are not in it."
+    years: "8 December 1950"
+    stands: [{ from: "1950-12-08", to: "1950-12-08" }]
+    basis: "The marines had given up Hagaru-ri on 7 December and were all in Koto-ri before midnight. On the 8th they attacked the pass from both ends. The Chinese held the heights south of Koto-ri, Hill 1081 among them, which fell on the 9th. American troops held Chinhung-ni since the 7th. Wonsan was being emptied by sea until the 10th, and a Chinese account has the North Koreans retake it on the 9th. At Songjin the South Korean division was aboard by noon on the 9th. The rest of the north-east coast, with Iwon, is left out by inference, as the South Koreans were on their way back. In the west Walker told his forward units to go back on this day to the line from Haeju by Singye to Ichon, and to carry it on east to Gimhwa, the Kumhwa of the quote. That they stood on it by the end of the day is inferred. Sibyon-ni and Cheorwon are on line A, the next line back, so they are held by inference. Five South Korean divisions were ordered to the eastern half of line A, and no claim has them there on this day, so nothing is drawn between Gimhwa and Yangyang but the piece at Hwacheon. South Koreans entered that town on 8 October. It is kept by inference, as no claim gives it lost by this day, and the width of the piece is inferred. Yangyang, where the South Koreans had their command posts on 2 October, is kept by inference: no claim gives it lost, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "010.77", "010.80", "020.50", "050.20", "050.27", "050.29", "050.42", "050.46", "050.47", "050.51", "050.57", "050.63", "050.69", "050.70", "050.71", "050.102", "050.108", "050.109", "050.115"]
+    reconstruction: true
+    sections: ["050"]
+  - id: un-held-1950-12-11
+    family: un-held
+    land: "In the east the beachhead of X Corps, with its edge twelve to fifteen miles out: Hungnam with its port and Sohojin, Yonpo airfield, the plain inland with Hamhung, Oro-ri on the reservoir road, and the coast north-east of the port. In the west and the middle a strip north of the 38th parallel to line A, from the mouth of the Yesong by Sibyon-ni, Cheorwon and Hwacheon to Yangyang on the east coast, with these places and Inje. Haeju, Singye, Ichon, Gimhwa, Wonsan, Songjin, Koto-ri, Chinhung-ni, Chinnampo and Pyongyang are not in it."
+    years: "11 to 14 December 1950"
+    stands: [{ from: "1950-12-11", to: "1950-12-14" }]
+    basis: "On 11 December X Corps held strongpoints twelve to fifteen miles outside Hungnam, from below Yonpo airfield to Oro-ri and round to the coast north-east of the port, with Hamhung inside them. The edge between the strongpoints is inferred. The last of the marine division left Chinhung-ni on 11 December and was in the plain of Hamhung and Hungnam that night. Wonsan was empty by the 10th and Songjin closed out on the 10th. The American 3rd Division went back to the first of Almond's lines, about three miles from Hungnam, only on the afternoon of the 15th, so the stage ends on the 14th. Sohojin, a suburb of Hungnam, is where the refugees were gathered. In the west the Eighth Army went back in bounds of three days from the line of Haeju and Gimhwa through line A to line B, up to 22 December. That it stood on line A on these days is inferred from that, as no claim gives the day. One American history has it by mid-December on a vague line along the south bank of the Imjin, by Hwacheon and Inje to Yangyang, and a Chinese account has all of it south of the parallel on the 16th. That the South Koreans ordered to the eastern half of line A already stood there is inferred. Yangyang had been held since 2 October, and the Chinese account names it as the one place not lost when the campaign ended."
+    claims: ["010.6", "010.76", "050.56", "050.57", "050.68", "050.69", "050.70", "050.71", "050.72", "050.73", "050.76", "050.77", "050.95", "050.102", "050.108", "050.109", "050.110", "050.111", "050.112", "050.116", "050.117"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["the-line-at-hungnam"] }
+  - id: un-held-1950-12-23
+    family: un-held
+    land: "The town and port of Hungnam with the ground about a mile outside it, and Yangyang on the east coast just north of the 38th parallel. Hamhung, Yonpo airfield, Hwacheon, Inje and all the rest of North Korea are not in it."
+    years: "23 and 24 December 1950"
+    stands: [{ from: "1950-12-23", to: "1950-12-24" }]
+    basis: "The American 3rd Division drew back to the last line on 23 December, a tight arc about a mile outside Hungnam, and the last troops left the beaches in the early afternoon of the 24th. A Chinese account has Hamhung taken on the 17th and Yonpo airfield on the 19th. By the 23rd the Eighth Army stood on the lower banks of the Han and the Imjin, right at the 38th parallel in the middle, and with the South Korean III Corps almost exactly on it, while South Koreans blocked the coast road in the east. The South Korean front lay below line B, so Hwacheon and Inje are left out by inference. The Chinese account also has the United Nations command south of the 38th parallel everywhere but at Yangyang by then, which gives the second piece; how much ground was held round Yangyang is inferred. Whether the suburb of Sohojin lay inside the last line no claim says, so it is not named."
+    claims: ["010.6", "050.72", "050.75", "050.76", "050.77", "050.100", "050.102", "050.110", "050.112", "050.113", "050.117"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["the-last-ships"] }
+notes: >-
+  Four families have zones: China, North Korea and South Korea stand unchanged through the story, and the un-held
+  stages lie over North Korea and show the front on the day a page opens. A page lists one un-held stage. The two
+  parts of a stage, the Eighth Army in the west and X Corps in the east, are never joined by a front line across the
+  mountains. Un-held has the colour of South Korea with a hatch, so the 38th parallel stays visible. A place that the
+  Chinese hold in Korea has the holder north-korea, and a place that American, British or Turkish troops hold there
+  has un-held. Tokyo and the sea have no zone. The page on Tokchon opens on 25 November with the front whole, and may
+  take the stage of 26 November, which shows it broken. The box reaches west to Beijing and east to Tokyo, which two
+  pages mark.
+read:
+  "010": "76b19afb1237ea6d033f0bf42878a4fef6c12047ee0803dc47c3330785c0d7b4"
+  "020": "81afc8f8cb87dda546c08033eb7c47ff59cfafce7188ff96a92c9a2012dc7e87"
+  "030": "24b4e531b4ed5169b11c65c47655ae7130fe7755a5f3a24c999cf86863281c5d"
+  "040": "535be2d369f7a91cee72a5385c2abdf9a378f112689ff3a0c1eec855bb0d5d4a"
+  "050": "e97fe5780cedf3e4727bb76745647b6e814c7508e335d4c5925ca2331a06183e"

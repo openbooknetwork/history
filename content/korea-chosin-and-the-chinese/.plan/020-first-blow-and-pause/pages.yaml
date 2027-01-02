@@ -1,0 +1,87 @@
+- id: unsan-surrounded
+  title: "The 8th Cavalry at Unsan"
+  date: "1 November 1950"
+  when: "1950-11-01"
+  tells: "In the west the US 8th Cavalry stands in a half circle north, west and south of Unsan, with the South Korean 15th Regiment across the river on its east side. By noon the Chinese have blocked the main road to the south, near the Turtle Head Bend, and at dusk they are on three sides of the regiment. In these days the first MiG-15 jets also appear near the Yalu. The phase pages tell the fighting and its end."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.8", "020.9", "020.35", "020.38", "020.42", "020.114"]
+  markers: [unsan-november, turtle-head-bend, camels-head-bend, ipsok, yongsan-dong]
+  battles:
+    - id: unsan-1950
+      phases: true
+- id: unsan-the-night-attack
+  title: "Unsan: The Night Attack"
+  date: "1–2 November 1950"
+  when: "1950-11-01"
+  until: "1950-11-02"
+  tells: "In the evening of 1 November the Chinese attack from the north, first the South Korean 15th Regiment and the American 1st Battalion, then the 2nd Battalion to the west. They come down the ridge between the two battalions, and the South Korean regiment breaks up. The order to withdraw comes at midnight, but at 02.30 the Chinese cut the last road, just east of the fork below Unsan. The men of the two battalions leave guns and vehicles there and go over the hills to Ipsok."
+  phase_of: unsan-1950
+  markers: []
+  battles: []
+- id: unsan-the-ring
+  title: "Unsan: The Ring at the Camel's Head Bend"
+  date: "2–3 November 1950"
+  when: "1950-11-02"
+  until: "1950-11-03"
+  tells: "Close to 03.00 on 2 November a Chinese column walks over the bridge at the Camel's Head Bend, taken for South Koreans, and attacks the command post of the American 3rd Battalion. By daylight the battalion holds a ring 200 yards wide, with aircraft over it all day. Two battalions of the US 5th Cavalry attack the ridge at the Turtle Head Bend from the south and do not take it, and at dusk they are ordered back. In the night the Chinese attack the ring six times and are beaten off."
+  phase_of: unsan-1950
+  markers: []
+  battles: []
+- id: unsan-the-end-of-the-battalion
+  title: "Unsan: The End of the 3rd Battalion"
+  date: "3–6 November 1950"
+  when: "1950-11-03"
+  until: "1950-11-06"
+  tells: "On 3 November the American 3rd Battalion has no help from the air and little ammunition, and it is attacked through another night. On 4 November about 200 men who can still walk leave the ring to the east under the smoke of Chinese shells, and some 250 wounded stay behind with the surgeon. The group goes through the hills and is surrounded on 6 November, and that afternoon the battalion ends as a force. Other accounts end the battle on 4 or 5 November. The 8th Cavalry has lost about 600 men, or over 800 by another US Army history."
+  phase_of: unsan-1950
+  markers: []
+  battles: []
+- id: sudong
+  title: "The Marines at Sudong"
+  date: "3–7 November 1950"
+  when: "1950-11-03"
+  until: "1950-11-07"
+  tells: "In the east the US 7th Marines have relieved the South Koreans whom Chinese troops stopped at Sudong, on the road to the Chosin Reservoir. In the first hours of 3 November the Chinese 124th Division attacks them in force from the hills on both sides of the road. The marines fight their way north past Chinhung-ni to the foot of Funchilin Pass, and on the morning of 7 November the Chinese are gone."
+  rests_on: ["020.43", "020.44", "020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52", "020.53", "020.54", "020.55", "020.56", "020.57", "020.117", "020.118"]
+  markers: [hamhung-november, majon-dong, sudong, chinhung-ni, funchilin-pass-november, chosin-reservoir-early-november]
+  battles:
+    - id: sudong-1950
+      phases: false
+- id: chongchon-bridgehead
+  title: "The Bridgehead on the Chongchon"
+  date: "3–6 November 1950"
+  when: "1950-11-03"
+  until: "1950-11-06"
+  tells: "In the west the Eighth Army falls back to the Chongchon. It holds a bridgehead north of the river, and the town of Kunu-ri on the south side, where American and South Korean troops stop a Chinese attack on 4 November. On the night of 5 November the Chinese storm Hill 123, and the next day they break off along the whole front."
+  rests_on: ["020.58", "020.59", "020.60", "020.61", "020.62", "020.63", "020.64", "020.65", "020.66", "020.67", "020.68", "020.69", "020.70", "020.71", "020.72", "020.115", "020.116"]
+  markers: [anju, kunu-ri-november, hill-622, hill-123]
+  battles:
+    - id: chongchon-bridgehead-1950
+      phases: false
+- id: pakchon
+  title: "The Commonwealth Brigade at Pakchon"
+  date: "5–6 November 1950"
+  when: "1950-11-05"
+  until: "1950-11-06"
+  tells: "At the west end of the bridgehead Chinese troops come in behind the British Commonwealth brigade at Pakchon and attack an American battery south of the town. The brigade crosses back over the Taeryong and fights its way down the road. The Australians storm a ridge and lose part of it in the night, with 12 killed. On 5 November MacArthur also orders the towns between the front and the Yalu destroyed from the air."
+  rests_on: ["020.73", "020.74", "020.75", "020.76", "020.77", "020.78", "020.79", "020.80", "020.81", "020.82", "020.83", "020.84"]
+  markers: [pakchon, pakchon-battery, pakchon-ridge]
+  battles:
+    - id: pakchon-1950
+      phases: false
+- id: the-hidden-army
+  title: "The Army Nobody Saw"
+  date: "7–19 November 1950"
+  when: "1950-11-07"
+  until: "1950-11-19"
+  tells: "From 7 to 19 November a second Chinese force, the 9th Army Group, crosses the Yalu at Jian and Linjiang and moves to the Chosin Reservoir in the east without being found. Another account gives 11 November for its entry. In the west Peng Dehuai's command meets at Dayudong on 13 November and chooses to draw the enemy in deep and destroy his units one by one."
+  rests_on: ["020.36", "020.85", "020.87", "020.88", "020.89", "020.90", "020.91", "020.92", "020.93", "020.94", "020.95", "020.96", "020.97", "020.98"]
+  markers: [jian-november, linjiang, dayudong, chosin-reservoir-mid-november, sinuiju-november]
+  battles: []
+- id: to-end-the-war
+  title: "The Attack to End the War"
+  date: "24 November 1950"
+  when: "1950-11-24"
+  tells: "In the west the Eighth Army starts an attack from the Chongchon that is to reach the Yalu and end the war. In the north-east American troops who landed at Iwon already stand on the Yalu at Hyesanjin. The command still thinks the Chinese too few for a great offensive, while their armies wait in the hills in front of both wings, with the mountains between the two."
+  rests_on: ["020.99", "020.100", "020.101", "020.102", "020.103", "020.104", "020.105", "020.106", "020.107", "020.108", "020.109", "020.110", "020.111", "020.119"]
+  markers: [chongju, taechon, hagaru-ri-november, iwon, hyesanjin]
+  battles: []

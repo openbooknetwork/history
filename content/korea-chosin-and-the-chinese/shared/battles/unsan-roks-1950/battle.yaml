@@ -1,0 +1,27 @@
+lnglat: [125.823, 39.987]
+name: "South Korean 1st Division at Unsan"
+date: "25–31 October 1950"
+result: "Chinese stop the South Korean advance"
+source: https://en.wikipedia.org/wiki/Battle_of_Unsan
+default_language: en
+images: [unsan-airdrop-1950]
+families:
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  south-korea: { color: "#0e8f83", color_dark: "#4fd6c8" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+sides:
+  - name: "China"
+    color: china
+    commanders: ["Peng Dehuai", "Wu Xinquan"]
+    strength: "A division of 10,000 men in front of the town, by General Paik's estimate*"
+  - name: "United Nations command"
+    color: south-korea
+    commanders: ["Frank Milburn"]
+    forces:
+      - name: "South Korea"
+        color: south-korea
+        commanders: ["Paik Sun-yup"]
+        strength: "The 11th, 12th and 15th Regiments of the 1st Division*"
+      - name: "United States"
+        color: usa
+        strength: "Tanks, artillery and aircraft in support"

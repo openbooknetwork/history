@@ -1,0 +1,66 @@
+# battles.yaml of section 010: the battle agents and the fact checker read it.
+- id: onjong-1950
+  page: onjong-and-chosan
+  phases: false
+  name: "Battle of Onjong"
+  date: "25–30 October 1950"
+  site: Onjong
+  sides:
+    - name: China
+      family: china
+      commanders: [Peng Dehuai, Wen Yucheng]
+      strength: "The 40th Army, of three divisions (Appleman)"
+      strength_claims: ["010.11", "010.20"]
+      casualties_missing:
+        "40th Army": "No source read gives its losses at Onjong. Its 118th Division fought there by Wikipedia, from Chinese histories."
+        "38th Army": "It joined the fight between Onjong and Huichon (010.78), and no source read gives its losses."
+        "125th Division": "Appleman infers that one battalion of its 373rd Regiment broke the South Korean 7th Regiment (010.40), and no source read gives its losses."
+    - name: South Korea
+      family: south-korea
+      commanders: [Yu Jae-hung, Lim Bu-taik]
+      strength: "About 3,100 men in the 2nd Regiment and 3,552 in the 7th, with the 10th and 19th Regiments (Appleman)"
+      strength_claims: ["010.29", "010.34", "010.39"]
+      casualties: "Of 3,552 men of the 7th Regiment about 875 escaped; of about 3,100 of the 2nd Regiment about 2,700 (Appleman)"
+      casualties_claims: ["010.29", "010.39"]
+      casualties_cover: ["2nd Regiment, 6th Division", "7th Regiment, 6th Division"]
+      casualties_missing:
+        "19th Regiment, 6th Division": "Appleman gives its lost vehicles and, with the 10th, three batteries of guns (010.35). No source read gives its dead and wounded."
+        "10th Regiment, 8th Division": "As the 19th Regiment: the vehicles and the guns alone (010.35)."
+  outcome: "Chinese victory"
+- id: unsan-roks-1950
+  page: south-koreans-at-unsan
+  phases: false
+  name: "South Korean 1st Division at Unsan"
+  date: "25–31 October 1950"
+  site: "the hills north of Unsan"
+  sides:
+    - name: China
+      family: china
+      commanders: [Peng Dehuai, Wu Xinquan]
+      strength: "A division of 10,000 men in front of the town, by General Paik's estimate (Appleman)"
+      strength_claims: ["010.51"]
+      casualties_missing:
+        "39th Army": "No source read gives its losses for these days. The 33 Chinese dead reported north of the town by the morning of 26 October (010.60) are one report of one night."
+        "120th Division, 40th Army": "By Wikipedia, from Chinese histories, it held the hills north of the town (010.48). No source read gives its losses."
+    - name: United Nations command
+      family: south-korea
+      commanders: [Frank Milburn]
+      forces:
+        - name: South Korea
+          family: south-korea
+          commanders: [Paik Sun-yup]
+          strength: "The 11th, 12th and 15th Regiments of the 1st Division (Appleman)"
+          strength_claims: ["010.43", "010.46"]
+          casualties_missing:
+            "South Korean 1st Division": "No source read gives its losses for 25 to 31 October."
+        - name: United States
+          family: usa
+          commanders: []
+          strength: "Tanks, artillery and aircraft in support"
+          strength_claims: ["010.43", "010.53"]
+          casualties_missing:
+            "6th Medium Tank Battalion": "Two of its companies fought beside the South Koreans (Appleman, chapter XXXIII). No claim holds its losses, and the pages read give none."
+            "10th Antiaircraft Artillery Group": "It gave artillery support (Appleman, chapter XXXIII). The pages read give no losses."
+            "17th Field Artillery Battalion": "It gave artillery support (Appleman, chapter XXXIII). The pages read give no losses."
+            "8th Cavalry": "It came up on 30 and 31 October to relieve South Koreans. Its battle is that of 1 November, in the next section."
+  outcome: "Chinese stop the South Korean advance"

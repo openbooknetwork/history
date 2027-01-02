@@ -1,0 +1,32 @@
+lnglat: [127.275, 40.337]
+name: "Task Force Drysdale"
+date: "29 – 30 November 1950"
+result: "The column is cut: about 400 men get through"
+source: "https://en.wikipedia.org/wiki/Battle_of_Chosin_Reservoir"
+default_language: en
+images: [douglas-drysdale-1950]
+families:
+  britain: { color: "#4f6d1f", color_dark: "#a9cf5f" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "Task Force Drysdale"
+    color: britain
+    commanders: ["Douglas Drysdale"]
+    strength: "About 900 men and 29 tanks, or about 1,000 men*"
+    casualties: "About 320: 162 killed or missing and 159 wounded*"
+    forces:
+      - name: "Britain"
+        color: britain
+        commanders: []
+        strength: "235*"
+        casualties: "18 killed or missing and 43 wounded*"
+      - name: "United States"
+        color: usa
+        commanders: ["John McLaughlin"]
+        strength: "205 marines in one company and 190 soldiers in another, with headquarters, truck and tank crews*"
+        casualties: "8 killed or missing and 40 wounded in the marine company, 100 and 19 in the army company*"
+  - name: "China"
+    color: china
+    commanders: ["Chen Ting"]
+    strength: "Parts of the 58th and 60th Divisions*"

@@ -1,0 +1,228 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# Each page shows the front of its opening day, as the map design gives it. What moved later is in the routes and the
+# text. The coordinates in `what` are approximate, read off the rough zones and the distances the sources give.
+unsan-surrounded:
+  bbox: [125.62, 39.79, 126.06, 40.06]
+  zones: [north-korea-1950, un-held-1950-11-01]
+  routes:
+    - id: 5th-cavalry-1950-turtle-head-bend
+      family: usa
+      stations: ["Yongsan-dong", "the Turtle Head Bend"]
+      passage: "Appleman, chapter XXXIV, Unsan: the patrol and the two companies sent north from Yongsan-dong on 1 November"
+      basis: sourced
+      why: "Appleman has a patrol, then two companies of the 5th Cavalry, go north from Yongsan-dong by the main road and find it blocked just south of the bend (020.2)."
+  markers:
+    unsan-november: { name: "Unsan", what: "the town the 8th Cavalry stands round, under the card's swords; about 39.972 N 125.803 E, as the battle's plan has it", note: "The 8th Cavalry stands on three sides, 1 November 1950", holder: un-held, basis: sourced, rank: 1 }
+    turtle-head-bend: { name: "the Turtle Head Bend", what: "the bend of the Kuryong six air miles south of Unsan; the ridge across the road lies just south of it; about 39.907 N 125.751 E, the reconstruction of the battle's plan", note: "The Chinese block the road by noon, 1 November 1950", holder: contested, basis: sourced, why: "The road was the Americans' until the Chinese took the ridge on this day (020.2).", rank: 2 }
+    camels-head-bend: { name: "the Camel's Head Bend", what: "the bend of the Kuryong three air miles south-west of Unsan, where the Nammyon flows in; the 3rd Battalion and its bridge are just north of it; about 39.935 N 125.782 E, the reconstruction of the battle's plan", note: "The 3rd Battalion guards the bridge, 1 November 1950", holder: un-held, basis: sourced }
+    ipsok: { name: "Ipsok", what: "the village south of the Kuryong, in the sector of the South Korean 1st Division, on the one road that leads out to the east; about 39.91 N 125.90 E", holder: un-held, basis: reconstruction, why: "The sources put it south of the Kuryong, on the road from the ford to Yongbyon (020.13, 020.42), and give no distance." }
+    yongsan-dong: { name: "Yongsan-dong", what: "the village south of Unsan with the command post of the US 1st Cavalry Division; about 39.85 N 125.82 E", note: "Command post of the American 1st Cavalry Division", holder: un-held, basis: sourced }
+  unmarked:
+    the Samtan: "the river of the base map, east of the town; it is a line and no place"
+    the Nammyon: "a small river by the Camel's Head Bend, which is marked"
+    the Kuryong: "a river, marked by its two bends"
+    Yongbyon: "the next town on the road out to the east, at the edge of the frame"
+    Sinuiju: "far west of the frame; the page names it in a clause for the first jets and for the farthest Americans"
+    Chonggo-dong: "far west of the frame; named in a clause for the farthest Americans"
+    the Yalu: "north and west of the frame"
+
+sudong:
+  bbox: [126.95, 39.8, 127.8, 40.58]
+  zones: [north-korea-1950, un-held-1950-11-03]
+  routes:
+    - id: 7th-marines-1950-sudong
+      family: usa
+      stations: ["Majon-dong", "Sudong", "Chinhung-ni"]
+      passage: "Montross and Canzona, chapter VI, The Battle of Sudong; Appleman, chapter XXXVIII, 7th Marines Clear Road to Reservoir"
+      basis: sourced
+      why: "One road leads up the valley. The regiment came up it on 2 November, was attacked just south of Sudong on the 3rd, and went through Sudong to Chinhung-ni on the 4th (020.44, 020.50)."
+    - id: 124th-division-1950-chinhung-ni
+      family: china
+      stations: ["Sudong", "the hills north of Chinhung-ni"]
+      passage: "Montross and Canzona, chapter VI, End of NKPA Tank Regiment: the night of 3 November"
+      basis: reconstruction
+      why: "Two Chinese regiments fell back some three miles from Sudong in the night of 3 November, to a line on the two hills north of Chinhung-ni (020.49). Their path is not given: the line is drawn through the hills beside the road."
+  markers:
+    hamhung-november: { name: "Hamhung", what: "the city in the plain from which the marines come; about 39.92 N 127.54 E", note: "The 7th Marines set out from here, 1 November 1950", holder: un-held, basis: sourced }
+    majon-dong: { name: "Majon-dong", what: "the village seven road miles below Sudong, near which the marines took over from the South Koreans; about 40.05 N 127.38 E", note: "The marines relieve the South Koreans, 2 November 1950", holder: un-held, basis: sourced }
+    sudong: { name: "Sudong", what: "the village just north of the marines' first night position, under the card's swords; about 40.13 N 127.33 E", note: "The marines pass through it on 4 November 1950", holder: north-korea, basis: sourced, rank: 1 }
+    chinhung-ni: { name: "Chinhung-ni", what: "the village at the foot of the climb, six road miles above Sudong; about 40.17 N 127.30 E", note: "The last North Korean tanks are destroyed, 4 November 1950", holder: north-korea, basis: sourced, rank: 2 }
+    funchilin-pass-november: { name: "Funchilin Pass", what: "the climb to the plateau, with Hills 891 and 987 at its foot; about 40.21 N 127.29 E", note: "The Chinese hold the two hills below it to 6 November 1950", holder: north-korea, basis: sourced, rank: 3 }
+    chosin-reservoir-early-november: { name: "the Chosin Reservoir", what: "the lake at the end of the road; the marker stands on its south end, about 40.40 N 127.25 E", note: "Where the road from Hamhung leads", holder: north-korea, basis: sourced }
+  unmarked:
+    Hill 698: "over the marines' first position, under the icon of Sudong"
+    Hill 727: "over the marines' first position, under the icon of Sudong"
+    Hill 891: "at the foot of Funchilin Pass, which is marked"
+    Hill 987: "at the foot of Funchilin Pass, which is marked"
+    Hagaru-ri: "on the way by which the Chinese had come; the marker of the reservoir stands for that side"
+    Kanggye: "west of the frame, on the way by which the Chinese had come"
+    Yudam-ni: "on the way by which the Chinese had come; a later section marks it"
+    Manpo: "far to the north-west, where the Chinese had crossed the Yalu"
+    the Yalu: "far north of the frame"
+
+chongchon-bridgehead:
+  bbox: [125.33, 39.48, 126.17, 39.99]
+  zones: [north-korea-1950, un-held-1950-11-03]
+  routes:
+    - id: 27th-brigade-1950-pakchon
+      family: britain
+      stations: ["Taechon", "Pakchon"]
+      passage: "Appleman, chapter XXXV, Action North of the River: 3 November"
+      basis: sourced
+      why: "Appleman has the brigade move from Taechon into its positions round Pakchon by the evening of 3 November (020.60, 020.116). The line follows the valley of the Taeryong."
+    - id: south-korean-1st-division-1950-chongchon
+      family: south-korea
+      stations: ["Yongbyon", "Anju"]
+      passage: "Appleman, chapter XXXV, Action North of the River: 3 and 4 November"
+      basis: reconstruction
+      why: "The division had its headquarters at Yongbyon on 1 November (020.42). It went back through the American 19th Infantry, which stood north-east of Anju, and was over the river before noon on the 4th (020.59). The line between is inferred, and ends at the crossings by Anju."
+    - id: 38th-army-1950-hill-622
+      family: china
+      stations: ["Won-ni", "Hill 622"]
+      passage: "Appleman, chapter XXXV, Action North of the River: 3 and 4 November"
+      basis: reconstruction
+      why: "The Chinese had pressed the South Koreans back to the area of Won-ni, four miles north-east of Kunu-ri, and on 4 November struck the hill three miles north-east of it (020.61). That they came by Won-ni is inferred from the two places."
+  markers:
+    anju: { name: "Anju", what: "the town on the south bank, with the bridges the bridgehead protects; about 39.62 N 125.66 E", note: "The bridges behind the bridgehead", holder: un-held, basis: sourced }
+    kunu-ri-november: { name: "Kunu-ri", what: "the town on the south side of the river, on the right flank of the Eighth Army; about 39.70 N 125.90 E", note: "The Chinese attack is stopped, 4 November 1950", holder: un-held, basis: sourced, rank: 2 }
+    hill-622: { name: "Hill 622", what: "the mountain three miles north-east of Kunu-ri, over the town and the valley; about 39.73 N 125.94 E", note: "It changes hands several times, 4 November 1950", holder: un-held, basis: sourced, why: "On 3 November, when the page opens, South Korean troops hold it. It is fought over on the 4th, and at dark they have its north-west ridge (020.61).", rank: 1 }
+    hill-123: { name: "Hill 123", what: "the hill at the left end of the American 19th Infantry, four miles north of the river; about 39.70 N 125.68 E", note: "Overrun from the rear in the night of 5 November 1950", holder: un-held, basis: reconstruction, why: "Appleman has it near a small village four miles above the river, at the edge of the gap of five miles to the brigade at Pakchon. The point is measured from that." }
+  unmarked:
+    the Chongchon: "the river of the base map, through the middle of the frame"
+    the Kuryong: "a river of the base map; no source read gives the place where the Chinese crossed it"
+    the Taeryong: "a river of the base map, at the west end of the bridgehead"
+    Pakchon: "the end of a route, and the place of the next page's battle, which marks it"
+    Taechon: "the start of a route, which names it"
+    Yongbyon: "the start of a route, which names it"
+    Won-ni: "the start of a route, which names it"
+    Chongju: "west of the frame, where the Australians left last"
+    Kusong: "north-west of the frame, where the two American regiments came back from"
+    Unsan: "north of the frame; the page before tells it"
+    Wisconsin: "the home of a soldier, in the United States"
+
+pakchon:
+  bbox: [125.4, 39.57, 125.8, 39.81]
+  zones: [north-korea-1950, un-held-1950-11-05]
+  routes:
+    - id: chinese-1950-pakchon-battery
+      family: china
+      stations: ["the hills east of Pakchon", "the battery below Pakchon"]
+      passage: "Appleman, chapter XXXV, Action North of the River: the night of 4 November"
+      basis: reconstruction
+      why: "Appleman has the force move east round Pakchon in the night and open fire on the guns from the east (020.74). Its path through the hills is inferred."
+    - id: australians-1950-pakchon
+      family: britain
+      stations: ["the west bank of the Taeryong", "the ridge below Pakchon"]
+      passage: "Appleman, chapter XXXV, Action North of the River: 5 November; Australian War Memorial, Pakchon"
+      basis: reconstruction
+      why: "The battalion stood west of the river opposite the town, crossed to the east side, passed through the Argylls and attacked north (020.73, 020.76). Where it crossed is not given: the line goes over the river south of the ridge and turns north to it."
+    - id: 27th-brigade-1950-chongchon
+      family: britain
+      stations: ["Pakchon", "the first hills north of the Chongchon"]
+      passage: "Appleman, chapter XXXV, Action North of the River: 5 November"
+      basis: sourced
+      why: "The brigade and the guns go back down the road to a perimeter astride it, on the first line of hills, 4,000 to 6,000 yards north of the Chongchon."
+  markers:
+    pakchon: { name: "Pakchon", what: "the town on the east bank of the Taeryong; about 39.73 N 125.58 E", note: "The brigade gives it up, 5 November 1950", holder: un-held, basis: sourced, why: "The brigade holds it when the page opens and leaves it on the same day (020.73, 020.76). No claim has the Chinese fight for the town itself: they pass round it." }
+    pakchon-battery: { name: "the battery below Pakchon", what: "the guns beside the road and its bridge, two and a half miles south of the town; about 39.695 N 125.59 E", note: "Battery C fires 1,400 rounds, 5 November 1950", holder: un-held, basis: sourced, rank: 2 }
+    pakchon-ridge: { name: "the ridge below Pakchon", what: "the high ground east of the road, two miles below the town; about 39.705 N 125.61 E", note: "The Australians take it, and lose part of it by night", holder: contested, basis: reconstruction, why: "Appleman has the high ground two miles below the town, and the Australian War Memorial a ridge line east of Pakchon. The point joins the two.", rank: 1 }
+  unmarked:
+    the Taeryong: "the river of the base map, beside the town"
+    the Chongchon: "the river of the base map, at the south edge of the frame"
+    the Yalu: "far north of the frame; the page's last part tells the order from the air without a place on this map"
+    Sinuiju: "far west of the frame; named only to leave its raid to the next page"
+    Rashin: "far north-east of the frame; named as one of the two things spared"
+
+the-hidden-army:
+  bbox: [124.0, 39.45, 128.0, 42.05]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-11-07]
+  routes:
+    - id: 9th-army-group-1950-jian
+      family: china
+      stations: ["Jian", "Manpo", "the Chosin Reservoir"]
+      passage: "Mossman, chapter III, The Enemy: the IX Army Group; the Chinese chronology on Sina, 7 November"
+      basis: reconstruction
+      why: "One of the three armies crossed from Jian to Manpo and moved south-east to the reservoir, by night and on side roads (020.88, 020.89). The road is not given: the line goes by the valleys, as the 42nd Army did in October by Kanggye and Yudam-ni (020.56)."
+    - id: 9th-army-group-1950-linjiang
+      family: china
+      stations: ["Linjiang", "the Chosin Reservoir"]
+      passage: "Mossman, chapter III, The Enemy: the IX Army Group; the Chinese chronology on Sina, 7 November"
+      basis: reconstruction
+      why: "The two other armies crossed at Linjiang and moved south-east to the reservoir (020.88). Only the two ends are given, and the way between them is inferred."
+    - id: 42nd-army-1950-tokchon
+      family: china
+      stations: ["the Chosin Reservoir", "Tokchon"]
+      passage: "Appleman, chapter XXXIX: the 42nd Army moves to the right flank of the Eighth Army"
+      basis: reconstruction
+      why: "Appleman has the army slip south-west from the area of the reservoir to the right flank of the Eighth Army, and its prisoners were taken round Tokchon from 13 November (020.92, 020.119). Its path over the mountains is inferred."
+  markers:
+    jian-november: { name: "Jian", what: "the crossing place on the Chinese bank of the Yalu, opposite Manpo; about 41.12 N 126.18 E", note: "One army crosses here, November 1950", holder: china, basis: sourced }
+    linjiang: { name: "Linjiang", what: "the crossing place higher up the Yalu, on the Chinese bank; about 41.81 N 126.91 E", note: "Two armies cross here, November 1950", holder: china, basis: sourced }
+    dayudong: { name: "Dayudong", what: "Peng Dehuai's command post, north-west of Pukchin; about 40.25 N 125.6 E", note: "Peng's command meets, 13 November 1950", holder: north-korea, basis: reconstruction, why: "The Chinese chronology has it north-west of Pukchin and gives no distance. The point is measured from Pukchin." }
+    chosin-reservoir-mid-november: { name: "the Chosin Reservoir", what: "the lake the 9th Army Group marches to; about 40.5 N 127.2 E", note: "The 9th Army Group gathers in the hills round it", holder: north-korea, basis: sourced }
+    sinuiju-november: { name: "Sinuiju", what: "the town at the lower bridges over the Yalu; about 40.1 N 124.4 E", note: "Raided by 79 bombers, 8 November 1950", holder: north-korea, basis: sourced }
+  unmarked:
+    the Yalu: "the river of the base map and the edge of China"
+    Manpo: "a station of a route, across the river from Jian"
+    Tokchon: "the end of a route, which names it; the next section marks it"
+    Pukchin: "named only to place Dayudong"
+    Taegwan-dong: "a point of the line in the Chinese plan, which no source read draws"
+    Onjong: "a point of the line in the Chinese plan"
+    Myohyang-san: "a point of the line in the Chinese plan"
+    Pyongnam-jin: "a point of the line in the Chinese plan; no source read gives its site"
+    Kujin-ni: "a point of the line in the Chinese plan; no source read gives its site"
+    Changjin: "a point of the line in the Chinese plan, close to the reservoir"
+    Hwangcho Pass: "a place the Chinese gave up; no source read says which pass it is on the American maps"
+    Mount Feihu: "a place the Chinese gave up; no source read says which hill it is on the American maps"
+    Pakchon: "a place the Chinese gave up; the page before marks it"
+    Koto-ri: "named for the march of the marines, close below the reservoir"
+    Hagaru-ri: "at the south end of the reservoir, under its icon; the next page marks it"
+    Yudam-ni: "at the reservoir, under its icon; the next section marks it"
+
+to-end-the-war:
+  bbox: [124.75, 39.3, 128.95, 41.6]
+  zones: [china-1950, north-korea-1950, south-korea-1950, un-held-1950-11-24]
+  routes:
+    - id: 21st-infantry-1950-chongju
+      family: usa
+      stations: ["Kasan", "the road more than halfway to Chongju"]
+      passage: "Mossman, chapter IV, The Battle of the Chongchon: the I Corps on 24 November"
+      basis: reconstruction
+      why: "Mossman has one American regiment march more than halfway to Chongju by the coast road (020.102). That it set out near Kasan is inferred from the line of 21 November in the Chinese account (020.119)."
+    - id: south-korean-1st-division-1950-taechon
+      family: south-korea
+      stations: ["Pakchon", "the Taeryong four miles short of Taechon"]
+      passage: "Mossman, chapter IV, The Battle of the Chongchon: the South Korean 1st Division on 24 November"
+      basis: reconstruction
+      why: "The division went up both sides of the Taeryong to within four miles of Taechon, ten miles from its start (020.102). That it started near Pakchon is inferred from the distance and the river."
+    - id: 25th-division-1950-unsan
+      family: usa
+      stations: ["Yongsan-dong", "the Kuryong below Unsan"]
+      passage: "Mossman, chapter IV, The Battle of the Chongchon: the 25th Division on 24 November; Stewart, the attack of 24 November"
+      basis: reconstruction
+      why: "The division moved north on both sides of the Kuryong towards Unsan, some miles on the first day (020.101). That it started near Yongsan-dong is inferred from the line of 21 November (020.119)."
+    - id: 17th-infantry-1950-hyesanjin
+      family: usa
+      stations: ["Iwon", "Hyesanjin"]
+      passage: "Appleman, chapter XXXVIII, U.S. 7th Infantry Division Reaches Manchurian Border"
+      basis: sourced
+      why: "The regiment landed at Iwon on 29 October and entered Hyesanjin on 21 November (020.103, 020.104). The line follows the mountain road between the two."
+  markers:
+    chongju: { name: "Chongju", what: "the first goal of the attack, on the coast road in the west; about 39.69 N 125.21 E", note: "The Americans come halfway to it, 24 November 1950", holder: north-korea, basis: sourced }
+    taechon: { name: "Taechon", what: "the goal of the South Korean 1st Division; about 39.92 N 125.49 E", note: "The South Koreans stop four miles short, 24 November 1950", holder: north-korea, basis: sourced }
+    hagaru-ri-november: { name: "Hagaru-ri", what: "the town at the south end of the Chosin Reservoir; about 40.38 N 127.25 E", note: "Held by the marines since 15 November 1950", holder: un-held, basis: sourced }
+    iwon: { name: "Iwon", what: "the landing place on the north-east coast; about 40.32 N 128.62 E", note: "The US 7th Division lands from 29 October 1950", holder: un-held, basis: sourced }
+    hyesanjin: { name: "Hyesanjin", what: "the town on the Yalu; about 41.4 N 128.18 E", note: "Americans on the Yalu since 21 November 1950", holder: un-held, basis: sourced }
+  unmarked:
+    the Yalu: "the river of the base map and the edge of China"
+    the Chongchon: "the river of the base map, behind the line the attack starts from"
+    the Chosin Reservoir: "the lake at Hagaru-ri, which is marked; the base map has no lake of its size, and it is too small to draw in this frame"
+    the Taeryong: "a river of the base map, along a route"
+    the Kuryong: "a river of the base map, along a route"
+    Unsan: "the goal of a route, and a place where the Chinese wait"
+    Onjong: "a goal of the American IX Corps, north of its first day"
+    Huichon: "a goal of the American IX Corps, north of its first day"
+    Kusong: "a place where the Chinese wait, between Chongju and Unsan"
+    Kasan: "the start of a route, which names it"
+    Yongsan-dong: "the start of a route, which names it"
+    Tokchon: "behind the South Koreans' start; the next section marks it"

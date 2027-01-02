@@ -1,0 +1,19 @@
+lnglat: [127.275, 40.473]
+name: "East of the Chosin Reservoir"
+date: "27 November – 1 December 1950"
+result: "Chinese victory; the American force east of the reservoir is destroyed"
+source: https://en.wikipedia.org/wiki/Task_Force_Faith
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Allan MacLean", "Don Faith"]
+    strength: "About 2,500 men, or 3,300*"
+    casualties: "1,000 of 2,500 killed, wounded, captured or left to die of wounds; or a few more than 1,000 of about 2,500 came back, 385 of them fit to fight*"
+  - name: "China"
+    color: china
+    commanders: ["Song Shilun"]
+    strength: "The 80th Division and a regiment of another; also the main force of the 81st by 30 November*"

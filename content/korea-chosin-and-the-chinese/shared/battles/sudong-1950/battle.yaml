@@ -1,0 +1,29 @@
+lnglat: [127.335, 40.118]
+name: "Battle of Sudong"
+date: "3–7 November 1950"
+result: "American victory: the Chinese are gone on the morning of 7 November"
+source: https://www.gutenberg.org/cache/epub/65009/pg65009.txt
+default_language: en
+images: [homer-litzenberg-1950]
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  china: { color: "#a8322d", color_dark: "#e88a7d" }
+  north-korea: { color: "#7b3fa0", color_dark: "#bd8fe0" }
+sides:
+  - name: "US 7th Marines"
+    color: usa
+    commanders: ["Homer Litzenberg"]
+    casualties: "46 killed, 262 wounded and 6 missing in the regiment, 2 to 7 November; or 61 killed, 9 dead of wounds, 162 wounded and 1 missing in the whole 1st Marine Division, 2 to 4 November*"
+  - name: "China and North Korea"
+    color: china
+    forces:
+      - name: "Chinese 124th Division"
+        color: china
+        commanders: []
+        strength: "Three regiments, the 370th, 371st and 372nd*"
+        casualties: "By American count, about 700 killed on 3 November, or 662 dead in one battalion's zone*"
+      - name: "North Korean 344th Tank Regiment"
+        color: north-korea
+        commanders: []
+        strength: "Five tanks on 2 November*"
+        casualties: "Its last four tanks, on 4 November*"

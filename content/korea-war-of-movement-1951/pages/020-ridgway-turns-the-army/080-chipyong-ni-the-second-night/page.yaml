@@ -1,0 +1,46 @@
+# Written by content/korea-war-of-movement-1951/.plans/chipyong-ni-1951.mjs. Change it there and run it again.
+title: "The Second Night and the Tanks"
+date: "14–15 February 1951"
+when: { from: 1951-02-14, to: 1951-02-15 }
+zones: []
+routes: []
+sources:
+  - "Billy C. Mossman, Ebb and Flow, November 1950 – July 1951, US Army official history, chapter XV."
+  - "Russell A. Gugeler, Combat Actions in Korea, US Army, \"Chipyong-ni\" and \"Task Force Crombez\"."
+  - "US Army, The Korean War: Restoring the Balance, 25 January – 8 July 1951."
+  - "Wikipedia, Battle of Chipyong-ni, for the memoir of Xu Guofu."
+bbox: [127.59738, 37.39222, 127.67096, 37.49988]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, path: [[127.61436, 37.39358], [127.61368, 37.40715], [127.6151, 37.42062], [127.62002, 37.43158], [127.62681, 37.44334], [127.6327, 37.45238], [127.63564, 37.45962], [127.63326, 37.4646], [127.63259, 37.46794], [127.63417, 37.47183], [127.637, 37.475]], width: 35, id: route-24a, name: 'Route 24A, the western road south'}
+  units:
+    - {side: usa, type: infantry, at: [127.63632, 37.48215], width: 1150, depth: 280, facing: 355, id: us-1st-battalion, name: '1st Battalion of the US 23rd Infantry, with Companies A and C in the line', bow: 140}
+    - {side: usa, type: infantry, at: [127.64606, 37.47554], width: 950, depth: 280, facing: 90, id: us-3rd-battalion, name: 3rd Battalion of the US 23rd Infantry, bow: 130}
+    - {side: usa, type: infantry, at: [127.64175, 37.46849], width: 620, depth: 280, facing: 155, id: us-2nd-battalion, name: 2nd Battalion of the US 23rd Infantry, bow: 60}
+    - {side: un-battalions, type: infantry, at: [127.6284, 37.47364], width: 1150, depth: 280, facing: 255, id: french-battalion, name: The French battalion under Ralph Monclar, bow: 130}
+    - {side: usa, type: infantry, at: [127.63553, 37.46722], width: 320, depth: 280, facing: 180, id: company-b, name: 'Company B, on the hill it has won back'}
+    - {side: usa, type: infantry, at: [127.63553, 37.47016], width: 320, depth: 280, facing: 180, id: ranger-company, name: 'The Ranger company, which fights for the lost hill'}
+    - {side: usa, type: infantry, at: [127.63972, 37.47211], width: 320, depth: 280, facing: 180, id: company-g, name: 'Company G, which lost its hill at about 03:00'}
+    - {side: usa, type: armour, at: [127.63213, 37.47328], width: 320, depth: 280, facing: 20, id: crombez-tanks, name: 'The tanks of Marcel Crombez: 23 set out, with 160 infantrymen riding on them'}
+    - {side: usa, type: infantry, at: [127.60587, 37.39584], width: 800, depth: 300, facing: 10, id: us-5th-cavalry-infantry, name: 'Two battalions of the US 5th Cavalry Regiment, who fight south of Goksu-ri'}
+    - {side: usa, type: infantry, at: [127.62229, 37.39584], width: 800, depth: 300, facing: 10, id: us-5th-cavalry-infantry, name: 'Two battalions of the US 5th Cavalry Regiment, who fight south of Goksu-ri'}
+    - {side: china, type: infantry, at: [127.63632, 37.49083], width: 950, depth: 280, facing: 180, id: chinese-north, name: Chinese troops north of the ring}
+    - {side: china, type: infantry, at: [127.65794, 37.475], width: 950, depth: 280, facing: 270, id: chinese-east, name: Chinese troops east of the ring}
+    - {side: china, type: infantry, at: [127.65036, 37.45781], width: 800, depth: 280, facing: 330, id: chinese-south, name: Chinese troops on Hill 397}
+    - {side: china, type: infantry, at: [127.61606, 37.47391], width: 1050, depth: 280, facing: 80, id: chinese-west, name: Chinese troops west of the ring}
+    - {side: china, type: infantry, at: [127.62625, 37.41936], width: 900, depth: 280, facing: 190, id: chinese-goksu-ri, name: 'A regiment of the Chinese 126th Division, at Goksu-ri'}
+  arrows:
+    - {side: china, path: [[127.64606, 37.46007], [127.64153, 37.46215], [127.63632, 37.46559]], width: 110, id: chinese-south, name: 'The hardest attack of the night, off Hill 397 against Company G'}
+    - {side: china, path: [[127.63745, 37.48929], [127.63745, 37.48676], [127.63711, 37.48432]], width: 100, id: chinese-north, name: The attack on Companies A and C}
+    - {side: china, path: [[127.65602, 37.47609], [127.65228, 37.47618], [127.64889, 37.476]], width: 100, id: chinese-east, name: The attack on Companies I and K}
+    - {side: usa, path: [[127.63677, 37.47934], [127.6366, 37.4759], [127.63621, 37.47156]], width: 70, id: company-b, name: Company B and the Rangers go south for the lost hill}
+    - {side: usa, path: [[127.61436, 37.39358], [127.61368, 37.40715], [127.6151, 37.42062], [127.62002, 37.43158], [127.62681, 37.44334], [127.6327, 37.45238], [127.63564, 37.45962], [127.63326, 37.4646], [127.63259, 37.46794], [127.63213, 37.47152]], width: 85, id: crombez-tanks, name: 'Crombez and the tanks, from 15:45 to about 17:15 on 15 February'}
+    - {side: china, path: [[127.65398, 37.45555], [127.65907, 37.45329], [127.6653, 37.45238]], width: 90, id: chinese-south, name: The Chinese leave Hill 397, style: dashed}
+    - {side: china, path: [[127.63632, 37.49237], [127.63609, 37.49535], [127.63632, 37.49897]], width: 90, id: chinese-north, name: The Chinese leave in the evening and the night of 15 February, style: dashed}
+    - {side: china, path: [[127.65986, 37.475], [127.66417, 37.47527], [127.66926, 37.475]], width: 90, id: chinese-east, name: The Chinese leave in the evening and the night of 15 February, style: dashed}
+    - {side: china, path: [[127.61414, 37.47391], [127.60927, 37.47419], [127.60361, 37.47391]], width: 90, id: chinese-west, name: The Chinese leave in the evening and the night of 15 February, style: dashed}
+  clashes:
+    - {at: [127.61753, 37.42524], size: 300}
+    - {at: [127.63564, 37.45962], size: 260}
+markers: [chipyong-ni-the-second-night-chiles, chipyong-ni-the-second-night-hill-397, chipyong-ni-the-second-night-goksu-ri, chipyong-ni-the-second-night-crombez]

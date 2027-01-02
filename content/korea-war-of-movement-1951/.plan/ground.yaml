@@ -1,0 +1,1444 @@
+story: korea-war-of-movement-1951
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - hangang
+  - imjin
+  - jinwi
+  - namhan
+  - paroho
+  - soyang
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: 'the open sea: the coast cuts it. It takes in Geoje and Jeju, since no claim has northern troops there'
+    from: [129.9, 37.2]
+    to: [125.3, 36.85]
+    points: 10
+    km: 1168.5
+  - 'n': 2
+    kind: estimate
+    why: >-
+      the open sea: the coast cuts it. It runs up the west coast with Inchon and its islands inside, then round the west and the north of Ganghwa with Gyodong
+      and Seongmo beside it, to the mouth of the Han; Ganghwa is southern by inference (020.14, 020.15)
+    from: [125.3, 36.85]
+    to: [126.55, 37.781]
+    points: 12
+    km: 192.1
+  - 'n': 3
+    kind: estimate
+    why: 'the open sea: the coast cuts it. It runs into the bay of Asan; the islands north of it go with the coast opposite'
+    from: [125.3, 36.85]
+    to: [126.8, 37.02]
+    points: 6
+    km: 137.8
+  - 'n': 4
+    kind: estimate
+    why: 'the open sea: the coast cuts it. It runs to the coast south of Namyang; the islands north of it go with the coast opposite'
+    from: [125.3, 36.85]
+    to: [126.74, 37.075]
+    points: 4
+    km: 133.1
+  - 'n': 5
+    kind: estimate
+    why: 'the open sea: the coast cuts it. It runs between the islands of Ansan and those of Inchon to the coast north of Ansan'
+    from: [125.3, 36.85]
+    to: [126.67, 37.345]
+    points: 5
+    km: 140.4
+  - 'n': 6
+    kind: estimate
+    why: >-
+      the strait between Ganghwa and the land, and the sea round Ganghwa, Gyodong and Seongmo: southern by inference, from the southern police and militia there
+      (020.14, 020.15)
+    from: [126.55, 37.781]
+    to: [126.55, 37.781]
+    points: 17
+    km: 116
+  - 'n': 7
+    kind: estimate
+    why: 'the open sea round Ulleungdo: the coast cuts it. No claim has northern troops there'
+    from: [130.7, 37.5]
+    to: [130.7, 37.5]
+    points: 5
+    km: 75.2
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the beachhead round the port of Hungnam, from which the last troops sailed on 24 December (010.9); no claim gives its width, and its size is a guess (a
+      circle of 7 km)
+    from: [127.62, 39.893]
+    to: [127.62, 39.893]
+    points: 25
+    km: 43.9
+  - 'n': 9
+    kind: sourced
+    claim: '010.8'
+    feature: hangang
+    from: [126.5501, 37.7811]
+    to: [126.6515, 37.7812]
+    points: 7
+    km: 10.5
+  - 'n': 10
+    kind: sourced
+    claim: '010.120'
+    feature: hangang
+    from: [126.5501, 37.7811]
+    to: [126.6515, 37.7812]
+    points: 7
+    km: 10.5
+  - 'n': 11
+    kind: estimate
+    why: >-
+      the Han from its mouth to the Imjin in April: inferred from the front along the Imjin above it (030.72, 030.119) and from the brigade that guarded the
+      Gimpo peninsula on 28 April (040.106)
+    from: [126.5501, 37.7811]
+    to: [126.6515, 37.7812]
+    points: 7
+    km: 10.5
+  - 'n': 12
+    kind: estimate
+    why: 'the Han from its mouth to the Imjin on 3 June: inferred from the front of the end of June, which ran from the mouth of the Imjin (050.120)'
+    from: [126.5501, 37.7811]
+    to: [126.6515, 37.7812]
+    points: 7
+    km: 10.5
+  - 'n': 13
+    kind: sourced
+    claim: '050.120'
+    feature: hangang
+    from: [126.5501, 37.7811]
+    to: [126.6515, 37.7812]
+    points: 7
+    km: 10.5
+  - 'n': 14
+    kind: estimate
+    why: >-
+      the Han from its mouth to Gimpo, the edge of the southern ground on the Gimpo peninsula: inferred from the troops on the river above it (020.28) and from
+      the brigade that guarded the peninsula in April (040.106)
+    from: [126.5501, 37.7811]
+    to: [126.7951, 37.6121]
+    points: 15
+    km: 36.1
+  - 'n': 15
+    kind: estimate
+    why: 'the Han along the Gimpo peninsula, the peninsula southern and the far bank given up: inferred from the retreat to the bridgehead (010.47, 010.48)'
+    from: [126.5501, 37.7811]
+    to: [126.7951, 37.6121]
+    points: 15
+    km: 36.1
+  - 'n': 16
+    kind: sourced
+    claim: '020.28'
+    feature: hangang
+    from: [126.7951, 37.6121]
+    to: [126.8563, 37.5715]
+    points: 3
+    km: 7.1
+  - 'n': 17
+    kind: sourced
+    claim: '020.28'
+    feature: hangang
+    from: [126.8563, 37.5715]
+    to: [127.0976, 37.5282]
+    points: 13
+    km: 25.1
+  - 'n': 18
+    kind: estimate
+    why: >-
+      the Han from Gimpo to the east of Seoul on 7 March: inferred from the troops on it since 10 February (020.28) and from the crossing of 7 March, which was
+      made farther east (030.21)
+    from: [126.7951, 37.6121]
+    to: [127.0976, 37.5282]
+    points: 15
+    km: 32.2
+  - 'n': 19
+    kind: estimate
+    why: >-
+      the Han below Seoul in the second half of March, the far bank still northern: inferred from the troops on the river since 10 February (020.28), when Seoul
+      was entered (030.41) and the tanks drove up Route 1 (030.59)
+    from: [126.7951, 37.6121]
+    to: [126.8563, 37.5715]
+    points: 3
+    km: 7.1
+  - 'n': 20
+    kind: estimate
+    why: >-
+      the Han below Seoul from 28 April to 20 May: inferred from the South Korean 1st Division, whose sector began at the river, and the brigade on the Gimpo
+      peninsula (040.106), with the North Koreans near Haengju on the far bank (040.107)
+    from: [126.7951, 37.6121]
+    to: [126.8563, 37.5715]
+    points: 3
+    km: 7.1
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the south bank of the Han from Seoul up to the west end of the Chinese bridgehead, nine miles north of Gyeongan (020.32): inferred from the troops on the
+      river at Seoul (020.28)
+    from: [127.0976, 37.5282]
+    to: [127.2447, 37.5425]
+    points: 9
+    km: 18.2
+  - 'n': 22
+    kind: estimate
+    why: 'the south bank of the Han to below Yangpyeong: inferred from the Chinese who gave up their ground south of the river on 18 February (020.33)'
+    from: [127.2447, 37.5425]
+    to: [127.42, 37.505]
+    points: 11
+    km: 20.6
+  - 'n': 23
+    kind: estimate
+    why: 'the Han below Yangpyeong, which was northern, to the ground of the regiment at Chipyong-ni (020.48): that the river parted the two sides here is inferred'
+    from: [127.42, 37.505]
+    to: [127.4941, 37.48]
+    points: 4
+    km: 7.6
+  - 'n': 24
+    kind: sourced
+    claim: '010.120'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [127.0175, 38.0199]
+    points: 40
+    km: 65.4
+  - 'n': 25
+    kind: estimate
+    why: >-
+      the vague line of mid-December: north of Yeongpyeong, Hwacheon and Inje, which are drawn as southern, to Yangyang (010.120); the line between these towns
+      is inferred
+    from: [127.0175, 38.0199]
+    to: [128.8, 38.145]
+    points: 12
+    km: 158.1
+  - 'n': 26
+    kind: sourced
+    claim: '010.8'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [126.9679, 38.0028]
+    points: 31
+    km: 56.5
+  - 'n': 27
+    kind: sourced
+    claim: '010.8'
+    from: [126.975, 38]
+    to: [127.2, 38]
+    points: 2
+    km: 19.7
+  - 'n': 28
+    kind: sourced
+    claim: '010.8'
+    from: [127.2, 38]
+    to: [128.4, 38]
+    points: 2
+    km: 105.1
+  - 'n': 29
+    kind: estimate
+    why: from the parallel up to the coast just above Yangyang, the end of the line of December (010.120); that the town was still southern is inferred
+    from: [128.4, 38]
+    to: [128.8, 38.145]
+    points: 4
+    km: 39.3
+  - 'n': 30
+    kind: sourced
+    claim: '010.8'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [126.8406, 37.9811]
+    points: 20
+    km: 39.8
+  - 'n': 31
+    kind: estimate
+    why: >-
+      the wedge south of the Imjin from Gorangpo on the evening of 1 January: about eight miles deep (010.38), with Chilbong-san (010.40) and Deokjeong
+      (010.49), and Dongducheon by inference; Munsan, Paju and Uijeongbu southern; its outline is inferred
+    from: [126.8406, 37.9811]
+    to: [127.2, 38]
+    points: 9
+    km: 55.1
+  - 'n': 32
+    kind: estimate
+    why: >-
+      the bridgehead north of Seoul: Goyang and the hills east of it held by the British 29th Brigade toward Samha-ri (010.66, 010.68, 010.72), Byeokje-ri
+      (010.73), Bugok-ri (010.79) and Uijeongbu (010.48) northern, to the Han east of the city; the line between is inferred
+    from: [126.7951, 37.6121]
+    to: [127.19, 37.598]
+    points: 9
+    km: 47
+  - 'n': 33
+    kind: estimate
+    why: >-
+      from the Han east of Seoul below Kapyong and Chuncheon, both lost after 2 January (010.46), to the coast; Hongcheon southern; no claim gives the front of
+      this day here, and it is inferred
+    from: [127.19, 37.598]
+    to: [129, 37.94]
+    points: 13
+    km: 168
+  - 'n': 34
+    kind: estimate
+    why: >-
+      the line near the 37th parallel from the coast by Pyeongtaek and Anseong (010.111), over the Han below Yeoju, and by the hills four and a half miles south
+      of Wonju (010.99); the line between is inferred
+    from: [126.8, 37.02]
+    to: [128.17, 37.2]
+    points: 13
+    km: 129.8
+  - 'n': 35
+    kind: estimate
+    why: >-
+      above Jecheon and Yeongwol, which the South Korean 7th Division had reached by 8 January (020.2), to Samcheok (010.111); Pyeongchang northern; the line
+      between is inferred
+    from: [128.17, 37.2]
+    to: [129.4, 37.52]
+    points: 8
+    km: 116
+  - 'n': 36
+    kind: estimate
+    why: from the bay of Asan to the Jinwi, to which the probe to Suwon went back (020.19); the line is inferred
+    from: [126.8, 37.02]
+    to: [126.998, 37.047]
+    points: 3
+    km: 17.9
+  - 'n': 37
+    kind: sourced
+    claim: '020.19'
+    feature: jinwi
+    from: [126.9978, 37.047]
+    to: [127.2496, 37.1101]
+    points: 18
+    km: 29
+  - 'n': 38
+    kind: estimate
+    why: >-
+      from the Jinwi to Yeoju, in American hands from 12 January (020.23), and round Hill 247 and the hills by it (010.105, 010.106), Wonju northern; the line
+      between is inferred
+    from: [127.2496, 37.1101]
+    to: [128.17, 37.2]
+    points: 11
+    km: 97.4
+  - 'n': 39
+    kind: estimate
+    why: >-
+      the line through Osan to Yeoju from which the advance to the Han began (020.21), Suwon and Gimnyangjang northern; the claim gives its two ends, and the
+      line from the coast to Osan is inferred
+    from: [126.74, 37.075]
+    to: [127.8, 37.345]
+    points: 10
+    km: 99.4
+  - 'n': 40
+    kind: estimate
+    why: round the north of Wonju, entered again on 23 January (020.61), and back to the line above Jecheon; the line is inferred
+    from: [127.8, 37.345]
+    to: [128.17, 37.2]
+    points: 5
+    km: 43.2
+  - 'n': 41
+    kind: estimate
+    why: >-
+      a few miles north of Suwon, taken on 26 January (020.22), to the Han above Yeoju, before the divisions that stood south of the Han on 29 January (020.25);
+      the line is inferred
+    from: [126.67, 37.345]
+    to: [127.57, 37.359]
+    points: 8
+    km: 80.6
+  - 'n': 42
+    kind: estimate
+    why: >-
+      the tongue of land from Yeoju north to the ring at the Twin Tunnels, about a mile across (020.40, 020.41), three miles south-east of Chipyong-ni (020.39);
+      that the ground behind the ring was southern, and its width, are inferred
+    from: [127.57, 37.359]
+    to: [127.8, 37.345]
+    points: 9
+    km: 35.8
+  - 'n': 43
+    kind: estimate
+    why: from the coast south of Inchon by the north foot of Gwanak-san, taken on 9 February (020.27), the Han not yet reached (020.28); the line is inferred
+    from: [126.67, 37.345]
+    to: [127.19, 37.46]
+    points: 8
+    km: 50.4
+  - 'n': 44
+    kind: estimate
+    why: the west side of the Chinese bridgehead south of the Han, whose west end stood on the river nine miles north of Gyeongan (020.32); its course is inferred
+    from: [127.2447, 37.5425]
+    to: [127.19, 37.46]
+    points: 3
+    km: 10.4
+  - 'n': 45
+    kind: estimate
+    why: the south side of the Chinese bridgehead, four to seven miles below the Han, to the river four miles below Yangpyeong (020.32); its course is inferred
+    from: [127.19, 37.46]
+    to: [127.42, 37.505]
+    points: 5
+    km: 25.6
+  - 'n': 46
+    kind: estimate
+    why: >-
+      between Yangpyeong, northern, and Chipyong-ni, where the US 23rd Regiment had its ring from 3 February (020.48), and on toward Hoengseong; the line is
+      inferred
+    from: [127.4941, 37.48]
+    to: [127.7, 37.495]
+    points: 4
+    km: 18.5
+  - 'n': 47
+    kind: estimate
+    why: the hills north of Hoengseong (020.60, 020.61), and along Route 60 to three miles short of Changdong-ri (020.109); the line between is inferred
+    from: [127.7, 37.495]
+    to: [128.48, 37.555]
+    points: 9
+    km: 72.4
+  - 'n': 48
+    kind: estimate
+    why: from Route 60 to the coast south of Gangneung, before which a battalion still fought on 6 February (020.112); the line is inferred
+    from: [128.48, 37.555]
+    to: [129.25, 37.68]
+    points: 5
+    km: 69.9
+  - 'n': 49
+    kind: estimate
+    why: >-
+      nine miles north of Hoengseong and ten miles north-west of it, where the South Korean regiments stood at nightfall on 11 February, Changbong-ri behind
+      them (020.62); the line between is inferred
+    from: [127.7, 37.495]
+    to: [128.3, 37.56]
+    points: 8
+    km: 59.8
+  - 'n': 50
+    kind: estimate
+    why: in the mountains five miles above Route 20, and on the coast three miles above Jumunjin (020.111); the line between, and from Route 60, is inferred
+    from: [128.3, 37.56]
+    to: [129, 37.97]
+    points: 8
+    km: 81.1
+  - 'n': 51
+    kind: estimate
+    why: >-
+      the Han below and above Yangpyeong to above Yeoju, the ground east of it with Goksu-ri given up (020.78, 020.85): that the river parted the two sides here
+      is inferred
+    from: [127.42, 37.505]
+    to: [127.5529, 37.3679]
+    points: 11
+    km: 21.9
+  - 'n': 52
+    kind: estimate
+    why: >-
+      above Yeoju, then the defence before Wonju: eight miles west of the town to three miles east of it, two miles above it (020.100); Chuam-ni northern
+      (020.105), and the line from Yeoju to there is inferred
+    from: [127.5529, 37.3679]
+    to: [128.005, 37.374]
+    points: 7
+    km: 41.2
+  - 'n': 53
+    kind: estimate
+    why: >-
+      from east of Wonju to the ground north of Pyeongchang, which the South Korean III Corps was ordered to leave only near noon on 14 February (020.113); the
+      line is inferred
+    from: [128.005, 37.374]
+    to: [128.3, 37.56]
+    points: 5
+    km: 37
+  - 'n': 54
+    kind: estimate
+    why: >-
+      the ring at Chipyong-ni, about a mile across, on the low hills close to the town (020.79), the higher hills outside northern (020.80) (a circle of 0.95
+      km)
+    from: [127.6345, 37.4825]
+    to: [127.6345, 37.4825]
+    points: 25
+    km: 6
+  - 'n': 55
+    kind: estimate
+    why: >-
+      between Hoengseong, cleared on 2 March (030.12), and Wonju, and just south of Pyeongchang, which the US 7th Division still had to clear (020.114); the
+      line is inferred
+    from: [127.7, 37.495]
+    to: [128.47, 37.38]
+    points: 9
+    km: 73
+  - 'n': 56
+    kind: estimate
+    why: >-
+      from south of Pyeongchang north-east to the coast just above Jumunjin: inferred from the line from Pyeongchang to Gangneung to which the South Korean III
+      Corps was let back (020.113), Gangneung and Jumunjin southern since 11 February (020.111)
+    from: [128.47, 37.38]
+    to: [129, 37.94]
+    points: 6
+    km: 82.7
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the strip one to two miles deep on the north bank of the Han on both sides of the mouth of the Bukhan, the first day's gain of the US 25th Division
+      (030.21); its outline is inferred
+    from: [127.2447, 37.5425]
+    to: [127.49, 37.515]
+    points: 7
+    km: 25.2
+  - 'n': 58
+    kind: estimate
+    why: >-
+      Line Arizona: from Yangpyeong, three miles above Hoengseong and six miles above Pyeongchang (030.2), reached by 6 and 7 March (030.13); the claim gives
+      these places, and the line between is inferred
+    from: [127.49, 37.515]
+    to: [128.39, 37.457]
+    points: 8
+    km: 80.6
+  - 'n': 59
+    kind: estimate
+    why: >-
+      south of Route 20 in the mountains, which the South Korean III Corps reached only by dark on 13 March (030.123), Soksa-ri and Hajinbu-ri northern, to the
+      pass above Gangneung; the line is inferred
+    from: [128.39, 37.457]
+    to: [128.73, 37.74]
+    points: 7
+    km: 48.5
+  - 'n': 60
+    kind: estimate
+    why: from the mountains west of Gangneung to the coast just above Jumunjin (020.111); the line is inferred
+    from: [128.73, 37.74]
+    to: [129, 37.94]
+    points: 4
+    km: 36.4
+  - 'n': 61
+    kind: estimate
+    why: round the city of Seoul, where South Korean patrols raised the flag on 14 March (030.41); only the city is drawn, and its edge is a guess
+    from: [126.8563, 37.5715]
+    to: [127.12, 37.557]
+    points: 7
+    km: 27.9
+  - 'n': 62
+    kind: estimate
+    why: 'the Han from the east of the city to the crossing of 7 March (030.21): that the far bank was still northern is inferred'
+    from: [127.119, 37.5572]
+    to: [127.1988, 37.5858]
+    points: 5
+    km: 8
+  - 'n': 63
+    kind: estimate
+    why: >-
+      some miles above Line Arizona on both sides of the lower Bukhan and toward Hongcheon, which was entered on 15 March (030.27); how far the advance had come
+      by 14 March is inferred
+    from: [127.1988, 37.5858]
+    to: [128.39, 37.61]
+    points: 12
+    km: 109.8
+  - 'n': 64
+    kind: estimate
+    why: >-
+      along Route 20 by Soksa-ri and Hajinbu-ri, which the South Korean III Corps reached by dark on 13 March (030.123): the edge runs just north of the two
+      places, by inference
+    from: [128.39, 37.61]
+    to: [128.73, 37.74]
+    points: 6
+    km: 35.1
+  - 'n': 65
+    kind: estimate
+    why: the west side of the strip along Route 1 from Seoul to Munsan, up which the tanks drove on 23 March (030.59); its width is a guess
+    from: [126.8563, 37.5715]
+    to: [126.747, 37.849]
+    points: 5
+    km: 32.7
+  - 'n': 66
+    kind: estimate
+    why: 'the Imjin at Munsan, where the paratroopers landed on 23 March (030.53): that they held the ground to the river is inferred'
+    from: [126.7469, 37.8492]
+    to: [126.8008, 37.8906]
+    points: 9
+    km: 15.4
+  - 'n': 67
+    kind: estimate
+    why: the east side of the strip with the drop zones north-east and south-east of Munsan (030.56) and Goyang; its width is a guess
+    from: [126.8008, 37.8906]
+    to: [126.95, 37.715]
+    points: 5
+    km: 24.4
+  - 'n': 68
+    kind: estimate
+    why: just north and north-west of Uijeongbu, entered on 23 March, the Chinese 26th Army in the hills above it (030.66); the line is inferred
+    from: [126.95, 37.715]
+    to: [127.15, 37.765]
+    points: 5
+    km: 19.3
+  - 'n': 69
+    kind: estimate
+    why: from Uijeongbu south of Kapyong, whose day no claim gives, and north of Chuncheon, entered on 21 March (030.30); the line between is inferred
+    from: [127.15, 37.765]
+    to: [127.75, 37.945]
+    points: 7
+    km: 59.6
+  - 'n': 70
+    kind: estimate
+    why: >-
+      the line set for the US X Corps and the South Korean III Corps, on which the latter stood by 17 March, some five miles above Route 20 by one account and
+      ten by another (030.123), and on to the coast above Jumunjin; the line is inferred
+    from: [127.75, 37.945]
+    to: [129, 37.97]
+    points: 11
+    km: 125.4
+  - 'n': 71
+    kind: sourced
+    claim: '030.74'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [126.95, 37.987]
+    points: 31
+    km: 54.2
+  - 'n': 72
+    kind: estimate
+    why: >-
+      a little south of the 38th parallel, at or close to which the army stood by the end of March (030.32), north of the heights taken by Route 33 (030.68);
+      the line is inferred
+    from: [126.95, 37.987]
+    to: [128.9, 37.99]
+    points: 12
+    km: 171.9
+  - 'n': 73
+    kind: sourced
+    claim: '030.72'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [127.0175, 38.0199]
+    points: 40
+    km: 65.4
+  - 'n': 74
+    kind: estimate
+    why: >-
+      Line Kansas above the heights over the Hantan, taken on 5 April (030.74), two to six miles above the 38th parallel (030.72); its course is inferred from
+      that distance
+    from: [127.0175, 38.0199]
+    to: [127.4, 38.05]
+    points: 5
+    km: 34
+  - 'n': 75
+    kind: estimate
+    why: Line Kansas to the south-west corner of the Hwacheon reservoir (030.72), Hwacheon, the dam and the ridges to it northern (030.93); its course is inferred
+    from: [127.4, 38.05]
+    to: [127.797, 38.098]
+    points: 6
+    km: 36.2
+  - 'n': 76
+    kind: sourced
+    claim: '030.72'
+    feature: paroho
+    from: [127.7968, 38.0983]
+    to: [127.8937, 38.1145]
+    points: 23
+    km: 18.2
+  - 'n': 77
+    kind: estimate
+    why: >-
+      south of Line Kansas in the mountains, which the US X Corps and the South Korean III Corps had not reached (030.77, 030.79), Inje northern; how far below
+      the line they stood is inferred
+    from: [127.8937, 38.1145]
+    to: [128.45, 38.03]
+    points: 6
+    km: 54
+  - 'n': 78
+    kind: estimate
+    why: the end of Line Kansas near Yangyang (030.72), the town left out until 10 April (030.80); the line is inferred
+    from: [128.45, 38.03]
+    to: [128.9, 38.07]
+    points: 4
+    km: 39.7
+  - 'n': 79
+    kind: estimate
+    why: round Yangyang, held by the South Korean I Corps from 10 April (030.80); the line is inferred
+    from: [128.45, 38.03]
+    to: [128.8, 38.145]
+    points: 4
+    km: 34.4
+  - 'n': 80
+    kind: sourced
+    claim: '030.119'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [126.9319, 37.9819]
+    points: 29
+    km: 52.4
+  - 'n': 81
+    kind: estimate
+    why: >-
+      the Belgians alone north of the Imjin on a low hill inside the bend (040.43): its site is not sure, so the ground between the two arms of the river is
+      drawn, by inference
+    from: [126.9319, 37.9819]
+    to: [127.03, 38.085]
+    points: 5
+    km: 15.3
+  - 'n': 82
+    kind: estimate
+    why: >-
+      the bulge of Line Utah, eleven miles above Line Kansas east of the Imjin (030.111), reached by 20 April (030.113), Yultong on its west side (040.73),
+      Cheorwon and Gimhwa northern; its course is inferred
+    from: [127.03, 38.085]
+    to: [127.44, 38.198]
+    points: 7
+    km: 42.8
+  - 'n': 83
+    kind: estimate
+    why: >-
+      above Line Kansas, which the South Korean 6th Division and the marines had passed by two to five miles on 21 April (030.115), and farther by inference,
+      since they went on until the afternoon of 22 April: north of Sachang-ri, where the South Korean 6th Division was struck in the evening (040.9), and of
+      Hwacheon and the dam, taken that day (040.24, 030.97); the line is inferred
+    from: [127.44, 38.198]
+    to: [127.78, 38.137]
+    points: 5
+    km: 31.5
+  - 'n': 84
+    kind: estimate
+    why: round the Hwacheon dam, southern on 22 and 23 April (030.97, 040.33), to the south shore of the reservoir
+    from: [127.78, 38.137]
+    to: [127.7968, 38.0983]
+    points: 3
+    km: 4.7
+  - 'n': 85
+    kind: estimate
+    why: from the reservoir north of Inje, lost only on 24 April (040.23), to the coast above Yangyang (030.80); the line is inferred
+    from: [127.8937, 38.1145]
+    to: [128.8, 38.165]
+    points: 8
+    km: 80.3
+  - 'n': 86
+    kind: estimate
+    why: >-
+      the hills by the river lost with Castle Hill (040.51) and Gamak-san (040.55), and Hills 152, 194 and 257 (040.53, 040.54), to the ridge west of Route 11
+      where the Fusiliers stood; the line, and that Jeokseong was lost, are inferred
+    from: [126.8406, 37.9811]
+    to: [127.1, 38.038]
+    points: 10
+    km: 33.1
+  - 'n': 87
+    kind: estimate
+    why: >-
+      the Gloucesters round Hill 235 and Seolma-ri on 23 April (040.52), cut off from the afternoon (040.55): an island whose size is a guess (a circle of 1.4
+      km)
+    from: [126.9375, 37.9546]
+    to: [126.9375, 37.9546]
+    points: 25
+    km: 8.8
+  - 'n': 88
+    kind: estimate
+    why: 'the Gloucesters drawn together on the crest of Hill 235 on 24 April (040.61): an island whose size is a guess (a circle of 0.75 km)'
+    from: [126.932, 37.9507]
+    to: [126.932, 37.9507]
+    points: 25
+    km: 4.7
+  - 'n': 89
+    kind: estimate
+    why: close to Line Kansas, to which the two western corps were ordered back on 23 April (040.22); that the bulge beyond it was given up by evening is inferred
+    from: [127.1, 38.038]
+    to: [127.4, 38.05]
+    points: 4
+    km: 26.5
+  - 'n': 90
+    kind: estimate
+    why: >-
+      the hills south of Sachang-ri and north of Kapyong, where the South Korean 6th Division gathered, Hwaak-san northern since it never went back there
+      (040.15); the line is inferred
+    from: [127.4, 38.05]
+    to: [127.602, 38.005]
+    points: 5
+    km: 23
+  - 'n': 91
+    kind: estimate
+    why: >-
+      the bent line of the marines, from near the dam to the south-west along the Bukhan (040.30), with Horseshoe Ridge and Hill 902 (040.31); its course is
+      inferred
+    from: [127.602, 38.005]
+    to: [127.78, 38.137]
+    points: 6
+    km: 24.5
+  - 'n': 92
+    kind: sourced
+    claim: '030.119'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [126.8406, 37.9811]
+    points: 20
+    km: 39.8
+  - 'n': 93
+    kind: sourced
+    claim: '030.119'
+    feature: imjin
+    from: [126.6522, 37.781]
+    to: [126.8321, 37.942]
+    points: 17
+    km: 35.3
+  - 'n': 94
+    kind: estimate
+    why: about three miles back before the South Korean 12th Regiment, south-west of the Gloucesters (040.75), and across Route 11 (040.57); the line is inferred
+    from: [126.8321, 37.942]
+    to: [127.1, 38.038]
+    points: 7
+    km: 34.6
+  - 'n': 95
+    kind: estimate
+    why: >-
+      down the two valleys that meet above Kapyong to the ford, where the Chinese came in the night (040.84), Hill 677 on the west and Hill 504 on the east held
+      (040.78, 040.85); the line is inferred
+    from: [127.4, 38.05]
+    to: [127.6, 37.96]
+    points: 11
+    km: 33.5
+  - 'n': 96
+    kind: estimate
+    why: Line Kansas, to which the marines fell back on 24 April (040.34), Hwacheon and the dam lost (040.33), and Horseshoe Ridge and Hill 902 by inference
+    from: [127.6, 37.96]
+    to: [127.7968, 38.0983]
+    points: 5
+    km: 23.9
+  - 'n': 97
+    kind: estimate
+    why: below Inje, through which the North Koreans went by the middle of the morning (040.23), to the coast above Yangyang; the line is inferred
+    from: [127.8937, 38.1145]
+    to: [128.8, 38.145]
+    points: 8
+    km: 83.5
+  - 'n': 98
+    kind: sourced
+    claim: '050.55'
+    feature: hangang
+    from: [127.3445, 37.6077]
+    to: [127.5352, 37.7769]
+    points: 19
+    km: 35.5
+  - 'n': 99
+    kind: estimate
+    why: >-
+      the No Name Line: from the Han in an arch over the forts above Seoul (040.101), four miles south of Uijeongbu (040.103), to the Bukhan; its course between
+      these places is inferred
+    from: [126.8563, 37.5715]
+    to: [127.3445, 37.6077]
+    points: 8
+    km: 50
+  - 'n': 100
+    kind: estimate
+    why: >-
+      the No Name Line from the Bukhan north-east to below Chuncheon (040.101), Yongmun-san behind it, Kapyong and Chuncheon northern (050.68, 050.69); its
+      course is inferred
+    from: [127.3445, 37.6077]
+    to: [127.8, 37.81]
+    points: 6
+    km: 47.2
+  - 'n': 101
+    kind: estimate
+    why: the No Name Line from below Chuncheon to the coast just above Yangyang (040.101), Inje northern (040.23); its course is inferred
+    from: [127.8, 37.81]
+    to: [128.8, 38.145]
+    points: 9
+    km: 97.4
+  - 'n': 102
+    kind: estimate
+    why: from the Bukhan, which the Chinese crossed only on 17 May (050.56), to the line below Chuncheon (040.101); the line is inferred
+    from: [127.5352, 37.7769]
+    to: [127.8, 37.81]
+    points: 4
+    km: 23.6
+  - 'n': 103
+    kind: estimate
+    why: to Hill 800 in the line of the US 2nd Division (050.40); the site of the hill is not sure, and the line is inferred
+    from: [127.8, 37.81]
+    to: [127.9, 37.885]
+    points: 3
+    km: 12.1
+  - 'n': 104
+    kind: estimate
+    why: north of Hill 1051 in the line of the US 38th Infantry (050.32), south of Naepyeong-ri (050.30), to the Soyang; the line is inferred
+    from: [127.9, 37.885]
+    to: [128.056, 37.994]
+    points: 4
+    km: 19
+  - 'n': 105
+    kind: sourced
+    claim: '050.7'
+    feature: soyang
+    from: [128.0562, 37.9938]
+    to: [128.1727, 38.0365]
+    points: 14
+    km: 16
+  - 'n': 106
+    kind: estimate
+    why: south of Inje, which was northern (050.11), from the lower bank of the Soyang toward the coast (050.7); the line is inferred
+    from: [128.1727, 38.0365]
+    to: [128.33, 38.058]
+    points: 3
+    km: 14
+  - 'n': 107
+    kind: estimate
+    why: to the coast at Gangseon-ri, the end of the line of the South Korean I Corps (050.7); the line is inferred
+    from: [128.33, 38.058]
+    to: [128.8, 38.175]
+    points: 5
+    km: 44.2
+  - 'n': 108
+    kind: estimate
+    why: >-
+      behind Hill 1051, lost by 09:30 (050.32), Jaun-ri southern, then just above Sangnam-ri and round the Omachi pass, held by the Chinese from 04:00 (050.15,
+      050.16), and west of Hyeon-ri, where the III Corps crowded together (050.19); how far south the Chinese were between is inferred
+    from: [127.9, 37.885]
+    to: [128.33, 38.058]
+    points: 16
+    km: 60.4
+  - 'n': 109
+    kind: estimate
+    why: >-
+      the line to which the US 2nd Division bent back, from Hill 800 south-east through Hangye and on past Route 24 (050.35), Jaun-ri northern by inference
+      (050.34, 050.36); the line is inferred
+    from: [127.9, 37.885]
+    to: [128.07, 37.755]
+    points: 6
+    km: 21.1
+  - 'n': 110
+    kind: estimate
+    why: >-
+      round Pungam-ri, the deepest point the Chinese had reached (050.46), then north of Soksa-ri and Hajinbu-ri, still southern (050.29), to the coast just
+      above Yangyang; the line between is inferred
+    from: [128.07, 37.755]
+    to: [128.8, 38.145]
+    points: 13
+    km: 102.6
+  - 'n': 111
+    kind: estimate
+    why: >-
+      round the hills south of the Cheongpyeong reservoir that the South Korean 2nd Regiment kept in the night to 20 May, Nasan among them (050.58), and
+      Ureop-san, attacked on 19 May (050.57), by inference; the river is given up, since the Chinese were over it and inside the lines, and on both sides of the
+      hills the edge is the main line, to which the neighbours had gone back (050.55). Hills 353 and 427 have no sure site, and the line is inferred
+    from: [127.3445, 37.6077]
+    to: [127.8, 37.81]
+    points: 11
+    km: 52.2
+  - 'n': 112
+    kind: estimate
+    why: >-
+      north of Hangye and of Pungam-ri, taken back on 19 May (050.46), Hill 800 given up that day (050.42), then between Soksa-ri, lost in the night of 19 May
+      (050.29), and Hajinbu-ri, the edge turning north between the two; the line is inferred
+    from: [127.8, 37.81]
+    to: [128.522, 37.69]
+    points: 13
+    km: 76.3
+  - 'n': 113
+    kind: estimate
+    why: >-
+      about five miles above Route 20 at Hajinbu-ri, where men of the South Korean 3rd and 9th Divisions took up positions on 19 May with no enemy near
+      (Mossman, DTIC ADA232745), the 9th pushed below the road only on 21 May (050.25); then to the coast just above Jumunjin: inferred from line Waco, twelve
+      to eighteen miles south of the No Name Line, to which the South Korean I Corps had withdrawn by 19 May (050.126)
+    from: [128.522, 37.69]
+    to: [129, 37.94]
+    points: 6
+    km: 52.9
+  - 'n': 114
+    kind: estimate
+    why: the hills south of Jail-ri and Kakhul-bong, from which the Canadians were pulled back on 30 May (050.84); the line is inferred
+    from: [127.0175, 38.0199]
+    to: [127.37, 38.092]
+    points: 5
+    km: 32.2
+  - 'n': 115
+    kind: estimate
+    why: >-
+      short of Gimhwa, the goal of the attack of 3 June (050.87), and north of Hwacheon, taken on 27 or 28 May (050.75), and of the whole reservoir with its
+      northern arm and its north shore, southern by inference from the South Korean division that was to attack above its western half (050.87); the line is
+      inferred
+    from: [127.37, 38.092]
+    to: [127.98, 38.16]
+    points: 8
+    km: 59.1
+  - 'n': 116
+    kind: estimate
+    why: >-
+      just north of Yanggu (050.96) and Inje (050.78), Dosol-san and Daeam-san northern (050.99, 050.101), to the coast north of Yangyang, entered on 26 May
+      (050.128); the line is inferred
+    from: [127.98, 38.16]
+    to: [128.8, 38.19]
+    points: 7
+    km: 73.2
+  - 'n': 117
+    kind: estimate
+    why: >-
+      the Imjin from its mouth up to the bend, along which the front of the end of June leaves the coast for the north-east (050.120); how far it followed the
+      river is inferred
+    from: [126.6522, 37.781]
+    to: [126.967, 38.016]
+    points: 33
+    km: 58
+  - 'n': 118
+    kind: estimate
+    why: >-
+      from the lower Imjin north-east to the middle of the Iron Triangle and east to the southern rim of the Punchbowl (050.120), Cheorwon and Gimhwa southern
+      (050.92), Pyonggang not held (050.94), Dosol-san and Daeam-san won (050.104); the line between is inferred
+    from: [126.967, 38.016]
+    to: [128.2, 38.27]
+    points: 14
+    km: 129.1
+  - 'n': 119
+    kind: estimate
+    why: from the Punchbowl north-east to the coast at Chodo-ri (050.120); the line between is inferred
+    from: [128.2, 38.27]
+    to: [128.6, 38.5]
+    points: 5
+    km: 46.8
+  - 'n': 120
+    kind: estimate
+    why: >-
+      under the land of the south: the front of each page cuts the north, and this edge lies just below the southernmost front, that of 7 January (010.111), so
+      it shows on no page
+    from: [130.2, 37.25]
+    to: [125.3, 36.95]
+    points: 8
+    km: 440.9
+  - 'n': 121
+    kind: estimate
+    why: >-
+      the sea west of Korea with the islands off the coast, which go with the land opposite, since no claim says who held them: the coast cuts it. That the land
+      behind the front was northern is inferred (010.6, 010.7, 010.9, 010.55)
+    from: [125.3, 36.95]
+    to: [124, 39.9]
+    points: 6
+    km: 394.6
+  - 'n': 122
+    kind: estimate
+    why: 'beyond the Yalu and the Tumen, the border with China and Russia: the clip to Korea cuts it'
+    from: [124, 39.9]
+    to: [130.95, 42.2]
+    points: 6
+    km: 811.2
+  - 'n': 123
+    kind: estimate
+    why: 'the sea east of Korea: the coast cuts it'
+    from: [130.95, 42.2]
+    to: [130.2, 37.25]
+    points: 7
+    km: 722.6
+  - 'n': 124
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 125
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 126
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 127
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.94]
+    to: [129.9, 37.2]
+    points: 3
+    km: 116.7
+  - 'n': 128
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129.4, 37.52]
+    to: [129.9, 37.2]
+    points: 3
+    km: 71.5
+  - 'n': 129
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129.4, 37.52]
+    to: [129.9, 37.2]
+    points: 3
+    km: 71.5
+  - 'n': 130
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129.4, 37.52]
+    to: [129.9, 37.2]
+    points: 3
+    km: 71.5
+  - 'n': 131
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129.4, 37.52]
+    to: [129.9, 37.2]
+    points: 3
+    km: 71.5
+  - 'n': 132
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129.25, 37.68]
+    to: [129.9, 37.2]
+    points: 3
+    km: 83.9
+  - 'n': 133
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.97]
+    to: [129.9, 37.2]
+    points: 3
+    km: 118.7
+  - 'n': 134
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.97]
+    to: [129.9, 37.2]
+    points: 3
+    km: 118.7
+  - 'n': 135
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.94]
+    to: [129.9, 37.2]
+    points: 3
+    km: 116.7
+  - 'n': 136
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.94]
+    to: [129.9, 37.2]
+    points: 3
+    km: 116.7
+  - 'n': 137
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.94]
+    to: [129.9, 37.2]
+    points: 3
+    km: 116.7
+  - 'n': 138
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.97]
+    to: [129.9, 37.2]
+    points: 3
+    km: 118.7
+  - 'n': 139
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.9, 37.99]
+    to: [129.9, 37.2]
+    points: 3
+    km: 127
+  - 'n': 140
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.9, 38.07]
+    to: [129.9, 37.2]
+    points: 3
+    km: 132.5
+  - 'n': 141
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 142
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.165]
+    to: [129.9, 37.2]
+    points: 3
+    km: 146
+  - 'n': 143
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.165]
+    to: [129.9, 37.2]
+    points: 3
+    km: 146
+  - 'n': 144
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 145
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 146
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.175]
+    to: [129.9, 37.2]
+    points: 3
+    km: 146.7
+  - 'n': 147
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.175]
+    to: [129.9, 37.2]
+    points: 3
+    km: 146.7
+  - 'n': 148
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.145]
+    to: [129.9, 37.2]
+    points: 3
+    km: 144.5
+  - 'n': 149
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [129, 37.94]
+    to: [129.9, 37.2]
+    points: 3
+    km: 116.7
+  - 'n': 150
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.8, 38.19]
+    to: [129.9, 37.2]
+    points: 3
+    km: 147.9
+  - 'n': 151
+    kind: estimate
+    why: 'the open sea: the coast cuts it, from the east end of the front'
+    from: [128.6, 38.5]
+    to: [129.9, 37.2]
+    points: 3
+    km: 184.7
+zones:
+  north-korea-1950:
+    lines: [120, 121, 122, 123]
+    edge_km: 2369
+    sourced_km: 0
+    estimated_km: 2369
+    other_km: 0
+    inside: {pyongyang: ok, kaesong: ok, hungnam: ok, seoul: ok, inchon: ok, suwon: ok, wonju: ok, hoengseong: ok, chuncheon: ok, hwacheon: ok, inje: ok, yangyang: ok, gangneung: ok, pyeongchang: ok, yeoju: ok}
+    outside: {jeju: ok, ulleungdo: ok, geoje: ok, busan: ok, daegu: ok, andong: ok}
+  south-korea-1950-12-13:
+    lines: [1, 2, 7, 8, 10, 24, 25, 124]
+    edge_km: 1858
+    sourced_km: 76
+    estimated_km: 1782
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, hongcheon: ok, wonju: ok, hoengseong: ok, yeoju: ok, suwon: ok, osan: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, hungnam: ok, yeongpyeong: ok, hwacheon: ok, inje: ok, yangyang: ok, uijeongbu: ok, munsan: ok, chuncheon: ok, kapyong: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, cheorwon: ok}
+  south-korea-1950-12-31:
+    lines: [1, 2, 7, 9, 26, 27, 28, 29, 125]
+    edge_km: 1812
+    sourced_km: 192
+    estimated_km: 1620
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, hongcheon: ok, wonju: ok, hoengseong: ok, yeoju: ok, suwon: ok, osan: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, munsan: ok, paju: ok, deokjeong: ok, dongducheon: ok, dongducheonN: ok, chilbong: ok, uijeongbu: ok, kapyong: ok, chuncheon: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, hungnam: ok, gorangpo: ok, yeongpyeong: ok, hwacheon: ok, inje: ok}
+  south-korea-1951-01-01:
+    lines: [1, 2, 7, 9, 28, 29, 30, 31, 126]
+    edge_km: 1830
+    sourced_km: 155
+    estimated_km: 1675
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, hongcheon: ok, wonju: ok, hoengseong: ok, yeoju: ok, suwon: ok, osan: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, munsan: ok, paju: ok, uijeongbu: ok, kapyong: ok, chuncheon: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, dongducheon: ok, deokjeong: ok, chilbong: ok, yeongpyeong: ok, hwacheon: ok, inje: ok}
+  south-korea-1951-01-03:
+    lines: [1, 2, 7, 15, 32, 33, 127]
+    edge_km: 1804
+    sourced_km: 0
+    estimated_km: 1803
+    other_km: 1
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, hongcheon: ok, wonju: ok, hoengseong: ok, yeoju: ok, suwon: ok, osan: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, goyang: ok, samhaRi: ok}
+    outside: {kaesong: ok, pyongyang: ok, munsan: ok, paju: ok, byeokje: ok, uijeongbu: ok, uijeongbuWp: ok, bugok: ok, kapyong: ok, chuncheon: ok}
+  south-korea-1951-01-07:
+    lines: [1, 3, 6, 7, 34, 35, 128]
+    edge_km: 1815
+    sourced_km: 0
+    estimated_km: 1815
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, suwon: ok, osan: ok, yeoju: ok, hoengseong: ok, wonju: ok, hill247: ok, pyeongchang: ok}
+  south-korea-1951-01-19:
+    lines: [1, 3, 6, 7, 35, 36, 37, 38, 129]
+    edge_km: 1829
+    sourced_km: 29
+    estimated_km: 1800
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, yeoju: ok, hill247: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, osan: ok, suwon: ok, hoengseong: ok, wonju: ok, pyeongchang: ok}
+  south-korea-1951-01-25:
+    lines: [1, 4, 6, 7, 35, 39, 40, 130]
+    edge_km: 1823
+    sourced_km: 0
+    estimated_km: 1823
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, osan: ok, yeoju: ok, wonju: ok, hill247: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, suwon: ok, gimnyangjang: ok, hoengseong: ok, yangpyeong: ok, pyeongchang: ok}
+  south-korea-1951-01-31:
+    lines: [1, 5, 6, 7, 35, 40, 41, 42, 131]
+    edge_km: 1847
+    sourced_km: 0
+    estimated_km: 1847
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, osan: ok, yeoju: ok, wonju: ok, suwon: ok, airfield: ok, gimnyangjang: ok, tunnels: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, chipyong: ok, goksu: ok, yangpyeong: ok, hoengseong: ok, gwanak: ok, pyeongchang: ok, gangneung: ok}
+  south-korea-1951-02-09:
+    lines: [1, 5, 6, 7, 23, 43, 45, 46, 47, 48, 132]
+    edge_km: 1828
+    sourced_km: 0
+    estimated_km: 1828
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, osan: ok, yeoju: ok, wonju: ok, suwon: ok, gimnyangjang: ok, tunnels: ok, gwanak: ok, chipyong: ok, goksu: ok, hoengseong: ok, pyeongchang: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, yangpyeong: ok, hongcheon: ok, changdong: ok, gangneung: ok}
+  south-korea-1951-02-11:
+    lines: [1, 2, 7, 14, 16, 17, 21, 23, 44, 45, 46, 49, 50, 133]
+    edge_km: 1844
+    sourced_km: 32
+    estimated_km: 1812
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, tunnels: ok, hoengseong: ok, changbong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, hongcheon: ok, yangpyeong: ok}
+  south-korea-1951-02-13:
+    lines: [1, 2, 7, 14, 16, 17, 21, 44, 45, 50, 51, 52, 53, 54, 134]
+    edge_km: 1864
+    sourced_km: 32
+    estimated_km: 1832
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, hongcheon: ok, yangpyeong: ok, hoengseong: ok, changbong: ok, chuam: ok, tunnels: ok, goksu: ok, hill397: ok}
+  south-korea-1951-02-21:
+    lines: [1, 2, 7, 14, 16, 17, 21, 22, 23, 46, 55, 56, 135]
+    edge_km: 1841
+    sourced_km: 32
+    estimated_km: 1809
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, tunnels: ok, goksu: ok, chuam: ok, hill397: ok, gangneung: ok, jumunjin: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, yangpyeong: ok, hoengseong: ok, hongcheon: ok, pyeongchang: ok}
+  south-korea-1951-03-07:
+    lines: [1, 2, 7, 14, 18, 21, 57, 58, 59, 60, 136]
+    edge_km: 1830
+    sourced_km: 0
+    estimated_km: 1830
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok}
+    outside: {kaesong: ok, pyongyang: ok, seoul: ok, hongcheon: ok, chuncheon: ok, kapyong: ok, soksa: ok, soksaWp: ok, hajinbu: ok}
+  south-korea-1951-03-14:
+    lines: [1, 2, 7, 14, 19, 60, 61, 62, 63, 64, 137]
+    edge_km: 1813
+    sourced_km: 0
+    estimated_km: 1813
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, soksa: ok, soksaWp: ok, hajinbu: ok}
+    outside: {kaesong: ok, pyongyang: ok, hongcheon: ok, chuncheon: ok, kapyong: ok, goyang: ok, uijeongbu: ok}
+  south-korea-1951-03-23:
+    lines: [1, 2, 7, 14, 19, 65, 66, 67, 68, 69, 70, 138]
+    edge_km: 1874
+    sourced_km: 0
+    estimated_km: 1874
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, munsanDrop: ok, dropSouth: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, dongducheon: ok, kapyong: ok, hwacheon: ok, inje: ok, haengju: ok}
+  south-korea-1951-04-02:
+    lines: [1, 2, 7, 11, 71, 72, 139]
+    edge_km: 1800
+    sourced_km: 54
+    estimated_km: 1745
+    other_km: 1
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, paju: ok, dongducheon: ok, dongducheonN: ok, deokjeong: ok, kapyong: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, hwacheon: ok, dam: ok, inje: ok, yangyang: ok}
+  south-korea-1951-04-09:
+    lines: [1, 2, 7, 11, 73, 74, 75, 76, 77, 78, 140]
+    edge_km: 1826
+    sourced_km: 84
+    estimated_km: 1743
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, paju: ok, dongducheon: ok, dongducheonN: ok, deokjeong: ok, kapyong: ok, yeongpyeong: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, cheorwon: ok, gimhwa: ok, hwacheon: ok, dam: ok, inje: ok, yangyang: ok}
+  south-korea-1951-04-11:
+    lines: [1, 2, 7, 11, 73, 74, 75, 76, 77, 79, 141]
+    edge_km: 1833
+    sourced_km: 84
+    estimated_km: 1750
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, paju: ok, dongducheon: ok, dongducheonN: ok, deokjeong: ok, kapyong: ok, yeongpyeong: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, cheorwon: ok, gimhwa: ok, pyonggang: ok, hwacheon: ok, dam: ok, inje: ok}
+  south-korea-1951-04-22:
+    lines: [1, 2, 7, 11, 76, 80, 81, 82, 83, 84, 85, 142]
+    edge_km: 1838
+    sourced_km: 71
+    estimated_km: 1767
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, paju: ok, dongducheon: ok, dongducheonN: ok, deokjeong: ok, kapyong: ok, jeokseong: ok, castleHill: ok, seolma: ok, hill235: ok, hill235wp: ok, gamak: ok, hill194: ok, hill194wp: ok, hill152: ok, hill257: ok, yultong: ok, sachang: ok, hwaak: ok, hwacheon: ok, dam: ok, horseshoe: ok, hill902: ok, inje: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, cheorwon: ok, cheorwonNew: ok, gimhwa: ok, gimhwaNew: ok, pyonggang: ok, northShore: ok}
+  south-korea-1951-04-23:
+    lines: [1, 2, 7, 11, 76, 84, 85, 86, 87, 89, 90, 91, 92, 143]
+    edge_km: 1851
+    sourced_km: 58
+    estimated_km: 1793
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, paju: ok, dongducheon: ok, dongducheonN: ok, deokjeong: ok, kapyong: ok, hill235: ok, hill235wp: ok, seolma: ok, hill504: ok, hill677: ok, ford: ok, horseshoe: ok, hill902: ok, hwacheon: ok, dam: ok, inje: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, castleHill: ok, jeokseong: ok, hill194: ok, hill194wp: ok, hill152: ok, hill257: ok, gamak: ok, yultong: ok, sachang: ok, hwaak: ok}
+  south-korea-1951-04-24:
+    lines: [1, 2, 7, 11, 76, 88, 89, 93, 94, 95, 96, 97, 144]
+    edge_km: 1851
+    sourced_km: 54
+    estimated_km: 1798
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, soksa: ok, hajinbu: ok, goyang: ok, uijeongbu: ok, uijeongbuWp: ok, chuncheon: ok, munsan: ok, kapyong: ok, hill235: ok, hill235wp: ok, hill504: ok, hill677: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, gorangpo: ok, castleHill: ok, jeokseong: ok, seolma: ok, gamak: ok, hill194: ok, yultong: ok, sachang: ok, hwaak: ok, hwacheon: ok, dam: ok, horseshoe: ok, hill902: ok, inje: ok}
+  south-korea-1951-04-28:
+    lines: [1, 2, 7, 14, 20, 99, 100, 101, 145]
+    edge_km: 1818
+    sourced_km: 0
+    estimated_km: 1818
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, yangyang: ok, soksa: ok, hajinbu: ok, hyeonri: ok}
+    outside: {kaesong: ok, pyongyang: ok, haengju: ok, munsan: ok, uijeongbu: ok, uijeongbuWp: ok, kapyong: ok, hill504: ok, hill677: ok, chuncheon: ok, hwacheon: ok, dam: ok, inje: ok}
+  south-korea-1951-05-16:
+    lines: [1, 2, 7, 14, 20, 98, 99, 102, 103, 104, 105, 106, 107, 146]
+    edge_km: 1840
+    sourced_km: 52
+    estimated_km: 1789
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, nasan: ok, ureop: ok, hill800: ok, hill1051: ok, hangye: ok, jaun: ok, jaunOsm: ok, pungam: ok, sangnam: ok, omachi: ok, omachiRoad: ok, hyeonri: ok, hyeonriOsm: ok, soksa: ok, hajinbu: ok, yangyang: ok, gangseon: ok}
+    outside: {kaesong: ok, pyongyang: ok, haengju: ok, munsan: ok, uijeongbu: ok, uijeongbuWp: ok, kapyong: ok, hill504: ok, hill677: ok, chuncheon: ok, hwacheon: ok, dam: ok, inje: ok, gwandae: ok, naepyeong: ok}
+  south-korea-1951-05-17:
+    lines: [1, 2, 7, 14, 20, 98, 99, 102, 103, 107, 108, 147]
+    edge_km: 1852
+    sourced_km: 36
+    estimated_km: 1816
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, nasan: ok, ureop: ok, hill800: ok, hangye: ok, jaun: ok, jaunOsm: ok, pungam: ok, hyeonri: ok, hyeonriOsm: ok, soksa: ok, hajinbu: ok, yangyang: ok, gangseon: ok}
+    outside: {kaesong: ok, pyongyang: ok, haengju: ok, munsan: ok, uijeongbu: ok, uijeongbuWp: ok, kapyong: ok, hill504: ok, hill677: ok, chuncheon: ok, hwacheon: ok, dam: ok, inje: ok, gwandae: ok, naepyeong: ok, hill1051: ok, omachi: ok, omachiRoad: ok}
+  south-korea-1951-05-18:
+    lines: [1, 2, 7, 14, 20, 98, 99, 102, 103, 109, 110, 148]
+    edge_km: 1868
+    sourced_km: 36
+    estimated_km: 1833
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, nasan: ok, ureop: ok, hill800: ok, hangye: ok, soksa: ok, soksaWp: ok, hajinbu: ok, yangyang: ok}
+    outside: {kaesong: ok, pyongyang: ok, haengju: ok, munsan: ok, uijeongbu: ok, uijeongbuWp: ok, kapyong: ok, hill504: ok, hill677: ok, chuncheon: ok, hwacheon: ok, dam: ok, inje: ok, gwandae: ok, naepyeong: ok, hill1051: ok, jaun: ok, jaunOsm: ok, pungam: ok, sangnam: ok, omachi: ok, hyeonri: ok}
+  south-korea-1951-05-20:
+    lines: [1, 2, 7, 14, 20, 99, 111, 112, 113, 149]
+    edge_km: 1827
+    sourced_km: 0
+    estimated_km: 1827
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, nasan: ok, ureop: ok, hangye: ok, pungam: ok, hajinbu: ok}
+    outside: {kaesong: ok, pyongyang: ok, haengju: ok, munsan: ok, uijeongbu: ok, uijeongbuWp: ok, kapyong: ok, hill504: ok, hill677: ok, chuncheon: ok, hwacheon: ok, dam: ok, inje: ok, hill800: ok, jaun: ok, jaunOsm: ok, soksa: ok, soksaWp: ok, hyeonri: ok, yangyang: ok, jiam: ok, bangha: ok}
+  south-korea-1951-06-03:
+    lines: [1, 2, 7, 12, 73, 114, 115, 116, 150]
+    edge_km: 1824
+    sourced_km: 65
+    estimated_km: 1759
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, munsan: ok, uijeongbu: ok, kapyong: ok, jiam: ok, chuncheon: ok, hwacheon: ok, dam: ok, yanggu: ok, inje: ok, hyeonri: ok, soksa: ok, yangyang: ok, northShore: ok}
+    outside: {kaesong: ok, pyongyang: ok, jail: ok, kakhul: ok, cheorwon: ok, cheorwonNew: ok, gimhwa: ok, gimhwaNew: ok, pyonggang: ok, dosol: ok, daeam: ok, punchbowl: ok}
+  south-korea-1951-06-23:
+    lines: [1, 2, 7, 13, 117, 118, 119, 151]
+    edge_km: 1865
+    sourced_km: 11
+    estimated_km: 1854
+    other_km: 0
+    inside: {busan: ok, daegu: ok, andong: ok, danyang: ok, sinwon: ok, jecheon: ok, yeongwol: ok, samcheok: ok, pyeongtaek: ok, anseong: ok, ganghwa: ok, jeju: ok, geoje: ok, ulleungdo: ok, gimpo: ok, yeongdeungpo: ok, inchon: ok, gwanak: ok, suwon: ok, osan: ok, yeoju: ok, wonju: ok, chipyong: ok, yangpyeong: ok, hoengseong: ok, pyeongchang: ok, gangneung: ok, jumunjin: ok, seoul: ok, hongcheon: ok, yongmun: ok, munsan: ok, uijeongbu: ok, kapyong: ok, jiam: ok, chuncheon: ok, hwacheon: ok, dam: ok, yanggu: ok, inje: ok, hyeonri: ok, soksa: ok, yangyang: ok, jail: ok, kakhul: ok, cheorwon: ok, cheorwonNew: ok, gimhwa: ok, gimhwaNew: ok, dosol: ok, daeam: ok, northShore: ok}
+    outside: {kaesong: ok, pyongyang: ok, pyonggang: ok, punchbowl: ok}
+totals:
+  zones: 29
+  sourced_lines: 19
+  estimated_lines: 132
+  sourced_km: 696
+  estimated_km: 12359

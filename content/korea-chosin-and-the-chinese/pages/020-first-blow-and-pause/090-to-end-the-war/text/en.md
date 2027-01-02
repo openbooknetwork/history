@@ -10,7 +10,7 @@ MacArthur's intelligence staff puts the Chinese in Korea at 40,000 to 70,935 men
 
 There have been warnings. On 23 November the marines near Hagaru-ri take two Chinese deserters. They say that their division crossed the Yalu only ten days before. That division belongs to the 9th Army Group.
 
-On the evening of the 24th the front is almost quiet.
+The first day of the attack is almost quiet. But in the night Chinese troops counter-attack near Taechon, and drive part of the South Korean 1st Division back about 3 km.
 
 ### Notes
 

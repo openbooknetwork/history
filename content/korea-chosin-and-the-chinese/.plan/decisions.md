@@ -94,3 +94,16 @@
 - session pre-plan-20270102T012136-9f9f5197: ended. The editor passed the corrected page list, and no file changed.
 - session plan-20270102T012804-68ecf7ac: ended. The fact checkers passed the corrected plans of 020, 030 and 040, and put the day of Yongwon right in 040.
 - my cut of the rivers in `.plans/chongchon-1950.mjs` went by the page's frame, and a phone shows more than the frame: the story auditor cut them again by what a screen shows, and no page is over the budget.
+- session build-20270102T013536-1459ce6e: ended. 47 tasks completed and 13 skipped: the image tasks, `strict-build` and
+  `list-story`, as `--images later` says.
+- step maps: done, 2027-01-02.
+- step texts: done, 2027-01-02.
+- step phases: done, 2027-01-02.
+- step facts: done, 2027-01-02.
+- step edit: done, 2027-01-02.
+- step read: done, 2027-01-02.
+- step revise: done, 2027-01-02.
+- step story: done, 2027-01-02. 40 pages. `harita check`, `rules_lint`, `names_check` and `generated_check` print `ok`, and
+  the build without `--strict` warns of 62 waiting images alone. Cost 333.78 dollars by the agents' records, without the
+  agents cut off by two time limits and one restart, which left no cost.
+- left to do: the images, by the user on a machine that reaches Commons, then the translations.
